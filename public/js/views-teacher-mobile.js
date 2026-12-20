@@ -100,11 +100,16 @@ export function renderMobileRemoteHtml(state, ses) {
         room
           ? `
         <div class="card" style="padding:14px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <span class="kicker">1. BROADCAST LESSON PHASE TO CLASS &amp; SMARTBOARD</span>
-            <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.toggleRoomRamadan()">
-              ${room.ramadanMode ? '🌙 60m ON' : '⏱️ 90m'}
-            </button>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+            <span class="kicker">1. BROADCAST LESSON PHASE</span>
+            <div style="display:flex;gap:5px;">
+              <button class="btn ${room.strictLock !== false ? 'ok' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.toggleRoomStrictLock()">
+                ${room.strictLock !== false ? '🔒 Lock ON' : '🔓 Free Pace'}
+              </button>
+              <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.toggleRoomRamadan()">
+                ${room.ramadanMode ? '🌙 60m' : '⏱️ 90m'}
+              </button>
+            </div>
           </div>
           <div class="remote-phase-grid">
             ${SHIFT_PHASES.map(

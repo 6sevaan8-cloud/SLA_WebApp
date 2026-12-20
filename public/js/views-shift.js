@@ -135,6 +135,9 @@ export function renderTeacherCommandPanelHtml(state, ses) {
         </div>
 
         <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;">
+          <button class="btn ${room.strictLock !== false ? 'ok' : 'ghost'}" onclick="window.AIS.toggleRoomStrictLock()">
+            ${room.strictLock !== false ? '🔒 Stage Lock ON' : '🔓 Free Pace'}
+          </button>
           <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" onclick="window.AIS.toggleRoomRamadan()">
             ${room.ramadanMode ? '🌙 60m Ramadan ON' : '⏱️ 90m Standard'}
           </button>
@@ -452,7 +455,11 @@ export function renderPhase1BriefingHtml(state, ses) {
     ${labHtml}
 
     <div style="text-align:right;margin-bottom:16px;">
-      <button class="btn cyan lg" onclick="window.AIS.goPhase('SIMULATOR')">Next: Launch 100-Shipment AI Stress Simulator →</button>
+      ${
+        !state.isTeacher && state.roomDoc && state.roomDoc.strictLock !== false && Number(state.roomDoc.maxUnlockedPhase || 1) < 2
+          ? '<span class="badge badge-warn" style="padding:8px 14px;font-size:0.86rem;">🔒 Stage 2 unlocks when your instructor advances the shift</span>'
+          : '<button class="btn cyan lg" onclick="window.AIS.goPhase(\'SIMULATOR\')">Next: Launch 100-Shipment AI Stress Simulator →</button>'
+      }
     </div>
   `;
 }
@@ -546,7 +553,11 @@ export function renderPhase2SimulatorHtml(state, ses) {
     </div>
 
     <div style="text-align:right;margin-bottom:16px;">
-      <button class="btn cyan lg" onclick="window.AIS.goPhase('JIGSAW')">Next: Dynamic Live Jigsaw Ops Pods →</button>
+      ${
+        !state.isTeacher && state.roomDoc && state.roomDoc.strictLock !== false && Number(state.roomDoc.maxUnlockedPhase || 1) < 3
+          ? '<span class="badge badge-warn" style="padding:8px 14px;font-size:0.86rem;">🔒 Stage 3 (Dynamic Jigsaw) unlocks when your instructor deals pods</span>'
+          : '<button class="btn cyan lg" onclick="window.AIS.goPhase(\'JIGSAW\')">Next: Dynamic Live Jigsaw Ops Pods →</button>'
+      }
     </div>
   `;
 }
@@ -801,7 +812,11 @@ export function renderPhase3JigsawHtml(state, ses) {
       </div>
 
       <div style="text-align:right;margin-bottom:16px;">
-        <button class="btn cyan lg" onclick="window.AIS.goPhase('DELIVERABLE')">Next: Individual Ops Decision Ticket →</button>
+        ${
+          !state.isTeacher && state.roomDoc && state.roomDoc.strictLock !== false && Number(state.roomDoc.maxUnlockedPhase || 1) < 4
+            ? '<span class="badge badge-warn" style="padding:8px 14px;font-size:0.86rem;">🔒 Stage 4 (Work Ticket) unlocks when your instructor advances the shift</span>'
+            : '<button class="btn cyan lg" onclick="window.AIS.goPhase(\'DELIVERABLE\')">Next: Individual Ops Decision Ticket →</button>'
+        }
       </div>
     `;
   }
@@ -956,7 +971,11 @@ export function renderPhase4DeliverableHtml(state, ses) {
     </div>
 
     <div style="text-align:right;margin-bottom:16px;">
-      <button class="btn purple lg" onclick="window.AIS.goPhase('ARENA')">Next: Whole-Class Live Multiplayer Showdown →</button>
+      ${
+        !state.isTeacher && state.roomDoc && state.roomDoc.strictLock !== false && Number(state.roomDoc.maxUnlockedPhase || 1) < 5
+          ? '<span class="badge badge-warn" style="padding:8px 14px;font-size:0.86rem;">🔒 Stage 5 (Live Multiplayer Arena) unlocks when your instructor launches the showdown</span>'
+          : '<button class="btn purple lg" onclick="window.AIS.goPhase(\'ARENA\')">Next: Whole-Class Live Multiplayer Showdown →</button>'
+      }
     </div>
   `;
 }

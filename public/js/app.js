@@ -42,6 +42,34 @@ import {
 import { AIS215_TOOLS, renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js';
 import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js';
 
+const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
+
+function getMaxUnlockedSessionIdx() {
+  if (state.isTeacher) return CURRICULUM.sessions.length - 1;
+  const fromCorridor = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
+  let roomIdx = -1;
+  if (state.roomDoc?.sessionCode) {
+    roomIdx = CURRICULUM.sessions.findIndex((s) => s.code === state.roomDoc.sessionCode);
+  }
+  return Math.max(0, fromCorridor, roomIdx);
+}
+
+function getMaxUnlockedPhaseNum() {
+  if (state.isTeacher) return 5;
+  if (!state.roomDoc) {
+    // Outside a live room: allow reviewing Phases 1-4 + solo Arena of already-taught lessons
+    return 5;
+  }
+  if (state.roomDoc.strictLock === false) return 5;
+  const curNum = PHASE_ORDER[state.roomDoc.phase] || 1;
+  const maxNum = Number(state.roomDoc.maxUnlockedPhase || curNum);
+  return Math.max(curNum, maxNum);
+}
+
+function isStudentLockedToLiveRoomSession() {
+  return !state.isTeacher && !!state.roomDoc && state.roomDoc.strictLock !== false;
+}
+
 const LOCAL_CACHE_KEY = 'ais215_jan27_local_v1';
 const savedLocal = (() => {
   try {
@@ -474,6 +502,10 @@ async function bumpCorridorTwin(deltas = {}) {
         sarSaved: (cur.sarSaved || 185000) + (deltas.sar || 0),
         botsDeployed: (cur.botsDeployed || 2) + (deltas.bots || 0),
         overridesCaught: (cur.overridesCaught || 8) + (deltas.overrides || 0),
+        maxUnlockedIdx: Math.max(
+          typeof cur.maxUnlockedIdx === 'number' ? cur.maxUnlockedIdx : 0,
+          typeof deltas.maxUnlockedIdx === 'number' ? deltas.maxUnlockedIdx : 0
+        ),
         updatedAt: new Date().toISOString()
       },
       { merge: true }
@@ -581,23 +613,46 @@ window.AIS = {
   },
 
   selectSession(idx) {
+    if (!state.isTeacher) {
+      if (isStudentLockedToLiveRoomSession()) {
+        playTone('err');
+        return;
+      }
+      if (idx > getMaxUnlockedSessionIdx()) {
+        playTone('err');
+        return;
+      }
+    }
     state.sessionIdx = idx;
     persistLocal();
     const ses = CURRICULUM.sessions[idx];
-    if (state.isTeacher && state.roomDoc && state.activeRoomCode) {
-      updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-        sessionCode: ses.code,
-        ramadanMode: !!ses.isRamadanDefault,
-        phase: 'BRIEFING',
-        eyesUpLocked: false,
-        activeTwist: null,
-        updatedAt: new Date().toISOString()
-      }).catch(() => {});
-    }
-    render();
-  },
+      if (state.isTeacher) {
+        // Auto-unlock this lesson for the cohort on /corridor/global so future lessons remain locked until taught!
+        const curMax = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
+        if (idx > curMax) {
+          bumpCorridorTwin({ maxUnlockedIdx: idx });
+        }
+      }
+      if (state.isTeacher && state.roomDoc && state.activeRoomCode) {
+        updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+          sessionCode: ses.code,
+          ramadanMode: !!ses.isRamadanDefault,
+          phase: 'BRIEFING',
+          maxUnlockedPhase: 1,
+          eyesUpLocked: false,
+          activeTwist: null,
+          updatedAt: new Date().toISOString()
+        }).catch(() => {});
+      }
+      render();
+    },
 
   goPhase(phaseId) {
+    const targetNum = PHASE_ORDER[phaseId] || 1;
+    if (!state.isTeacher && targetNum > getMaxUnlockedPhaseNum()) {
+      playTone('err');
+      return;
+    }
     state.activePhase = phaseId;
     if (state.isTeacher && state.roomDoc && state.activeRoomCode) {
       window.AIS.setRoomPhase(phaseId);
@@ -637,6 +692,8 @@ window.AIS = {
       isOpen: true,
       ramadanMode: !!ses.isRamadanDefault,
       phase: 'BRIEFING',
+      maxUnlockedPhase: 1,
+      strictLock: true,
       eyesUpLocked: false,
       activeTwist: null,
       arena: {
@@ -650,6 +707,10 @@ window.AIS = {
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()
     });
+    const curMax = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
+    if (state.sessionIdx > curMax) {
+      await bumpCorridorTwin({ maxUnlockedIdx: state.sessionIdx });
+    }
     connectToRoom(roomCode);
     playTone('ok');
   },
@@ -717,13 +778,26 @@ window.AIS = {
   async setRoomPhase(phaseId) {
     state.activePhase = phaseId;
     if (state.isTeacher && state.roomDoc) {
+      const targetNum = PHASE_ORDER[phaseId] || 1;
+      const prevMax = Number(state.roomDoc.maxUnlockedPhase || 1);
       await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
         phase: phaseId,
+        maxUnlockedPhase: Math.max(prevMax, targetNum),
         eyesUpLocked: false,
         updatedAt: new Date().toISOString()
       });
     }
     render();
+  },
+
+  async toggleRoomStrictLock() {
+    if (!state.isTeacher || !state.roomDoc) return;
+    const curStrict = state.roomDoc.strictLock !== false;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      strictLock: !curStrict,
+      updatedAt: new Date().toISOString()
+    });
+    playTone('ok');
   },
 
   // Dynamic N-Online Jigsaw Orchestration
@@ -1894,10 +1968,14 @@ function render() {
     if (state.mainTab === 'SHIFT' && !(state.isTeacher && (state.teacherViewMode === 'MOBILE' || state.teacherViewMode === 'PROJECTOR'))) {
       sessionStripMount.style.display = 'flex';
       const doneArr = state.userProfile?.completedSessions || [];
+      const maxSesIdx = getMaxUnlockedSessionIdx();
+      const lockedToRoom = isStudentLockedToLiveRoomSession();
       sessionStripMount.innerHTML = CURRICULUM.sessions
         .map((s, idx) => {
           const isDone = Array.isArray(doneArr) && doneArr.includes(s.code);
-          return `<button class="ses-pill ${idx === state.sessionIdx ? 'active' : ''} ${isDone ? 'done' : ''}" onclick="window.AIS.selectSession(${idx})">${isDone ? '✓ ' : ''}${esc(s.code)} &bull; ${esc(s.weekShort)}</button>`;
+          const isLocked = !state.isTeacher && (idx > maxSesIdx || (lockedToRoom && idx !== state.sessionIdx));
+          const prefix = isLocked ? '🔒 ' : isDone ? '✓ ' : '';
+          return `<button class="ses-pill ${idx === state.sessionIdx ? 'active' : ''} ${isDone ? 'done' : ''}" style="${isLocked ? 'opacity:0.48;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Locked until instructor opens this lesson"' : ''} onclick="window.AIS.selectSession(${idx})">${prefix}${esc(s.code)} &bull; ${esc(s.weekShort)}</button>`;
         })
         .join('');
     } else {
@@ -1954,12 +2032,18 @@ function render() {
     : '';
 
   const isRamadan = state.roomDoc ? !!state.roomDoc.ramadanMode : !!ses.isRamadanDefault;
+  const maxPhaseAllowed = getMaxUnlockedPhaseNum();
+  // Clamp student phase if teacher locked/restarted at an earlier phase
+  if (!state.isTeacher && (PHASE_ORDER[state.activePhase] || 1) > maxPhaseAllowed) {
+    state.activePhase = state.roomDoc?.phase || 'BRIEFING';
+  }
   const phaseNavHtml = SHIFT_PHASES.map((ph) => {
     let done = false;
     if (ph.id === 'SIMULATOR' && state.simResults[ses.code]?.slaPct >= 88) done = true;
     if (ph.id === 'JIGSAW' && state.myPod?.solved) done = true;
     if (ph.id === 'DELIVERABLE' && state.ticketSubmitted[ses.code]) done = true;
-    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" onclick="window.AIS.goPhase('${ph.id}')">${done ? '✓ ' : ''}${esc(ph.label)}</button>`;
+    const isLocked = !state.isTeacher && ph.num > maxPhaseAllowed;
+    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" style="${isLocked ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Wait for instructor to unlock this stage"' : ''} onclick="window.AIS.goPhase('${ph.id}')">${isLocked ? '🔒 ' : done ? '✓ ' : ''}${esc(ph.label)}</button>`;
   }).join('');
 
   let phaseContent = '';
