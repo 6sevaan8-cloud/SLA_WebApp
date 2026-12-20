@@ -44,6 +44,44 @@ import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 
+const SLA_COURSES = [
+  {
+    code: 'AIS215',
+    active: true,
+    icon: '🚛',
+    title: 'AI & Automation in Supply Chains',
+    desc: '22 live lessons, 100-truck tests, team clue cards, 10-round class games, 150Q study hub, and 20-mark team project.'
+  },
+  {
+    code: 'ENG101',
+    active: false,
+    icon: '🗣️',
+    title: 'English Communication I',
+    desc: 'Everyday workplace English speaking, listening, and Saudi logistics vocabulary.'
+  },
+  {
+    code: 'ENG201',
+    active: false,
+    icon: '📝',
+    title: 'English Communication II',
+    desc: 'Clear workplace emails, shift handover notes, and team problem-solving in English.'
+  },
+  {
+    code: 'SSK103',
+    active: false,
+    icon: '🤝',
+    title: 'Workplace & Soft Skills',
+    desc: 'Teamwork, time planning, customer care, and clear communication on the job.'
+  },
+  {
+    code: 'OHS113',
+    active: false,
+    icon: '🦺',
+    title: 'Occupational Health & Safety',
+    desc: 'Warehouse safety rules, PPE checks, hazard spotting, and safe emergency actions.'
+  }
+];
+
 function getMaxUnlockedSessionIdx() {
   if (state.isTeacher) return CURRICULUM.sessions.length - 1;
   const fromCorridor = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
@@ -89,6 +127,7 @@ const state = {
   authError: '',
   authBusy: false,
 
+  activeCourse: savedLocal.activeCourse || 'AIS215',
   mainTab: 'SHIFT', // 'SHIFT' | 'STUDY' | 'PROJECT' | 'ARCADE'
   sessionIdx: savedLocal.sessionIdx || 0,
   activePhase: 'BRIEFING',
@@ -173,6 +212,7 @@ function persistLocal() {
     localStorage.setItem(
       LOCAL_CACHE_KEY,
       JSON.stringify({
+        activeCourse: state.activeCourse,
         sessionIdx: state.sessionIdx,
         scale: state.scale,
         glossLang: state.glossLang,
@@ -1047,7 +1087,7 @@ window.AIS = {
             `[02.8s] Tune your ${3 - rightSwitches} suboptimal switch(es) above and re-run to hit ≥95% Corridor SLA!`
           ];
 
-    state.simResults[sc] = { slaPct, errPct, sarSaved, logs };
+    state.simResults[sc] = { slaPct, errPct, sarSaved, rightSwitches, logs };
     persistLocal();
     playTone(rightSwitches === 3 ? 'fanfare' : 'warn');
     render();
@@ -1058,26 +1098,51 @@ window.AIS = {
     }
   },
 
-  // Phase 4 Work Ticket
+  // Phase 4 Exit Check (Paper Sketch + 3 Tap Checks + Rule Tap + Optional Short Note)
+  toggleExitCheck(sc, idx) {
+    const key = 'exit_chk_' + sc;
+    const cur = { ...(state.labState[key] || {}) };
+    cur[idx] = !cur[idx];
+    state.labState[key] = cur;
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
   pickTicketRule(sc, val) {
     state.ticketRulePick[sc] = val;
     persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  appendTicketKeyword(sc, kw) {
+    const cur = (state.ticketDrafts[sc] || '').trim();
+    const next = cur ? `${cur} ${kw}` : kw;
+    state.ticketDrafts[sc] = next;
+    persistLocal();
+    render();
+    const box = document.getElementById(`exitNoteBox_${sc}`);
+    if (box) box.focus();
   },
 
   inputTicketText(sc, val) {
     state.ticketDrafts[sc] = val;
     persistLocal();
-    render();
   },
 
   async submitWorkTicket(sc) {
+    const checkedMap = state.labState['exit_chk_' + sc] || {};
+    const checkedCount = [0, 1, 2].filter((i) => !!checkedMap[i]).length;
     const txt = (state.ticketDrafts[sc] || '').trim();
-    if (txt.length < 15) {
-      alert('Please write at least one clear plain-English sentence (15+ characters) before submitting your Shift Work Ticket.');
+    if (checkedCount < 3 && txt.length < 10) {
+      playTone('warn');
+      alert('Please draw your 4 boxes on blank A4 paper and tap all 3 checkboxes above first!');
       return;
     }
     const ses = CURRICULUM.sessions.find((s) => s.code === sc);
     const rule = state.ticketRulePick[sc] || ses?.liveJigsaw?.decisions?.[0] || '';
+    const finalNote = txt || `Checked all 3 A4 paper sketch boxes (${checkedCount}/3)`;
     state.ticketSubmitted[sc] = true;
     persistLocal();
     playTone('ok');
@@ -1090,7 +1155,7 @@ window.AIS = {
           traineeId: (state.userProfile?.traineeId || '').slice(0, 36),
           sessionCode: sc,
           selectedOption: rule.slice(0, 450),
-          ticketText: txt.slice(0, 2000),
+          ticketText: finalNote.slice(0, 2000),
           submittedAt: new Date().toISOString(),
           updatedAt: new Date().toISOString()
         });
@@ -1772,6 +1837,14 @@ window.AIS = {
 
   closeModal(id) {
     document.getElementById(id)?.classList.remove('open');
+  },
+
+  selectCourse(courseCode) {
+    const found = SLA_COURSES.find((c) => c.code === courseCode) || SLA_COURSES[0];
+    state.activeCourse = found.code;
+    document.title = found.code;
+    persistLocal();
+    render();
   }
 };
 
@@ -1812,25 +1885,72 @@ function renderGlossaryModalBody(highlightKey = '') {
 }
 
 // ============================================================================
-// MASTER RENDER
+// MASTER RENDER & SLA MULTI-COURSE PLACEHOLDERS (AIS215 + ENG101, ENG201, SSK103, OHS113)
 // ============================================================================
+function renderCourseSwitcherChipsHtml() {
+  return SLA_COURSES.map((c) => {
+    const isSel = state.activeCourse === c.code;
+    return `<button class="course-chip ${isSel ? 'active' : ''} ${c.active ? '' : 'soon'}" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? '' : ' • Soon'}</button>`;
+  }).join('');
+}
+
+function renderCoursePlaceholderHtml(courseMeta) {
+  return `
+    <div class="auth-wrap" style="max-width:760px;">
+      <div class="card hero" style="text-align:center;padding:30px 22px;">
+        <div class="kicker">SAUDI LOGISTICS ACADEMY (SLA) &bull; COURSE WORKSPACE</div>
+        <div style="font-size:3rem;margin:8px 0 2px;">${courseMeta.icon}</div>
+        <h1 style="margin:4px 0;font-size:2rem;">${esc(courseMeta.code)}</h1>
+        <div style="font-size:1.1rem;font-weight:700;color:#E0F2FE;margin-bottom:8px;">${esc(courseMeta.title)}</div>
+        <span class="badge badge-warn" style="font-size:0.88rem;padding:6px 14px;">⏳ Placeholder — Coming Soon</span>
+      </div>
+
+      <div class="card accent-cyan">
+        <h2 style="margin:0 0 8px;font-size:1.2rem;">What Will Open Here for ${esc(courseMeta.code)}</h2>
+        <p style="margin:0 0 12px;color:var(--muted);">${esc(courseMeta.desc)}</p>
+        <ul style="margin:0 0 16px;padding-left:20px;line-height:1.65;font-size:0.94rem;">
+          <li><strong>📱 Calm Smartphone Lessons:</strong> Synced step-by-step with your teacher's Smartboard slides.</li>
+          <li><strong>🤝 Live Team Clue Cards:</strong> Dealt automatically to students in class that day.</li>
+          <li><strong>🎮 10-Round Live Class Game:</strong> Whole-class speed &amp; team games every lesson.</li>
+          <li><strong>📚 Day-1 Exam Study Hub:</strong> Bilingual vocabulary and practice questions with your same SLA login.</li>
+        </ul>
+        <button class="btn cyan lg" onclick="window.AIS.selectCourse('AIS215')">
+          ← Back to AIS215 (Live Now)
+        </button>
+      </div>
+    </div>
+  `;
+}
+
 function renderAuthGateHtml() {
   const t = state.authTab;
   return `
     <div class="auth-wrap">
-      <div class="card hero" style="text-align:center;padding:28px 24px;">
-        <div class="kicker">SAUDI LOGISTICS ACADEMY (SLA) &bull; JAN–APR 2027 LIVE COHORT</div>
-        <h1 style="margin:8px 0;font-size:1.85rem;">AIS215 — AI &amp; Automation in Supply Chains</h1>
-        <p style="margin:0 auto;max-width:680px;color:#CBD5E1;font-size:0.96rem;">
-          Next-Generation Live Control Tower &bull; Dynamic Online-Only Jigsaw Pods &bull; 100-Shipment AI Simulators &bull; Live Multiplayer Showdowns &bull; Day-1 Exam Study Hub
+      <div class="card hero" style="text-align:center;padding:24px 20px;">
+        <div class="kicker">SAUDI LOGISTICS ACADEMY (SLA)</div>
+        <h1 style="margin:6px 0;font-size:2rem;">AIS215</h1>
+        <p style="margin:0 auto;max-width:600px;color:#E0F2FE;font-size:0.96rem;">
+          AI &amp; Automation in Supply Chains &bull; Live Class App &amp; Study Hub
         </p>
+      </div>
+
+      <div class="card" style="padding:13px 16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <span class="kicker">SLA COURSES</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${SLA_COURSES.map(
+              (c) =>
+                `<button class="btn ${state.activeCourse === c.code ? 'cyan' : 'ghost'}" style="padding:6px 11px;font-size:0.8rem;" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? ' (Live)' : ' (Soon)'}</button>`
+            ).join('')}
+          </div>
+        </div>
       </div>
 
       <div class="card">
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;border-bottom:1px solid var(--bdr);padding-bottom:12px;">
-          <button class="btn ${t === 'STUDENT' ? 'cyan' : 'ghost'}" onclick="window.AIS.setAuthTab('STUDENT')">🎓 Quick Student Sign-In</button>
-          <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'ghost'}" onclick="window.AIS.setAuthTab('FIRST_TIME')">✨ First-Day Account Setup (10s)</button>
-          <button class="btn ${t === 'TEACHER' ? 'purple' : 'ghost'}" onclick="window.AIS.setAuthTab('TEACHER')">👨‍🏫 Instructor Smartboard</button>
+          <button class="btn ${t === 'STUDENT' ? 'cyan' : 'ghost'}" onclick="window.AIS.setAuthTab('STUDENT')">🎓 Student Sign-In</button>
+          <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'ghost'}" onclick="window.AIS.setAuthTab('FIRST_TIME')">✨ New Student (10s)</button>
+          <button class="btn ${t === 'TEACHER' ? 'purple' : 'ghost'}" onclick="window.AIS.setAuthTab('TEACHER')">👨‍🏫 Teacher</button>
         </div>
 
         ${
@@ -1844,59 +1964,59 @@ function renderAuthGateHtml() {
         ${
           t === 'TEACHER'
             ? `<div style="padding:8px 0;">
-                <h2 style="margin:0 0 6px;">👨‍🏫 Instructor Smartboard Operations Console</h2>
+                <h2 style="margin:0 0 6px;">👨‍🏫 Teacher Sign-In (Phone Remote &amp; Smartboard)</h2>
                 <p style="color:var(--muted);font-size:0.92rem;margin-top:0;">
-                  Sign in with your authorized Google account (<strong>${esc(TEACHER_EMAIL)}</strong>) to open live classroom rooms, deal dynamic online jigsaw pods, trigger Rogue AI showdowns, and grade 20-mark practical projects.
+                  Sign in with Google (<strong>${esc(TEACHER_EMAIL)}</strong>) to open a live room, control student steps from your smartphone, deal team cards, and run the 10-round class game.
                 </p>
                 <button class="btn purple lg" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleTeacherGoogleAuth()">
-                  🔐 Sign In with Google (Instructor Console)
+                  🔐 Sign In with Google (Teacher)
                 </button>
               </div>`
             : `<div class="grid-2">
                 <div>
-                  <h2 style="margin:0 0 6px;">${t === 'FIRST_TIME' ? '✨ Create Your Personal SLA Account' : '🎓 Welcome Back, Operator'}</h2>
+                  <h2 style="margin:0 0 6px;">${t === 'FIRST_TIME' ? '✨ Create Your AIS215 Account' : '🎓 Sign In to AIS215'}</h2>
                   <p style="color:var(--muted);font-size:0.88rem;margin-top:0;">
                     ${
                       t === 'FIRST_TIME'
-                        ? 'Pick a personal 4-digit PIN once so your XP, Study Hub progress, and Jigsaw role stay uniquely yours all term.'
-                        : 'Log straight into your personal account with your Trainee ID and 4-digit PIN (new trainees: enter Full Name too!).'
+                        ? 'Choose a personal 4-digit PIN once. Use it every class to save your points and study progress.'
+                        : 'Enter your Trainee ID and 4-digit PIN (first time today? Add your Full Name too).'
                     }
                   </p>
 
-                  <label class="field-label">Full Name ${t === 'STUDENT' ? '(Required on Day 1 only)' : ''}</label>
+                  <label class="field-label">Full Name ${t === 'STUDENT' ? '(First day only)' : ''}</label>
                   <input id="inpFullName" class="input" type="text" placeholder="e.g., Faisal Al-Harbi" style="margin-bottom:10px;">
 
                   <div class="grid-2" style="gap:10px;">
                     <div>
-                      <label class="field-label">SLA Trainee ID / Username</label>
+                      <label class="field-label">SLA Trainee ID</label>
                       <input id="inpTraineeId" class="input" type="text" placeholder="e.g., 445102">
                     </div>
                     <div>
-                      <label class="field-label">Personal 4-Digit PIN</label>
-                      <input id="inpPin" class="input" type="password" maxlength="12" placeholder="••••">
+                      <label class="field-label">4-Digit PIN</label>
+                      <input id="inpPin" class="input" type="password" inputmode="numeric" maxlength="12" placeholder="••••">
                     </div>
                   </div>
 
-                  <label class="field-label" style="margin-top:10px;">Live Classroom Room Code (Optional — from Smartboard)</label>
-                  <input id="inpJoinRoom" class="input" type="text" maxlength="8" value="${esc(state.activeRoomCode)}" placeholder="e.g., JED7 (leave blank for self-study)" style="text-transform:uppercase;font-weight:800;letter-spacing:0.1em;">
+                  <label class="field-label" style="margin-top:10px;">4-Letter Room Code (From Smartboard — optional for self-study)</label>
+                  <input id="inpJoinRoom" class="input" type="text" maxlength="8" value="${esc(state.activeRoomCode)}" placeholder="e.g., JED7" style="text-transform:uppercase;font-weight:800;letter-spacing:0.1em;">
 
                   <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'cyan'} lg" style="width:100%;margin-top:14px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleStudentAuth(${t === 'FIRST_TIME'})">
-                    ${state.authBusy ? 'Connecting to Control Tower...' : t === 'FIRST_TIME' ? '🚀 Create My Account & Enter →' : '🚀 Enter Control Tower →'}
+                    ${state.authBusy ? 'Opening AIS215...' : t === 'FIRST_TIME' ? '🚀 Create Account & Start →' : '🚀 Open AIS215 →'}
                   </button>
                 </div>
 
                 <div class="mini-card" style="display:flex;flex-direction:column;justify-content:space-between;">
                   <div>
-                    <div class="kicker">WHAT YOU UNLOCK INSIDE</div>
+                    <div class="kicker">INSIDE AIS215</div>
                     <ul style="padding-left:18px;font-size:0.9rem;line-height:1.65;margin-top:8px;">
-                      <li><strong>Live Saudi Corridor Digital Twin:</strong> Watch your cohort upgrade Jeddah → Riyadh → NEOM from manual logs to autonomous bots.</li>
-                      <li><strong>Dynamic Jigsaw Missions:</strong> Private role intel dealt strictly to classmates online right now.</li>
-                      <li><strong>Live Multiplayer Showdowns:</strong> Compete once a lesson in <em>Speed Arena</em>, <em>Catch the Rogue AI</em>, &amp; <em>Hub Crisis Raid</em>.</li>
-                      <li><strong>Day-1 Exam Study Hub &amp; 20-Mark Project Studio:</strong> Full Study Guide PDF, 150 practice questions, and interactive no-code squad project builder.</li>
+                      <li><strong>📱 Simple 5-Step Phone Lessons:</strong> Warm-Up, 100-Truck Test, Team Card, Paper Exit Check, and 10-Round Game.</li>
+                      <li><strong>🌐 Instant Arabic Support:</strong> Tap any underlined word or Arabic summary button anytime.</li>
+                      <li><strong>📚 Day-1 Exam Study Hub:</strong> Study Guide PDF + 150 practice questions open from Day 1.</li>
+                      <li><strong>🏗️ 20-Mark Team Project:</strong> Build your 4-step smart workflow together with zero coding.</li>
                     </ul>
                   </div>
                   <button class="btn ghost" style="width:100%;margin-top:10px;" onclick="window.AIS.handleQuickDemoMode()">
-                    🧪 Quick 1-Click Guest Preview
+                    🧪 Quick 1-Tap Guest Preview
                   </button>
                 </div>
               </div>`
@@ -1911,17 +2031,48 @@ function render() {
   const topNav = document.getElementById('topNavMount');
   const corridorMount = document.getElementById('corridorMount');
   const sessionStripMount = document.getElementById('sessionStripMount');
+  const activeCoursePill = document.getElementById('activeCoursePill');
+  const courseSwitcherMount = document.getElementById('courseSwitcherMount');
   if (!root) return;
 
+  const curCourseMeta = SLA_COURSES.find((c) => c.code === state.activeCourse) || SLA_COURSES[0];
+  document.title = curCourseMeta.code;
+  if (activeCoursePill) activeCoursePill.textContent = curCourseMeta.code;
+  if (courseSwitcherMount) courseSwitcherMount.innerHTML = renderCourseSwitcherChipsHtml();
+
+  // If user tapped one of the 4 placeholder courses (ENG101, ENG201, SSK103, OHS113)
+  if (!curCourseMeta.active) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (topNav) {
+      topNav.innerHTML = `
+        <div class="top-actions">
+          <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
+          <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
+          <button class="icon-btn" style="background:var(--cyan);border-color:var(--cyan);" onclick="window.AIS.selectCourse('AIS215')">← Back to AIS215</button>
+        </div>
+      `;
+    }
+    root.innerHTML = renderCoursePlaceholderHtml(curCourseMeta);
+    return;
+  }
+
   if (!state.authReady) {
-    root.innerHTML = '<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Connecting to AIS215 Smart Corridor...</div>';
+    root.innerHTML = '<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Loading AIS215...</div>';
     return;
   }
 
   const ses = CURRICULUM.sessions[state.sessionIdx] || CURRICULUM.sessions[0];
 
   if (!state.user) {
-    if (topNav) topNav.innerHTML = '';
+    if (topNav) {
+      topNav.innerHTML = `
+        <div class="top-actions">
+          <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
+          <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
+        </div>
+      `;
+    }
     if (corridorMount) corridorMount.style.display = 'none';
     if (sessionStripMount) sessionStripMount.style.display = 'none';
     root.innerHTML = renderAuthGateHtml();
@@ -1929,43 +2080,50 @@ function render() {
   }
 
   // Top bar tabs & user badge
+  const shortName = (state.userProfile?.displayName || state.user.displayName || 'Trainee').split(' ')[0];
   const myDisplay = state.isTeacher
-    ? '👨‍🏫 Instructor'
-    : `👤 ${state.userProfile?.displayName || state.user.displayName || 'Operator'} (${state.userProfile?.xp || 0} XP)`;
+    ? '👨‍🏫 Teacher'
+    : `👤 ${shortName} (${state.userProfile?.xp || 0} XP)`;
 
   if (topNav) {
     topNav.innerHTML = `
       <div class="nav-tabs">
-        <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🗼 Live Shift &amp; 22 Lessons</button>
-        <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study Hub &amp; 150Q</button>
-        <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ 20-Mark Project</button>
-        <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Arcade</button>
+        <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Lessons</button>
+        <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study 150Q</button>
+        <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
+        <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
       </div>
       <div class="top-actions">
         ${
           state.isTeacher
-            ? `<button class="icon-btn" style="${state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Phone Remote</button>
-               <button class="icon-btn" style="${state.teacherViewMode === 'PROJECTOR' ? 'background:var(--ok);border-color:var(--ok);' : ''}" onclick="window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Projector</button>
+            ? `<button class="icon-btn" style="${state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Remote</button>
+               <button class="icon-btn" style="${state.teacherViewMode === 'PROJECTOR' ? 'background:var(--ok);border-color:var(--ok);' : ''}" onclick="window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Board</button>
                <button class="icon-btn" style="${state.teacherViewMode === 'FULL' ? 'background:rgba(255,255,255,0.28);' : ''}" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full</button>`
             : ''
         }
         <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${esc(myDisplay)}</span>
-        <button class="icon-btn" onclick="window.AIS.openGlossaryModal()">🌐 AR/20</button>
-        <button class="icon-btn" onclick="window.AIS.toggleSoundBtn()">${isSoundEnabled() ? '🔊' : '🔇'}</button>
-        <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
-        <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
-        <button class="icon-btn" onclick="window.AIS.handleSignOut()">Sign Out</button>
+        <button class="icon-btn" onclick="window.AIS.openGlossaryModal()" title="55 Key Words & Arabic">🌐 عربي</button>
+        <button class="icon-btn" onclick="window.AIS.toggleSoundBtn()" title="Sound">${isSoundEnabled() ? '🔊' : '🔇'}</button>
+        <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)" title="Smaller text">A-</button>
+        <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)" title="Larger text">A+</button>
+        <button class="icon-btn" onclick="window.AIS.handleSignOut()">Exit</button>
       </div>
     `;
   }
 
   if (corridorMount) {
     corridorMount.style.display = 'block';
-    corridorMount.innerHTML = renderCorridorBannerHtml(state.corridorDoc, ses);
+    corridorMount.innerHTML = renderCorridorBannerHtml(state.corridorDoc, ses, state);
   }
 
+  // Hide the 22-pill horizontal lesson strip for students inside a Live Room so their phone screen stays calm & uncluttered!
+  const studentInLiveRoom = !state.isTeacher && !!state.roomDoc;
   if (sessionStripMount) {
-    if (state.mainTab === 'SHIFT' && !(state.isTeacher && (state.teacherViewMode === 'MOBILE' || state.teacherViewMode === 'PROJECTOR'))) {
+    if (
+      state.mainTab === 'SHIFT' &&
+      !studentInLiveRoom &&
+      !(state.isTeacher && (state.teacherViewMode === 'MOBILE' || state.teacherViewMode === 'PROJECTOR'))
+    ) {
       sessionStripMount.style.display = 'flex';
       const doneArr = state.userProfile?.completedSessions || [];
       const maxSesIdx = getMaxUnlockedSessionIdx();
@@ -1975,7 +2133,7 @@ function render() {
           const isDone = Array.isArray(doneArr) && doneArr.includes(s.code);
           const isLocked = !state.isTeacher && (idx > maxSesIdx || (lockedToRoom && idx !== state.sessionIdx));
           const prefix = isLocked ? '🔒 ' : isDone ? '✓ ' : '';
-          return `<button class="ses-pill ${idx === state.sessionIdx ? 'active' : ''} ${isDone ? 'done' : ''}" style="${isLocked ? 'opacity:0.48;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Locked until instructor opens this lesson"' : ''} onclick="window.AIS.selectSession(${idx})">${prefix}${esc(s.code)} &bull; ${esc(s.weekShort)}</button>`;
+          return `<button class="ses-pill ${idx === state.sessionIdx ? 'active' : ''} ${isDone ? 'done' : ''}" style="${isLocked ? 'opacity:0.48;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Opens when your teacher reaches this lesson"' : ''} onclick="window.AIS.selectSession(${idx})">${prefix}${esc(s.code)} &bull; ${esc(s.weekShort)}</button>`;
         })
         .join('');
     } else {
@@ -2008,42 +2166,20 @@ function render() {
     return;
   }
 
-  // MAIN SHIFT WORKSPACE VIEW
-  const studentRoomJoinBar = !state.isTeacher
-    ? `
-      <div class="card" style="padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-        ${
-          state.roomDoc
-            ? `<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span class="badge badge-ok">● LIVE CONNECTED: ROOM ${esc(state.roomDoc.roomCode)}</span>
-                <span style="font-size:0.88rem;color:var(--muted);">Synced to Instructor Smartboard (${esc(state.roomDoc.sessionCode)} • ${esc(state.roomDoc.phase)})</span>
-              </div>
-              <button class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.leaveLiveRoom()">Leave Live Room (Self-Study)</button>`
-            : `<div style="font-size:0.9rem;">
-                <strong>📡 In Live Class Right Now?</strong> Enter the 4-character Smartboard Room Code to join Dynamic Jigsaw Pods &amp; Live Games:
-              </div>
-              <div style="display:flex;gap:6px;align-items:center;">
-                <input id="studentRoomCodeInput" class="input" style="width:120px;padding:7px 10px;text-transform:uppercase;font-weight:800;text-align:center;" maxlength="6" placeholder="ROOM" value="${esc(state.activeRoomCode)}">
-                <button class="btn cyan" onclick="window.AIS.joinLiveRoomByCode()">Join Live →</button>
-              </div>`
-        }
-      </div>
-    `
-    : '';
-
+  // MAIN LESSON WORKSPACE VIEW
   const isRamadan = state.roomDoc ? !!state.roomDoc.ramadanMode : !!ses.isRamadanDefault;
   const maxPhaseAllowed = getMaxUnlockedPhaseNum();
-  // Clamp student phase if teacher locked/restarted at an earlier phase
   if (!state.isTeacher && (PHASE_ORDER[state.activePhase] || 1) > maxPhaseAllowed) {
     state.activePhase = state.roomDoc?.phase || 'BRIEFING';
   }
+
   const phaseNavHtml = SHIFT_PHASES.map((ph) => {
     let done = false;
     if (ph.id === 'SIMULATOR' && state.simResults[ses.code]?.slaPct >= 88) done = true;
     if (ph.id === 'JIGSAW' && state.myPod?.solved) done = true;
     if (ph.id === 'DELIVERABLE' && state.ticketSubmitted[ses.code]) done = true;
     const isLocked = !state.isTeacher && ph.num > maxPhaseAllowed;
-    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" style="${isLocked ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Wait for instructor to unlock this stage"' : ''} onclick="window.AIS.goPhase('${ph.id}')">${isLocked ? '🔒 ' : done ? '✓ ' : ''}${esc(ph.label)}</button>`;
+    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" style="${isLocked ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Opens when your teacher unlocks this step"' : ''} onclick="window.AIS.goPhase('${ph.id}')">${isLocked ? '🔒 ' : done ? '✓ ' : ''}${esc(ph.label)}</button>`;
   }).join('');
 
   let phaseContent = '';
@@ -2053,18 +2189,50 @@ function render() {
   else if (state.activePhase === 'DELIVERABLE') phaseContent = renderPhase4DeliverableHtml(state, ses);
   else phaseContent = renderPhase5ArenaHtml(state, ses);
 
+  // Calm compact single-card header for students inside a Live Room so Task #1 starts right near the top of their phone!
+  if (studentInLiveRoom) {
+    root.innerHTML = `
+      <div class="student-live-header">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span class="badge badge-ok">● Room ${esc(state.roomDoc.roomCode)}</span>
+            <span style="font-size:0.82rem;color:#BAE6FD;font-weight:700;">📍 ${esc(ses.corridorHub)}</span>
+          </div>
+          <button class="icon-btn" style="padding:3px 8px;font-size:0.74rem;" onclick="window.AIS.leaveLiveRoom()">Leave Room</button>
+        </div>
+        <h1 style="margin:6px 0 2px;font-size:1.22rem;line-height:1.28;">${esc(ses.code)}: ${esc(ses.title)}</h1>
+        <div class="phase-bar">${phaseNavHtml}</div>
+      </div>
+      ${phaseContent}
+    `;
+    return;
+  }
+
+  const studentRoomJoinBar = !state.isTeacher
+    ? `
+      <div class="card" style="padding:11px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <div style="font-size:0.9rem;">
+          <strong>📡 In Class Right Now?</strong> Enter your teacher's 4-letter Room Code:
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <input id="studentRoomCodeInput" class="input" style="width:110px;padding:7px 10px;text-transform:uppercase;font-weight:800;text-align:center;" maxlength="6" placeholder="CODE" value="${esc(state.activeRoomCode)}">
+          <button class="btn cyan" onclick="window.AIS.joinLiveRoomByCode()">Join →</button>
+        </div>
+      </div>
+    `
+    : '';
+
   root.innerHTML = `
     ${renderTeacherCommandPanelHtml(state, ses)}
     ${studentRoomJoinBar}
 
-    <div class="card hero">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;">
+    <div class="card hero" style="padding:16px 18px;">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
         <div>
-          <div class="kicker">${esc(ses.weekLabel)} &bull; ${esc(ses.unitRef)} &bull; ${isRamadan ? '🌙 ~60m Ramadan Schedule' : '⏱️ 90m Standard Shift'}</div>
-          <h1 style="margin:6px 0;font-size:1.58rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
-          <div style="color:#CBD5E1;font-size:0.9rem;">${esc(isRamadan ? ses.ramadanNote : ses.standardNote)}</div>
+          <div class="kicker">${esc(ses.weekLabel)} &bull; ${esc(ses.unitRef)} &bull; ${isRamadan ? '🌙 60m Ramadan' : '⏱️ 90m Lesson'}</div>
+          <h1 style="margin:5px 0;font-size:1.38rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
         </div>
-        <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:6px 11px;">
+        <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:5px 10px;">
           📍 ${esc(ses.corridorHub)}
         </span>
       </div>

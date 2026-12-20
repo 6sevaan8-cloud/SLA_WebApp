@@ -385,40 +385,40 @@ export function renderProjectStudioHtml(state) {
   if (!proj) {
     return `
       <div class="card hero">
-        <div class="kicker">20% COURSE ASSESSMENT &bull; 20 MARKS (0 THEORY / 20 PRACTICAL — 100% PRACTICAL)</div>
-        <h1 style="margin:6px 0;font-size:1.55rem;">🏗️ Saudi Smart Supply Chain Workflow Redesign Studio</h1>
-        <p style="margin:0;color:#CBD5E1;max-width:780px;">
-          Work in a real 3–4 trainee consulting squad with zero coding. Pick a slow manual Saudi logistics bottleneck, test your 4-step smart workflow on our 100-case ROI simulator, engineer a guarded AI prompt + Human-in-the-Loop rule, and pitch in Week 12!
+        <div class="kicker">20% COURSE GRADE &bull; 20 MARKS (0 THEORY / 20 PRACTICAL — 100% PRACTICAL)</div>
+        <h1 style="margin:6px 0;font-size:1.5rem;">🏗️ AIS215 Team Project Builder</h1>
+        <p style="margin:0;color:#CBD5E1;max-width:780px;font-size:0.94rem;">
+          Work in a 3–4 student team with zero coding. Pick a slow manual Saudi logistics job, build a 4-step smart workflow, write a clear AI prompt + Human Manager Check, and present for 5 minutes in Week 12!
         </p>
       </div>
       ${teacherOverviewHtml}
       <div class="grid-2">
         <div class="card accent-cyan">
-          <div class="kicker">START A NEW CONSULTING SQUAD</div>
+          <div class="kicker">START A NEW PROJECT TEAM</div>
           <h2 style="margin:4px 0 8px;">Create Your Team Workspace</h2>
-          <label class="field-label">Squad / Consulting Team Name</label>
-          <input id="newSquadName" class="input" type="text" placeholder="e.g., Jeddah Cold-Chain Pioneers">
-          <label class="field-label" style="margin-top:10px;">Choose Realistic Saudi Bottleneck Case</label>
+          <label class="field-label">Team Name</label>
+          <input id="newSquadName" class="input" type="text" placeholder="e.g., Jeddah Cold-Route Team">
+          <label class="field-label" style="margin-top:10px;">Choose Saudi Logistics Problem</label>
           <select id="newSquadScenario" class="select">
             ${CURRICULUM.projectScenarios
               .map((s) => `<option value="${esc(s.id)}">${esc(s.hub)} — ${esc(s.title)}</option>`)
               .join('')}
           </select>
           <button class="btn cyan lg" style="margin-top:14px;width:100%;" onclick="window.AIS.createProjectSquad()">
-            🚀 Launch Squad &amp; Get 6-Char Join Code
+            🚀 Create Team &amp; Get 6-Letter Join Code
           </button>
         </div>
 
         <div class="card accent-ok">
-          <div class="kicker">JOIN YOUR TEAMMATES' SQUAD</div>
-          <h2 style="margin:4px 0 8px;">Enter 6-Char Squad Join Code</h2>
+          <div class="kicker">JOIN YOUR TEAMMATES</div>
+          <h2 style="margin:4px 0 8px;">Enter 6-Letter Team Code</h2>
           <p style="color:var(--muted);font-size:0.9rem;margin-top:0;">
-            One squadmate creates the workspace above and reads out the 6-character code so all 3–4 members collaborate live in real time.
+            One teammate creates the team above and shares the 6-letter code so all 3–4 members work together live.
           </p>
-          <label class="field-label">Squad Join Code</label>
+          <label class="field-label">Team Join Code</label>
           <input id="joinSquadInput" class="input" type="text" maxlength="12" placeholder="e.g., SLA7K4" style="text-transform:uppercase;font-weight:800;letter-spacing:0.12em;">
           <button class="btn ok lg" style="margin-top:14px;width:100%;" onclick="window.AIS.joinProjectSquad()">
-            🤝 Join Live Squad Workspace →
+            🤝 Join Team Workspace →
           </button>
         </div>
       </div>
@@ -511,7 +511,7 @@ export function renderProjectStudioHtml(state) {
           .join('')}
       </div>
       <div style="margin-top:10px;padding:10px 12px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:8px;font-size:0.88rem;">
-        <strong>Real-World Bottleneck Brief:</strong> ${esc(roi.scen.painSummary)}
+        <strong>Problem Summary:</strong> ${esc(roi.scen.painSummary)}
       </div>
     </div>
 
@@ -519,8 +519,8 @@ export function renderProjectStudioHtml(state) {
     <div class="card accent-cyan">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker">PART 1 OF 4 &bull; 5 MARKS (CLO 1.1 • MILESTONE 1 IN WEEK 4 / L08)</div>
-          <h2 style="margin:2px 0 6px;">1. Manual Bottleneck, Clean Data Table &amp; Privacy/Fairness Risk</h2>
+          <div class="kicker">PART 1 OF 4 &bull; 5 MARKS (WEEK 4 / L08)</div>
+          <h2 style="margin:2px 0 6px;">1. Slow Manual Job, Clean Data Table &amp; Safety Risk</h2>
         </div>
         ${p1.lastEditedBy ? `<span class="badge badge-ok">Last saved by ${esc(p1.lastEditedBy)}</span>` : ''}
       </div>

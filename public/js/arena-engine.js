@@ -8,22 +8,22 @@ export const ARENA_MODES = {
   BLITZ: {
     id: 'BLITZ',
     icon: '⚡',
-    title: 'Speed & Streak Arena',
-    subtitle: 'Kahoot-style live showdown • Fast accuracy + streak fire boosts your Hub Pod!',
+    title: 'Speed Quiz',
+    subtitle: 'Answer fast to win bonus points for you and your team!',
     secondsPerQ: 20
   },
   ROGUE_AI: {
     id: 'ROGUE_AI',
     icon: '🚨',
-    title: 'Catch the Rogue AI',
-    subtitle: 'Live 2027 Human-in-the-Loop Governor duel • Approve safe AI fast & override dangerous traps!',
+    title: 'Spot the AI Mistake',
+    subtitle: 'Tap Good AI Move or Stop AI Mistake before time runs out!',
     secondsPerQ: 18
   },
   RAID: {
     id: 'RAID',
     icon: '🏗️',
-    title: 'Saudi Hub Crisis Raid',
-    subtitle: 'Rival Hub Pods & whole class battle live to push Jeddah–Riyadh–NEOM Corridor SLA above 95%!',
+    title: 'Team Route Rescue',
+    subtitle: 'Work together as a class to push the Saudi Route score above 95%!',
     secondsPerQ: 20
   }
 };
@@ -40,7 +40,7 @@ export function buildArenaDeck(sessionObj, modeId = 'BLITZ', ramadanMode = false
   if (modeId === 'ROGUE_AI') {
     raw.sort((a, b) => (a.kind === 'ROGUE_AI' ? -1 : 1) - (b.kind === 'ROGUE_AI' ? -1 : 1));
   }
-  const limit = ramadanMode ? Math.min(5, raw.length) : Math.min(8, raw.length);
+  const limit = ramadanMode ? Math.min(8, raw.length) : Math.min(10, raw.length);
   return raw.slice(0, limit);
 }
 

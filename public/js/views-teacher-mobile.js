@@ -149,13 +149,13 @@ export function renderMobileRemoteHtml(state, ses) {
         </div>
 
         <div class="card accent-warn" style="padding:14px;">
-          <div class="kicker" style="color:var(--warn);margin-bottom:8px;">3. LIVE MULTIPLAYER ARENA HOST REMOTE</div>
+          <div class="kicker" style="color:var(--warn);margin-bottom:8px;">3. LIVE 10-ROUND GAME REMOTE</div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
             ${Object.values(ARENA_MODES)
               .map(
                 (m) => `
               <button class="btn ${selectedMode === m.id ? 'purple' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;flex:1;" onclick="window.AIS.selectArenaMode('${m.id}')">
-                ${m.icon} ${esc(m.id === 'ROGUE_AI' ? 'Rogue AI' : m.id === 'RAID' ? 'Hub Raid' : 'Speed')}
+                ${m.icon} ${esc(m.id === 'ROGUE_AI' ? 'Spot Mistake' : m.id === 'RAID' ? 'Route Rescue' : 'Speed Quiz')}
               </button>
             `
               )
@@ -165,7 +165,7 @@ export function renderMobileRemoteHtml(state, ses) {
           ${
             !arena || arena.status === 'LOBBY' || arena.status === 'PODIUM'
               ? `<button class="btn ok lg" style="width:100%;" onclick="window.AIS.startArenaShowdown('${selectedMode}')">
-                  🚀 Launch ${esc(modeMeta.title)} (${room.ramadanMode ? '5' : '8'} Rounds)
+                  🚀 Start ${esc(modeMeta.title)} (${room.ramadanMode ? '8' : '10'} Rounds)
                 </button>`
               : ''
           }
@@ -604,14 +604,14 @@ export function renderProjectorViewHtml(state, ses) {
       const topPlayers = arena.leaderboardTop || [];
       stageBody = `
         <div class="arena-stage" style="text-align:center;padding:32px;">
-          <h1 style="font-size:2.4rem;margin:0 0 20px;">🏆 Winning Hub Pods &amp; Top Corridor Governors!</h1>
+          <h1 style="font-size:2.4rem;margin:0 0 20px;">🏆 Winning Teams &amp; Top 5 Players!</h1>
           <div class="grid-2" style="text-align:left;">
             <div style="background:rgba(255,255,255,0.1);padding:18px;border-radius:14px;">
-              <div class="kicker" style="color:#34D399;">🥇 TOP SAUDI HUB PODS</div>
-              ${topPods.map((p, i) => `<div style="font-size:1.2rem;font-weight:800;margin-top:10px;">${i === 0 ? '🏆' : `#${i + 1}`} ${esc(p.hubBadge)} ${esc(p.podName)} — ${p.avgScore} avg pts</div>`).join('')}
+              <div class="kicker" style="color:#34D399;">🥇 TOP TEAMS</div>
+              ${topPods.map((p, i) => `<div style="font-size:1.2rem;font-weight:800;margin-top:10px;">${i === 0 ? '🏆' : `#${i + 1}`} ${esc(p.hubBadge)} ${esc(p.podName)} — ${p.avgScore} pts</div>`).join('')}
             </div>
             <div style="background:rgba(255,255,255,0.1);padding:18px;border-radius:14px;">
-              <div class="kicker" style="color:#38BDF8;">⚡ TOP-5 INDIVIDUAL OPERATORS</div>
+              <div class="kicker" style="color:#38BDF8;">⚡ TOP 5 PLAYERS</div>
               ${topPlayers.map((p, i) => `<div style="font-size:1.2rem;font-weight:800;margin-top:10px;">${['🥇', '🥈', '🥉', '⭐', '⭐'][i]} ${esc(p.displayName)} — ${p.score} pts</div>`).join('')}
             </div>
           </div>
