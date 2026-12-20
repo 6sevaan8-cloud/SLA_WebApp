@@ -30,10 +30,10 @@ import {
 
 export const FIREBASE_CONFIG = {
   projectId: 'ais215jan27',
-  appId: '1:713891569328:web:1352c3e55f6f24abffa575',
+  appId: '1:713891569328:web:570fd9a4814eeef7ffa575',
   storageBucket: 'ais215jan27.firebasestorage.app',
-  apiKey: 'AIzaSyCBQe-IubsxPiPy35MvSzwDYHsNAes35IU',
-  authDomain: 'ais215jan27.firebaseapp.com',
+  apiKey: 'AIzaSyBX_xSMoEWrE4RB4ltkIXZ6DsHIioSQZ68',
+  authDomain: 'slaksa.firebaseapp.com',
   messagingSenderId: '713891569328'
 };
 
