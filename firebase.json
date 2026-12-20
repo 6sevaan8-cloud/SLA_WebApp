@@ -10,42 +10,67 @@
       "anonymous": true,
       "emailPassword": true,
       "googleSignIn": {
-        "oAuthBrandDisplayName": "AIS215 Smart Logistics Control Tower",
-        "supportEmail": "6sevaan8@gmail.com"
+        "oAuthBrandDisplayName": "SLA Live Courses (slaksa)",
+        "supportEmail": "6sevaan8@gmail.com",
+        "authorizedRedirectUris": [
+          "https://ais215jan27.firebaseapp.com/__/auth/handler",
+          "https://slaksa.firebaseapp.com/__/auth/handler",
+          "https://slaksa.web.app/__/auth/handler"
+        ]
       }
     }
   },
-  "hosting": {
-    "public": "public",
-    "ignore": [
-      "firebase.json",
-      "**/.*",
-      "**/node_modules/**"
-    ],
-    "cleanUrls": true,
-    "trailingSlash": false,
-    "headers": [
-      {
-        "source": "**",
-        "headers": [
-          {
-            "key": "X-Content-Type-Options",
-            "value": "nosniff"
-          },
-          {
-            "key": "X-Frame-Options",
-            "value": "SAMEORIGIN"
-          },
-          {
-            "key": "Referrer-Policy",
-            "value": "strict-origin-when-cross-origin"
-          },
-          {
-            "key": "Permissions-Policy",
-            "value": "camera=(), microphone=(), geolocation=()"
-          }
-        ]
-      }
-    ]
-  }
+  "hosting": [
+    {
+      "site": "slaksa",
+      "public": "public",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "cleanUrls": true,
+      "trailingSlash": false,
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            },
+            {
+              "key": "Permissions-Policy",
+              "value": "camera=(), microphone=(), geolocation=()"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "ais215jan27",
+      "public": "redirect_legacy",
+      "redirects": [
+        {
+          "source": "**",
+          "destination": "https://slaksa.web.app",
+          "type": 301
+        }
+      ]
+    }
+  ]
 }

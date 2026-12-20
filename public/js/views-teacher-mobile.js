@@ -657,7 +657,7 @@ export function renderProjectorViewHtml(state, ses) {
       <div style="display:flex;align-items:center;gap:14px;">
         <img src="${qrSrc}" alt="QR" width="76" height="76" style="border-radius:10px;border:2px solid var(--bdr);padding:3px;background:#fff;" onerror="this.style.display='none'">
         <div>
-          <div class="kicker">JOIN LIVE AT AIS215JAN27.WEB.APP &bull; ${esc(room.sessionCode)}</div>
+          <div class="kicker">JOIN LIVE AT ${esc(window.location.host.toUpperCase())} &bull; ${esc(room.sessionCode)}</div>
           <div style="font-size:1.9rem;font-weight:900;letter-spacing:0.08em;color:var(--navy);">
             ROOM: <span style="color:var(--cyan);background:var(--cyan-soft);padding:2px 12px;border-radius:10px;">${esc(room.roomCode)}</span>
             <span class="badge badge-ok" style="font-size:0.95rem;vertical-align:middle;margin-left:8px;">● ${onlineList.length} Live</span>

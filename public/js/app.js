@@ -117,6 +117,15 @@ const savedLocal = (() => {
   }
 })();
 
+function detectCourseFromUrlPath() {
+  const seg = (window.location.pathname || '')
+    .replace(/^\/+|\/+$/g, '')
+    .split('/')[0]
+    .toUpperCase();
+  const hit = SLA_COURSES.find((c) => c.code === seg);
+  return hit ? hit.code : null;
+}
+
 const state = {
   authReady: false,
   user: null,
@@ -127,7 +136,7 @@ const state = {
   authError: '',
   authBusy: false,
 
-  activeCourse: savedLocal.activeCourse || 'AIS215',
+  activeCourse: detectCourseFromUrlPath() || savedLocal.activeCourse || 'AIS215',
   mainTab: 'SHIFT', // 'SHIFT' | 'STUDY' | 'PROJECT' | 'ARCADE'
   sessionIdx: savedLocal.sessionIdx || 0,
   activePhase: 'BRIEFING',
@@ -1843,10 +1852,26 @@ window.AIS = {
     const found = SLA_COURSES.find((c) => c.code === courseCode) || SLA_COURSES[0];
     state.activeCourse = found.code;
     document.title = found.code;
+    try {
+      const targetPath = '/' + found.code.toLowerCase() + (window.location.search || '');
+      if (window.location.pathname.toLowerCase() !== '/' + found.code.toLowerCase()) {
+        window.history.pushState({ course: found.code }, '', targetPath);
+      }
+    } catch (_) {}
     persistLocal();
     render();
   }
 };
+
+window.addEventListener('popstate', () => {
+  const fromPath = detectCourseFromUrlPath();
+  if (fromPath && fromPath !== state.activeCourse) {
+    state.activeCourse = fromPath;
+    document.title = fromPath;
+    persistLocal();
+    render();
+  }
+});
 
 function renderGlossaryModalBody(highlightKey = '') {
   const sel = document.getElementById('glossLangSelect');
