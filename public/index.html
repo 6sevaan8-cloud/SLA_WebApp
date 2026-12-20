@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIS215 — Smart Logistics Live Control Tower &amp; Classroom Platform</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗼</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <span class="brand-pill">AIS215</span>
+      <div>
+        <div class="brand-title">AI &amp; Automation in Supply Chains</div>
+        <div class="brand-sub">Saudi Logistics Academy &bull; Live Corridor Twin, Dynamic Jigsaw &amp; Multiplayer Lab</div>
+      </div>
+    </div>
+    <div id="topNavMount" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;"></div>
+  </header>
+
+  <section id="corridorMount" class="corridor-banner" style="display:none;"></section>
+  <nav id="sessionStripMount" class="session-strip" style="display:none;"></nav>
+
+  <main id="appMount" class="shell"></main>
+
+  <!-- Offline 20-Language Master Vocabulary Glossary Modal -->
+  <div id="glossaryModal" class="modal-backdrop" onclick="if(event.target===this)window.AIS.closeModal('glossaryModal')">
+    <div class="modal-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+        <h2 style="margin:0;font-size:1.2rem;">🌐 AIS215 Locked Master Vocabulary (55 Terms)</h2>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <select id="glossLangSelect" class="select" style="width:auto;padding:6px 10px;" onchange="window.AIS.changeGlossLang(this.value)"></select>
+          <button class="btn ghost" onclick="window.AIS.closeModal('glossaryModal')">✕</button>
+        </div>
+      </div>
+      <div id="glossBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

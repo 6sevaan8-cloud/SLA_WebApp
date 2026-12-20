@@ -1,0 +1,17 @@
+# Dependencies & build artifacts
+node_modules/
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+.env
+.env.*
+
+# Never commit confidential SLA assessments or plaintext PIN sheets
+*CONFIDENTIAL*
+*Manarah_Ready*
+*Student_Paper*
+*PIN_Master*
+~$*
+.DS_Store
+Thumbs.db
