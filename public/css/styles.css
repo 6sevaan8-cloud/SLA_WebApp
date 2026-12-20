@@ -672,6 +672,91 @@ button, input, select, textarea {
   padding: 0 16px;
 }
 
+/* Smartphone Teacher Remote Cockpit */
+.mobile-remote-shell {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.remote-header {
+  background: linear-gradient(135deg, #0B1120 0%, #1E293B 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(11, 17, 32, 0.22);
+}
+
+.remote-phase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 8px;
+}
+
+.remote-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 11px 12px;
+  border-radius: 11px;
+  border: 2px solid var(--bdr);
+  background: #F8FAFC;
+  color: var(--navy);
+  font-size: 0.86rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.14s ease;
+}
+
+.remote-tile.active {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+}
+
+.remote-bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 80;
+  background: var(--navy);
+  border-top: 2px solid #0369A1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+  gap: 6px;
+  box-shadow: 0 -4px 18px rgba(11, 17, 32, 0.28);
+}
+
+.rb-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: transparent;
+  color: #CBD5E1;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 4px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rb-btn span:first-child {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.rb-btn.active {
+  background: rgba(56, 189, 248, 0.22);
+  color: #fff;
+}
+
 /* SLA Mandatory Print-Friendly Ink-Saver (>= 12pt, Pure White #FFFFFF) */
 @media print {
   html, body {

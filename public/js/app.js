@@ -40,6 +40,7 @@ import {
   renderArcadeHtml
 } from './views-shift.js';
 import { AIS215_TOOLS, renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js';
 
 const LOCAL_CACHE_KEY = 'ais215_jan27_local_v1';
 const savedLocal = (() => {
@@ -78,6 +79,10 @@ const state = {
   myPod: null,
   deliverablesList: [],
   showRosterDrawer: true,
+  teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'FULL', // 'FULL' | 'MOBILE' | 'PROJECTOR'
+  remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC'
+  remoteProgressFilter: 'ALL',
+  openTeacherRooms: [],
 
   // Arena Host & Client State
   arenaDeck: [],
@@ -244,12 +249,12 @@ function connectToRoom(rawCode) {
       const data = snap.data();
       state.roomDoc = data;
 
-      // Sync active session & phase to teacher broadcast for students
+      // Sync active session & phase across BOTH students AND dual teacher devices (Smartphone <-> Smartboard!)
       const sesIdx = CURRICULUM.sessions.findIndex((s) => s.code === data.sessionCode);
-      if (sesIdx >= 0 && !state.isTeacher) {
+      if (sesIdx >= 0) {
         state.sessionIdx = sesIdx;
       }
-      if (data.phase && !state.isTeacher && state.mainTab === 'SHIFT') {
+      if (data.phase && state.mainTab === 'SHIFT') {
         state.activePhase = data.phase;
       }
 
@@ -431,6 +436,7 @@ onAuthStateChanged(auth, async (user) => {
       });
     } else {
       window.AIS.refreshAllProjects();
+      window.AIS.refreshOpenRooms();
     }
 
     if (state.activeRoomCode) {
@@ -671,6 +677,41 @@ window.AIS = {
   toggleRosterDrawer() {
     state.showRosterDrawer = !state.showRosterDrawer;
     render();
+  },
+
+  setTeacherViewMode(mode) {
+    state.teacherViewMode = mode;
+    if (mode === 'MOBILE' || mode === 'PROJECTOR') {
+      state.mainTab = 'SHIFT';
+    }
+    render();
+  },
+
+  setRemoteTab(tab) {
+    state.remoteTab = tab;
+    render();
+  },
+
+  setRemoteProgressFilter(f) {
+    state.remoteProgressFilter = f;
+    render();
+  },
+
+  async refreshOpenRooms() {
+    if (!state.isTeacher) return;
+    try {
+      const qRooms = query(collection(db, 'rooms'), where('isOpen', '==', true));
+      const snap = await getDocs(qRooms);
+      const list = [];
+      snap.forEach((d) => list.push(d.data()));
+      state.openTeacherRooms = list;
+      if (!state.activeRoomCode && list.length === 1) {
+        // Auto-connect Smartphone Remote or Projector to the single live open room!
+        connectToRoom(list[0].roomCode);
+        return;
+      }
+      render();
+    } catch (_) {}
   },
 
   async setRoomPhase(phaseId) {
@@ -1827,6 +1868,13 @@ function render() {
         <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Arcade</button>
       </div>
       <div class="top-actions">
+        ${
+          state.isTeacher
+            ? `<button class="icon-btn" style="${state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Phone Remote</button>
+               <button class="icon-btn" style="${state.teacherViewMode === 'PROJECTOR' ? 'background:var(--ok);border-color:var(--ok);' : ''}" onclick="window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Projector</button>
+               <button class="icon-btn" style="${state.teacherViewMode === 'FULL' ? 'background:rgba(255,255,255,0.28);' : ''}" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full</button>`
+            : ''
+        }
         <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${esc(myDisplay)}</span>
         <button class="icon-btn" onclick="window.AIS.openGlossaryModal()">🌐 AR/20</button>
         <button class="icon-btn" onclick="window.AIS.toggleSoundBtn()">${isSoundEnabled() ? '🔊' : '🔇'}</button>
@@ -1843,7 +1891,7 @@ function render() {
   }
 
   if (sessionStripMount) {
-    if (state.mainTab === 'SHIFT') {
+    if (state.mainTab === 'SHIFT' && !(state.isTeacher && (state.teacherViewMode === 'MOBILE' || state.teacherViewMode === 'PROJECTOR'))) {
       sessionStripMount.style.display = 'flex';
       const doneArr = state.userProfile?.completedSessions || [];
       sessionStripMount.innerHTML = CURRICULUM.sessions
@@ -1855,6 +1903,16 @@ function render() {
     } else {
       sessionStripMount.style.display = 'none';
     }
+  }
+
+  if (state.mainTab === 'SHIFT' && state.isTeacher && state.teacherViewMode === 'MOBILE') {
+    root.innerHTML = renderMobileRemoteHtml(state, ses);
+    return;
+  }
+
+  if (state.mainTab === 'SHIFT' && state.isTeacher && state.teacherViewMode === 'PROJECTOR') {
+    root.innerHTML = renderProjectorViewHtml(state, ses);
+    return;
   }
 
   if (state.mainTab === 'STUDY') {
