@@ -24,7 +24,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js';
+} from './firebase-config.js?v=2';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
