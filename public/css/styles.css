@@ -104,6 +104,34 @@ button, input, select, textarea {
   opacity: 0.85;
 }
 
+.course-select-mobile {
+  display: none;
+  background: linear-gradient(135deg, #0284C7, #0D9488);
+  color: #fff;
+  border: 1px solid #38BDF8;
+  border-radius: 9px;
+  padding: 5px 10px;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.course-select-mobile option {
+  background: #0F172A;
+  color: #fff;
+}
+
+.course-switcher, .session-strip, .phase-bar, .nav-tabs {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.course-switcher::-webkit-scrollbar,
+.session-strip::-webkit-scrollbar,
+.phase-bar::-webkit-scrollbar,
+.nav-tabs::-webkit-scrollbar {
+  display: none;
+}
+
 .brand-pill {
   background: linear-gradient(135deg, #0284C7, #0D9488);
   color: #fff;
@@ -878,46 +906,42 @@ button, input, select, textarea {
 
 @media (max-width: 768px) {
   .topbar {
-    padding: 8px 10px;
+    padding: 7px 10px;
     gap: 6px;
   }
-  .brand-sub {
+  .desktop-only-chips {
     display: none;
   }
-  .brand-title {
-    font-size: 0.88rem;
-  }
-  .brand-pill {
-    padding: 4px 8px;
-    font-size: 0.76rem;
+  .course-select-mobile {
+    display: inline-block;
   }
   #topNavMount {
-    width: 100%;
-    justify-content: space-between;
-    gap: 6px !important;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 5px !important;
+  }
+  .top-actions {
+    margin-left: auto;
+    justify-content: flex-end;
+    gap: 4px;
   }
   .nav-tabs {
+    order: 3;
     width: 100%;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    padding-bottom: 2px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 5px;
   }
   .nav-tab {
-    padding: 6px 10px;
-    font-size: 0.78rem;
+    padding: 6px 4px;
+    font-size: 0.76rem;
+    text-align: center;
     white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .top-actions {
-    width: 100%;
-    justify-content: space-between;
-    gap: 4px;
   }
   .icon-btn {
-    padding: 6px 9px;
-    font-size: 0.78rem;
-    min-height: 34px;
+    padding: 5px 8px;
+    font-size: 0.76rem;
+    min-height: 32px;
   }
   .corridor-banner {
     padding: 6px 10px;

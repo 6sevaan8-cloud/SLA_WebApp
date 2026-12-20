@@ -1888,10 +1888,20 @@ function renderGlossaryModalBody(highlightKey = '') {
 // MASTER RENDER & SLA MULTI-COURSE PLACEHOLDERS (AIS215 + ENG101, ENG201, SSK103, OHS113)
 // ============================================================================
 function renderCourseSwitcherChipsHtml() {
-  return SLA_COURSES.map((c) => {
+  const chips = SLA_COURSES.map((c) => {
     const isSel = state.activeCourse === c.code;
-    return `<button class="course-chip ${isSel ? 'active' : ''} ${c.active ? '' : 'soon'}" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? '' : ' • Soon'}</button>`;
+    return `<button class="course-chip desktop-only-chips ${isSel ? 'active' : ''} ${c.active ? '' : 'soon'}" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? '' : ' • Soon'}</button>`;
   }).join('');
+
+  const mobileSelect = `
+    <select class="course-select-mobile" aria-label="Select SLA Course" onchange="window.AIS.selectCourse(this.value)">
+      ${SLA_COURSES.map(
+        (c) =>
+          `<option value="${esc(c.code)}" ${state.activeCourse === c.code ? 'selected' : ''}>${c.icon} ${esc(c.code)}${c.active ? '' : ' (Soon)'}</option>`
+      ).join('')}
+    </select>
+  `;
+  return chips + mobileSelect;
 }
 
 function renderCoursePlaceholderHtml(courseMeta) {
@@ -2089,7 +2099,7 @@ function render() {
     topNav.innerHTML = `
       <div class="nav-tabs">
         <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Lessons</button>
-        <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study 150Q</button>
+        <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study</button>
         <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
         <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
       </div>
