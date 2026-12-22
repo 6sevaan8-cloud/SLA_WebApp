@@ -789,9 +789,9 @@ button, input, select, textarea {
   background: var(--navy);
   border-top: 2px solid #0369A1;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
-  gap: 6px;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 5px 4px calc(5px + env(safe-area-inset-bottom, 0px));
+  gap: 3px;
   box-shadow: 0 -4px 18px rgba(11, 17, 32, 0.28);
 }
 
@@ -805,8 +805,8 @@ button, input, select, textarea {
   color: #CBD5E1;
   border: none;
   border-radius: 10px;
-  padding: 6px 4px;
-  font-size: 0.75rem;
+  padding: 6px 2px;
+  font-size: 0.68rem;
   font-weight: 800;
   cursor: pointer;
 }
@@ -2168,5 +2168,83 @@ button, input, select, textarea {
     background: #FFFFFF !important;
     color: #0F172A !important;
     font-size: 12pt !important;
+  }
+}
+
+/* Small-Class / Extra Time Toolkit Print Sheet (Pure White Ink-Saver, >= 12pt) */
+#extraTimePrintRoot {
+  display: none;
+}
+
+.et-local-overlay {
+  margin-bottom: 14px;
+}
+
+@media print {
+  body.printing-extra-time-sheet > *:not(#extraTimePrintRoot) {
+    display: none !important;
+  }
+  body.printing-extra-time-sheet #extraTimePrintRoot {
+    display: block !important;
+    width: 100%;
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    font-size: 12pt !important;
+    line-height: 1.4;
+    padding: 0;
+    margin: 0;
+  }
+  body.printing-extra-time-sheet .et-print-sheet {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    font-size: 12pt !important;
+  }
+  body.printing-extra-time-sheet .et-print-hdr {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1.5pt solid #0369A1;
+    padding-bottom: 4pt;
+    margin-bottom: 8pt;
+    font-size: 12pt !important;
+    color: #0369A1 !important;
+  }
+  body.printing-extra-time-sheet .et-print-h1 {
+    font-size: 16pt !important;
+    margin: 4pt 0 8pt;
+    color: #0F172A !important;
+  }
+  body.printing-extra-time-sheet .et-print-h2 {
+    font-size: 14pt !important;
+    margin: 8pt 0 6pt;
+    color: #0369A1 !important;
+    border-bottom: 1pt solid #0F172A;
+    padding-bottom: 2pt;
+  }
+  body.printing-extra-time-sheet .et-print-h3 {
+    font-size: 12.5pt !important;
+    margin: 8pt 0 3pt;
+    color: #0F172A !important;
+  }
+  body.printing-extra-time-sheet .et-print-list {
+    margin: 0 0 6pt;
+    padding-left: 18pt;
+    font-size: 12pt !important;
+  }
+  body.printing-extra-time-sheet .et-print-box {
+    border: 1pt solid #0F172A;
+    border-left: 3pt solid #0369A1;
+    padding: 6pt 10pt;
+    margin: 4pt 0 8pt;
+    background: #FFFFFF !important;
+    font-size: 12pt !important;
+  }
+  body.printing-extra-time-sheet .et-print-key {
+    color: #991B1B !important;
+    font-weight: 700;
+  }
+  body.printing-extra-time-sheet .et-print-break {
+    break-before: page;
+    page-break-before: always;
+    margin-top: 12pt;
   }
 }

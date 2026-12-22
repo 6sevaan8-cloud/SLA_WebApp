@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=27';
-import { esc } from './views-shift.js?v=27';
+import { getCurriculum } from './course-loader.js?v=28';
+import { esc } from './views-shift.js?v=28';
 
 const PAPER_CATS = [
   { id: 'ALL', label: 'All' },

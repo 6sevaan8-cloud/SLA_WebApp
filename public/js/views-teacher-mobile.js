@@ -1,6 +1,7 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=27';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=28';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=27';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=28';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=28';
 
 /**
  * SMARTPHONE TEACHER REMOTE & WHOLE-LESSON POCKET COCKPIT
@@ -436,7 +437,7 @@ export function renderMobileRemoteHtml(state, ses) {
   }
 
   // TAB 4: SOCRATIC QUESTIONS & TOUGH STUDENT Q&As IN YOUR POCKET
-  else {
+  else if (tab === 'SOCRATIC') {
     bodyHtml = `
       <div class="card accent-ok" style="padding:14px;">
         <div class="kicker" style="color:var(--ok);">5-TIER SOCRATIC INFERENCE PROMPTS (ASK ALOUD &amp; WAIT 5s)</div>
@@ -480,15 +481,21 @@ export function renderMobileRemoteHtml(state, ses) {
     `;
   }
 
+  // TAB 5: SMALL-CLASS / EXTRA TIME TOOLKIT (1-3 STUDENTS)
+  else {
+    bodyHtml = renderExtraTimePanelHtml(state, ses, { compact: true });
+  }
+
   return `
     <div class="mobile-remote-shell">
       ${statusHeader}
       <div style="padding-bottom:78px;">${bodyHtml}</div>
       <nav class="remote-bottom-nav">
         <button class="rb-btn ${tab === 'REMOTE' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('REMOTE')"><span>🎛️</span><span>Remote</span></button>
-        <button class="rb-btn ${tab === 'PROGRESS' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('PROGRESS')"><span>📊</span><span>Progress (${totalOn})</span></button>
+        <button class="rb-btn ${tab === 'PROGRESS' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('PROGRESS')"><span>📊</span><span>Progress</span></button>
         <button class="rb-btn ${tab === 'LESSON' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('LESSON')"><span>📖</span><span>Lesson</span></button>
         <button class="rb-btn ${tab === 'SOCRATIC' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('SOCRATIC')"><span>❓</span><span>Socratic</span></button>
+        <button class="rb-btn ${tab === 'EXTRA' ? 'active' : ''}" onclick="window.AIS.setRemoteTab('EXTRA')"><span>☕</span><span>Extra</span></button>
       </nav>
     </div>
   `;
@@ -738,6 +745,6 @@ export function renderProjectorViewHtml(state, ses) {
         <button class="btn ghost" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full Console</button>
       </div>
     </div>
-    ${stageBody}
+    ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : stageBody}
   `;
 }

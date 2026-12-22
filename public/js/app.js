@@ -1,29 +1,30 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=27';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=28';
 import {
   loadCourseBundle,
   isCourseLoaded,
   getCurriculum,
+  getTeacherPocket,
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=27';
+} from './course-loader.js?v=28';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=27';
+} from './views-home.js?v=28';
 import {
   makeCohortId,
   parseBulkRosterText,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=27';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=27';
-import { renderAdminPanelHtml } from './views-admin.js?v=27';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=27';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=27';
+} from './views-roster.js?v=28';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=28';
+import { renderAdminPanelHtml } from './views-admin.js?v=28';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=28';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=28';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -32,7 +33,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=27';
+} from './mixer-engine.js?v=28';
 import {
   auth,
   db,
@@ -64,7 +65,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=27';
+} from './firebase-config.js?v=28';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -80,9 +81,15 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=27';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=27';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=27';
+} from './views-shift.js?v=28';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=28';
+import {
+  renderExtraTimePanelHtml,
+  renderExtraTimeBoardCardHtml,
+  renderExtraTimePrintSheetHtml,
+  buildExtraTimeBoardPayload
+} from './views-extra-time.js?v=28';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=28';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 
@@ -261,7 +268,9 @@ const state = {
   deliverablesList: [],
   showRosterDrawer: true,
   teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'FULL', // 'FULL' | 'MOBILE' | 'PROJECTOR'
-  remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC'
+  remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC' | 'EXTRA'
+  extraTimeSubTab: 'QUESTIONS', // 'QUESTIONS' | 'ROLEPLAY' | 'SPOT_LIES' | 'WYR' | 'BUILD'
+  localProjectedExtraTime: null,
   remoteProgressFilter: 'ALL',
   openTeacherRooms: [],
 
@@ -2526,8 +2535,10 @@ window.AIS = {
     if (!window.confirm('Reset live class activities for all students? Their private Study record will stay safe.')) return;
     await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
       liveRunId: String(Date.now()),
+      extraTimeBoard: null,
       updatedAt: new Date().toISOString()
     });
+    state.localProjectedExtraTime = null;
     playTone('ok');
   },
 
@@ -2579,9 +2590,11 @@ window.AIS = {
           maxUnlockedPhase: 1,
           eyesUpLocked: false,
           activeTwist: null,
+          extraTimeBoard: null,
           updatedAt: new Date().toISOString()
         }).catch(() => {});
       }
+      state.localProjectedExtraTime = null;
       render();
     },
 
@@ -2707,6 +2720,84 @@ window.AIS = {
   setRemoteProgressFilter(f) {
     state.remoteProgressFilter = f;
     render();
+  },
+
+  setExtraTimeSubTab(sub) {
+    state.extraTimeSubTab = sub;
+    render();
+  },
+
+  async projectExtraTimeCard(kind, idx = 0) {
+    if (!state.isTeacher) return;
+    const ses = getCur().sessions[state.sessionIdx];
+    const pocket = getTeacherPocket()?.[ses?.code] || {};
+    const existing = state.roomDoc?.extraTimeBoard || state.localProjectedExtraTime || null;
+    const payload = buildExtraTimeBoardPayload(ses, pocket.extraTime, kind, idx, existing, null);
+    if (!payload) return;
+    if (state.roomDoc?.isOpen && state.activeRoomCode) {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        extraTimeBoard: payload,
+        updatedAt: new Date().toISOString()
+      });
+    } else {
+      state.localProjectedExtraTime = payload;
+    }
+    playTone('ok');
+    render();
+  },
+
+  async pushExtraTimeTwist(kind, idx = 0, twistIdx = 0) {
+    if (!state.isTeacher) return;
+    const ses = getCur().sessions[state.sessionIdx];
+    const pocket = getTeacherPocket()?.[ses?.code] || {};
+    const existing = state.roomDoc?.extraTimeBoard || state.localProjectedExtraTime || null;
+    const payload = buildExtraTimeBoardPayload(ses, pocket.extraTime, kind, idx, existing, twistIdx);
+    if (!payload) return;
+    if (state.roomDoc?.isOpen && state.activeRoomCode) {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        extraTimeBoard: payload,
+        updatedAt: new Date().toISOString()
+      });
+    } else {
+      state.localProjectedExtraTime = payload;
+    }
+    playTone('ok');
+    render();
+  },
+
+  async clearExtraTimeBoard() {
+    if (!state.isTeacher) return;
+    state.localProjectedExtraTime = null;
+    if (state.roomDoc?.isOpen && state.activeRoomCode) {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        extraTimeBoard: null,
+        updatedAt: new Date().toISOString()
+      });
+    }
+    render();
+  },
+
+  printExtraTimeLessonSheet() {
+    if (!state.isTeacher) return;
+    const cur = getCur();
+    const ses = cur.sessions[state.sessionIdx];
+    const et = getTeacherPocket()?.[ses?.code]?.extraTime;
+    if (!ses || !et) return;
+    let printRoot = document.getElementById('extraTimePrintRoot');
+    if (!printRoot) {
+      printRoot = document.createElement('div');
+      printRoot.id = 'extraTimePrintRoot';
+      document.body.appendChild(printRoot);
+    }
+    printRoot.innerHTML = renderExtraTimePrintSheetHtml(ses, et, cur.courseCode || state.activeCourse || '');
+    document.body.classList.add('printing-extra-time-sheet');
+    const cleanup = () => {
+      document.body.classList.remove('printing-extra-time-sheet');
+      window.removeEventListener('afterprint', cleanup);
+    };
+    window.addEventListener('afterprint', cleanup);
+    window.print();
+    setTimeout(cleanup, 1500);
   },
 
   async refreshOpenRooms() {
@@ -5411,6 +5502,7 @@ function render() {
               <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
               <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
               ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'PAPER' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PAPER')">📝 Paper Work</button>` : ''}
+              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'EXTRA_TIME' ? 'active' : ''}" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>` : ''}
               ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'COHORTS' ? 'active' : ''}" onclick="window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>` : ''}
             </div>`
       }
@@ -5500,6 +5592,15 @@ function render() {
     return;
   }
 
+  if (state.mainTab === 'EXTRA_TIME' && state.isTeacher) {
+    const localBoardOverlay =
+      !state.roomDoc?.isOpen && state.localProjectedExtraTime?.active
+        ? `<div class="et-local-overlay">${renderExtraTimeBoardCardHtml(state.localProjectedExtraTime, true)}</div>`
+        : '';
+    root.innerHTML = `${localBoardOverlay}${renderExtraTimePanelHtml(state, ses)}`;
+    return;
+  }
+
   // MAIN LESSON WORKSPACE VIEW
   const isRamadan = state.roomDoc ? !!state.roomDoc.ramadanMode : !!ses.isRamadanDefault;
   const maxPhaseAllowed = getMaxUnlockedPhaseNum();
@@ -5570,14 +5671,20 @@ function render() {
         <div class="phase-bar">${phaseNavHtml}</div>
       </div>
       ${renderLiveMixerOverlayHtml(state, ses)}
+      ${state.roomDoc?.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(state.roomDoc.extraTimeBoard, false) : ''}
       ${phaseContent}
     `;
     return;
   }
 
   const teacherLiveDesktop = state.isTeacher && !!state.roomDoc;
+  const localEtOverlay =
+    state.isTeacher && !state.roomDoc?.isOpen && state.localProjectedExtraTime?.active
+      ? `<div class="et-local-overlay">${renderExtraTimeBoardCardHtml(state.localProjectedExtraTime, true)}</div>`
+      : '';
   root.innerHTML = `
     ${renderTeacherCommandPanelHtml(state, ses)}
+    ${localEtOverlay}
     ${renderLiveMixerOverlayHtml(state, ses)}
 
     ${

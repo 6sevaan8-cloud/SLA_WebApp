@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=27';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=27';
+import { getCurriculum } from './course-loader.js?v=28';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=28';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -184,6 +184,7 @@ export function renderTeacherCommandPanelHtml(state, ses) {
             <strong style="font-size:1.02rem;">${activeCohort ? 'Students are in Free Study Mode' : 'Pick a cohort in the top bar or start live pacing'}</strong>
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <button class="btn ghost" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>
             <button class="btn ${showLoginQr ? 'cyan' : 'ghost'}" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.toggleUiFlag('showLoginQr')">📱 Login QR</button>
             <button class="btn ok" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing${activeCohort ? ` (${esc(activeCohort.cohortName)})` : ''}</button>
           </div>
@@ -222,6 +223,9 @@ export function renderTeacherCommandPanelHtml(state, ses) {
           </button>
           <button class="btn ghost" style="padding:6px 10px;font-size:0.8rem;" onclick="window.AIS.switchMainTab('PAPER')">
             📝 Paper
+          </button>
+          <button class="btn ghost" style="padding:6px 10px;font-size:0.8rem;" onclick="window.AIS.switchMainTab('EXTRA_TIME')">
+            ☕ Extra Time
           </button>
           <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:6px 10px;font-size:0.8rem;" title="Toggle 60 min (pairs + 8 rounds) vs 90 min (teams + 10 rounds)" onclick="window.AIS.toggleRoomRamadan()">
             ${room.ramadanMode ? '⏱️ 60 min' : '⏱️ 90 min'}
