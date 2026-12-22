@@ -1,5 +1,38 @@
-import { CURRICULUM } from '../data/curriculum.js';
-import { PRACTICE_150Q } from '../data/study_hub.js';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=27';
+import {
+  loadCourseBundle,
+  isCourseLoaded,
+  getCurriculum,
+  getPractice150Q,
+  getProjectTools,
+  getPracticeStatKey
+} from './course-loader.js?v=27';
+import {
+  filterCourses,
+  renderRootLoginHtml,
+  renderCourseCardsHtml,
+  renderHomeLandingHtml,
+  renderCoursePlaceholderHtml
+} from './views-home.js?v=27';
+import {
+  makeCohortId,
+  parseBulkRosterText,
+  summarizeParsedRoster,
+  renderRosterManagerHtml
+} from './views-roster.js?v=27';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=27';
+import { renderAdminPanelHtml } from './views-admin.js?v=27';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=27';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=27';
+import {
+  buildSpeedPairsMixer,
+  buildHalfMatchMixer,
+  buildFindSomeoneBingoMixer,
+  buildWordBombMixer,
+  buildUnlimitedPracticeSet,
+  buildSinglePointDrill,
+  buildOnlineMockExam
+} from './mixer-engine.js?v=27';
 import {
   auth,
   db,
@@ -19,75 +52,67 @@ import {
   writeBatch,
   serverTimestamp,
   studentLoginOrRegister,
+  slaRosterStudentAuth,
+  checkCourseRosterEnrollment,
+  findAllStudentEnrollments,
+  checkSubstituteTeacher,
+  checkStaffAccount,
+  resendStudentVerification,
+  refreshEmailVerificationStatus,
   teacherGoogleLogin,
   guestQuickDemoLogin,
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=2';
+} from './firebase-config.js?v=27';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
   esc,
-  SHIFT_PHASES,
+  getShiftPhases,
+  getStageSlideRange,
   renderCorridorBannerHtml,
   renderTeacherCommandPanelHtml,
+  renderLiveMixerOverlayHtml,
   renderPhase1BriefingHtml,
   renderPhase2SimulatorHtml,
   renderPhase3JigsawHtml,
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js';
-import { AIS215_TOOLS, renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js';
+} from './views-shift.js?v=27';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=27';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=27';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 
-const SLA_COURSES = [
-  {
-    code: 'AIS215',
-    active: true,
-    icon: '🚛',
-    title: 'AI & Automation in Supply Chains',
-    desc: '22 live lessons, 100-truck tests, team clue cards, 10-round class games, 150Q study hub, and 20-mark team project.'
-  },
-  {
-    code: 'ENG101',
-    active: false,
-    icon: '🗣️',
-    title: 'English Communication I',
-    desc: 'Everyday workplace English speaking, listening, and Saudi logistics vocabulary.'
-  },
-  {
-    code: 'ENG201',
-    active: false,
-    icon: '📝',
-    title: 'English Communication II',
-    desc: 'Clear workplace emails, shift handover notes, and team problem-solving in English.'
-  },
-  {
-    code: 'SSK103',
-    active: false,
-    icon: '🤝',
-    title: 'Workplace & Soft Skills',
-    desc: 'Teamwork, time planning, customer care, and clear communication on the job.'
-  },
-  {
-    code: 'OHS113',
-    active: false,
-    icon: '🦺',
-    title: 'Occupational Health & Safety',
-    desc: 'Warehouse safety rules, PPE checks, hazard spotting, and safe emergency actions.'
-  }
-];
+function getCur() {
+  return getCurriculum() || { courseCode: state.activeCourse || 'AIS215', sessions: [], glossary: {}, languages: [['ar', 'العربية (Arabic)']], projectScenarios: [], arcade: { beltRush: [], mythBlitz: [], hubRescue: [] } };
+}
+
+function getCorridorDocId() {
+  const code = String(state.activeCourse || 'AIS215').toUpperCase();
+  const cohortId = !state.isTeacher
+    ? state.rosterEnrollment?.cohortId || state.userProfile?.cohortId || ''
+    : state.activeCohortId || '';
+  const cleanCohort = String(cohortId || '').replace(/[^a-zA-Z0-9_-]/g, '').toLowerCase();
+  if (cleanCohort) return `${code.toLowerCase()}__${cleanCohort}`;
+  return code === 'AIS215' ? 'global' : code.toLowerCase();
+}
+
+function capPracticeStatsForFirestore(statsObj) {
+  const entries = Object.entries(statsObj || {});
+  if (entries.length <= 280) return statsObj;
+  return Object.fromEntries(entries.slice(entries.length - 280));
+}
 
 function getMaxUnlockedSessionIdx() {
-  if (state.isTeacher) return CURRICULUM.sessions.length - 1;
+  const cur = getCur();
+  if (state.isTeacher) return Math.max(0, cur.sessions.length - 1);
   const fromCorridor = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
   let roomIdx = -1;
   if (state.roomDoc?.sessionCode) {
-    roomIdx = CURRICULUM.sessions.findIndex((s) => s.code === state.roomDoc.sessionCode);
+    roomIdx = cur.sessions.findIndex((s) => s.code === state.roomDoc.sessionCode);
   }
   return Math.max(0, fromCorridor, roomIdx);
 }
@@ -122,23 +147,103 @@ function detectCourseFromUrlPath() {
     .replace(/^\/+|\/+$/g, '')
     .split('/')[0]
     .toUpperCase();
-  const hit = SLA_COURSES.find((c) => c.code === seg);
+  if (!seg) return null;
+  const hit = findCourseByCode(seg);
   return hit ? hit.code : null;
 }
+
+function detectExtraStudyFromUrlPath() {
+  const seg = String(window.location.pathname || '')
+    .replace(/^\/+|\/+$/g, '')
+    .split('/')[0]
+    .toLowerCase();
+  return seg === 'extra-study';
+}
+
+const urlRoomParam = new URLSearchParams(window.location.search).get('room')?.toUpperCase() || '';
+const initialExtraStudyOpen = detectExtraStudyFromUrlPath();
+const initialPathCourse = initialExtraStudyOpen ? null : detectCourseFromUrlPath();
+const initialActiveCourse =
+  initialPathCourse || (urlRoomParam ? SLA_COURSES.find((c) => c.active)?.code || 'AIS215' : null);
 
 const state = {
   authReady: false,
   user: null,
   isTeacher: false,
+  isAdmin: false,
+  isMainTeacher: false,
+  isSubstitute: false,
+  teacherCourses: [],
+  staffList: [],
+  adminViewOpen: false,
+  adminTab: 'STAFF', // 'STAFF' | 'STUDENTS'
+  adminBusy: false,
+  adminRolePick: 'teacher',
+  adminMsg: '',
+  adminMsgErr: false,
+  adminAllStudents: [],
+  adminAllCohorts: [],
+  adminStudentSearch: '',
+  adminStudentCourseFilter: 'ALL',
+  adminStudentCohortFilter: 'ALL',
+  extraStudyOpen: initialExtraStudyOpen,
+  extraStudyLoading: false,
+  extraStudyTab: 'STEP',
+  extraShowAr: true,
+  extraStepUnit: 0,
+  extraStepStage: 'RULES',
+  extraStepCheatOpen: false,
+  extraStepState: {},
+  extraLogiSub: 'UNITS',
+  extraLogiUnitId: '',
+  extraLogiQIdx: 0,
+  extraLogiState: {},
+  extraLogiRpId: '',
+  extraLogiRpState: {},
+  extraIeltsSub: 'LISTENING',
+  extraIeltsState: {},
+  extraStudyProfile: null,
+  extraStudyAllStudents: [],
+  extraTrackerLoading: false,
+  extraTeacherSearch: '',
+  extraTeacherCohort: 'ALL',
+  extraTeacherSelectedUid: '',
+  extraWsMode: 'WORKSHEET',
+  extraWsModules: [],
+  extraWsNote: '',
+  extraStudyBanner: '',
+  extraStudyBannerErr: false,
   localSandboxTeacher: false,
+  substitutesList: [],
+  subMsg: '',
+  subMsgErr: false,
   userProfile: null,
   authTab: 'STUDENT', // 'STUDENT' | 'FIRST_TIME' | 'TEACHER'
+  studentAuthSubTab: 'SIGN_IN', // 'SIGN_IN' | 'ACTIVATE' (used on rosterLocked courses)
   authError: '',
   authBusy: false,
 
-  activeCourse: detectCourseFromUrlPath() || savedLocal.activeCourse || 'AIS215',
+  // Cohort & Preloaded Roster State
+  rosterEnrollment: null,
+  rosterChecking: false,
+  studentEnrollments: [],
+  enrollmentsLoading: false,
+  rosterMsg: '',
+  rosterMsgErr: false,
+  cohortsList: [],
+  rosterStudents: [],
+  activeCohortByCourse: savedLocal.activeCohortByCourse || {},
+  activeCohortId: savedLocal.activeCohortByCourse?.[initialActiveCourse] || '',
+
+  activeCourse: initialActiveCourse, // null = SLA Course Hub Landing Page (/)
+  courseLoading: false,
+  courseLoadError: '',
+  courseSearch: '',
+  courseStatusFilter: 'ALL', // 'ALL' | 'LIVE' | 'SOON'
+  courseTrackFilter: 'ALL',
   mainTab: 'SHIFT', // 'SHIFT' | 'STUDY' | 'PROJECT' | 'ARCADE'
-  sessionIdx: savedLocal.sessionIdx || 0,
+  sessionIdxByCourse: savedLocal.sessionIdxByCourse || {},
+  sessionIdx: savedLocal.sessionIdxByCourse?.[initialActiveCourse] ?? savedLocal.sessionIdx ?? 0,
   activePhase: 'BRIEFING',
   scale: savedLocal.scale || 1,
   glossLang: savedLocal.glossLang || 'ar',
@@ -146,8 +251,8 @@ const state = {
   // Persistent 22-Session Corridor Digital Twin
   corridorDoc: null,
 
-  // Live Classroom Room State
-  activeRoomCode: savedLocal.activeRoomCode || new URLSearchParams(window.location.search).get('room')?.toUpperCase() || '',
+  // Live Classroom Room State (ignore stale saved Room Codes so another course never hijacks!)
+  activeRoomCode: new URLSearchParams(window.location.search).get('room')?.toUpperCase() || '',
   roomDoc: null,
   presenceList: [],
   onlineStudents: [],
@@ -181,6 +286,12 @@ const state = {
   ticketSubmitted: savedLocal.ticketSubmitted || {},
 
   // Day-1 Study Hub & 150Q State
+  studySubTab: 'EXAM', // 'EXAM' | 'RECORD'
+  studyHistory: Array.isArray(savedLocal.studyHistory) ? savedLocal.studyHistory : [],
+  liveRunId: '',
+  privateWorkBackup: null,
+  paperFilterScope: 'CURRENT', // 'CURRENT' | 'ALL'
+  paperFilterCat: 'ALL',
   studyFilter: {
     exam: 'ALL',
     unit: 'ALL',
@@ -199,8 +310,26 @@ const state = {
   allProjects: [],
 
   // Unwind Arcade State
-  arcade: { active: null, pool: [], idx: 0, score: 0, streak: 0, lives: 3, time: 60, picked: null, over: false, msg: '' }
+  arcade: { active: null, pool: [], idx: 0, score: 0, streak: 0, lives: 3, time: 60, picked: null, over: false, msg: '' },
+
+  // Live Class Mixer, EFL Builder, Unlimited Practice & Online Mock Exam State
+  mixerLocal: { halfMatched: false, halfErr: '', bingoCells: {}, bingoErr: '' },
+  audioSpeed: 1.0,
+  builderState: {},
+  unlimitedSet: null,
+  unlimitedPicks: {},
+  unlimitedScope: 'COURSE',
+  unlimitedLessonCode: '',
+  unlimitedPointIdx: null,
+  unlimitedRound: 0,
+  lastSyncedUnlimitedKey: '',
+  focusPointIdx: {},
+  focusDrill: {},
+  pointMastery: savedLocal.pointMastery || {},
+  mockExam: null
 };
+
+let mockTickTimer = null;
 
 let unsubCorridor = null;
 let unsubUser = null;
@@ -218,23 +347,57 @@ let showcaseTimer = null;
 
 function persistLocal() {
   try {
+    const src = state.privateWorkBackup || {
+      labState: state.labState,
+      simChoices: state.simChoices,
+      simResults: state.simResults,
+      ticketDrafts: state.ticketDrafts,
+      ticketRulePick: state.ticketRulePick,
+      ticketSubmitted: state.ticketSubmitted
+    };
     localStorage.setItem(
       LOCAL_CACHE_KEY,
       JSON.stringify({
         activeCourse: state.activeCourse,
         sessionIdx: state.sessionIdx,
+        sessionIdxByCourse: state.sessionIdxByCourse,
+        activeCohortByCourse: state.activeCohortByCourse,
         scale: state.scale,
         glossLang: state.glossLang,
         activeRoomCode: state.activeRoomCode,
-        labState: state.labState,
-        simChoices: state.simChoices,
-        simResults: state.simResults,
-        ticketDrafts: state.ticketDrafts,
-        ticketRulePick: state.ticketRulePick,
-        ticketSubmitted: state.ticketSubmitted
+        studyHistory: (state.studyHistory || []).slice(-120),
+        pointMastery: state.pointMastery || {},
+        labState: src.labState,
+        simChoices: src.simChoices,
+        simResults: src.simResults,
+        ticketDrafts: src.ticketDrafts,
+        ticketRulePick: src.ticketRulePick,
+        ticketSubmitted: src.ticketSubmitted
       })
     );
   } catch (_) {}
+}
+
+function syncTeacherStudyStateToRoom() {
+  if (!state.isTeacher || !state.roomDoc?.isOpen || !state.activeRoomCode) return;
+  updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+    activeTab: ['SHIFT', 'STUDY', 'PROJECT', 'ARCADE'].includes(state.mainTab) ? state.mainTab : 'SHIFT',
+    studySubTab: state.studySubTab || 'EXAM',
+    unlimitedScope: state.unlimitedScope || 'COURSE',
+    unlimitedLessonCode: state.unlimitedLessonCode || '',
+    unlimitedPointIdx: typeof state.unlimitedPointIdx === 'number' ? state.unlimitedPointIdx : null,
+    updatedAt: new Date().toISOString()
+  }).catch(() => {});
+}
+
+function recordStudyAttempt(entry) {
+  const rec = {
+    courseCode: String(state.activeCourse || 'AIS215').toUpperCase(),
+    at: new Date().toISOString(),
+    ...entry
+  };
+  state.studyHistory = [...(state.studyHistory || []), rec].slice(-120);
+  persistLocal();
 }
 
 function activeElementIsInput() {
@@ -278,6 +441,8 @@ async function pingStudentPresence(extraFields = {}) {
     uid,
     displayName: (state.userProfile?.displayName || state.user.displayName || 'Trainee').slice(0, 75),
     traineeId: (state.userProfile?.traineeId || 'sla').slice(0, 36),
+    cohortId: (state.rosterEnrollment?.cohortId || state.userProfile?.cohortId || '').slice(0, 64),
+    cohortName: (state.rosterEnrollment?.cohortName || state.userProfile?.cohortName || '').slice(0, 40),
     online: true,
     currentStage: state.activePhase,
     stage1Done: !!(state.simResults[sc]?.slaPct >= 88),
@@ -302,14 +467,15 @@ document.addEventListener('visibilitychange', () => {
  * Subscribe to a Live Classroom Shift Room (Spark-Safe Single-Aggregator Pattern)
  */
 function connectToRoom(rawCode) {
-  const code = String(rawCode || '')
-    .trim()
-    .toUpperCase()
-    .replace(/[^A-Z0-9]/g, '');
+  const raw = String(rawCode || '').trim();
+  const isCohortId = raw.includes('_') || raw.includes('-');
+  const code = isCohortId
+    ? raw.toLowerCase().replace(/[^a-z0-9_-]/g, '')
+    : raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (!code) return;
   clearRoomListeners();
   state.activeRoomCode = code;
-  persistLocal();
+  if (!isCohortId) persistLocal();
 
   const roomRef = doc(db, 'rooms', code);
   let lastTwistId = null;
@@ -318,20 +484,123 @@ function connectToRoom(rawCode) {
   unsubRoom = onSnapshot(
     roomRef,
     (snap) => {
-      if (!snap.exists()) {
+      if (!snap.exists() || snap.data().isOpen === false) {
         state.roomDoc = null;
+        // Restore student's private study working state when live class ends
+        if (!state.isTeacher && state.privateWorkBackup) {
+          state.labState = state.privateWorkBackup.labState;
+          state.simChoices = state.privateWorkBackup.simChoices;
+          state.simResults = state.privateWorkBackup.simResults;
+          state.ticketDrafts = state.privateWorkBackup.ticketDrafts;
+          state.ticketRulePick = state.privateWorkBackup.ticketRulePick;
+          state.ticketSubmitted = state.privateWorkBackup.ticketSubmitted;
+          state.privateWorkBackup = null;
+          state.liveRunId = '';
+        }
         render();
         return;
       }
       const data = snap.data();
       state.roomDoc = data;
 
-      // Sync active session & phase across BOTH students AND dual teacher devices (Smartphone <-> Smartboard!)
-      const sesIdx = CURRICULUM.sessions.findIndex((s) => s.code === data.sessionCode);
+      // Fresh live activity slate when teacher starts class or taps "Reset Class Activities"
+      // (Never deletes student's private Study record or studyHistory!)
+      if (!state.isTeacher && data.liveRunId && data.liveRunId !== state.liveRunId) {
+        if (!state.privateWorkBackup) {
+          state.privateWorkBackup = {
+            labState: { ...state.labState },
+            simChoices: { ...state.simChoices },
+            simResults: { ...state.simResults },
+            ticketDrafts: { ...state.ticketDrafts },
+            ticketRulePick: { ...state.ticketRulePick },
+            ticketSubmitted: { ...state.ticketSubmitted }
+          };
+        }
+        state.liveRunId = data.liveRunId;
+        state.labState = {};
+        state.simChoices = {};
+        state.simResults = {};
+        state.ticketDrafts = {};
+        state.ticketRulePick = {};
+        state.ticketSubmitted = {};
+        state.lastSyncedUnlimitedKey = '';
+      }
+
+      // If this live room belongs to another course:
+      // - For teachers explicitly on a different course, detach the stale room instead of yanking them back!
+      // - For students (or when no course is selected yet), follow the room and sync the URL.
+      if (data.courseCode && findCourseByCode(data.courseCode) && data.courseCode.toUpperCase() !== String(state.activeCourse || '').toUpperCase()) {
+        if (state.isTeacher && state.activeCourse) {
+          clearRoomListeners();
+          state.roomDoc = null;
+          state.activeRoomCode = '';
+          persistLocal();
+          render();
+          return;
+        }
+        const roomCourse = data.courseCode.toUpperCase();
+        state.activeCourse = roomCourse;
+        try {
+          const targetPath = '/' + roomCourse.toLowerCase();
+          if (window.location.pathname.toLowerCase() !== targetPath) {
+            window.history.replaceState({ course: roomCourse }, '', targetPath);
+          }
+        } catch (_) {}
+        ensureCourseLoaded(roomCourse).then(() => {
+          const idx = getCur().sessions.findIndex((s) => s.code === data.sessionCode);
+          if (idx >= 0) state.sessionIdx = idx;
+          render();
+        });
+        return;
+      }
+
+      // Sync active lesson, tab, & step across BOTH students (locked when strictLock !== false) AND dual teacher devices
+      const sesIdx = getCur().sessions.findIndex((s) => s.code === data.sessionCode);
       if (sesIdx >= 0) {
         state.sessionIdx = sesIdx;
       }
-      if (data.phase && state.mainTab === 'SHIFT') {
+      if (!state.isTeacher && data.strictLock !== false) {
+        if (data.activeTab && ['SHIFT', 'STUDY', 'PROJECT', 'ARCADE'].includes(data.activeTab)) {
+          state.mainTab = data.activeTab;
+        }
+        if (data.phase) {
+          state.activePhase = data.phase;
+        }
+        if (data.studySubTab && ['EXAM', 'UNLIMITED', 'MOCK', 'RECORD'].includes(data.studySubTab)) {
+          state.studySubTab = data.studySubTab;
+        }
+        if (state.mainTab === 'STUDY' && state.studySubTab === 'UNLIMITED') {
+          const tScope = String(data.unlimitedScope || 'COURSE').trim().toUpperCase();
+          const normScope = tScope === 'ALL' ? 'COURSE' : ['LESSON', 'MIDTERM', 'FINAL', 'COURSE'].includes(tScope) ? tScope : 'COURSE';
+          const tLesson = String(data.unlimitedLessonCode || '');
+          const tPoint =
+            typeof data.unlimitedPointIdx === 'number' && Number.isInteger(data.unlimitedPointIdx) && data.unlimitedPointIdx >= 0
+              ? data.unlimitedPointIdx
+              : null;
+          const syncKey = `${normScope}|${tLesson}|${tPoint === null ? '' : tPoint}`;
+          if (syncKey !== state.lastSyncedUnlimitedKey || !state.unlimitedSet) {
+            const sessions = getCur()?.sessions || [];
+            const targetSes =
+              sessions.find((s) => s.code === tLesson) ||
+              sessions[state.sessionIdx] ||
+              sessions[0] ||
+              null;
+            state.lastSyncedUnlimitedKey = syncKey;
+            state.unlimitedScope = normScope;
+            state.unlimitedLessonCode = tLesson || targetSes?.code || '';
+            state.unlimitedPointIdx = normScope === 'LESSON' ? tPoint : null;
+            state.unlimitedRound = 0;
+            state.unlimitedPicks = {};
+            state.unlimitedSet = buildUnlimitedPracticeSet(getPractice150Q(), {
+              scope: normScope,
+              session: targetSes,
+              pillarIdx: normScope === 'LESSON' ? tPoint : null,
+              count: 5,
+              round: 0
+            });
+          }
+        }
+      } else if (data.phase && state.mainTab === 'SHIFT') {
         state.activePhase = data.phase;
       }
 
@@ -461,10 +730,324 @@ function connectToProjectSquad(squadId) {
 }
 
 // Subscribe to Auth State
+function subscribeCorridor() {
+  if (unsubCorridor) {
+    unsubCorridor();
+    unsubCorridor = null;
+  }
+  if (!state.user || !state.activeCourse) return;
+  const docId = getCorridorDocId();
+  unsubCorridor = onSnapshot(
+    doc(db, 'corridor', docId),
+    (snap) => {
+      if (snap.exists()) {
+        state.corridorDoc = snap.data();
+      } else if (state.isTeacher) {
+        setDoc(doc(db, 'corridor', docId), {
+          era: 1,
+          activeSession: getCur().sessions[0]?.code || 'L01',
+          throughputPerHr: 420,
+          coldChainIntegrity: 91.5,
+          zatcaClearancePct: 93.2,
+          sarSaved: 185000,
+          botsDeployed: 2,
+          overridesCaught: 8,
+          maxUnlockedIdx: 0,
+          updatedAt: new Date().toISOString()
+        }).catch(() => {});
+      }
+      if (!activeElementIsInput()) render();
+    },
+    () => {}
+  );
+}
+
+let unsubCohorts = null;
+
+function subscribeCohorts(courseCode) {
+  if (unsubCohorts) {
+    unsubCohorts();
+    unsubCohorts = null;
+  }
+  const code = String(courseCode || '').trim().toUpperCase();
+  if (!code) {
+    state.cohortsList = [];
+    return;
+  }
+  unsubCohorts = onSnapshot(
+    query(collection(db, 'cohorts'), where('courseCode', '==', code)),
+    (snap) => {
+      state.cohortsList = snap.docs.map((d) => ({ cohortId: d.id, ...d.data() }));
+      if (state.isTeacher && state.activeCohortId && !state.cohortsList.some((c) => c.cohortId === state.activeCohortId)) {
+        state.activeCohortId = '';
+      }
+      if (!activeElementIsInput()) render();
+    },
+    () => {}
+  );
+}
+
+async function refreshRosterStudents(courseCode = state.activeCourse) {
+  if (!state.isTeacher || !state.user || !courseCode) {
+    state.rosterStudents = [];
+    return;
+  }
+  try {
+    const code = String(courseCode).trim().toUpperCase();
+    const snap = await getDocs(collection(db, 'rosters', code, 'students'));
+    state.rosterStudents = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    render();
+  } catch (_) {
+    state.rosterStudents = [];
+  }
+}
+
+async function refreshStaffList() {
+  if (!state.isAdmin || !state.user) {
+    state.staffList = [];
+    return;
+  }
+  try {
+    const snap = await getDocs(collection(db, 'staff'));
+    state.staffList = snap.docs.map((d) => ({ id: d.id, ...d.data() })).filter((x) => x.active !== false);
+    render();
+  } catch (_) {
+    state.staffList = [];
+  }
+}
+
+async function refreshAdminAllRosters() {
+  if (!state.isAdmin || !state.user) {
+    state.adminAllStudents = [];
+    state.adminAllCohorts = [];
+    return;
+  }
+  try {
+    const codes = SLA_COURSES.map((c) => c.code.toUpperCase());
+    const [cohortsSnap, ...rosterSnaps] = await Promise.all([
+      getDocs(collection(db, 'cohorts')),
+      ...codes.map((code) => getDocs(collection(db, 'rosters', code, 'students')))
+    ]);
+    state.adminAllCohorts = cohortsSnap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    const merged = [];
+    rosterSnaps.forEach((snap, idx) => {
+      const code = codes[idx];
+      snap.docs.forEach((d) => {
+        const data = d.data() || {};
+        merged.push({
+          id: d.id,
+          ...data,
+          courseCode: data.courseCode || code
+        });
+      });
+    });
+    state.adminAllStudents = merged;
+    render();
+  } catch (err) {
+    state.adminMsg = err.message || 'Could not load rosters.';
+    state.adminMsgErr = true;
+    render();
+  }
+}
+
+async function commitRosterOps(ops) {
+  for (let i = 0; i < ops.length; i += 400) {
+    const batch = writeBatch(db);
+    for (const op of ops.slice(i, i + 400)) {
+      batch.set(op.ref, op.data);
+    }
+    await batch.commit();
+  }
+}
+
+async function syncCohortCounts(cohortIds) {
+  const uniqueIds = Array.from(new Set(cohortIds.filter(Boolean)));
+  if (!uniqueIds.length) return;
+  const counts = new Map();
+  for (const s of state.adminAllStudents || []) {
+    if (s.cohortId) counts.set(s.cohortId, (counts.get(s.cohortId) || 0) + 1);
+  }
+  const now = new Date().toISOString();
+  await Promise.all(
+    uniqueIds.map((cid) =>
+      updateDoc(doc(db, 'cohorts', cid), {
+        studentCount: Math.min(500, counts.get(cid) || 0),
+        updatedAt: now
+      }).catch(() => {})
+    )
+  );
+}
+
+async function refreshSubstitutes() {
+  if (!state.isMainTeacher || !state.user) {
+    state.substitutesList = [];
+    return;
+  }
+  try {
+    const snap = await getDocs(collection(db, 'substitutes'));
+    state.substitutesList = snap.docs.map((d) => ({ id: d.id, ...d.data() })).filter((x) => x.active !== false);
+    render();
+  } catch (_) {
+    state.substitutesList = [];
+  }
+}
+
+async function loadStudentEnrollmentsAndRoute() {
+  if (!state.user || state.isTeacher) return;
+  const email = state.user.email || '';
+  if (!email) {
+    state.studentEnrollments = [];
+    return;
+  }
+  state.enrollmentsLoading = true;
+  render();
+  try {
+    const enrollments = await findAllStudentEnrollments(
+      SLA_COURSES.map((c) => c.code),
+      email
+    );
+    state.studentEnrollments = enrollments;
+    // Auto-enter student's course when verified and sitting on `/`
+    if (!state.activeCourse && state.user.emailVerified && enrollments.length > 0) {
+      if (enrollments.length === 1) {
+        state.rosterEnrollment = enrollments[0];
+        window.AIS.selectCourse(enrollments[0].courseCode);
+        return;
+      }
+      // Multiple courses: jump straight into whichever cohort currently has Live Pacing active
+      const liveChecks = await Promise.all(
+        enrollments.map(async (enr) => {
+          if (!enr.cohortId) return null;
+          try {
+            const snap = await getDoc(doc(db, 'rooms', enr.cohortId));
+            return snap.exists() && snap.data().isOpen === true ? enr : null;
+          } catch (_) {
+            return null;
+          }
+        })
+      );
+      const liveOne = liveChecks.find(Boolean);
+      if (liveOne) {
+        state.rosterEnrollment = liveOne;
+        window.AIS.selectCourse(liveOne.courseCode);
+        return;
+      }
+    }
+  } finally {
+    state.enrollmentsLoading = false;
+    render();
+  }
+}
+
+async function verifyActiveCourseRoster(courseCode) {
+  const code = String(courseCode || '').trim().toUpperCase();
+  const meta = findCourseByCode(code);
+  if (!meta?.rosterLocked || state.isTeacher || !state.user) {
+    state.rosterEnrollment = null;
+    state.rosterChecking = false;
+    return;
+  }
+  state.rosterChecking = true;
+  render();
+  try {
+    const email = state.user.email || '';
+    const enrolled = await checkCourseRosterEnrollment(code, email);
+    state.rosterEnrollment = enrolled;
+    // Automatically follow the teacher's live cohort pacing room (no room code needed!)
+    if (enrolled?.cohortId) {
+      connectToRoom(enrolled.cohortId);
+    }
+  } finally {
+    state.rosterChecking = false;
+    if (state.user) subscribeCorridor();
+    render();
+  }
+}
+
+async function ensureCourseLoaded(courseCode) {
+  const code = String(courseCode || '').trim().toUpperCase();
+  if (!code) return null;
+  state.activeCohortId = state.activeCohortByCourse?.[code] || '';
+  state.rosterMsg = '';
+  subscribeCohorts(code);
+  if (isCourseLoaded(code)) {
+    await loadCourseBundle(code);
+    state.courseLoading = false;
+    state.courseLoadError = '';
+    const savedIdx = state.sessionIdxByCourse?.[code] ?? 0;
+    const maxLen = Math.max(1, getCur().sessions.length);
+    state.sessionIdx = Math.max(0, Math.min(savedIdx, maxLen - 1));
+    state.studyFilter.unit = 'ALL';
+    state.studyFilter.exam = 'ALL';
+    state.studyFilter.search = '';
+    if (state.user) {
+      subscribeCorridor();
+      if (state.isTeacher) {
+        refreshRosterStudents(code);
+        if (state.activeCohortId) connectToRoom(state.activeCohortId);
+      } else {
+        verifyActiveCourseRoster(code);
+      }
+    }
+    render();
+    return getCur();
+  }
+  state.courseLoading = true;
+  state.courseLoadError = '';
+  render();
+  try {
+    await loadCourseBundle(code);
+    state.courseLoading = false;
+    const savedIdx = state.sessionIdxByCourse?.[code] ?? 0;
+    const maxLen = Math.max(1, getCur().sessions.length);
+    state.sessionIdx = Math.max(0, Math.min(savedIdx, maxLen - 1));
+    state.studyFilter.unit = 'ALL';
+    state.studyFilter.exam = 'ALL';
+    state.studyFilter.search = '';
+    const sel = document.getElementById('glossLangSelect');
+    if (sel) sel.innerHTML = '';
+    if (state.user) {
+      subscribeCorridor();
+      if (state.isTeacher) {
+        refreshRosterStudents(code);
+        if (state.activeCohortId) connectToRoom(state.activeCohortId);
+      } else {
+        verifyActiveCourseRoster(code);
+      }
+    }
+    render();
+    return getCur();
+  } catch (err) {
+    state.courseLoading = false;
+    state.courseLoadError = err?.message || `Failed to load ${code}`;
+    return null;
+  } finally {
+    render();
+  }
+}
+
 onAuthStateChanged(auth, async (user) => {
   state.authReady = true;
   state.user = user;
-  state.isTeacher = !!(user && user.email === TEACHER_EMAIL) || state.localSandboxTeacher;
+  const emailLower = String(user?.email || '').trim().toLowerCase();
+  const isOwner = !!(user && emailLower === TEACHER_EMAIL.toLowerCase());
+  state.isAdmin = isOwner;
+  state.isMainTeacher = isOwner;
+  state.isSubstitute = false;
+  state.teacherCourses = [];
+  if (user && !isOwner && emailLower && user.emailVerified) {
+    const staff = await checkStaffAccount(emailLower);
+    if (staff) {
+      if (staff.role === 'admin') {
+        state.isAdmin = true;
+        state.isMainTeacher = true;
+      } else {
+        state.isSubstitute = true;
+        state.teacherCourses = staff.courses || [];
+      }
+    }
+  }
+  state.isTeacher = state.isAdmin || state.isSubstitute || state.localSandboxTeacher;
 
   if (unsubUser) {
     unsubUser();
@@ -477,29 +1060,9 @@ onAuthStateChanged(auth, async (user) => {
   clearRoomListeners();
 
   if (user) {
-    // Subscribe to Persistent 22-Session Saudi Corridor Digital Twin
-    unsubCorridor = onSnapshot(
-      doc(db, 'corridor', 'global'),
-      (snap) => {
-        if (snap.exists()) {
-          state.corridorDoc = snap.data();
-        } else if (state.isTeacher) {
-          setDoc(doc(db, 'corridor', 'global'), {
-            era: 1,
-            activeSession: 'L01',
-            throughputPerHr: 420,
-            coldChainIntegrity: 91.5,
-            zatcaClearancePct: 93.2,
-            sarSaved: 185000,
-            botsDeployed: 2,
-            overridesCaught: 8,
-            updatedAt: new Date().toISOString()
-          }).catch(() => {});
-        }
-        if (!activeElementIsInput()) render();
-      },
-      () => {}
-    );
+    if (state.activeCourse && isCourseLoaded(state.activeCourse)) {
+      subscribeCorridor();
+    }
 
     if (!state.isTeacher) {
       unsubUser = onSnapshot(doc(db, 'users', user.uid), (snap) => {
@@ -511,17 +1074,40 @@ onAuthStateChanged(auth, async (user) => {
           if (!activeElementIsInput()) render();
         }
       });
+      if (state.activeCourse) {
+        verifyActiveCourseRoster(state.activeCourse);
+      } else {
+        loadStudentEnrollmentsAndRoute();
+      }
+      loadMyExtraStudyProfileInternal();
+      if (state.extraStudyOpen) ensureExtraStudyLoaded();
     } else {
       window.AIS.refreshAllProjects();
       window.AIS.refreshOpenRooms();
-    }
-
-    if (state.activeRoomCode) {
-      connectToRoom(state.activeRoomCode);
+      if (state.isAdmin) refreshStaffList();
+      if (state.extraStudyOpen) {
+        ensureExtraStudyLoaded();
+        if (state.extraStudyTab === 'TRACKER') refreshExtraStudyTrackerInternal();
+      }
+      if (state.activeCourse) {
+        refreshRosterStudents(state.activeCourse);
+        if (state.activeCohortId) connectToRoom(state.activeCohortId);
+      }
     }
   } else {
     state.userProfile = null;
     state.activeProject = null;
+    state.rosterEnrollment = null;
+    state.studentEnrollments = [];
+    state.rosterStudents = [];
+    state.substitutesList = [];
+    state.staffList = [];
+    state.teacherCourses = [];
+    state.isAdmin = false;
+    state.adminViewOpen = false;
+    state.extraStudyProfile = null;
+    state.extraStudyAllStudents = [];
+    state.extraStudyOpen = false;
   }
 
   render();
@@ -538,10 +1124,11 @@ async function bumpCorridorTwin(deltas = {}) {
     botsDeployed: 2,
     overridesCaught: 8
   };
-  const ses = CURRICULUM.sessions[state.sessionIdx];
+  const ses = getCur().sessions[state.sessionIdx];
+  if (!ses) return;
   try {
     await setDoc(
-      doc(db, 'corridor', 'global'),
+      doc(db, 'corridor', getCorridorDocId()),
       {
         era: ses.era,
         activeSession: ses.code,
@@ -572,6 +1159,328 @@ window.AIS = {
     render();
   },
 
+  setStudentAuthSubTab(sub) {
+    state.studentAuthSubTab = sub;
+    state.authError = '';
+    render();
+  },
+
+  async handleRosterStudentAuth(isActivation) {
+    const studentNumber = document.getElementById('inpStudentNumber')?.value || '';
+    const pin = document.getElementById('inpPin')?.value || '';
+    const roomInput = (document.getElementById('inpJoinRoom')?.value || '').trim().toUpperCase();
+    const courseCode = state.activeCourse || '';
+
+    state.authBusy = true;
+    state.authError = '';
+    render();
+    try {
+      if (roomInput) state.activeRoomCode = roomInput;
+      const res = await slaRosterStudentAuth({
+        courseCode,
+        courseCodes: SLA_COURSES.map((c) => c.code),
+        studentNumber,
+        pin,
+        isActivation
+      });
+      state.rosterEnrollment = res.roster;
+      state.studentEnrollments = res.enrollments || (res.roster ? [res.roster] : []);
+      if (res.needsVerification) {
+        state.authError = '';
+      } else if (!state.activeCourse && state.studentEnrollments.length === 1) {
+        this.selectCourse(state.studentEnrollments[0].courseCode);
+      }
+      playTone('ok');
+    } catch (err) {
+      state.authError = err.message || 'Sign-in failed. Check your student number and 6-character PIN.';
+      playTone('err');
+    } finally {
+      state.authBusy = false;
+      render();
+    }
+  },
+
+  async handleResendVerification() {
+    state.authBusy = true;
+    state.authError = '';
+    render();
+    try {
+      await resendStudentVerification();
+      state.authError = 'Verification email sent! Check your @student.sla.edu.sa inbox.';
+      playTone('ok');
+    } catch (err) {
+      state.authError = err.message || 'Could not resend email right now. Wait a minute and try again.';
+      playTone('err');
+    } finally {
+      state.authBusy = false;
+      render();
+    }
+  },
+
+  async handleRefreshVerification() {
+    state.authBusy = true;
+    state.authError = '';
+    render();
+    try {
+      const ok = await refreshEmailVerificationStatus();
+      if (!ok) {
+        state.authError = 'Email not verified yet. Open the link in your @student.sla.edu.sa inbox first.';
+        playTone('warn');
+      } else {
+        playTone('ok');
+        if (!state.activeCourse) {
+          await loadStudentEnrollmentsAndRoute();
+        }
+      }
+    } catch (err) {
+      state.authError = err.message || 'Could not check status.';
+    } finally {
+      state.authBusy = false;
+      render();
+    }
+  },
+
+  // Teacher Cohort & Preloaded Roster Actions
+  async createCohort() {
+    if (!state.isTeacher || !state.activeCourse) return;
+    const rawName = (document.getElementById('newCohortNameInput')?.value || '').trim().replace(/\s+/g, ' ');
+    if (rawName.length < 2) {
+      state.rosterMsg = 'Enter a cohort name (e.g. C16 M1).';
+      state.rosterMsgErr = true;
+      render();
+      return;
+    }
+    const courseCode = state.activeCourse.toUpperCase();
+    const slug = rawName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const cohortId = `${courseCode.toLowerCase()}_${slug}`;
+    try {
+      await setDoc(doc(db, 'cohorts', cohortId), {
+        cohortId,
+        courseCode,
+        cohortName: rawName.slice(0, 40),
+        studentCount: 0,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      });
+      state.activeCohortId = cohortId;
+      state.activeCohortByCourse = { ...(state.activeCohortByCourse || {}), [courseCode]: cohortId };
+      persistLocal();
+      state.rosterMsg = `Created cohort "${rawName}".`;
+      state.rosterMsgErr = false;
+      subscribeCorridor();
+      playTone('ok');
+    } catch (err) {
+      state.rosterMsg = err.message || 'Could not create cohort.';
+      state.rosterMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  selectTeacherCohort(cohortId) {
+    const courseCode = (state.activeCourse || 'AIS215').toUpperCase();
+    state.activeCohortId = cohortId || '';
+    state.activeCohortByCourse = { ...(state.activeCohortByCourse || {}), [courseCode]: state.activeCohortId };
+    state.rosterMsg = '';
+    persistLocal();
+    subscribeCorridor();
+    if (state.activeCohortId) {
+      connectToRoom(state.activeCohortId);
+    } else {
+      clearRoomListeners();
+      state.roomDoc = null;
+    }
+    render();
+  },
+
+  async addSubstituteTeacher() {
+    if (!state.isMainTeacher) return;
+    const email = (document.getElementById('subEmailInput')?.value || '').trim().toLowerCase();
+    const displayName = (document.getElementById('subNameInput')?.value || '').trim();
+    if (!email || !email.includes('@') || displayName.length < 2) {
+      state.subMsg = 'Enter a valid Google email and name.';
+      state.subMsgErr = true;
+      render();
+      return;
+    }
+    try {
+      await setDoc(doc(db, 'substitutes', email), {
+        email,
+        displayName: displayName.slice(0, 100),
+        active: true,
+        addedBy: state.user.email || TEACHER_EMAIL,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      });
+      await refreshSubstitutes();
+      state.subMsg = `Added substitute teacher: ${displayName}.`;
+      state.subMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.subMsg = err.message || 'Could not add substitute teacher.';
+      state.subMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async removeSubstituteTeacher(email) {
+    if (!state.isMainTeacher || !email) return;
+    try {
+      await deleteDoc(doc(db, 'substitutes', email.toLowerCase()));
+      await refreshSubstitutes();
+      state.subMsg = `Removed ${email}.`;
+      state.subMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.subMsg = err.message || 'Could not remove substitute.';
+      state.subMsgErr = true;
+    }
+    render();
+  },
+
+  async deleteCohort(cohortId, cohortName) {
+    if (!state.isTeacher || !cohortId) return;
+    if (!window.confirm(`Delete cohort "${cohortName}"? Students in this cohort will need to be re-assigned.`)) return;
+    try {
+      await deleteDoc(doc(db, 'cohorts', cohortId));
+      if (state.activeCohortId === cohortId) state.activeCohortId = '';
+      state.rosterMsg = `Deleted cohort "${cohortName}".`;
+      state.rosterMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.rosterMsg = err.message || 'Could not delete cohort.';
+      state.rosterMsgErr = true;
+    }
+    render();
+  },
+
+  loadRosterCsvFile(inputEl) {
+    const file = inputEl?.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const box = document.getElementById('bulkRosterTextarea');
+      if (box) box.value = String(reader.result || '');
+    };
+    reader.readAsText(file);
+  },
+
+  async bulkImportRoster() {
+    if (!state.isTeacher || !state.activeCourse || !state.activeCohortId) return;
+    const cohort = state.cohortsList.find((c) => c.cohortId === state.activeCohortId);
+    if (!cohort) return;
+    const raw = document.getElementById('bulkRosterTextarea')?.value || '';
+    const parsed = parseBulkRosterText(raw);
+    if (!parsed.length) {
+      state.rosterMsg = 'No valid rows found. Use format: StudentNumber, Full Name';
+      state.rosterMsgErr = true;
+      render();
+      return;
+    }
+    const courseCode = state.activeCourse.toUpperCase();
+    try {
+      for (let i = 0; i < parsed.length; i += 400) {
+        const batch = writeBatch(db);
+        parsed.slice(i, i + 400).forEach((s) => {
+          batch.set(doc(db, 'rosters', courseCode, 'students', s.email), {
+            courseCode,
+            cohortId: cohort.cohortId,
+            cohortName: cohort.cohortName,
+            studentNumber: s.studentNumber,
+            fullName: s.fullName,
+            email: s.email,
+            active: true,
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString()
+          });
+        });
+        await batch.commit();
+      }
+      await refreshRosterStudents(courseCode);
+      const cnt = state.rosterStudents.filter((s) => s.cohortId === cohort.cohortId).length;
+      await updateDoc(doc(db, 'cohorts', cohort.cohortId), {
+        studentCount: cnt,
+        updatedAt: new Date().toISOString()
+      }).catch(() => {});
+      state.rosterMsg = `Preloaded ${parsed.length} student(s) into ${cohort.cohortName}.`;
+      state.rosterMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.rosterMsg = err.message || 'Bulk preload failed.';
+      state.rosterMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async addSingleRosterStudent() {
+    if (!state.isTeacher || !state.activeCourse || !state.activeCohortId) return;
+    const cohort = state.cohortsList.find((c) => c.cohortId === state.activeCohortId);
+    if (!cohort) return;
+    const rawNum = document.getElementById('singleStudentNum')?.value || '';
+    const fullName = (document.getElementById('singleStudentName')?.value || '').trim();
+    const parsed = parseBulkRosterText(`${rawNum}, ${fullName}`);
+    if (!parsed.length) {
+      state.rosterMsg = 'Enter a valid Student Number and Full Name.';
+      state.rosterMsgErr = true;
+      render();
+      return;
+    }
+    const s = parsed[0];
+    const courseCode = state.activeCourse.toUpperCase();
+    try {
+      await setDoc(doc(db, 'rosters', courseCode, 'students', s.email), {
+        courseCode,
+        cohortId: cohort.cohortId,
+        cohortName: cohort.cohortName,
+        studentNumber: s.studentNumber,
+        fullName: s.fullName,
+        email: s.email,
+        active: true,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      });
+      await refreshRosterStudents(courseCode);
+      const cnt = state.rosterStudents.filter((x) => x.cohortId === cohort.cohortId).length;
+      await updateDoc(doc(db, 'cohorts', cohort.cohortId), {
+        studentCount: cnt,
+        updatedAt: new Date().toISOString()
+      }).catch(() => {});
+      state.rosterMsg = `Added ${s.fullName} (${s.studentNumber}) to ${cohort.cohortName}.`;
+      state.rosterMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.rosterMsg = err.message || 'Could not add student.';
+      state.rosterMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async removeRosterStudent(email, cohortId) {
+    if (!state.isTeacher || !state.activeCourse || !email) return;
+    const courseCode = state.activeCourse.toUpperCase();
+    try {
+      await deleteDoc(doc(db, 'rosters', courseCode, 'students', email.toLowerCase()));
+      await refreshRosterStudents(courseCode);
+      if (cohortId) {
+        const cnt = state.rosterStudents.filter((x) => x.cohortId === cohortId).length;
+        await updateDoc(doc(db, 'cohorts', cohortId), {
+          studentCount: cnt,
+          updatedAt: new Date().toISOString()
+        }).catch(() => {});
+      }
+      state.rosterMsg = `Removed ${email}.`;
+      state.rosterMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.rosterMsg = err.message || 'Could not remove student.';
+      state.rosterMsgErr = true;
+    }
+    render();
+  },
+
   async handleStudentAuth(isNew) {
     const traineeId = document.getElementById('inpTraineeId')?.value || '';
     const pin = document.getElementById('inpPin')?.value || '';
@@ -594,16 +1503,423 @@ window.AIS = {
     }
   },
 
+  openAdminPanel() {
+    if (!state.isAdmin) return;
+    state.adminViewOpen = true;
+    state.adminMsg = '';
+    refreshStaffList();
+    refreshAdminAllRosters();
+    render();
+  },
+
+  closeAdminPanel() {
+    state.adminViewOpen = false;
+    state.adminMsg = '';
+    render();
+  },
+
+  setAdminTab(tab) {
+    state.adminTab = tab === 'STUDENTS' ? 'STUDENTS' : 'STAFF';
+    state.adminMsg = '';
+    if (state.adminTab === 'STUDENTS' && !state.adminAllStudents.length) {
+      refreshAdminAllRosters();
+    }
+    render();
+  },
+
+  refreshAdminAllRosters() {
+    return refreshAdminAllRosters();
+  },
+
+  toggleAllAdminCourses(selectAll) {
+    document.querySelectorAll('input[name="admStudentCourse"]').forEach((el) => {
+      el.checked = !!selectAll;
+    });
+  },
+
+  loadAdminRosterFile(inputEl) {
+    const file = inputEl?.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const box = document.getElementById('admBulkRosterTextarea');
+      if (box) box.value = String(reader.result || '');
+      this.previewAdminRoster();
+    };
+    reader.readAsText(file);
+  },
+
+  downloadRosterTemplate() {
+    const csv = [
+      'Cohort,Student Number,Full Name',
+      'C16 M1,JD2616049,Mohammed Majed',
+      'C16 M2,JD2616023,Ibrahim Alnamlah'
+    ].join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'SLA_Students_Template.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  },
+
+  previewAdminRoster() {
+    const preview = document.getElementById('adminRosterPreview');
+    if (!preview) return;
+    const raw = document.getElementById('admBulkRosterTextarea')?.value || '';
+    const defaultCohort = document.getElementById('admDefaultCohort')?.value || '';
+    const rows = parseBulkRosterText(raw, defaultCohort);
+    if (!rows.length) {
+      preview.style.color = 'var(--muted)';
+      preview.textContent = 'Paste rows or load a CSV file to see a live count before uploading.';
+      return;
+    }
+    const summary = summarizeParsedRoster(rows);
+    const cohortText = summary.cohorts.length
+      ? `${summary.cohorts.length} cohort${summary.cohorts.length === 1 ? '' : 's'} (${summary.cohorts.slice(0, 6).join(', ')}${summary.cohorts.length > 6 ? ', …' : ''})`
+      : 'no cohort detected';
+    if (summary.missingCohortCount > 0) {
+      preview.style.color = '#991B1B';
+      preview.textContent = `Parsed ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText} — ⚠ ${summary.missingCohortCount} row(s) missing a cohort. Fill "Default Cohort" or add a Cohort column.`;
+    } else {
+      preview.style.color = '#065F46';
+      preview.textContent = `Ready: ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText}.`;
+    }
+  },
+
+  async adminBulkUploadStudents() {
+    if (!state.isAdmin || state.adminBusy) return;
+    const courseCodes = Array.from(document.querySelectorAll('input[name="admStudentCourse"]:checked')).map((el) =>
+      String(el.value).toUpperCase()
+    );
+    if (!courseCodes.length) {
+      state.adminMsg = 'Select at least 1 course to enroll students into.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    const raw = document.getElementById('admBulkRosterTextarea')?.value || '';
+    const defaultCohort = document.getElementById('admDefaultCohort')?.value || '';
+    const rows = parseBulkRosterText(raw, defaultCohort);
+    if (!rows.length) {
+      state.adminMsg = 'No valid student rows found. Use: Cohort, Student Number, Full Name';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    const summary = summarizeParsedRoster(rows);
+    if (summary.missingCohortCount > 0) {
+      state.adminMsg = `${summary.missingCohortCount} row(s) are missing a cohort. Enter a Default Cohort or include a Cohort column.`;
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+
+    state.adminBusy = true;
+    state.adminMsg = '';
+    render();
+    try {
+      const now = new Date().toISOString();
+      const ops = [];
+      const affectedCohortIds = [];
+      const seenCohorts = new Set();
+
+      for (const code of courseCodes) {
+        for (const r of rows) {
+          const cohortId = makeCohortId(code, r.cohortName);
+          if (!seenCohorts.has(cohortId)) {
+            seenCohorts.add(cohortId);
+            affectedCohortIds.push(cohortId);
+            ops.push({
+              ref: doc(db, 'cohorts', cohortId),
+              data: {
+                cohortId,
+                courseCode: code,
+                cohortName: r.cohortName.slice(0, 40),
+                studentCount: 0,
+                createdAt: now,
+                updatedAt: now
+              }
+            });
+          }
+          ops.push({
+            ref: doc(db, 'rosters', code, 'students', r.email),
+            data: {
+              courseCode: code,
+              cohortId,
+              cohortName: r.cohortName.slice(0, 40),
+              studentNumber: r.studentNumber.slice(0, 40),
+              fullName: r.fullName.slice(0, 100),
+              email: r.email.slice(0, 120),
+              active: true,
+              createdAt: now,
+              updatedAt: now
+            }
+          });
+        }
+      }
+
+      await commitRosterOps(ops);
+      await refreshAdminAllRosters();
+      await syncCohortCounts(affectedCohortIds);
+      if (state.activeCourse && courseCodes.includes(state.activeCourse.toUpperCase())) {
+        refreshRosterStudents(state.activeCourse);
+      }
+      state.adminMsg = `Enrolled ${summary.count} student(s) across ${summary.cohorts.length} cohort(s) into ${courseCodes.join(', ')}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Bulk enrollment failed.';
+      state.adminMsgErr = true;
+      playTone('err');
+    } finally {
+      state.adminBusy = false;
+      render();
+    }
+  },
+
+  async adminCopyCohortToCourses() {
+    if (!state.isAdmin || state.adminBusy) return;
+    const cohortName = String(document.getElementById('admCopyCohortSelect')?.value || '').trim();
+    const targetCourses = Array.from(document.querySelectorAll('input[name="admCopyCourse"]:checked')).map((el) =>
+      String(el.value).toUpperCase()
+    );
+    if (!cohortName || !targetCourses.length) {
+      state.adminMsg = 'Pick a cohort and check at least 1 target course.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    const uniqueStudents = new Map();
+    for (const s of state.adminAllStudents || []) {
+      if (s.cohortName === cohortName && s.email) {
+        uniqueStudents.set(s.email.toLowerCase(), {
+          email: s.email.toLowerCase(),
+          studentNumber: s.studentNumber,
+          fullName: s.fullName,
+          cohortName
+        });
+      }
+    }
+    const rows = Array.from(uniqueStudents.values());
+    if (!rows.length) {
+      state.adminMsg = `No students found in cohort "${cohortName}".`;
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+
+    state.adminBusy = true;
+    state.adminMsg = '';
+    render();
+    try {
+      const now = new Date().toISOString();
+      const ops = [];
+      const affectedCohortIds = [];
+      for (const code of targetCourses) {
+        const cohortId = makeCohortId(code, cohortName);
+        affectedCohortIds.push(cohortId);
+        ops.push({
+          ref: doc(db, 'cohorts', cohortId),
+          data: {
+            cohortId,
+            courseCode: code,
+            cohortName: cohortName.slice(0, 40),
+            studentCount: 0,
+            createdAt: now,
+            updatedAt: now
+          }
+        });
+        for (const r of rows) {
+          ops.push({
+            ref: doc(db, 'rosters', code, 'students', r.email),
+            data: {
+              courseCode: code,
+              cohortId,
+              cohortName: cohortName.slice(0, 40),
+              studentNumber: String(r.studentNumber || '').slice(0, 40),
+              fullName: String(r.fullName || '').slice(0, 100),
+              email: r.email.slice(0, 120),
+              active: true,
+              createdAt: now,
+              updatedAt: now
+            }
+          });
+        }
+      }
+      await commitRosterOps(ops);
+      await refreshAdminAllRosters();
+      await syncCohortCounts(affectedCohortIds);
+      if (state.activeCourse && targetCourses.includes(state.activeCourse.toUpperCase())) {
+        refreshRosterStudents(state.activeCourse);
+      }
+      state.adminMsg = `Enrolled ${cohortName} (${rows.length} students) into ${targetCourses.join(', ')}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not copy cohort.';
+      state.adminMsgErr = true;
+      playTone('err');
+    } finally {
+      state.adminBusy = false;
+      render();
+    }
+  },
+
+  async adminRemoveStudentEnrollment(email, courseCode) {
+    if (!state.isAdmin || !email || !courseCode) return;
+    const em = email.toLowerCase();
+    const code = courseCode.toUpperCase();
+    const existing = (state.adminAllStudents || []).find(
+      (s) => s.email?.toLowerCase() === em && s.courseCode === code
+    );
+    try {
+      await deleteDoc(doc(db, 'rosters', code, 'students', em));
+      await refreshAdminAllRosters();
+      if (existing?.cohortId) await syncCohortCounts([existing.cohortId]);
+      if (state.activeCourse && state.activeCourse.toUpperCase() === code) {
+        refreshRosterStudents(code);
+      }
+      state.adminMsg = `Removed ${em} from ${code}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not remove student.';
+      state.adminMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async adminRemoveStudentAllCourses(email) {
+    if (!state.isAdmin || !email) return;
+    const em = email.toLowerCase();
+    const matches = (state.adminAllStudents || []).filter((s) => s.email?.toLowerCase() === em);
+    if (!matches.length) return;
+    if (!window.confirm(`Remove ${em} from ALL ${matches.length} course(s)?`)) return;
+    try {
+      const affectedCohortIds = matches.map((m) => m.cohortId).filter(Boolean);
+      await Promise.all(
+        matches.map((m) => deleteDoc(doc(db, 'rosters', m.courseCode.toUpperCase(), 'students', em)))
+      );
+      await refreshAdminAllRosters();
+      await syncCohortCounts(affectedCohortIds);
+      if (state.activeCourse && matches.some((m) => m.courseCode === state.activeCourse.toUpperCase())) {
+        refreshRosterStudents(state.activeCourse);
+      }
+      state.adminMsg = `Removed ${em} from ${matches.length} course(s).`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not remove student.';
+      state.adminMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  setAdminStudentFilter(key, value) {
+    if (key === 'search') state.adminStudentSearch = String(value || '');
+    else if (key === 'course') state.adminStudentCourseFilter = String(value || 'ALL');
+    else if (key === 'cohort') state.adminStudentCohortFilter = String(value || 'ALL');
+    render();
+    if (key === 'search') {
+      const inp = document.getElementById('admStudentSearchInput');
+      if (inp) {
+        inp.focus();
+        const len = inp.value.length;
+        try {
+          inp.setSelectionRange(len, len);
+        } catch (_) {}
+      }
+    }
+  },
+
+  setAdminRolePick(role) {
+    state.adminRolePick = role === 'admin' ? 'admin' : 'teacher';
+    render();
+  },
+
+  async saveStaffMember() {
+    if (!state.isAdmin) return;
+    const email = (document.getElementById('admEmailInput')?.value || '').trim().toLowerCase();
+    const displayName = (document.getElementById('admNameInput')?.value || '').trim();
+    const role = document.getElementById('admRoleSelect')?.value === 'admin' ? 'admin' : 'teacher';
+    const checkedCourses = Array.from(document.querySelectorAll('input[name="admCourse"]:checked')).map((el) =>
+      String(el.value).toUpperCase()
+    );
+    if (!email || !email.includes('@') || displayName.length < 2) {
+      state.adminMsg = 'Enter a valid Google email and name.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    if (role === 'teacher' && !checkedCourses.length) {
+      state.adminMsg = 'Select at least 1 course for this Teacher.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    try {
+      await setDoc(doc(db, 'staff', email), {
+        email,
+        displayName: displayName.slice(0, 100),
+        role,
+        courses: role === 'admin' ? [] : checkedCourses,
+        active: true,
+        addedBy: state.user?.email || TEACHER_EMAIL,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+      });
+      await refreshStaffList();
+      state.adminMsg = `Saved ${displayName} as ${role === 'admin' ? 'Admin' : `Teacher (${checkedCourses.join(', ')})`}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not save staff member.';
+      state.adminMsgErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async removeStaffMember(email) {
+    if (!state.isAdmin || !email) return;
+    if (!window.confirm(`Remove staff access for ${email}?`)) return;
+    try {
+      await deleteDoc(doc(db, 'staff', email.toLowerCase()));
+      await refreshStaffList();
+      state.adminMsg = `Removed ${email}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not remove staff member.';
+      state.adminMsgErr = true;
+    }
+    render();
+  },
+
   async handleTeacherGoogleAuth() {
     state.authBusy = true;
     state.authError = '';
     render();
     try {
-      const u = await teacherGoogleLogin();
-      if (u.email !== TEACHER_EMAIL) {
-        state.authError = `Signed in as ${u.email}. Note: Instructor Smartboard write authority is configured for ${TEACHER_EMAIL}.`;
+      const res = await teacherGoogleLogin();
+      const u = res.user;
+      if (!res.isTeacher) {
+        state.authError = `${u.email} is not authorized as a teacher or admin. Ask the platform admin (${TEACHER_EMAIL}) to add your email.`;
+        playTone('err');
+      } else {
+        state.isAdmin = !!res.isAdmin;
+        state.isMainTeacher = !!res.isAdmin;
+        state.isSubstitute = !res.isAdmin;
+        state.teacherCourses = res.courses || [];
+        state.isTeacher = true;
+        playTone('ok');
       }
-      playTone('ok');
     } catch (err) {
       state.authError = err.message || 'Google Sign-In cancelled or blocked by popup blocker.';
       playTone('err');
@@ -629,8 +1945,26 @@ window.AIS = {
   },
 
   async handleSignOut() {
+    // Release cohort live lock cleanly when teacher signs out so students return to Free Study Mode
+    if (state.isTeacher && state.roomDoc?.isOpen && state.activeRoomCode) {
+      try {
+        await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+          isOpen: false,
+          'arena.roundOpen': false,
+          updatedAt: new Date().toISOString()
+        });
+      } catch (_) {}
+    }
     clearRoomListeners();
     state.localSandboxTeacher = false;
+    state.isMainTeacher = false;
+    state.isSubstitute = false;
+    state.activeCourse = null;
+    try {
+      if (window.location.pathname !== '/') {
+        window.history.pushState({ course: null }, '', '/');
+      }
+    } catch (_) {}
     await signOut(auth);
     render();
   },
@@ -652,11 +1986,563 @@ window.AIS = {
     render();
   },
 
+  setStudySubTab(tab) {
+    if (!state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false) {
+      playTone('err');
+      return;
+    }
+    const allowed = new Set(['EXAM', 'UNLIMITED', 'MOCK', 'RECORD']);
+    state.studySubTab = allowed.has(tab) ? tab : 'EXAM';
+    if (state.studySubTab === 'UNLIMITED' && !state.unlimitedSet) {
+      this.generateUnlimitedPractice(state.unlimitedScope || 'COURSE');
+      return;
+    }
+    syncTeacherStudyStateToRoom();
+    render();
+  },
+
+  openUnlimitedPractice() {
+    if (!state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false) {
+      if (state.mainTab === 'STUDY' && state.studySubTab === 'UNLIMITED') {
+        this.generateUnlimitedPractice();
+      } else {
+        playTone('err');
+      }
+      return;
+    }
+    const curSes = getCurriculum()?.sessions?.[state.sessionIdx];
+    state.mainTab = 'STUDY';
+    state.studySubTab = 'UNLIMITED';
+    state.unlimitedLessonCode = curSes?.code || '';
+    state.unlimitedPointIdx = null;
+    state.unlimitedRound = 0;
+    this.generateUnlimitedPractice('LESSON');
+  },
+
+  setUnlimitedLesson(lessonCode) {
+    if (!state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false) {
+      playTone('err');
+      return;
+    }
+    state.unlimitedLessonCode = String(lessonCode || '');
+    state.unlimitedPointIdx = null;
+    state.unlimitedRound = 0;
+    this.generateUnlimitedPractice('LESSON');
+  },
+
+  setUnlimitedPoint(val) {
+    if (!state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false) {
+      playTone('err');
+      return;
+    }
+    const clean = String(val ?? '').trim();
+    state.unlimitedPointIdx = clean === '' ? null : Number(clean);
+    state.unlimitedRound = 0;
+    this.generateUnlimitedPractice('LESSON');
+  },
+
+  generateUnlimitedPractice(scopeArg = null) {
+    const isLockedStudent = !state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
+    let normalized;
+    let switchingScope = false;
+
+    if (isLockedStudent) {
+      const roomScope = String(state.roomDoc.unlimitedScope || state.unlimitedScope || 'COURSE').trim().toUpperCase();
+      normalized = roomScope === 'ALL' ? 'COURSE' : ['LESSON', 'MIDTERM', 'FINAL', 'COURSE'].includes(roomScope) ? roomScope : 'COURSE';
+      state.unlimitedScope = normalized;
+      state.unlimitedLessonCode = String(state.roomDoc.unlimitedLessonCode || state.unlimitedLessonCode || '');
+      state.unlimitedPointIdx =
+        normalized === 'LESSON' && typeof state.roomDoc.unlimitedPointIdx === 'number'
+          ? state.roomDoc.unlimitedPointIdx
+          : null;
+    } else {
+      const raw = String(scopeArg ?? state.unlimitedScope ?? 'COURSE').trim().toUpperCase();
+      normalized = raw === 'ALL' ? 'COURSE' : ['LESSON', 'MIDTERM', 'FINAL', 'COURSE'].includes(raw) ? raw : 'COURSE';
+      switchingScope = scopeArg !== null && normalized !== state.unlimitedScope;
+      state.unlimitedScope = normalized;
+      if (switchingScope && normalized !== 'LESSON') {
+        state.unlimitedPointIdx = null;
+      }
+    }
+
+    const sessions = getCurriculum()?.sessions || [];
+    const targetSes =
+      sessions.find((s) => s.code === state.unlimitedLessonCode) ||
+      sessions[state.sessionIdx] ||
+      sessions[0] ||
+      null;
+    if (normalized === 'LESSON' && targetSes?.code) {
+      state.unlimitedLessonCode = targetSes.code;
+    }
+    const nextRound = switchingScope ? 0 : Number(state.unlimitedRound || 0) + 1;
+    state.unlimitedRound = nextRound;
+    state.unlimitedSet = buildUnlimitedPracticeSet(getPractice150Q(), {
+      scope: normalized,
+      session: targetSes,
+      pillarIdx: normalized === 'LESSON' ? state.unlimitedPointIdx : null,
+      count: 5,
+      round: nextRound
+    });
+    state.unlimitedPicks = {};
+    if (state.isTeacher && state.roomDoc?.isOpen && state.mainTab === 'STUDY' && state.studySubTab === 'UNLIMITED') {
+      syncTeacherStudyStateToRoom();
+    }
+    playTone('click');
+    render();
+  },
+
+  // --- 🎯 SINGLE-POINT FOCUS STUDIO ACTIONS ---
+  openFocusPoint(idx) {
+    const ses = getCur()?.sessions?.[state.sessionIdx];
+    const pillars = ses?.stage1?.pillars || [];
+    const num = Number(idx);
+    if (!ses || !Number.isInteger(num) || num < 0 || num >= pillars.length) return;
+    const fKey = `${ses.code}_${num}`;
+    state.focusPointIdx[ses.code] = num;
+    if (!state.focusDrill[fKey] || !Array.isArray(state.focusDrill[fKey].items) || !state.focusDrill[fKey].items.length) {
+      state.focusDrill[fKey] = {
+        round: 0,
+        items: buildSinglePointDrill(ses, num, getPractice150Q(), { round: 0, count: 4 }),
+        picks: {}
+      };
+    }
+    playTone('click');
+    render();
+  },
+
+  closeFocusPoint() {
+    const ses = getCur()?.sessions?.[state.sessionIdx];
+    if (!ses) return;
+    state.focusPointIdx[ses.code] = null;
+    playTone('click');
+    render();
+  },
+
+  refreshFocusDrill() {
+    const ses = getCur()?.sessions?.[state.sessionIdx];
+    if (!ses) return;
+    const pillars = ses.stage1?.pillars || [];
+    const roomFocusRaw =
+      state.roomDoc &&
+      state.roomDoc.phase === 'BRIEFING' &&
+      typeof state.roomDoc.focusPointIdx === 'number' &&
+      state.roomDoc.focusPointIdx >= 0 &&
+      state.roomDoc.focusPointIdx < pillars.length
+        ? state.roomDoc.focusPointIdx
+        : null;
+    const idx =
+      !state.isTeacher && roomFocusRaw !== null && state.roomDoc?.strictLock !== false
+        ? roomFocusRaw
+        : typeof state.focusPointIdx[ses.code] === 'number'
+          ? state.focusPointIdx[ses.code]
+          : roomFocusRaw;
+    if (idx === null || !pillars[idx]) return;
+    const fKey = `${ses.code}_${idx}`;
+    const prevRound = Number(state.focusDrill[fKey]?.round || 0);
+    const nextRound = prevRound + 1;
+    state.focusDrill[fKey] = {
+      round: nextRound,
+      items: buildSinglePointDrill(ses, idx, getPractice150Q(), { round: nextRound, count: 4 }),
+      picks: {}
+    };
+    playTone('click');
+    render();
+  },
+
+  pickFocusAnswer(qIdx, optIdx) {
+    const ses = getCur()?.sessions?.[state.sessionIdx];
+    if (!ses) return;
+    const pillars = ses.stage1?.pillars || [];
+    const roomFocusRaw =
+      state.roomDoc &&
+      state.roomDoc.phase === 'BRIEFING' &&
+      typeof state.roomDoc.focusPointIdx === 'number' &&
+      state.roomDoc.focusPointIdx >= 0 &&
+      state.roomDoc.focusPointIdx < pillars.length
+        ? state.roomDoc.focusPointIdx
+        : null;
+    const idx =
+      !state.isTeacher && roomFocusRaw !== null && state.roomDoc?.strictLock !== false
+        ? roomFocusRaw
+        : typeof state.focusPointIdx[ses.code] === 'number'
+          ? state.focusPointIdx[ses.code]
+          : roomFocusRaw;
+    if (idx === null) return;
+    const fKey = `${ses.code}_${idx}`;
+    const drill = state.focusDrill[fKey];
+    if (!drill || drill.picks[qIdx] !== undefined || !drill.items[qIdx]) return;
+    drill.picks[qIdx] = optIdx;
+    playTone(optIdx === drill.items[qIdx].answer ? 'ok' : 'err');
+    render();
+  },
+
+  togglePointMastery(sc, idx) {
+    const fKey = `${sc}_${idx}`;
+    state.pointMastery[fKey] = !state.pointMastery[fKey];
+    playTone(state.pointMastery[fKey] ? 'ok' : 'click');
+    persistLocal();
+    render();
+  },
+
+  async setRoomFocusPoint(idxOrNull) {
+    if (!state.isTeacher || !state.roomDoc) return;
+    const ses = getCur()?.sessions?.[state.sessionIdx];
+    const nextIdx =
+      idxOrNull === null || idxOrNull === undefined || idxOrNull === ''
+        ? null
+        : Number(idxOrNull);
+    if (nextIdx !== null && ses) {
+      const pillars = ses.stage1?.pillars || [];
+      if (!Number.isInteger(nextIdx) || nextIdx < 0 || nextIdx >= pillars.length) return;
+      state.focusPointIdx[ses.code] = nextIdx;
+      const fKey = `${ses.code}_${nextIdx}`;
+      if (!state.focusDrill[fKey]?.items?.length) {
+        state.focusDrill[fKey] = {
+          round: 0,
+          items: buildSinglePointDrill(ses, nextIdx, getPractice150Q(), { round: 0, count: 4 }),
+          picks: {}
+        };
+      }
+      state.activePhase = 'BRIEFING';
+    } else if (ses) {
+      state.focusPointIdx[ses.code] = null;
+    }
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      phase: 'BRIEFING',
+      focusPointIdx: nextIdx,
+      updatedAt: new Date().toISOString()
+    });
+    playTone('ok');
+    render();
+  },
+
+  pickUnlimitedAnswer(qIdx, optIdx) {
+    if (!state.unlimitedSet || state.unlimitedPicks[qIdx] !== undefined) return;
+    state.unlimitedPicks[qIdx] = optIdx;
+    const q = state.unlimitedSet[qIdx];
+    playTone(optIdx === q.answer ? 'ok' : 'err');
+    render();
+  },
+
+  startOnlineMockExam(examType = 'Midterm') {
+    if (mockTickTimer) clearInterval(mockTickTimer);
+    state.mockExam = buildOnlineMockExam(getPractice150Q(), { exam: examType });
+    mockTickTimer = setInterval(() => {
+      if (!state.mockExam || state.mockExam.submitted) {
+        clearInterval(mockTickTimer);
+        mockTickTimer = null;
+        return;
+      }
+      state.mockExam.secondsLeft = Math.max(0, state.mockExam.secondsLeft - 1);
+      const sp = document.getElementById('mockTimerSpan');
+      if (sp) {
+        const m = Math.floor(state.mockExam.secondsLeft / 60);
+        const s = state.mockExam.secondsLeft % 60;
+        sp.textContent = `⏱️ ${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+      if (state.mockExam.secondsLeft === 0) this.submitOnlineMockExam();
+    }, 1000);
+    playTone('ok');
+    render();
+  },
+
+  pickMockMcq(qIdx, optIdx) {
+    if (!state.mockExam || state.mockExam.submitted) return;
+    state.mockExam.mcqPicks[qIdx] = optIdx;
+    render();
+  },
+
+  setMockWrittenDraft(wIdx, text) {
+    if (!state.mockExam || state.mockExam.submitted) return;
+    state.mockExam.writtenDrafts[wIdx] = String(text || '');
+  },
+
+  submitOnlineMockExam() {
+    if (!state.mockExam || state.mockExam.submitted) return;
+    if (mockTickTimer) {
+      clearInterval(mockTickTimer);
+      mockTickTimer = null;
+    }
+    let right = 0;
+    state.mockExam.mcqs.forEach((q, qi) => {
+      if (state.mockExam.mcqPicks[qi] === q.answer) right += 1;
+    });
+    state.mockExam.mcqScore = right;
+    state.mockExam.submitted = true;
+    const courseCode = state.activeCourse || 'AIS215';
+    state.studyHistory = [
+      ...(state.studyHistory || []),
+      {
+        courseCode,
+        sessionCode: state.mockExam.exam,
+        type: 'Online Mock Exam',
+        score: `${right}/${state.mockExam.mcqs.length} MCQs`,
+        rule: 'Self-check written answers',
+        at: new Date().toISOString()
+      }
+    ].slice(-120);
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  resetOnlineMockExam() {
+    if (mockTickTimer) {
+      clearInterval(mockTickTimer);
+      mockTickTimer = null;
+    }
+    state.mockExam = null;
+    render();
+  },
+
+  setAudioSpeed(rate) {
+    state.audioSpeed = Number(rate) || 1.0;
+    const el = document.getElementById('lessonAudioPlayer');
+    if (el) el.playbackRate = state.audioSpeed;
+    render();
+  },
+
+  tapBuilderWord(sc, ii, wi) {
+    const k = `${sc}_${ii}`;
+    const cur = [...(state.builderState[k] || [])];
+    if (!cur.includes(wi)) cur.push(wi);
+    state.builderState = { ...state.builderState, [k]: cur };
+    playTone('click');
+    render();
+  },
+
+  resetBuilderItem(sc, ii) {
+    const k = `${sc}_${ii}`;
+    state.builderState = { ...state.builderState, [k]: [] };
+    render();
+  },
+
+  async startLiveMixer(mode) {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    const cur = getCur();
+    const ses = cur.sessions[state.sessionIdx] || cur.sessions[0];
+    const online = state.onlineStudents || [];
+    const prev = state.roomDoc.liveMixer || {};
+    const nextRound = prev.mode === mode ? (Number(prev.round || 1) + 1) : 1;
+
+    let payload = null;
+    if (mode === 'SPEED_PAIRS') {
+      if (online.length < 2) {
+        window.alert('Wait until at least 2 students are online to deal random pairs!');
+        return;
+      }
+      payload = buildSpeedPairsMixer({ onlineStudents: online, ses, round: nextRound, prevPairs: prev.mode === 'SPEED_PAIRS' ? (prev.pairHistory || []) : [] });
+    } else if (mode === 'HALF_MATCH') {
+      if (online.length < 2) {
+        window.alert('Wait until at least 2 students are online to deal half-sentences!');
+        return;
+      }
+      payload = buildHalfMatchMixer({ onlineStudents: online, ses });
+    } else if (mode === 'BINGO') {
+      if (online.length < 1) {
+        window.alert('No students are online yet.');
+        return;
+      }
+      payload = buildFindSomeoneBingoMixer({ onlineStudents: online, ses });
+    } else if (mode === 'WORD_BOMB') {
+      const unlockedCodes = new Set(cur.sessions.slice(0, getMaxUnlockedSessionIdx() + 1).map((s) => s.code));
+      const bombs = (cur.arcade?.wordBombs || []).filter((b) => unlockedCodes.has(b.s));
+      payload = buildWordBombMixer({ ses, wordBombs: bombs.length ? bombs : cur.arcade?.wordBombs || [], round: nextRound });
+    }
+    if (!payload) return;
+    state.mixerLocal = { halfMatched: false, halfErr: '', bingoCells: {}, bingoErr: '' };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: payload, updatedAt: serverTimestamp() });
+    playTone('ok');
+  },
+
+  async stopLiveMixer() {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: { active: false }, updatedAt: serverTimestamp() });
+    playTone('click');
+  },
+
+  async markMixerPairDone() {
+    const uid = state.user?.uid;
+    if (!uid || !state.activeRoomCode || !state.roomDoc?.liveMixer) return;
+    const prev = state.roomDoc.liveMixer.doneUids || [];
+    if (prev.includes(uid)) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { 'liveMixer.doneUids': [...prev, uid] }).catch(() => {});
+    playTone('ok');
+  },
+
+  async verifyHalfMatchCode() {
+    const uid = state.user?.uid;
+    const me = state.roomDoc?.liveMixer?.assignments?.[uid];
+    if (!me) return;
+    const typed = (document.getElementById('halfPartnerCodeInput')?.value || '').trim().toUpperCase();
+    if (!typed || !me.matchCodes?.includes(typed)) {
+      state.mixerLocal = { ...state.mixerLocal, halfErr: `Not a match yet — keep asking classmates aloud!` };
+      playTone('err');
+      render();
+      return;
+    }
+    state.mixerLocal = { ...state.mixerLocal, halfMatched: true, halfErr: '' };
+    const prev = state.roomDoc.liveMixer.matchedUids || [];
+    if (!prev.includes(uid)) {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), { 'liveMixer.matchedUids': [...prev, uid] }).catch(() => {});
+    }
+    playTone('ok');
+    render();
+  },
+
+  async verifyBingoCellCode(cellIdx) {
+    const uid = state.user?.uid;
+    const mixer = state.roomDoc?.liveMixer;
+    const me = mixer?.assignments?.[uid];
+    if (!me) return;
+    const typed = (document.getElementById(`bingoCode_${cellIdx}`)?.value || '').trim().toUpperCase();
+    const allowSelf = false;
+    if (!typed || (!allowSelf && typed === me.myCode) || !mixer.validCodes?.[typed]) {
+      state.mixerLocal = {
+        ...state.mixerLocal,
+        bingoErr: mixer.smallClassMode
+          ? 'Ask a classmate or your instructor (Code: T1) for a 2-letter code!'
+          : 'Ask a classmate for their 2-letter code!'
+      };
+      playTone('err');
+      render();
+      return;
+    }
+    const usedElsewhere =
+      !mixer.smallClassMode &&
+      Object.entries(state.mixerLocal?.bingoCells || {}).some(([k, name]) => Number(k) !== cellIdx && name === mixer.validCodes[typed]);
+    if (usedElsewhere) {
+      state.mixerLocal = { ...state.mixerLocal, bingoErr: 'Ask a DIFFERENT classmate for this box!' };
+      playTone('err');
+      render();
+      return;
+    }
+    const nextCells = { ...(state.mixerLocal?.bingoCells || {}), [cellIdx]: mixer.validCodes[typed] };
+    state.mixerLocal = { ...state.mixerLocal, bingoCells: nextCells, bingoErr: '' };
+    if (Object.keys(nextCells).length >= 4) {
+      const prev = mixer.bingoUids || [];
+      if (!prev.includes(uid)) {
+        await updateDoc(doc(db, 'rooms', state.activeRoomCode), { 'liveMixer.bingoUids': [...prev, uid] }).catch(() => {});
+      }
+    }
+    playTone('ok');
+    render();
+  },
+
+  startEngArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'taboo') {
+      state.arcade = { active: 'taboo', pool: filterPool(cur.arcade?.tabooCards), idx: 0, score: 0, streak: 0, time: 45, showHint: false, over: false };
+    } else if (kind === 'bomb') {
+      state.arcade = { active: 'bomb', pool: filterPool(cur.arcade?.wordBombs), idx: 0, score: 0, streak: 0, time: 15, over: false };
+    } else if (kind === 'scramble') {
+      const pool = filterPool(cur.arcade?.wordScrambles);
+      const word = String(pool[0]?.word || 'SHIFT');
+      state.arcade = { active: 'scramble', pool, idx: 0, score: 0, streak: 0, letters: mix(word.split('')), builtIdx: [], showHint: false, over: false };
+    } else {
+      state.arcade = { active: 'truths', pool: filterPool(cur.arcade?.twoTruths), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+
+    if (kind === 'taboo' || kind === 'bomb') {
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          if (kind === 'bomb') {
+            playTone('err');
+            state.arcade.time = 15;
+            state.arcade.idx += 1;
+            render();
+          } else {
+            state.arcade.over = true;
+            clearInterval(arcadeTickTimer);
+            playTone('ok');
+            render();
+          }
+        }
+      }, 1000);
+    }
+    playTone('ok');
+    render();
+  },
+
+  engArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    if (action === 'taboo_hit') { a.score += 1; a.idx += 1; a.showHint = false; playTone('ok'); }
+    else if (action === 'taboo_skip') { a.idx += 1; a.showHint = false; playTone('click'); }
+    else if (action === 'taboo_hint') { a.showHint = !a.showHint; }
+    else if (action === 'bomb_next') { a.idx += 1; a.time = 15; playTone('ok'); }
+    else if (action === 'scr_tap') {
+      if (!a.builtIdx.includes(payload)) {
+        a.builtIdx = [...a.builtIdx, payload];
+        const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+        if (a.builtIdx.map((i) => a.letters[i]).join('') === String(card.word || '')) {
+          a.score += 1;
+          playTone('ok');
+        } else {
+          playTone('click');
+        }
+      }
+    } else if (action === 'scr_reset') { a.builtIdx = []; }
+    else if (action === 'scr_next') {
+      a.idx += 1;
+      a.builtIdx = [];
+      a.showHint = false;
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      a.letters = String(card.word || 'SHIFT').split('').sort(() => Math.random() - 0.5);
+    } else if (action === 'truth_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      if (payload === card.bugIdx) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'truth_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  setPaperFilter(key, val) {
+    if (key === 'scope') state.paperFilterScope = val;
+    if (key === 'cat') state.paperFilterCat = val;
+    render();
+  },
+
+  async resetLiveClassActivities() {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    if (!window.confirm('Reset live class activities for all students? Their private Study record will stay safe.')) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      liveRunId: String(Date.now()),
+      updatedAt: new Date().toISOString()
+    });
+    playTone('ok');
+  },
+
   switchMainTab(tab) {
+    if (!state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false) {
+      playTone('err');
+      return;
+    }
     state.mainTab = tab;
     if (tab !== 'ARCADE' && arcadeTickTimer) {
       clearInterval(arcadeTickTimer);
       arcadeTickTimer = null;
+    }
+    if (state.isTeacher && state.roomDoc?.isOpen && state.activeRoomCode && ['SHIFT', 'STUDY', 'PROJECT', 'ARCADE'].includes(tab)) {
+      syncTeacherStudyStateToRoom();
     }
     render();
   },
@@ -673,8 +2559,11 @@ window.AIS = {
       }
     }
     state.sessionIdx = idx;
+    if (state.activeCourse) {
+      state.sessionIdxByCourse = { ...(state.sessionIdxByCourse || {}), [state.activeCourse]: idx };
+    }
     persistLocal();
-    const ses = CURRICULUM.sessions[idx];
+    const ses = getCur().sessions[idx];
       if (state.isTeacher) {
         // Auto-unlock this lesson for the cohort on /corridor/global so future lessons remain locked until taught!
         const curMax = typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0;
@@ -697,6 +2586,11 @@ window.AIS = {
     },
 
   goPhase(phaseId) {
+    const lockedToTeacher = !state.isTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
+    if (lockedToTeacher && phaseId !== state.roomDoc.phase) {
+      playTone('err');
+      return;
+    }
     const targetNum = PHASE_ORDER[phaseId] || 1;
     if (!state.isTeacher && targetNum > getMaxUnlockedPhaseNum()) {
       playTone('err');
@@ -725,23 +2619,31 @@ window.AIS = {
   // Teacher Smartboard Room Actions
   async createLiveRoom() {
     if (!state.isTeacher || !state.user) return;
+    const activeCohortObj = state.cohortsList.find((c) => c.cohortId === state.activeCohortId) || null;
     const custom = (document.getElementById('customRoomInput')?.value || '')
       .trim()
       .toUpperCase()
       .replace(/[^A-Z0-9]/g, '');
     const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     const autoCode = Array.from({ length: 4 }, () => alphabet[Math.floor(Math.random() * alphabet.length)]).join('');
-    const roomCode = custom.length >= 3 ? custom : autoCode;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    // Use deterministic cohort ID when a cohort is selected so students sync automatically with zero room codes!
+    const roomCode = activeCohortObj ? activeCohortObj.cohortId : (custom.length >= 3 ? custom : autoCode);
+    const ses = getCur().sessions[state.sessionIdx];
 
     await setDoc(doc(db, 'rooms', roomCode), {
       roomCode,
+      courseCode: state.activeCourse || 'AIS215',
+      cohortId: activeCohortObj?.cohortId || '',
+      cohortName: activeCohortObj?.cohortName || '',
+      hostEmail: state.user.email || '',
+      activeTab: state.mainTab === 'COHORTS' || state.mainTab === 'PAPER' ? 'SHIFT' : state.mainTab,
+      liveRunId: String(Date.now()),
       teacherUid: state.user.uid,
       sessionCode: ses.code,
       isOpen: true,
       ramadanMode: !!ses.isRamadanDefault,
-      phase: 'BRIEFING',
-      maxUnlockedPhase: 1,
+      phase: state.activePhase || 'BRIEFING',
+      maxUnlockedPhase: PHASE_ORDER[state.activePhase] || 1,
       strictLock: true,
       eyesUpLocked: false,
       activeTwist: null,
@@ -829,12 +2731,14 @@ window.AIS = {
     if (state.isTeacher && state.roomDoc) {
       const targetNum = PHASE_ORDER[phaseId] || 1;
       const prevMax = Number(state.roomDoc.maxUnlockedPhase || 1);
-      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      const patch = {
         phase: phaseId,
         maxUnlockedPhase: Math.max(prevMax, targetNum),
         eyesUpLocked: false,
         updatedAt: new Date().toISOString()
-      });
+      };
+      if (phaseId !== 'BRIEFING') patch.focusPointIdx = null;
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), patch);
     }
     render();
   },
@@ -852,10 +2756,10 @@ window.AIS = {
   // Dynamic N-Online Jigsaw Orchestration
   async generateLiveJigsawPods() {
     if (!state.isTeacher || !state.roomDoc) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const online = state.onlineStudents.length > 0 ? state.onlineStudents : state.presenceList;
     if (online.length === 0) {
-      alert('No trainees are checked into Room ' + state.activeRoomCode + ' yet! Have students enter the Room Code first.');
+      alert('No students are online yet! Ask students to scan the QR code or sign in at slaksa.web.app.');
       return;
     }
 
@@ -906,7 +2810,7 @@ window.AIS = {
       return;
     }
 
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const batch = writeBatch(db);
     unassigned.forEach((stu) => {
       pods.sort((a, b) => (a.memberUids?.length || 0) - (b.memberUids?.length || 0));
@@ -950,7 +2854,7 @@ window.AIS = {
 
   async broadcastWorkplaceTwist() {
     if (!state.isTeacher || !state.roomDoc) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const nextTwist = state.roomDoc.activeTwist
       ? null
       : { id: 'tw_' + Date.now(), text: ses.liveJigsaw.twistAlert };
@@ -1010,7 +2914,7 @@ window.AIS = {
 
   async submitPodConsensus(choiceIdx) {
     if (!state.myPod || !state.user || !state.activeRoomCode) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const isBest = choiceIdx === ses.liveJigsaw.bestDecision;
     playTone(isBest ? 'fanfare' : 'warn');
 
@@ -1060,6 +2964,38 @@ window.AIS = {
     render();
   },
 
+  toggleGridCell(sc, sIdx, cellIdx, maxPick = 3) {
+    const pk = `gr_pick_${sc}_${sIdx}`;
+    const ck = `gr_chk_${sc}_${sIdx}`;
+    delete state.labState[ck];
+    const cur = Array.isArray(state.labState[pk]) ? [...state.labState[pk]] : [];
+    const pos = cur.indexOf(cellIdx);
+    if (pos >= 0) cur.splice(pos, 1);
+    else if (cur.length < Math.max(1, maxPick)) cur.push(cellIdx);
+    else {
+      cur.shift();
+      cur.push(cellIdx);
+    }
+    state.labState[pk] = cur;
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  checkGridScenario(sc, sIdx) {
+    state.labState[`gr_chk_${sc}_${sIdx}`] = true;
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  resetGridScenario(sc, sIdx) {
+    delete state.labState[`gr_pick_${sc}_${sIdx}`];
+    delete state.labState[`gr_chk_${sc}_${sIdx}`];
+    persistLocal();
+    render();
+  },
+
   pickSimControl(sc, ctrlIdx, optIdx) {
     const cur = state.simChoices[sc] ? [...state.simChoices[sc]] : [0, 0, 0];
     cur[ctrlIdx] = optIdx;
@@ -1069,7 +3005,7 @@ window.AIS = {
   },
 
   async run100ShipmentSim(sc) {
-    const ses = CURRICULUM.sessions.find((s) => s.code === sc);
+    const ses = getCur().sessions.find((s) => s.code === sc);
     if (!ses) return;
     const sim = ses.aiSim;
     const picks = state.simChoices[sc] || [0, 0, 0];
@@ -1097,7 +3033,13 @@ window.AIS = {
           ];
 
     state.simResults[sc] = { slaPct, errPct, sarSaved, rightSwitches, logs };
-    persistLocal();
+    recordStudyAttempt({
+      sessionCode: sc,
+      type: 'Simulation Test',
+      score: `${slaPct}% (${rightSwitches}/3)`,
+      rule: sim.title || '',
+      note: ''
+    });
     playTone(rightSwitches === 3 ? 'fanfare' : 'warn');
     render();
 
@@ -1149,11 +3091,17 @@ window.AIS = {
       alert('Please draw your 4 boxes on blank A4 paper and tap all 3 checkboxes above first!');
       return;
     }
-    const ses = CURRICULUM.sessions.find((s) => s.code === sc);
+    const ses = getCur().sessions.find((s) => s.code === sc);
     const rule = state.ticketRulePick[sc] || ses?.liveJigsaw?.decisions?.[0] || '';
     const finalNote = txt || `Checked all 3 A4 paper sketch boxes (${checkedCount}/3)`;
     state.ticketSubmitted[sc] = true;
-    persistLocal();
+    recordStudyAttempt({
+      sessionCode: sc,
+      type: 'Exit Check',
+      score: `${checkedCount}/3 checks`,
+      rule: rule.slice(0, 140),
+      note: txt.slice(0, 200)
+    });
     playTone('ok');
 
     if (state.user && state.activeRoomCode && !state.isTeacher) {
@@ -1209,7 +3157,7 @@ window.AIS = {
 
   async startArenaShowdown(modeId) {
     if (!state.isTeacher || !state.roomDoc) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     state.arenaDeck = buildArenaDeck(ses, modeId, !!state.roomDoc.ramadanMode);
     state.arenaScoresMap = {};
     state.arenaStreaksMap = {};
@@ -1244,7 +3192,7 @@ window.AIS = {
 
   async revealArenaRound() {
     if (!state.isTeacher || !state.roomDoc?.arena) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const arena = state.roomDoc.arena;
     if (!state.arenaDeck.length) {
       state.arenaDeck = buildArenaDeck(ses, arena.mode, !!state.roomDoc.ramadanMode);
@@ -1292,7 +3240,7 @@ window.AIS = {
 
   async nextArenaRound() {
     if (!state.isTeacher || !state.roomDoc?.arena) return;
-    const ses = CURRICULUM.sessions[state.sessionIdx];
+    const ses = getCur().sessions[state.sessionIdx];
     const arena = state.roomDoc.arena;
     if (!state.arenaDeck.length) {
       state.arenaDeck = buildArenaDeck(ses, arena.mode, !!state.roomDoc.ramadanMode);
@@ -1357,7 +3305,7 @@ window.AIS = {
   },
 
   startSoloArena(sc, modeId) {
-    const ses = CURRICULUM.sessions.find((s) => s.code === sc);
+    const ses = getCur().sessions.find((s) => s.code === sc);
     if (!ses) return;
     const deck = buildArenaDeck(ses, modeId, false);
     state.soloArena = { sessionCode: sc, mode: modeId, deck, idx: 0, score: 0, correct: 0, streak: 0, picked: null, done: false };
@@ -1407,38 +3355,43 @@ window.AIS = {
   },
 
   async answerStudyMcq(qId, choiceIdx) {
-    const q = PRACTICE_150Q.find((x) => x.id === qId);
+    const q = getPractice150Q().find((x) => x.id === qId);
     if (!q) return;
     const ok = choiceIdx === q.answer;
     playTone(ok ? 'ok' : 'err');
-    const nextStats = { ...(state.userProfile?.practiceStats || {}), [qId]: { choice: choiceIdx, ok } };
+    const statKey = getPracticeStatKey(qId);
+    const nextStats = { ...(state.userProfile?.practiceStats || {}), [statKey]: { choice: choiceIdx, ok } };
     if (state.userProfile) state.userProfile.practiceStats = nextStats;
     render();
 
     if (state.user && !state.isTeacher) {
       updateDoc(doc(db, 'users', state.user.uid), {
-        practiceStats: nextStats,
+        practiceStats: capPracticeStatsForFirestore(nextStats),
         updatedAt: new Date().toISOString()
       }).catch(() => {});
     }
   },
 
   resetStudyItem(qId) {
+    const statKey = getPracticeStatKey(qId);
     const nextStats = { ...(state.userProfile?.practiceStats || {}) };
+    delete nextStats[statKey];
     delete nextStats[qId];
     if (state.userProfile) state.userProfile.practiceStats = nextStats;
     render();
   },
 
   inputStudyWritten(qId, val) {
-    state.writtenPracticeDrafts[qId] = val;
+    const statKey = getPracticeStatKey(qId);
+    state.writtenPracticeDrafts[statKey] = val;
     render();
   },
 
   async saveStudyWritten(qId) {
-    const q = PRACTICE_150Q.find((x) => x.id === qId);
+    const q = getPractice150Q().find((x) => x.id === qId);
     if (!q) return;
-    const text = (state.writtenPracticeDrafts[qId] || '').trim();
+    const statKey = getPracticeStatKey(qId);
+    const text = (state.writtenPracticeDrafts[statKey] || state.writtenPracticeDrafts[qId] || '').trim();
     const wc = text ? text.split(/\s+/).length : 0;
     const kws = q.keywords || [];
     const hits = kws.filter((k) => text.toLowerCase().includes(k.toLowerCase()));
@@ -1447,7 +3400,7 @@ window.AIS = {
 
     const nextStats = {
       ...(state.userProfile?.practiceStats || {}),
-      [qId]: { ok, text: text.slice(0, 400) }
+      [statKey]: { ok, text: text.slice(0, 400) }
     };
     if (state.userProfile) state.userProfile.practiceStats = nextStats;
     state.studyReveal[qId] = true;
@@ -1455,7 +3408,7 @@ window.AIS = {
 
     if (state.user && !state.isTeacher) {
       updateDoc(doc(db, 'users', state.user.uid), {
-        practiceStats: nextStats,
+        practiceStats: capPracticeStatsForFirestore(nextStats),
         updatedAt: new Date().toISOString()
       }).catch(() => {});
     }
@@ -1470,8 +3423,8 @@ window.AIS = {
   async createProjectSquad() {
     if (!state.user) return;
     const squadName = (document.getElementById('newSquadName')?.value || '').trim() || 'SLA Smart Logistics Squad';
-    const scenarioId = document.getElementById('newSquadScenario')?.value || CURRICULUM.projectScenarios[0].id;
-    const scen = CURRICULUM.projectScenarios.find((s) => s.id === scenarioId) || CURRICULUM.projectScenarios[0];
+    const scenarioId = document.getElementById('newSquadScenario')?.value || getCur().projectScenarios[0].id;
+    const scen = getCur().projectScenarios.find((s) => s.id === scenarioId) || getCur().projectScenarios[0];
     const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     const squadId = 'SLA' + Array.from({ length: 3 }, () => alphabet[Math.floor(Math.random() * alphabet.length)]).join('');
 
@@ -1496,12 +3449,15 @@ window.AIS = {
         privacyRisk: ''
       },
       part2: {
-        steps: [
-          { tool: AIS215_TOOLS[0], action: '' },
-          { tool: AIS215_TOOLS[6], action: '' },
-          { tool: AIS215_TOOLS[11], action: '' },
-          { tool: AIS215_TOOLS[14], action: '' }
-        ]
+        steps: (() => {
+          const tools = getProjectTools();
+          return [
+            { tool: tools[0] || '', action: '' },
+            { tool: tools[Math.min(2, tools.length - 1)] || '', action: '' },
+            { tool: tools[Math.min(5, tools.length - 1)] || '', action: '' },
+            { tool: tools[tools.length - 1] || '', action: '' }
+          ];
+        })()
       },
       part3: { role: '', context: '', format: '', hitlRule: '' },
       part4: { qaReadyNote: '' },
@@ -1595,7 +3551,7 @@ window.AIS = {
 
   async changeProjectScenario(scenId) {
     if (!state.activeProject) return;
-    const scen = CURRICULUM.projectScenarios.find((s) => s.id === scenId);
+    const scen = getCur().projectScenarios.find((s) => s.id === scenId);
     if (!scen) return;
     await updateDoc(doc(db, 'projects', state.activeProject.squadId), {
       scenarioId: scen.id,
@@ -1705,13 +3661,319 @@ window.AIS = {
     window.AIS.refreshAllProjects();
   },
 
+  startFtoArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    const fa = cur.arcade?.ftoArcade || {};
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'cargo') {
+      state.arcade = { active: 'cargo', pool: filterPool(fa.cargoMatch), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          state.arcade.over = true;
+          clearInterval(arcadeTickTimer);
+          playTone('ok');
+          render();
+        }
+      }, 1000);
+    } else if (kind === 'customs') {
+      state.arcade = { active: 'customs', pool: filterPool(fa.customsStamp), idx: 0, score: 0, streak: 0, msg: '', over: false };
+    } else {
+      state.arcade = { active: 'quote', pool: filterPool(fa.quoteDuel), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+    playTone('ok');
+    render();
+  },
+
+  ftoArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+    if (action === 'cargo_pick') {
+      const ok = Number(payload) === Number(card.modeIdx);
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Right mode!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Try another mode!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'customs_pick') {
+      const ok = Boolean(payload) === Boolean(card.isClear);
+      if (ok) { a.score += 1; a.streak += 1; a.msg = `✅ ${card.why || 'Right stamp!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check the customs rule!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'quote_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'quote_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  startRloArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    const ra = cur.arcade?.rloArcade || {};
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'bot') {
+      state.arcade = { active: 'bot', pool: filterPool(ra.botMatch), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+    } else if (kind === 'interlock') {
+      state.arcade = { active: 'interlock', pool: filterPool(ra.interlockCheck), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+    } else {
+      state.arcade = { active: 'fault', pool: filterPool(ra.faultHunter), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+    if (kind === 'bot' || kind === 'interlock') {
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          state.arcade.over = true;
+          clearInterval(arcadeTickTimer);
+          playTone('ok');
+          render();
+        }
+      }, 1000);
+    }
+    playTone('ok');
+    render();
+  },
+
+  rloArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+    if (action === 'bot_pick') {
+      const ok = Number(payload) === Number(card.botIdx);
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Right machine!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check the robot spec!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'int_pick') {
+      const ok = Boolean(payload) === Boolean(card.isSafe);
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Safe call!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check safety interlock!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'fault_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'fault_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  startScmArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    const sa = cur.arcade?.scmArcade || {};
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'scor') {
+      state.arcade = { active: 'scor', pool: filterPool(sa.scorSprint), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          state.arcade.over = true;
+          clearInterval(arcadeTickTimer);
+          playTone('ok');
+          render();
+        }
+      }, 1000);
+    } else if (kind === 'waste') {
+      state.arcade = { active: 'waste', pool: filterPool(sa.wasteSpot), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    } else {
+      state.arcade = { active: 'esg', pool: filterPool(sa.esgPitch), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+    playTone('ok');
+    render();
+  },
+
+  scmArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+    if (action === 'scor_pick') {
+      const ok = Number(payload) === Number(card.stageIdx);
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Exact SCOR stage!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check the SCOR stage!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'waste_pick' || action === 'esg_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'waste_next' || action === 'esg_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  startOhsArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'stopwork') {
+      state.arcade = { active: 'stopwork', pool: filterPool(cur.arcade?.stopWorkCards), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          state.arcade.over = true;
+          clearInterval(arcadeTickTimer);
+          playTone('ok');
+          render();
+        }
+      }, 1000);
+    } else if (kind === 'crisis') {
+      state.arcade = { active: 'crisis', pool: filterPool(cur.arcade?.emergencyDrills), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    } else {
+      state.arcade = { active: 'gear', pool: filterPool(cur.arcade?.gearMatches), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+    playTone('ok');
+    render();
+  },
+
+  ohsArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    if (action === 'sw_pick') {
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      const ok = !!payload === !!card.isSafe;
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Safe call!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check safety rule!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'cr_pick' || action === 'gr_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'cr_next' || action === 'gr_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  startSskArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'flags') {
+      state.arcade = { active: 'flags', pool: filterPool(cur.arcade?.vibeFlags), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+    } else if (kind === 'drama') {
+      state.arcade = { active: 'drama', pool: filterPool(cur.arcade?.dramaFixes), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    } else {
+      state.arcade = { active: 'hotseat', pool: filterPool(cur.arcade?.hotSeat), idx: 0, score: 0, streak: 0, time: 15, over: false };
+    }
+
+    if (kind === 'flags' || kind === 'hotseat') {
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          if (kind === 'hotseat') {
+            playTone('err');
+            state.arcade.time = 15;
+            state.arcade.idx += 1;
+            render();
+          } else {
+            state.arcade.over = true;
+            clearInterval(arcadeTickTimer);
+            playTone('ok');
+            render();
+          }
+        }
+      }, 1000);
+    }
+    playTone('ok');
+    render();
+  },
+
+  sskArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    if (action === 'flag_pick') {
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      const ok = !!payload === !!card.isGreen;
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Spot on!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check the better habit!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'drama_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'drama_next') {
+      a.idx += 1;
+      a.picked = null;
+    } else if (action === 'hot_next') {
+      a.idx += 1;
+      a.time = 15;
+      playTone('ok');
+    }
+    render();
+  },
+
   // Unwind Arcade Mini-Games
   startArcade(kind) {
     if (arcadeTickTimer) clearInterval(arcadeTickTimer);
     if (kind === 'belt') {
       state.arcade = {
         active: 'belt',
-        pool: [...CURRICULUM.arcade.beltRush].sort(() => Math.random() - 0.5),
+        pool: [...getCur().arcade.beltRush].sort(() => Math.random() - 0.5),
         idx: 0,
         score: 0,
         streak: 0,
@@ -1733,7 +3995,7 @@ window.AIS = {
     } else if (kind === 'blitz') {
       state.arcade = {
         active: 'blitz',
-        pool: [...CURRICULUM.arcade.mythBlitz].sort(() => Math.random() - 0.5),
+        pool: [...getCur().arcade.mythBlitz].sort(() => Math.random() - 0.5),
         idx: 0,
         score: 0,
         streak: 0,
@@ -1755,7 +4017,7 @@ window.AIS = {
     } else {
       state.arcade = {
         active: 'rescue',
-        pool: [...CURRICULUM.arcade.hubRescue],
+        pool: [...getCur().arcade.hubRescue],
         idx: 0,
         score: 0,
         picked: null,
@@ -1848,10 +4110,57 @@ window.AIS = {
     document.getElementById(id)?.classList.remove('open');
   },
 
+  goHome() {
+    clearRoomListeners();
+    state.roomDoc = null;
+    state.activeRoomCode = '';
+    state.myPod = null;
+    state.presenceList = [];
+    state.onlineStudents = [];
+    state.allPods = [];
+    state.deliverablesList = [];
+    state.activeCourse = null;
+    state.extraStudyOpen = false;
+    state.adminViewOpen = false;
+    state.authError = '';
+    document.title = 'SLA Courses — Saudi Logistics Academy';
+    try {
+      if (window.location.pathname !== '/') {
+        window.history.pushState({ course: null }, '', '/');
+      }
+    } catch (_) {}
+    persistLocal();
+    render();
+  },
+
   selectCourse(courseCode) {
-    const found = SLA_COURSES.find((c) => c.code === courseCode) || SLA_COURSES[0];
+    const found = findCourseByCode(courseCode) || SLA_COURSES[0];
+    clearRoomListeners();
+    state.roomDoc = null;
+    state.activeRoomCode = '';
+    state.myPod = null;
+    state.presenceList = [];
+    state.onlineStudents = [];
+    state.allPods = [];
+    state.deliverablesList = [];
     state.activeCourse = found.code;
-    document.title = found.code;
+    state.extraStudyOpen = false;
+    state.adminViewOpen = false;
+    state.authError = '';
+    state.unlimitedSet = null;
+    state.unlimitedPicks = {};
+    state.unlimitedLessonCode = '';
+    state.unlimitedPointIdx = null;
+    state.unlimitedRound = 0;
+    state.lastSyncedUnlimitedKey = '';
+    state.focusPointIdx = {};
+    state.focusDrill = {};
+    if (mockTickTimer) {
+      clearInterval(mockTickTimer);
+      mockTickTimer = null;
+    }
+    state.mockExam = null;
+    document.title = `${found.code} — ${found.title}`;
     try {
       const targetPath = '/' + found.code.toLowerCase() + (window.location.search || '');
       if (window.location.pathname.toLowerCase() !== '/' + found.code.toLowerCase()) {
@@ -1860,31 +4169,765 @@ window.AIS = {
     } catch (_) {}
     persistLocal();
     render();
+    if (found.active) {
+      ensureCourseLoaded(found.code);
+    }
+  },
+
+  updateCourseSearch(val) {
+    state.courseSearch = String(val || '');
+    const gridMount = document.getElementById('courseGridMount');
+    const countLabel = document.getElementById('courseCountLabel');
+    const clearBtn = document.getElementById('courseSearchClearBtn');
+    if (gridMount) {
+      gridMount.innerHTML = renderCourseCardsHtml(state);
+    }
+    if (countLabel) {
+      const cnt = filterCourses(state.courseSearch, state.courseStatusFilter, state.courseTrackFilter).length;
+      countLabel.textContent = `Showing ${cnt} of ${SLA_COURSES.length} courses:`;
+    }
+    if (clearBtn) {
+      clearBtn.style.display = state.courseSearch ? 'inline-flex' : 'none';
+    }
+  },
+
+  setCourseStatusFilter(status) {
+    state.courseStatusFilter = status || 'ALL';
+    render();
+  },
+
+  setCourseTrackFilter(track) {
+    state.courseTrackFilter = track || 'ALL';
+    render();
+  },
+
+  resetCourseFilters() {
+    state.courseSearch = '';
+    state.courseStatusFilter = 'ALL';
+    state.courseTrackFilter = 'ALL';
+    render();
+  },
+
+  async quickJoinRoomFromHome() {
+    const inp = document.getElementById('homeRoomCodeInput');
+    const clean = (inp?.value || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (!clean) {
+      inp?.focus();
+      return;
+    }
+    state.activeRoomCode = clean;
+    persistLocal();
+    let targetCode = SLA_COURSES.find((c) => c.active)?.code || 'AIS215';
+    if (state.user) {
+      try {
+        const snap = await getDoc(doc(db, 'rooms', clean));
+        if (snap.exists() && snap.data().courseCode && findCourseByCode(snap.data().courseCode)) {
+          targetCode = snap.data().courseCode.toUpperCase();
+        }
+      } catch (_) {}
+    }
+    this.selectCourse(targetCode);
+    if (state.user) {
+      connectToRoom(clean);
+    }
+  },
+
+  // ========================================================================
+  // EXTRA STUDY HUB (STEP Grammar, LogiBridge, IELTS Lab & Teacher Tracker)
+  // ========================================================================
+  async openExtraStudy(tab = '') {
+    state.extraStudyOpen = true;
+    state.adminViewOpen = false;
+    state.activeCourse = null;
+    state.extraStudyBanner = '';
+    if (tab && (tab !== 'TRACKER' || state.isTeacher)) {
+      state.extraStudyTab = tab;
+    }
+    try {
+      if (window.location.pathname.toLowerCase() !== '/extra-study') {
+        window.history.pushState({ extraStudy: true }, '', '/extra-study');
+      }
+    } catch (_) {}
+    render();
+    await ensureExtraStudyLoaded();
+    if (state.user && !state.isTeacher) await loadMyExtraStudyProfileInternal();
+    if (state.isTeacher && state.extraStudyTab === 'TRACKER') await refreshExtraStudyTrackerInternal();
+    render();
+  },
+
+  closeExtraStudy() {
+    state.extraStudyOpen = false;
+    state.extraStudyBanner = '';
+    this.goHome();
+  },
+
+  async setExtraStudyTab(tab) {
+    if (tab === 'TRACKER' && !state.isTeacher) return;
+    state.extraStudyTab = tab || 'STEP';
+    state.extraStudyBanner = '';
+    if (state.extraStudyTab === 'TRACKER') {
+      await refreshExtraStudyTrackerInternal();
+    }
+    render();
+  },
+
+  toggleExtraAr() {
+    state.extraShowAr = state.extraShowAr === false;
+    render();
+  },
+
+  openExtraStepUnit(num) {
+    state.extraStepUnit = Number(num || 0);
+    state.extraStepStage = 'RULES';
+    state.extraStepCheatOpen = false;
+    state.extraStudyBanner = '';
+    render();
+  },
+
+  setExtraStepStage(stage) {
+    state.extraStepStage = stage || 'RULES';
+    render();
+  },
+
+  toggleExtraStepCheat() {
+    state.extraStepCheatOpen = !state.extraStepCheatOpen;
+    render();
+  },
+
+  answerStepGate(unitNum, idx, choice) {
+    state.extraStepState[`gate_${unitNum}_${idx}`] = choice;
+    playTone('click');
+    render();
+  },
+
+  answerStepPick(unitNum, idx, choice) {
+    state.extraStepState[`pick_${unitNum}_${idx}`] = choice;
+    const bank = getStepData()?.STEP_BANKS?.[unitNum];
+    playTone(bank?.picks?.[idx]?.[3] === choice ? 'ok' : 'err');
+    render();
+  },
+
+  addStepBuildWord(unitNum, idx, word) {
+    const k = `build_${unitNum}_${idx}`;
+    state.extraStepState[k] = [...(state.extraStepState[k] || []), word];
+    delete state.extraStepState[`build_chk_${unitNum}_${idx}`];
+    render();
+  },
+
+  removeStepBuildWord(unitNum, idx, wi) {
+    const k = `build_${unitNum}_${idx}`;
+    const arr = [...(state.extraStepState[k] || [])];
+    arr.splice(wi, 1);
+    state.extraStepState[k] = arr;
+    delete state.extraStepState[`build_chk_${unitNum}_${idx}`];
+    render();
+  },
+
+  clearStepBuild(unitNum, idx) {
+    state.extraStepState[`build_${unitNum}_${idx}`] = [];
+    delete state.extraStepState[`build_chk_${unitNum}_${idx}`];
+    render();
+  },
+
+  checkStepBuild(unitNum, idx) {
+    state.extraStepState[`build_chk_${unitNum}_${idx}`] = true;
+    const bank = getStepData()?.STEP_BANKS?.[unitNum];
+    const target = String(bank?.builds?.[idx]?.[0] || '').split(/\s+/).filter(Boolean).join(' ');
+    const cur = (state.extraStepState[`build_${unitNum}_${idx}`] || []).join(' ');
+    playTone(cur === target ? 'ok' : 'err');
+    render();
+  },
+
+  setStepFixInput(unitNum, idx, val) {
+    state.extraStepState[`fix_val_${unitNum}_${idx}`] = String(val || '');
+  },
+
+  revealStepFix(unitNum, idx) {
+    const k = `fix_rev_${unitNum}_${idx}`;
+    state.extraStepState[k] = !state.extraStepState[k];
+    render();
+  },
+
+  answerStepMcq(unitNum, idx, oi) {
+    state.extraStepState[`mcq_${unitNum}_${idx}`] = Number(oi);
+    const bank = getStepData()?.STEP_BANKS?.[unitNum];
+    playTone(bank?.mcqs?.[idx]?.[2] === Number(oi) ? 'ok' : 'err');
+    render();
+  },
+
+  async saveExtraStepUnit(unitNum) {
+    const step = getStepData();
+    const unit = step?.STEP_UNITS?.find((u) => u.num === unitNum);
+    const bank = step?.STEP_BANKS?.[unitNum];
+    if (!unit || !bank) return;
+    let total = 0;
+    let correct = 0;
+    const missed = [];
+    (bank.gate?.[2] || []).forEach((it, idx) => {
+      const pick = state.extraStepState[`gate_${unitNum}_${idx}`];
+      if (pick) {
+        total++;
+        if (pick === it[2]) correct++;
+        else missed.push(`Gate: ${it[0]} — ${it[3] || ''}`.slice(0, 120));
+      }
+    });
+    (bank.picks || []).forEach((p, idx) => {
+      const pick = state.extraStepState[`pick_${unitNum}_${idx}`];
+      if (pick) {
+        total++;
+        if (pick === p[3]) correct++;
+        else missed.push(`Pick: ${p[0]} ___ ${p[1]} → ${p[3]}`.slice(0, 120));
+      }
+    });
+    (bank.builds || []).forEach((b, idx) => {
+      if (state.extraStepState[`build_chk_${unitNum}_${idx}`]) {
+        total++;
+        const target = String(b[0]).split(/\s+/).filter(Boolean).join(' ');
+        const got = (state.extraStepState[`build_${unitNum}_${idx}`] || []).join(' ');
+        if (got === target) correct++;
+        else missed.push(`Build: ${target}`.slice(0, 120));
+      }
+    });
+    (bank.mcqs || []).forEach((m, idx) => {
+      const pick = state.extraStepState[`mcq_${unitNum}_${idx}`];
+      if (pick !== undefined) {
+        total++;
+        if (pick === m[2]) correct++;
+        else missed.push(`STEP Check: ${m[0].slice(0, 75)} → ${m[1][m[2]]}`.slice(0, 120));
+      }
+    });
+    if (total === 0) {
+      state.extraStudyBanner = 'Answer at least a few practice items before saving this unit.';
+      state.extraStudyBannerErr = true;
+      render();
+      return;
+    }
+    await recordExtraStudyResultInternal({
+      track: 'STEP',
+      moduleId: unit.id,
+      title: `STEP Unit ${unit.num}: ${unit.title}`,
+      correct,
+      total,
+      missedItems: missed.slice(0, 8)
+    });
+  },
+
+  setExtraLogiSub(sub) {
+    state.extraLogiSub = sub || 'UNITS';
+    state.extraLogiUnitId = '';
+    state.extraStudyBanner = '';
+    render();
+  },
+
+  openExtraLogiUnit(unitId) {
+    state.extraLogiUnitId = unitId || '';
+    state.extraLogiQIdx = 0;
+    state.extraStudyBanner = '';
+    render();
+  },
+
+  setExtraLogiQIdx(idx) {
+    state.extraLogiQIdx = Math.max(0, Number(idx || 0));
+    render();
+  },
+
+  toggleLogiTranscript(qKey) {
+    state.extraLogiState[`tr_${qKey}`] = !state.extraLogiState[`tr_${qKey}`];
+    render();
+  },
+
+  answerLogiChoice(unitId, qi, choice) {
+    const q = getLogiData()?.LOGI_UNITS?.find((u) => u.id === unitId)?.questions?.[qi];
+    if (!q) return;
+    state.extraLogiState[`ans_${unitId}_${qi}`] = choice;
+    playTone(choice === q.correctAnswer ? 'ok' : 'err');
+    render();
+  },
+
+  pickLogiPairLeft(unitId, qi, left) {
+    state.extraLogiState[`pickL_${unitId}_${qi}`] = left;
+    render();
+  },
+
+  pickLogiPairRight(unitId, qi, targetLeft) {
+    const k = `${unitId}_${qi}`;
+    const pickL = state.extraLogiState[`pickL_${k}`];
+    if (!pickL) return;
+    if (pickL === targetLeft) {
+      const m = [...(state.extraLogiState[`matched_${k}`] || []), targetLeft];
+      state.extraLogiState[`matched_${k}`] = m;
+      state.extraLogiState[`pickL_${k}`] = '';
+      const pairs = getLogiData()?.LOGI_UNITS?.find((u) => u.id === unitId)?.questions?.[qi]?.pairs || [];
+      if (m.length >= pairs.length) state.extraLogiState[`ans_${k}`] = 'MATCHED_OK';
+      playTone('ok');
+    } else {
+      state.extraLogiState[`pickL_${k}`] = '';
+      playTone('err');
+    }
+    render();
+  },
+
+  addLogiWord(unitId, qi, w) {
+    const k = `built_${unitId}_${qi}`;
+    state.extraLogiState[k] = [...(state.extraLogiState[k] || []), w];
+    render();
+  },
+
+  removeLogiWord(unitId, qi, wi) {
+    const k = `built_${unitId}_${qi}`;
+    const arr = [...(state.extraLogiState[k] || [])];
+    arr.splice(wi, 1);
+    state.extraLogiState[k] = arr;
+    render();
+  },
+
+  clearLogiBuild(unitId, qi) {
+    state.extraLogiState[`built_${unitId}_${qi}`] = [];
+    delete state.extraLogiState[`ans_${unitId}_${qi}`];
+    render();
+  },
+
+  checkLogiBuild(unitId, qi) {
+    const k = `${unitId}_${qi}`;
+    const q = getLogiData()?.LOGI_UNITS?.find((u) => u.id === unitId)?.questions?.[qi];
+    if (!q) return;
+    const expected = (q.correctOrder || []).join(' ').trim().toLowerCase();
+    const got = (state.extraLogiState[`built_${k}`] || []).join(' ').trim().toLowerCase();
+    state.extraLogiState[`ans_${k}`] = got === expected ? 'BUILD_OK' : 'BUILD_ERR';
+    playTone(got === expected ? 'ok' : 'err');
+    render();
+  },
+
+  async saveExtraLogiUnit(unitId) {
+    const u = getLogiData()?.LOGI_UNITS?.find((x) => x.id === unitId);
+    if (!u) return;
+    let total = 0;
+    let correct = 0;
+    const missed = [];
+    (u.questions || []).forEach((q, qi) => {
+      const a = state.extraLogiState[`ans_${unitId}_${qi}`];
+      if (!a) return;
+      total++;
+      if (a === 'MATCHED_OK' || a === 'BUILD_OK' || a === q.correctAnswer) correct++;
+      else missed.push(`${u.title}: ${(q.prompt || '').slice(0, 75)}`.slice(0, 120));
+    });
+    if (total === 0) {
+      state.extraStudyBanner = 'Complete at least one task before saving this unit.';
+      state.extraStudyBannerErr = true;
+      render();
+      return;
+    }
+    await recordExtraStudyResultInternal({
+      track: 'LOGI',
+      moduleId: `logi_${u.id}`,
+      title: `LogiBridge: ${u.title}`,
+      correct,
+      total,
+      missedItems: missed.slice(0, 8)
+    });
+  },
+
+  selectExtraLogiRp(rpId) {
+    state.extraLogiRpId = rpId;
+    render();
+  },
+
+  answerExtraLogiRp(rpId, ti, ci) {
+    state.extraLogiRpState[`${rpId}_${ti}`] = Number(ci);
+    const rp = getLogiData()?.LOGI_ROLEPLAYS?.find((r) => r.id === rpId);
+    playTone(rp?.turns?.[ti]?.choices?.[ci]?.best ? 'ok' : 'err');
+    render();
+  },
+
+  async saveExtraLogiRp(rpId) {
+    const rp = getLogiData()?.LOGI_ROLEPLAYS?.find((r) => r.id === rpId);
+    if (!rp) return;
+    let total = 0;
+    let correct = 0;
+    const missed = [];
+    rp.turns.forEach((t, ti) => {
+      const ci = state.extraLogiRpState[`${rpId}_${ti}`];
+      if (ci === undefined) return;
+      total++;
+      if (t.choices[ci]?.best) correct++;
+      else missed.push(`Roleplay (${rp.title}) Turn ${ti + 1}`);
+    });
+    if (!total) return;
+    await recordExtraStudyResultInternal({
+      track: 'LOGI',
+      moduleId: `logi_rp_${rp.id}`,
+      title: `Roleplay: ${rp.title}`,
+      correct,
+      total,
+      missedItems: missed
+    });
+  },
+
+  setExtraIeltsSub(sub) {
+    state.extraIeltsSub = sub || 'LISTENING';
+    state.extraStudyBanner = '';
+    render();
+  },
+
+  setIeltsInput(key, val) {
+    state.extraIeltsState[key] = val;
+    if (key.startsWith('calc') || key === 'write_draft') render();
+  },
+
+  checkIeltsListening(idx) {
+    state.extraIeltsState[`list_chk_${idx}`] = true;
+    const l = getIeltsData()?.IELTS_DATA?.listeningDrills?.[idx];
+    const val = String(state.extraIeltsState[`list_val_${idx}`] || '').trim().toLowerCase();
+    playTone(l?.accepted?.some((a) => a.toLowerCase() === val) ? 'ok' : 'err');
+    render();
+  },
+
+  answerIeltsReading(idx, opt, evId) {
+    state.extraIeltsState[`read_${idx}`] = opt;
+    state.extraIeltsState.read_ev = evId || '';
+    const r = getIeltsData()?.IELTS_DATA?.readingDrillItems?.[idx];
+    playTone(r?.answer === opt ? 'ok' : 'err');
+    render();
+  },
+
+  nextIeltsCueCard() {
+    state.extraIeltsState.cueIdx = Number(state.extraIeltsState.cueIdx || 0) + 1;
+    render();
+  },
+
+  setIeltsBandPick(b) {
+    state.extraIeltsState.bandPick = b;
+    render();
+  },
+
+  answerIeltsTrap(idx, oi) {
+    state.extraIeltsState[`trap_${idx}`] = Number(oi);
+    const q = getIeltsData()?.IELTS_DATA?.quizQuestions?.[idx];
+    playTone(q?.answer === Number(oi) ? 'ok' : 'err');
+    render();
+  },
+
+  async saveIeltsModule(moduleId) {
+    const d = getIeltsData()?.IELTS_DATA;
+    if (!d) return;
+    let total = 0;
+    let correct = 0;
+    const missed = [];
+    let title = 'IELTS Practice';
+    if (moduleId === 'ielts_listening') {
+      title = 'IELTS: Listening Precision';
+      (d.listeningDrills || []).forEach((l, idx) => {
+        if (!state.extraIeltsState[`list_chk_${idx}`]) return;
+        total++;
+        const val = String(state.extraIeltsState[`list_val_${idx}`] || '').trim().toLowerCase();
+        if (l.accepted.some((a) => a.toLowerCase() === val)) correct++;
+        else missed.push(`Listening: ${l.prompt.slice(0, 70)}`);
+      });
+    } else if (moduleId === 'ielts_reading') {
+      title = 'IELTS: Reading T/F/NG';
+      (d.readingDrillItems || []).forEach((r, idx) => {
+        const p = state.extraIeltsState[`read_${idx}`];
+        if (!p) return;
+        total++;
+        if (p === r.answer) correct++;
+        else missed.push(`Reading: ${r.statement.slice(0, 70)} → ${r.answer}`);
+      });
+    } else if (moduleId === 'ielts_traps') {
+      title = 'IELTS: 6 High-Cost Traps';
+      (d.quizQuestions || []).forEach((q, idx) => {
+        const p = state.extraIeltsState[`trap_${idx}`];
+        if (p === undefined) return;
+        total++;
+        if (p === q.answer) correct++;
+        else missed.push(`Trap: ${q.q.slice(0, 70)}`);
+      });
+    } else if (moduleId === 'ielts_speaking') {
+      title = 'IELTS: Speaking Part 2';
+      total = 1; correct = 1;
+    } else if (moduleId === 'ielts_writing') {
+      title = 'IELTS: Writing Task 2';
+      const words = String(state.extraIeltsState.write_draft || '').trim().split(/\s+/).filter(Boolean).length;
+      total = 1; correct = words >= 50 ? 1 : 0;
+      if (words < 50) missed.push('Writing draft shorter than 50 words');
+    }
+    if (!total) {
+      state.extraStudyBanner = 'Complete at least one item before saving.';
+      state.extraStudyBannerErr = true;
+      render();
+      return;
+    }
+    await recordExtraStudyResultInternal({ track: 'IELTS', moduleId, title, correct, total, missedItems: missed });
+  },
+
+  speakExtraText(text, rate = 1.0) {
+    try {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(String(text || ''));
+      utter.lang = 'en-US';
+      utter.rate = Number(rate) || 1.0;
+      window.speechSynthesis.speak(utter);
+    } catch (_) {}
+  },
+
+  async refreshExtraStudyTracker() {
+    await refreshExtraStudyTrackerInternal();
+    render();
+  },
+
+  setExtraTeacherFilter(key, val) {
+    if (key === 'search') state.extraTeacherSearch = String(val || '');
+    if (key === 'cohort') state.extraTeacherCohort = String(val || 'ALL');
+    render();
+  },
+
+  selectExtraTeacherStudent(uid) {
+    state.extraTeacherSelectedUid = uid || '';
+    const st = (state.extraStudyAllStudents || []).find((s) => s.uid === uid);
+    state.extraWsModules = st ? Object.keys(st.modules || {}).slice(0, 4) : [];
+    state.extraWsNote = '';
+    state.extraWsMode = 'WORKSHEET';
+    render();
+  },
+
+  toggleExtraWsModule(modId) {
+    const set = new Set(state.extraWsModules || []);
+    if (set.has(modId)) set.delete(modId);
+    else set.add(modId);
+    state.extraWsModules = Array.from(set);
+    render();
+  },
+
+  addExtraWsModuleFromSelect() {
+    const sel = document.getElementById('extraWsAddSelect');
+    const val = sel?.value;
+    if (!val) return;
+    const set = new Set(state.extraWsModules || []);
+    set.add(val);
+    state.extraWsModules = Array.from(set);
+    render();
+  },
+
+  setExtraWsNote(val) {
+    state.extraWsNote = String(val || '');
+  },
+
+  setExtraWsMode(mode) {
+    state.extraWsMode = mode === 'GUIDE' ? 'GUIDE' : 'WORKSHEET';
+    render();
+  },
+
+  printExtraWorksheet() {
+    document.body.classList.add('printing-extra-sheet');
+    const cleanup = () => {
+      document.body.classList.remove('printing-extra-sheet');
+      window.removeEventListener('afterprint', cleanup);
+    };
+    window.addEventListener('afterprint', cleanup);
+    setTimeout(() => {
+      window.print();
+      setTimeout(cleanup, 1200);
+    }, 80);
+  },
+
+  async assignExtraPaperWork(uid) {
+    if (!state.isTeacher || !uid) return;
+    const st = (state.extraStudyAllStudents || []).find((s) => s.uid === uid);
+    if (!st) return;
+    const mods = [...(state.extraWsModules || [])];
+    if (!mods.length) return;
+    const entry = {
+      id: `pw_${Date.now()}`,
+      title: mods.length === 1 ? mods[0].toUpperCase() + ' Worksheet' : `${mods.length}-Module Remediation Sheet`,
+      moduleIds: mods,
+      note: String(state.extraWsNote || '').slice(0, 160),
+      status: 'assigned',
+      assignedAt: new Date().toISOString(),
+      assignedBy: state.user?.email || ''
+    };
+    const nextList = [entry, ...(Array.isArray(st.paperWork) ? st.paperWork : [])].slice(0, 60);
+    try {
+      await setDoc(doc(db, 'extraStudy', uid), { uid, paperWork: nextList, updatedAt: serverTimestamp() }, { merge: true });
+      st.paperWork = nextList;
+      state.extraStudyBanner = `Logged assigned paper work for ${st.displayName || 'student'}.`;
+      state.extraStudyBannerErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.extraStudyBanner = err.message || 'Could not log paper work.';
+      state.extraStudyBannerErr = true;
+      playTone('err');
+    }
+    render();
+  },
+
+  async markExtraPaperWorkChecked(uid, workId) {
+    if (!state.isTeacher || !uid || !workId) return;
+    const st = (state.extraStudyAllStudents || []).find((s) => s.uid === uid);
+    if (!st) return;
+    const nextList = (Array.isArray(st.paperWork) ? st.paperWork : []).map((pw) =>
+      pw.id === workId ? { ...pw, status: 'checked', checkedAt: new Date().toISOString() } : pw
+    );
+    try {
+      await setDoc(doc(db, 'extraStudy', uid), { uid, paperWork: nextList, updatedAt: serverTimestamp() }, { merge: true });
+      st.paperWork = nextList;
+      state.extraStudyBanner = 'Marked paper work as checked.';
+      state.extraStudyBannerErr = false;
+      playTone('ok');
+    } catch (err) {
+      state.extraStudyBanner = err.message || 'Could not update status.';
+      state.extraStudyBannerErr = true;
+      playTone('err');
+    }
+    render();
   }
 };
 
-window.addEventListener('popstate', () => {
-  const fromPath = detectCourseFromUrlPath();
-  if (fromPath && fromPath !== state.activeCourse) {
-    state.activeCourse = fromPath;
-    document.title = fromPath;
-    persistLocal();
+async function ensureExtraStudyLoaded() {
+  if (getStepData() && getLogiData() && getIeltsData()) return;
+  state.extraStudyLoading = true;
+  render();
+  try {
+    await loadAllExtraStudyData();
+  } catch (err) {
+    state.extraStudyBanner = err.message || 'Could not load Extra Study modules.';
+    state.extraStudyBannerErr = true;
+  } finally {
+    state.extraStudyLoading = false;
     render();
+  }
+}
+
+async function loadMyExtraStudyProfileInternal() {
+  if (!state.user) return;
+  try {
+    const snap = await getDoc(doc(db, 'extraStudy', state.user.uid));
+    if (snap.exists()) state.extraStudyProfile = snap.data();
+  } catch (_) {}
+}
+
+async function recordExtraStudyResultInternal({ track, moduleId, title, correct, total, missedItems = [] }) {
+  if (!state.user) return;
+  const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const prev = state.extraStudyProfile || { uid: state.user.uid, modules: {}, recentLogs: [], totalCompleted: 0, totalAttempts: 0 };
+  const prevMod = prev.modules?.[moduleId] || {};
+  const bestScore = Math.max(Number(prevMod.bestScore || 0), pct);
+  const completed = !!(prevMod.completed || pct >= 60 || total >= 3);
+  const nowIso = new Date().toISOString();
+  const nextModules = {
+    ...(prev.modules || {}),
+    [moduleId]: {
+      track,
+      title,
+      bestScore,
+      lastScore: pct,
+      attempts: Math.floor(Number(prevMod.attempts || 0) + 1),
+      completed,
+      missedItems: (missedItems || []).slice(0, 8),
+      lastAt: nowIso
+    }
+  };
+  const nextLogs = [{ moduleId, track, title, score: pct, at: nowIso }, ...(prev.recentLogs || [])].slice(0, 40);
+  const totalCompleted = Math.floor(Object.values(nextModules).filter((m) => m?.completed).length);
+  const totalAttempts = Math.floor(Number(prev.totalAttempts || 0) + 1);
+  const cohortName = state.rosterEnrollment?.cohortName || state.studentEnrollments?.[0]?.cohortName || state.userProfile?.cohortName || '';
+  const traineeId = state.rosterEnrollment?.studentNumber || state.userProfile?.traineeId || '';
+  const displayName = (state.rosterEnrollment?.fullName || state.userProfile?.displayName || state.user?.displayName || 'Student').slice(0, 80);
+
+  // NOTE: Never include paperWork on student writes (strictly teacher-only in firestore.rules!)
+  // Only set createdAt when the doc does not exist yet so createdAtUnchanged() always passes.
+  const payload = {
+    uid: state.user.uid,
+    displayName,
+    traineeId: String(traineeId || '').slice(0, 40),
+    email: String(state.user.email || '').slice(0, 120),
+    cohortName: cohortName ? String(cohortName).slice(0, 40) : null,
+    totalCompleted,
+    totalAttempts,
+    lastActiveAt: nowIso,
+    modules: nextModules,
+    recentLogs: nextLogs,
+    updatedAt: serverTimestamp()
+  };
+  if (!state.extraStudyProfile?.createdAt) {
+    payload.createdAt = nowIso;
+  }
+
+  try {
+    await setDoc(doc(db, 'extraStudy', state.user.uid), payload, { merge: true });
+    state.extraStudyProfile = { ...(prev || {}), ...payload, paperWork: prev.paperWork || [] };
+    state.extraStudyBanner = `Saved "${title}" — Score: ${pct}% (Best: ${bestScore}%).`;
+    state.extraStudyBannerErr = false;
+    playTone('ok');
+  } catch (err) {
+    state.extraStudyBanner = `Could not save progress: ${err.message || 'Please try again.'}`;
+    state.extraStudyBannerErr = true;
+    playTone('err');
+  }
+  render();
+}
+
+async function refreshExtraStudyTrackerInternal() {
+  if (!state.isTeacher) return;
+  state.extraTrackerLoading = true;
+  render();
+  try {
+    const snap = await getDocs(collection(db, 'extraStudy'));
+    const rows = [];
+    snap.forEach((d) => rows.push({ uid: d.id, ...d.data() }));
+    rows.sort((a, b) => String(b.lastActiveAt || '').localeCompare(String(a.lastActiveAt || '')));
+    state.extraStudyAllStudents = rows;
+  } catch (err) {
+    state.extraStudyBanner = `Could not load student records: ${err.message || ''}`;
+    state.extraStudyBannerErr = true;
+  } finally {
+    state.extraTrackerLoading = false;
+    render();
+  }
+}
+
+window.addEventListener('popstate', () => {
+  if (detectExtraStudyFromUrlPath()) {
+    state.extraStudyOpen = true;
+    state.activeCourse = null;
+    ensureExtraStudyLoaded();
+    return;
+  }
+  state.extraStudyOpen = false;
+  const fromPath = detectCourseFromUrlPath();
+  if (fromPath !== state.activeCourse) {
+    clearRoomListeners();
+    state.roomDoc = null;
+    state.activeRoomCode = '';
+    state.myPod = null;
+    state.activeCourse = fromPath;
+    if (fromPath && findCourseByCode(fromPath)?.active) {
+      ensureCourseLoaded(fromPath);
+    } else {
+      render();
+    }
   }
 });
 
 function renderGlossaryModalBody(highlightKey = '') {
+  const cur = getCur();
+  const entries = Object.values(cur.glossary || {});
+  const titleEl = document.getElementById('glossaryModalTitle');
+  if (titleEl) {
+    titleEl.textContent = `🌐 ${cur.courseCode || 'SLA'} Key Words (${entries.length} Terms)`;
+  }
+
   const sel = document.getElementById('glossLangSelect');
-  if (sel && !sel.options.length) {
-    sel.innerHTML = CURRICULUM.languages
+  if (sel && sel.dataset.course !== cur.courseCode) {
+    const langs = Array.isArray(cur.languages) && cur.languages.length ? cur.languages : [['ar', 'العربية (Arabic)']];
+    sel.innerHTML = langs
       .map(([code, lbl]) => `<option value="${esc(code)}">${esc(lbl)}</option>`)
       .join('');
+    sel.dataset.course = cur.courseCode;
   }
   if (sel) sel.value = state.glossLang;
 
   const box = document.getElementById('glossBody');
   if (!box) return;
-  const entries = Object.values(CURRICULUM.glossary);
   const ordered = highlightKey
     ? [
         ...entries.filter((e) => e.term.toLowerCase() === highlightKey.toLowerCase()),
@@ -1910,150 +4953,180 @@ function renderGlossaryModalBody(highlightKey = '') {
 }
 
 // ============================================================================
-// MASTER RENDER & SLA MULTI-COURSE PLACEHOLDERS (AIS215 + ENG101, ENG201, SSK103, OHS113)
+// MASTER RENDER & SLA MULTI-COURSE NAVIGATION
 // ============================================================================
-function renderCourseSwitcherChipsHtml() {
-  const chips = SLA_COURSES.map((c) => {
-    const isSel = state.activeCourse === c.code;
-    return `<button class="course-chip desktop-only-chips ${isSel ? 'active' : ''} ${c.active ? '' : 'soon'}" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? '' : ' • Soon'}</button>`;
-  }).join('');
+function renderTopbarBrandHtml(curCourseMeta) {
+  if (!curCourseMeta) {
+    return `
+      <button type="button" class="brand-home-btn" onclick="window.AIS.goHome()">
+        <span class="brand-pill">🏫 SLA</span>
+        <span class="brand-title">Courses</span>
+      </button>
+    `;
+  }
 
-  const mobileSelect = `
-    <select class="course-select-mobile" aria-label="Select SLA Course" onchange="window.AIS.selectCourse(this.value)">
-      ${SLA_COURSES.map(
-        (c) =>
-          `<option value="${esc(c.code)}" ${state.activeCourse === c.code ? 'selected' : ''}>${c.icon} ${esc(c.code)}${c.active ? '' : ' (Soon)'}</option>`
-      ).join('')}
-    </select>
-  `;
-  return chips + mobileSelect;
-}
+  const baseSelectCourses = state.isAdmin
+    ? SLA_COURSES
+    : state.isTeacher
+    ? SLA_COURSES.filter((c) => (state.teacherCourses || []).includes(c.code))
+    : state.studentEnrollments?.length
+    ? SLA_COURSES.filter((c) => state.studentEnrollments.some((e) => e.courseCode === c.code))
+    : [curCourseMeta];
+  const allowedSelectCourses = baseSelectCourses.some((c) => c.code === curCourseMeta.code)
+    ? baseSelectCourses
+    : [curCourseMeta, ...baseSelectCourses];
 
-function renderCoursePlaceholderHtml(courseMeta) {
   return `
-    <div class="auth-wrap" style="max-width:760px;">
-      <div class="card hero" style="text-align:center;padding:30px 22px;">
-        <div class="kicker">SAUDI LOGISTICS ACADEMY (SLA) &bull; COURSE WORKSPACE</div>
-        <div style="font-size:3rem;margin:8px 0 2px;">${courseMeta.icon}</div>
-        <h1 style="margin:4px 0;font-size:2rem;">${esc(courseMeta.code)}</h1>
-        <div style="font-size:1.1rem;font-weight:700;color:#E0F2FE;margin-bottom:8px;">${esc(courseMeta.title)}</div>
-        <span class="badge badge-warn" style="font-size:0.88rem;padding:6px 14px;">⏳ Placeholder — Coming Soon</span>
-      </div>
-
-      <div class="card accent-cyan">
-        <h2 style="margin:0 0 8px;font-size:1.2rem;">What Will Open Here for ${esc(courseMeta.code)}</h2>
-        <p style="margin:0 0 12px;color:var(--muted);">${esc(courseMeta.desc)}</p>
-        <ul style="margin:0 0 16px;padding-left:20px;line-height:1.65;font-size:0.94rem;">
-          <li><strong>📱 Calm Smartphone Lessons:</strong> Synced step-by-step with your teacher's Smartboard slides.</li>
-          <li><strong>🤝 Live Team Clue Cards:</strong> Dealt automatically to students in class that day.</li>
-          <li><strong>🎮 10-Round Live Class Game:</strong> Whole-class speed &amp; team games every lesson.</li>
-          <li><strong>📚 Day-1 Exam Study Hub:</strong> Bilingual vocabulary and practice questions with your same SLA login.</li>
-        </ul>
-        <button class="btn cyan lg" onclick="window.AIS.selectCourse('AIS215')">
-          ← Back to AIS215 (Live Now)
-        </button>
-      </div>
+    <div class="course-nav-cluster">
+      <button type="button" class="course-home-btn" onclick="window.AIS.goHome()" title="All Courses">
+        ← Courses
+      </button>
+      <select class="course-select-topbar" aria-label="Switch SLA Course" onchange="window.AIS.selectCourse(this.value)">
+        ${[...allowedSelectCourses]
+          .sort((a, b) => a.code.localeCompare(b.code))
+          .map(
+            (c) =>
+              `<option value="${esc(c.code)}" ${curCourseMeta.code === c.code ? 'selected' : ''}>${c.icon} ${esc(c.code)} — ${esc(c.title)}${c.active ? '' : ' (Soon)'}</option>`
+          )
+          .join('')}
+      </select>
     </div>
   `;
 }
 
-function renderAuthGateHtml() {
+function renderAuthGateHtml(courseMeta) {
   const t = state.authTab;
-  return `
-    <div class="auth-wrap">
-      <div class="card hero" style="text-align:center;padding:24px 20px;">
-        <div class="kicker">SAUDI LOGISTICS ACADEMY (SLA)</div>
-        <h1 style="margin:6px 0;font-size:2rem;">AIS215</h1>
-        <p style="margin:0 auto;max-width:600px;color:#E0F2FE;font-size:0.96rem;">
-          AI &amp; Automation in Supply Chains &bull; Live Class App &amp; Study Hub
-        </p>
-      </div>
+  const code = courseMeta?.code || 'AIS215';
+  const title = courseMeta?.title || '';
+  const titleAr = courseMeta?.titleAr || '';
+  const icon = courseMeta?.icon || '📘';
+  const isLocked = !!courseMeta?.rosterLocked;
 
-      <div class="card" style="padding:13px 16px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-          <span class="kicker">SLA COURSES</span>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            ${SLA_COURSES.map(
-              (c) =>
-                `<button class="btn ${state.activeCourse === c.code ? 'cyan' : 'ghost'}" style="padding:6px 11px;font-size:0.8rem;" onclick="window.AIS.selectCourse('${c.code}')">${c.icon} ${esc(c.code)}${c.active ? ' (Live)' : ' (Soon)'}</button>`
-            ).join('')}
+  if (isLocked) {
+    const mode = t === 'TEACHER' ? 'TEACHER' : 'STUDENT';
+    const sub = state.studentAuthSubTab || 'SIGN_IN';
+    return `
+      <div class="auth-wrap-compact">
+        <div class="card">
+          <div class="auth-compact-head">
+            <button type="button" class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.goHome()">← Courses</button>
+            <span class="badge badge-info">${icon} ${esc(code)}</span>
           </div>
+
+          <h1 style="margin:8px 0 2px;font-size:1.35rem;">${esc(title || code)}</h1>
+          ${titleAr ? `<div dir="rtl" style="color:var(--cyan);font-size:0.88rem;font-weight:700;margin-bottom:12px;">${esc(titleAr)}</div>` : '<div style="margin-bottom:12px;"></div>'}
+
+          <div class="auth-tabs-compact" style="grid-template-columns:1fr 1fr;">
+            <button class="btn ${mode === 'STUDENT' ? 'cyan' : 'ghost'}" onclick="window.AIS.setAuthTab('STUDENT')">Student</button>
+            <button class="btn ${mode === 'TEACHER' ? 'purple' : 'ghost'}" onclick="window.AIS.setAuthTab('TEACHER')">Teacher</button>
+          </div>
+
+          ${
+            state.authError
+              ? `<div style="margin-bottom:10px;padding:9px 11px;border-radius:9px;background:var(--err-soft);border:1px solid #FECACA;color:#991B1B;font-weight:700;font-size:0.86rem;">
+                  ${esc(state.authError)}
+                </div>`
+              : ''
+          }
+
+          ${
+            mode === 'TEACHER'
+              ? `<div style="padding:6px 0;">
+                  <p style="color:var(--muted);font-size:0.88rem;margin:0 0 12px;">
+                    Google Sign-In (<strong>${esc(TEACHER_EMAIL)}</strong>)
+                  </p>
+                  <button class="btn purple lg" style="width:100%;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleTeacherGoogleAuth()">
+                    Sign In with Google
+                  </button>
+                </div>`
+              : `<div>
+                  <div style="display:flex;gap:6px;margin-bottom:12px;">
+                    <button type="button" class="track-pill ${sub === 'SIGN_IN' ? 'active' : ''}" style="flex:1;" onclick="window.AIS.setStudentAuthSubTab('SIGN_IN')">Sign In</button>
+                    <button type="button" class="track-pill ${sub === 'ACTIVATE' ? 'active' : ''}" style="flex:1;" onclick="window.AIS.setStudentAuthSubTab('ACTIVATE')">First Time</button>
+                  </div>
+
+                  <label class="field-label">Student Number</label>
+                  <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;">
+                    <input id="inpStudentNumber" class="input" type="text" placeholder="JD2616049" style="flex:1;" autocomplete="username">
+                  </div>
+                  <div style="font-size:0.78rem;color:var(--muted);margin:-6px 0 10px;">
+                    Uses <code>@student.sla.edu.sa</code> (preloaded class list only)
+                  </div>
+
+                  <label class="field-label">6-Character PIN (letters &amp; numbers)</label>
+                  <input id="inpPin" class="input" type="password" maxlength="24" placeholder="e.g. A4B9K2" autocomplete="${sub === 'ACTIVATE' ? 'new-password' : 'current-password'}">
+
+                  <button class="btn ${sub === 'ACTIVATE' ? 'ok' : 'cyan'} lg" style="width:100%;margin-top:14px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleRosterStudentAuth(${sub === 'ACTIVATE'})">
+                    ${state.authBusy ? 'Checking...' : sub === 'ACTIVATE' ? 'Activate & Send Email →' : 'Sign In →'}
+                  </button>
+                </div>`
+          }
         </div>
       </div>
+    `;
+  }
 
+  return `
+    <div class="auth-wrap-compact">
       <div class="card">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;border-bottom:1px solid var(--bdr);padding-bottom:12px;">
-          <button class="btn ${t === 'STUDENT' ? 'cyan' : 'ghost'}" onclick="window.AIS.setAuthTab('STUDENT')">🎓 Student Sign-In</button>
-          <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'ghost'}" onclick="window.AIS.setAuthTab('FIRST_TIME')">✨ New Student (10s)</button>
-          <button class="btn ${t === 'TEACHER' ? 'purple' : 'ghost'}" onclick="window.AIS.setAuthTab('TEACHER')">👨‍🏫 Teacher</button>
+        <div class="auth-compact-head">
+          <button type="button" class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.goHome()">← Courses</button>
+          <span class="badge badge-info">${icon} ${esc(code)}</span>
+        </div>
+
+        <h1 style="margin:8px 0 2px;font-size:1.35rem;">${esc(title || code)}</h1>
+        ${titleAr ? `<div dir="rtl" style="color:var(--cyan);font-size:0.88rem;font-weight:700;margin-bottom:12px;">${esc(titleAr)}</div>` : '<div style="margin-bottom:12px;"></div>'}
+
+        <div class="auth-tabs-compact">
+          <button class="btn ${t === 'STUDENT' ? 'cyan' : 'ghost'}" onclick="window.AIS.setAuthTab('STUDENT')">Student</button>
+          <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'ghost'}" onclick="window.AIS.setAuthTab('FIRST_TIME')">New Student</button>
+          <button class="btn ${t === 'TEACHER' ? 'purple' : 'ghost'}" onclick="window.AIS.setAuthTab('TEACHER')">Teacher</button>
         </div>
 
         ${
           state.authError
-            ? `<div style="margin-bottom:12px;padding:10px 12px;border-radius:9px;background:var(--err-soft);border:1px solid #FECACA;color:#991B1B;font-weight:700;font-size:0.88rem;">
-                ⚠️ ${esc(state.authError)}
+            ? `<div style="margin-bottom:10px;padding:9px 11px;border-radius:9px;background:var(--err-soft);border:1px solid #FECACA;color:#991B1B;font-weight:700;font-size:0.86rem;">
+                ${esc(state.authError)}
               </div>`
             : ''
         }
 
         ${
           t === 'TEACHER'
-            ? `<div style="padding:8px 0;">
-                <h2 style="margin:0 0 6px;">👨‍🏫 Teacher Sign-In (Phone Remote &amp; Smartboard)</h2>
-                <p style="color:var(--muted);font-size:0.92rem;margin-top:0;">
-                  Sign in with Google (<strong>${esc(TEACHER_EMAIL)}</strong>) to open a live room, control student steps from your smartphone, deal team cards, and run the 10-round class game.
+            ? `<div style="padding:6px 0;">
+                <p style="color:var(--muted);font-size:0.88rem;margin:0 0 12px;">
+                  Google Sign-In (<strong>${esc(TEACHER_EMAIL)}</strong>)
                 </p>
-                <button class="btn purple lg" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleTeacherGoogleAuth()">
-                  🔐 Sign In with Google (Teacher)
+                <button class="btn purple lg" style="width:100%;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleTeacherGoogleAuth()">
+                  Sign In with Google
                 </button>
               </div>`
-            : `<div class="grid-2">
-                <div>
-                  <h2 style="margin:0 0 6px;">${t === 'FIRST_TIME' ? '✨ Create Your AIS215 Account' : '🎓 Sign In to AIS215'}</h2>
-                  <p style="color:var(--muted);font-size:0.88rem;margin-top:0;">
-                    ${
-                      t === 'FIRST_TIME'
-                        ? 'Choose a personal 4-digit PIN once. Use it every class to save your points and study progress.'
-                        : 'Enter your Trainee ID and 4-digit PIN (first time today? Add your Full Name too).'
-                    }
-                  </p>
+            : `<div>
+                ${
+                  t === 'FIRST_TIME'
+                    ? `<label class="field-label">Full Name</label>
+                       <input id="inpFullName" class="input" type="text" placeholder="e.g., Faisal Al-Harbi" style="margin-bottom:10px;">`
+                    : ''
+                }
 
-                  <label class="field-label">Full Name ${t === 'STUDENT' ? '(First day only)' : ''}</label>
-                  <input id="inpFullName" class="input" type="text" placeholder="e.g., Faisal Al-Harbi" style="margin-bottom:10px;">
-
-                  <div class="grid-2" style="gap:10px;">
-                    <div>
-                      <label class="field-label">SLA Trainee ID</label>
-                      <input id="inpTraineeId" class="input" type="text" placeholder="e.g., 445102">
-                    </div>
-                    <div>
-                      <label class="field-label">4-Digit PIN</label>
-                      <input id="inpPin" class="input" type="password" inputmode="numeric" maxlength="12" placeholder="••••">
-                    </div>
-                  </div>
-
-                  <label class="field-label" style="margin-top:10px;">4-Letter Room Code (From Smartboard — optional for self-study)</label>
-                  <input id="inpJoinRoom" class="input" type="text" maxlength="8" value="${esc(state.activeRoomCode)}" placeholder="e.g., JED7" style="text-transform:uppercase;font-weight:800;letter-spacing:0.1em;">
-
-                  <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'cyan'} lg" style="width:100%;margin-top:14px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleStudentAuth(${t === 'FIRST_TIME'})">
-                    ${state.authBusy ? 'Opening AIS215...' : t === 'FIRST_TIME' ? '🚀 Create Account & Start →' : '🚀 Open AIS215 →'}
-                  </button>
-                </div>
-
-                <div class="mini-card" style="display:flex;flex-direction:column;justify-content:space-between;">
+                <div class="grid-2" style="gap:10px;">
                   <div>
-                    <div class="kicker">INSIDE AIS215</div>
-                    <ul style="padding-left:18px;font-size:0.9rem;line-height:1.65;margin-top:8px;">
-                      <li><strong>📱 Simple 5-Step Phone Lessons:</strong> Warm-Up, 100-Truck Test, Team Card, Paper Exit Check, and 10-Round Game.</li>
-                      <li><strong>🌐 Instant Arabic Support:</strong> Tap any underlined word or Arabic summary button anytime.</li>
-                      <li><strong>📚 Day-1 Exam Study Hub:</strong> Study Guide PDF + 150 practice questions open from Day 1.</li>
-                      <li><strong>🏗️ 20-Mark Team Project:</strong> Build your 4-step smart workflow together with zero coding.</li>
-                    </ul>
+                    <label class="field-label">Trainee ID</label>
+                    <input id="inpTraineeId" class="input" type="text" placeholder="445102">
                   </div>
-                  <button class="btn ghost" style="width:100%;margin-top:10px;" onclick="window.AIS.handleQuickDemoMode()">
-                    🧪 Quick 1-Tap Guest Preview
-                  </button>
+                  <div>
+                    <label class="field-label">4-Digit PIN</label>
+                    <input id="inpPin" class="input" type="password" inputmode="numeric" maxlength="12" placeholder="••••">
+                  </div>
                 </div>
+
+                <button class="btn ${t === 'FIRST_TIME' ? 'ok' : 'cyan'} lg" style="width:100%;margin-top:14px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleStudentAuth(${t === 'FIRST_TIME'})">
+                  ${state.authBusy ? 'Opening...' : t === 'FIRST_TIME' ? 'Create Account →' : 'Sign In →'}
+                </button>
+
+                <button class="btn ghost" style="width:100%;margin-top:8px;font-size:0.84rem;" onclick="window.AIS.handleQuickDemoMode()">
+                  Guest Preview
+                </button>
               </div>`
         }
       </div>
@@ -2066,16 +5139,127 @@ function render() {
   const topNav = document.getElementById('topNavMount');
   const corridorMount = document.getElementById('corridorMount');
   const sessionStripMount = document.getElementById('sessionStripMount');
-  const activeCoursePill = document.getElementById('activeCoursePill');
   const courseSwitcherMount = document.getElementById('courseSwitcherMount');
   if (!root) return;
 
-  const curCourseMeta = SLA_COURSES.find((c) => c.code === state.activeCourse) || SLA_COURSES[0];
-  document.title = curCourseMeta.code;
-  if (activeCoursePill) activeCoursePill.textContent = curCourseMeta.code;
-  if (courseSwitcherMount) courseSwitcherMount.innerHTML = renderCourseSwitcherChipsHtml();
+  const curCourseMeta = state.activeCourse ? findCourseByCode(state.activeCourse) : null;
+  document.title = curCourseMeta ? `${curCourseMeta.code} — ${curCourseMeta.title}` : 'SLA Courses — Saudi Logistics Academy';
+  if (courseSwitcherMount) {
+    courseSwitcherMount.innerHTML = renderTopbarBrandHtml(curCourseMeta);
+    const topSel = courseSwitcherMount.querySelector('.course-select-topbar');
+    if (topSel && curCourseMeta) topSel.value = curCourseMeta.code;
+  }
 
-  // If user tapped one of the 4 placeholder courses (ENG101, ENG201, SSK103, OHS113)
+  // 0. PLATFORM ADMIN PANEL (Admins only)
+  if (state.adminViewOpen && state.isAdmin) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (topNav) {
+      topNav.innerHTML = `<div class="top-actions">
+        <span class="badge badge-purple">🛡️ Admin</span>
+        <button class="icon-btn" onclick="window.AIS.closeAdminPanel()">← Back</button>
+        <button class="icon-btn" onclick="window.AIS.handleSignOut()">Exit</button>
+      </div>`;
+    }
+    root.innerHTML = renderAdminPanelHtml(state);
+    return;
+  }
+
+  // 0B. EXTRA STUDY HUB (/extra-study) — Open to ALL signed-in students & teachers
+  if (state.extraStudyOpen && state.user) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (topNav) {
+      topNav.innerHTML = `<div class="top-actions">
+        ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
+        <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
+        <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
+        <button class="icon-btn" onclick="window.AIS.closeExtraStudy()">← Home</button>
+        <button class="icon-btn" onclick="window.AIS.handleSignOut()">Exit</button>
+      </div>`;
+    }
+    root.innerHTML = renderExtraStudyHubHtml(state);
+    return;
+  }
+
+  // 1. ROOT HOME (/) — Direct Login when signed out; Enrolled Courses (or all for Admin / assigned for Teacher) when signed in
+  if (!curCourseMeta) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (!state.authReady) {
+      if (topNav) topNav.innerHTML = '';
+      root.innerHTML = `<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Loading...</div>`;
+      return;
+    }
+    if (!state.user) {
+      if (topNav) {
+        topNav.innerHTML = `
+          <div class="top-actions">
+            <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
+            <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
+          </div>
+        `;
+      }
+      root.innerHTML = renderRootLoginHtml(state);
+      return;
+    }
+    const shortName = (state.rosterEnrollment?.fullName || state.userProfile?.displayName || state.user?.displayName || 'Trainee').split(' ')[0];
+    if (topNav) {
+      topNav.innerHTML = `
+        <div class="top-actions">
+          ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
+          <button class="icon-btn" style="background:var(--cyan);border-color:var(--cyan);" onclick="window.AIS.openExtraStudy()">📚 Extra Study</button>
+          <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${state.isAdmin ? '🛡️ Admin' : state.isTeacher ? '👨‍🏫 Teacher' : `👤 ${esc(shortName)}`}</span>
+          <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
+          <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
+          <button class="icon-btn" onclick="window.AIS.handleSignOut()">Exit</button>
+        </div>
+      `;
+    }
+    if (!state.isTeacher && !state.user.emailVerified) {
+      root.innerHTML = `
+        <div class="auth-wrap-compact">
+          <div class="card accent-warn" style="text-align:center;padding:24px 18px;">
+            <h2 style="margin:0 0 8px;">Verify Your Email</h2>
+            <p style="color:var(--muted);font-size:0.9rem;margin:0 0 12px;">
+              Open the link sent to:<br><strong>${esc(state.user.email || '')}</strong>
+            </p>
+            ${state.authError ? `<div style="margin-bottom:10px;padding:8px 10px;border-radius:8px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:0.84rem;font-weight:700;">${esc(state.authError)}</div>` : ''}
+            <button class="btn ok lg" style="width:100%;margin-bottom:8px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleRefreshVerification()">
+              ${state.authBusy ? 'Checking...' : 'I Verified My Email →'}
+            </button>
+            <div style="display:flex;gap:8px;justify-content:center;">
+              <button class="btn ghost" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleResendVerification()">Resend Email</button>
+              <button class="btn ghost" onclick="window.AIS.handleSignOut()">Sign Out</button>
+            </div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+    if (!state.isTeacher && state.enrollmentsLoading) {
+      root.innerHTML = `<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Loading your courses...</div>`;
+      return;
+    }
+    if (!state.isTeacher && !(state.studentEnrollments || []).length) {
+      root.innerHTML = `
+        <div class="auth-wrap-compact">
+          <div class="card accent-err" style="text-align:center;padding:24px 18px;">
+            <h2 style="margin:0 0 8px;">Not on Any Class List</h2>
+            <p style="color:var(--muted);font-size:0.9rem;margin:0 0 14px;">
+              <strong>${esc(state.user.email || '')}</strong> is not preloaded yet. Ask your teacher.
+            </p>
+            <button class="btn ghost" onclick="window.AIS.handleSignOut()">Sign Out</button>
+          </div>
+        </div>
+      `;
+      return;
+    }
+    root.innerHTML = renderHomeLandingHtml(state);
+    return;
+  }
+
+  // 2. UPCOMING / PLACEHOLDER COURSE PAGE (/eng101, /eng201, /ssk103, /ohs113, etc.)
   if (!curCourseMeta.active) {
     if (corridorMount) corridorMount.style.display = 'none';
     if (sessionStripMount) sessionStripMount.style.display = 'none';
@@ -2084,7 +5268,7 @@ function render() {
         <div class="top-actions">
           <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
           <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
-          <button class="icon-btn" style="background:var(--cyan);border-color:var(--cyan);" onclick="window.AIS.selectCourse('AIS215')">← Back to AIS215</button>
+          <button class="icon-btn" style="background:var(--cyan);border-color:var(--cyan);" onclick="window.AIS.goHome()">← All Courses</button>
         </div>
       `;
     }
@@ -2092,12 +5276,26 @@ function render() {
     return;
   }
 
-  if (!state.authReady) {
-    root.innerHTML = '<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Loading AIS215...</div>';
+  if (!state.authReady || state.courseLoading || !isCourseLoaded(curCourseMeta.code)) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (state.courseLoadError) {
+      root.innerHTML = `<div class="card accent-err" style="max-width:600px;margin:40px auto;text-align:center;">
+        <h2>Could not load ${esc(curCourseMeta.code)}</h2>
+        <p style="color:var(--muted);">${esc(state.courseLoadError)}</p>
+        <button class="btn cyan" onclick="window.AIS.goHome()">← All SLA Courses</button>
+      </div>`;
+      return;
+    }
+    if (state.authReady && !state.courseLoading && !isCourseLoaded(curCourseMeta.code)) {
+      ensureCourseLoaded(curCourseMeta.code);
+    }
+    root.innerHTML = `<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Loading ${esc(curCourseMeta.code)}...</div>`;
     return;
   }
 
-  const ses = CURRICULUM.sessions[state.sessionIdx] || CURRICULUM.sessions[0];
+  const cur = getCur();
+  const ses = cur.sessions[state.sessionIdx] || cur.sessions[0];
 
   if (!state.user) {
     if (topNav) {
@@ -2110,25 +5308,114 @@ function render() {
     }
     if (corridorMount) corridorMount.style.display = 'none';
     if (sessionStripMount) sessionStripMount.style.display = 'none';
-    root.innerHTML = renderAuthGateHtml();
+    root.innerHTML = renderAuthGateHtml(curCourseMeta);
     return;
   }
 
+  // Guard course access for non-admin Teachers
+  if (state.isTeacher && !state.isAdmin && !(state.teacherCourses || []).includes(curCourseMeta.code.toUpperCase())) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    root.innerHTML = `
+      <div class="auth-wrap-compact">
+        <div class="card accent-err" style="text-align:center;padding:24px 18px;">
+          <h2 style="margin:0 0 8px;">Not Assigned to ${esc(curCourseMeta.code)}</h2>
+          <p style="color:var(--muted);font-size:0.9rem;margin:0 0 14px;">Ask a platform Admin to assign this course to your teacher account.</p>
+          <button class="btn cyan" onclick="window.AIS.goHome()">← My Courses</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Enforce preloaded roster + @student.sla.edu.sa email verification on locked courses
+  if (!state.isTeacher && curCourseMeta.rosterLocked) {
+    if (corridorMount) corridorMount.style.display = 'none';
+    if (sessionStripMount) sessionStripMount.style.display = 'none';
+    if (topNav) {
+      topNav.innerHTML = `<div class="top-actions"><button class="icon-btn" onclick="window.AIS.handleSignOut()">Sign Out</button></div>`;
+    }
+    if (state.rosterChecking) {
+      root.innerHTML = `<div style="text-align:center;padding:60px;font-weight:800;color:var(--muted);">Checking class list...</div>`;
+      return;
+    }
+    if (!state.rosterEnrollment) {
+      root.innerHTML = `
+        <div class="auth-wrap-compact">
+          <div class="card accent-err" style="text-align:center;padding:24px 18px;">
+            <h2 style="margin:0 0 8px;">Not on ${esc(curCourseMeta.code)} Class List</h2>
+            <p style="color:var(--muted);font-size:0.9rem;margin:0 0 14px;">
+              <strong>${esc(state.user.email || 'This account')}</strong> is not preloaded for ${esc(curCourseMeta.code)}. Ask your teacher to add your student number.
+            </p>
+            <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+              <button class="btn cyan" onclick="window.AIS.goHome()">← All Courses</button>
+              <button class="btn ghost" onclick="window.AIS.handleSignOut()">Sign Out</button>
+            </div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+    if (!state.user.emailVerified) {
+      root.innerHTML = `
+        <div class="auth-wrap-compact">
+          <div class="card accent-warn" style="text-align:center;padding:24px 18px;">
+            <h2 style="margin:0 0 8px;">Verify Your Email</h2>
+            <p style="color:var(--muted);font-size:0.9rem;margin:0 0 12px;">
+              Open the verification link sent to:<br><strong>${esc(state.user.email || '')}</strong>
+            </p>
+            ${state.authError ? `<div style="margin-bottom:10px;padding:8px 10px;border-radius:8px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:0.84rem;font-weight:700;">${esc(state.authError)}</div>` : ''}
+            <button class="btn ok lg" style="width:100%;margin-bottom:8px;" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleRefreshVerification()">
+              ${state.authBusy ? 'Checking...' : 'I Verified My Email →'}
+            </button>
+            <div style="display:flex;gap:8px;justify-content:center;">
+              <button class="btn ghost" ${state.authBusy ? 'disabled' : ''} onclick="window.AIS.handleResendVerification()">Resend Email</button>
+              <button class="btn ghost" onclick="window.AIS.handleSignOut()">Sign Out</button>
+            </div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+  }
+
   // Top bar tabs & user badge
-  const shortName = (state.userProfile?.displayName || state.user.displayName || 'Trainee').split(' ')[0];
+  const shortName = (state.rosterEnrollment?.fullName || state.userProfile?.displayName || state.user.displayName || 'Trainee').split(' ')[0];
+  const studentCohort = state.rosterEnrollment?.cohortName || state.userProfile?.cohortName || '';
   const myDisplay = state.isTeacher
     ? '👨‍🏫 Teacher'
-    : `👤 ${shortName} (${state.userProfile?.xp || 0} XP)`;
+    : `👤 ${shortName}${studentCohort ? ` • ${studentCohort}` : ''} (${state.userProfile?.xp || 0} XP)`;
 
+  const cohortSwitchHtml =
+    state.isTeacher && state.cohortsList.length
+      ? `<select class="select" style="width:auto;padding:4px 8px;font-size:0.78rem;font-weight:800;background:#1E293B;color:#fff;border-color:#38BDF8;" aria-label="Active Cohort" onchange="window.AIS.selectTeacherCohort(this.value)">
+          <option value="">All Cohorts</option>
+          ${[...state.cohortsList]
+            .sort((a, b) => String(a.cohortName || '').localeCompare(String(b.cohortName || '')))
+            .map(
+              (c) => `<option value="${esc(c.cohortId)}" ${state.activeCohortId === c.cohortId ? 'selected' : ''}>${esc(c.cohortName)}</option>`
+            )
+            .join('')}
+        </select>`
+      : '';
+
+  const studentStrictlyLocked = !state.isTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
   if (topNav) {
     topNav.innerHTML = `
-      <div class="nav-tabs">
-        <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Lessons</button>
-        <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study</button>
-        <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
-        <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
-      </div>
+      ${
+        studentStrictlyLocked
+          ? `<span class="badge badge-ok" style="padding:5px 10px;">● Live with Teacher${state.roomDoc.cohortName ? ` • ${esc(state.roomDoc.cohortName)}` : ''}</span>`
+          : `<div class="nav-tabs">
+              <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Lessons</button>
+              <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study</button>
+              <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
+              <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
+              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'PAPER' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PAPER')">📝 Paper Work</button>` : ''}
+              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'COHORTS' ? 'active' : ''}" onclick="window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>` : ''}
+            </div>`
+      }
       <div class="top-actions">
+        ${cohortSwitchHtml}
         ${
           state.isTeacher
             ? `<button class="icon-btn" style="${state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Remote</button>
@@ -2136,8 +5423,9 @@ function render() {
                <button class="icon-btn" style="${state.teacherViewMode === 'FULL' ? 'background:rgba(255,255,255,0.28);' : ''}" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full</button>`
             : ''
         }
+        ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
         <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${esc(myDisplay)}</span>
-        <button class="icon-btn" onclick="window.AIS.openGlossaryModal()" title="55 Key Words & Arabic">🌐 عربي</button>
+        <button class="icon-btn" onclick="window.AIS.openGlossaryModal()" title="Key Words & Arabic">🌐 عربي</button>
         <button class="icon-btn" onclick="window.AIS.toggleSoundBtn()" title="Sound">${isSoundEnabled() ? '🔊' : '🔇'}</button>
         <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)" title="Smaller text">A-</button>
         <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)" title="Larger text">A+</button>
@@ -2147,8 +5435,9 @@ function render() {
   }
 
   if (corridorMount) {
-    corridorMount.style.display = 'block';
-    corridorMount.innerHTML = renderCorridorBannerHtml(state.corridorDoc, ses, state);
+    const corridorHtml = renderCorridorBannerHtml(state.corridorDoc, ses, state);
+    corridorMount.style.display = corridorHtml ? 'block' : 'none';
+    corridorMount.innerHTML = corridorHtml;
   }
 
   // Hide the 22-pill horizontal lesson strip for students inside a Live Room so their phone screen stays calm & uncluttered!
@@ -2163,7 +5452,7 @@ function render() {
       const doneArr = state.userProfile?.completedSessions || [];
       const maxSesIdx = getMaxUnlockedSessionIdx();
       const lockedToRoom = isStudentLockedToLiveRoomSession();
-      sessionStripMount.innerHTML = CURRICULUM.sessions
+      sessionStripMount.innerHTML = cur.sessions
         .map((s, idx) => {
           const isDone = Array.isArray(doneArr) && doneArr.includes(s.code);
           const isLocked = !state.isTeacher && (idx > maxSesIdx || (lockedToRoom && idx !== state.sessionIdx));
@@ -2201,6 +5490,16 @@ function render() {
     return;
   }
 
+  if (state.mainTab === 'COHORTS' && state.isTeacher) {
+    root.innerHTML = renderRosterManagerHtml(state);
+    return;
+  }
+
+  if (state.mainTab === 'PAPER' && state.isTeacher) {
+    root.innerHTML = renderTeacherPaperHubHtml(state, ses);
+    return;
+  }
+
   // MAIN LESSON WORKSPACE VIEW
   const isRamadan = state.roomDoc ? !!state.roomDoc.ramadanMode : !!ses.isRamadanDefault;
   const maxPhaseAllowed = getMaxUnlockedPhaseNum();
@@ -2208,17 +5507,47 @@ function render() {
     state.activePhase = state.roomDoc?.phase || 'BRIEFING';
   }
 
-  const phaseNavHtml = SHIFT_PHASES.map((ph) => {
+  const phaseNavHtml = getShiftPhases().map((ph) => {
     let done = false;
     if (ph.id === 'SIMULATOR' && state.simResults[ses.code]?.slaPct >= 88) done = true;
     if (ph.id === 'JIGSAW' && state.myPod?.solved) done = true;
     if (ph.id === 'DELIVERABLE' && state.ticketSubmitted[ses.code]) done = true;
-    const isLocked = !state.isTeacher && ph.num > maxPhaseAllowed;
-    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" style="${isLocked ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Opens when your teacher unlocks this step"' : ''} onclick="window.AIS.goPhase('${ph.id}')">${isLocked ? '🔒 ' : done ? '✓ ' : ''}${esc(ph.label)}</button>`;
+    const isLocked = studentStrictlyLocked
+      ? ph.id !== state.roomDoc.phase
+      : !state.isTeacher && ph.num > maxPhaseAllowed;
+    return `<button class="phase-step ${state.activePhase === ph.id ? 'active' : ''} ${done ? 'completed' : ''}" style="${isLocked ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isLocked ? 'disabled title="Follows your teacher during live class"' : ''} onclick="window.AIS.goPhase('${ph.id}')">${isLocked ? '🔒 ' : done ? '✓ ' : ''}${esc(ph.label)}</button>`;
   }).join('');
 
   let phaseContent = '';
-  if (state.activePhase === 'BRIEFING') phaseContent = renderPhase1BriefingHtml(state, ses);
+  if (state.activePhase === 'BRIEFING') {
+    const pillars = ses.stage1?.pillars || [];
+    const rFocus =
+      state.roomDoc &&
+      state.roomDoc.phase === 'BRIEFING' &&
+      typeof state.roomDoc.focusPointIdx === 'number' &&
+      Number.isInteger(state.roomDoc.focusPointIdx) &&
+      state.roomDoc.focusPointIdx >= 0 &&
+      state.roomDoc.focusPointIdx < pillars.length
+        ? state.roomDoc.focusPointIdx
+        : null;
+    const targetFocusIdx =
+      !state.isTeacher && rFocus !== null && state.roomDoc?.strictLock !== false
+        ? rFocus
+        : typeof state.focusPointIdx?.[ses.code] === 'number'
+          ? state.focusPointIdx[ses.code]
+          : rFocus;
+    if (targetFocusIdx !== null && pillars[targetFocusIdx]) {
+      const fKey = `${ses.code}_${targetFocusIdx}`;
+      if (!state.focusDrill[fKey]?.items?.length) {
+        state.focusDrill[fKey] = {
+          round: 0,
+          items: buildSinglePointDrill(ses, targetFocusIdx, getPractice150Q(), { round: 0, count: 4 }),
+          picks: {}
+        };
+      }
+    }
+    phaseContent = renderPhase1BriefingHtml(state, ses);
+  }
   else if (state.activePhase === 'SIMULATOR') phaseContent = renderPhase2SimulatorHtml(state, ses);
   else if (state.activePhase === 'JIGSAW') phaseContent = renderPhase3JigsawHtml(state, ses);
   else if (state.activePhase === 'DELIVERABLE') phaseContent = renderPhase4DeliverableHtml(state, ses);
@@ -2226,57 +5555,61 @@ function render() {
 
   // Calm compact single-card header for students inside a Live Room so Task #1 starts right near the top of their phone!
   if (studentInLiveRoom) {
+    const autoSynced = !!state.roomDoc.cohortId;
     root.innerHTML = `
       <div class="student-live-header">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span class="badge badge-ok">● Room ${esc(state.roomDoc.roomCode)}</span>
+            <span class="badge badge-ok">● Live &bull; ${esc(state.roomDoc.cohortName || state.activeCourse || 'Class')}</span>
+            <span class="badge badge-info" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);">📊 ${esc(getStageSlideRange(ses, state.activePhase))}</span>
             <span style="font-size:0.82rem;color:#BAE6FD;font-weight:700;">📍 ${esc(ses.corridorHub)}</span>
           </div>
-          <button class="icon-btn" style="padding:3px 8px;font-size:0.74rem;" onclick="window.AIS.leaveLiveRoom()">Leave Room</button>
+          ${autoSynced ? '' : `<button class="icon-btn" style="padding:3px 8px;font-size:0.74rem;" onclick="window.AIS.leaveLiveRoom()">Leave Room</button>`}
         </div>
         <h1 style="margin:6px 0 2px;font-size:1.22rem;line-height:1.28;">${esc(ses.code)}: ${esc(ses.title)}</h1>
         <div class="phase-bar">${phaseNavHtml}</div>
       </div>
+      ${renderLiveMixerOverlayHtml(state, ses)}
       ${phaseContent}
     `;
     return;
   }
 
-  const studentRoomJoinBar = !state.isTeacher
-    ? `
-      <div class="card" style="padding:11px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-        <div style="font-size:0.9rem;">
-          <strong>📡 In Class Right Now?</strong> Enter your teacher's 4-letter Room Code:
-        </div>
-        <div style="display:flex;gap:6px;align-items:center;">
-          <input id="studentRoomCodeInput" class="input" style="width:110px;padding:7px 10px;text-transform:uppercase;font-weight:800;text-align:center;" maxlength="6" placeholder="CODE" value="${esc(state.activeRoomCode)}">
-          <button class="btn cyan" onclick="window.AIS.joinLiveRoomByCode()">Join →</button>
-        </div>
-      </div>
-    `
-    : '';
-
+  const teacherLiveDesktop = state.isTeacher && !!state.roomDoc;
   root.innerHTML = `
     ${renderTeacherCommandPanelHtml(state, ses)}
-    ${studentRoomJoinBar}
+    ${renderLiveMixerOverlayHtml(state, ses)}
 
-    <div class="card hero" style="padding:16px 18px;">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
-        <div>
-          <div class="kicker">${esc(ses.weekLabel)} &bull; ${esc(ses.unitRef)} &bull; ${isRamadan ? '🌙 60m Ramadan' : '⏱️ 90m Lesson'}</div>
-          <h1 style="margin:5px 0;font-size:1.38rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
-        </div>
-        <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:5px 10px;">
-          📍 ${esc(ses.corridorHub)}
-        </span>
-      </div>
-      <div class="phase-bar">${phaseNavHtml}</div>
-    </div>
+    ${
+      teacherLiveDesktop
+        ? `<div class="card hero" style="padding:10px 16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <h1 style="margin:0;font-size:1.18rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
+              <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:4px 9px;">
+                📍 ${esc(ses.corridorHub)}
+              </span>
+            </div>
+          </div>`
+        : `<div class="card hero" style="padding:14px 18px;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
+              <h1 style="margin:0;font-size:1.3rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
+              <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:4px 9px;">
+                📍 ${esc(ses.corridorHub)}
+              </span>
+            </div>
+            <div class="phase-bar">${phaseNavHtml}</div>
+          </div>`
+    }
 
     ${phaseContent}
   `;
 }
 
 document.documentElement.style.setProperty('--scale', state.scale);
-render();
+if (state.extraStudyOpen) {
+  ensureExtraStudyLoaded();
+} else if (state.activeCourse && findCourseByCode(state.activeCourse)?.active) {
+  ensureCourseLoaded(state.activeCourse);
+} else {
+  render();
+}

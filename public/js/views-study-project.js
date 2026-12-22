@@ -1,5 +1,12 @@
-import { CURRICULUM } from '../data/curriculum.js';
-import { STUDY_UNITS, OFFLINE_UNIT_AR, PRACTICE_150Q } from '../data/study_hub.js';
+import {
+  getCurriculum,
+  getStudyUnits,
+  getOfflineUnitAr,
+  getPractice150Q,
+  getProjectTools,
+  getStudyGuidePdf,
+  getPracticeStatKey
+} from './course-loader.js?v=27';
 
 function esc(s) {
   return String(s ?? '')
@@ -10,31 +17,18 @@ function esc(s) {
     .replace(/'/g, '&#39;');
 }
 
-export const AIS215_TOOLS = [
-  'IoT Sensor + Roaming eSIM',
-  'RFID / Smart Gate Reader',
-  'Control Tower Live Screen',
-  'Digital Twin Virtual Test',
-  'Computer Vision Camera + QC Bin',
-  'Data Wrangling & Clean Table',
-  'Loop + Boolean If/Else Rule',
-  'Supervised ML / Risk Score',
-  'Generative AI Summary / Extract',
-  'RPA Software Bot (Screen Copy)',
-  'No-Code Drag-and-Drop Flow',
-  'Direct API System Bridge',
-  'ETL + BI Threshold Auto-Alert',
-  'Intelligent AI Demand Forecast',
-  'Human-in-the-Loop Manager Gate'
-];
+export function getActiveCourseTools() {
+  return getProjectTools();
+}
 
 /**
  * Compute realistic simulated ROI & Risk metrics from a squad's 4-Part Project Blueprint
  */
 export function computeProjectRoi(projectDoc) {
+  const cur = getCurriculum();
   const scen =
-    CURRICULUM.projectScenarios.find((s) => s.id === projectDoc?.scenarioId) ||
-    CURRICULUM.projectScenarios[0];
+    cur.projectScenarios.find((s) => s.id === projectDoc?.scenarioId) ||
+    cur.projectScenarios[0];
   const base = scen.baseline;
 
   const p1 = projectDoc?.part1 || {};
@@ -87,17 +81,410 @@ export function computeProjectRoi(projectDoc) {
 /**
  * Render Day-1 Unlocked Midterm & Final Study Hub (Study Guide PDF + Unit Blueprints + 150Q Practice + Bilingual Vocab)
  */
+function renderStudySubTabBar(activeTab, state = null) {
+  const locked = !!(state && !state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false);
+  const tabs = [
+    ['EXAM', '📚 Study &amp; 150Q'],
+    ['UNLIMITED', '🎲 Unlimited Practice'],
+    ['MOCK', '📝 Online Mock Exam'],
+    ['RECORD', '📓 My Record']
+  ];
+  return tabs
+    .map(([id, label]) => {
+      const isOff = locked && id !== activeTab;
+      return `<button type="button" class="btn ${activeTab === id ? 'cyan' : 'ghost'}" style="padding:6px 11px;font-size:0.82rem;${isOff ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isOff ? 'disabled title="Follows your teacher during live class"' : ''} onclick="window.AIS.setStudySubTab('${id}')">${isOff ? '🔒 ' : ''}${label}</button>`;
+    })
+    .join('');
+}
+
+function renderUnlimitedPracticeHtml(state, courseCode) {
+  const cur = getCurriculum();
+  const sessions = cur?.sessions || [];
+  const set = Array.isArray(state.unlimitedSet) ? state.unlimitedSet : [];
+  const picks = state.unlimitedPicks || {};
+  const scopeRaw = String(state.unlimitedScope || 'COURSE').toUpperCase();
+  const scope = ['LESSON', 'MIDTERM', 'FINAL', 'COURSE'].includes(scopeRaw) ? scopeRaw : 'COURSE';
+  const activeSes = sessions[state.sessionIdx] || sessions[0] || null;
+  const selectedLessonCode = state.unlimitedLessonCode || activeSes?.code || '';
+  const selectedSes = sessions.find((s) => s.code === selectedLessonCode) || activeSes;
+  const lessonPillars = Array.isArray(selectedSes?.stage1?.pillars) ? selectedSes.stage1.pillars : [];
+  const selectedPointIdx =
+    scope === 'LESSON' &&
+    typeof state.unlimitedPointIdx === 'number' &&
+    state.unlimitedPointIdx >= 0 &&
+    state.unlimitedPointIdx < lessonPillars.length
+      ? state.unlimitedPointIdx
+      : null;
+  const selectedPillar = selectedPointIdx !== null ? lessonPillars[selectedPointIdx] : null;
+
+  let answered = 0;
+  let right = 0;
+  set.forEach((q, qi) => {
+    if (picks[qi] !== undefined) {
+      answered += 1;
+      if (picks[qi] === q.answer) right += 1;
+    }
+  });
+
+  const scopeButtons = [
+    { id: 'LESSON', label: `📌 This Lesson${selectedSes?.code ? ` (${selectedSes.code})` : ''}` },
+    { id: 'MIDTERM', label: '📘 Midterm' },
+    { id: 'FINAL', label: '📙 Final' },
+    { id: 'COURSE', label: '🌐 Whole Course' }
+  ];
+
+  const scopeBannerText =
+    scope === 'LESSON' && selectedSes
+      ? selectedPillar
+        ? `📌 Focusing on: <strong>${esc(selectedSes.code)} — Point ${selectedPointIdx + 1}: ${esc(selectedPillar.title)}</strong>`
+        : `📌 Focusing on: <strong>${esc(selectedSes.code)} — ${esc(selectedSes.title)}</strong> (${esc(selectedSes.unitRef || 'This Lesson')})`
+      : scope === 'MIDTERM'
+        ? '📘 Focusing on: <strong>Midterm Exam Units Only</strong>'
+        : scope === 'FINAL'
+          ? '📙 Focusing on: <strong>Final Exam Units Only</strong> (Non-Cumulative)'
+          : '🌐 Focusing on: <strong>Whole Course</strong> (All Units)';
+
+  const scopeLocked = !state.isTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
+  const lessonDropdownHtml =
+    scope === 'LESSON' && sessions.length
+      ? `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <select aria-label="Choose lesson" ${scopeLocked ? 'disabled title="Set by your teacher during live class"' : ''} onchange="window.AIS.setUnlimitedLesson(this.value)" style="padding:6px 10px;border-radius:8px;border:1.5px solid #CBD5E1;font-size:0.82rem;font-weight:700;color:#0F172A;background:#fff;max-width:100%;${scopeLocked ? 'opacity:0.65;cursor:not-allowed;' : ''}">
+            ${sessions
+              .map((s) => {
+                const title = String(s.title || '');
+                const shortTitle = title.length > 36 ? `${title.slice(0, 35)}…` : title;
+                const sel = selectedSes && s.code === selectedSes.code ? 'selected' : '';
+                return `<option value="${esc(s.code)}" ${sel}>${esc(s.code)} — ${esc(shortTitle)}</option>`;
+              })
+              .join('')}
+          </select>
+          ${
+            lessonPillars.length
+              ? `<select aria-label="Choose focus point" ${scopeLocked ? 'disabled title="Set by your teacher during live class"' : ''} onchange="window.AIS.setUnlimitedPoint(this.value)" style="padding:6px 10px;border-radius:8px;border:1.5px solid #0EA5E9;font-size:0.82rem;font-weight:700;color:#0C4A6E;background:#fff;max-width:100%;${scopeLocked ? 'opacity:0.65;cursor:not-allowed;' : ''}">
+                  <option value="" ${selectedPointIdx === null ? 'selected' : ''}>🎯 All ${lessonPillars.length} Points in Lesson</option>
+                  ${lessonPillars
+                    .map((p, idx) => {
+                      const pt = String(p.title || '');
+                      const shortPt = pt.length > 34 ? `${pt.slice(0, 33)}…` : pt;
+                      return `<option value="${idx}" ${selectedPointIdx === idx ? 'selected' : ''}>Point ${idx + 1}: ${esc(shortPt)}</option>`;
+                    })
+                    .join('')}
+                </select>`
+              : ''
+          }
+        </div>`
+      : '';
+
+  const pillarReminderHtml = selectedPillar
+    ? `<div style="margin-top:10px;padding:10px 12px;border-radius:8px;background:#FFFBEB;border-left:4px solid #F59E0B;color:#78350F;font-size:0.88rem;">
+        <strong>💡 Rule Reminder — Point ${selectedPointIdx + 1}: ${esc(selectedPillar.title)}</strong>
+        <div style="margin-top:3px;color:#0F172A;">${esc(selectedPillar.body)}</div>
+      </div>`
+    : '';
+
+  return `
+    <div class="card hero" style="padding:18px 20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h1 style="margin:0;font-size:1.35rem;">🎲 Unlimited Practice (${esc(courseCode)})</h1>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">${renderStudySubTabBar('UNLIMITED', state)}</div>
+      </div>
+      <div style="font-size:0.86rem;color:#BAE6FD;margin-top:6px;">
+        Pick a scope — even 1 single point — or Midterm, Final, or whole course. Fresh options every click, zero exam spoilers!
+      </div>
+    </div>
+
+    <div class="card accent-cyan">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          ${scopeButtons
+            .map((b) => {
+              const isOff = scopeLocked && scope !== b.id;
+              return `<button type="button" class="btn ${scope === b.id ? 'cyan' : 'ghost'}" style="padding:6px 12px;font-size:0.82rem;${isOff ? 'opacity:0.45;cursor:not-allowed;' : ''}" ${isOff ? 'disabled title="Follows your teacher during live class"' : ''} onclick="window.AIS.generateUnlimitedPractice('${b.id}')">${isOff ? '🔒 ' : ''}${esc(b.label)}</button>`;
+            })
+            .join('')}
+        </div>
+        <button type="button" class="btn ok" onclick="window.AIS.generateUnlimitedPractice('${esc(scope)}')">🎲 Generate 5 Fresh Questions</button>
+      </div>
+      <div style="margin-top:10px;padding:8px 12px;border-radius:8px;background:#F0F9FF;border:1px solid #BAE6FD;color:#0C4A6E;font-size:0.86rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span>${scopeBannerText} ${scopeLocked ? '<span class="badge badge-info" style="background:#0284C7;color:#fff;border:none;margin-left:6px;font-size:0.74rem;">👨‍🏫 Teacher Focus</span>' : ''}</span>
+        ${lessonDropdownHtml}
+      </div>
+      ${pillarReminderHtml}
+      ${
+        set.length
+          ? `<div style="margin-top:10px;font-weight:800;color:var(--navy);">Score: ${right} / ${answered} answered (${set.length} in this set)</div>`
+          : ''
+      }
+    </div>
+
+    ${
+      set.length
+        ? set
+            .map((q, qi) => {
+              const p = picks[qi];
+              return `
+          <div class="card" style="margin-bottom:12px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:6px;">
+              <span class="badge badge-info">${esc(q.kindLabel ? `${q.kindLabel} • ` : '')}${esc(q.unit || q.exam)} &bull; ${esc(q.variantTag || 'Practice')}</span>
+              <span style="font-size:0.8rem;color:var(--muted);">Q${qi + 1} of ${set.length}</span>
+            </div>
+            <div style="font-weight:800;font-size:0.98rem;margin-bottom:10px;">${esc(q.stem)}</div>
+            ${(q.options || [])
+              .map((opt, oi) => {
+                let cls = 'opt-btn';
+                if (p !== undefined) {
+                  if (oi === q.answer) cls += ' correct';
+                  else if (oi === p) cls += ' wrong';
+                }
+                return `<button type="button" class="${cls}" ${p !== undefined ? 'disabled' : ''} onclick="window.AIS.pickUnlimitedAnswer(${qi}, ${oi})"><strong>${String.fromCharCode(65 + oi)})</strong> ${esc(opt)}</button>`;
+              })
+              .join('')}
+            ${
+              p !== undefined
+                ? `<div style="margin-top:8px;padding:8px 10px;border-radius:8px;background:${p === q.answer ? '#ECFDF5' : '#FEF2F2'};color:${p === q.answer ? '#065F46' : '#991B1B'};font-size:0.86rem;font-weight:700;">
+                    ${p === q.answer ? '✅ Right!' : `❌ Right answer: ${String.fromCharCode(65 + q.answer)}`} ${q.coaching ? `— ${esc(q.coaching)}` : ''}
+                  </div>`
+                : ''
+            }
+          </div>
+        `;
+            })
+            .join('')
+        : `<div class="card" style="text-align:center;padding:24px;">
+            <p style="margin:0 0 12px;color:var(--muted);">Tap below to create a fresh 5-question practice round!</p>
+            <button type="button" class="btn ok lg" onclick="window.AIS.generateUnlimitedPractice('${esc(scope)}')">🎲 Start 5 Random Questions</button>
+          </div>`
+    }
+  `;
+}
+
+function renderOnlineMockExamHtml(state, courseCode) {
+  const mock = state.mockExam;
+  const headerHtml = `
+    <div class="card hero" style="padding:18px 20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h1 style="margin:0;font-size:1.35rem;">📝 Online Mock Exam (${esc(courseCode)})</h1>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">${renderStudySubTabBar('MOCK', state)}</div>
+      </div>
+      <div style="font-size:0.86rem;color:#BAE6FD;margin-top:6px;">
+        Same structure as your real exam (40 marks: 20 MCQs + 7 written) — always fresh words &amp; shuffled choices with zero real exam spoilers.
+      </div>
+    </div>
+  `;
+
+  if (!mock) {
+    return `
+      ${headerHtml}
+      <div class="grid-2">
+        <div class="card accent-cyan">
+          <span class="badge badge-info">40 Marks &bull; 45 Min</span>
+          <h2 style="margin:6px 0 4px;">Midterm Mock Test</h2>
+          <p style="margin:0 0 12px;font-size:0.9rem;color:var(--muted);">20 MCQs (1m) + 5 Short Written (2m) + 2 Applied (5m). Unit-balanced &amp; reshuffled every try.</p>
+          <button type="button" class="btn cyan lg" style="width:100%;" onclick="window.AIS.startOnlineMockExam('Midterm')">▶ Start Midterm Mock</button>
+        </div>
+        <div class="card accent-ok">
+          <span class="badge badge-ok">40 Marks &bull; 45 Min</span>
+          <h2 style="margin:6px 0 4px;">Final Mock Test</h2>
+          <p style="margin:0 0 12px;font-size:0.9rem;color:var(--muted);">Covers all Post-Midterm units with fresh wording, shuffled options &amp; model self-check answers.</p>
+          <button type="button" class="btn ok lg" style="width:100%;" onclick="window.AIS.startOnlineMockExam('Final')">▶ Start Final Mock</button>
+        </div>
+      </div>
+    `;
+  }
+
+  const mins = Math.floor(Math.max(0, mock.secondsLeft || 0) / 60);
+  const secs = Math.floor(Math.max(0, mock.secondsLeft || 0) % 60);
+  const timeStr = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+
+  // Build unit breakdown after submit
+  let resultBanner = '';
+  if (mock.submitted) {
+    const unitStats = new Map();
+    mock.mcqs.forEach((q, qi) => {
+      const u = q.unit || 'General';
+      if (!unitStats.has(u)) unitStats.set(u, { right: 0, total: 0 });
+      const st = unitStats.get(u);
+      st.total += 1;
+      if (mock.mcqPicks[qi] === q.answer) st.right += 1;
+    });
+    const badges = Array.from(unitStats.entries())
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([u, st]) => `<span class="badge ${st.right / st.total >= 0.7 ? 'badge-ok' : 'badge-warn'}" style="margin:2px;">${esc(u)}: ${st.right}/${st.total}</span>`)
+      .join('');
+    resultBanner = `
+      <div class="card accent-ok">
+        <div class="kicker" style="color:var(--ok);">MOCK EXAM SUBMITTED &amp; SAVED TO MY RECORD</div>
+        <h2 style="margin:4px 0;">MCQ Score: ${mock.mcqScore} / ${mock.mcqs.length}</h2>
+        <div style="margin:6px 0 10px;font-size:0.88rem;">Review your 7 written answers below against each model answer!</div>
+        <div style="margin-bottom:10px;">${badges}</div>
+        <button type="button" class="btn cyan" onclick="window.AIS.resetOnlineMockExam()">🔄 Take Another Fresh Mock</button>
+      </div>
+    `;
+  }
+
+  return `
+    ${headerHtml}
+    ${resultBanner}
+    <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;position:sticky;top:6px;z-index:20;">
+      <strong>${esc(mock.exam)} Mock &bull; ${Object.keys(mock.mcqPicks || {}).length}/${mock.mcqs.length} MCQs answered</strong>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <span id="mockTimerSpan" class="badge ${mock.secondsLeft < 300 ? 'badge-err' : 'badge-info'}" style="font-size:0.9rem;">⏱️ ${timeStr}</span>
+        ${mock.submitted ? '' : `<button type="button" class="btn ok" onclick="window.AIS.submitOnlineMockExam()">✅ Submit &amp; Grade Mock</button>`}
+      </div>
+    </div>
+
+    <div class="card accent-cyan">
+      <h2 style="margin:0 0 10px;font-size:1.08rem;">Part 1: Multiple Choice (${mock.mcqs.length} Marks)</h2>
+      ${mock.mcqs
+        .map((q, qi) => {
+          const p = mock.mcqPicks[qi];
+          return `
+          <div class="mini-card" style="background:#fff;margin-bottom:10px;">
+            <div style="font-size:0.78rem;color:var(--muted);margin-bottom:3px;">Q${qi + 1} &bull; ${esc(q.unit || '')}</div>
+            <div style="font-weight:700;margin-bottom:8px;">${esc(q.stem)}</div>
+            ${(q.options || [])
+              .map((opt, oi) => {
+                let cls = 'opt-btn';
+                if (mock.submitted) {
+                  if (oi === q.answer) cls += ' correct';
+                  else if (oi === p) cls += ' wrong';
+                } else if (oi === p) cls += ' selected';
+                return `<button type="button" class="${cls}" ${mock.submitted ? 'disabled' : ''} onclick="window.AIS.pickMockMcq(${qi}, ${oi})"><strong>${String.fromCharCode(65 + oi)})</strong> ${esc(opt)}</button>`;
+              })
+              .join('')}
+          </div>
+        `;
+        })
+        .join('')}
+    </div>
+
+    <div class="card accent-purple">
+      <h2 style="margin:0 0 10px;font-size:1.08rem;">Part 2: Written Practice (Self-Check Rubric — 20 Marks)</h2>
+      ${mock.written
+        .map((q, wi) => `
+        <div class="mini-card" style="background:#fff;margin-bottom:10px;">
+          <div style="display:flex;justify-content:space-between;gap:6px;margin-bottom:4px;">
+            <span class="badge badge-purple">Q${mock.mcqs.length + wi + 1} &bull; ${esc(q.unit || '')}</span>
+            <span class="badge badge-info">${q.marks} Marks</span>
+          </div>
+          <div style="font-weight:700;margin-bottom:6px;">${esc(q.stem)}</div>
+          <textarea class="textarea" style="min-height:60px;" ${mock.submitted ? 'disabled' : ''} placeholder="Write your answer in clear English..." oninput="window.AIS.setMockWrittenDraft(${wi}, this.value)">${esc(mock.writtenDrafts[wi] || '')}</textarea>
+          ${
+            mock.submitted
+              ? `<div style="margin-top:8px;padding:8px 10px;background:#ECFDF5;border-left:4px solid #10B981;border-radius:6px;font-size:0.86rem;">
+                  <strong>Model Answer:</strong> ${esc(q.modelAnswer || q.coaching || 'Check your Study Guide unit key.')}
+                </div>`
+              : ''
+          }
+        </div>
+      `)
+        .join('')}
+      ${mock.submitted ? '' : `<button type="button" class="btn ok lg" style="width:100%;" onclick="window.AIS.submitOnlineMockExam()">✅ Submit &amp; Check My Score</button>`}
+    </div>
+  `;
+}
+
 export function renderStudyHubHtml(state) {
+  const cur = getCurriculum();
+  const STUDY_UNITS = getStudyUnits();
+  const OFFLINE_UNIT_AR = getOfflineUnitAr();
+  const PRACTICE_150Q = getPractice150Q();
+  const courseCode = cur?.courseCode || 'AIS215';
+  const studyPdf = getStudyGuidePdf();
+  const glossCount = Object.keys(cur?.glossary || {}).length;
+  const subTab = state.studySubTab || 'EXAM';
   const f = state.studyFilter;
   const stats = state.userProfile?.practiceStats || {};
+  const statOf = (qId) => stats[getPracticeStatKey(qId, courseCode)];
+
+  if (subTab === 'UNLIMITED') return renderUnlimitedPracticeHtml(state, courseCode);
+  if (subTab === 'MOCK') return renderOnlineMockExamHtml(state, courseCode);
+
+  // Private Work & Attempts Record Tab (NEVER cleared by teacher live class resets!)
+  if (subTab === 'RECORD') {
+    const history = (Array.isArray(state.studyHistory) ? state.studyHistory : [])
+      .filter((h) => !h.courseCode || String(h.courseCode).toUpperCase() === courseCode.toUpperCase())
+      .slice()
+      .reverse();
+    const doneList = Array.isArray(state.userProfile?.completedSessions) ? state.userProfile.completedSessions : [];
+    const masteredCnt = PRACTICE_150Q.filter((q) => {
+      const r = statOf(q.id);
+      return r === true || r?.ok === true;
+    }).length;
+    return `
+      <div class="card hero" style="padding:18px 20px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+          <h1 style="margin:0;font-size:1.45rem;">📓 My Work &amp; Attempts (${esc(courseCode)})</h1>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${renderStudySubTabBar('RECORD', state)}
+          </div>
+        </div>
+        <div class="grid-4" style="margin-top:14px;">
+          <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">COMPLETED LESSONS</div>
+            <div style="font-size:1.35rem;font-weight:900;">${doneList.length} / ${cur?.sessions?.length || 22}</div>
+          </div>
+          <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">150Q MASTERED</div>
+            <div style="font-size:1.35rem;font-weight:900;">${masteredCnt} / ${PRACTICE_150Q.length}</div>
+          </div>
+          <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">SAVED ATTEMPTS</div>
+            <div style="font-size:1.35rem;font-weight:900;">${history.length}</div>
+          </div>
+          <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">TOTAL XP</div>
+            <div style="font-size:1.35rem;font-weight:900;">${state.userProfile?.xp || 0}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card accent-ok">
+        <p style="margin:0 0 12px;font-size:0.88rem;color:#065F46;font-weight:700;">
+          🔒 Private study record — teacher live class resets never erase your saved attempts here.
+        </p>
+        ${
+          history.length
+            ? `<div style="overflow-x:auto;">
+                <table class="ops-table">
+                  <thead>
+                    <tr><th>Lesson</th><th>Activity</th><th>Result</th><th>Rule / Note</th><th>When</th></tr>
+                  </thead>
+                  <tbody>
+                    ${history
+                      .map((h) => {
+                        const when = h.at ? new Date(h.at).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+                        return `
+                        <tr>
+                          <td><strong>${esc(h.sessionCode || '')}</strong></td>
+                          <td>${esc(h.type || 'Activity')}</td>
+                          <td><span class="badge badge-ok">${esc(h.score || 'Saved')}</span></td>
+                          <td style="font-size:0.84rem;color:var(--muted);">${esc([h.rule, h.note].filter(Boolean).join(' — ') || '—')}</td>
+                          <td style="font-size:0.8rem;color:var(--muted);white-space:nowrap;">${esc(when)}</td>
+                        </tr>
+                      `;
+                      })
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>`
+            : `<div style="color:var(--muted);font-size:0.9rem;">Complete a simulation test or Exit Check to save your first attempt here.</div>`
+        }
+      </div>
+    `;
+  }
 
   let totalAnswered = 0;
   let totalRight = 0;
   let midtermRight = 0;
   let finalRight = 0;
+  let midtermTotal = 0;
+  let finalTotal = 0;
 
   PRACTICE_150Q.forEach((q) => {
-    const rec = stats[q.id];
+    if (q.exam === 'Midterm') midtermTotal++;
+    else finalTotal++;
+    const rec = statOf(q.id);
     if (rec !== undefined) {
       totalAnswered++;
       const ok = rec === true || rec?.ok === true;
@@ -116,7 +503,7 @@ export function renderStudyHubHtml(state) {
     if (f.unit !== 'ALL' && q.unit !== f.unit) return false;
     if (f.qType === 'MCQ' && q.type !== 'MCQ') return false;
     if (f.qType === 'WRITTEN' && q.type === 'MCQ') return false;
-    const rec = stats[q.id];
+    const rec = statOf(q.id);
     const isOk = rec === true || rec?.ok === true;
     if (f.status === 'TODO' && rec !== undefined) return false;
     if (f.status === 'RETRY' && (rec === undefined || isOk)) return false;
@@ -160,8 +547,8 @@ export function renderStudyHubHtml(state) {
 
   const questionsHtml = visibleQs
     .map((q) => {
-      const rec = stats[q.id];
-      const draftVal = state.writtenPracticeDrafts[q.id] || (typeof rec?.text === 'string' ? rec.text : '');
+      const rec = statOf(q.id);
+      const draftVal = state.writtenPracticeDrafts[getPracticeStatKey(q.id, courseCode)] || state.writtenPracticeDrafts[q.id] || (typeof rec?.text === 'string' ? rec.text : '');
       const letters = ['A', 'B', 'C', 'D'];
 
       if (q.type === 'MCQ') {
@@ -234,35 +621,34 @@ export function renderStudyHubHtml(state) {
     .join('');
 
   return `
-    <div class="card hero">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:14px;">
-        <div>
-          <div class="kicker">DAY-1 OPEN ACCESS &bull; MIDTERM (UNITS 1–6) &amp; FINAL (UNITS 7–12)</div>
-          <h1 style="margin:6px 0;font-size:1.55rem;">📚 AIS215 Exam Study Guide &amp; 150-Question Mastery Hub</h1>
-          <p style="margin:0;color:#CBD5E1;font-size:0.92rem;max-width:760px;">
-            Available from Day 1 so you can study ahead anytime. Your progress saves automatically to your personal SLA Trainee account.
-          </p>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a class="btn ok lg" href="assets/docs/AIS215_Student_Study_Guide.pdf" target="_blank" rel="noopener" style="text-decoration:none;">
-            📄 Open Official Study Guide (.PDF)
-          </a>
-          <button class="btn ghost" onclick="window.AIS.openGlossaryModal()">🌐 55-Term Bilingual Glossary</button>
+    <div class="card hero" style="padding:18px 20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <h1 style="margin:0;font-size:1.45rem;">📚 ${esc(courseCode)} Study Hub</h1>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          ${renderStudySubTabBar('EXAM', state)}
+          ${
+            studyPdf
+              ? `<a class="btn ok" href="${esc(studyPdf)}" target="_blank" rel="noopener" style="text-decoration:none;padding:6px 11px;font-size:0.82rem;">
+            📄 PDF
+          </a>`
+              : ''
+          }
+          <button class="btn ghost" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.openGlossaryModal()">🌐 ${glossCount} Words</button>
         </div>
       </div>
 
       <div class="grid-4" style="margin-top:16px;">
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
           <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">OVERALL MASTERY</div>
-          <div style="font-size:1.35rem;font-weight:900;">${totalRight} / 150 <span style="font-size:0.85rem;color:#34D399;">(${Math.round((totalRight / 150) * 100)}%)</span></div>
+          <div style="font-size:1.35rem;font-weight:900;">${totalRight} / ${PRACTICE_150Q.length} <span style="font-size:0.85rem;color:#34D399;">(${Math.round((totalRight / Math.max(1, PRACTICE_150Q.length)) * 100)}%)</span></div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">MIDTERM PREP (UNITS 1–6)</div>
-          <div style="font-size:1.35rem;font-weight:900;">${midtermRight} / 75</div>
+          <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">MIDTERM PREP</div>
+          <div style="font-size:1.35rem;font-weight:900;">${midtermRight} / ${midtermTotal}</div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">FINAL PREP (UNITS 7–12)</div>
-          <div style="font-size:1.35rem;font-weight:900;">${finalRight} / 75</div>
+          <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">FINAL PREP</div>
+          <div style="font-size:1.35rem;font-weight:900;">${finalRight} / ${finalTotal}</div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
           <div style="font-size:0.75rem;color:#94A3B8;font-weight:700;">ATTEMPTED</div>
@@ -274,11 +660,11 @@ export function renderStudyHubHtml(state) {
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
         <div>
-          <div class="kicker">UNIT-BY-UNIT STUDY BLUEPRINTS (UNITS 1–12)</div>
+          <div class="kicker">UNIT-BY-UNIT STUDY BLUEPRINTS (${STUDY_UNITS.length} UNITS)</div>
           <h2 style="margin:2px 0 0;">Core Rules &amp; Locked Exam Vocabulary</h2>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn ${f.showUnits ? 'cyan' : 'ghost'}" onclick="window.AIS.setStudyFilter('showUnits', ${!f.showUnits})">${f.showUnits ? '▾ Hide Unit Cards' : '▸ Show 12 Unit Cards'}</button>
+          <button class="btn ${f.showUnits ? 'cyan' : 'ghost'}" onclick="window.AIS.setStudyFilter('showUnits', ${!f.showUnits})">${f.showUnits ? '▾ Hide Unit Cards' : `▸ Show ${STUDY_UNITS.length} Unit Cards`}</button>
           <button class="btn ${f.showArabic ? 'ok' : 'ghost'}" onclick="window.AIS.setStudyFilter('showArabic', ${!f.showArabic})">🌐 شرح بالعربية ${f.showArabic ? 'ON' : 'OFF'}</button>
         </div>
       </div>
@@ -286,14 +672,14 @@ export function renderStudyHubHtml(state) {
     </div>
 
     <div class="card">
-      <div class="kicker">FILTER 150 PRACTICE QUESTIONS (${filteredQs.length} MATCHING)</div>
+      <div class="kicker">FILTER ${PRACTICE_150Q.length} PRACTICE QUESTIONS (${filteredQs.length} MATCHING)</div>
       <div class="grid-4" style="margin-top:8px;">
         <div>
           <label class="field-label">Exam Scope</label>
           <select class="select" onchange="window.AIS.setStudyFilter('exam', this.value)">
-            <option value="ALL" ${f.exam === 'ALL' ? 'selected' : ''}>All 150 (Midterm + Final)</option>
-            <option value="Midterm" ${f.exam === 'Midterm' ? 'selected' : ''}>Midterm Only (Units 1–6)</option>
-            <option value="Final" ${f.exam === 'Final' ? 'selected' : ''}>Final Only (Units 7–12)</option>
+            <option value="ALL" ${f.exam === 'ALL' ? 'selected' : ''}>All ${PRACTICE_150Q.length} (Midterm + Final)</option>
+            <option value="Midterm" ${f.exam === 'Midterm' ? 'selected' : ''}>Midterm Only</option>
+            <option value="Final" ${f.exam === 'Final' ? 'selected' : ''}>Final Only</option>
           </select>
         </div>
         <div>
@@ -340,26 +726,394 @@ export function renderStudyHubHtml(state) {
 /**
  * Render the Integrated 20-Mark Practical Project Studio (0T / 20P — 100% Practical)
  */
+function renderProjectGuideCardHtml(state, courseCode) {
+  const showAr = !!state.localUi?.showProjectArabic;
+  const codeUp = String(courseCode || '').toUpperCase();
+  if (codeUp === 'FTO211') {
+    return `
+      <div class="card accent-cyan">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker">HOW YOUR 20-MARK PROJECT WORKS &bull; FTO211</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Saudi Freight Corridor &amp; Dispatch Optimization Plan</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Pick <strong>1 Saudi freight shipment or lane</strong>. Plan the best mode, unitization, Incoterm, customs docs, cost, and cargo protection!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: Cargo &amp; Route</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Audit the cargo type, handling rules, origin/destination lane, and main bottleneck.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Mode &amp; TMS</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Select 4 tools: transport mode, pallet/container load, cross-docking, and TMS/GPS tracking.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: Docs &amp; Risk</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Pick the right Incoterm, ZATCA document checklist, and cargo insurance/backup rule.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Team Pitch</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute dispatch pitch (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع (20 درجة عملية — إدارة نقل البضائع):</strong><br>
+                اختر مسار شحن أو بضاعة واحدة داخل السعودية أو عبر الموانئ وخطط لنقلها بأقل تكلفة وأعلى التزام:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> نوع البضاعة، شروط المناولة، المسار، والعقبة الرئيسية.<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اختيار 4 أدوات: وسيلة النقل، التوحيد بالحاويات/الطبليات، التحميل المباشر، وتتبع TMS/GPS.<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> شرط الإنكوتيرمز المناسب، قائمة مستندات الجمارك (ZATCA)، وخطة التأمين والطوارئ.<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  if (codeUp === 'RLO214') {
+    return `
+      <div class="card accent-purple">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker" style="color:var(--purple);">HOW YOUR 20-MARK PROJECT WORKS &bull; RLO214</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Smart Warehouse Robotics &amp; Safety Upgrade Blueprint</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Pick <strong>1 slow or risky warehouse zone</strong>. Design a safe upgrade using AGVs, AMRs, AS/RS, drones, RFID, and operator checks!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: Floor Audit</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Name the floor bottleneck, current forklift/crane step, SKU load, and 1 safety risk.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Cell Design</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Choose 4 automation modules (AGV/AMR/AS-RS/Drone/RFID/Wrapper Bot) for the zone.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: Safety &amp; ROI</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Add an E-Stop/interlock safety rule, incident report flow, and simple payback check.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Floor Pitch</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Present your 5-minute upgrade plan (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F5F3FF;border:1.5px solid #DDD6FE;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع (20 درجة عملية — الروبوتات والعمليات اللوجستية):</strong><br>
+                اختر منطقة مستودع بطيئة أو خطرة وصمّم لها ترقية ذكية وآمنة:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> وصف المشكلة، خطوات العمل الحالية، وخطر سلامة واحد.<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اختيار 4 وحدات أتمتة (AGV / AMR / AS-RS / درون / RFID / تغليف آلي).<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> قاعدة أمان وإيقاف طارئ (E-Stop)، آلية التبليغ، وحساب مبسط للعائد (ROI).<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  if (codeUp === 'SCM215') {
+    return `
+      <div class="card accent-teal">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker" style="color:var(--teal);">HOW YOUR 20-MARK CAPSTONE WORKS &bull; SCM215</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Resilient &amp; Sustainable Saudi Supply Chain (Vision 2030)</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Aligned with Textbook Unit 11 Capstone: design a <strong>resilient, green supply chain</strong> for a Saudi-based company!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--teal);">
+            <span class="badge badge-info">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: SCOR Audit</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Map the Saudi firm's SCOR steps, bottleneck, key suppliers, and main disruption risk.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Lean &amp; Digital</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Choose 4 upgrades: network design, Lean/Six Sigma tool, ERP/WMS/TMS, and SRM/CRM.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: KPIs &amp; ESG</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Set 3 KPIs (Cost-to-Serve, Fill Rate, Cycle Time) plus a Vision 2030 Triple Bottom Line rule.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Boardroom Pitch</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute executive pitch (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0FDFA;border:1.5px solid #99F6E4;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع الختامي (20 درجة عملية — إدارة سلسلة التوريد):</strong><br>
+                متوافق مع مشروع الوحدة 11: صمّم سلسلة توريد مرنة ومستدامة لشركة سعودية:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> تحليل خطوات SCOR، عنق الزجاجة، الموردين، وأهم مخاطر الانقطاع.<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اختيار 4 تطويرات: الشبكة، أدوات Lean/Six Sigma، الأنظمة الرقمية، والتعاون مع الموردين.<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> تحديد مؤشرات الأداء KPIs وقاعدة الاستدامة الثلاثية (الربح، البيئة، المجتمع) لرؤية 2030.<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض تنفيذي لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  if (codeUp === 'OHS113') {
+    return `
+      <div class="card accent-cyan">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker">HOW YOUR 20-MARK PROJECT WORKS &bull; OHS113</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Safety Audit &amp; CAPA Project</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Pick <strong>1 warehouse hazard or near-miss</strong>. Show how your team rates the risk and fixes it safely!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: Hazard</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Name the hazard, who is at risk, and its 5×5 risk score.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Controls</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Pick 4 strong controls (guards &amp; rules BEFORE PPE).</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: CAPA &amp; Check</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Write 1 short safety memo and 1 supervisor stop-work rule.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Team Talk</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute team talk (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع (20 درجة عملية — السلامة والصحة المهنية):</strong><br>
+                اختر خطراً واحداً أو حادثاً وشيكاً في المستودع ووضّح كيف يقيّمه فريقك ويعالجه بأمان:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> حدد الخطر، من قد يتأذى، ودرجة الخطر (5×5).<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اختر 4 ضوابط قوية (الحواجز والقواعد قبل معدات الوقاية).<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> اكتب مذكرة سلامة قصيرة وقاعدة إيقاف العمل للمشرف.<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  if (codeUp === 'SSK103') {
+    return `
+      <div class="card accent-cyan">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker">HOW YOUR 20-MARK PROJECT WORKS &bull; SSK103</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Soft Skills Team Case Project</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Pick <strong>1 real team or customer problem</strong>. Show how your team stays calm, plans time, and solves it together!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: Problem</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Name the conflict or stress issue and 1 bad habit causing it.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Team Plan</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Build a 4-step action plan using smart time &amp; people habits.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: Respect Rule</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Write 1 calm reply script and 1 team ground rule.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Team Talk</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute team talk (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع (20 درجة عملية — المهارات الشخصية):</strong><br>
+                اختر مشكلة حقيقية واحدة في فريق عمل أو مع عميل ووضّح كيف يحلّها فريقك بهدوء واحتراف:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> وضّح المشكلة وعادة سلبية واحدة تسببها.<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اكتب خطة من 4 خطوات باستخدام مهارات الوقت والعمل الجماعي.<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> اكتب رداً هادئاً وقاعدة احترام واضحة للفريق.<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  const isEng = codeUp.startsWith('ENG');
+  if (isEng) {
+    return `
+      <div class="card accent-cyan">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker">HOW YOUR 20-MARK PROJECT WORKS &bull; ${esc(courseCode)}</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Workplace English Team Showcase</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Pick <strong>1 real Saudi workplace situation</strong>. Show how your team speaks, writes, and solves it in clear English!
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">5 Marks &bull; Week 4</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: Problem</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Describe the workplace problem in 4 short steps and 1 polite goal.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+            <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: Action Plan</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Write a 4-step English plan with clear grammar and polite phrases.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: Message</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Draft 1 polite follow-up message with clear details and a safety check.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Team Talk</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute English talk (everyone speaks) and answer 1 question.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع (20 درجة عملية — تواصل بالإنجليزية):</strong><br>
+                اختر موقف عمل واقعي واحد ووضّح كيف يتعامل معه فريقك باللغة الإنجليزية الواضحة:<br>
+                • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> صف المشكلة في 4 خطوات بسيطة.<br>
+                • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اكتب خطة عمل من 4 خطوات بعبارات مهذبة.<br>
+                • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> اكتب رسالة متابعة مهذبة وواضحة مع قاعدة مراجعة.<br>
+                • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه كل عضو مع الإجابة عن سؤال واحد.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
+  return `
+    <div class="card accent-cyan">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+        <div>
+          <div class="kicker">HOW YOUR 20-MARK PROJECT WORKS &bull; ${esc(courseCode)}</div>
+          <h2 style="margin:2px 0 0;font-size:1.15rem;">What You Will Build (No Coding!)</h2>
+        </div>
+        <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+          ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+        </button>
+      </div>
+      <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+        Pick <strong>1 slow Saudi warehouse or port job</strong>. Show how your team fixes it with smart tools (no coding!).
+      </p>
+      <div class="grid-4" style="gap:10px;">
+        <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+          <span class="badge badge-info">5 Marks &bull; Week 4</span>
+          <div style="font-weight:800;margin:6px 0 4px;">Part 1: Old Job</div>
+          <div style="font-size:0.85rem;color:var(--muted);">Name the slow job, write 4 "Before" steps, list table columns, and add 1 safety risk.</div>
+        </div>
+        <div class="mini-card" style="background:#fff;border-top:4px solid var(--ok);">
+          <span class="badge badge-ok">6 Marks &bull; Week 9</span>
+          <div style="font-weight:800;margin:6px 0 4px;">Part 2: New Flow</div>
+          <div style="font-size:0.85rem;color:var(--muted);">Pick 4 smart tools to build your faster "After" workflow.</div>
+        </div>
+        <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+          <span class="badge badge-warn">5 Marks &bull; Week 9</span>
+          <div style="font-weight:800;margin:6px 0 4px;">Part 3: AI &amp; Safety</div>
+          <div style="font-size:0.85rem;color:var(--muted);">Write 1 clear AI prompt (Role + Details + Format) and 1 manager check rule.</div>
+        </div>
+        <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+          <span class="badge badge-purple">4 Marks &bull; Week 12</span>
+          <div style="font-weight:800;margin:6px 0 4px;">Part 4: Team Talk</div>
+          <div style="font-size:0.85rem;color:var(--muted);">Give a 5-minute team talk (everyone speaks) and answer 1 question.</div>
+        </div>
+      </div>
+      ${
+        showAr
+          ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+              <strong>ملخص المشروع (20 درجة عملية — بدون برمجة):</strong><br>
+              اختر مشكلة بطيئة واحدة في مستودع أو ميناء سعودي، ووضّح كيف يصلحها فريقك بأدوات ذكية:<br>
+              • <strong>الجزء 1 (5 درجات • الأسبوع 4):</strong> اكتب المهمة البطيئة، 4 خطوات قديمة، أعمدة الجدول النظيف، وخطر أمان واحد.<br>
+              • <strong>الجزء 2 (6 درجات • الأسبوع 9):</strong> اختر 4 أدوات ذكية لبناء الخطوات الجديدة الأسرع.<br>
+              • <strong>الجزء 3 (5 درجات • الأسبوع 9):</strong> اكتب أمراً واضحاً للذكاء الاصطناعي (الدور + التفاصيل + الشكل) مع قاعدة مراجعة المدير البشري.<br>
+              • <strong>الجزء 4 (4 درجات • الأسبوع 12):</strong> عرض لمدة 5 دقائق يشارك فيه جميع أعضاء الفريق مع الإجابة عن سؤال واحد.
+            </div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
 export function renderProjectStudioHtml(state) {
   const proj = state.activeProject;
   const isTeacher = state.isTeacher;
 
-  // Teacher Cohort Squads Overview Table
+  // Teacher Team Overview Table
   const teacherOverviewHtml = isTeacher
     ? `
       <div class="card accent-purple">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
           <div>
-            <div class="kicker" style="color:var(--purple);">INSTRUCTOR 20-MARK PRACTICAL PROJECT COMMAND</div>
-            <h2 style="margin:2px 0 0;">All Cohort Consulting Squads (${state.allProjects.length})</h2>
+            <div class="kicker" style="color:var(--purple);">TEACHER 20-MARK PROJECT OVERVIEW</div>
+            <h2 style="margin:2px 0 0;">All Student Teams (${state.allProjects.length})</h2>
           </div>
-          <button class="btn ghost" onclick="window.AIS.refreshAllProjects()">↻ Refresh Squads</button>
+          <button class="btn ghost" onclick="window.AIS.refreshAllProjects()">↻ Refresh Teams</button>
         </div>
         ${
           state.allProjects.length === 0
-            ? '<p style="color:var(--muted);margin:0;">No student squads created yet. Trainees can create or join a squad in 1 click below.</p>'
+            ? '<p style="color:var(--muted);margin:0;">No student teams yet. Students can make or join a team below.</p>'
             : `<table class="ops-table">
-                <thead><tr><th>Squad Code</th><th>Squad Name &amp; Hub Case</th><th>Members</th><th>Sim Readiness</th><th>Grade (/20)</th><th>Action</th></tr></thead>
+                <thead><tr><th>Team Code</th><th>Team Name &amp; Case</th><th>Members</th><th>Progress</th><th>Grade (/20)</th><th>Action</th></tr></thead>
                 <tbody>
                   ${state.allProjects
                     .map((p) => {
@@ -368,10 +1122,10 @@ export function renderProjectStudioHtml(state) {
                       return `<tr>
                         <td><strong>${esc(p.squadId)}</strong></td>
                         <td><strong>${esc(p.squadName)}</strong><br><span style="font-size:0.8rem;color:var(--muted);">${esc(roi.scen.title)}</span></td>
-                        <td>${(p.memberUids || []).length} trainees</td>
-                        <td><span class="badge ${roi.readinessScore >= 75 ? 'badge-ok' : 'badge-warn'}">${roi.readinessScore}% Ready</span></td>
-                        <td>${g !== undefined ? `<span class="badge badge-ok">${g} / 20</span>` : '<span class="badge badge-info">Ungraded</span>'}</td>
-                        <td><button class="btn cyan" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.openSquadByCode('${esc(p.squadId)}')">Inspect &amp; Grade</button></td>
+                        <td>${(p.memberUids || []).length} students</td>
+                        <td><span class="badge ${roi.readinessScore >= 75 ? 'badge-ok' : 'badge-warn'}">${roi.readinessScore}% Done</span></td>
+                        <td>${g !== undefined ? `<span class="badge badge-ok">${g} / 20</span>` : '<span class="badge badge-info">Not Graded</span>'}</td>
+                        <td><button class="btn cyan" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.openSquadByCode('${esc(p.squadId)}')">Open &amp; Grade</button></td>
                       </tr>`;
                     })
                     .join('')}
@@ -382,30 +1136,33 @@ export function renderProjectStudioHtml(state) {
     `
     : '';
 
+  const CURRICULUM = getCurriculum();
+  const COURSE_TOOLS = getProjectTools();
+  const courseCode = CURRICULUM?.courseCode || 'AIS215';
   if (!proj) {
     return `
-      <div class="card hero">
-        <div class="kicker">20% COURSE GRADE &bull; 20 MARKS (0 THEORY / 20 PRACTICAL — 100% PRACTICAL)</div>
-        <h1 style="margin:6px 0;font-size:1.5rem;">🏗️ AIS215 Team Project Builder</h1>
-        <p style="margin:0;color:#CBD5E1;max-width:780px;font-size:0.94rem;">
-          Work in a 3–4 student team with zero coding. Pick a slow manual Saudi logistics job, build a 4-step smart workflow, write a clear AI prompt + Human Manager Check, and present for 5 minutes in Week 12!
+      <div class="card hero" style="padding:18px 20px;">
+        <h1 style="margin:0 0 4px;font-size:1.4rem;">🏗️ ${esc(courseCode)} Team Project</h1>
+        <p style="margin:0;color:#CBD5E1;font-size:0.9rem;">
+          20 Marks (100% Practical) &bull; Pick 1 case, build 4 parts, talk for 5 minutes.
         </p>
       </div>
+      ${renderProjectGuideCardHtml(state, courseCode)}
       ${teacherOverviewHtml}
       <div class="grid-2">
         <div class="card accent-cyan">
           <div class="kicker">START A NEW PROJECT TEAM</div>
-          <h2 style="margin:4px 0 8px;">Create Your Team Workspace</h2>
+          <h2 style="margin:4px 0 8px;">Create Your Team Space</h2>
           <label class="field-label">Team Name</label>
           <input id="newSquadName" class="input" type="text" placeholder="e.g., Jeddah Cold-Route Team">
-          <label class="field-label" style="margin-top:10px;">Choose Saudi Logistics Problem</label>
+          <label class="field-label" style="margin-top:10px;">Choose 1 Saudi Logistics Problem</label>
           <select id="newSquadScenario" class="select">
             ${CURRICULUM.projectScenarios
               .map((s) => `<option value="${esc(s.id)}">${esc(s.hub)} — ${esc(s.title)}</option>`)
               .join('')}
           </select>
           <button class="btn cyan lg" style="margin-top:14px;width:100%;" onclick="window.AIS.createProjectSquad()">
-            🚀 Create Team &amp; Get 6-Letter Join Code
+            🚀 Create Team &amp; Get Join Code
           </button>
         </div>
 
@@ -413,12 +1170,12 @@ export function renderProjectStudioHtml(state) {
           <div class="kicker">JOIN YOUR TEAMMATES</div>
           <h2 style="margin:4px 0 8px;">Enter 6-Letter Team Code</h2>
           <p style="color:var(--muted);font-size:0.9rem;margin-top:0;">
-            One teammate creates the team above and shares the 6-letter code so all 3–4 members work together live.
+            One teammate makes the team on the left and shares the 6-letter code. All 3–4 members work together.
           </p>
           <label class="field-label">Team Join Code</label>
           <input id="joinSquadInput" class="input" type="text" maxlength="12" placeholder="e.g., SLA7K4" style="text-transform:uppercase;font-weight:800;letter-spacing:0.12em;">
           <button class="btn ok lg" style="margin-top:14px;width:100%;" onclick="window.AIS.joinProjectSquad()">
-            🤝 Join Team Workspace →
+            🤝 Join Team Space →
           </button>
         </div>
       </div>
@@ -429,10 +1186,10 @@ export function renderProjectStudioHtml(state) {
   const p1 = proj.part1 || { slowTask: '', beforeSteps: ['', '', '', ''], dataColumns: roi.scen.suggestedColumns, privacyRisk: '' };
   const p2 = proj.part2 || {
     steps: [
-      { tool: AIS215_TOOLS[0], action: '' },
-      { tool: AIS215_TOOLS[6], action: '' },
-      { tool: AIS215_TOOLS[11], action: '' },
-      { tool: AIS215_TOOLS[14], action: '' }
+      { tool: COURSE_TOOLS[0] || '', action: '' },
+      { tool: COURSE_TOOLS[Math.min(2, COURSE_TOOLS.length - 1)] || '', action: '' },
+      { tool: COURSE_TOOLS[Math.min(5, COURSE_TOOLS.length - 1)] || '', action: '' },
+      { tool: COURSE_TOOLS[COURSE_TOOLS.length - 1] || '', action: '' }
     ]
   };
   const p3 = proj.part3 || { role: '', context: '', format: '', fewShot: '', hitlRule: '' };
@@ -453,41 +1210,44 @@ export function renderProjectStudioHtml(state) {
     <div class="card hero">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
         <div>
-          <div class="kicker">SQUAD JOIN CODE: <span style="background:#fff;color:#0B1120;padding:2px 9px;border-radius:6px;margin-left:4px;">${esc(proj.squadId)}</span> &bull; 20 MARKS (100% PRACTICAL)</div>
+          <div class="kicker">TEAM JOIN CODE: <span style="background:#fff;color:#0B1120;padding:2px 9px;border-radius:6px;margin-left:4px;">${esc(proj.squadId)}</span> &bull; 20 MARKS (100% PRACTICAL)</div>
           <h1 style="margin:8px 0 4px;font-size:1.5rem;">🏗️ ${esc(proj.squadName)}</h1>
-          <div style="color:#CBD5E1;font-size:0.9rem;"><strong>Active Case:</strong> ${esc(roi.scen.hub)} — ${esc(roi.scen.title)}</div>
+          <div style="color:#CBD5E1;font-size:0.9rem;"><strong>Your Case:</strong> ${esc(roi.scen.hub)} — ${esc(roi.scen.title)}</div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn ok" onclick="window.print()">🖨️ Print 12pt Blueprint</button>
-          <button class="btn ghost" onclick="window.AIS.leaveSquadView()">⇄ Switch Squad</button>
+          <button type="button" class="btn ghost" onclick="window.AIS.toggleUiFlag('showProjectGuide')">ℹ️ Project Guide</button>
+          <button class="btn ok" onclick="window.print()">🖨️ Print Project Plan</button>
+          <button class="btn ghost" onclick="window.AIS.leaveSquadView()">⇄ Switch Team</button>
         </div>
       </div>
 
       <div class="grid-4" style="margin-top:16px;">
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">BLUEPRINT READINESS</div>
+          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">PROJECT PROGRESS</div>
           <div style="font-size:1.35rem;font-weight:900;color:#38BDF8;">${roi.readinessScore}%</div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">CYCLE TIME (BEFORE → AFTER)</div>
+          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">TIME SAVED (BEFORE → AFTER)</div>
           <div style="font-size:1.35rem;font-weight:900;">${roi.baseMins}m → <span style="color:#34D399;">${roi.newMins}m</span></div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">ERROR RATE DROP</div>
+          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">FEWER MISTAKES</div>
           <div style="font-size:1.35rem;font-weight:900;">${roi.baseErr}% → <span style="color:#34D399;">${roi.newErr}%</span></div>
         </div>
         <div class="mini-card" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
-          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">EST. MONTHLY VALUE PROTECTED</div>
+          <div style="font-size:0.74rem;color:#94A3B8;font-weight:700;">MONEY SAVED / MONTH</div>
           <div style="font-size:1.35rem;font-weight:900;color:#FDE68A;">${roi.sarProtectedMonth.toLocaleString()} SAR</div>
         </div>
       </div>
     </div>
 
+    ${state.localUi?.showProjectGuide ? renderProjectGuideCardHtml(state, courseCode) : ''}
+
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
-          <div class="kicker">EQUAL-WEIGHT SQUAD ROSTER (${memberList.length}/4 TRAINEES)</div>
-          <div style="font-size:0.9rem;color:var(--muted);">Share code <strong>${esc(proj.squadId)}</strong> with your teammates so everyone owns a named section:</div>
+          <div class="kicker">TEAM MEMBERS (${memberList.length}/4 STUDENTS)</div>
+          <div style="font-size:0.9rem;color:var(--muted);">Share code <strong>${esc(proj.squadId)}</strong> so every teammate joins and owns 1 part:</div>
         </div>
         <div>
           <select class="select" style="width:auto;" onchange="window.AIS.changeProjectScenario(this.value)">
@@ -511,143 +1271,143 @@ export function renderProjectStudioHtml(state) {
           .join('')}
       </div>
       <div style="margin-top:10px;padding:10px 12px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:8px;font-size:0.88rem;">
-        <strong>Problem Summary:</strong> ${esc(roi.scen.painSummary)}
+        <strong>The Problem:</strong> ${esc(roi.scen.painSummary)}
       </div>
     </div>
 
-    <!-- PART 1 (5 MARKS • MILESTONE 1 IN L08) -->
+    <!-- PART 1 (5 MARKS • WEEK 4 / L08) -->
     <div class="card accent-cyan">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
           <div class="kicker">PART 1 OF 4 &bull; 5 MARKS (WEEK 4 / L08)</div>
-          <h2 style="margin:2px 0 6px;">1. Slow Manual Job, Clean Data Table &amp; Safety Risk</h2>
+          <h2 style="margin:2px 0 6px;">1. Slow Old Job, Table Columns &amp; Safety Risk</h2>
         </div>
-        ${p1.lastEditedBy ? `<span class="badge badge-ok">Last saved by ${esc(p1.lastEditedBy)}</span>` : ''}
+        ${p1.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p1.lastEditedBy)}</span>` : ''}
       </div>
       <div class="grid-2">
         <div>
-          <label class="field-label">Slow Manual Task &amp; Why It Hurts Operations</label>
-          <textarea id="p1_slowTask" class="textarea" placeholder="Describe the slow manual Saudi warehouse/port job in 2–3 clear sentences...">${esc(p1.slowTask || '')}</textarea>
-          <label class="field-label" style="margin-top:10px;">Clean Structured Data Columns Needed</label>
+          <label class="field-label">What Slow Job Happens Today? (2–3 short sentences)</label>
+          <textarea id="p1_slowTask" class="textarea" placeholder="Write what workers do by hand today and why it is slow...">${esc(p1.slowTask || '')}</textarea>
+          <label class="field-label" style="margin-top:10px;">Clean Table Columns You Need</label>
           <input id="p1_columns" class="input" type="text" value="${esc(p1.dataColumns || roi.scen.suggestedColumns)}">
-          <label class="field-label" style="margin-top:10px;">One Data Privacy, Poisoning, or Fairness Risk + Fix</label>
-          <input id="p1_risk" class="input" type="text" placeholder="e.g., Encrypt ZATCA IDs & never paste private IBANs in public bots" value="${esc(p1.privacyRisk || '')}">
+          <label class="field-label" style="margin-top:10px;">1 Safety or Privacy Risk + Fix</label>
+          <input id="p1_risk" class="input" type="text" placeholder="e.g., Hide customer IDs and never share private bank numbers" value="${esc(p1.privacyRisk || '')}">
         </div>
         <div>
-          <label class="field-label">4 'Before' Manual Steps (How Staff Do It Slowly Today)</label>
+          <label class="field-label">4 "Before" Steps (How Staff Do It Slowly Today)</label>
           ${[0, 1, 2, 3]
             .map(
               (idx) => `
-            <input id="p1_bstep_${idx}" class="input" style="margin-bottom:8px;" type="text" placeholder="Manual Before Step ${idx + 1}..." value="${esc((p1.beforeSteps || [])[idx] || '')}">
+            <input id="p1_bstep_${idx}" class="input" style="margin-bottom:8px;" type="text" placeholder="Old Step ${idx + 1}..." value="${esc((p1.beforeSteps || [])[idx] || '')}">
           `
             )
             .join('')}
-          <div style="font-size:0.82rem;color:var(--muted);">💡 Tip: Hint risk idea: <em>${esc(roi.scen.suggestedRisk)}</em></div>
+          <div style="font-size:0.82rem;color:var(--muted);">💡 Safety hint: <em>${esc(roi.scen.suggestedRisk)}</em></div>
         </div>
       </div>
-      <button class="btn cyan" style="margin-top:10px;" onclick="window.AIS.saveProjectPart1()">💾 Save Part 1 to Cloud Squad</button>
+      <button class="btn cyan" style="margin-top:10px;" onclick="window.AIS.saveProjectPart1()">💾 Save Part 1</button>
     </div>
 
-    <!-- PART 2 (6 MARKS • MILESTONE 2 IN L13) -->
+    <!-- PART 2 (6 MARKS • WEEK 9 / L13) -->
     <div class="card accent-ok">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker" style="color:var(--ok);">PART 2 OF 4 &bull; 6 MARKS (CLO 2.2 • MILESTONE 2 IN WEEK 9 / L13)</div>
-          <h2 style="margin:2px 0 6px;">2. Smart 4-Step 'After' Workflow Builder (Zero Coding)</h2>
+          <div class="kicker" style="color:var(--ok);">PART 2 OF 4 &bull; 6 MARKS (WEEK 9 / L13)</div>
+          <h2 style="margin:2px 0 6px;">2. New 4-Step "After" Workflow (No Coding)</h2>
         </div>
-        ${p2.lastEditedBy ? `<span class="badge badge-ok">Last saved by ${esc(p2.lastEditedBy)}</span>` : ''}
+        ${p2.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p2.lastEditedBy)}</span>` : ''}
       </div>
       <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
-        Eliminate wasted manual steps first, then match the exact AIS215 tool to each of your 4 'After' steps:
+        Pick 1 smart tool for each of your 4 new "After" steps:
       </p>
       <div class="grid-2">
         ${[0, 1, 2, 3]
           .map((idx) => {
-            const st = (p2.steps || [])[idx] || { tool: AIS215_TOOLS[idx * 3], action: '' };
+            const st = (p2.steps || [])[idx] || { tool: COURSE_TOOLS[Math.min(idx, COURSE_TOOLS.length - 1)] || '', action: '' };
             return `
             <div class="mini-card" style="background:#fff;">
-              <div style="font-weight:800;color:var(--ok);margin-bottom:6px;">⚡ Smart Step ${idx + 1}</div>
-              <label class="field-label">Matched AIS215 Tool</label>
+              <div style="font-weight:800;color:var(--ok);margin-bottom:6px;">⚡ New Step ${idx + 1}</div>
+              <label class="field-label">Pick 1 ${esc(courseCode)} Tool</label>
               <select id="p2_tool_${idx}" class="select" style="margin-bottom:8px;">
-                ${AIS215_TOOLS.map((t) => `<option value="${esc(t)}" ${st.tool === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}
+                ${COURSE_TOOLS.map((t) => `<option value="${esc(t)}" ${st.tool === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}
               </select>
-              <label class="field-label">What Happens Automatically (Plain English)</label>
-              <input id="p2_act_${idx}" class="input" type="text" placeholder="e.g., Sensor reads >4°C and roaming eSIM pushes live alert..." value="${esc(st.action || '')}">
+              <label class="field-label">What Happens Here? (Short sentence)</label>
+              <input id="p2_act_${idx}" class="input" type="text" placeholder="e.g., Sensor sees >4°C and sends an alert to the manager..." value="${esc(st.action || '')}">
             </div>
           `;
           })
           .join('')}
       </div>
       <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-        <button class="btn ok" onclick="window.AIS.saveProjectPart2()">💾 Save Part 2 &amp; Run 100-Case ROI Sim</button>
+        <button class="btn ok" onclick="window.AIS.saveProjectPart2()">💾 Save Part 2 &amp; Check Savings</button>
         <span style="font-size:0.88rem;font-weight:700;color:var(--navy-2);">
-          Simulated Impact: <strong>${roi.hrsSavedMonth} staff hrs/month freed</strong> &bull; <strong>${roi.sarProtectedMonth.toLocaleString()} SAR/month risk protected</strong>
+          Saved: <strong>${roi.hrsSavedMonth} hours / month</strong> &bull; <strong>${roi.sarProtectedMonth.toLocaleString()} SAR / month</strong>
         </span>
       </div>
     </div>
 
-    <!-- PART 3 (5 MARKS • MILESTONE 2/3 IN L13 & L15) -->
+    <!-- PART 3 (5 MARKS • WEEK 9 / L13–L15) -->
     <div class="card accent-warn">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker" style="color:var(--warn);">PART 3 OF 4 &bull; 5 MARKS (CLO 2.1 • MILESTONES 2 &amp; 3 IN L13–L15)</div>
-          <h2 style="margin:2px 0 6px;">3. Structured AI Prompt Copilot &amp; Human-in-the-Loop Safety Gate</h2>
+          <div class="kicker" style="color:var(--warn);">PART 3 OF 4 &bull; 5 MARKS (WEEK 9 / L13–L15)</div>
+          <h2 style="margin:2px 0 6px;">3. Clear AI Prompt &amp; Human Manager Safety Rule</h2>
         </div>
-        ${p3.lastEditedBy ? `<span class="badge badge-ok">Last saved by ${esc(p3.lastEditedBy)}</span>` : ''}
+        ${p3.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p3.lastEditedBy)}</span>` : ''}
       </div>
       <div class="grid-2">
         <div>
-          <label class="field-label">AI Role Persona (Who the AI acts as)</label>
-          <input id="p3_role" class="input" type="text" placeholder="e.g., Act as a Senior Riyadh Dry Port Customs & Delay Analyst" value="${esc(p3.role || '')}">
-          <label class="field-label" style="margin-top:8px;">Specific Safe Supply Chain Context (Zero private IDs!)</label>
-          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="e.g., Reefer #JED-204 hit 6.2°C near Taif; driver switched backup cooling; ETA 19:30...">${esc(p3.context || '')}</textarea>
-          <label class="field-label" style="margin-top:8px;">Output Format Rule (+ Optional Few-Shot Example)</label>
-          <input id="p3_format" class="input" type="text" placeholder="e.g., Output a 3-bullet action alert under 50 words with [URGENCY] tag" value="${esc(p3.format || '')}">
+          <label class="field-label">AI Job Role (Who the AI acts as)</label>
+          <input id="p3_role" class="input" type="text" placeholder="e.g., Act as a Riyadh Dry Port shipping helper" value="${esc(p3.role || '')}">
+          <label class="field-label" style="margin-top:8px;">Safe Details (No private IDs or passwords!)</label>
+          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="e.g., Truck #JED-204 warmed to 6.2°C near Taif. Driver turned on backup cooling...">${esc(p3.context || '')}</textarea>
+          <label class="field-label" style="margin-top:8px;">Output Format (Short and clear)</label>
+          <input id="p3_format" class="input" type="text" placeholder="e.g., Write 3 short bullet points under 40 words" value="${esc(p3.format || '')}">
         </div>
         <div>
-          <label class="field-label">🛡️ Mandatory Human-in-the-Loop (HITL) Manager Check Rule</label>
-          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="e.g., IF invoice amount > 25,000 SAR OR cold-chain > 6°C for 20 mins → Pause bot and require Duty Supervisor approval before action.">${esc(p3.hitlRule || '')}</textarea>
+          <label class="field-label">🛡️ Human Manager Safety Rule (When a person must check)</label>
+          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="e.g., IF cost is over 25,000 SAR OR truck stays above 6°C for 20 min → Stop and ask the manager.">${esc(p3.hitlRule || '')}</textarea>
           <div class="mini-card" style="margin-top:10px;background:#FFFBEB;border-color:#FDE68A;">
-            <div style="font-size:0.8rem;font-weight:800;color:#92400E;">LIVE PROMPT &amp; SAFETY PREVIEW</div>
+            <div style="font-size:0.8rem;font-weight:800;color:#92400E;">QUICK CHECK</div>
             <div style="font-size:0.85rem;margin-top:4px;">
-              ${roi.hasPrompt ? '✅ Role + Context + Format complete!' : '⚠️ Fill Role, Context, and Format to earn full prompt marks.'}<br>
-              ${roi.hasHitl ? '✅ Clear Human-in-the-Loop threshold active!' : '⚠️ Add a specific IF threshold → Human Manager Check.'}
+              ${roi.hasPrompt ? '✅ Job Role + Details + Format are ready!' : '⚠️ Fill Job Role, Details, and Format.'}<br>
+              ${roi.hasHitl ? '✅ Human Manager Safety Rule is ready!' : '⚠️ Write WHEN a human manager must check.'}
             </div>
           </div>
         </div>
       </div>
-      <button class="btn warn" style="margin-top:10px;" onclick="window.AIS.saveProjectPart3()">💾 Save Part 3 Prompt &amp; Safety Gate</button>
+      <button class="btn warn" style="margin-top:10px;" onclick="window.AIS.saveProjectPart3()">💾 Save Part 3</button>
     </div>
 
-    <!-- PART 4 (4 MARKS • WEEK 12 SHOWCASE IN R03) -->
+    <!-- PART 4 (4 MARKS • WEEK 12 SHOWCASE) -->
     <div class="card accent-purple">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
-          <div class="kicker" style="color:var(--purple);">PART 4 OF 4 &bull; 4 MARKS (CLO 3.1 • WEEK 12 LIVE SHOWCASE IN R03)</div>
-          <h2 style="margin:2px 0 4px;">4. Equal-Voice 5-Minute Live Showcase &amp; Q&amp;A Readiness</h2>
+          <div class="kicker" style="color:var(--purple);">PART 4 OF 4 &bull; 4 MARKS (WEEK 12 TALK)</div>
+          <h2 style="margin:2px 0 4px;">4. 5-Minute Team Talk &amp; Questions</h2>
         </div>
         <button class="btn purple" onclick="window.AIS.startShowcaseTimer(${memberList.length})">
-          🎙️ Start 05:00 Equal-Voice Pitch Timer (${perSpeakerSec}s / speaker)
+          🎙️ Start 5-Minute Team Timer (${perSpeakerSec}s each)
         </button>
       </div>
       <div id="showcaseTimerBanner" style="display:none;margin:10px 0;padding:14px;border-radius:12px;background:#0F172A;color:#fff;font-weight:800;text-align:center;font-size:1.15rem;"></div>
-      <label class="field-label">Squad Speaker Plan &amp; Tough Q&amp;A Defense Notes</label>
-      <textarea id="p4_notes" class="textarea" placeholder="List who presents Part 1, Part 2, Part 3, and ROI wrap-up (~75s each) + how your workflow handles an internet/API outage...">${esc(p4.qaReadyNote || '')}</textarea>
-      <button class="btn purple" style="margin-top:8px;" onclick="window.AIS.saveProjectPart4()">💾 Save Part 4 Showcase Plan</button>
+      <label class="field-label">Who Speaks for Each Part + Question Notes</label>
+      <textarea id="p4_notes" class="textarea" placeholder="Write who talks about Part 1, Part 2, Part 3, and Savings (about 75s each) + what you do if Wi-Fi goes down...">${esc(p4.qaReadyNote || '')}</textarea>
+      <button class="btn purple" style="margin-top:8px;" onclick="window.AIS.saveProjectPart4()">💾 Save Part 4</button>
     </div>
 
     ${
       grade
         ? `<div class="card accent-ok">
-            <div class="kicker" style="color:var(--ok);">OFFICIAL INSTRUCTOR RUBRIC GRADE</div>
+            <div class="kicker" style="color:var(--ok);">YOUR TEAM GRADE</div>
             <h2 style="margin:4px 0;">🏆 Score: ${grade.total} / 20 Practical Marks</h2>
             <p style="margin:4px 0;font-size:0.92rem;">
-              Part 1 (Problem/Data/Risk): <strong>${grade.p1}/5</strong> &bull;
-              Part 2 (Smart After Flow): <strong>${grade.p2}/6</strong> &bull;
-              Part 3 (Prompt &amp; HITL): <strong>${grade.p3}/5</strong> &bull;
-              Part 4 (Equal-Voice Talk): <strong>${grade.p4}/4</strong>
+              Part 1 (Old Job): <strong>${grade.p1}/5</strong> &bull;
+              Part 2 (New Flow): <strong>${grade.p2}/6</strong> &bull;
+              Part 3 (AI &amp; Safety): <strong>${grade.p3}/5</strong> &bull;
+              Part 4 (Team Talk): <strong>${grade.p4}/4</strong>
             </p>
-            ${grade.feedback ? `<p style="margin:6px 0 0;"><strong>Instructor Feedback:</strong> ${esc(grade.feedback)}</p>` : ''}
+            ${grade.feedback ? `<p style="margin:6px 0 0;"><strong>Teacher Comment:</strong> ${esc(grade.feedback)}</p>` : ''}
           </div>`
         : ''
     }
@@ -655,17 +1415,17 @@ export function renderProjectStudioHtml(state) {
     ${
       isTeacher
         ? `<div class="card accent-purple no-print">
-            <div class="kicker" style="color:var(--purple);">TEACHER ONLY • WHOLE-NUMBER MANARAH PRACTICAL RUBRIC (0T / 20P)</div>
+            <div class="kicker" style="color:var(--purple);">TEACHER GRADING (20 PRACTICAL MARKS)</div>
             <h3 style="margin:4px 0 10px;">Grade ${esc(proj.squadName)} (/20 Marks)</h3>
             <div class="grid-4">
-              <div><label class="field-label">1. Problem, Data &amp; Risk (0–5)</label><input id="gr_p1" class="input" type="number" min="0" max="5" value="${grade?.p1 ?? 5}"></div>
-              <div><label class="field-label">2. Smart 'After' Flow (0–6)</label><input id="gr_p2" class="input" type="number" min="0" max="6" value="${grade?.p2 ?? 6}"></div>
-              <div><label class="field-label">3. Prompt &amp; HITL Check (0–5)</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
-              <div><label class="field-label">4. Equal Talk &amp; Q&amp;A (0–4)</label><input id="gr_p4" class="input" type="number" min="0" max="4" value="${grade?.p4 ?? 4}"></div>
+              <div><label class="field-label">1. Old Job &amp; Risk (0–5)</label><input id="gr_p1" class="input" type="number" min="0" max="5" value="${grade?.p1 ?? 5}"></div>
+              <div><label class="field-label">2. New 4-Step Flow (0–6)</label><input id="gr_p2" class="input" type="number" min="0" max="6" value="${grade?.p2 ?? 6}"></div>
+              <div><label class="field-label">3. AI Prompt &amp; Safety (0–5)</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
+              <div><label class="field-label">4. Team Talk &amp; Q&amp;A (0–4)</label><input id="gr_p4" class="input" type="number" min="0" max="4" value="${grade?.p4 ?? 4}"></div>
             </div>
-            <label class="field-label" style="margin-top:8px;">Instructor Coaching Feedback</label>
-            <input id="gr_fb" class="input" type="text" placeholder="Clear workflow tool matching and strong >25k SAR human safety gate!" value="${esc(grade?.feedback || '')}">
-            <button class="btn ok" style="margin-top:10px;" onclick="window.AIS.submitTeacherProjectGrade()">✅ Publish Official 20-Mark Grade</button>
+            <label class="field-label" style="margin-top:8px;">Teacher Comment</label>
+            <input id="gr_fb" class="input" type="text" placeholder="Good tools and a clear manager check rule!" value="${esc(grade?.feedback || '')}">
+            <button class="btn ok" style="margin-top:10px;" onclick="window.AIS.submitTeacherProjectGrade()">✅ Save Grade (/20)</button>
           </div>`
         : ''
     }

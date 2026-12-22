@@ -4,6 +4,8 @@ import {
   onAuthStateChanged,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
+  sendEmailVerification,
+  deleteUser,
   updateProfile,
   GoogleAuthProvider,
   signInWithPopup,
@@ -38,6 +40,7 @@ export const FIREBASE_CONFIG = {
 };
 
 export const TEACHER_EMAIL = '6sevaan8@gmail.com';
+export const SLA_STUDENT_EMAIL_DOMAIN = 'student.sla.edu.sa';
 
 export const app = initializeApp(FIREBASE_CONFIG);
 export const auth = getAuth(app);
@@ -70,6 +73,39 @@ export function normalizeTraineeId(raw) {
     .replace(/[^a-z0-9_-]/g, '');
 }
 
+export function normalizeStudentNumber(raw) {
+  let s = String(raw || '').trim();
+  const domainSuffix = '@' + SLA_STUDENT_EMAIL_DOMAIN;
+  if (s.toLowerCase().endsWith(domainSuffix)) {
+    s = s.slice(0, -domainSuffix.length);
+  }
+  const clean = s.replace(/[^a-zA-Z0-9_-]/g, '');
+  if (!clean || clean.length < 2) {
+    throw new Error('Enter your SLA student number (at least 2 characters).');
+  }
+  return clean.toUpperCase();
+}
+
+export function slaStudentEmail(studentNumber) {
+  const s = String(studentNumber || '').trim().toLowerCase();
+  const domainSuffix = '@' + SLA_STUDENT_EMAIL_DOMAIN;
+  if (s.endsWith(domainSuffix)) {
+    const prefix = s.slice(0, -domainSuffix.length).replace(/[^a-z0-9_-]/g, '');
+    if (!prefix || prefix.length < 2) throw new Error('Enter a valid SLA student number.');
+    return `${prefix}${domainSuffix}`;
+  }
+  const cleanLower = normalizeStudentNumber(studentNumber).toLowerCase();
+  return `${cleanLower}${domainSuffix}`;
+}
+
+export function validateSixCharAlphanumericPin(pin) {
+  const clean = String(pin || '').trim();
+  if (!/^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,24}$/.test(clean)) {
+    throw new Error('PIN must be at least 6 characters with letters and numbers (example: A4B9K2).');
+  }
+  return clean;
+}
+
 export function traineeSyntheticEmail(traineeId) {
   const clean = normalizeTraineeId(traineeId);
   if (!clean || clean.length < 2) throw new Error('Enter a Trainee ID or username (at least 2 letters/digits).');
@@ -83,9 +119,185 @@ export function traineeSyntheticPassword(pin) {
 }
 
 /**
- * Fast, Unique Student Account Login or Instant First-Time Registration
- * - Returning student: Trainee ID + 4-digit PIN logs straight into their exact Firebase account!
- * - First-time student: Creates their unique account so another student cannot casually jump into it.
+ * Look up a student's preloaded roster record in `/rosters/{courseCode}/students/{emailLower}`
+ */
+export async function checkCourseRosterEnrollment(courseCode, email) {
+  const code = String(courseCode || '').trim().toUpperCase();
+  const emailLower = String(email || '').trim().toLowerCase();
+  if (!code || !emailLower) return null;
+  try {
+    const snap = await getDoc(doc(db, 'rosters', code, 'students', emailLower));
+    if (!snap.exists()) return null;
+    const data = snap.data();
+    if (data.active === false) return null;
+    return data;
+  } catch (_) {
+    return null;
+  }
+}
+
+/**
+ * Find ALL courses where this student's `@student.sla.edu.sa` email is preloaded.
+ */
+export async function findAllStudentEnrollments(courseCodes, email) {
+  const codes = Array.isArray(courseCodes) ? courseCodes : [];
+  const emailLower = String(email || '').trim().toLowerCase();
+  if (!codes.length || !emailLower) return [];
+  const results = await Promise.all(
+    codes.map(async (code) => {
+      const data = await checkCourseRosterEnrollment(code, emailLower);
+      return data ? { ...data, courseCode: String(code).toUpperCase() } : null;
+    })
+  );
+  return results
+    .filter(Boolean)
+    .sort((a, b) => a.courseCode.localeCompare(b.courseCode));
+}
+
+/**
+ * Roster-Locked SLA Student Auth (`<studentNumber>@student.sla.edu.sa` + 6-char alphanumeric PIN)
+ * - Supports both single-course (`/ais215`) and unified root login (`/` across all courseCodes).
+ * - Unauthorized sign-ups are immediately deleted and blocked.
+ */
+export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNumber, pin, isActivation }) {
+  const singleCode = courseCode ? String(courseCode).trim().toUpperCase() : '';
+  const allCodes = Array.isArray(courseCodes) && courseCodes.length ? courseCodes : (singleCode ? [singleCode] : ['AIS215']);
+  const cleanNum = normalizeStudentNumber(studentNumber);
+  const email = slaStudentEmail(cleanNum);
+  const validPin = validateSixCharAlphanumericPin(pin);
+  const password = `SLA#${validPin}`;
+
+  const resolveEnrollments = async () => {
+    if (singleCode) {
+      const one = await checkCourseRosterEnrollment(singleCode, email);
+      return one ? [{ ...one, courseCode: singleCode }] : [];
+    }
+    return findAllStudentEnrollments(allCodes, email);
+  };
+
+  let cred;
+  if (isActivation) {
+    try {
+      cred = await createUserWithEmailAndPassword(auth, email, password);
+    } catch (err) {
+      if (err.code === 'auth/email-already-in-use') {
+        throw new Error('This student number is already activated. Switch to "Sign In".');
+      }
+      throw new Error(err.message || 'Could not activate account. Check your student number and PIN.');
+    }
+
+    const enrollments = await resolveEnrollments();
+    if (!enrollments.length) {
+      try {
+        await deleteUser(cred.user);
+      } catch (_) {
+        await signOut(auth).catch(() => {});
+      }
+      throw new Error(
+        singleCode
+          ? `Your student number (${cleanNum}) is not on the ${singleCode} class list. Ask your teacher.`
+          : `Your student number (${cleanNum}) is not on any SLA class list. Ask your teacher.`
+      );
+    }
+    const roster = enrollments[0];
+
+    await updateProfile(cred.user, { displayName: roster.fullName });
+    await setDoc(
+      doc(db, 'users', cred.user.uid),
+      {
+        uid: cred.user.uid,
+        traineeId: roster.studentNumber || cleanNum,
+        displayName: String(roster.fullName || cleanNum).slice(0, 75),
+        email,
+        cohortId: roster.cohortId || '',
+        cohortName: roster.cohortName || '',
+        role: 'student',
+        xp: 0,
+        streak: 0,
+        eraRank: 'Cadet Operator',
+        completedSessions: [],
+        practiceStats: {},
+        createdAt: serverTimestamp(),
+        updatedAt: serverTimestamp()
+      },
+      { merge: true }
+    );
+
+    try {
+      await sendEmailVerification(cred.user);
+    } catch (_) {}
+
+    return { user: cred.user, roster, enrollments, needsVerification: !cred.user.emailVerified };
+  }
+
+  // Returning student Sign In
+  try {
+    cred = await signInWithEmailAndPassword(auth, email, password);
+  } catch (_) {
+    throw new Error('Wrong student number or PIN. First time here? Tap "First Time".');
+  }
+
+  const enrollments = await resolveEnrollments();
+  if (!enrollments.length) {
+    await signOut(auth).catch(() => {});
+    throw new Error(
+      singleCode
+        ? `Your student number (${cleanNum}) is not on the ${singleCode} class list. Ask your teacher.`
+        : `Your student number (${cleanNum}) is not on any SLA class list. Ask your teacher.`
+    );
+  }
+  const roster = enrollments[0];
+
+  const uRef = doc(db, 'users', cred.user.uid);
+  const snap = await getDoc(uRef);
+  if (!snap.exists()) {
+    await setDoc(uRef, {
+      uid: cred.user.uid,
+      traineeId: roster.studentNumber || cleanNum,
+      displayName: String(roster.fullName || cleanNum).slice(0, 75),
+      email,
+      cohortId: roster.cohortId || '',
+      cohortName: roster.cohortName || '',
+      role: 'student',
+      xp: 0,
+      streak: 0,
+      eraRank: 'Cadet Operator',
+      completedSessions: [],
+      practiceStats: {},
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    });
+  } else {
+    await updateDoc(uRef, {
+      traineeId: roster.studentNumber || cleanNum,
+      displayName: String(roster.fullName || snap.data().displayName || cleanNum).slice(0, 75),
+      cohortId: roster.cohortId || snap.data().cohortId || '',
+      cohortName: roster.cohortName || snap.data().cohortName || '',
+      updatedAt: serverTimestamp()
+    }).catch(() => {});
+  }
+
+  try {
+    await cred.user.reload();
+  } catch (_) {}
+
+  const curUser = auth.currentUser || cred.user;
+  return { user: curUser, roster, enrollments, needsVerification: !curUser.emailVerified };
+}
+
+export async function resendStudentVerification() {
+  if (!auth.currentUser) throw new Error('Sign in first to resend the verification email.');
+  await sendEmailVerification(auth.currentUser);
+}
+
+export async function refreshEmailVerificationStatus() {
+  if (!auth.currentUser) return false;
+  await auth.currentUser.reload();
+  return !!auth.currentUser.emailVerified;
+}
+
+/**
+ * Open Student Account Login or Registration (used ONLY on non-roster-locked courses)
  */
 export async function studentLoginOrRegister({ traineeId, pin, displayName, isNewAccount }) {
   const cleanId = normalizeTraineeId(traineeId);
@@ -120,7 +332,6 @@ export async function studentLoginOrRegister({ traineeId, pin, displayName, isNe
         (err.code === 'auth/user-not-found' || err.code === 'auth/invalid-credential') &&
         cleanName.length >= 2
       ) {
-        // Smart 1-step fallback: if they filled Name + ID + PIN on Login tab and ID doesn't exist yet, try creating!
         try {
           cred = await createUserWithEmailAndPassword(auth, email, password);
           await updateProfile(cred.user, { displayName: cleanName });
@@ -146,11 +357,10 @@ export async function studentLoginOrRegister({ traineeId, pin, displayName, isNe
           throw createErr;
         }
       }
-      throw new Error('Incorrect Trainee ID or personal PIN. If this is your first day, enter your Full Name or switch to "First-Time Quick Setup".');
+      throw new Error('Incorrect Trainee ID or personal PIN. If this is your first day, enter your Full Name or switch to "New Student".');
     }
   }
 
-  // Ensure user profile doc exists
   const uRef = doc(db, 'users', cred.user.uid);
   const snap = await getDoc(uRef);
   if (!snap.exists()) {
@@ -178,27 +388,82 @@ export async function studentLoginOrRegister({ traineeId, pin, displayName, isNe
   return cred.user;
 }
 
+export async function checkSubstituteTeacher(email) {
+  const emailLower = String(email || '').trim().toLowerCase();
+  if (!emailLower) return null;
+  try {
+    const snap = await getDoc(doc(db, 'substitutes', emailLower));
+    if (!snap.exists()) return null;
+    const data = snap.data();
+    return data.active === true ? data : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+export async function checkStaffAccount(email) {
+  const emailLower = String(email || '').trim().toLowerCase();
+  if (!emailLower) return null;
+  try {
+    const snap = await getDoc(doc(db, 'staff', emailLower));
+    if (snap.exists() && snap.data().active === true) {
+      const d = snap.data();
+      return {
+        email: emailLower,
+        displayName: d.displayName || emailLower,
+        role: d.role === 'admin' ? 'admin' : 'teacher',
+        courses: Array.isArray(d.courses) ? d.courses.map((c) => String(c).toUpperCase()) : []
+      };
+    }
+  } catch (_) {}
+  // Fallback for legacy /substitutes docs
+  const legacy = await checkSubstituteTeacher(emailLower);
+  if (legacy) {
+    return {
+      email: emailLower,
+      displayName: legacy.displayName || emailLower,
+      role: 'teacher',
+      courses: ['AIS215']
+    };
+  }
+  return null;
+}
+
 /**
- * Instructor Google Sign-In (enforced in firestore.rules for 6sevaan8@gmail.com)
+ * Instructor / Admin Google Sign-In
  */
 export async function teacherGoogleLogin() {
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: 'select_account' });
   const cred = await signInWithPopup(auth, provider);
-  if (cred.user.email === TEACHER_EMAIL) {
+  const emailLower = String(cred.user.email || '').trim().toLowerCase();
+  if (emailLower === TEACHER_EMAIL.toLowerCase()) {
     await setDoc(
       doc(db, 'admins', cred.user.uid),
       {
         uid: cred.user.uid,
         email: cred.user.email,
-        displayName: (cred.user.displayName || 'AIS215 Instructor').slice(0, 90),
-        role: 'instructor',
+        displayName: (cred.user.displayName || 'SLA Admin').slice(0, 90),
+        role: 'admin',
         updatedAt: serverTimestamp()
       },
       { merge: true }
     );
+    return { user: cred.user, role: 'admin', isAdmin: true, isTeacher: true, isMainTeacher: true, isSubstitute: false, courses: [] };
   }
-  return cred.user;
+  const staff = await checkStaffAccount(emailLower);
+  if (staff) {
+    return {
+      user: cred.user,
+      role: staff.role,
+      isAdmin: staff.role === 'admin',
+      isTeacher: true,
+      isMainTeacher: staff.role === 'admin',
+      isSubstitute: staff.role === 'teacher',
+      courses: staff.courses || []
+    };
+  }
+  return { user: cred.user, role: null, isAdmin: false, isTeacher: false, isMainTeacher: false, isSubstitute: false, courses: [] };
 }
 
 export async function guestQuickDemoLogin(displayName = 'Demo Trainee') {

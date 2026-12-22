@@ -1,13 +1,15 @@
-import { CURRICULUM } from '../data/curriculum.js';
-import { TEACHER_POCKET } from '../data/teacher_pocket.js';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=27';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { esc, SHIFT_PHASES } from './views-shift.js';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=27';
 
 /**
  * SMARTPHONE TEACHER REMOTE & WHOLE-LESSON POCKET COCKPIT
  * Designed for 1-hand walking facilitation while synced live to the Smartboard & all student devices!
  */
 export function renderMobileRemoteHtml(state, ses) {
+  const CURRICULUM = getCurriculum();
+  const TEACHER_POCKET = getTeacherPocket();
+  const SHIFT_PHASES = getShiftPhases();
   const room = state.roomDoc;
   const pocket = TEACHER_POCKET[ses.code] || {};
   const tab = state.remoteTab || 'REMOTE'; // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC'
@@ -28,7 +30,7 @@ export function renderMobileRemoteHtml(state, ses) {
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
         <div>
           <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.06em;color:#38BDF8;text-transform:uppercase;">
-            📱 TEACHER SMARTPHONE REMOTE &bull; ${esc(ses.code)} (${room?.ramadanMode ? '60m Ramadan' : '90m'})
+            📱 TEACHER SMARTPHONE REMOTE &bull; ${esc(ses.code)} (${room?.ramadanMode ? '60 min' : '90 min'})
           </div>
           <div style="font-weight:800;font-size:1.02rem;line-height:1.25;margin-top:2px;">
             ${esc(ses.title)}
@@ -36,8 +38,8 @@ export function renderMobileRemoteHtml(state, ses) {
         </div>
         ${
           room
-            ? `<span class="badge badge-ok" style="font-size:0.86rem;padding:4px 10px;">● ROOM ${esc(room.roomCode)} (${totalOn})</span>`
-            : `<span class="badge badge-warn" style="font-size:0.8rem;">No Active Room</span>`
+            ? `<span class="badge badge-ok" style="font-size:0.86rem;padding:4px 10px;">● LIVE &bull; ${esc(room.cohortName || state.activeCourse || 'Class')} (${totalOn})</span>`
+            : `<span class="badge badge-warn" style="font-size:0.8rem;">Free Study</span>`
         }
       </div>
 
@@ -50,37 +52,26 @@ export function renderMobileRemoteHtml(state, ses) {
             )
             .join('')}
         </select>
+        <button class="btn ghost" style="padding:7px 10px;font-size:0.78rem;white-space:nowrap;" onclick="window.AIS.switchMainTab('PAPER')">📝 Paper</button>
         <button class="btn ghost" style="padding:7px 10px;font-size:0.78rem;white-space:nowrap;" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full</button>
         <button class="btn ghost" style="padding:7px 10px;font-size:0.78rem;white-space:nowrap;" onclick="window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Proj</button>
       </div>
+      ${
+        room
+          ? `<div style="margin-top:8px;padding:6px 10px;border-radius:8px;background:rgba(56,189,248,0.16);border:1px solid rgba(56,189,248,0.35);font-size:0.8rem;font-weight:800;color:#E0F2FE;">
+              📊 Smartboard Now: ${esc(getStageSlideRange(ses, room.phase || 'BRIEFING'))}
+            </div>`
+          : ''
+      }
     </div>
   `;
 
-  // Auto-discover open Smartboard rooms banner if phone is not yet connected
+  const activeCohortObj = (state.cohortsList || []).find((c) => c.cohortId === state.activeCohortId) || null;
   const roomConnectCard = !room
     ? `
       <div class="card accent-cyan" style="margin-bottom:12px;">
-        <div class="kicker">SYNC YOUR SMARTPHONE WITH THE CLASSROOM</div>
-        ${
-          openRooms.length > 0
-            ? `<div style="margin:8px 0;">
-                <div style="font-size:0.86rem;font-weight:700;margin-bottom:6px;color:var(--ok);">📡 Active Smartboard Room Detected — Tap to Sync:</div>
-                ${openRooms
-                  .map(
-                    (r) => `
-                  <button class="btn ok lg" style="width:100%;margin-bottom:8px;" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">
-                    📱 Connect Remote to Room ${esc(r.roomCode)} (${esc(r.sessionCode)}) →
-                  </button>
-                `
-                  )
-                  .join('')}
-              </div>`
-            : ''
-        }
-        <div style="display:flex;gap:8px;margin-top:6px;">
-          <input id="customRoomInput" class="input" style="width:120px;text-transform:uppercase;font-weight:800;text-align:center;" maxlength="6" placeholder="Auto">
-          <button class="btn cyan" style="flex:1;" onclick="window.AIS.createLiveRoom()">🚀 Open New Live Room</button>
-        </div>
+        <div class="kicker">${activeCohortObj ? `LIVE PACING • ${esc(activeCohortObj.cohortName)}` : 'START LIVE CLASS PACING'}</div>
+        <button class="btn ok lg" style="width:100%;margin-top:8px;" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing${activeCohortObj ? ` (${esc(activeCohortObj.cohortName)})` : ''}</button>
       </div>
     `
     : '';
@@ -101,13 +92,16 @@ export function renderMobileRemoteHtml(state, ses) {
           ? `
         <div class="card" style="padding:14px;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-            <span class="kicker">1. BROADCAST LESSON PHASE</span>
+            <span class="kicker">1. BROADCAST LESSON STEP (SMARTBOARD SYNC)</span>
             <div style="display:flex;gap:5px;">
               <button class="btn ${room.strictLock !== false ? 'ok' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.toggleRoomStrictLock()">
                 ${room.strictLock !== false ? '🔒 Lock ON' : '🔓 Free Pace'}
               </button>
-              <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.toggleRoomRamadan()">
-                ${room.ramadanMode ? '🌙 60m' : '⏱️ 90m'}
+              <button class="btn warn" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.resetLiveClassActivities()">
+                ↺ Reset Class
+              </button>
+              <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" title="Toggle 60 min vs 90 min class timing" onclick="window.AIS.toggleRoomRamadan()">
+                ${room.ramadanMode ? '⏱️ 60 min' : '⏱️ 90 min'}
               </button>
             </div>
           </div>
@@ -115,12 +109,53 @@ export function renderMobileRemoteHtml(state, ses) {
             ${SHIFT_PHASES.map(
               (ph) => `
               <button class="remote-tile ${room.phase === ph.id ? 'active' : ''}" onclick="window.AIS.setRoomPhase('${ph.id}')">
-                <span style="font-size:0.75rem;opacity:0.8;">PHASE ${ph.num}</span>
+                <span style="font-size:0.72rem;opacity:0.85;">STEP ${ph.num} &middot; ${esc(getStageSlideRange(ses, ph.id))}</span>
                 <strong>${esc(ph.label.replace(/^\d+\.\s*/, ''))}</strong>
               </button>
             `
             ).join('')}
           </div>
+        </div>
+
+        ${
+          (ses.stage1?.pillars || []).length
+            ? `<div class="card" style="padding:14px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+                  <span class="kicker" style="color:#0369A1;">🎯 FOCUS CLASS ON 1 POINT (STEP 1)</span>
+                  <button class="btn ${room.phase === 'BRIEFING' && room.focusPointIdx == null ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.setRoomFocusPoint(null)">All Points</button>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+                  ${ses.stage1.pillars
+                    .map((p, idx) => {
+                      const active = room.phase === 'BRIEFING' && room.focusPointIdx === idx;
+                      const pt = String(p.title || '');
+                      const shortPt = pt.length > 26 ? `${pt.slice(0, 25)}…` : pt;
+                      return `<button class="btn ${active ? 'cyan' : 'ghost'}" style="padding:9px 8px;font-size:0.78rem;text-align:left;justify-content:flex-start;" onclick="window.AIS.setRoomFocusPoint(${idx})">${idx + 1}. ${esc(shortPt)}</button>`;
+                    })
+                    .join('')}
+                </div>
+              </div>`
+            : ''
+        }
+
+        <div class="card accent-ok" style="padding:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+            <span class="kicker" style="color:var(--ok);">🎲 LIVE CLASS MIXER (RANDOM INTERACTION)</span>
+            ${room.liveMixer?.active ? `<button class="btn err" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.stopLiveMixer()">⏹ Stop</button>` : ''}
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <button class="btn ok" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('SPEED_PAIRS')">🔀 Random Pairs</button>
+            <button class="btn cyan" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('HALF_MATCH')">🧩 Half-Match</button>
+            <button class="btn purple" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('BINGO')">🕵️ Find Someone</button>
+            <button class="btn warn" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('WORD_BOMB')">🔥 Word Bomb</button>
+          </div>
+          ${
+            room.liveMixer?.active
+              ? `<div style="margin-top:8px;padding:7px 10px;background:#ECFDF5;border-left:4px solid #10B981;border-radius:6px;font-size:0.82rem;color:#065F46;font-weight:700;">
+                  Active: ${esc(room.liveMixer.mode)} (Round ${room.liveMixer.round || 1})
+                </div>`
+              : ''
+          }
         </div>
 
         <div class="card accent-purple" style="padding:14px;">
@@ -464,6 +499,7 @@ export function renderMobileRemoteHtml(state, ses) {
  * Zero teacher answer-key clutter! Driven remotely in real time from the Instructor's Smartphone!
  */
 export function renderProjectorViewHtml(state, ses) {
+  const CURRICULUM = getCurriculum() || {};
   const room = state.roomDoc;
   const onlineList = state.onlineStudents || [];
   const pods = state.allPods || [];
@@ -476,24 +512,28 @@ export function renderProjectorViewHtml(state, ses) {
         <div class="kicker">CLEAN SMARTBOARD PROJECTOR MODE &bull; SYNCED TO YOUR SMARTPHONE REMOTE</div>
         <h1 style="font-size:2.2rem;margin:10px 0;">${esc(ses.code)}: ${esc(ses.title)}</h1>
         <p style="color:#CBD5E1;font-size:1.05rem;max-width:680px;margin:0 auto 20px;">
-          Open a Live Shift Room from your Smartphone Remote or click below—this Smartboard will automatically project the Room QR, live pod progress, workplace twists, and multiplayer arena with zero teacher spoilers.
+          Start Live Pacing or connect to your active cohort below — this Smartboard will show the direct-login QR code, live class progress, and multiplayer game with zero teacher spoilers.
         </p>
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
           ${openRooms
             .map(
               (r) =>
-                `<button class="btn ok lg" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">📡 Connect Projector to Active Room ${esc(r.roomCode)}</button>`
+                `<button class="btn ok lg" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">📡 Connect Board to ${esc(r.cohortName || r.courseCode || 'Live Class')} (${esc(r.sessionCode || '')})</button>`
             )
             .join('')}
-          <button class="btn cyan lg" onclick="window.AIS.createLiveRoom()">🚀 Open Live Room Here</button>
+          <button class="btn cyan lg" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing</button>
           <button class="btn ghost lg" onclick="window.AIS.setTeacherViewMode('FULL')">← Exit Projector Mode</button>
         </div>
       </div>
     `;
   }
 
-  const joinUrl = `${window.location.origin}${window.location.pathname}?room=${encodeURIComponent(room.roomCode)}`;
+  const origin = typeof window !== 'undefined' && window.location?.origin ? window.location.origin : 'https://slaksa.web.app';
+  const host = typeof window !== 'undefined' && window.location?.host ? window.location.host : 'slaksa.web.app';
+  const joinUrl = `${origin}/`;
   const qrSrc = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(joinUrl)}`;
+  const isAis = String(CURRICULUM.courseCode || state.activeCourse || 'AIS215').toUpperCase() === 'AIS215';
+  const step2Title = isAis ? '100-Truck Test' : String(CURRICULUM.simTabLabel || 'Scenario Lab').replace(/^\d+\.\s*/, '');
   const simDone = onlineList.filter((p) => p.stage1Done).length;
   const tktDone = onlineList.filter((p) => p.stage3Done).length;
   const phase = room.phase || 'BRIEFING';
@@ -502,33 +542,61 @@ export function renderProjectorViewHtml(state, ses) {
   let stageBody = '';
 
   if (phase === 'BRIEFING') {
-    stageBody = `
-      <div class="card" style="background:#0F172A;color:#fff;padding:22px;">
-        <div class="kicker" style="color:#38BDF8;">PHASE 1 &bull; SHIFT BRIEFING &amp; CONCEPT MAP</div>
-        <h2 style="margin:6px 0 10px;font-size:1.6rem;">🔊 ${esc(ses.title)}</h2>
-        <audio controls preload="none" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
-      </div>
-      <div class="grid-4">
-        ${(ses.stage1.pillars || [])
-          .map(
-            (p, idx) => `
-          <div class="card accent-cyan" style="padding:18px;">
-            <div class="kicker">IDEA ${idx + 1}</div>
-            <h3 style="margin:4px 0 8px;font-size:1.18rem;">${esc(p.title)}</h3>
-            <p style="margin:0;font-size:1.02rem;color:var(--muted);">${esc(p.body)}</p>
-          </div>
-        `
-          )
-          .join('')}
-      </div>
-    `;
+    const pillars = Array.isArray(ses.stage1?.pillars) ? ses.stage1.pillars : [];
+    const focusedIdx =
+      typeof room.focusPointIdx === 'number' &&
+      Number.isInteger(room.focusPointIdx) &&
+      room.focusPointIdx >= 0 &&
+      room.focusPointIdx < pillars.length
+        ? room.focusPointIdx
+        : null;
+    if (focusedIdx !== null) {
+      const fp = pillars[focusedIdx];
+      const others = pillars.filter((_, i) => i !== focusedIdx).map((o) => o.title);
+      stageBody = `
+        <div class="card" style="background:#0F172A;color:#fff;padding:20px 26px;">
+          <div class="kicker" style="color:#38BDF8;">STEP 1 &bull; 🎯 FOCUS POINT ${focusedIdx + 1} OF ${pillars.length}</div>
+          <h1 style="margin:6px 0 0;font-size:1.95rem;">${esc(fp.title)}</h1>
+        </div>
+        <div class="card accent-cyan" style="padding:28px 32px;border:2px solid #0284C7;">
+          <div class="kicker" style="color:#0369A1;">KEY IDEA &bull; ${esc(ses.code)}</div>
+          <p style="margin:10px 0 0;font-size:1.5rem;line-height:1.45;font-weight:700;color:#0F172A;">${esc(fp.body)}</p>
+          ${
+            others.length
+              ? `<div style="margin-top:18px;padding-top:12px;border-top:1px dashed #CBD5E1;font-size:0.95rem;color:#475569;"><strong>Other lesson points:</strong> ${others.map((t) => esc(t)).join(' &bull; ')}</div>`
+              : ''
+          }
+        </div>
+      `;
+    } else {
+      stageBody = `
+        <div class="card" style="background:#0F172A;color:#fff;padding:22px;">
+          <div class="kicker" style="color:#38BDF8;">STEP 1 &bull; LESSON AUDIO &amp; KEY POINTS</div>
+          <h2 style="margin:6px 0 10px;font-size:1.6rem;">🔊 ${esc(ses.title)}</h2>
+          <audio controls preload="none" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
+        </div>
+        <div class="grid-4">
+          ${pillars
+            .map(
+              (p, idx) => `
+            <div class="card accent-cyan" style="padding:18px;">
+              <div class="kicker">POINT ${idx + 1}</div>
+              <h3 style="margin:4px 0 8px;font-size:1.18rem;">${esc(p.title)}</h3>
+              <p style="margin:0;font-size:1.02rem;color:var(--muted);">${esc(p.body)}</p>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      `;
+    }
   } else if (phase === 'SIMULATOR') {
     stageBody = `
       <div class="card hero" style="padding:30px;text-align:center;">
-        <div class="kicker">PHASE 2 &bull; 100-SHIPMENT AI STRESS SIMULATOR</div>
+        <div class="kicker">STEP 2 &bull; ${esc(step2Title.toUpperCase())}</div>
         <h1 style="font-size:2rem;margin:8px 0;">🚀 ${esc(ses.aiSim.title)}</h1>
         <p style="font-size:1.15rem;color:#E2E8F0;max-width:780px;margin:0 auto 22px;">${esc(ses.aiSim.brief)}</p>
-        <div style="font-size:2.4rem;font-weight:900;color:#34D399;">${simDone} / ${onlineList.length} Stations Calibrated (&ge;95% SLA)</div>
+        <div style="font-size:2.4rem;font-weight:900;color:#34D399;">${simDone} / ${onlineList.length} ${isAis ? 'Stations Calibrated (&ge;95% SLA)' : 'Students Done'}</div>
         <div class="sim-track" style="max-width:720px;margin:16px auto;">
           <div class="sim-fill" style="width:${onlineList.length ? Math.max(8, Math.round((simDone / onlineList.length) * 100)) : 8}%;">
             ${onlineList.length ? Math.round((simDone / onlineList.length) * 100) : 0}% Class Ready
@@ -655,12 +723,13 @@ export function renderProjectorViewHtml(state, ses) {
   return `
     <div class="card" style="padding:14px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
       <div style="display:flex;align-items:center;gap:14px;">
-        <img src="${qrSrc}" alt="QR" width="76" height="76" style="border-radius:10px;border:2px solid var(--bdr);padding:3px;background:#fff;" onerror="this.style.display='none'">
+        <img src="${qrSrc}" alt="Scan to sign in at ${esc(host)}" width="76" height="76" style="border-radius:10px;border:2px solid var(--bdr);padding:3px;background:#fff;" onerror="this.style.display='none'">
         <div>
-          <div class="kicker">JOIN LIVE AT ${esc(window.location.host.toUpperCase())} &bull; ${esc(room.sessionCode)}</div>
-          <div style="font-size:1.9rem;font-weight:900;letter-spacing:0.08em;color:var(--navy);">
-            ROOM: <span style="color:var(--cyan);background:var(--cyan-soft);padding:2px 12px;border-radius:10px;">${esc(room.roomCode)}</span>
-            <span class="badge badge-ok" style="font-size:0.95rem;vertical-align:middle;margin-left:8px;">● ${onlineList.length} Live</span>
+          <div class="kicker">SCAN QR TO SIGN IN &bull; ${esc(CURRICULUM.courseCode || state.activeCourse || '')} &bull; ${esc(room.sessionCode || ses.code)}</div>
+          <div style="font-size:1.55rem;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span>${esc(host)}</span>
+            <span class="badge badge-info" style="font-size:0.9rem;padding:4px 10px;">${esc(room.cohortName || CURRICULUM.courseCode || 'Live Class')}</span>
+            <span class="badge badge-ok" style="font-size:0.9rem;padding:4px 10px;">● ${onlineList.length} Online</span>
           </div>
         </div>
       </div>

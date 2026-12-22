@@ -1,0 +1,336 @@
+import { esc } from './views-shift.js?v=27';
+
+const STUDENT_DOMAIN = 'student.sla.edu.sa';
+
+/**
+ * Deterministic Firestore cohort doc ID (<= 64 chars): e.g. ais215_c16-m1
+ */
+export function makeCohortId(courseCode, cohortName) {
+  const code = String(courseCode || '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '')
+    .slice(0, 20);
+  const slug = String(cohortName || '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 40);
+  return `${code}_${slug}`.slice(0, 64);
+}
+
+/**
+ * Split one CSV/TSV/semicolon line cleanly, honoring double-quoted commas.
+ */
+function splitRosterLine(line) {
+  const sep = line.includes('\t')
+    ? '\t'
+    : line.includes(',')
+    ? ','
+    : ';';
+  if (sep !== ',') {
+    return line.split(sep).map((c) => c.trim().replace(/^["']|["']$/g, ''));
+  }
+  const out = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i += 1) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        cur += '"';
+        i += 1;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === ',' && !inQuotes) {
+      out.push(cur.trim().replace(/^["']|["']$/g, ''));
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur.trim().replace(/^["']|["']$/g, ''));
+  return out;
+}
+
+function looksLikeStudentId(val) {
+  const s = String(val || '').trim();
+  if (!s) return false;
+  if (s.toLowerCase().endsWith('@' + STUDENT_DOMAIN)) return true;
+  if (s.includes(' ')) return false;
+  return /^[A-Za-z]{0,6}\d{4,}$/.test(s);
+}
+
+function looksLikeHeaderRow(parts) {
+  const joined = parts.map((p) => p.toLowerCase());
+  const hasName = joined.some((p) => /\b(full\s*)?name\b/.test(p));
+  const hasId = joined.some((p) => /^(student|trainee|id|email|no\.?)(\s*(number|no\.?|id|#))?$/.test(p) || /student\s*(id|no|number|#)|trainee\s*id/.test(p));
+  const hasCohort = joined.some((p) => /^(cohort|class|section|group)(\s*(name|id|code))?$/.test(p));
+  return (hasName && (hasId || hasCohort)) || (hasId && hasCohort);
+}
+
+function cleanStudentNumber(raw) {
+  let id = String(raw || '').trim();
+  if (id.toLowerCase().endsWith('@' + STUDENT_DOMAIN)) {
+    id = id.slice(0, -('@' + STUDENT_DOMAIN).length);
+  }
+  return id.replace(/[^a-zA-Z0-9_-]/g, '').toUpperCase().slice(0, 40);
+}
+
+/**
+ * Parse pasted Excel / Google Sheets / CSV lines into deduplicated roster entries.
+ * Supports:
+ *   - 2-column: "JD2616049, Mohammed Majed" (uses defaultCohortName)
+ *   - 3-column: "C16 M1, JD2616049, Mohammed Majed" OR "JD2616049, Mohammed Majed, C16 M1"
+ *   - Tab-separated (Excel/Sheets paste), comma-separated (with quotes), or semicolon-separated
+ *   - Header rows auto-detected and skipped ("Cohort, Student Number, Full Name", etc.)
+ */
+export function parseBulkRosterText(rawText, defaultCohortName = '') {
+  const lines = String(rawText || '').split(/\r?\n/);
+  const map = new Map();
+  const fallbackCohort = String(defaultCohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+
+  let headerChecked = false;
+  let colMap = null; // { cohortIdx, idIdx, nameIdx }
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    const parts = splitRosterLine(trimmed);
+    if (parts.length < 2) continue;
+
+    if (!headerChecked) {
+      headerChecked = true;
+      if (looksLikeHeaderRow(parts)) {
+        const lower = parts.map((p) => p.toLowerCase());
+        const cohortIdx = lower.findIndex((p) => /cohort|class|section|group/.test(p));
+        const idIdx = lower.findIndex((p) => /student\s*(id|no|number|#)|trainee\s*id|^(id|email|number|no\.?)$/.test(p));
+        const nameIdx = lower.findIndex((p) => /name/.test(p));
+        colMap = { cohortIdx, idIdx, nameIdx };
+        continue;
+      }
+    }
+
+    let rawId = '';
+    let fullName = '';
+    let cohortName = fallbackCohort;
+
+    if (colMap && colMap.idIdx >= 0 && colMap.nameIdx >= 0 && parts.length > Math.max(colMap.idIdx, colMap.nameIdx)) {
+      rawId = parts[colMap.idIdx] || '';
+      fullName = parts[colMap.nameIdx] || '';
+      if (colMap.cohortIdx >= 0 && parts[colMap.cohortIdx]) {
+        cohortName = parts[colMap.cohortIdx];
+      }
+    } else if (parts.length >= 3) {
+      const p0Id = looksLikeStudentId(parts[0]);
+      const p1Id = looksLikeStudentId(parts[1]);
+      if (p1Id && !p0Id) {
+        // Cohort, StudentNumber, Full Name
+        cohortName = parts[0] || fallbackCohort;
+        rawId = parts[1] || '';
+        fullName = parts.slice(2).join(' ');
+      } else if (p0Id && !p1Id) {
+        // StudentNumber, Full Name, Cohort
+        rawId = parts[0] || '';
+        fullName = parts[1] || '';
+        cohortName = parts[2] || fallbackCohort;
+      } else {
+        // Default 3-col fallback: Cohort, StudentNumber, Full Name
+        cohortName = parts[0] || fallbackCohort;
+        rawId = parts[1] || '';
+        fullName = parts.slice(2).join(' ');
+      }
+    } else {
+      // 2-column: StudentNumber, Full Name
+      rawId = parts[0] || '';
+      fullName = parts.slice(1).join(' ');
+    }
+
+    const cleanNum = cleanStudentNumber(rawId);
+    const cleanName = String(fullName || '').trim().replace(/\s+/g, ' ').slice(0, 100);
+    const cleanCohort = String(cohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+
+    // Secondary guard against stray header rows in the middle of pasted data
+    if (/^(student|trainee|id|email|no\.?)$/i.test(cleanNum) && /name/i.test(cleanName)) continue;
+    if (cleanNum.length < 2 || cleanName.length < 2) continue;
+
+    const email = `${cleanNum.toLowerCase()}@${STUDENT_DOMAIN}`;
+    map.set(email, {
+      studentNumber: cleanNum,
+      fullName: cleanName,
+      email,
+      cohortName: cleanCohort
+    });
+  }
+
+  return Array.from(map.values());
+}
+
+/**
+ * Summary stats for live preview badges when pasting/uploading rosters.
+ */
+export function summarizeParsedRoster(rows) {
+  const list = Array.isArray(rows) ? rows : [];
+  const cohortSet = new Set();
+  let missingCohortCount = 0;
+  for (const r of list) {
+    if (r.cohortName) cohortSet.add(r.cohortName);
+    else missingCohortCount += 1;
+  }
+  const cohorts = Array.from(cohortSet).sort((a, b) => a.localeCompare(b));
+  return {
+    count: list.length,
+    cohorts,
+    missingCohortCount
+  };
+}
+
+/**
+ * Clean, Fast Teacher-Only Cohort & Preloaded Roster Manager View
+ */
+export function renderRosterManagerHtml(state) {
+  const courseCode = state.activeCourse || 'AIS215';
+  const cohorts = [...(state.cohortsList || [])].sort((a, b) =>
+    String(a.cohortName || '').localeCompare(String(b.cohortName || ''))
+  );
+  const activeCohortId = state.activeCohortId || '';
+  const activeCohort = cohorts.find((c) => c.cohortId === activeCohortId) || null;
+
+  const allStudents = state.rosterStudents || [];
+  const filtered = activeCohort
+    ? allStudents.filter((s) => s.cohortId === activeCohort.cohortId)
+    : allStudents;
+  const sorted = [...filtered].sort((a, b) =>
+    String(a.studentNumber || '').localeCompare(String(b.studentNumber || ''))
+  );
+
+  return `
+    <div class="card hero" style="padding:16px 18px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <h1 style="margin:0;font-size:1.35rem;">👥 ${esc(courseCode)} Cohorts &amp; Roster</h1>
+          <div style="font-size:0.86rem;color:#BAE6FD;margin-top:2px;">
+            Only preloaded student numbers can activate with <code>@student.sla.edu.sa</code>.
+          </div>
+        </div>
+        <span class="badge badge-info" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);">
+          ${cohorts.length} cohort${cohorts.length === 1 ? '' : 's'} &bull; ${allStudents.length} student${allStudents.length === 1 ? '' : 's'}
+        </span>
+      </div>
+    </div>
+
+    ${
+      state.rosterMsg
+        ? `<div class="card" style="padding:10px 14px;background:${state.rosterMsgErr ? 'var(--err-soft)' : 'var(--ok-soft)'};border-color:${state.rosterMsgErr ? '#FECACA' : '#A7F3D0'};color:${state.rosterMsgErr ? '#991B1B' : '#065F46'};font-weight:700;font-size:0.88rem;">
+            ${esc(state.rosterMsg)}
+          </div>`
+        : ''
+    }
+
+    <div class="card accent-cyan">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+        <h2 style="margin:0;font-size:1.05rem;">1. Cohorts (Classes)</h2>
+        <form style="display:flex;gap:6px;flex-wrap:wrap;" onsubmit="event.preventDefault();window.AIS.createCohort();">
+          <input id="newCohortNameInput" class="input" style="width:150px;padding:7px 10px;" maxlength="32" placeholder="e.g. C16 M1" />
+          <button type="submit" class="btn cyan" style="padding:7px 12px;">+ Add Cohort</button>
+        </form>
+      </div>
+
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button type="button" class="track-pill ${!activeCohort ? 'active' : ''}" onclick="window.AIS.selectTeacherCohort('')">
+          All (${allStudents.length})
+        </button>
+        ${cohorts
+          .map((c) => {
+            const cnt = allStudents.filter((s) => s.cohortId === c.cohortId).length;
+            return `<button type="button" class="track-pill ${activeCohortId === c.cohortId ? 'active' : ''}" onclick="window.AIS.selectTeacherCohort('${esc(c.cohortId)}')">
+              ${esc(c.cohortName)} (${cnt})
+            </button>`;
+          })
+          .join('')}
+      </div>
+
+      ${
+        activeCohort
+          ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid #E2E8F0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.84rem;color:var(--muted);">
+              <span>Active teaching cohort: <strong style="color:var(--navy);">${esc(activeCohort.cohortName)}</strong> (used for new rooms &amp; lesson unlocks)</span>
+              <button type="button" class="btn ghost" style="padding:4px 9px;font-size:0.78rem;color:var(--err);" onclick="window.AIS.deleteCohort('${esc(activeCohort.cohortId)}', '${esc(activeCohort.cohortName)}')">Delete Cohort</button>
+            </div>`
+          : ''
+      }
+    </div>
+
+    ${
+      activeCohort
+        ? `<div class="grid-2" style="margin-bottom:16px;">
+            <div class="card accent-ok" style="margin-bottom:0;">
+              <h2 style="margin:0 0 6px;font-size:1.02rem;">2. Bulk Preload → ${esc(activeCohort.cohortName)}</h2>
+              <p style="margin:0 0 8px;font-size:0.84rem;color:var(--muted);">
+                Paste <code>StudentNumber, Full Name</code> (one per line) or load a CSV file:
+              </p>
+              <input id="rosterCsvFileInput" type="file" accept=".csv,.txt" style="margin-bottom:8px;font-size:0.82rem;" onchange="window.AIS.loadRosterCsvFile(this)" />
+              <textarea id="bulkRosterTextarea" class="textarea" style="min-height:110px;font-family:monospace;font-size:0.85rem;" placeholder="JD2616049, Mohammed Majed&#10;JD2616023, Ibrahim Alnamlah"></textarea>
+              <button type="button" class="btn ok" style="width:100%;margin-top:10px;" onclick="window.AIS.bulkImportRoster()">
+                Preload Students to ${esc(activeCohort.cohortName)}
+              </button>
+            </div>
+
+            <div class="card" style="margin-bottom:0;">
+              <h2 style="margin:0 0 6px;font-size:1.02rem;">Quick Add 1 Student → ${esc(activeCohort.cohortName)}</h2>
+              <form onsubmit="event.preventDefault();window.AIS.addSingleRosterStudent();">
+                <label class="field-label">Student Number</label>
+                <input id="singleStudentNum" class="input" type="text" placeholder="e.g. JD2616049" style="margin-bottom:8px;" />
+                <label class="field-label">Full Name</label>
+                <input id="singleStudentName" class="input" type="text" placeholder="e.g. Mohammed Majed" style="margin-bottom:10px;" />
+                <button type="submit" class="btn cyan" style="width:100%;">+ Add Student</button>
+              </form>
+            </div>
+          </div>`
+        : `<div class="card" style="text-align:center;padding:18px;color:var(--muted);font-size:0.9rem;">
+            Select or create a cohort above (e.g. <strong>C16 M1</strong>) to preload students.
+          </div>`
+    }
+
+    <div class="card">
+      <h2 style="margin:0 0 10px;font-size:1.02rem;">
+        ${activeCohort ? `${esc(activeCohort.cohortName)} Students (${sorted.length})` : `All Preloaded Students (${sorted.length})`}
+      </h2>
+      ${
+        sorted.length
+          ? `<div style="overflow-x:auto;">
+              <table class="ops-table">
+                <thead>
+                  <tr>
+                    <th>Student #</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Cohort</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${sorted
+                    .map(
+                      (s) => `
+                    <tr>
+                      <td><strong>${esc(s.studentNumber)}</strong></td>
+                      <td>${esc(s.fullName)}</td>
+                      <td style="font-size:0.82rem;color:var(--muted);">${esc(s.email)}</td>
+                      <td><span class="badge badge-info">${esc(s.cohortName)}</span></td>
+                      <td style="text-align:right;">
+                        <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;color:var(--err);" onclick="window.AIS.removeRosterStudent('${esc(s.email)}', '${esc(s.cohortId)}')">Remove</button>
+                      </td>
+                    </tr>
+                  `
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>`
+          : `<div style="color:var(--muted);font-size:0.9rem;">No students preloaded yet.</div>`
+      }
+    </div>
+  `;
+}

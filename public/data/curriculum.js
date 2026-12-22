@@ -2498,7 +2498,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Sensors alone cannot warn anyone without connectivity and analytics software."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slides 22–23",
+        "ARENA": "Slides 24–26"
+      }
     },
     {
       "index": 2,
@@ -2981,7 +2988,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "A Digital Twin gives wrong test results if teams keep hiding real updates in Data Silos."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–25",
+        "ARENA": "Slides 26–28"
+      }
     },
     {
       "index": 3,
@@ -3460,7 +3474,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Demand Forecasting must include holiday spikes like Ramadan so shelves do not run empty."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slide 22",
+        "ARENA": "Slides 23–25"
+      }
     },
     {
       "index": 4,
@@ -3943,7 +3964,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Logistics floor know-how prevents coders from misreading normal Saudi shift and prayer schedules."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–25",
+        "ARENA": "Slides 26–28"
+      }
     },
     {
       "index": 5,
@@ -4397,7 +4425,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Data Wrangling fixes typos and duplicates—it must never erase real late trips to fake a score."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–13",
+        "SIMULATOR": "Slide 14",
+        "JIGSAW": "Slides 15–25",
+        "DELIVERABLE": "Slides 26–27",
+        "ARENA": "Slides 28–30"
+      }
     },
     {
       "index": 6,
@@ -4875,7 +4910,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "High Standard Deviation means unpredictable delivery swings that cause stockouts if ignored."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slides 22–23",
+        "ARENA": "Slides 24–26"
+      }
     },
     {
       "index": 7,
@@ -5354,7 +5396,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "A 0.85 probability means an 85% chance of delay—teams should prepare backup dock slots early."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slide 22",
+        "ARENA": "Slides 23–25"
+      }
     },
     {
       "index": 8,
@@ -5812,7 +5861,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Every Loop needs a clear end limit so it checks each SKU once and stops cleanly."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–27",
+        "ARENA": "Slides 28–30"
+      }
     },
     {
       "index": 9,
@@ -6296,7 +6352,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Generative AI can hallucinate confident fake rules—always verify legal and ZATCA facts first."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slide 24",
+        "ARENA": "Slides 25–27"
+      }
     },
     {
       "index": 10,
@@ -6775,7 +6838,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Never paste confidential company or ZATCA records into public AI tools—protect data with Encryption."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–27",
+        "ARENA": "Slides 28–30"
+      }
     },
     {
       "index": 11,
@@ -7247,7 +7317,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Every good data project starts with a clear business question and cleans dirty data before modeling."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–17",
+        "DELIVERABLE": "Slide 18",
+        "ARENA": "Slides 19–20"
+      }
     },
     {
       "index": 12,
@@ -7719,7 +7796,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Biased past data creates unfair AI scores—managers must audit models for fairness."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–17",
+        "DELIVERABLE": "Slides 18–19",
+        "ARENA": "Slides 20–22"
+      }
     },
     {
       "index": 13,
@@ -8173,7 +8257,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Vague prompts create useless fluff—lock Role, Context, and Format first."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–17",
+        "DELIVERABLE": "Slides 18–19",
+        "ARENA": "Slides 20–21"
+      }
     },
     {
       "index": 14,
@@ -8652,7 +8743,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Iterative prompt refinement fixes missing columns in seconds without starting over by hand."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–17",
+        "DELIVERABLE": "Slides 18–19",
+        "ARENA": "Slides 20–22"
+      }
     },
     {
       "index": 15,
@@ -9134,7 +9232,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "RPA bots follow fixed screen fields—pause and update the bot whenever form layouts change."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–13",
+        "SIMULATOR": "Slide 14",
+        "JIGSAW": "Slides 15–25",
+        "DELIVERABLE": "Slides 26–28",
+        "ARENA": "Slides 29–31"
+      }
     },
     {
       "index": 16,
@@ -9613,7 +9718,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Always place a filter condition (like Amount > 20,000 SAR) after the trigger to prevent alert spam."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slides 22–24",
+        "ARENA": "Slides 25–27"
+      }
     },
     {
       "index": 17,
@@ -10071,7 +10183,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Use direct APIs whenever both apps support them; save RPA screen-bots for legacy tools without APIs."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–27",
+        "ARENA": "Slides 28–30"
+      }
     },
     {
       "index": 18,
@@ -10525,7 +10644,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "The Transform step must standardize currencies, units, and dates before loading dashboards."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slides 22–23",
+        "ARENA": "Slides 24–26"
+      }
     },
     {
       "index": 19,
@@ -11004,7 +11130,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "High-cost or high-risk actions always require a Human-in-the-Loop manager approval gate."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–25",
+        "ARENA": "Slides 26–28"
+      }
     },
     {
       "index": 20,
@@ -11482,7 +11615,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "People and Change Management—training floor staff early—prevents fear and secret shadow spreadsheets."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–21",
+        "DELIVERABLE": "Slide 22",
+        "ARENA": "Slides 23–25"
+      }
     },
     {
       "index": 21,
@@ -11958,7 +12098,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Every high-mark AIS215 workflow includes a clear Human-in-the-Loop safety check on big money or risk."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–23",
+        "DELIVERABLE": "Slides 24–26",
+        "ARENA": "Slides 27–29"
+      }
     },
     {
       "index": 22,
@@ -12430,7 +12577,14 @@ export const CURRICULUM = {
           "ans": 1,
           "rationale": "Use RPA for the legacy screen without an API and direct APIs for modern cloud apps."
         }
-      ]
+      ],
+      "slideRanges": {
+        "BRIEFING": "Slides 1–9",
+        "SIMULATOR": "Slide 10",
+        "JIGSAW": "Slides 11–19",
+        "DELIVERABLE": "Slides 20–21",
+        "ARENA": "Slides 22–24"
+      }
     }
   ]
 };

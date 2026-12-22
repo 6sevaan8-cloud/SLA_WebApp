@@ -84,7 +84,7 @@ export function mergeRolesForSeat(roles, roleIndices) {
     badge: picked.map((r) => r.badge.split('•')[0].trim()).join(' + '),
     color: primary.color,
     title: picked.map((r) => r.title).join(' & '),
-    facts: combinedFacts.slice(0, 5),
+    facts: combinedFacts.slice(0, roleIndices.length === 4 ? 6 : 5),
     spokenStarter: primary.spokenStarter,
     verifyPrompt: primary.verifyPrompt,
     verifyOptions: primary.verifyOptions,
@@ -140,10 +140,18 @@ export function buildDynamicJigsawPods(onlineStudents, sessionObj, ramadanMode =
       };
     });
 
+    const isSoloMode = shuffled.length === 1;
+    const isMicroSquad = shuffled.length >= 2 && shuffled.length <= 3;
+
     pods.push({
       podId,
-      podName: `${meta.name} #${pIdx + 1}`,
-      hubBadge: meta.badge,
+      podName: isSoloMode ? '1-on-1 Coaching Deck (Solo)' : `${meta.name} #${pIdx + 1}`,
+      hubBadge: isSoloMode ? '🎯 SOLO-COACH' : isMicroSquad ? '🤝 MICRO-SQUAD' : meta.badge,
+      isSoloMode,
+      isMicroSquad,
+      soloPartnerPrompt: isSoloMode
+        ? 'Share your clue aloud with your instructor, then choose the best plan together.'
+        : '',
       memberUids: group.map((g) => g.uid),
       members,
       assignments,

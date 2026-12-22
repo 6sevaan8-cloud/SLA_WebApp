@@ -6,7 +6,7 @@ rules_version = '2';
 // ===============================================================
 //
 // 1. Collection: /admins/{uid}
-//    Document ID: Firebase Auth UID of authorized instructor
+//    Document ID: Firebase Auth UID of authorized bootstrap admin
 //    Fields:
 //      - uid: string (optional, immutable, must equal {uid})
 //      - email: string (optional, <= 120 chars)
@@ -21,6 +21,8 @@ rules_version = '2';
 //      - displayName: string (optional, <= 80 chars)
 //      - traineeId: string (optional, <= 40 chars)
 //      - email: string (optional, <= 120 chars)
+//      - cohortId: string | null (optional, <= 64 chars)
+//      - cohortName: string | null (optional, <= 40 chars)
 //      - projectSquadId: string | null (optional, <= 64 chars)
 //      - practiceStats: map (optional, <= 300 keys — 150Q Study Hub stats)
 //      - completedSessions: list | map (optional, <= 50 items)
@@ -34,7 +36,8 @@ rules_version = '2';
 //    Fields: Teacher-authored digital twin KPIs, node health, session unlocks.
 //
 // 4. Collection: /rooms/{roomCode}
-//    Document ID: Exact live shift room code (no student enumeration)
+//    Document ID: Exact live shift room code (<= 64 chars, supports deterministic
+//                 cohort room IDs like "ais215_c16-m1"; no student enumeration)
 //    Fields: Teacher-managed shift stage, timer, aggregated stats, and
 //            arena map ({ roundOpen: bool, qIndex: int, mode: string, ... }).
 //
@@ -45,6 +48,8 @@ rules_version = '2';
 //      - uid: string (required, immutable, must equal {uid})
 //      - displayName: string (optional, <= 80 chars)
 //      - traineeId: string (optional, <= 40 chars)
+//      - cohortId: string | null (optional, <= 64 chars)
+//      - cohortName: string | null (optional, <= 40 chars)
 //      - online: bool (optional)
 //      - stationProgress / stage scores / podId / timestamps (bounded)
 //
@@ -88,6 +93,70 @@ rules_version = '2';
 //       - part1 / part2 / part3 / part4: map | string | null (bounded)
 //       - rubricGrade: map | number | null (STRICTLY teacher-only!)
 //       - updatedAt / createdAt
+//
+// 11. Collection: /cohorts/{cohortId}
+//     Document ID: Cohort identifier (public metadata only; zero student PII)
+//     Fields:
+//       - cohortId: string (optional, <= 64 chars, must equal {cohortId})
+//       - courseCode: string (required, <= 20 chars)
+//       - cohortName: string (required, <= 40 chars, e.g. "C16 M1")
+//       - studentCount: int (optional, 0..500)
+//       - createdAt / updatedAt: timestamp | string | int (optional)
+//
+// 12. Subcollection: /rosters/{courseCode}/students/{emailLower}
+//     Document ID: Lowercased student email (strictly private; NO student list!)
+//     Fields:
+//       - courseCode: string (required, <= 20 chars, must equal {courseCode})
+//       - cohortId: string (required, <= 64 chars)
+//       - cohortName: string (required, <= 40 chars)
+//       - studentNumber: string (required, <= 40 chars)
+//       - fullName: string (required, <= 100 chars)
+//       - email: string (required, <= 120 chars, lower() must equal {emailLower})
+//       - active: bool (optional)
+//       - createdAt / updatedAt: timestamp | string | int (optional)
+//
+// 13. Collection: /substitutes/{emailLower}
+//     Document ID: Lowercased Google email of legacy authorized substitute teacher
+//                  (NO list for substitutes/students; self-get with verified email
+//                  or admin only; write/delete strictly admin only)
+//     Fields:
+//       - email: string (required, 1..120 chars, lower() must equal {emailLower})
+//       - displayName: string (required, 1..100 chars)
+//       - active: bool (required)
+//       - addedBy: string (optional, <= 120 chars)
+//       - createdAt / updatedAt: timestamp | string | int (optional)
+//
+// 14. Collection: /staff/{emailLower}
+//     Document ID: Lowercased Google email of authorized admin or teacher
+//                  (NO list for teachers/students; self-get with verified email
+//                  or admin only; write/delete strictly admin only)
+//     Fields:
+//       - email: string (required, 1..120 chars, lower() must equal {emailLower})
+//       - displayName: string (required, 1..100 chars)
+//       - role: string (required, 'admin' | 'teacher')
+//       - courses: list<string> (required, <= 30 assigned course codes)
+//       - active: bool (required)
+//       - addedBy: string (optional, <= 120 chars)
+//       - createdAt / updatedAt: timestamp | string | int (optional)
+//
+// 15. Collection: /extraStudy/{uid}
+//     Document ID: Student Firebase Auth UID (1 Spark-safe document per student
+//                  for Extra Study self-study progress and teacher-assigned paper
+//                  work; NO student list; paperWork strictly teacher-only)
+//     Fields:
+//       - uid: string (required, immutable, must equal {uid})
+//       - displayName: string | null (optional, <= 80 chars)
+//       - traineeId: string | null (optional, <= 40 chars)
+//       - email: string | null (optional, <= 120 chars)
+//       - cohortName: string | null (optional, <= 40 chars)
+//       - totalCompleted: int (optional, 0..500)
+//       - totalAttempts: int (optional, 0..10000)
+//       - lastActiveAt: timestamp | string | int | null (optional)
+//       - modules: map (optional, <= 80 keys)
+//       - recentLogs: list (optional, <= 50 items)
+//       - paperWork: list (optional, <= 60 items — STRICTLY teacher-only!)
+//       - createdAt: timestamp | string | int | null (optional, immutable once set)
+//       - updatedAt: timestamp | string | int | null (optional)
 // ===============================================================
 
 service cloud.firestore {
@@ -114,14 +183,64 @@ service cloud.firestore {
         request.auth.token.email_verified == true;
     }
 
+    function isMainTeacher() {
+      return isBootstrapTeacherEmail() ||
+        (isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isAdmin() {
+      return isMainTeacher() ||
+        (isSignedIn() &&
+          'email' in request.auth.token &&
+          request.auth.token.email is string &&
+          'email_verified' in request.auth.token &&
+          request.auth.token.email_verified == true &&
+          exists(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())) &&
+          get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.active == true &&
+          get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.role == 'admin');
+    }
+
+    function isAssignedTeacher(courseCode) {
+      return isAdmin() ||
+        (isSignedIn() &&
+          'email' in request.auth.token &&
+          request.auth.token.email is string &&
+          'email_verified' in request.auth.token &&
+          request.auth.token.email_verified == true &&
+          exists(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())) &&
+          get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.active == true &&
+          get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.role == 'teacher' &&
+          courseCode in get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.courses);
+    }
+
+    function isStaffMember() {
+      return isSignedIn() &&
+        'email' in request.auth.token &&
+        request.auth.token.email is string &&
+        'email_verified' in request.auth.token &&
+        request.auth.token.email_verified == true &&
+        exists(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())) &&
+        get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.active == true &&
+        get(/databases/$(database)/documents/staff/$(request.auth.token.email.lower())).data.role in ['admin', 'teacher'];
+    }
+
+    function isSubstituteTeacher() {
+      return isSignedIn() &&
+        'email' in request.auth.token &&
+        request.auth.token.email != null &&
+        request.auth.token.email is string &&
+        'email_verified' in request.auth.token &&
+        request.auth.token.email_verified == true &&
+        exists(/databases/$(database)/documents/substitutes/$(request.auth.token.email.lower())) &&
+        get(/databases/$(database)/documents/substitutes/$(request.auth.token.email.lower())).data.active == true;
+    }
+
     // NOTE: In compound `||` rules, check student ownership/membership FIRST
-    // before calling `isTeacher()` whenever safe so routine student operations
-    // short-circuit without consuming an `exists(/admins/...)` Spark read.
+    // before calling `isTeacher()` / `isAdmin()` / `isAssignedTeacher()` whenever
+    // safe so routine student operations short-circuit without consuming
+    // `exists(/admins/...)`, `/staff/...`, or `/substitutes/...` Spark reads.
     function isTeacher() {
-      return isSignedIn() && (
-        isBootstrapTeacherEmail() ||
-        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
-      );
+      return isAdmin() || isStaffMember() || isSubstituteTeacher();
     }
 
     function uidMatchesPath(data, uid) {
@@ -244,8 +363,8 @@ service cloud.firestore {
     function isValidUserDoc(data, uid, byTeacher) {
       return data is map &&
         data.keys().hasOnly([
-          'uid', 'displayName', 'name', 'traineeId', 'email', 'projectSquadId',
-          'xp', 'streak', 'eraRank', 'completedSessions', 'practiceStats',
+          'uid', 'displayName', 'name', 'traineeId', 'email', 'cohortId', 'cohortName',
+          'projectSquadId', 'xp', 'streak', 'eraRank', 'completedSessions', 'practiceStats',
           'badges', 'role', 'isAdmin', 'isTeacher', 'createdAt', 'updatedAt'
         ]) &&
         uidMatchesPath(data, uid) &&
@@ -253,6 +372,8 @@ service cloud.firestore {
         (!('name' in data) || (data.name is string && data.name.size() <= 80)) &&
         (!('traineeId' in data) || (data.traineeId is string && data.traineeId.size() <= 40)) &&
         isValidOptionalString(data, 'email', 120) &&
+        isValidOptionalString(data, 'cohortId', 64) &&
+        isValidOptionalString(data, 'cohortName', 40) &&
         isValidOptionalString(data, 'projectSquadId', 64) &&
         isValidOptionalNumber(data, 'xp', 0, 1000000) &&
         isValidOptionalNumber(data, 'streak', 0, 10000) &&
@@ -283,14 +404,14 @@ service cloud.firestore {
     function isValidRoomDoc(data) {
       return data is map &&
         data.keys().size() <= 60 &&
-        isValidOptionalString(data, 'roomCode', 32) &&
+        isValidOptionalString(data, 'roomCode', 64) &&
         (!('arena' in data) || (data.arena is map && data.arena.keys().size() <= 30));
     }
 
     function isValidPresenceDoc(data, uid) {
       return data is map &&
         data.keys().hasOnly([
-          'uid', 'displayName', 'name', 'traineeId', 'podId', 'role', 'status',
+          'uid', 'displayName', 'name', 'traineeId', 'cohortId', 'cohortName', 'podId', 'role', 'status',
           'currentStage', 'online', 'stage1Done', 'stage2Done', 'stage3Done',
           'stage1Score', 'xpEarned', 'stationProgress', 'lastSeen', 'joinedAt', 'updatedAt'
         ]) &&
@@ -298,6 +419,8 @@ service cloud.firestore {
         isValidOptionalString(data, 'displayName', 80) &&
         isValidOptionalString(data, 'name', 80) &&
         isValidOptionalString(data, 'traineeId', 40) &&
+        isValidOptionalString(data, 'cohortId', 64) &&
+        isValidOptionalString(data, 'cohortName', 40) &&
         isValidOptionalString(data, 'podId', 64) &&
         isValidOptionalString(data, 'role', 60) &&
         isValidOptionalString(data, 'status', 40) &&
@@ -503,12 +626,142 @@ service cloud.firestore {
         isValidOptionalTimeField(data, 'updatedAt');
     }
 
+    function isValidCohortDoc(data, cohortId) {
+      return data is map &&
+        data.keys().hasOnly([
+          'cohortId', 'courseCode', 'cohortName', 'studentCount', 'createdAt', 'updatedAt'
+        ]) &&
+        (!('cohortId' in data) ||
+          (data.cohortId is string && data.cohortId.size() <= 64 && data.cohortId == cohortId)) &&
+        'courseCode' in data &&
+        data.courseCode is string &&
+        data.courseCode.size() >= 1 &&
+        data.courseCode.size() <= 20 &&
+        'cohortName' in data &&
+        data.cohortName is string &&
+        data.cohortName.size() >= 1 &&
+        data.cohortName.size() <= 40 &&
+        (!('studentCount' in data) ||
+          (data.studentCount is int && data.studentCount >= 0 && data.studentCount <= 500)) &&
+        isValidOptionalTimeField(data, 'createdAt') &&
+        isValidOptionalTimeField(data, 'updatedAt');
+    }
+
+    function isValidRosterStudentDoc(data, courseCode, emailLower) {
+      return data is map &&
+        data.keys().hasOnly([
+          'courseCode', 'cohortId', 'cohortName', 'studentNumber',
+          'fullName', 'email', 'active', 'createdAt', 'updatedAt'
+        ]) &&
+        'courseCode' in data &&
+        data.courseCode is string &&
+        data.courseCode.size() >= 1 &&
+        data.courseCode.size() <= 20 &&
+        data.courseCode == courseCode &&
+        'cohortId' in data &&
+        data.cohortId is string &&
+        data.cohortId.size() >= 1 &&
+        data.cohortId.size() <= 64 &&
+        'cohortName' in data &&
+        data.cohortName is string &&
+        data.cohortName.size() >= 1 &&
+        data.cohortName.size() <= 40 &&
+        'studentNumber' in data &&
+        data.studentNumber is string &&
+        data.studentNumber.size() >= 1 &&
+        data.studentNumber.size() <= 40 &&
+        'fullName' in data &&
+        data.fullName is string &&
+        data.fullName.size() >= 1 &&
+        data.fullName.size() <= 100 &&
+        'email' in data &&
+        data.email is string &&
+        data.email.size() >= 1 &&
+        data.email.size() <= 120 &&
+        data.email.lower() == emailLower &&
+        isValidOptionalBool(data, 'active') &&
+        isValidOptionalTimeField(data, 'createdAt') &&
+        isValidOptionalTimeField(data, 'updatedAt');
+    }
+
+    function isValidSubstituteDoc(data, emailLower) {
+      return data is map &&
+        data.keys().hasOnly([
+          'email', 'displayName', 'active', 'addedBy', 'createdAt', 'updatedAt'
+        ]) &&
+        'email' in data &&
+        data.email is string &&
+        data.email.size() >= 1 &&
+        data.email.size() <= 120 &&
+        data.email.lower() == emailLower &&
+        'displayName' in data &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 100 &&
+        'active' in data &&
+        data.active is bool &&
+        isValidOptionalString(data, 'addedBy', 120) &&
+        isValidOptionalTimeField(data, 'createdAt') &&
+        isValidOptionalTimeField(data, 'updatedAt');
+    }
+
+    function isValidStaffDoc(data, emailLower) {
+      return data is map &&
+        data.keys().hasOnly([
+          'email', 'displayName', 'role', 'courses', 'active', 'addedBy', 'createdAt', 'updatedAt'
+        ]) &&
+        'email' in data &&
+        data.email is string &&
+        data.email.size() >= 1 &&
+        data.email.size() <= 120 &&
+        data.email.lower() == emailLower &&
+        'displayName' in data &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 100 &&
+        'role' in data &&
+        data.role is string &&
+        data.role in ['admin', 'teacher'] &&
+        'courses' in data &&
+        data.courses is list &&
+        data.courses.size() <= 30 &&
+        'active' in data &&
+        data.active is bool &&
+        isValidOptionalString(data, 'addedBy', 120) &&
+        isValidOptionalTimeField(data, 'createdAt') &&
+        isValidOptionalTimeField(data, 'updatedAt');
+    }
+
+    function isValidExtraStudyDoc(data, uid) {
+      return data is map &&
+        data.keys().hasOnly([
+          'uid', 'displayName', 'traineeId', 'email', 'cohortName',
+          'totalCompleted', 'totalAttempts', 'lastActiveAt',
+          'modules', 'recentLogs', 'paperWork', 'createdAt', 'updatedAt'
+        ]) &&
+        uidMatchesPath(data, uid) &&
+        isValidOptionalString(data, 'displayName', 80) &&
+        isValidOptionalString(data, 'traineeId', 40) &&
+        isValidOptionalString(data, 'email', 120) &&
+        isValidOptionalString(data, 'cohortName', 40) &&
+        (!('totalCompleted' in data) ||
+          (data.totalCompleted is int && data.totalCompleted >= 0 && data.totalCompleted <= 500)) &&
+        (!('totalAttempts' in data) ||
+          (data.totalAttempts is int && data.totalAttempts >= 0 && data.totalAttempts <= 10000)) &&
+        isValidOptionalTimeField(data, 'lastActiveAt') &&
+        (!('modules' in data) || (data.modules is map && data.modules.keys().size() <= 80)) &&
+        (!('recentLogs' in data) || (data.recentLogs is list && data.recentLogs.size() <= 50)) &&
+        (!('paperWork' in data) || (data.paperWork is list && data.paperWork.size() <= 60)) &&
+        isValidOptionalTimeField(data, 'createdAt') &&
+        isValidOptionalTimeField(data, 'updatedAt');
+    }
+
     // ===============================================================
     // 1. /admins/{uid} — Instructor Authority Registry
     // ===============================================================
     match /admins/{uid} {
-      allow get: if isOwner(uid) || isTeacher();
-      allow list: if isTeacher();
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
       allow create: if isOwner(uid) &&
         isBootstrapTeacherEmail() &&
         isValidAdminDoc(request.resource.data, uid);
@@ -694,7 +947,91 @@ service cloud.firestore {
     }
 
     // ===============================================================
-    // 11. Explicit Default Deny for Any Unmatched Path
+    // 11. /cohorts/{cohortId} — Public Course Cohort Labels (No PII)
+    // ===============================================================
+    match /cohorts/{cohortId} {
+      allow read: if true;
+      allow create: if isValidCohortDoc(request.resource.data, cohortId) &&
+        isAssignedTeacher(request.resource.data.courseCode);
+      allow update: if isValidCohortDoc(request.resource.data, cohortId) &&
+        (request.resource.data.courseCode == resource.data.courseCode || isAdmin()) &&
+        isAssignedTeacher(request.resource.data.courseCode);
+      allow delete: if isAdmin() ||
+        (resource != null &&
+          'courseCode' in resource.data &&
+          resource.data.courseCode is string &&
+          isAssignedTeacher(resource.data.courseCode));
+    }
+
+    // ===============================================================
+    // 12. /rosters/{courseCode}/students/{emailLower} — Private Roster
+    // ===============================================================
+    match /rosters/{courseCode}/students/{emailLower} {
+      allow get: if (isSignedIn() &&
+          'email' in request.auth.token &&
+          request.auth.token.email is string &&
+          request.auth.token.email.lower() == emailLower) ||
+        isAssignedTeacher(courseCode);
+      allow list: if isAssignedTeacher(courseCode);
+      allow create, update: if isAssignedTeacher(courseCode) &&
+        isValidRosterStudentDoc(request.resource.data, courseCode, emailLower);
+      allow delete: if isAssignedTeacher(courseCode);
+    }
+
+    // ===============================================================
+    // 13. /substitutes/{emailLower} — Legacy Substitute Teachers
+    // ===============================================================
+    match /substitutes/{emailLower} {
+      allow get: if (isSignedIn() &&
+          'email' in request.auth.token &&
+          request.auth.token.email != null &&
+          request.auth.token.email is string &&
+          'email_verified' in request.auth.token &&
+          request.auth.token.email_verified == true &&
+          request.auth.token.email.lower() == emailLower) ||
+        isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidSubstituteDoc(request.resource.data, emailLower);
+      allow delete: if isAdmin();
+    }
+
+    // ===============================================================
+    // 14. /staff/{emailLower} — 3-Role Admin / Teacher Registry
+    // ===============================================================
+    match /staff/{emailLower} {
+      allow get: if (isSignedIn() &&
+          'email' in request.auth.token &&
+          request.auth.token.email is string &&
+          'email_verified' in request.auth.token &&
+          request.auth.token.email_verified == true &&
+          request.auth.token.email.lower() == emailLower) ||
+        isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidStaffDoc(request.resource.data, emailLower);
+      allow delete: if isAdmin();
+    }
+
+    // ===============================================================
+    // 15. /extraStudy/{uid} — Extra Study Progress & Teacher Paper Work
+    // ===============================================================
+    match /extraStudy/{uid} {
+      allow get: if isOwner(uid) || isTeacher();
+      allow list: if isTeacher();
+      allow create: if (isOwner(uid) &&
+          !('paperWork' in request.resource.data) &&
+          isValidExtraStudyDoc(request.resource.data, uid)) ||
+        (isTeacher() && isValidExtraStudyDoc(request.resource.data, uid));
+      allow update: if (isOwner(uid) &&
+          uidNotModified() &&
+          createdAtUnchanged() &&
+          !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paperWork']) &&
+          isValidExtraStudyDoc(request.resource.data, uid)) ||
+        (isTeacher() && isValidExtraStudyDoc(request.resource.data, uid));
+      allow delete: if isTeacher();
+    }
+
+    // ===============================================================
+    // 16. Explicit Default Deny for Any Unmatched Path
     // ===============================================================
     match /{document=**} {
       allow read, write: if false;

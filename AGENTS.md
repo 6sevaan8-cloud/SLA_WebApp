@@ -1,9 +1,11 @@
 # SLAKSA Multi-Course Live Platform (`slaksa.web.app`)
 
-This workspace powers the Saudi Logistics Academy (SLA) live classroom and study web platform across 5 courses (`AIS215`, `ENG101`, `ENG201`, `SSK103`, and `OHS113`).
+This workspace powers the Saudi Logistics Academy (SLA) live classroom and study web platform across 8 active courses (`AIS215`, `ENG101`, `ENG201`, `FTO211`, `OHS113`, `RLO214`, `SCM215`, `SSK103`) plus 1 placeholder (`HSE215`, 2 lessons/week, awaiting course spec).
 
 ## Project & Deployment Guardrails (Do Not Cross-Deploy)
-- **Live URL:** `https://slaksa.web.app` (with clean course paths `/ais215`, `/eng101`, `/eng201`, `/ssk103`, `/ohs113`)
+- **Live URL:** `https://slaksa.web.app` (`/` = searchable Course Hub Landing Page; clean course paths `/ais215`, `/eng101`, `/eng201`, `/fto211`, `/hse215`, `/ohs113`, `/rlo214`, `/scm215`, `/ssk103`, plus open self-study hub `/extra-study`)
+- **Extra Study Hub (`/extra-study`):** Open to ALL signed-in students & teachers across 3 English-for-different-purposes tracks (`STEP Grammar` 30 units with Arabic self-study help, `LogiBridge` 16 logistics English units + offline branching roleplays, and `IELTS Lab`). Progress & missed points save to `/extraStudy/{uid}` (`paperWork` strictly teacher-only) so teachers can inspect active students and print pure-white A4 (`>= 12pt`) **Student Written Worksheets** and **1-on-1 Private Lesson Guides & Answer Keys**.
+- **Adding Future Courses:** Add one entry to `SLA_COURSES` in `public/data/courses.js` (automatically adds the course card, search/track filters, topbar switcher option, and `/<code>` URL route).
 - **Firebase Project ID:** `ais215jan27` (Hosting Site ID: `slaksa`, legacy redirect site: `ais215jan27`)
 - **GitHub Repository:** `https://github.com/6sevaan8-cloud/SLA_WebApp` (Public)
 - **Deploy Command (Windows PowerShell):**
