@@ -1,6 +1,158 @@
-// Auto-generated live RLO214 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"Introduction to Robotics & Logistics Automation","keyTerms":["Automation","Robotics","AGV","AMR","CapEx","Downtime"],"summary":"Covers automation evolution, robotics scope in warehousing, benefits, and challenges."},{"unit":"Unit 2","exam":"Midterm","sessions":"L03–R01","title":"Introduction to Warehousing","keyTerms":["Warehouse Layout","Segregation","Honeycombing","Counterbalance","Reach Truck","Forklift"],"summary":"Covers warehouse layout, safety segregation, and major material handling equipment."},{"unit":"Unit 3","exam":"Midterm","sessions":"L05–R02","title":"Forklift Operations & Safety","keyTerms":["Forklift","Stability Triangle","Load Center","Mast Tilt","Pre-Shift Check","Deadman Switch"],"summary":"Covers forklift types, stability triangle, pre-shift checks, driving controls, and simulator scenarios."},{"unit":"Unit 4","exam":"Midterm","sessions":"L07–R02","title":"Crane Operations (STS & RTG)","keyTerms":["STS Crane","RTG Crane","Spreader","Twist-Lock","Drop Zone","Tagline"],"summary":"Covers port STS and RTG cranes, rigging/load zones, wind limits, and safe lifting rules."},{"unit":"Unit 5","exam":"Final","sessions":"L09–R03","title":"Automation in Inventory Management","keyTerms":["Replenishment","Drone Inventory","Barcode","CapEx","RFID","Throughput"],"summary":"Covers auto-replenishment, drone cycle counts, mobile barcode/RFID scanning, and accuracy."},{"unit":"Unit 6","exam":"Final","sessions":"L11–R03","title":"Automated Vehicles Application (AGV, AMR, AS/RS)","keyTerms":["AGV","AMR","AS/RS","G2P","Last-Mile Bot","Kitting"],"summary":"Covers AGV, AMR, G2P, AS/RS in cold storage, last-mile bots, and end-of-line wrapping robots."},{"unit":"Unit 7","exam":"Final","sessions":"L13–R03","title":"RFID Applications in Warehousing","keyTerms":["RFID","Passive Tag","Active Tag","UHF Reader","Multipath Interference","Drone Inventory"],"summary":"Covers passive/active RFID tags, readers, robotics+RFID tracking, benefits, and metal/liquid challenges."},{"unit":"Unit 8","exam":"Final","sessions":"L15–R04","title":"Cost-Benefit Analysis of Robotics (ROI)","keyTerms":["CapEx","OpEx","ROI","Payback Period","Throughput","Downtime"],"summary":"Covers CapEx, OpEx, payback period, productivity gains, and automation risk management."},{"unit":"Unit 9","exam":"Final","sessions":"L17–R04","title":"Automated Warehouse Incident Reporting","keyTerms":["Near Miss","Downtime","Escalation","E-Stop","CapEx","OpEx"],"summary":"Covers automated incident logs, escalation hierarchy, and clear shift report communication."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1: مقدمة في الروبوتات والأتمتة وتطور المستودعات الحديثة وفوائدها وتحدياتها.","Unit 2":"الوحدة 2: تخطيط المستودع والسلامة والمعدات الرئيسية لمناولة المواد.","Unit 3":"الوحدة 3: أنواع الرافعات الشوكية ومثلث الاتزان وفحوصات ما قبل الوردية والقيادة الآمنة.","Unit 4":"الوحدة 4: رافعات الموانئ STS وRTG وقواعد الرفع الآمن وحدود الرياح.","Unit 5":"الوحدة 5: أتمتة المخزون وطائرات الدرون والماسحات الضوئية ودقة الجرد.","Unit 6":"الوحدة 6: مركبات AGV وAMR وأنظمة AS/RS والتوصيل الآلي وروبوتات التغليف.","Unit 7":"الوحدة 7: تقنية RFID في المستودعات وآلية عملها وتحديات المعادن والسوائل.","Unit 8":"الوحدة 8: تحليل التكلفة والعائد ROI وفترة الاسترداد ومخاطر الأتمتة.","Unit 9":"الوحدة 9: تقارير الحوادث الآلية والتصعيد حسب التسلسل الوظيفي والتواصل الواضح."};
+/**
+ * RLO214 — Offline 150-Question Exam Study Hub
+ * 9 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
+ */
+
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01–R01",
+    "title": "Introduction to Robotics & Logistics Automation",
+    "keyTerms": [
+      "Automation",
+      "Robotics",
+      "AGV",
+      "AMR",
+      "CapEx",
+      "Downtime"
+    ],
+    "summary": "Covers automation evolution, robotics scope in warehousing, benefits, and challenges."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L03–R01",
+    "title": "Introduction to Warehousing",
+    "keyTerms": [
+      "Warehouse Layout",
+      "Segregation",
+      "Honeycombing",
+      "Counterbalance",
+      "Reach Truck",
+      "Forklift"
+    ],
+    "summary": "Covers warehouse layout, safety segregation, and major material handling equipment."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L05–R02",
+    "title": "Forklift Operations & Safety",
+    "keyTerms": [
+      "Forklift",
+      "Stability Triangle",
+      "Load Center",
+      "Mast Tilt",
+      "Pre-Shift Check",
+      "Deadman Switch"
+    ],
+    "summary": "Covers forklift types, stability triangle, pre-shift checks, driving controls, and simulator scenarios."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Midterm",
+    "sessions": "L07–R02",
+    "title": "Crane Operations (STS & RTG)",
+    "keyTerms": [
+      "STS Crane",
+      "RTG Crane",
+      "Spreader",
+      "Twist-Lock",
+      "Drop Zone",
+      "Tagline"
+    ],
+    "summary": "Covers port STS and RTG cranes, rigging/load zones, wind limits, and safe lifting rules."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Final",
+    "sessions": "L09–R03",
+    "title": "Automation in Inventory Management",
+    "keyTerms": [
+      "Replenishment",
+      "Drone Inventory",
+      "Barcode",
+      "CapEx",
+      "RFID",
+      "Throughput"
+    ],
+    "summary": "Covers auto-replenishment, drone cycle counts, mobile barcode/RFID scanning, and accuracy."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Final",
+    "sessions": "L11–R03",
+    "title": "Automated Vehicles Application (AGV, AMR, AS/RS)",
+    "keyTerms": [
+      "AGV",
+      "AMR",
+      "AS/RS",
+      "G2P",
+      "Last-Mile Bot",
+      "Kitting"
+    ],
+    "summary": "Covers AGV, AMR, G2P, AS/RS in cold storage, last-mile bots, and end-of-line wrapping robots."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Final",
+    "sessions": "L13–R03",
+    "title": "RFID Applications in Warehousing",
+    "keyTerms": [
+      "RFID",
+      "Passive Tag",
+      "Active Tag",
+      "UHF Reader",
+      "Multipath Interference",
+      "Drone Inventory"
+    ],
+    "summary": "Covers passive/active RFID tags, readers, robotics+RFID tracking, benefits, and metal/liquid challenges."
+  },
+  {
+    "unit": "Unit 8",
+    "exam": "Final",
+    "sessions": "L15–R04",
+    "title": "Cost-Benefit Analysis of Robotics (ROI)",
+    "keyTerms": [
+      "CapEx",
+      "OpEx",
+      "ROI",
+      "Payback Period",
+      "Throughput",
+      "Downtime"
+    ],
+    "summary": "Covers CapEx, OpEx, payback period, productivity gains, and automation risk management."
+  },
+  {
+    "unit": "Unit 9",
+    "exam": "Final",
+    "sessions": "L17–R04",
+    "title": "Automated Warehouse Incident Reporting",
+    "keyTerms": [
+      "Near Miss",
+      "Downtime",
+      "Escalation",
+      "E-Stop",
+      "CapEx",
+      "OpEx"
+    ],
+    "summary": "Covers automated incident logs, escalation hierarchy, and clear shift report communication."
+  }
+];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "الوحدة 1: مقدمة في الروبوتات والأتمتة وتطور المستودعات الحديثة وفوائدها وتحدياتها.",
+  "Unit 2": "الوحدة 2: تخطيط المستودع والسلامة والمعدات الرئيسية لمناولة المواد.",
+  "Unit 3": "الوحدة 3: أنواع الرافعات الشوكية ومثلث الاتزان وفحوصات ما قبل الوردية والقيادة الآمنة.",
+  "Unit 4": "الوحدة 4: رافعات الموانئ STS وRTG وقواعد الرفع الآمن وحدود الرياح.",
+  "Unit 5": "الوحدة 5: أتمتة المخزون وطائرات الدرون والماسحات الضوئية ودقة الجرد.",
+  "Unit 6": "الوحدة 6: مركبات AGV وAMR وأنظمة AS/RS والتوصيل الآلي وروبوتات التغليف.",
+  "Unit 7": "الوحدة 7: تقنية RFID في المستودعات وآلية عملها وتحديات المعادن والسوائل.",
+  "Unit 8": "الوحدة 8: تحليل التكلفة والعائد ROI وفترة الاسترداد ومخاطر الأتمتة.",
+  "Unit 9": "الوحدة 9: تقارير الحوادث الآلية والتصعيد حسب التسلسل الوظيفي والتواصل الواضح."
+};
+
 export const PRACTICE_150Q = [
   {
     "id": "RLO214-M-MCQ-001",
@@ -11,15 +163,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which robot navigates freely around obstacles using LiDAR?",
+    "stem": "In a Riyadh hub with shifting aisles, which unit reroutes safely around pallets?",
     "options": [
-      "Autonomous mobile robot (AMR)",
-      "Fixed wire-guided AGV",
+      "LiDAR-guided AMR unit",
+      "Buried-wire AGV cart",
       "Rail-bound AS/RS crane",
       "Fixed roller conveyor"
     ],
     "answer": 0,
-    "coaching": "AMRs map aisles dynamically without floor tracks."
+    "coaching": "AMRs build live maps and steer around new boxes without floor tracks."
   },
   {
     "id": "RLO214-M-MCQ-002",
@@ -30,15 +182,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which is a MAJOR challenge of warehouse automation?",
+    "stem": "What is a major challenge when automating a warehouse?",
     "options": [
-      "Low shift throughput per hour",
-      "High upfront CapEx and IT links",
-      "Limited floor layout options",
-      "Higher manual walking time"
+      "Low hourly order output",
+      "High CapEx and IT setup",
+      "Rigid floor rack space",
+      "More manual shelf walks"
     ],
     "answer": 1,
-    "coaching": "Initial capital, maintenance, and software links require care."
+    "coaching": "Upfront robot cost, upkeep, and WMS setup demand careful project planning."
   },
   {
     "id": "RLO214-M-MCQ-003",
@@ -49,15 +201,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Where should fast-moving \"A-Items\" sit inside a warehouse?",
+    "stem": "Where should fast-moving A-items sit in a warehouse?",
     "options": [
-      "Inside deep reserve storage",
-      "Near high-bay rear corners",
-      "Near packing and shipping bays",
+      "Deep inside reserve storage",
+      "Upper rear high-bay corners",
+      "Close to packing and docks",
       "Beside empty pallet staging"
     ],
     "answer": 2,
-    "coaching": "Short travel slashes labor and robot battery drain."
+    "coaching": "Keeping top sellers near shipping cuts travel time and battery drain."
   },
   {
     "id": "RLO214-M-MCQ-004",
@@ -68,7 +220,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Which truck fits NARROW 2.7m indoor aisles reaching 10m high?",
+    "stem": "Which lift truck stacks pallets 10 m high inside a tight 2.7 m aisle?",
     "options": [
       "Wide counterbalance truck",
       "Low-lift pallet jack",
@@ -76,7 +228,7 @@ export const PRACTICE_150Q = [
       "Narrow-aisle reach truck"
     ],
     "answer": 3,
-    "coaching": "Reach trucks specialize in tight indoor cube density."
+    "coaching": "Reach trucks turn sharply and lift high inside smooth narrow aisles."
   },
   {
     "id": "RLO214-M-MCQ-005",
@@ -87,7 +239,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "Safe fork height while traveling loaded on flat floor:",
+    "stem": "What is the safe fork height while driving loaded on flat floors?",
     "options": [
       "15 cm low and tilted back",
       "60 cm raised and level",
@@ -95,7 +247,7 @@ export const PRACTICE_150Q = [
       "5 cm scraping flat floor"
     ],
     "answer": 0,
-    "coaching": "Low back-tilted loads keep the stability triangle centered."
+    "coaching": "Low, back-tilted forks keep the load centered inside the stability triangle."
   },
   {
     "id": "RLO214-M-MCQ-006",
@@ -106,15 +258,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "If you spot a hydraulic oil puddle during pre-shift check:",
+    "stem": "What should you do if you spot hydraulic oil under a forklift before shift?",
     "options": [
-      "Top up oil and finish shift",
-      "Tag out truck and report leak",
-      "Move load slowly to dry bay",
-      "Check puddle at shift end"
+      "Top up oil and start work",
+      "Tag out and report the leak",
+      "Drive slowly to dry bay",
+      "Check it after the shift"
     ],
     "answer": 1,
-    "coaching": "Hydraulic failure can drop heavy loads instantly."
+    "coaching": "A hydraulic leak can lose pressure and drop a heavy pallet suddenly."
   },
   {
     "id": "RLO214-M-MCQ-007",
@@ -125,7 +277,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "Which crane lifts containers directly between ship deck and dock?",
+    "stem": "At Jeddah Islamic Port, which unit transfers boxes off a vessel onto the berth?",
     "options": [
       "Rubber-tired gantry crane",
       "Straddle carrier yard unit",
@@ -133,7 +285,7 @@ export const PRACTICE_150Q = [
       "Indoor high-bay reach truck"
     ],
     "answer": 2,
-    "coaching": "STS cranes straddle quay rails beside ships."
+    "coaching": "STS quay cranes run on dock rails right beside docked container ships."
   },
   {
     "id": "RLO214-M-MCQ-008",
@@ -144,15 +296,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What MUST happen when wind speed crosses the crane limit?",
+    "stem": "What must crane teams do when wind speed exceeds the safe limit?",
     "options": [
-      "Hoist faster to finish berth",
-      "Handle empty containers only",
-      "Lower speed to half travel",
-      "Stop hoisting and lock pins"
+      "Hoist faster to finish work",
+      "Move empty containers only",
+      "Slow travel to half speed",
+      "Stop lifting and lock pins"
     ],
     "answer": 3,
-    "coaching": "High wind turns flat containers into deadly sails."
+    "coaching": "Strong gusts catch flat container sides and cause dangerous load swing."
   },
   {
     "id": "RLO214-M-MCQ-009",
@@ -163,15 +315,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is a key LIMITATION of camera-based inventory drones?",
+    "stem": "What is a main limit of camera-based warehouse inventory drones?",
     "options": [
-      "Misses boxes behind front racks",
-      "Cannot fly above 3 m height",
-      "Requires manual barcode aim",
-      "Fails inside cold-chain aisles"
+      "Misses hidden rear stock",
+      "Stops below three meters",
+      "Needs manual barcode aim",
+      "Fails inside cold aisles"
     ],
     "answer": 0,
-    "coaching": "Optical cameras require clear line-of-sight."
+    "coaching": "Drone cameras need clear line-of-sight, so they miss boxes behind front stock."
   },
   {
     "id": "RLO214-M-MCQ-010",
@@ -182,15 +334,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which scanning tech reads 300 tags inside a closed carton at once?",
+    "stem": "Which tool reads 300 tags inside a sealed carton at once?",
     "options": [
       "Linear laser barcode",
       "UHF RFID tag reader",
       "2D QR camera scanner",
-      "Voice-picking headset"
+      "Voice picking headset"
     ],
     "answer": 1,
-    "coaching": "RFID radio waves bypass cardboard line-of-sight."
+    "coaching": "UHF RFID radio waves read multiple carton tags without opening the box."
   },
   {
     "id": "RLO214-M-MCQ-011",
@@ -201,15 +353,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which robot adapts when aisles change weekly?",
+    "stem": "Which mobile system adapts quickly when warehouse lanes change each week?",
     "options": [
       "Floor-wire guided AGV",
       "Buried-rail tugger cart",
-      "Autonomous mobile robot (AMR)",
-      "Fixed belt conveyor"
+      "LiDAR-guided AMR fleet",
+      "Fixed roller conveyor"
     ],
     "answer": 2,
-    "coaching": "LiDAR AMRs update maps dynamically."
+    "coaching": "LiDAR AMRs update digital aisle maps in minutes with zero floor rewiring."
   },
   {
     "id": "RLO214-M-MCQ-012",
@@ -220,15 +372,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Down a slope with a heavy pallet, drive:",
+    "stem": "How should you drive a loaded forklift down a warehouse ramp?",
     "options": [
-      "Forward with load downhill",
-      "Neutral down mild slope",
+      "Forward with load ahead",
+      "In neutral on mild slope",
       "Forks raised for clearance",
       "Reverse with load uphill"
     ],
     "answer": 3,
-    "coaching": "Keeps center of gravity safe."
+    "coaching": "Backing down keeps the heavy pallet uphill so the truck stays balanced."
   },
   {
     "id": "RLO214-M-MCQ-013",
@@ -239,15 +391,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What drove the rapid rise of warehouse automation?",
+    "stem": "What pushed warehouses to adopt more automation quickly?",
     "options": [
-      "Fast e-commerce orders and accuracy",
+      "Fast online orders and accuracy",
       "Longer annual storage cycles",
       "Fewer daily parcel deliveries",
-      "Lower rack height standards"
+      "Lower warehouse rack heights"
     ],
     "answer": 0,
-    "coaching": "Fast global fulfillment demands robotic precision."
+    "coaching": "High-volume e-commerce orders require faster, error-free picking every shift."
   },
   {
     "id": "RLO214-M-MCQ-014",
@@ -258,7 +410,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which benefit protects workers directly in −25°C freezers?",
+    "stem": "Which benefit directly protects staff inside a -25°C freezer?",
     "options": [
       "Higher manual lift force",
       "Less human cold exposure",
@@ -266,7 +418,7 @@ export const PRACTICE_150Q = [
       "More shift door openings"
     ],
     "answer": 1,
-    "coaching": "Bots absorb harsh repetitive environments safely."
+    "coaching": "Automated cranes and shuttles take over tough cold-room tasks for workers."
   },
   {
     "id": "RLO214-M-MCQ-015",
@@ -277,15 +429,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Best defense separating walking staff from reversing forklifts:",
+    "stem": "What separates walking staff best from reversing forklifts?",
     "options": [
-      "Floor tape lines and chevrons",
+      "Painted floor walkway stripes",
       "Hanging aisle caution banners",
       "Bolted steel guardrails and gates",
-      "Forklift reverse chime volume"
+      "Forklift backup chime volume"
     ],
     "answer": 2,
-    "coaching": "Physical steel barriers absorb impacts paint never can."
+    "coaching": "Strong steel barriers physically stop forklifts where painted lines cannot."
   },
   {
     "id": "RLO214-M-MCQ-016",
@@ -304,7 +456,7 @@ export const PRACTICE_150Q = [
       "Counterbalance forklift truck"
     ],
     "answer": 3,
-    "coaching": "Large tires and rear weight fit outdoor dock duty."
+    "coaching": "Large tires and rear counterweight handle outdoor ramps and heavy dock loads."
   },
   {
     "id": "RLO214-M-MCQ-017",
@@ -315,15 +467,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "When driving DOWN a ramp with a heavy pallet:",
+    "stem": "When driving up a ramp with a heavy pallet, how should you travel?",
     "options": [
-      "Reverse so load stays uphill",
-      "Forward so load leads down",
-      "Neutral to save brake pads",
+      "Forward so load stays uphill",
+      "Reverse so load trails down",
+      "In neutral to save brakes",
       "Sideways across ramp slope"
     ],
     "answer": 0,
-    "coaching": "Uphill load placement stops pallet slide and forward tip."
+    "coaching": "Going uphill forward keeps the heavy load against the mast for safe balance."
   },
   {
     "id": "RLO214-M-MCQ-018",
@@ -334,7 +486,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Correct safe parking sequence at shift end:",
+    "stem": "What is the correct safe parking sequence at shift end?",
     "options": [
       "Forks raised, drive, brake, off",
       "Forks flat, neutral, brake, off",
@@ -342,7 +494,7 @@ export const PRACTICE_150Q = [
       "Forks tilted, neutral, idle, on"
     ],
     "answer": 1,
-    "coaching": "Prevents trip injuries and runaway starts."
+    "coaching": "Flat forks, neutral gear, brake on, and power off prevent trips and rollaways."
   },
   {
     "id": "RLO214-M-MCQ-019",
@@ -361,7 +513,7 @@ export const PRACTICE_150Q = [
       "Fixed jib dockyard crane"
     ],
     "answer": 2,
-    "coaching": "RTGs turn between yard storage blocks freely."
+    "coaching": "Rubber-tired gantry cranes roll freely between container storage lanes in yards."
   },
   {
     "id": "RLO214-M-MCQ-020",
@@ -372,7 +524,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Who is allowed to call an Emergency STOP during a crane lift?",
+    "stem": "Who can call an emergency stop during a port crane lift?",
     "options": [
       "Senior berth manager only",
       "Port safety director only",
@@ -380,7 +532,7 @@ export const PRACTICE_150Q = [
       "Any worker spotting danger"
     ],
     "answer": 3,
-    "coaching": "Universal stop-work authority saves lives."
+    "coaching": "Every worker has stop-work authority whenever a lift looks unsafe."
   },
   {
     "id": "RLO214-M-MCQ-021",
@@ -391,15 +543,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Best safety rule for indoor drone battery management:",
+    "stem": "What is the best battery safety rule for indoor inventory drones?",
     "options": [
-      "Auto-return at 25% battery",
-      "Land on floor at 2% battery",
-      "Swap cells near dock fuel bay",
-      "Turn off low-voltage alerts"
+      "Auto-return at 25% charge",
+      "Land anywhere at 2% power",
+      "Charge cells near fuel bay",
+      "Turn off battery alerts"
     ],
     "answer": 0,
-    "coaching": "Prevents mid-air drops above staff or cargo."
+    "coaching": "Returning early keeps drones from falling onto workers or warehouse racks."
   },
   {
     "id": "RLO214-M-MCQ-022",
@@ -410,15 +562,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Why do cheap 1 SAR items normally use Barcodes instead of RFID?",
+    "stem": "Why do low-cost 1 SAR items usually use barcodes instead of RFID?",
     "options": [
-      "RFID tags fail on dry paper",
-      "Barcode labels cost far less",
-      "Barcodes scan through walls",
+      "RFID fails on dry cartons",
+      "Barcodes cost far less",
+      "Barcodes read through walls",
       "RFID needs manual lens aim"
     ],
     "answer": 1,
-    "coaching": "Tag cost must fit item margin."
+    "coaching": "Barcode labels fit tight item margins where RFID tags would cost too much."
   },
   {
     "id": "RLO214-M-MCQ-023",
@@ -429,7 +581,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Best protection between pedestrians and forklifts?",
+    "stem": "Which site upgrade physically blocks a forklift from hitting a walkway?",
     "options": [
       "Painted walkway stripes",
       "Overhead warning beacons",
@@ -437,7 +589,7 @@ export const PRACTICE_150Q = [
       "Floor safety decals"
     ],
     "answer": 2,
-    "coaching": "Physical barriers stop trucks."
+    "coaching": "Steel guardrails absorb truck impacts, unlike floor paint or flashing beacons."
   },
   {
     "id": "RLO214-M-MCQ-024",
@@ -448,7 +600,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "If tipping sideways, operator MUST:",
+    "stem": "If a forklift starts tipping sideways, what must the operator do?",
     "options": [
       "Jump clear toward floor",
       "Stand on operator seat",
@@ -456,7 +608,7 @@ export const PRACTICE_150Q = [
       "Stay buckled inside cab"
     ],
     "answer": 3,
-    "coaching": "Jumping puts you under the steel frame."
+    "coaching": "Staying buckled keeps you inside the cab frame away from a falling overhead guard."
   },
   {
     "id": "RLO214-M-MCQ-025",
@@ -467,7 +619,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which automation cuts worker walking in half by bringing shelves to them?",
+    "stem": "Which automation cuts worker walking by bringing shelves straight to them?",
     "options": [
       "Goods-to-person pods",
       "Manual zone carts",
@@ -475,7 +627,7 @@ export const PRACTICE_150Q = [
       "Gravity flow racks"
     ],
     "answer": 0,
-    "coaching": "G2P stations keep pickers safely in one ergonomic spot."
+    "coaching": "Goods-to-person pods bring shelves to one picker, cutting walking and fatigue."
   },
   {
     "id": "RLO214-M-MCQ-026",
@@ -486,7 +638,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Before buying robots for a messy depot, you MUST:",
+    "stem": "Before buying robots for a messy depot, what must teams do first?",
     "options": [
       "Order extra spare battery packs",
       "Clean SKU data and floor layout",
@@ -494,7 +646,7 @@ export const PRACTICE_150Q = [
       "Expand dock door width first"
     ],
     "answer": 1,
-    "coaching": "Organizing first stops automating chaos."
+    "coaching": "Fixing messy SKU data and layouts first prevents automating existing errors."
   },
   {
     "id": "RLO214-M-MCQ-027",
@@ -505,15 +657,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Which layout runs straight from Receiving door to opposite Shipping door?",
+    "stem": "Which warehouse flow puts inbound and outbound docks on opposite walls?",
     "options": [
-      "U-Flow single-wall layout",
-      "L-Flow corner-bay layout",
-      "I-Flow through-dock layout",
-      "Comb-Flow mixed-bay layout"
+      "U-flow single-wall layout",
+      "L-flow corner-bay layout",
+      "I-flow through-dock layout",
+      "Comb-flow mixed-bay layout"
     ],
     "answer": 2,
-    "coaching": "I-Flow excels in high-volume cross-dock warehouses."
+    "coaching": "An I-flow layout supports high-volume cross-docking with zero back-tracking."
   },
   {
     "id": "RLO214-M-MCQ-028",
@@ -524,7 +676,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Cheapest tool to slide one pallet 12 meters across flat ground:",
+    "stem": "What is the lowest-cost tool to move one pallet 12 m on a flat floor?",
     "options": [
       "High-bay turret truck",
       "Automated AS/RS crane",
@@ -532,7 +684,7 @@ export const PRACTICE_150Q = [
       "Electric pallet jack"
     ],
     "answer": 3,
-    "coaching": "Pallet jacks avoid tying up expensive lift trucks."
+    "coaching": "An electric pallet jack handles short flat moves without tying up lift trucks."
   },
   {
     "id": "RLO214-M-MCQ-029",
@@ -543,7 +695,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "If a tall pallet blocks forward vision, you should:",
+    "stem": "If a tall pallet blocks forward vision, what should the driver do?",
     "options": [
       "Reverse or use a spotter",
       "Lean sideways past frame",
@@ -551,7 +703,7 @@ export const PRACTICE_150Q = [
       "Raise forks above eye level"
     ],
     "answer": 0,
-    "coaching": "Clear line-of-sight prevents fatal pedestrian strikes."
+    "coaching": "Driving in reverse or using a spotter keeps clear sight and prevents collisions."
   },
   {
     "id": "RLO214-M-MCQ-030",
@@ -562,15 +714,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What stops an electric forklift if the driver leaves the seat?",
+    "stem": "Which device stops an electric forklift if the driver leaves the seat?",
     "options": [
-      "Manual parking lever cable",
-      "Deadman seat and pedal interlock",
+      "Manual parking brake cable",
+      "Deadman seat and pedal switch",
       "Hydraulic mast tilt limiter",
-      "Overhead guard frame switch"
+      "Overhead guard frame latch"
     ],
     "answer": 1,
-    "coaching": "Automatic safety cut-off prevents uncontrolled motion."
+    "coaching": "The seat interlock cuts power automatically to prevent runaway truck motion."
   },
   {
     "id": "RLO214-M-MCQ-031",
@@ -581,7 +733,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "What locks onto all 4 top corners of a sea container before lifting?",
+    "stem": "Which crane part grips a sea container at its four top corners?",
     "options": [
       "Side hydraulic clamp arms",
       "Overhead nylon lifting slings",
@@ -589,7 +741,7 @@ export const PRACTICE_150Q = [
       "Bottom forklift pocket pins"
     ],
     "answer": 2,
-    "coaching": "Mechanical twist-locks secure 40-ton steel loads."
+    "coaching": "Mechanical twist-locks grip the four container corners securely before lifting."
   },
   {
     "id": "RLO214-M-MCQ-032",
@@ -608,7 +760,7 @@ export const PRACTICE_150Q = [
       "Long tagline rope far back"
     ],
     "answer": 3,
-    "coaching": "Taglines keep bodies outside the crush zone."
+    "coaching": "A tagline rope lets crews steer suspended steel from outside the drop zone."
   },
   {
     "id": "RLO214-M-MCQ-033",
@@ -619,7 +771,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Auto-replenishment triggers a refill task:",
+    "stem": "When does auto-replenishment trigger a refill task?",
     "options": [
       "Before picking bin hits zero",
       "After customer backorder hits",
@@ -627,7 +779,7 @@ export const PRACTICE_150Q = [
       "When dock trucks wait outside"
     ],
     "answer": 0,
-    "coaching": "Proactive Min/Max rules keep picking nonstop."
+    "coaching": "Min-max rules trigger restock moves early so pick faces never run dry."
   },
   {
     "id": "RLO214-M-MCQ-034",
@@ -638,7 +790,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What does \"phantom stock\" mean?",
+    "stem": "What does the term \"phantom stock\" mean in a warehouse?",
     "options": [
       "Shelf full, WMS says ordered",
       "WMS shows stock, shelf empty",
@@ -646,7 +798,7 @@ export const PRACTICE_150Q = [
       "Units held for quality check"
     ],
     "answer": 1,
-    "coaching": "Caused by unlogged theft, damage, or skipped scans."
+    "coaching": "Unlogged theft, damage, or skipped scans create phantom stock in the WMS."
   },
   {
     "id": "RLO214-M-MCQ-035",
@@ -657,7 +809,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Narrow 2.7m indoor high-bay needs:",
+    "stem": "Which electric truck handles tight 2.7 m high-bay racks indoors?",
     "options": [
       "Wide counterbalance truck",
       "Dock yard tractor unit",
@@ -665,7 +817,7 @@ export const PRACTICE_150Q = [
       "Walkie pallet jack"
     ],
     "answer": 2,
-    "coaching": "Designed for tight smooth indoor aisles."
+    "coaching": "Reach trucks fit tight indoor aisles while lifting pallets to high racks."
   },
   {
     "id": "RLO214-M-MCQ-036",
@@ -676,15 +828,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Spreader shows 3 green, 1 red lock:",
+    "stem": "A crane spreader shows 3 green locks and 1 red lock. What must you do?",
     "options": [
       "Lift slowly past cab height",
-      "Raise 1 m to verify balance",
-      "Complete lift and log alert",
-      "Stop and lock 4 of 4 pins"
+      "Raise 1 m to check balance",
+      "Finish lift and log alert",
+      "Stop until all pins lock"
     ],
     "answer": 3,
-    "coaching": "All 4 pins must lock before hoist."
+    "coaching": "All four twist-locks must engage completely before any hoist begins."
   },
   {
     "id": "RLO214-M-MCQ-037",
@@ -695,15 +847,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Under smart automation, human staff shift mainly toward:",
+    "stem": "In automated warehouses, human staff shift mainly toward which role?",
     "options": [
-      "Fleet monitoring and quality checks",
+      "Fleet and quality checks",
       "Manual order sheet filing",
-      "Single-carton shelf walking",
+      "Single-box aisle walking",
       "Paper manifest re-typing"
     ],
     "answer": 0,
-    "coaching": "Skilled operators remain vital for oversight."
+    "coaching": "Trained staff stay essential to monitor robot fleets and handle exceptions."
   },
   {
     "id": "RLO214-M-MCQ-038",
@@ -714,15 +866,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Why run a 1-zone Pilot before buying a full fleet?",
+    "stem": "Why run a one-zone pilot before buying a full robot fleet?",
     "options": [
-      "Replaces vendor SLA agreements",
-      "Tests real speed and cuts risk",
-      "Removes staff training schedules",
+      "Replaces vendor SLA terms",
+      "Proves speed, lowers risk",
+      "Removes staff training plans",
       "Delays final WMS integration"
     ],
     "answer": 1,
-    "coaching": "Pilots cut financial and operational risk dramatically."
+    "coaching": "Small pilots prove throughput and WMS fit before committing full capital."
   },
   {
     "id": "RLO214-M-MCQ-039",
@@ -733,15 +885,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Wasted empty air left inside partially filled racks is:",
+    "stem": "What is wasted empty air inside partly filled pallet racks called?",
     "options": [
-      "Backhauling",
-      "Kitting",
+      "Backhaul loss",
+      "Cross-docking",
       "Honeycombing",
-      "Rigging"
+      "Rigging slack"
     ],
     "answer": 2,
-    "coaching": "Matching SKU size to rack height cuts honeycombing."
+    "coaching": "Matching pallet heights to rack beams cuts honeycombing and boosts capacity."
   },
   {
     "id": "RLO214-M-MCQ-040",
@@ -752,7 +904,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Best equipment for 2,000 identical cartons/hr along a straight path:",
+    "stem": "Which system moves 2,000 identical cartons per hour along a straight path?",
     "options": [
       "Counterbalance lift fleet",
       "Walkie rider pallet jacks",
@@ -760,7 +912,7 @@ export const PRACTICE_150Q = [
       "Motorized roller conveyor"
     ],
     "answer": 3,
-    "coaching": "Fixed conveyors shine on steady high-volume paths."
+    "coaching": "Fixed conveyors handle steady, high-volume carton flows cheaply and fast."
   },
   {
     "id": "RLO214-M-MCQ-041",
@@ -771,7 +923,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "If a forklift starts tipping sideways, operator MUST:",
+    "stem": "During a side tip-over, what must a seated forklift driver do?",
     "options": [
       "Stay buckled and lean away",
       "Unbuckle and jump off clear",
@@ -779,7 +931,7 @@ export const PRACTICE_150Q = [
       "Push against overhead bar"
     ],
     "answer": 0,
-    "coaching": "The overhead guard crushes jumpers — stay inside!"
+    "coaching": "The overhead guard can crush anyone who jumps, so stay buckled inside."
   },
   {
     "id": "RLO214-M-MCQ-042",
@@ -790,15 +942,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Main advantage of VR/Edge forklift simulator training:",
+    "stem": "What is the main advantage of VR forklift simulator training?",
     "options": [
       "Replaces daily brake checks",
-      "Safe practice with zero crashes",
-      "Skips pre-shift inspection logs",
+      "Safe practice, zero crashes",
+      "Skips pre-shift check logs",
       "Removes floor safety rules"
     ],
     "answer": 1,
-    "coaching": "Simulators eliminate costly rookie rack crashes."
+    "coaching": "Virtual forklift training builds driver skill with zero real crash costs."
   },
   {
     "id": "RLO214-M-MCQ-043",
@@ -809,7 +961,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "Crane cab shows 3 green locks + 1 red lock. Operator MUST:",
+    "stem": "If the cab shows three green locks and one red lock, what is required?",
     "options": [
       "Hoist slowly to test balance",
       "Lift box 1 m and re-check",
@@ -817,7 +969,7 @@ export const PRACTICE_150Q = [
       "Finish lift then tag crane"
     ],
     "answer": 2,
-    "coaching": "One unlocked corner drops a 40-ton box sideways!"
+    "coaching": "One unlocked corner lets a 40-ton container tip and drop during hoisting."
   },
   {
     "id": "RLO214-M-MCQ-044",
@@ -828,15 +980,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Why is ONLY ONE signalman allowed to direct the crane operator?",
+    "stem": "Why may only one signalman direct a port crane operator?",
     "options": [
-      "Reduces radio battery load",
+      "Saves radio battery power",
       "Speeds twist-lock coupling",
       "Lowers wind sensor drift",
-      "Prevents conflicting signals"
+      "Stops conflicting orders"
     ],
     "answer": 3,
-    "coaching": "Two voices create instant fatal error risk."
+    "coaching": "Two people giving different cues create instant risk of a deadly crane strike."
   },
   {
     "id": "RLO214-M-MCQ-045",
@@ -847,7 +999,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Biggest safety benefit of drones over manual high-bay counting:",
+    "stem": "What is the biggest safety gain of drones over manual high-bay counts?",
     "options": [
       "Stops risky ladder climbing",
       "Moves heavy 2-ton pallets",
@@ -855,7 +1007,7 @@ export const PRACTICE_150Q = [
       "Fixes damaged rack uprights"
     ],
     "answer": 0,
-    "coaching": "Keeps workers safely on the floor."
+    "coaching": "Flying cameras scan top racks while workers stay safely on the floor."
   },
   {
     "id": "RLO214-M-MCQ-046",
@@ -866,7 +1018,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "If 94 of 100 audited bins match WMS, Inventory Accuracy =",
+    "stem": "If 94 of 100 audited bins match the WMS, what is inventory accuracy?",
     "options": [
       "6%",
       "94%",
@@ -874,7 +1026,7 @@ export const PRACTICE_150Q = [
       "194%"
     ],
     "answer": 1,
-    "coaching": "94 ÷ 100 = 94%."
+    "coaching": "Divide matching bins by total audited bins (94 ÷ 100) to get 94% accuracy."
   },
   {
     "id": "RLO214-M-MCQ-047",
@@ -885,15 +1037,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Fast A-Items belong:",
+    "stem": "Where should high-turn Class-A SKUs be slotted in a depot?",
     "options": [
-      "At rear reserve racks",
-      "Inside overflow storage",
-      "Near packing and shipping",
-      "Above dock mezzanine"
+      "Rear reserve rack bays",
+      "Deep overflow storage",
+      "Near shipping docks",
+      "Upper mezzanine level"
     ],
     "answer": 2,
-    "coaching": "Minimizes travel waste."
+    "coaching": "Placing fast movers beside dispatch cuts travel distance every single shift."
   },
   {
     "id": "RLO214-M-MCQ-048",
@@ -904,7 +1056,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Crane limit is 65 km/h; wind reads 72 km/h:",
+    "stem": "A crane wind limit is 65 km/h and gusts hit 72 km/h. What should you do?",
     "options": [
       "Continue at reduced speed",
       "Move empty boxes only",
@@ -912,7 +1064,7 @@ export const PRACTICE_150Q = [
       "Stop lifts and lock pins"
     ],
     "answer": 3,
-    "coaching": "Gusts turn boxes into dangerous sails."
+    "coaching": "Wind speeds above 65 km/h exceed crane limits and risk runaway container swing."
   },
   {
     "id": "RLO214-M-MCQ-049",
@@ -923,7 +1075,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which machine wraps finished pallets with stretch film automatically?",
+    "stem": "Which end-of-line unit secures stacked cartons with clear plastic film?",
     "options": [
       "Pallet wrapper robot",
       "Case erector machine",
@@ -931,7 +1083,7 @@ export const PRACTICE_150Q = [
       "Stretch-band bundler"
     ],
     "answer": 0,
-    "coaching": "End-of-line wrapping robots stabilize loads consistently."
+    "coaching": "Automated pallet wrappers apply even film tension so loads stay stable in transit."
   },
   {
     "id": "RLO214-M-MCQ-050",
@@ -942,15 +1094,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What happens if an AMR warehouse loses Wi-Fi dead zones?",
+    "stem": "What happens when an AMR drives into a Wi-Fi dead zone?",
     "options": [
-      "Robots switch to faster speed",
-      "Robots stop and uptime drops",
-      "WMS doubles pick rate output",
+      "Robots switch to top speed",
+      "Robots halt; uptime drops",
+      "WMS doubles pick rate speed",
       "Tasks print on dock labels"
     ],
     "answer": 1,
-    "coaching": "Connected fleets depend on rock-solid wireless networks."
+    "coaching": "Connected robot fleets need steady Wi-Fi coverage to keep receiving WMS tasks."
   },
   {
     "id": "RLO214-M-MCQ-051",
@@ -961,15 +1113,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Which area MUST stay 100% clear of pallets at all times?",
+    "stem": "Which zone must stay 100% free of pallets at all times?",
     "options": [
       "Overflow buffer lanes",
       "Empty return rack bays",
-      "Fire exits and walkways",
+      "Fire exits and aisles",
       "Dock staging box zones"
     ],
     "answer": 2,
-    "coaching": "Blocked fire exits trap workers during emergencies."
+    "coaching": "Blocked fire exits delay evacuation and break mandatory warehouse safety rules."
   },
   {
     "id": "RLO214-M-MCQ-052",
@@ -980,15 +1132,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1",
     "inference": "L1",
-    "stem": "Taking a small-wheel electric Reach Truck onto wet cracked asphalt risks:",
+    "stem": "What happens if a small-wheel reach truck drives over wet, cracked asphalt?",
     "options": [
       "Higher battery recharge rate",
       "Extra load-center stability",
       "Faster ramp braking control",
-      "Tipping, jammed wheels, damage"
+      "Jammed wheels, tip risk"
     ],
     "answer": 3,
-    "coaching": "Always match tires and clearance to floor surface."
+    "coaching": "Indoor cushion tires lack clearance and grip for rough or wet outdoor yards."
   },
   {
     "id": "RLO214-M-MCQ-053",
@@ -999,7 +1151,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "What happens to rated capacity when load center extends farther forward?",
+    "stem": "What happens to rated capacity when a load center shifts farther forward?",
     "options": [
       "Safe lifting capacity drops",
       "Safe lifting capacity rises",
@@ -1007,7 +1159,7 @@ export const PRACTICE_150Q = [
       "Rear axle width expands"
     ],
     "answer": 0,
-    "coaching": "Leverage acts like holding a brick far away from your chest."
+    "coaching": "A longer load center increases leverage and lowers safe lifting capacity."
   },
   {
     "id": "RLO214-M-MCQ-054",
@@ -1018,7 +1170,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "When is a pre-shift check legally signed?",
+    "stem": "When must a pre-shift forklift check be signed?",
     "options": [
       "After the last shift task",
       "Before the first shift lift",
@@ -1026,7 +1178,7 @@ export const PRACTICE_150Q = [
       "Only after a minor incident"
     ],
     "answer": 1,
-    "coaching": "Proof must exist prior to operation."
+    "coaching": "Operators must complete and sign safety checks before lifting any load."
   },
   {
     "id": "RLO214-M-MCQ-055",
@@ -1037,15 +1189,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 2.1, 3.1",
     "inference": "L1",
-    "stem": "Which frame adjusts automatically between 20ft and 40ft containers?",
+    "stem": "Which steel frame adjusts between 20-ft and 40-ft sea containers?",
     "options": [
-      "Forklift tine",
-      "Flatbed ramp",
-      "Telescopic Spreader",
-      "Wheel chock"
+      "Forklift mast frame",
+      "Flatbed dock ramp",
+      "Telescopic spreader",
+      "Rubber wheel chock"
     ],
     "answer": 2,
-    "coaching": "Spreaders speed mixed container vessel unloads."
+    "coaching": "Telescopic spreaders expand or shrink fast for mixed container ship unloads."
   },
   {
     "id": "RLO214-M-MCQ-056",
@@ -1056,15 +1208,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Who may stand directly beneath a suspended 40-ton load?",
+    "stem": "Who may stand directly beneath a suspended 40-ton container?",
     "options": [
-      "Licensed signalman during lift",
-      "Shift foreman inside drop zone",
-      "Inspector wearing hard hat",
-      "Nobody under a suspended load"
+      "Licensed signalman on duty",
+      "Shift lead inside drop zone",
+      "Inspector with a hard hat",
+      "No one under lifted loads"
     ],
     "answer": 3,
-    "coaching": "Even hard hats cannot stop 40 tons!"
+    "coaching": "Even a hard hat cannot stop a 40-ton container, so keep drop zones clear."
   },
   {
     "id": "RLO214-M-MCQ-057",
@@ -1075,15 +1227,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Best time to run indoor warehouse drone counts:",
+    "stem": "When is the safest time to run indoor warehouse drone counts?",
     "options": [
-      "Quiet off-shift clear aisles",
-      "Peak forklift loading rush",
-      "Active inbound dock offload",
-      "Heavy HVAC fan purge cycle"
+      "Quiet off-shift aisles",
+      "Peak forklift rush hour",
+      "Active dock offload time",
+      "Strong HVAC fan purge"
     ],
     "answer": 0,
-    "coaching": "Avoids air-draft and reach-truck collisions."
+    "coaching": "Off-shift flights avoid reach-truck traffic and strong dock airflow."
   },
   {
     "id": "RLO214-M-MCQ-058",
@@ -1094,15 +1246,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Main win of wearable wrist/ring scanners over heavy gun scanners:",
+    "stem": "What is the main gain of wrist or ring scanners over gun scanners?",
     "options": [
-      "Longer wireless signal range",
-      "Both hands stay free to pick",
-      "Higher battery pack capacity",
-      "Reads closed steel containers"
+      "Longer wireless link range",
+      "Hands stay free to pick",
+      "Larger battery pack size",
+      "Reads closed steel drums"
     ],
     "answer": 1,
-    "coaching": "Ergonomic boost speeds picking safely."
+    "coaching": "Wearable scanners keep both hands free, speeding ergonomic carton picking."
   },
   {
     "id": "RLO214-M-MCQ-059",
@@ -1113,15 +1265,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Before automating a messy warehouse, you MUST:",
+    "stem": "Before automating a busy warehouse, what must managers fix first?",
     "options": [
-      "Order extra AMR units",
-      "Remove manual scanners",
+      "Buy extra AMR units",
+      "Remove hand scanners",
       "Clean data, layout, Wi-Fi",
-      "Freeze WMS stock logs"
+      "Freeze WMS log files"
     ],
     "answer": 2,
-    "coaching": "Never automate chaos."
+    "coaching": "Clean SKU data, clear lanes, and steady Wi-Fi prevent automating chaos."
   },
   {
     "id": "RLO214-M-MCQ-060",
@@ -1132,7 +1284,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Morning hydraulic oil leak means:",
+    "stem": "What does a morning hydraulic oil puddle mean during fork checks?",
     "options": [
       "Wipe oil and run shift",
       "Lower forks and keep idle",
@@ -1140,7 +1292,7 @@ export const PRACTICE_150Q = [
       "Tag out truck and report"
     ],
     "answer": 3,
-    "coaching": "Leaks risk sudden dropped loads."
+    "coaching": "Hydraulic leaks risk sudden pressure loss and dropped pallets during lifts."
   },
   {
     "id": "RLO214-M-WR-001",
@@ -1376,15 +1528,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which system excels inside a sealed −25°C tall freezer vault?",
+    "stem": "Which system works best inside a sealed -25°C tall freezer vault?",
     "options": [
-      "Automated AS/RS crane",
-      "Open manual rack cart",
       "Electric reach truck",
-      "Counterbalance forklift"
+      "Counterbalance forklift",
+      "AS/RS pallet crane",
+      "Guided pallet tugger"
     ],
-    "answer": 0,
-    "coaching": "Keeps cold air locked and humans out of extreme frost."
+    "answer": 2,
+    "coaching": "AS/RS cranes keep cold air sealed inside and keep workers out of deep frost."
   },
   {
     "id": "RLO214-F-MCQ-002",
@@ -1395,15 +1547,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "What does \"kitting\" mean inside fulfillment?",
+    "stem": "What does \"kitting\" mean inside an automated fulfillment zone?",
     "options": [
-      "Splitting pallets into singles",
-      "Grouping parts into one bundle",
-      "Wrapping finished dock loads",
-      "Sorting parcels by city code"
+      "Packing parts into one kit",
+      "Splitting pallets by weight",
+      "Wrapping loads for shipping",
+      "Sorting boxes by city code"
     ],
-    "answer": 1,
-    "coaching": "Pre-assembled kits speed shipping and cut missing parts."
+    "answer": 0,
+    "coaching": "Pre-packed kits speed up order dispatch and reduce missing components."
   },
   {
     "id": "RLO214-F-MCQ-003",
@@ -1414,15 +1566,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "How is a Passive RFID tag powered?",
+    "stem": "How does a passive UHF RFID tag get power to reply?",
     "options": [
-      "Small coin lithium battery",
-      "Solar strip on carton face",
-      "Radio energy from reader",
-      "Direct 24V conveyor rail"
+      "Small coin lithium cell",
+      "Built-in motion generator",
+      "Direct 24V conveyor rail",
+      "Radio waves from reader"
     ],
-    "answer": 2,
-    "coaching": "No battery needed keeps passive tags ultra cheap."
+    "answer": 3,
+    "coaching": "Passive tags draw power from the reader signal, keeping unit cost very low."
   },
   {
     "id": "RLO214-F-MCQ-004",
@@ -1433,15 +1585,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Why do bare flat RFID stickers fail on steel oil drums?",
+    "stem": "Why do flat paper RFID stickers fail on steel oil drums?",
     "options": [
-      "Oil cools the chip antenna",
-      "Steel absorbs laser beams",
+      "Steel blocks laser scans",
+      "Metal reflects radio waves",
       "Drums exceed reader weight",
-      "Metal reflects radio waves"
+      "Liquid clogs tag antennas"
     ],
-    "answer": 3,
-    "coaching": "Use foam-spacer On-Metal tags to insulate the antenna."
+    "answer": 1,
+    "coaching": "Steel bounces UHF energy off the antenna, so foam-spacer tags are needed."
   },
   {
     "id": "RLO214-F-MCQ-005",
@@ -1452,15 +1604,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which expense belongs to annual OpEx (not CapEx)?",
+    "stem": "Which robot budget line counts as annual OpEx rather than CapEx?",
     "options": [
-      "Software license and upkeep",
-      "Upfront robot fleet purchase",
-      "Initial steel rack install",
-      "New concrete dock expansion"
+      "Software fees and upkeep",
+      "Upfront AMR fleet buy",
+      "Initial rack installation",
+      "New dock bay expansion"
     ],
     "answer": 0,
-    "coaching": "OpEx recurs every year to keep robots running."
+    "coaching": "OpEx covers recurring yearly costs that keep the robot system running."
   },
   {
     "id": "RLO214-F-MCQ-006",
@@ -1471,15 +1623,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why measure baseline Picks/Hr BEFORE launching robots?",
+    "stem": "Why measure baseline picks per hour before you launch robots?",
     "options": [
-      "Adjust robot speed limits",
-      "Prove before-vs-after ROI",
-      "Replace annual stocktakes",
-      "Lower vendor license fees"
+      "Lower annual vendor fees",
+      "Raise motor speed limits",
+      "Prove real project ROI",
+      "Replace cycle stocktakes"
     ],
-    "answer": 1,
-    "coaching": "No baseline = impossible to prove real gain."
+    "answer": 2,
+    "coaching": "Without a starting baseline, teams cannot prove real productivity gains."
   },
   {
     "id": "RLO214-F-MCQ-007",
@@ -1490,15 +1642,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which wording belongs in a professional incident report?",
+    "stem": "Which line belongs in a clear, factual warehouse incident report?",
     "options": [
-      "Night crew was slow on Gate C2",
-      "Sensor seemed broken all week",
-      "03:18 Gate C2: sensor jam 19m",
-      "Someone missed Gate C2 checks"
+      "Gate C2 felt slow tonight",
+      "03:18 Gate C2: jam 19 min",
+      "Sensor looked bad all day",
+      "Team missed Gate C2 check"
     ],
-    "answer": 2,
-    "coaching": "Objective facts help engineers fix root causes fast."
+    "answer": 1,
+    "coaching": "Exact times, zones, and facts let engineers fix the root cause fast."
   },
   {
     "id": "RLO214-F-MCQ-008",
@@ -1509,15 +1661,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which channel fits an active gas leak or crushed-hand injury?",
+    "stem": "Which channel fits an active gas leak or a crushed-hand injury?",
     "options": [
       "Next-morning shift email log",
-      "Weekly KPI spreadsheet note",
-      "End-of-month safety report",
-      "E-Stop and urgent voice call"
+      "Weekly KPI dashboard comment",
+      "Monthly safety audit summary",
+      "E-Stop and live voice call"
     ],
     "answer": 3,
-    "coaching": "Critical life risks demand zero-delay voice escalation."
+    "coaching": "Life-safety emergencies demand immediate E-Stop action and live voice alerts."
   },
   {
     "id": "RLO214-F-MCQ-009",
@@ -1528,15 +1680,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Metal surface reflects RFID waves — fix with:",
+    "stem": "Your UHF portal misses tags stuck directly on metal cages. How do you fix it?",
     "options": [
-      "Foam-spacer on-metal tag",
-      "Standard flat paper tag",
-      "Lower reader RF power",
-      "Extra stretch-wrap layer"
+      "Standard flat paper labels",
+      "Higher pallet wrap layers",
+      "Lower portal antenna height",
+      "Foam-spacer on-metal tags"
     ],
-    "answer": 0,
-    "coaching": "Insulates antenna off steel."
+    "answer": 3,
+    "coaching": "A foam spacer separates the tag antenna from steel so radio waves return."
   },
   {
     "id": "RLO214-F-MCQ-010",
@@ -1547,15 +1699,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Before dividing CapEx to get Payback, subtract:",
+    "stem": "Before you divide CapEx to find payback years, what must you subtract from gross savings?",
     "options": [
-      "Initial concrete dock build",
-      "Annual OpEx licenses and power",
-      "One-time AMR fleet purchase",
-      "First-year rack installation"
+      "Initial dock ramp build",
+      "Annual OpEx and upkeep",
+      "One-time robot purchase",
+      "First rack steel install"
     ],
     "answer": 1,
-    "coaching": "Honest net savings reflect real bills."
+    "coaching": "Subtracting yearly running costs gives honest net savings for payback math."
   },
   {
     "id": "RLO214-F-MCQ-011",
@@ -1566,15 +1718,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best software fix for 2 AMRs deadlocking in a narrow lane?",
+    "stem": "Two AMRs stall nose-to-nose inside a narrow aisle. Which software rule stops repeat deadlocks?",
     "options": [
-      "Disable LiDAR stop field",
-      "Raise fleet top speed limit",
-      "Set lane to one-way routing",
-      "Lock bots in manual mode"
+      "Set one-way lane routing",
+      "Turn off LiDAR stop zone",
+      "Raise fleet top speed",
+      "Run units in manual mode"
     ],
-    "answer": 2,
-    "coaching": "Eliminates nose-to-nose stalls cleanly."
+    "answer": 0,
+    "coaching": "One-way traffic rules prevent opposing robots from blocking narrow lanes."
   },
   {
     "id": "RLO214-F-MCQ-012",
@@ -1585,15 +1737,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Biggest benefit of an automated Pallet Wrapper Bot:",
+    "stem": "What is the main operational gain from an automated pallet wrapper robot?",
     "options": [
-      "Lower forklift dock cycle time",
-      "Automatic WMS bin slotting",
-      "Zero power draw on standby",
-      "Even tension, less plastic film"
+      "Faster forklift dock runs",
+      "Auto WMS rack slotting",
+      "Even tension, less film",
+      "Zero standby power draw"
     ],
-    "answer": 3,
-    "coaching": "Eliminates loose leaning loads and worker dizziness."
+    "answer": 2,
+    "coaching": "Consistent wrap tension cuts plastic waste and prevents leaning pallets."
   },
   {
     "id": "RLO214-F-MCQ-013",
@@ -1604,15 +1756,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Best use for an Active battery-powered RFID tag:",
+    "stem": "Which logistics asset justifies the higher cost of a battery-powered tracking tag?",
     "options": [
-      "Yard trailers 100 m away",
-      "Low-cost retail cartons",
-      "Single-use parcel labels",
-      "Short 5 cm tap badges"
+      "Single-use retail cartons",
+      "100m-range yard trailers",
+      "Disposable shipping labels",
+      "5cm-range door badges"
     ],
-    "answer": 0,
-    "coaching": "High cost + long range fits expensive reusable assets."
+    "answer": 1,
+    "coaching": "Long read range fits expensive reusable trailers, not single-use cartons."
   },
   {
     "id": "RLO214-F-MCQ-014",
@@ -1623,15 +1775,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "How do liquids like water or juice affect UHF RFID signals?",
+    "stem": "How do pallets of bottled water or juice affect UHF RFID signals?",
     "options": [
-      "Reflect RF, double read range",
-      "Absorb RF, shrink read range",
-      "Turn passive tags into active",
-      "Block barcode camera lighting"
+      "Reflect RF and boost range",
+      "Convert tags into active",
+      "Blind optical bar readers",
+      "Absorb RF and shrink range"
     ],
-    "answer": 1,
-    "coaching": "Mount tags away from liquid walls on outer dry flaps."
+    "answer": 3,
+    "coaching": "Liquids soak up UHF energy, so mount tags on outer dry carton flaps."
   },
   {
     "id": "RLO214-F-MCQ-015",
@@ -1642,15 +1794,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Formula for honest Simple Payback Period:",
+    "stem": "Which formula gives an honest simple payback period for a robotics upgrade?",
     "options": [
-      "CapEx x (Gross Savings - OpEx)",
-      "CapEx / Gross Annual Savings",
-      "CapEx / (Gross Savings - OpEx)",
-      "(Gross Savings - OpEx) / CapEx"
+      "CapEx x (Gross - OpEx)",
+      "CapEx / Gross Savings",
+      "CapEx / (Gross - OpEx)",
+      "(Gross - OpEx) / CapEx"
     ],
     "answer": 2,
-    "coaching": "Subtract recurring OpEx first to avoid fake rosy math!"
+    "coaching": "Simple payback divides upfront CapEx by yearly net savings after OpEx."
   },
   {
     "id": "RLO214-F-MCQ-016",
@@ -1661,15 +1813,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A tiny 400 SAR sensor halts shipping 10 days because:",
+    "stem": "A 400 SAR sensor fault stops shipping for 10 days at a Jeddah hub. What caused the long halt?",
     "options": [
-      "Strong floor Wi-Fi signal",
-      "Active WMS backup mode",
-      "High forklift charge rate",
-      "No local spare kit stocked"
+      "No local spare stocked",
+      "Weak floor Wi-Fi link",
+      "Full WMS backup active",
+      "Slow charger bay swap"
     ],
-    "answer": 3,
-    "coaching": "Critical spares belong on-site in KSA."
+    "answer": 0,
+    "coaching": "Keeping critical low-cost spares on-site in Saudi Arabia prevents long stops."
   },
   {
     "id": "RLO214-F-MCQ-017",
@@ -1680,15 +1832,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A heavy roll falls 20 cm past a worker head (no injury). You:",
+    "stem": "A heavy film roll drops 20 cm past a worker head with no injury. What should you do?",
     "options": [
-      "Log as high-risk near miss",
-      "Skip report since no injury",
-      "Wait until weekly safety meet",
-      "Clear aisle and leave no note"
+      "Skip report, no injury",
+      "Wait for monthly review",
+      "Clear aisle, no record",
+      "Log high-risk near miss"
     ],
-    "answer": 0,
-    "coaching": "Near misses warn before fatal injuries happen."
+    "answer": 3,
+    "coaching": "Near misses reveal dangerous blind spots before someone suffers a real injury."
   },
   {
     "id": "RLO214-F-MCQ-018",
@@ -1699,15 +1851,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A routine 2-minute label roll change belongs at:",
+    "stem": "Where should you record a routine two-minute label roll swap on a print line?",
     "options": [
-      "Tier 2 ops manager call",
-      "Tier 1 local shift log",
-      "Tier 3 emergency stop",
-      "Full site shutdown alert"
+      "Tier 2 manager alert",
+      "Tier 1 shift logbook",
+      "Tier 3 emergency call",
+      "Full site stop notice"
     ],
     "answer": 1,
-    "coaching": "Avoid cry-wolf over-escalation of tiny items."
+    "coaching": "Keeping minor tasks in Tier 1 prevents alert fatigue on urgent channels."
   },
   {
     "id": "RLO214-F-MCQ-019",
@@ -1718,15 +1870,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Water/liquid absorbs UHF waves — fix with:",
+    "stem": "Case tags placed against juice jugs keep failing at receiving. Where should they move?",
     "options": [
-      "Inner wet wall tag placement",
-      "Maximum portal power boost",
-      "Outer dry flap tag placement",
-      "Direct steel drum mounting"
+      "Inner wet wall corners",
+      "Under steel drum lids",
+      "Outer dry carton flaps",
+      "Beneath pallet deck"
     ],
     "answer": 2,
-    "coaching": "Reduces direct liquid absorption."
+    "coaching": "Moving tags away from liquid walls cuts signal loss and raises read rates."
   },
   {
     "id": "RLO214-F-MCQ-020",
@@ -1737,15 +1889,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "1.2M CapEx, 500k gross, 100k OpEx. Payback =",
+    "stem": "A project has 1.2M SAR CapEx, 500k gross savings, and 100k OpEx per year. What is payback?",
     "options": [
+      "3.0 years",
       "2.4 years",
       "1.0 year",
-      "6.0 years",
-      "3.0 years"
+      "6.0 years"
     ],
-    "answer": 3,
-    "coaching": "1.2M ÷ 400k net = 3.0 years."
+    "answer": 0,
+    "coaching": "Net savings equal 400k per year, so 1.2M divided by 400k gives 3.0 years."
   },
   {
     "id": "RLO214-F-MCQ-021",
@@ -1756,15 +1908,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "What protects an AS/RS crane from a leaning overhanging carton?",
+    "stem": "Which dock check stops a leaning pallet from jamming a tall AS/RS crane?",
     "options": [
-      "Inbound profile-check gate",
       "Faster crane hoist motor",
-      "Manual dock tape measure",
-      "Higher rack bay spacing"
+      "Inbound load profile gate",
+      "Higher aisle rack spacing",
+      "Extra dock staging lanes"
     ],
-    "answer": 0,
-    "coaching": "Catches bad pallets before they jam tall aisles."
+    "answer": 1,
+    "coaching": "Profile gates catch overhanging cartons before they enter narrow automated aisles."
   },
   {
     "id": "RLO214-F-MCQ-022",
@@ -1775,15 +1927,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why do right-size packing machines save shipping money?",
+    "stem": "Why do right-size box-cutting machines lower parcel shipping costs?",
     "options": [
-      "Raise carton weight per truck",
-      "Cut empty air and freight cost",
-      "Add extra filler wrap inside",
-      "Bypass dock weight verification"
+      "Add thick void fill inside",
+      "Raise carton gross weight",
+      "Skip dock scale checks",
+      "Cut empty air and freight"
     ],
-    "answer": 1,
-    "coaching": "Smaller cartons pack tighter onto every trailer."
+    "answer": 3,
+    "coaching": "Smaller fitted cartons reduce billed volume and pack tighter inside trucks."
   },
   {
     "id": "RLO214-F-MCQ-023",
@@ -1794,15 +1946,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "The 3 essential parts of every RFID setup:",
+    "stem": "Which three core elements form every working warehouse RFID setup?",
     "options": [
-      "Tag, scanner, and barcode",
-      "Chip, printer, and forklift",
-      "Tag, reader, and WMS link",
-      "Label, Wi-Fi, and conveyor"
+      "Tag, reader, WMS link",
+      "Tag, laser, and barcode",
+      "Chip, printer, and cart",
+      "Label, Wi-Fi, and chute"
     ],
-    "answer": 2,
-    "coaching": "Readers push tag IDs into usable WMS records."
+    "answer": 0,
+    "coaching": "Readers send captured tag IDs straight into the WMS to update live stock."
   },
   {
     "id": "RLO214-F-MCQ-024",
@@ -1813,15 +1965,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Reader at Door 1 accidentally counts pallets parked at Door 2. Fix:",
+    "stem": "The Door 1 portal reads pallets staged at Door 2. What fixes this stray-read fault?",
     "options": [
-      "Raise RF power to max output",
-      "Move tags inside steel drums",
-      "Disable dock portal alerts",
-      "Lower RF power and add shield"
+      "Maximize antenna power",
+      "Move tags onto steel",
+      "Lower power and shield",
+      "Mute dock read alerts"
     ],
-    "answer": 3,
-    "coaching": "Prevents stray ghost cross-lane reads."
+    "answer": 2,
+    "coaching": "Reducing RF power and adding side shields keeps reads inside the right lane."
   },
   {
     "id": "RLO214-F-MCQ-025",
@@ -1832,15 +1984,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "CapEx = 1.0M, Gross Save = 400k, OpEx = 150k. Net Save/yr =",
+    "stem": "If CapEx is 1.0M SAR, gross save is 400k, and OpEx is 150k, what is net save per year?",
     "options": [
-      "250k SAR",
       "550k SAR",
       "400k SAR",
-      "1.0M SAR"
+      "1.0M SAR",
+      "250k SAR"
     ],
-    "answer": 0,
-    "coaching": "400k − 150k = 250k SAR true annual gain."
+    "answer": 3,
+    "coaching": "Subtract 150k annual OpEx from 400k gross savings to get 250k SAR net."
   },
   {
     "id": "RLO214-F-MCQ-026",
@@ -1851,15 +2003,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best defense when a central automated conveyor dies mid-peak:",
+    "stem": "What best protects shipping deadlines if your main automated conveyor fails at peak?",
     "options": [
-      "Unplanned full shift pause",
       "Tested manual bypass lane",
-      "Double conveyor motor power",
-      "Hold orders for next shift"
+      "Full unscheduled shutdown",
+      "Higher drive motor power",
+      "Hold orders till tomorrow"
     ],
-    "answer": 1,
-    "coaching": "Keeps priority customer trucks rolling."
+    "answer": 0,
+    "coaching": "A rehearsed bypass lane keeps urgent customer trucks leaving on schedule."
   },
   {
     "id": "RLO214-F-MCQ-027",
@@ -1870,15 +2022,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "The 5 mandatory fields of a clean event report:",
+    "stem": "Which five fields make an automation incident report complete and actionable?",
     "options": [
       "Zone, cost, photo, shift, close",
-      "Date, team, fault, quote, reset",
       "When, where, what, level, owner",
-      "Time, dock, badge, email, delay"
+      "Date, team, fault, quote, reset",
+      "Time, dock, badge, mail, delay"
     ],
-    "answer": 2,
-    "coaching": "Complete fields stop slow follow-up emails."
+    "answer": 1,
+    "coaching": "Those five fields assign clear ownership and stop slow back-and-forth emails."
   },
   {
     "id": "RLO214-F-MCQ-028",
@@ -1889,15 +2041,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best opening style for reporting an urgent delay to your Manager:",
+    "stem": "Which opening order gives a manager the clearest picture of an urgent conveyor stop?",
     "options": [
-      "Long background story first",
-      "Only raw sensor hex codes",
-      "Blame on previous shift team",
-      "Impact, safety, action, ETA"
+      "Full shift history first",
+      "Raw hex sensor codes only",
+      "Impact, safety, action, ETA",
+      "Fault placed on last crew"
     ],
-    "answer": 3,
-    "coaching": "Gives leaders fast clarity to unlock help."
+    "answer": 2,
+    "coaching": "Leading with impact and ETA helps leaders approve help without delay."
   },
   {
     "id": "RLO214-F-MCQ-029",
@@ -1908,15 +2060,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Drones cannot count:",
+    "stem": "Which pallet position can an overhead inventory drone camera NOT read during aisle sweeps?",
     "options": [
       "Hidden back-row pallets",
       "High front-row barcodes",
-      "Open top storage slots",
+      "Top open storage slots",
       "Outer aisle bay labels"
     ],
     "answer": 0,
-    "coaching": "Line-of-sight limit."
+    "coaching": "Drones rely on direct line of sight, so deep hidden pallets stay unseen."
   },
   {
     "id": "RLO214-F-MCQ-030",
@@ -1927,15 +2079,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Professional incident report wording uses:",
+    "stem": "Which style keeps a warehouse downtime report useful during root-cause review?",
     "options": [
-      "Opinions, rumors, and blame",
-      "Facts, time, zone, and owner",
-      "Rough guesses without dates",
-      "Short notes with no location"
+      "Blame, rumor, shift gossip",
+      "Guesses without a date",
+      "Notes missing bay codes",
+      "Facts, zone, time, owner"
     ],
-    "answer": 1,
-    "coaching": "Facts drive engineering fixes."
+    "answer": 3,
+    "coaching": "Verified facts and owners help maintenance teams trace faults accurately."
   },
   {
     "id": "RLO214-F-MCQ-031",
@@ -1946,15 +2098,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "How does extreme cold (−20°C) affect standard robot batteries?",
+    "stem": "What happens to standard robot lithium batteries inside a -20°C cold room?",
     "options": [
-      "Boosts peak discharge output",
-      "Leaves charge cycles unchanged",
-      "Cuts runtime unless cold-rated",
-      "Blocks Wi-Fi fleet telemetry"
+      "Peak output rises sharply",
+      "Charge cycles stay stable",
+      "Runtime drops unless rated",
+      "Wi-Fi fleet pings freeze"
     ],
     "answer": 2,
-    "coaching": "Use cold-rated lithium packs + warm charge rooms."
+    "coaching": "Extreme cold drains normal cells fast, so use cold-rated packs and warm bays."
   },
   {
     "id": "RLO214-F-MCQ-032",
@@ -1965,15 +2117,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best first environment for autonomous last-mile delivery pods:",
+    "stem": "Which site fits a first pilot of small autonomous last-mile delivery pods?",
     "options": [
-      "Steep unpaved desert hills",
-      "Multi-floor walkup buildings",
-      "High-speed public highways",
-      "Flat mapped gated campuses"
+      "Steep rocky desert dunes",
+      "Flat mapped gated campus",
+      "Multi-floor stair flats",
+      "High-speed city highways"
     ],
-    "answer": 3,
-    "coaching": "Controlled smooth loops cut risk and delays."
+    "answer": 1,
+    "coaching": "Smooth, controlled campus paths keep early delivery-pod pilots safe."
   },
   {
     "id": "RLO214-F-MCQ-033",
@@ -1984,15 +2136,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Mounting a UHF RFID reader onto an AMR enables:",
+    "stem": "What capability do you gain by mounting a UHF RFID reader directly onto an AMR?",
     "options": [
-      "Hands-free night stock sweeps",
-      "Heavy pallet high-bay lifts",
-      "Automatic dock door sealing",
-      "Direct parcel box wrapping"
+      "High-bay pallet lifts",
+      "Auto dock door locks",
+      "Inline carton sealing",
+      "Hands-free night sweeps"
     ],
-    "answer": 0,
-    "coaching": "Finds misplaced bins fast while saving labor."
+    "answer": 3,
+    "coaching": "An RFID-equipped AMR scans thousands of shelves automatically after hours."
   },
   {
     "id": "RLO214-F-MCQ-034",
@@ -2003,15 +2155,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Best step BEFORE ordering 40 RFID portals for a mixed warehouse?",
+    "stem": "What should you do before buying 40 RFID dock portals for a mixed-cargo Riyadh depot?",
     "options": [
-      "Order portals from catalog spec",
-      "Pilot real cargo mixes on site",
-      "Copy settings from dry depot",
-      "Skip antenna power tuning first"
+      "Pilot real cargo onsite",
+      "Buy off catalog specs",
+      "Copy dry-depot profiles",
+      "Skip antenna tuning run"
     ],
-    "answer": 1,
-    "coaching": "RF physics depends heavily on actual floor layout."
+    "answer": 0,
+    "coaching": "Real rack steel and cargo mixes change RF behavior, so always pilot first."
   },
   {
     "id": "RLO214-F-MCQ-035",
@@ -2022,15 +2174,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "True Payback for 1.0M CapEx & 250k net save/yr =",
+    "stem": "An upgrade requires 1.0M SAR CapEx and nets 250k SAR yearly. What is payback?",
     "options": [
       "2.5 years",
-      "1.0 year",
       "4.0 years",
+      "1.0 year",
       "10 years"
     ],
-    "answer": 2,
-    "coaching": "1,000,000 ÷ 250,000 = 4.0 years."
+    "answer": 1,
+    "coaching": "Dividing 1,000,000 SAR CapEx by 250,000 SAR net savings equals 4.0 years."
   },
   {
     "id": "RLO214-F-MCQ-036",
@@ -2041,15 +2193,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "What reduces warehouse staff fear and resistance during rollout?",
+    "stem": "Which step best lowers staff fear and pushback during a new robot rollout?",
     "options": [
-      "Unannounced weekend cutover",
-      "Shorter operator shift breaks",
-      "Manual-only fallback rules",
-      "Early input and paid training"
+      "Surprise weekend launch",
+      "Shorter operator breaks",
+      "Early input and training",
+      "Manual-only work rules"
     ],
-    "answer": 3,
-    "coaching": "Growing skills turns staff into fleet champions."
+    "answer": 2,
+    "coaching": "Involving operators early and training them turns skeptics into champions."
   },
   {
     "id": "RLO214-F-MCQ-037",
@@ -2060,15 +2212,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Key win of automated telemetry incident logs vs. paper:",
+    "stem": "What advantage do automated telemetry fault logs offer over handwritten shift sheets?",
     "options": [
-      "Exact timestamps and fault codes",
-      "Zero need for corrective actions",
-      "No safety review after downtime",
-      "Removes root-cause maintenance"
+      "Exact times and fault codes",
+      "No root-cause repairs needed",
+      "Zero safety audits required",
+      "No corrective actions due"
     ],
     "answer": 0,
-    "coaching": "System captures exact data the second a stop happens."
+    "coaching": "Telemetry records precise timestamps and error codes the instant a stop hits."
   },
   {
     "id": "RLO214-F-MCQ-038",
@@ -2079,15 +2231,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A main conveyor stopped > 30 minutes blocking trucks escalates to:",
+    "stem": "A main sort conveyor stops for over 30 minutes and blocks trucks. Who needs escalation?",
     "options": [
-      "Tier 1 note left for morning",
-      "Tier 2 ops manager and tech",
-      "Quarterly vendor audit log",
-      "Next-week safety team review"
+      "Tier 1 morning note log",
+      "Monthly vendor score card",
+      "Weekly safety team brief",
+      "Tier 2 manager and tech"
     ],
-    "answer": 1,
-    "coaching": "Significant operational stops require management coordination."
+    "answer": 3,
+    "coaching": "Long stops that delay outbound trucks require Tier 2 management coordination."
   },
   {
     "id": "RLO214-F-MCQ-039",
@@ -2098,15 +2250,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Sealed −25°C high-bay storage fits:",
+    "stem": "Which storage setup cuts cold-air loss inside a high-bay -25°C food hub?",
     "options": [
       "Manual pushcart fleet",
-      "Electric pallet jacks",
       "Automated AS/RS crane",
+      "Electric pallet jacks",
       "Open-cab reach trucks"
     ],
-    "answer": 2,
-    "coaching": "Saves energy and protects workers."
+    "answer": 1,
+    "coaching": "High-density AS/RS cranes reduce open doors and protect staff from frost."
   },
   {
     "id": "RLO214-F-MCQ-040",
@@ -2117,15 +2269,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Gas leak or injury escalates via:",
+    "stem": "An operator spots an ammonia smell and a tripped safety fence. Which alert goes first?",
     "options": [
-      "Next-morning shift email log",
-      "Weekly KPI spreadsheet note",
-      "Quarterly safety audit memo",
-      "E-Stop, voice call, director"
+      "End-of-shift email update",
+      "Weekly KPI sheet entry",
+      "E-Stop and director call",
+      "Quarterly safety memo log"
     ],
-    "answer": 3,
-    "coaching": "Channel speed must match danger."
+    "answer": 2,
+    "coaching": "Alert channel speed must match hazard severity, so live calls come first."
   },
   {
     "id": "RLO214-F-MCQ-041",
@@ -2136,15 +2288,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Typical heavy factory job where AGVs still beat small AMRs:",
+    "stem": "In which heavy factory task do fixed-path AGVs still outperform small AMRs?",
     "options": [
-      "Towing 4-ton loads fixed loops",
-      "Dodging shifting floor crowds",
-      "Counting high-bay rack labels",
-      "Small parcel home drop-offs"
+      "Dodging dense shift crowds",
+      "Reading high-bay barcodes",
+      "City door parcel drops",
+      "Towing 4-ton fixed loops"
     ],
-    "answer": 0,
-    "coaching": "Fixed heavy loops maximize AGV reliability."
+    "answer": 3,
+    "coaching": "AGVs excel on predictable heavy towing loops where floor routes never change."
   },
   {
     "id": "RLO214-F-MCQ-042",
@@ -2155,15 +2307,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Practical limitation facing sidewalk last-mile bots today:",
+    "stem": "Which real-world obstacle still limits sidewalk delivery bots across busy cities?",
     "options": [
-      "Excess onboard battery weight",
-      "Steep curbs, storms, and theft",
-      "Oversized chassis for sidewalks",
-      "Lack of basic camera sensors"
+      "High curbs, heat, theft",
+      "Heavy frame curb weight",
+      "Missing basic cameras",
+      "Tiny deck cargo space"
     ],
-    "answer": 1,
-    "coaching": "Human couriers still handle complex access points."
+    "answer": 0,
+    "coaching": "Rough curbs, harsh weather, and theft still make human couriers essential."
   },
   {
     "id": "RLO214-F-MCQ-043",
@@ -2174,15 +2326,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Dock portal reads 0 tags even though power light is ON. Check FIRST:",
+    "stem": "A dock RFID portal shows power ON but reads zero tags. What should you inspect first?",
     "options": [
-      "Pallet wood moisture level",
-      "Forklift tire rubber wear",
-      "Antenna cable and test tag",
-      "Full WMS database rebuild"
+      "WMS database full rebuild",
+      "Label printer head sensor",
+      "Antenna lead and test tag",
+      "Dock ramp leveler sensor"
     ],
     "answer": 2,
-    "coaching": "Simple physical cable faults cause most zero-read alerts."
+    "coaching": "Loose antenna cables and dead test tags cause most sudden zero-read alarms."
   },
   {
     "id": "RLO214-F-MCQ-044",
@@ -2193,15 +2345,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is \"multipath interference\"?",
+    "stem": "What causes multipath interference inside a busy steel-rack UHF RFID aisle?",
     "options": [
-      "Dual forklift lane congestion",
-      "WMS batch update lag spikes",
-      "Low tag battery voltage drop",
-      "RF waves bouncing off steel"
+      "Dual AMR aisle bottlenecks",
+      "RF waves bouncing off steel",
+      "WMS batch sync delay spikes",
+      "Low tag cell voltage levels"
     ],
-    "answer": 3,
-    "coaching": "Tuning angles and shielding minimize multipath bounces."
+    "answer": 1,
+    "coaching": "Reflected waves overlap and cancel out, so tune angles and add shielding."
   },
   {
     "id": "RLO214-F-MCQ-045",
@@ -2212,15 +2364,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Should you buy bolted 5-yr-payback AS/RS in a 2-yr leased site?",
+    "stem": "Should you buy a bolted 5-year-payback AS/RS for a site with only 2 years left on lease?",
     "options": [
-      "No, payback exceeds lease",
-      "Yes, AS/RS lowers rent cost",
-      "Yes, cranes relocate cheaply",
-      "Yes, payback ignores lease"
+      "No, payback passes lease",
+      "Yes, cranes cut rent fee",
+      "Yes, cranes move cheaply",
+      "Yes, leases ignore CapEx"
     ],
     "answer": 0,
-    "coaching": "Moving bolted cranes costs almost as much as buying new."
+    "coaching": "Moving bolted cranes is costly, so payback should fit inside your lease term."
   },
   {
     "id": "RLO214-F-MCQ-046",
@@ -2231,15 +2383,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "KPI tracking unplanned hours when robots sit stopped:",
+    "stem": "Which KPI tracks unplanned hours when warehouse robots sit idle awaiting repair?",
     "options": [
       "Order fill rate",
-      "Downtime percent",
-      "Pick rate per hour",
-      "On-time ship rate"
+      "On-time ship",
+      "Hourly pick rate",
+      "Downtime rate"
     ],
-    "answer": 1,
-    "coaching": "High downtime silently erases planned ROI."
+    "answer": 3,
+    "coaching": "Unplanned downtime quietly erodes throughput and stretches payback years."
   },
   {
     "id": "RLO214-F-MCQ-047",
@@ -2250,15 +2402,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Seeing the exact same ERR-402 three times in 1 shift means:",
+    "stem": "Code ERR-402 triggers three times on the same conveyor during one shift. What next?",
     "options": [
-      "Reset fault quietly each time",
-      "Lower conveyor speed and ignore",
-      "Escalate pattern to maintenance",
-      "Disable error code on dashboard"
+      "Reset code quietly again",
+      "Slow belt and ignore it",
+      "Escalate to tech team",
+      "Hide code on dashboard"
     ],
     "answer": 2,
-    "coaching": "Repeats signal worn parts needing real repair."
+    "coaching": "Repeated fault codes warn of worn parts that need repair before a breakdown."
   },
   {
     "id": "RLO214-F-MCQ-048",
@@ -2269,15 +2421,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "MUST-have item inside every shift handover note:",
+    "stem": "Which safety item must appear at the top of every shift handover sheet?",
     "options": [
-      "Last month pick volume",
-      "Completed training hours",
-      "Planned annual rack audit",
-      "Open faults and tag-outs"
+      "Prior month order volume",
+      "Open faults and tag-outs",
+      "Annual rack audit dates",
+      "Completed staff courses"
     ],
-    "answer": 3,
-    "coaching": "Stops next shift from powering up unsafe gear."
+    "answer": 1,
+    "coaching": "Highlighting tag-outs stops the next crew from starting locked-out gear."
   },
   {
     "id": "RLO214-F-MCQ-049",
@@ -2288,15 +2440,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Tag with NO battery powered by reader:",
+    "stem": "Which tag fits high-volume disposable cartons because it uses zero internal battery?",
     "options": [
-      "Passive RFID tag",
       "Active RFID tag",
-      "2D QR barcode",
-      "Linear barcode"
+      "Linear 1D label",
+      "Thermal barcode",
+      "Passive UHF tag"
     ],
-    "answer": 0,
-    "coaching": "Low cost for carton volume."
+    "answer": 3,
+    "coaching": "Battery-free passive tags keep per-carton costs low for bulk pallet scans."
   },
   {
     "id": "RLO214-F-MCQ-050",
@@ -2307,15 +2459,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Key purpose of logging near misses blame-free:",
+    "stem": "Why do top warehouses keep near-miss logging completely blame-free for operators?",
     "options": [
-      "Hide unplanned line stops",
-      "Fix hazards before injuries",
-      "Delay maintenance tickets",
-      "Replace daily safety checks"
+      "Fix risks before harm",
+      "Hide unplanned stoppages",
+      "Delay maintenance alerts",
+      "Skip daily floor checks"
     ],
-    "answer": 1,
-    "coaching": "Early honesty prevents disasters."
+    "answer": 0,
+    "coaching": "When workers trust there is no blame, they report hazards early and honestly."
   },
   {
     "id": "RLO214-F-MCQ-051",
@@ -2326,15 +2478,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Key ergonomic benefit of G2P pods in high-SKU e-commerce:",
+    "stem": "What is the main ergonomic gain of Goods-to-Person pods in high-SKU e-commerce?",
     "options": [
-      "Removes barcode scan checks",
-      "Adds heavy manual lifting",
-      "Cuts worker walking distance",
-      "Raises aisle traffic speed"
+      "Skips item scan checks",
+      "Cuts worker walking load",
+      "Adds heavy manual lifts",
+      "Boosts rack height size"
     ],
-    "answer": 2,
-    "coaching": "Stations bring shelves straight to pickers."
+    "answer": 1,
+    "coaching": "G2P robots carry shelves straight to pickers, cutting miles of daily walking."
   },
   {
     "id": "RLO214-F-MCQ-052",
@@ -2345,15 +2497,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why check a wooden pallet for sticking nails BEFORE wrapping?",
+    "stem": "Why must loaders check wood pallets for loose nails before automatic stretch wrapping?",
     "options": [
-      "Nails block floor Wi-Fi waves",
-      "Nails jam overhead photo eyes",
-      "Nails bend pallet wrap rollers",
-      "Nails tear film and loosen load"
+      "Nails mute Wi-Fi pins",
+      "Nails blind photo eyes",
+      "Nails tear wrap film",
+      "Nails jam hoist gears"
     ],
-    "answer": 3,
-    "coaching": "Clean intact pallets keep loads tight in transit."
+    "answer": 2,
+    "coaching": "Protruding nails rip stretch film and cause loads to shift during transit."
   },
   {
     "id": "RLO214-F-MCQ-053",
@@ -2364,15 +2516,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Why is Passive UHF cheaper than Active RFID over 100,000 boxes?",
+    "stem": "Why does passive UHF cost far less than active RFID across 100,000 retail cartons?",
     "options": [
-      "No battery lowers tag cost",
-      "Active tags need no reader",
-      "Passive tags hold more data",
-      "Active tags work only indoors"
+      "No battery cuts tag cost",
+      "Active tags omit readers",
+      "Passive tags store video",
+      "Active tags fail indoors"
     ],
     "answer": 0,
-    "coaching": "Massive volume amplifies per-tag cost difference."
+    "coaching": "Saving money per tag adds up dramatically across massive carton volumes."
   },
   {
     "id": "RLO214-F-MCQ-054",
@@ -2383,15 +2535,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Dual-side portal antennas help solve:",
+    "stem": "Which mixed-pallet problem do dual-side dock portal antennas help solve?",
     "options": [
-      "Excess pallet wrap film waste",
-      "Tags blocked on mixed pallets",
-      "Longer dock truck wait times",
-      "Active tag battery depletion"
+      "Too much wrap film used",
+      "Long truck queue delays",
+      "Dead active tag cells",
+      "Tags blocked on one side"
     ],
-    "answer": 1,
-    "coaching": "Multiple angles raise first-pass read rates near 100%."
+    "answer": 3,
+    "coaching": "Reading from both sides lifts first-pass accuracy close to 100 percent."
   },
   {
     "id": "RLO214-F-MCQ-055",
@@ -2402,15 +2554,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Key benefit of RaaS (Robots-as-a-Service) subscription:",
+    "stem": "What is the main financial advantage of a Robots-as-a-Service (RaaS) contract?",
     "options": [
-      "Zero annual operating expense",
-      "Eliminates warehouse Wi-Fi use",
-      "Low upfront CapEx, peak scale",
-      "Removes need for WMS software"
+      "Zero annual OpEx cost",
+      "Low CapEx, peak scale",
+      "No warehouse Wi-Fi use",
+      "No WMS software link"
     ],
-    "answer": 2,
-    "coaching": "Turns big CapEx risk into flexible monthly OpEx."
+    "answer": 1,
+    "coaching": "RaaS turns heavy upfront CapEx into flexible monthly fees that scale fast."
   },
   {
     "id": "RLO214-F-MCQ-056",
@@ -2421,15 +2573,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Before trusting a foreign vendor, always verify:",
+    "stem": "What should you confirm before signing an overseas automation vendor contract?",
     "options": [
-      "Lowest unit purchase price",
-      "Newest model release year",
-      "Largest overseas showroom",
-      "Local SLA and spare parts"
+      "Local SLA and spares",
+      "Lowest upfront price",
+      "Newest robot model year",
+      "Largest global showroom"
     ],
-    "answer": 3,
-    "coaching": "Uptime depends on fast local service!"
+    "answer": 0,
+    "coaching": "Fast uptime depends on certified local technicians and stocked spare parts."
   },
   {
     "id": "RLO214-F-MCQ-057",
@@ -2440,15 +2592,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why MUST near-miss reporting stay blame-free?",
+    "stem": "What happens when supervisors punish staff who report close calls with mobile robots?",
     "options": [
-      "Encourages early risk warnings",
-      "Removes all safety inspection logs",
-      "Hides repeat equipment downtime",
-      "Shifts fault onto night drivers"
+      "Robots cut idle downtime",
+      "Safety audits finish fast",
+      "Spares ship much faster",
+      "Staff hide early alerts"
     ],
-    "answer": 0,
-    "coaching": "Fear makes staff hide dangerous problems until someone gets hurt."
+    "answer": 3,
+    "coaching": "Punishing near-miss reports hides hazards until a serious injury occurs."
   },
   {
     "id": "RLO214-F-MCQ-058",
@@ -2459,15 +2611,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Over-escalating tiny routine jams straight to the CEO causes:",
+    "stem": "What happens if teams escalate every tiny 1-minute belt jam straight to the CEO?",
     "options": [
-      "Faster spare parts restocking",
-      "Alert fatigue delays real crises",
-      "Higher sensor read accuracy",
-      "Lower robot battery drainage"
+      "Spare stock refills faster",
+      "Sensor accuracy goes up",
+      "Alert fatigue hides crises",
+      "Fleet batteries last more"
     ],
-    "answer": 1,
-    "coaching": "Respecting hierarchy keeps critical channels clear."
+    "answer": 2,
+    "coaching": "Noise at executive level slows down response during real safety emergencies."
   },
   {
     "id": "RLO214-F-MCQ-059",
@@ -2478,15 +2630,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Cross-door ghost reads are stopped by:",
+    "stem": "Door 3 antennas keep picking up tags parked behind Door 4. How do you stop ghost reads?",
     "options": [
-      "Raise RF power to max",
-      "Switch to barcode tags",
-      "Lower RF power and shield",
-      "Move reader closer to door"
+      "Raise RF power to maximum",
+      "Add RF shield, lower gain",
+      "Use longer floor guide tape",
+      "Move steel racks closer in"
     ],
-    "answer": 2,
-    "coaching": "Keeps reads strictly inside the target lane."
+    "answer": 1,
+    "coaching": "Trimming antenna power and adding shielding keeps reads inside the target door."
   },
   {
     "id": "RLO214-F-MCQ-060",
@@ -2497,15 +2649,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Always highlight during shift handover:",
+    "stem": "What critical operational detail should never be left off a shift handover log?",
     "options": [
-      "Closed orders from last week",
-      "Annual lease renewal dates",
-      "Vendor catalog price updates",
-      "Tag-outs and open fault logs"
+      "Closed last-week orders",
+      "Lease renewal fee dates",
+      "Tag-outs and open faults",
+      "Catalog price revisions"
     ],
-    "answer": 3,
-    "coaching": "Protects incoming shift safety."
+    "answer": 2,
+    "coaching": "Passing on open faults and lockouts keeps the incoming crew safe on startup."
   },
   {
     "id": "RLO214-F-WR-001",
