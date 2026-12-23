@@ -1,4 +1,5 @@
 // Auto-generated live ENG101 curriculum (zero PINs / zero confidential exams)
+
 export const CURRICULUM = {
   "courseCode": "ENG101",
   "courseName": "ENG101 — General English",
@@ -1762,353 +1763,353 @@ export const CURRICULUM = {
         "s": "S01",
         "prompt": "Spot the 1 grammar bug (S01):",
         "options": [
-          "Look at the gate screen! Three vans are entering Bay B right now.",
-          "Every morning at six, all forklifts have inspected by the shift lead.",
-          "Does the new warehouse trainee speak clear English on phone calls?"
+          "The safety officer is ready at Jeddah Port Gate Two today.",
+          "Every pallet seal have checked by the dock team each day.",
+          "Does your night supervisor speak clear English on the radio?"
         ],
         "bugIdx": 1,
-        "why": "Use \"are\" instead of \"have\"."
+        "why": "Use 'is checked' for passive voice instead of 'have checked'."
       },
       {
         "s": "S02",
         "prompt": "Spot the 1 grammar bug (S02):",
         "options": [
-          "Our supervisor did not approve overtime hours yesterday because the shipment arrived early.",
-          "Wait—I have want to join the speaking team, even though I look nervous!",
-          "Every trainee must show an official SLA ID badge to enter the testing hall."
+          "Every yard driver must wear a bright safety vest on duty.",
+          "Office clerks do not have to carry heavy pallet jacks.",
+          "New trainees must to bring their badge to the morning hall."
         ],
-        "bugIdx": 1,
-        "why": "Use \"do\" instead of \"have\"."
+        "bugIdx": 2,
+        "why": "Drop 'to' after 'must' because modals take the bare base verb."
       },
       {
         "s": "S03",
         "prompt": "Spot the 1 grammar bug (S03):",
         "options": [
-          "Outdoor winter raincoats keep port workers dry because their outer fabric is completely waterproof.",
-          "Exhaust pipes from old diesel trucks release dark quiet green parks into busy city streets.",
-          "Rapid downtown growth caused a severe parking space shortage of free visitor parking spaces."
+          "Could you tell me where is Gate Five near reception?",
+          "Do you know when the Dammam shuttle arrived this morning?",
+          "My cousin settled in fast and took up evening cycling."
         ],
-        "bugIdx": 1,
-        "why": "Use \"harmful air fumes\" instead of \"quiet green parks\"."
+        "bugIdx": 0,
+        "why": "Use statement order 'where Gate Five is' after 'Could you tell me'."
       },
       {
         "s": "S04",
         "prompt": "Spot the 1 grammar bug (S04):",
         "options": [
-          "Rana felt nervous on day one, yet she settled in fast at work.",
-          "To stay fit after office hours, Bader ran into swimming at the club.",
-          "Could you tell me if the courier signed the delivery note today?"
+          "Our reusable coffee bags are made of strong natural cotton.",
+          "Steel crates stay durable, while thin glass bottles stay fragile.",
+          "Those eco trays are make of recycled cardboard at Yanbu Port."
         ],
-        "bugIdx": 1,
-        "why": "Use \"took up\" instead of \"ran into\"."
+        "bugIdx": 2,
+        "why": "Use the past participle 'made' after 'are' in 'are made of'."
       },
       {
         "s": "S05",
         "prompt": "Spot the 1 grammar bug (S05):",
         "options": [
-          "You will get strained eyes if you stare at a bright laptop screen all night.",
-          "Anyone left a blue notebook on the front desk; let us ask the instructor.",
-          "Did anyone from the morning logistics group call while I was in the lab?"
+          "If we will recycle bottles carefully, the yard stays clean.",
+          "Everyone on the NEOM shift arrives ten minutes before briefing.",
+          "Did anyone notice an unlocked pallet jack near Gate Four?"
         ],
-        "bugIdx": 1,
-        "why": "Use \"Someone\" instead of \"Anyone\"."
+        "bugIdx": 0,
+        "why": "Drop 'will' in the 'if' clause; say 'If we recycle' and 'will stay'."
       },
       {
         "s": "S06",
         "prompt": "Spot the 1 grammar bug (S06):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Many trainees stream live sports matches on weekends for leisure.",
+          "She has watch three great documentaries during her weekend.",
+          "Last night we watched a short documentary about cargo hubs."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use the past participle 'watched' after 'has', not base verb 'watch'."
       },
       {
         "s": "S07",
         "prompt": "Spot the 1 grammar bug (S07):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Walk straight ahead; the training clinic is next to the lift.",
+          "Your box looks heavy, so I will carry it to Reception.",
+          "We are meet the visiting port manager at ten tomorrow."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 2,
+        "why": "Use 'are meeting' for an arranged future plan, not 'are meet'."
       },
       {
         "s": "S08",
         "prompt": "Spot the 1 grammar bug (S08):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Hold on, I will to fetch a spare pass from reception.",
+          "Walk straight past the fountain to reach Bay Four easily.",
+          "Our leads are meeting the Riyadh client on Monday morning."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Drop 'to' after 'will'; say 'I will fetch' with the bare verb."
       },
       {
         "s": "S09",
         "prompt": "Spot the 1 grammar bug (S09):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Warm eye contact and real smiles help visiting drivers relax.",
+          "Noura has worked at Dammam Port for 2022 without missing shifts.",
+          "She has written five clear dispatch emails since early morning."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use 'since' before a starting year like 2022, not 'for'."
       },
       {
         "s": "S10",
         "prompt": "Spot the 1 grammar bug (S10):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "There are several shaded parks and a few calm cafes nearby.",
+          "Our morning shift has almost no wind and very little noise.",
+          "Many heavy traffic blocked the Yanbu coast road this morning."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 2,
+        "why": "Use 'much' or 'a lot of' with uncountable 'traffic', not 'many'."
       },
       {
         "s": "S11",
         "prompt": "Spot the 1 grammar bug (S11):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Speed is great; in the other hand, training takes extra time.",
+          "Confirm your hotel reservation early during the busy winter peak.",
+          "Overall, I recommend this shift app to every busy new trainee."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Use the exact idiom 'On the other hand', not 'in the other hand'."
       },
       {
         "s": "S12",
         "prompt": "Spot the 1 grammar bug (S12):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Visitors enjoy many shaded paths and rich local cuisine in Abha.",
+          "The quiet old market offers crafts and a few traffic noise.",
+          "Overall, I recommend booking desert tours two weeks in advance."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use 'a little' or 'very little' with uncountable 'noise', not 'a few'."
       },
       {
         "s": "S13",
         "prompt": "Spot the 1 grammar bug (S13):",
         "options": [
-          "Look at the gate screen! Three vans are entering Bay B right now.",
-          "Every morning at six, all forklifts have inspected by the shift lead.",
-          "Does the new warehouse trainee speak clear English on phone calls?"
+          "Visiting guests do not has to pay for parking near Gate C.",
+          "Good morning, do you have an appointment with Mr. Faisal today?",
+          "Every supplier must show a national ID before entering the hall."
         ],
-        "bugIdx": 1,
-        "why": "Use \"are\" instead of \"have\"."
+        "bugIdx": 0,
+        "why": "Use base verb 'have' after 'do not', not third-person 'has'."
       },
       {
         "s": "S14",
         "prompt": "Spot the 1 grammar bug (S14):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Hall C sits right opposite the Floor Two lift entrance.",
+          "If you arrive early, I will connect the hall projector.",
+          "Everyone on the setup team carry the heavy cables carefully."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 2,
+        "why": "Singular 'Everyone' requires the '-s' verb 'carries', not 'carry'."
       },
       {
         "s": "S15",
         "prompt": "Spot the 1 grammar bug (S15):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Since 2022, Dammam has opened wider paths and shaded parks.",
+          "The new coastal metro operated reliably since last January.",
+          "Overall, I recommend visiting evening cafes before peak traffic."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use present perfect 'has operated' with 'since', not past simple."
       },
       {
         "s": "R01",
         "prompt": "Spot the 1 grammar bug (R01):",
         "options": [
-          "Please rinse empty milk bottles thoroughly with warm water before recycling them.",
-          "The customer was upset, yet the helpdesk agent answered every question polite.",
-          "If our study group finishes dinner early tonight, we will review Unit 3 together."
+          "Bamboo crates stay durable, while thin glass jars stay fragile.",
+          "If everyone listens closely, no one will miss the safety rule.",
+          "Could you tell me when does the morning shuttle leave Yanbu?"
         ],
-        "bugIdx": 1,
-        "why": "Use \"politely\" instead of \"polite\"."
+        "bugIdx": 2,
+        "why": "Drop 'does' and write 'when the morning shuttle leaves'."
       },
       {
         "s": "R02",
         "prompt": "Spot the 1 grammar bug (R02):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Floor two, right next to the library—thanks for confirming!",
+          "Omar has been studying port English since three full months.",
+          "Many commuters ride the subway with very little morning noise."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use 'for' with a duration like 'three full months', not 'since'."
       },
       {
         "s": "R03",
         "prompt": "Spot the 1 grammar bug (R03):",
         "options": [
-          "Every morning before six, all forklifts are inspected by the shift mechanic.",
-          "Are the new warehouse trainee speak fluent English during phone calls?",
-          "Our supervisor did not approve overtime hours yesterday because the shipment arrived early."
+          "Could you tell me if pens are gave inside Room Four?",
+          "Every trainee must bring a valid SLA badge before entry.",
+          "If you count words carefully, you will stay within forty."
         ],
-        "bugIdx": 1,
-        "why": "Use \"Does\" instead of \"Are\"."
+        "bugIdx": 0,
+        "why": "Use past participle 'given' for passive voice, not 'gave'."
       },
       {
         "s": "S19",
         "prompt": "Spot the 1 grammar bug (S19):",
         "options": [
-          "Your current job offers great training! You should not give it up so easily.",
-          "Two graduates decided to give up a small customs-clearing agency in Jubail.",
-          "Bright safety vests help yard supervisors stand out clearly near moving trucks."
+          "If our warehouse stayed open later, drivers would unload fast.",
+          "If Fahad had logged the invoice, we would have closed early.",
+          "If the yard would have extra cranes, ships would clear fast."
         ],
-        "bugIdx": 1,
-        "why": "Use \"set up\" instead of \"give up\"."
+        "bugIdx": 2,
+        "why": "Remove 'would' from the if-clause: write 'If the yard had extra cranes, ships would clear fast.'"
       },
       {
         "s": "S20",
         "prompt": "Spot the 1 grammar bug (S20):",
         "options": [
-          "Bright safety vests help yard supervisors stand out clearly near moving trucks.",
-          "Your speaking fluency improved this month—break down the great daily practice!",
-          "Every major career decision involves weighing positive rewards against possible future risks."
+          "The shift offer was weak, so Khalid turned down it politely.",
+          "Amal took on a bigger route plan and handled early setbacks.",
+          "Senior mentors welcome new trainees and look after them closely."
         ],
-        "bugIdx": 1,
-        "why": "Use \"keep up\" instead of \"break down\"."
+        "bugIdx": 0,
+        "why": "Separable 'turn down' needs the pronoun in the middle: write 'turned it down politely.'"
       },
       {
         "s": "S21",
         "prompt": "Spot the 1 grammar bug (S21):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "We can prevent errors by sharing a clear bay schedule.",
+          "Would you mind to email the gate list before ten today?",
+          "Could you check the pallet labels before the noon truck?"
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use verb-ing after 'Would you mind': write 'Would you mind emailing the gate list'."
       },
       {
         "s": "S22",
         "prompt": "Spot the 1 grammar bug (S22):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "The dock printer jammed, so Youssef worked to sort out it.",
+          "There seems to be a booking clash for Bay Two at nine.",
+          "If we shared one bay calendar, we would stop double bookings."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Put the pronoun between 'sort' and 'out': write 'sort it out.'"
       },
       {
         "s": "S23",
         "prompt": "Spot the 1 grammar bug (S23):",
         "options": [
-          "Before climbing the tall wall, Ali practiced slow breathing to calm his intense anxiety.",
-          "With steady practice and friend support, learners can passively ignore fear of public speaking.",
-          "While Leila was rushing to finish her morning notes, she accidentally spilled hot coffee."
+          "Deep breathing helped Wafa stay calm before her first talk.",
+          "Last week I missed one label, so I check racks daily.",
+          "While Turki updates the crane log, he dropped his pen."
         ],
-        "bugIdx": 1,
-        "why": "Use \"gradually overcome\" instead of \"passively ignore\"."
+        "bugIdx": 2,
+        "why": "Match the past interrupted action with past continuous: write 'While Turki was updating the crane log'."
       },
       {
         "s": "S24",
         "prompt": "Spot the 1 grammar bug (S24):",
         "options": [
-          "The training lab is closed for two hours while staff upgrade Wi-Fi.",
-          "Tariq drinks coffee at 7:00 a.m. daily; he am never late for class.",
-          "Doing only familiar tasks keeps you safely inside your comfort zone."
+          "While I greeted the pilot, the cargo printer jammed hard.",
+          "I didn't checked the weight sheet before closing the bay.",
+          "Now I always keep spare lanyards beside the control desk."
         ],
         "bugIdx": 1,
-        "why": "Use \"creature of habit\" instead of \"letter of complaint\"."
+        "why": "Use the bare base verb after 'didn't': write 'I didn't check the weight sheet'."
       },
       {
         "s": "S25",
         "prompt": "Spot the 1 grammar bug (S25):",
         "options": [
-          "Working smoothly with staff from finance, IT, and dispatch requires cross-functional teamwork.",
-          "Installing backup generators helps warehouses loudly celebrate the risk of sudden power cuts.",
-          "Ten years of on-time project delivery gives a candidate a strong proven track record."
+          "Proactive staff share early updates with all of our clients.",
+          "I speak Arabic well, so I welcome port guests politely.",
+          "Dear Manager, I am writing to applying for this clerk role."
         ],
-        "bugIdx": 1,
-        "why": "Use \"effectively mitigate\" instead of \"loudly celebrate\"."
+        "bugIdx": 2,
+        "why": "Use the base verb after 'to': write 'I am writing to apply for this clerk role.'"
       },
       {
         "s": "S26",
         "prompt": "Spot the 1 grammar bug (S26):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Although night shifts feel tiring, but staff earn bonus pay.",
+          "The purpose of this report is to compare training tools.",
+          "Most trainees noted clear gains after weekly tablet practice."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Do not use 'but' after 'Although': write 'Although night shifts feel tiring, staff earn bonus pay.'"
       },
       {
         "s": "S27",
         "prompt": "Spot the 1 grammar bug (S27):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "First of all, let us review the crane safety results from May.",
+          "The new dock, which it opened last spring, handles heavy cargo.",
+          "Hind has not answered yet, so she could be inspecting Berth 5."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Remove the extra pronoun 'it': write 'The new dock, which opened last spring, handles heavy cargo.'"
       },
       {
         "s": "S28",
         "prompt": "Spot the 1 grammar bug (S28):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Verify all customs tags before the morning trailers depart.",
+          "One of my strengths is staying calm during rush hours.",
+          "During summer 2023, I manage four dispatch desks here."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 2,
+        "why": "Use past simple for a finished 2023 job: write 'During summer 2023, I managed four dispatch desks here.'"
       },
       {
         "s": "S29",
         "prompt": "Spot the 1 grammar bug (S29):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "One of my main strengths are bilingual email support.",
+          "Ziad has strong experience in sorting chilled cargo files.",
+          "I fixed the late delivery by calling a backup carrier."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Singular 'One' requires 'is', not 'are': write 'One of my main strengths is bilingual email support.'"
       },
       {
         "s": "S30",
         "prompt": "Spot the 1 grammar bug (S30):",
         "options": [
-          "Reem worked a twelve-hour shift without a break; she must feel exhausted right now!",
-          "This historic port, whosever was expanded in 2024, handles millions of containers.",
-          "That cannot be Manager Khaled at the gate—he flew to London this morning!"
+          "In conclusion, our team feels ready for panel questions.",
+          "All ramp staff must to wear bright vests on site.",
+          "If I were presenting, I would highlight my action verbs."
         ],
         "bugIdx": 1,
-        "why": "Use \"which\" instead of \"whosever\"."
+        "why": "Do not add 'to' after 'must': write 'All ramp staff must wear bright vests on site.'"
       },
       {
         "s": "R04",
         "prompt": "Spot the 1 grammar bug (R04):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "If Bassam had left earlier, he would catch the boat.",
+          "Lubna accepted a hard task and took it on gladly.",
+          "Salwa felt nervous at first, yet small steps helped."
         ],
-        "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "bugIdx": 0,
+        "why": "Third conditional needs 'would have + V3': write 'he would have caught the boat.'"
       },
       {
         "s": "R05",
         "prompt": "Spot the 1 grammar bug (R05):",
         "options": [
-          "She is checking the gate schedule now.",
-          "Two trucks is waiting outside Gate B.",
-          "Our team has finished the safety check."
+          "Although training takes time, it cuts shipping errors.",
+          "She fixed the delay by call our backup carrier.",
+          "The report, which arrived Monday, guides our staffing."
         ],
         "bugIdx": 1,
-        "why": "Plural \"Two trucks\" needs \"are\", not \"is\"."
+        "why": "Use verb-ing after 'by': write 'by calling our backup carrier.'"
       }
     ]
   },
@@ -2273,7 +2274,7 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+            "label": "1. Two customs clerks ________ checking the manifest at Gate Three now.",
             "opts": [
               "do",
               "are",
@@ -2282,26 +2283,26 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "label": "2. Our shift supervisor ________ already signed the morning safety sheet.",
             "opts": [
-              "do",
-              "are",
-              "have"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. ________ the new warehouse trainee speak fluent English during phone calls?",
-            "opts": [
-              "Does",
-              "Is",
-              "Has"
+              "has",
+              "was",
+              "did"
             ],
             "best": 0
+          },
+          {
+            "label": "3. ________ the new driver hold a valid Jeddah port pass?",
+            "opts": [
+              "Is",
+              "Has",
+              "Does"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your helping verbs are ready for shifts at Jeddah Islamic Port.",
+        "trapNote": "Re-check which helping verb pairs with V-ing, V3, and base verbs."
       },
       "liveJigsaw": {
         "title": "First-Day Workplace Check-In",
@@ -2312,7 +2313,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use auxiliary 'be'.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"are\" and confirm with your team.",
+        "gapSummary": "Greet warmly, use 'do' properly, and echo shift times.",
         "roles": [
           {
             "key": "role_a",
@@ -2325,12 +2326,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (right now, already, every morning)."
             ],
             "spokenStarter": "Excuse me — She is a safety officer at Jeddah Port.",
-            "verifyPrompt": "Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+            "verifyPrompt": "At the morning briefing right now, Omar and Tariq ________ ready to load the Jeddah van.",
             "verifyOptions": [
               "are",
-              "do",
               "have",
-              "is"
+              "does",
+              "were"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الأفعال المساعدة (Be / Have / Do) وترتيب الجملة",
@@ -2348,14 +2349,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "verifyPrompt": "At the Riyadh depot right now, the night team ________ sorting urgent parcels.",
             "verifyOptions": [
               "do",
-              "are",
-              "have",
-              "was"
+              "has",
+              "is",
+              "did"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الأفعال المساعدة (Be / Have / Do) وترتيب الجملة",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -2370,14 +2371,14 @@ export const CURRICULUM = {
               "Example: \"She is a safety officer at Jeddah Port.\""
             ],
             "spokenStarter": "Try saying: \"She is a safety officer at Jeddah Port.\"",
-            "verifyPrompt": "________ the new warehouse trainee speak fluent English during phone calls?",
+            "verifyPrompt": "Two customs officers ________ already checked the container seal at Gate Three.",
             "verifyOptions": [
-              "Is",
-              "Has",
-              "Does",
-              "Are"
+              "were",
+              "have",
+              "does",
+              "did"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — الأفعال المساعدة (Be / Have / Do) وترتيب الجملة",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -2392,12 +2393,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "verifyPrompt": "________ your shift partner know the new barcode password for the cold room?",
             "verifyOptions": [
-              "was not",
-              "has not",
-              "does not",
-              "did not"
+              "Have",
+              "Was",
+              "Has",
+              "Does"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — الأفعال المساعدة (Be / Have / Do) وترتيب الجملة",
@@ -2407,11 +2408,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'are' with plural subjects like 'boxes' and confirm.",
-          "Use 'is' with plural subjects during fast spoken introductions.",
-          "Use 'do' in place of 'be' for job title lines."
+          "Skip warm greetings and read badge numbers aloud fast.",
+          "Add 'is' before base verbs during short role introductions.",
+          "Greet warmly, use 'do' properly, and echo shift times."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -2440,113 +2441,113 @@ export const CURRICULUM = {
           "id": "S01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #1",
-          "stem": "Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+          "stem": "At the morning briefing right now, Omar and Tariq ________ ready to load the Jeddah van.",
           "options": [
             "are",
-            "do",
             "have",
-            "is"
+            "does",
+            "were"
           ],
           "ans": 0,
-          "rationale": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
+          "rationale": "Plural subject 'Omar and Tariq' with 'right now' before adjective 'ready' uses main verb 'are'."
         },
         {
           "id": "S01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #2",
-          "stem": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+          "stem": "At the Riyadh depot right now, the night team ________ sorting urgent parcels.",
           "options": [
             "do",
-            "are",
-            "have",
-            "was"
+            "has",
+            "is",
+            "did"
           ],
-          "ans": 1,
-          "rationale": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
+          "ans": 2,
+          "rationale": "Singular collective subject 'the night team' plus ongoing 'sorting' requires auxiliary 'is'."
         },
         {
           "id": "S01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #3",
-          "stem": "________ the new warehouse trainee speak fluent English during phone calls?",
+          "stem": "Two customs officers ________ already checked the container seal at Gate Three.",
           "options": [
-            "Is",
-            "Has",
-            "Does",
-            "Are"
+            "were",
+            "have",
+            "does",
+            "did"
           ],
-          "ans": 2,
-          "rationale": "Present simple questions with base verb 'speak' and singular subject 'trainee' start with 'Does'."
+          "ans": 1,
+          "rationale": "Plural subject 'two customs officers' before past participle 'checked' takes auxiliary 'have'."
         },
         {
           "id": "S01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #4",
-          "stem": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+          "stem": "________ your shift partner know the new barcode password for the cold room?",
           "options": [
-            "was not",
-            "has not",
-            "does not",
-            "did not"
+            "Have",
+            "Was",
+            "Has",
+            "Does"
           ],
           "ans": 3,
-          "rationale": "Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+          "rationale": "Present simple questions with singular 'your shift partner' and base verb 'know' start with 'Does'."
         },
         {
           "id": "S01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #5",
-          "stem": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+          "stem": "Yesterday afternoon, the Dammam delivery list ________ longer than usual.",
           "options": [
-            "am",
-            "do",
-            "have",
-            "were"
+            "did",
+            "had",
+            "was",
+            "has"
           ],
-          "ans": 1,
-          "rationale": "Auxiliary 'do' before a base verb ('do want') adds strong spoken emphasis."
+          "ans": 2,
+          "rationale": "Singular noun 'list' in a past description before 'longer' requires main verb 'was'."
         },
         {
           "id": "S01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #6",
-          "stem": "Every trainee ________ show an official SLA ID badge to enter the testing hall.",
+          "stem": "Every pallet label ________ scanned twice before leaving the Yanbu warehouse.",
           "options": [
-            "must",
-            "cannot",
-            "might",
-            "does"
+            "is",
+            "has",
+            "did",
+            "are"
           ],
           "ans": 0,
-          "rationale": "'Must' expresses a mandatory entry rule for all exam candidates."
+          "rationale": "Singular subject 'every pallet label' in present passive voice combines 'is' with 'scanned'."
         },
         {
           "id": "S01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #7",
-          "stem": "Friday is a weekend holiday, so office staff ________ attend morning briefings.",
+          "stem": "Salma ________ finished her weekly inventory count because the tablet froze.",
           "options": [
-            "must not",
-            "should not",
-            "have to",
-            "do not have to"
+            "was not",
+            "did not",
+            "are not",
+            "has not"
           ],
           "ans": 3,
-          "rationale": "'Do not need to' (or 'don't have to') shows that attendance is not required on a day off."
+          "rationale": "Singular subject 'Salma' before past participle 'finished' takes 'has not' for present perfect."
         },
         {
           "id": "S01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 10–15) • CLO 1.2, 2.1 • ROUND #8",
-          "stem": "Which noun means a formal written agreement signed between a worker and an employer?",
+          "stem": "You look unsure, yet I ________ trust your route plan for the early run.",
           "options": [
-            "An hourly wage",
-            "A college major",
-            "An employment contract",
-            "A pension retirement"
+            "am",
+            "do",
+            "is",
+            "be"
           ],
-          "ans": 2,
-          "rationale": "A contract is the legal agreement outlining job duties, hours, and pay."
+          "ans": 1,
+          "rationale": "Placing auxiliary 'do' before base verb 'trust' adds clear spoken emphasis in a positive statement."
         }
       ],
       "slideRanges": {
@@ -2742,35 +2743,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "label": "1. Parking is free at Riyadh Hub, so staff ________ pay a daily fee.",
             "opts": [
-              "was not",
-              "has not",
-              "did not"
+              "don't have to",
+              "always have to",
+              "really have to"
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. You ________ smoke near the fuel tanks inside the loading yard.",
+            "opts": [
+              "need not",
+              "ought to",
+              "must not"
             ],
             "best": 2
           },
           {
-            "label": "2. Wait—I ________ want to join the speaking team, even though I look nervous!",
+            "label": "3. Hamad plans to ________ a dispatch role at the new logistics hub.",
             "opts": [
-              "do",
-              "am",
-              "have"
+              "apply in",
+              "apply for",
+              "apply to"
             ],
-            "best": 0
-          },
-          {
-            "label": "3. Every trainee ________ show an official SLA ID badge to enter the testing hall.",
-            "opts": [
-              "must",
-              "cannot",
-              "might"
-            ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your rule and career language fits Riyadh Logistics Hub.",
+        "trapNote": "Re-check 'don't have to' (optional) versus 'must not' (banned)."
       },
       "liveJigsaw": {
         "title": "Career Advisor & Job Candidate",
@@ -2781,7 +2782,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use optional.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"did not\" and confirm with your team.",
+        "gapSummary": "Match each target job with 'must' rules and clear advice.",
         "roles": [
           {
             "key": "role_a",
@@ -2794,12 +2795,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (have to, don't have to, You should)."
             ],
             "spokenStarter": "Excuse me — Drivers must wear seatbelts inside the port.",
-            "verifyPrompt": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "verifyPrompt": "By port law, drivers ________ carry a valid permit before entering the cargo quay.",
             "verifyOptions": [
-              "was not",
-              "has not",
-              "does not",
-              "did not"
+              "might",
+              "could",
+              "would",
+              "must"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — أفعال الإلزام والضرورة (Must / Have to / Don't have to) ومفردات العمل",
@@ -2817,14 +2818,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+            "verifyPrompt": "The office provides free safety vests, so trainees ________ buy their own gear.",
             "verifyOptions": [
-              "am",
-              "do",
-              "have",
-              "were"
+              "do not have to",
+              "should not try",
+              "will not choose",
+              "did not need to"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — أفعال الإلزام والضرورة (Must / Have to / Don't have to) ومفردات العمل",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -2839,14 +2840,14 @@ export const CURRICULUM = {
               "Example: \"Drivers must wear seatbelts inside the port.\""
             ],
             "spokenStarter": "Try saying: \"Drivers must wear seatbelts inside the port.\"",
-            "verifyPrompt": "Every trainee ________ show an official SLA ID badge to enter the testing hall.",
+            "verifyPrompt": "Workers ________ smoke near fuel drums because sparks can cause a serious fire.",
             "verifyOptions": [
-              "must",
-              "cannot",
-              "might",
-              "does"
+              "need not",
+              "might not",
+              "must not",
+              "did not"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — أفعال الإلزام والضرورة (Must / Have to / Don't have to) ومفردات العمل",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -2861,14 +2862,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Friday is a weekend holiday, so office staff ________ attend morning briefings.",
+            "verifyPrompt": "Which career noun names official training that helps a worker earn a better role?",
             "verifyOptions": [
-              "must not",
-              "should not",
-              "have to",
-              "do not have to"
+              "A dismissal note",
+              "A qualification",
+              "A shift schedule",
+              "A salary receipt"
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — أفعال الإلزام والضرورة (Must / Have to / Don't have to) ومفردات العمل",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -2876,9 +2877,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'have to' for rules and 'did not' for past.",
-          "Use 'must' with 'to' when naming required safety gear.",
-          "Use 'don't' for past shift rules from last week."
+          "Match each target job with 'must' rules and clear advice.",
+          "Add 'to' right after 'must' when listing required skills.",
+          "Use 'must not' to describe optional perks at the office."
         ],
         "bestDecision": 0
       },
@@ -2909,113 +2910,113 @@ export const CURRICULUM = {
           "id": "S02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+          "stem": "By port law, drivers ________ carry a valid permit before entering the cargo quay.",
           "options": [
-            "was not",
-            "has not",
-            "does not",
-            "did not"
+            "might",
+            "could",
+            "would",
+            "must"
           ],
           "ans": 3,
-          "rationale": "Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+          "rationale": "'Must' expresses a strict, mandatory rule required by port law for every driver."
         },
         {
           "id": "S02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+          "stem": "The office provides free safety vests, so trainees ________ buy their own gear.",
           "options": [
-            "am",
-            "do",
-            "have",
-            "were"
+            "do not have to",
+            "should not try",
+            "will not choose",
+            "did not need to"
           ],
-          "ans": 1,
-          "rationale": "Auxiliary 'do' before a base verb ('do want') adds strong spoken emphasis."
+          "ans": 0,
+          "rationale": "'Do not have to' clearly shows buying gear is optional because vests are already provided."
         },
         {
           "id": "S02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "Every trainee ________ show an official SLA ID badge to enter the testing hall.",
+          "stem": "Workers ________ smoke near fuel drums because sparks can cause a serious fire.",
           "options": [
-            "must",
-            "cannot",
-            "might",
-            "does"
+            "need not",
+            "might not",
+            "must not",
+            "did not"
           ],
-          "ans": 0,
-          "rationale": "'Must' expresses a mandatory entry rule for all exam candidates."
+          "ans": 2,
+          "rationale": "'Must not' states strong prohibition where an action is strictly forbidden for safety."
         },
         {
           "id": "S02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Friday is a weekend holiday, so office staff ________ attend morning briefings.",
+          "stem": "Which career noun names official training that helps a worker earn a better role?",
           "options": [
-            "must not",
-            "should not",
-            "have to",
-            "do not have to"
+            "A dismissal note",
+            "A qualification",
+            "A shift schedule",
+            "A salary receipt"
           ],
-          "ans": 3,
-          "rationale": "'Do not need to' (or 'don't have to') shows that attendance is not required on a day off."
+          "ans": 1,
+          "rationale": "A qualification is an official certificate or degree that supports career advancement."
         },
         {
           "id": "S02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #5",
-          "stem": "Which noun means a formal written agreement signed between a worker and an employer?",
+          "stem": "Nadia ________ submit her signed internship form to HR before Thursday noon.",
           "options": [
-            "An hourly wage",
-            "A college major",
-            "An employment contract",
-            "A pension retirement"
+            "has to",
+            "may go",
+            "can be",
+            "was to"
           ],
-          "ans": 2,
-          "rationale": "A contract is the legal agreement outlining job duties, hours, and pay."
+          "ans": 0,
+          "rationale": "Singular subject 'Nadia' needs 'has to' before base verb 'submit' for an external deadline."
         },
         {
           "id": "S02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #6",
-          "stem": "After forty years of hospital service, Dr. Mansour celebrated his official ________.",
+          "stem": "You ________ update your CV every six months; it is smart advice, not a rule.",
           "options": [
-            "career retirement",
-            "hourly wage",
-            "job dismissal",
-            "course syllabus"
+            "mustn't",
+            "can't",
+            "didn't",
+            "should"
           ],
-          "ans": 0,
-          "rationale": "Retirement is the stage when an older worker permanently leaves active employment."
+          "ans": 3,
+          "rationale": "'Should' gives helpful career advice without expressing a strict ban or inability."
         },
         {
           "id": "S02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #7",
-          "stem": "Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+          "stem": "After two strong years as a clerk, Bader received a ________ to team leader.",
           "options": [
-            "are",
-            "do",
-            "have",
-            "is"
+            "resignation",
+            "promotion",
+            "retirement",
+            "deduction"
           ],
-          "ans": 0,
-          "rationale": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
+          "ans": 1,
+          "rationale": "A promotion moves an employee up to a higher job title with more responsibility."
         },
         {
           "id": "S02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 15–23) • CLO 1.1, 2.1, 2.2 • ROUND #8",
-          "stem": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+          "stem": "Before starting the role, both sides signed a written employment ________.",
           "options": [
-            "do",
-            "are",
-            "have",
-            "was"
+            "vacation",
+            "overtime",
+            "contract",
+            "schedule"
           ],
-          "ans": 1,
-          "rationale": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
+          "ans": 2,
+          "rationale": "An employment contract legally confirms job duties, working hours, and pay terms."
         }
       ],
       "slideRanges": {
@@ -3210,35 +3211,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Outdoor winter raincoats keep port workers dry because their outer fabric is ________.",
+            "label": "1. Pick the polite indirect question asking about the ferry schedule.",
             "opts": [
-              "easily breakable",
-              "purely ceramic",
-              "completely waterproof"
+              "Could you tell me when is leaving?",
+              "Could you tell me when does leave?",
+              "Could you tell me when it leaves?"
             ],
             "best": 2
           },
           {
-            "label": "2. Exhaust pipes from old diesel trucks release dark ________ into busy city streets.",
+            "label": "2. Choose the accurate indirect question about when the truck arrived.",
             "opts": [
-              "quiet green parks",
-              "harmful air fumes",
-              "wide stone pavements"
+              "Do you know when did it arrive?",
+              "Do you know when it arrived?",
+              "Do you know when it did arrive?"
             ],
             "best": 1
           },
           {
-            "label": "3. Rapid downtown growth caused a severe ________ of free visitor parking spaces.",
+            "label": "3. Select the polite way to ask whether Bay Nine is open right now.",
             "opts": [
-              "parking space shortage",
-              "parking space skyline",
-              "parking space gesture"
+              "Can you tell me if Bay Nine is open?",
+              "Can you tell me is Bay Nine open?",
+              "Can you tell me Bay Nine is open?"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You handled polite visitor questions for Dammam Port.",
+        "trapNote": "Re-check statement word order and dropping do/does/did in indirect questions."
       },
       "liveJigsaw": {
         "title": "Visitor Desk & Cafe Catch-Up",
@@ -3249,7 +3250,7 @@ export const CURRICULUM = {
           "Sure! At Dammam Port, we usually use drop helping do/did.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"completely waterproof\" and confirm with your team.",
+        "gapSummary": "Ask with statement order, then share warm life updates.",
         "roles": [
           {
             "key": "role_a",
@@ -3262,14 +3263,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (Could you tell me, Do you know if, How have you been?)."
             ],
             "spokenStarter": "Excuse me — Could you tell me where Gate 5 is?",
-            "verifyPrompt": "Outdoor winter raincoats keep port workers dry because their outer fabric is ________.",
+            "verifyPrompt": "Which indirect question asks a hotel clerk politely about the breakfast area?",
             "verifyOptions": [
-              "easily breakable",
-              "purely ceramic",
-              "completely waterproof",
-              "loudly crowded"
+              "Could you tell me where is the cafe?",
+              "Could you tell me where the cafe is?",
+              "Could you ask where does cafe open?",
+              "Could you tell where was the cafe?"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — الأسئلة المهذبة غير المباشرة (Indirect Questions)",
             "stretchTrap": "Can you tell me + if + Subject + Verb? — e.g. \"Can you tell me if the cafe is open?\"",
             "stretchAns": "Waterproof fabric prevents rain and water from passing through clothing."
@@ -3285,14 +3286,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Exhaust pipes from old diesel trucks release dark ________ into busy city streets.",
+            "verifyPrompt": "Convert politely: When did the Jeddah train leave? Finish: Do you know ________?",
             "verifyOptions": [
-              "harmful air fumes",
-              "quiet green parks",
-              "wide stone pavements",
-              "fresh mountain lakes"
+              "when did Jeddah train left",
+              "when does Jeddah train left",
+              "when did Jeddah train leave",
+              "when the Jeddah train left"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الأسئلة المهذبة غير المباشرة (Indirect Questions)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -3307,14 +3308,14 @@ export const CURRICULUM = {
               "Example: \"Could you tell me where Gate 5 is?\""
             ],
             "spokenStarter": "Try saying: \"Could you tell me where Gate 5 is?\"",
-            "verifyPrompt": "Rapid downtown growth caused a severe ________ of free visitor parking spaces.",
+            "verifyPrompt": "Convert politely: Is Gate Seven open? Finish: I wonder ________ open.",
             "verifyOptions": [
-              "parking space skyline",
-              "parking space shortage",
-              "parking space gesture",
-              "parking space sitcom"
+              "if Gate Seven is",
+              "is Gate Seven is",
+              "does Gate Seven",
+              "when Gate Seven"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — الأسئلة المهذبة غير المباشرة (Indirect Questions)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -3329,14 +3330,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Rana felt nervous on day one, yet she ________ quickly at her new Jeddah branch.",
+            "verifyPrompt": "After moving to Khobar for work, Huda ________ nicely in her new apartment.",
             "verifyOptions": [
               "broke down",
+              "called off",
               "settled in",
-              "gave up",
-              "turned off"
+              "turned out"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الأسئلة المهذبة غير المباشرة (Indirect Questions)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -3344,11 +3345,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use polite 'Could you tell me where' word order.",
-          "Use direct question order after 'Could you tell me'.",
-          "Skip polite openers when asking a stranger for help."
+          "Keep inverted question order after 'Could you tell me' lines.",
+          "Ask with statement order, then share warm life updates.",
+          "Keep 'did' inside indirect questions when sharing past news."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -3377,113 +3378,113 @@ export const CURRICULUM = {
           "id": "S03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #1",
-          "stem": "Outdoor winter raincoats keep port workers dry because their outer fabric is ________.",
+          "stem": "Which indirect question asks a hotel clerk politely about the breakfast area?",
           "options": [
-            "easily breakable",
-            "purely ceramic",
-            "completely waterproof",
-            "loudly crowded"
+            "Could you tell me where is the cafe?",
+            "Could you tell me where the cafe is?",
+            "Could you ask where does cafe open?",
+            "Could you tell where was the cafe?"
           ],
-          "ans": 2,
-          "rationale": "Waterproof fabric prevents rain and water from passing through clothing."
+          "ans": 1,
+          "rationale": "Polite indirect questions keep statement word order, placing subject 'the cafe' before 'is'."
         },
         {
           "id": "S03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #2",
-          "stem": "Exhaust pipes from old diesel trucks release dark ________ into busy city streets.",
+          "stem": "Convert politely: When did the Jeddah train leave? Finish: Do you know ________?",
           "options": [
-            "harmful air fumes",
-            "quiet green parks",
-            "wide stone pavements",
-            "fresh mountain lakes"
+            "when did Jeddah train left",
+            "when does Jeddah train left",
+            "when did Jeddah train leave",
+            "when the Jeddah train left"
           ],
-          "ans": 0,
-          "rationale": "Fumes are strong, unpleasant, and harmful gases or smoke from engines and factories."
+          "ans": 3,
+          "rationale": "Indirect past questions drop helping verb 'did' and shift the main verb to past simple 'left'."
         },
         {
           "id": "S03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #3",
-          "stem": "Rapid downtown growth caused a severe ________ of free visitor parking spaces.",
+          "stem": "Convert politely: Is Gate Seven open? Finish: I wonder ________ open.",
           "options": [
-            "parking space skyline",
-            "parking space shortage",
-            "parking space gesture",
-            "parking space sitcom"
+            "if Gate Seven is",
+            "is Gate Seven is",
+            "does Gate Seven",
+            "when Gate Seven"
           ],
-          "ans": 1,
-          "rationale": "A 'shortage' occurs when there is not enough of something people need."
+          "ans": 0,
+          "rationale": "Yes-no indirect questions add 'if' or 'whether' and keep normal subject-verb order."
         },
         {
           "id": "S03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #4",
-          "stem": "Rana felt nervous on day one, yet she ________ quickly at her new Jeddah branch.",
+          "stem": "After moving to Khobar for work, Huda ________ nicely in her new apartment.",
           "options": [
             "broke down",
+            "called off",
             "settled in",
-            "gave up",
-            "turned off"
+            "turned out"
           ],
-          "ans": 1,
-          "rationale": "To 'settle in' means becoming comfortable and familiar in a new job or city."
+          "ans": 2,
+          "rationale": "'Settled in' describes becoming comfortable and at home in a new city or apartment."
         },
         {
           "id": "S03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #5",
-          "stem": "To stay active after office hours, Bader ________ swimming at the neighborhood club.",
+          "stem": "You meet an old college friend at a Riyadh mall. Which phrase starts catching up?",
           "options": [
-            "grew up",
-            "moved back",
-            "took up",
-            "ran into"
+            "Why did you arrive late?",
+            "How much does this cost?",
+            "Where should I park now?",
+            "What have you been up to?"
           ],
-          "ans": 2,
-          "rationale": "To 'take up' an activity means starting a new sport or hobby."
+          "ans": 3,
+          "rationale": "'What have you been up to?' is a warm, natural phrase for asking about recent news."
         },
         {
           "id": "S03_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #6",
-          "stem": "Choose the polite indirect question to ask a receptionist about parking hours.",
+          "stem": "Could you let me know what time the evening courier ________ our branch?",
           "options": [
-            "Could you tell when does",
-            "Could you tell when is",
-            "Could you tell did close",
-            "Could you tell me when"
+            "does reach",
+            "reaches",
+            "did reach",
+            "is reach"
           ],
-          "ans": 3,
-          "rationale": "Indirect questions start with 'Could you tell me when...' followed by subject + verb without inversion."
+          "ans": 1,
+          "rationale": "With 'does' removed in an indirect present simple question, singular 'courier' takes 'reaches'."
         },
         {
           "id": "S03_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #7",
-          "stem": "Convert cleanly: 'Did the courier sign the receipt?' -> 'Do you know ________ the receipt?'",
+          "stem": "To stay healthy during winter, Fares ________ cycling along the Corniche path.",
           "options": [
-            "did the courier sign",
-            "if the courier signed",
-            "if did courier sign",
-            "whether signed the courier"
+            "gave in",
+            "put out",
+            "took up",
+            "ran off"
           ],
-          "ans": 1,
-          "rationale": "Yes/No indirect questions introduce 'if/whether', drop 'did', and shift the verb to past simple 'signed'."
+          "ans": 2,
+          "rationale": "'Took up' means beginning a new hobby, sport, or regular free-time activity."
         },
         {
           "id": "S03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–31) • CLO 1.2, 2.2 • ROUND #8",
-          "stem": "Sara says, 'Do you have time for a video call tonight?' Which response accepts warmly?",
+          "stem": "While buying coffee near the station, I unexpectedly ________ my old supervisor.",
           "options": [
-            "Sure, I would love that!",
-            "No, where is the bank?",
-            "The box is made of clay.",
-            "Traffic fumes smell heavy."
+            "ran into",
+            "moved on",
+            "got over",
+            "kept up"
           ],
           "ans": 0,
-          "rationale": "'Sure, I would love that!' is a natural positive response to a friend's plan."
+          "rationale": "'Ran into' means meeting someone you know by chance without planning it first."
         }
       ],
       "slideRanges": {
@@ -3674,35 +3675,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Rana felt nervous on day one, yet she ________ quickly at her new Jeddah branch.",
+            "label": "1. The reusable bags at the port canteen ________ natural cotton.",
             "opts": [
-              "broke down",
-              "settled in",
-              "gave up"
+              "are make of",
+              "are made of",
+              "is made for"
             ],
             "best": 1
           },
           {
-            "label": "2. To stay active after office hours, Bader ________ swimming at the neighborhood club.",
+            "label": "2. Ceramic plates crack easily when dropped, so packers mark them ________.",
             "opts": [
-              "grew up",
-              "took up",
-              "moved back"
+              "durable",
+              "natural",
+              "fragile"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. Choose the polite indirect question to ask a receptionist about parking hours.",
+            "label": "3. Too many cars on one narrow bridge cause heavy morning ________.",
             "opts": [
-              "Could you tell me when",
-              "Could you tell when does",
-              "Could you tell when is"
+              "congestion",
+              "convenience",
+              "countryside"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You described green materials cleanly for Yanbu Industrial City.",
+        "trapNote": "Re-check 'be made of' and opposite material adjectives like durable/fragile."
       },
       "liveJigsaw": {
         "title": "Big City Energy vs. Peaceful Green Town",
@@ -3713,7 +3714,7 @@ export const CURRICULUM = {
           "Sure! At Yanbu Industrial City, we usually use opposite qualities.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"settled in\" and confirm with your team.",
+        "gapSummary": "Compare city jobs, rural calm, and green bag materials.",
         "roles": [
           {
             "key": "role_a",
@@ -3726,14 +3727,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (durable, sustainable, congestion)."
             ],
             "spokenStarter": "Excuse me — This reusable bag is made of natural cotton.",
-            "verifyPrompt": "Rana felt nervous on day one, yet she ________ quickly at her new Jeddah branch.",
+            "verifyPrompt": "Traditional Saudi coffee cups and fine floor tiles are commonly made of ________.",
             "verifyOptions": [
-              "broke down",
-              "settled in",
-              "gave up",
-              "turned off"
+              "cotton",
+              "plastic",
+              "ceramic",
+              "timber"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — المواد الصديقة للبيئة وتطور المدن",
             "stretchTrap": "congestion • fumes • shortage • overcrowding — e.g. \"Morning congestion and fumes slow commuters.\"",
             "stretchAns": "To 'settle in' means becoming comfortable and familiar in a new job or city."
@@ -3749,14 +3750,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "To stay active after office hours, Bader ________ swimming at the neighborhood club.",
+            "verifyPrompt": "Rain jackets protect outdoor dock staff because the outer cloth is ________.",
             "verifyOptions": [
-              "grew up",
-              "moved back",
-              "took up",
-              "ran into"
+              "breathable",
+              "waterproof",
+              "flammable",
+              "absorbent"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — المواد الصديقة للبيئة وتطور المدن",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -3771,12 +3772,12 @@ export const CURRICULUM = {
               "Example: \"This reusable bag is made of natural cotton.\""
             ],
             "spokenStarter": "Try saying: \"This reusable bag is made of natural cotton.\"",
-            "verifyPrompt": "Choose the polite indirect question to ask a receptionist about parking hours.",
+            "verifyPrompt": "Old diesel trucks idling near schools release harmful exhaust ________ into the air.",
             "verifyOptions": [
-              "Could you tell when does",
-              "Could you tell when is",
-              "Could you tell did close",
-              "Could you tell me when"
+              "parks",
+              "lanes",
+              "curbs",
+              "fumes"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — المواد الصديقة للبيئة وتطور المدن",
@@ -3793,14 +3794,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Convert cleanly: 'Did the courier sign the receipt?' -> 'Do you know ________ the receipt?'",
+            "verifyPrompt": "Compared with loud downtown towers, a small ________ village offers quieter nights.",
             "verifyOptions": [
-              "did the courier sign",
-              "if the courier signed",
-              "if did courier sign",
-              "whether signed the courier"
+              "rural",
+              "urban",
+              "dense",
+              "local"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — المواد الصديقة للبيئة وتطور المدن",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -3808,11 +3809,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Compare eco materials and share one clear city reason.",
-          "List city buildings without linking them to green living.",
-          "Name only personal hobbies and skip the city topic."
+          "List factory machines only without weighing urban air quality.",
+          "Praise heavy road traffic and ignore quiet town options.",
+          "Compare city jobs, rural calm, and green bag materials."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -3841,113 +3842,113 @@ export const CURRICULUM = {
           "id": "S04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Rana felt nervous on day one, yet she ________ quickly at her new Jeddah branch.",
+          "stem": "Traditional Saudi coffee cups and fine floor tiles are commonly made of ________.",
           "options": [
-            "broke down",
-            "settled in",
-            "gave up",
-            "turned off"
+            "cotton",
+            "plastic",
+            "ceramic",
+            "timber"
           ],
-          "ans": 1,
-          "rationale": "To 'settle in' means becoming comfortable and familiar in a new job or city."
+          "ans": 2,
+          "rationale": "Ceramic is a fired clay material used for heat-resistant cups, bowls, and tiles."
         },
         {
           "id": "S04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #2",
-          "stem": "To stay active after office hours, Bader ________ swimming at the neighborhood club.",
+          "stem": "Rain jackets protect outdoor dock staff because the outer cloth is ________.",
           "options": [
-            "grew up",
-            "moved back",
-            "took up",
-            "ran into"
+            "breathable",
+            "waterproof",
+            "flammable",
+            "absorbent"
           ],
-          "ans": 2,
-          "rationale": "To 'take up' an activity means starting a new sport or hobby."
+          "ans": 1,
+          "rationale": "Waterproof material blocks rain from soaking through clothing during wet shifts."
         },
         {
           "id": "S04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Choose the polite indirect question to ask a receptionist about parking hours.",
+          "stem": "Old diesel trucks idling near schools release harmful exhaust ________ into the air.",
           "options": [
-            "Could you tell when does",
-            "Could you tell when is",
-            "Could you tell did close",
-            "Could you tell me when"
+            "parks",
+            "lanes",
+            "curbs",
+            "fumes"
           ],
           "ans": 3,
-          "rationale": "Indirect questions start with 'Could you tell me when...' followed by subject + verb without inversion."
+          "rationale": "Fumes are unpleasant or harmful gases and smoke produced by engines or factories."
         },
         {
           "id": "S04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Convert cleanly: 'Did the courier sign the receipt?' -> 'Do you know ________ the receipt?'",
+          "stem": "Compared with loud downtown towers, a small ________ village offers quieter nights.",
           "options": [
-            "did the courier sign",
-            "if the courier signed",
-            "if did courier sign",
-            "whether signed the courier"
+            "rural",
+            "urban",
+            "dense",
+            "local"
           ],
-          "ans": 1,
-          "rationale": "Yes/No indirect questions introduce 'if/whether', drop 'did', and shift the verb to past simple 'signed'."
+          "ans": 0,
+          "rationale": "'Rural' describes countryside areas outside big cities, contrasting with 'urban' centers."
         },
         {
           "id": "S04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Sara says, 'Do you have time for a video call tonight?' Which response accepts warmly?",
+          "stem": "Shipping crates use thick steel corners so heavy pallets stay safe and ________.",
           "options": [
-            "Sure, I would love that!",
-            "No, where is the bank?",
-            "The box is made of clay.",
-            "Traffic fumes smell heavy."
+            "fragile",
+            "durable",
+            "elastic",
+            "shallow"
           ],
-          "ans": 0,
-          "rationale": "'Sure, I would love that!' is a natural positive response to a friend's plan."
+          "ans": 1,
+          "rationale": "'Durable' describes strong materials that resist damage over long periods of heavy use."
         },
         {
           "id": "S04_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Steel shipping containers last twenty years at sea because steel is extremely ________.",
+          "stem": "Warehouse sorters prefer ________ plastic bins over heavy iron boxes for fast lifting.",
           "options": [
-            "soft and fragile",
-            "light and paper",
-            "dusty and noisy",
-            "strong and durable"
+            "oversized",
+            "expensive",
+            "lightweight",
+            "breakable"
           ],
-          "ans": 3,
-          "rationale": "'Durable' describes hard materials that withstand heavy wear without breaking."
+          "ans": 2,
+          "rationale": "'Lightweight' means easy to lift and carry, the opposite of heavy iron containers."
         },
         {
           "id": "S04_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Outdoor winter raincoats keep port workers dry because their outer fabric is ________.",
+          "stem": "Fast population growth created a serious ________ of shaded bus stops downtown.",
           "options": [
-            "easily breakable",
-            "purely ceramic",
-            "completely waterproof",
-            "loudly crowded"
+            "shortage",
+            "forecast",
+            "schedule",
+            "district"
           ],
-          "ans": 2,
-          "rationale": "Waterproof fabric prevents rain and water from passing through clothing."
+          "ans": 0,
+          "rationale": "A shortage happens when there is not enough of an essential facility or supply."
         },
         {
           "id": "S04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 31–36) • CLO 1.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Exhaust pipes from old diesel trucks release dark ________ into busy city streets.",
+          "stem": "Adding wide stone ________ lets residents walk safely beside shops without cars.",
           "options": [
-            "harmful air fumes",
-            "quiet green parks",
-            "wide stone pavements",
-            "fresh mountain lakes"
+            "pipelines",
+            "highways",
+            "overpasses",
+            "pavements"
           ],
-          "ans": 0,
-          "rationale": "Fumes are strong, unpleasant, and harmful gases or smoke from engines and factories."
+          "ans": 3,
+          "rationale": "Pavements are raised walkways along streets designed for safe pedestrian travel."
         }
       ],
       "slideRanges": {
@@ -4164,35 +4165,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. You ________ strained eyes if you stare at a bright laptop screen all night.",
+            "label": "1. Yard staff must stack glass jars ________ so nothing cracks in transit.",
             "opts": [
-              "got yesterday",
-              "getting now",
-              "will get"
+              "careful",
+              "gentle",
+              "gently"
             ],
             "best": 2
           },
           {
-            "label": "2. ________ left a blue notebook on the front desk; let us ask the instructor.",
+            "label": "2. If the courier leaves at seven, the van ________ before noon.",
             "opts": [
-              "Someone",
-              "Anyone",
-              "Nowhere"
+              "will arrive",
+              "would arrive",
+              "arrived late"
             ],
             "best": 0
           },
           {
-            "label": "3. Did ________ from the morning logistics group call while I was in the lab?",
+            "label": "3. Everyone on the morning loading crew ________ a clean safety vest.",
             "opts": [
-              "anyone",
-              "no one",
-              "nothing"
+              "wear",
+              "wears",
+              "wearing"
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your conditional promises are clear for NEOM Green Port.",
+        "trapNote": "Re-check '-ly' manner adverbs, 'If + present, will', and singular 'everyone'."
       },
       "liveJigsaw": {
         "title": "Trip Survival & Green Action Plan",
@@ -4203,7 +4204,7 @@ export const CURRICULUM = {
           "Sure! At NEOM Green Port, we usually use real future cause.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"will get\" and confirm with your team.",
+        "gapSummary": "Pair present 'If' verbs with 'will' and clear '-ly' tips.",
         "roles": [
           {
             "key": "role_a",
@@ -4216,12 +4217,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (If everyone, carefully, someone)."
             ],
             "spokenStarter": "Excuse me — Sort bottles carefully and rinse them well.",
-            "verifyPrompt": "You ________ strained eyes if you stare at a bright laptop screen all night.",
+            "verifyPrompt": "Please pack the glass perfume bottles ________ so nothing cracks in the van.",
             "verifyOptions": [
-              "will get",
-              "got yesterday",
-              "getting now",
-              "are got"
+              "carefully",
+              "careless",
+              "careful",
+              "caring"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — ظروف الطريقة (-ly) والشرط الأول (First Conditional) والضمائر غير المحددة",
@@ -4239,12 +4240,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "________ left a blue notebook on the front desk; let us ask the instructor.",
+            "verifyPrompt": "If you check the invoice twice, you ________ costly billing errors later today.",
             "verifyOptions": [
-              "Anyone",
-              "Nowhere",
-              "Anything",
-              "Someone"
+              "avoided",
+              "are avoiding",
+              "have avoided",
+              "will avoid"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — ظروف الطريقة (-ly) والشرط الأول (First Conditional) والضمائر غير المحددة",
@@ -4261,12 +4262,12 @@ export const CURRICULUM = {
               "Example: \"Sort bottles carefully and rinse them thoroughly.\""
             ],
             "spokenStarter": "Try saying: \"Sort bottles carefully and rinse them thoroughly.\"",
-            "verifyPrompt": "Did ________ from the morning logistics group call while I was in the lab?",
+            "verifyPrompt": "Did ________ from the evening warehouse shift call about the missing key card?",
             "verifyOptions": [
               "no one",
-              "nothing",
+              "nowhere",
               "anyone",
-              "everywhere"
+              "nothing"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — ظروف الطريقة (-ly) والشرط الأول (First Conditional) والضمائر غير المحددة",
@@ -4283,14 +4284,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "verifyPrompt": "The training hall was empty at seven, and no one ________ the lights on yet.",
             "verifyOptions": [
-              "Do not risk one basket.",
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Never rest on weekends."
+              "have turned",
+              "has turned",
+              "are turned",
+              "were turned"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — ظروف الطريقة (-ly) والشرط الأول (First Conditional) والضمائر غير المحددة",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -4298,11 +4299,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'If' + present verb, then 'will' for the result.",
-          "Use 'will' inside both parts of the 'If' sentence.",
-          "Use past tense after 'If' for tomorrow's weekend plan."
+          "Put 'will' in both clauses of every backup plan sentence.",
+          "Pair present 'If' verbs with 'will' and clear '-ly' tips.",
+          "Match plural verbs with 'everyone' for camp recycling rules."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -4331,113 +4332,113 @@ export const CURRICULUM = {
           "id": "S05_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "You ________ strained eyes if you stare at a bright laptop screen all night.",
+          "stem": "Please pack the glass perfume bottles ________ so nothing cracks in the van.",
           "options": [
-            "will get",
-            "got yesterday",
-            "getting now",
-            "are got"
+            "carefully",
+            "careless",
+            "careful",
+            "caring"
           ],
           "ans": 0,
-          "rationale": "The main result clause of a first conditional uses 'will + base verb' ('will get')."
+          "rationale": "Action verb 'pack' takes the '-ly' adverb of manner 'carefully' to explain how to do it."
         },
         {
           "id": "S05_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "________ left a blue notebook on the front desk; let us ask the instructor.",
+          "stem": "If you check the invoice twice, you ________ costly billing errors later today.",
           "options": [
-            "Anyone",
-            "Nowhere",
-            "Anything",
-            "Someone"
+            "avoided",
+            "are avoiding",
+            "have avoided",
+            "will avoid"
           ],
           "ans": 3,
-          "rationale": "In a positive statement referring to one unknown person, use 'Someone'."
+          "rationale": "The main result clause of a first conditional uses 'will' plus the base verb 'avoid'."
         },
         {
           "id": "S05_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Did ________ from the morning logistics group call while I was in the lab?",
+          "stem": "Did ________ from the evening warehouse shift call about the missing key card?",
           "options": [
             "no one",
-            "nothing",
+            "nowhere",
             "anyone",
-            "everywhere"
+            "nothing"
           ],
           "ans": 2,
-          "rationale": "Open neutral questions checking whether any person called use 'anyone'."
+          "rationale": "Open yes-no questions asking if a person called use the pronoun 'anyone'."
         },
         {
           "id": "S05_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+          "stem": "The training hall was empty at seven, and no one ________ the lights on yet.",
           "options": [
-            "Do not risk one basket.",
-            "Judge books by covers.",
-            "Arrive late every day.",
-            "Never rest on weekends."
+            "have turned",
+            "has turned",
+            "are turned",
+            "were turned"
           ],
-          "ans": 0,
-          "rationale": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+          "ans": 1,
+          "rationale": "'No one' is grammatically singular, so it pairs with singular 'has turned'."
         },
         {
           "id": "S05_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Winning the national skills medal after six months of practice was a proud ________.",
+          "stem": "Despite the noisy hall, Lina presented her supply-chain slides very ________.",
           "options": [
-            "daily traffic jam",
-            "personal achievement",
-            "broken ceramic cup",
-            "boring paper waste"
+            "good",
+            "well",
+            "kind",
+            "neat"
           ],
           "ans": 1,
-          "rationale": "An achievement is a meaningful goal reached through sustained effort and skill."
+          "rationale": "'Well' is the correct irregular adverb describing how Lina performed the verb 'presented'."
         },
         {
           "id": "S05_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+          "stem": "We will catch the early ferry if our bus ________ the port gate before six.",
           "options": [
-            "A quiet weather report",
-            "A live cooking show",
-            "An exciting thriller",
-            "A math textbook page"
+            "reaches",
+            "reached",
+            "will reach",
+            "reaching"
           ],
-          "ans": 2,
-          "rationale": "Thrillers build excitement and suspense around mysteries, spies, or police investigations."
+          "ans": 0,
+          "rationale": "Inside a first conditional 'if' clause, use present simple 'reaches' with singular 'our bus'."
         },
         {
           "id": "S05_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Please rinse empty milk bottles ________ with warm water before recycling them.",
+          "stem": "________ left a blue helmet on Rack Four, so please ask the morning crew.",
           "options": [
-            "thorough",
-            "noisy",
-            "thoroughly",
-            "careless"
+            "Nothing",
+            "Nowhere",
+            "Anybody",
+            "Someone"
           ],
-          "ans": 2,
-          "rationale": "Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
+          "ans": 3,
+          "rationale": "Positive statements referring to one unknown person naturally begin with 'Someone'."
         },
         {
           "id": "S05_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 37–43) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "The customer was upset, yet the helpdesk agent answered every question ________.",
+          "stem": "Everyone in the workshop today ________ a printed copy of the safety map.",
           "options": [
-            "polite",
-            "angry",
-            "loud",
-            "politely"
+            "need",
+            "needed",
+            "needs",
+            "needing"
           ],
-          "ans": 3,
-          "rationale": "'Politely' is the adverb of manner showing respectful speaking behavior."
+          "ans": 2,
+          "rationale": "'Everyone' always takes a singular verb, so present simple today uses 'needs'."
         }
       ],
       "slideRanges": {
@@ -4633,35 +4634,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "label": "1. The quietest trainee gave the sharpest pitch today. Which lesson fits?",
             "opts": [
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Do not risk one basket."
+              "Never judge by looks.",
+              "Never start too late.",
+              "Never use one basket."
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. Winning the national skills medal after six months of practice was a proud ________.",
+            "label": "2. Finishing the cargo diploma after tough night shifts was a major ________.",
             "opts": [
-              "daily traffic jam",
-              "personal achievement",
-              "broken ceramic cup"
+              "documentary",
+              "achievement",
+              "appointment"
             ],
             "best": 1
           },
           {
-            "label": "3. Which film genre features detectives, fast chases, and suspenseful plot twists?",
+            "label": "3. Which screen format shares real-life facts about ports and history?",
             "opts": [
-              "An exciting thriller",
-              "A quiet weather report",
-              "A live cooking show"
+              "A comedy series",
+              "A thriller movie",
+              "A documentary"
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Great command of sayings and media words at Madinah Airport Cargo.",
+        "trapNote": "Re-check proverb meanings and effort-to-growth nouns like achievement."
       },
       "liveJigsaw": {
         "title": "Big Screen vs. Streaming & Life Wisdom",
@@ -4672,7 +4673,7 @@ export const CURRICULUM = {
           "Sure! At Madinah Airport Cargo, we usually use smart risk spreading.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"Do not risk one basket.\" and confirm with your team.",
+        "gapSummary": "Compare streaming and cinema, then tie in one honest proverb.",
         "roles": [
           {
             "key": "role_a",
@@ -4685,14 +4686,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (binge-watch, achievement, leisure)."
             ],
             "spokenStarter": "Excuse me — The quiet trainee gave the strongest speech!",
-            "verifyPrompt": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "verifyPrompt": "The plain shop looks tiny outside, yet inside it shines. Which saying fits?",
             "verifyOptions": [
-              "Do not risk one basket.",
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Never rest on weekends."
+              "Every cloud has a silver lining.",
+              "The early bird catches the worm.",
+              "Never judge a book by its cover.",
+              "Too many cooks spoil the broth."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الأمثال اليومية والخبرات والترفيه الرقمي",
             "stretchTrap": "challenge • sacrifice • achievement • leisure — e.g. \"Passing the exam after hard sacrifice felt great.\"",
             "stretchAns": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
@@ -4708,14 +4709,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Winning the national skills medal after six months of practice was a proud ________.",
+            "verifyPrompt": "Rami applies to four firms instead of trusting just one. Which saying matches?",
             "verifyOptions": [
-              "daily traffic jam",
-              "personal achievement",
-              "broken ceramic cup",
-              "boring paper waste"
+              "Don't put eggs in one basket.",
+              "Good things come to those who wait.",
+              "Two heads are better than one.",
+              "Where there is smoke, there is fire."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — الأمثال اليومية والخبرات والترفيه الرقمي",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -4730,14 +4731,14 @@ export const CURRICULUM = {
               "Example: \"The quiet trainee gave the strongest speech!\""
             ],
             "spokenStarter": "Try saying: \"The quiet trainee gave the strongest speech!\"",
-            "verifyPrompt": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+            "verifyPrompt": "Finishing her first English presentation without notes was a big ________.",
             "verifyOptions": [
-              "A quiet weather report",
-              "A live cooking show",
-              "An exciting thriller",
-              "A math textbook page"
+              "appointment",
+              "achievement",
+              "interruption",
+              "requirement"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — الأمثال اليومية والخبرات والترفيه الرقمي",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -4752,14 +4753,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Please rinse empty milk bottles ________ with warm water before recycling them.",
+            "verifyPrompt": "Which TV genre uses real interviews and facts to explain history or science?",
             "verifyOptions": [
-              "thorough",
-              "noisy",
-              "thoroughly",
-              "careless"
+              "A comedy sitcom",
+              "A spy thriller",
+              "A family drama",
+              "A documentary"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الأمثال اليومية والخبرات والترفيه الرقمي",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -4767,9 +4768,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Do not risk one basket.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Compare streaming and cinema, then tie in one honest proverb.",
+          "List movie prices only without naming any leisure or benefit.",
+          "Repeat one proverb three times instead of sharing real views."
         ],
         "bestDecision": 0
       },
@@ -4800,113 +4801,113 @@ export const CURRICULUM = {
           "id": "S06_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #1",
-          "stem": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+          "stem": "The plain shop looks tiny outside, yet inside it shines. Which saying fits?",
           "options": [
-            "Do not risk one basket.",
-            "Judge books by covers.",
-            "Arrive late every day.",
-            "Never rest on weekends."
+            "Every cloud has a silver lining.",
+            "The early bird catches the worm.",
+            "Never judge a book by its cover.",
+            "Too many cooks spoil the broth."
           ],
-          "ans": 0,
-          "rationale": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+          "ans": 2,
+          "rationale": "'Never judge a book by its cover' warns that first appearances can hide real quality."
         },
         {
           "id": "S06_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #2",
-          "stem": "Winning the national skills medal after six months of practice was a proud ________.",
+          "stem": "Rami applies to four firms instead of trusting just one. Which saying matches?",
           "options": [
-            "daily traffic jam",
-            "personal achievement",
-            "broken ceramic cup",
-            "boring paper waste"
+            "Don't put eggs in one basket.",
+            "Good things come to those who wait.",
+            "Two heads are better than one.",
+            "Where there is smoke, there is fire."
           ],
-          "ans": 1,
-          "rationale": "An achievement is a meaningful goal reached through sustained effort and skill."
+          "ans": 0,
+          "rationale": "That proverb advises spreading risk across several options rather than relying on one plan."
         },
         {
           "id": "S06_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #3",
-          "stem": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+          "stem": "Finishing her first English presentation without notes was a big ________.",
           "options": [
-            "A quiet weather report",
-            "A live cooking show",
-            "An exciting thriller",
-            "A math textbook page"
+            "appointment",
+            "achievement",
+            "interruption",
+            "requirement"
           ],
-          "ans": 2,
-          "rationale": "Thrillers build excitement and suspense around mysteries, spies, or police investigations."
+          "ans": 1,
+          "rationale": "An achievement is a meaningful goal earned through steady practice and effort."
         },
         {
           "id": "S06_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #4",
-          "stem": "Please rinse empty milk bottles ________ with warm water before recycling them.",
+          "stem": "Which TV genre uses real interviews and facts to explain history or science?",
           "options": [
-            "thorough",
-            "noisy",
-            "thoroughly",
-            "careless"
+            "A comedy sitcom",
+            "A spy thriller",
+            "A family drama",
+            "A documentary"
           ],
-          "ans": 2,
-          "rationale": "Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
+          "ans": 3,
+          "rationale": "A documentary presents real events, people, and factual research rather than fiction."
         },
         {
           "id": "S06_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #5",
-          "stem": "The customer was upset, yet the helpdesk agent answered every question ________.",
+          "stem": "Mona arrived early and helped instead of making promises. Which saying fits?",
           "options": [
-            "polite",
-            "angry",
-            "loud",
-            "politely"
+            "Honesty is the best policy.",
+            "Laughter is the best medicine.",
+            "Cleanliness is next to godliness.",
+            "Actions speak louder than words."
           ],
           "ans": 3,
-          "rationale": "'Politely' is the adverb of manner showing respectful speaking behavior."
+          "rationale": "That saying means what people actually do matters more than what they merely promise."
         },
         {
           "id": "S06_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #6",
-          "stem": "If our study group ________ early tonight, we will review Unit 3 together.",
+          "stem": "After daily listening drills, the class showed clear ________ in pronunciation.",
           "options": [
-            "will finish dinner",
-            "finishes dinner",
-            "finished dinner",
-            "finishing dinner"
+            "restriction",
+            "cancellation",
+            "improvement",
+            "disagreement"
           ],
-          "ans": 1,
-          "rationale": "Singular collective subject 'group' in a first conditional 'if' clause takes present simple 'finishes'."
+          "ans": 2,
+          "rationale": "Improvement refers to getting noticeably better at a skill through continued work."
         },
         {
           "id": "S06_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #7",
-          "stem": "You ________ strained eyes if you stare at a bright laptop screen all night.",
+          "stem": "Before picking a movie tonight, let us watch the short two-minute ________.",
           "options": [
-            "will get",
-            "got yesterday",
-            "getting now",
-            "are got"
+            "trailer",
+            "chapter",
+            "episode",
+            "season"
           ],
           "ans": 0,
-          "rationale": "The main result clause of a first conditional uses 'will + base verb' ('will get')."
+          "rationale": "A trailer is a brief video preview that highlights scenes from an upcoming film."
         },
         {
           "id": "S06_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 44–50) • CLO 1.1, 2.2 • ROUND #8",
-          "stem": "________ left a blue notebook on the front desk; let us ask the instructor.",
+          "stem": "Many learners turn on English ________ so they can read fast dialogue clearly.",
           "options": [
-            "Anyone",
-            "Nowhere",
-            "Anything",
-            "Someone"
+            "channels",
+            "subtitles",
+            "controls",
+            "speakers"
           ],
-          "ans": 3,
-          "rationale": "In a positive statement referring to one unknown person, use 'Someone'."
+          "ans": 1,
+          "rationale": "Subtitles display written dialogue at the bottom of the screen to support understanding."
         }
       ],
       "slideRanges": {
@@ -5101,35 +5102,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Where should drivers turn left according to standard street navigation instructions?",
+            "label": "1. The cargo clinic stands directly across the street, ________ the main bank.",
             "opts": [
-              "Since three hours ago",
-              "At the traffic lights",
-              "By binge-watching TV"
+              "straight",
+              "opposite",
+              "turning"
             ],
             "best": 1
           },
           {
-            "label": "2. Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+            "label": "2. Oh, you dropped your shipping tags! Wait, I ________ pick them up.",
             "opts": [
-              "I hate riding lifts!",
-              "Beside the lift, thanks!",
-              "Who built this lift?"
+              "have",
+              "was",
+              "will"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. Which follow-up phrase neatly double-checks a direction before you start walking?",
+            "label": "3. Everything is booked: our unit ________ the port office at nine tomorrow.",
             "opts": [
-              "Just to confirm, turn right?",
-              "Could you repeat your name?",
-              "Is lunch ready at noon?"
+              "is visiting",
+              "has visited",
+              "will visits"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Visitors can navigate Jeddah Islamic Port with zero confusion.",
+        "trapNote": "Re-check 'will' instant offers versus 'be + V-ing' booked future plans."
       },
       "liveJigsaw": {
         "title": "Live Wayfinding + Weekend Plan Swap",
@@ -5140,7 +5141,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use active echo strategy.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"At the traffic lights\" and confirm with your team.",
+        "gapSummary": "Give landmark steps, echo-confirm turns, and share booked plans.",
         "roles": [
           {
             "key": "role_a",
@@ -5153,14 +5154,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (straight ahead, Just to confirm, We're meeting)."
             ],
             "spokenStarter": "Excuse me — Walk straight ahead; the clinic is opposite the bank.",
-            "verifyPrompt": "Where should drivers turn left according to standard street navigation instructions?",
+            "verifyPrompt": "To reach the clinic, walk past the bakery and turn right ________ the bank.",
             "verifyOptions": [
-              "At the traffic lights",
-              "Since three hours ago",
-              "By binge-watching TV",
-              "With much informations"
+              "on",
+              "at",
+              "by",
+              "to"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
             "stretchTrap": "will ('ll) + Base Verb (decided right now) — e.g. \"You dropped your files—I will pick them up!\"",
             "stretchAns": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
@@ -5176,14 +5177,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+            "verifyPrompt": "A guard says: 'Gate Four is behind the mosque.' Which reply echoes to confirm?",
             "verifyOptions": [
-              "I hate riding lifts!",
-              "Who built this lift?",
-              "Give me your salary!",
-              "Beside the lift, thanks!"
+              "The mosque looks quite tall!",
+              "Should I leave the gate now?",
+              "Behind the mosque, thank you!",
+              "Is Gate Four open tomorrow?"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -5198,14 +5199,14 @@ export const CURRICULUM = {
               "Example: \"Walk straight ahead; the clinic is opposite the bank.\""
             ],
             "spokenStarter": "Try saying: \"Walk straight ahead; the clinic is opposite the bank.\"",
-            "verifyPrompt": "Which follow-up phrase checks a direction before you start walking?",
+            "verifyPrompt": "Wait, your paper bag just tore! Stand still and I ________ grab a strong box.",
             "verifyOptions": [
-              "Where is the main cafe?",
-              "When does the bus leave?",
-              "Just to confirm, turn right?",
-              "How far is the station?"
+              "have",
+              "was",
+              "did",
+              "will"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -5220,12 +5221,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+            "verifyPrompt": "The tickets are printed: our team ________ the Jubail port manager next Monday.",
             "verifyOptions": [
-              "will",
-              "am",
-              "was",
-              "have"
+              "is meeting",
+              "was meeting",
+              "had met",
+              "is met"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
@@ -5235,11 +5236,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"At the traffic lights\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Name room numbers quickly without checking if the visitor heard.",
+          "Give landmark steps, echo-confirm turns, and share booked plans.",
+          "Use 'will' for every fixed dinner meeting booked last Tuesday."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -5268,113 +5269,113 @@ export const CURRICULUM = {
           "id": "S07_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "To reach the clinic, walk past the bakery and turn right ________ the bank.",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "on",
+            "at",
+            "by",
+            "to"
           ],
-          "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "ans": 1,
+          "rationale": "Use 'at' before a specific street point or building landmark when giving a turn instruction."
         },
         {
           "id": "S07_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "A guard says: 'Gate Four is behind the mosque.' Which reply echoes to confirm?",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "The mosque looks quite tall!",
+            "Should I leave the gate now?",
+            "Behind the mosque, thank you!",
+            "Is Gate Four open tomorrow?"
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 2,
+          "rationale": "Repeating the key landmark phrase 'Behind the mosque' confirms you heard the route accurately."
         },
         {
           "id": "S07_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+          "stem": "Wait, your paper bag just tore! Stand still and I ________ grab a strong box.",
           "options": [
-            "Never talk to me again.",
-            "I have eaten lunch already.",
-            "Just to confirm, turn right?",
-            "Bamboo grows very fast."
+            "have",
+            "was",
+            "did",
+            "will"
           ],
-          "ans": 2,
-          "rationale": "'Just to confirm, turn right?' politely verifies the turn direction."
+          "ans": 3,
+          "rationale": "Sudden helpful offers made at the moment of speaking use 'will' plus the base verb."
         },
         {
           "id": "S07_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+          "stem": "The tickets are printed: our team ________ the Jubail port manager next Monday.",
           "options": [
-            "will",
-            "am",
-            "was",
-            "have"
+            "is meeting",
+            "was meeting",
+            "had met",
+            "is met"
           ],
           "ans": 0,
-          "rationale": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
+          "rationale": "Present continuous ('is meeting') expresses a confirmed future plan with fixed arrangements."
         },
         {
           "id": "S07_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+          "stem": "You cannot miss the pharmacy because it sits directly ________ the metro exit.",
           "options": [
-            "will had",
-            "is having",
-            "has had yesterday",
-            "having"
+            "across from",
+            "next from",
+            "behind to",
+            "around of"
           ],
-          "ans": 1,
-          "rationale": "A pre-booked group dinner is a fixed future arrangement expressed with present continuous ('is having')."
+          "ans": 0,
+          "rationale": "'Across from' clearly locates a building on the opposite side of a street or plaza."
         },
         {
           "id": "S07_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Which noun means the final place or city someone is traveling toward?",
+          "stem": "Which polite line checks a spoken direction before you walk down the hall?",
           "options": [
-            "Their morning routine",
-            "Their facial expression",
-            "Their final destination",
-            "Their broken keyboard"
+            "Please walk to that door now.",
+            "Just to check, second door left?",
+            "Does anyone work on this floor?",
+            "Where is the main reception desk?"
           ],
-          "ans": 2,
-          "rationale": "A destination is the target place where a traveler or shipment is going."
+          "ans": 1,
+          "rationale": "Starting with 'Just to check' politely verifies the exact turn and door number."
         },
         {
           "id": "S07_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+          "stem": "Oh, the projector screen is blank. Give me a minute and I ________ restart it.",
           "options": [
-            "Tell me fast where",
-            "Why you stand near",
-            "Go straight right now",
-            "Excuse me, how do I"
+            "have",
+            "were",
+            "will",
+            "did"
           ],
-          "ans": 3,
-          "rationale": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+          "ans": 2,
+          "rationale": "Reacting right away to a sudden problem uses spontaneous 'will' with base verb 'restart'."
         },
         {
           "id": "S07_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 50–55) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+          "stem": "Look at our shared calendar: we ________ the supplier demo at two tomorrow.",
           "options": [
-            "fragile glass",
-            "straight ahead",
-            "since Monday",
-            "a little noise"
+            "were attending",
+            "had attended",
+            "are attended",
+            "are attending"
           ],
-          "ans": 1,
-          "rationale": "'Straight ahead' directs someone to continue forward in a line without turning."
+          "ans": 3,
+          "rationale": "Scheduled diary events use present continuous ('are attending') for fixed future arrangements."
         }
       ],
       "slideRanges": {
@@ -5565,35 +5566,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+            "label": "1. Your tablet battery is at two percent; I ________ a charger now.",
             "opts": [
-              "am",
-              "was",
-              "will"
+              "am brought",
+              "will brings",
+              "will bring"
             ],
             "best": 2
           },
           {
-            "label": "2. Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+            "label": "2. Walk ________ reception, and Lab Three is right across from the lift.",
             "opts": [
-              "is having",
-              "will had",
-              "has had yesterday"
+              "straight past",
+              "next behind",
+              "opposite from"
             ],
             "best": 0
           },
           {
-            "label": "3. Which noun means the final place or city someone is traveling toward?",
+            "label": "3. Which echo line checks that you heard the floor number clearly?",
             "opts": [
-              "Their final destination",
-              "Their morning routine",
-              "Their facial expression"
+              "Where is floor 2?",
+              "Floor two, right?",
+              "No floor number."
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Smooth offers and wayfinding for Riyadh Logistics Hub.",
+        "trapNote": "Re-check bare base verbs after 'will' and short echo confirmations."
       },
       "liveJigsaw": {
         "title": "Back-to-Back Map Relay & 'I'll Help!' Improv",
@@ -5604,7 +5605,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use future continuous plan.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"will\" and confirm with your team.",
+        "gapSummary": "Echo key spots and offer fast help with 'I will'.",
         "roles": [
           {
             "key": "role_a",
@@ -5617,14 +5618,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (straight past, opposite, got it)."
             ],
             "spokenStarter": "Excuse me — Your laptop is low—I'll bring a charger right now!",
-            "verifyPrompt": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+            "verifyPrompt": "You dropped your folder near the lift! Wait a moment; I ________ pick it up.",
             "verifyOptions": [
-              "will",
-              "am",
+              "have",
               "was",
-              "have"
+              "did",
+              "will"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
             "stretchTrap": "straight past / turn left at / opposite / next to — e.g. \"Go straight past reception; Lab 3 is opposite the lift.\"",
             "stretchAns": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
@@ -5640,12 +5641,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Everything is booked: our team ________ dinner at the seafront cafe tonight.",
+            "verifyPrompt": "Please call me at ten tomorrow because I ________ from the Jeddah office then.",
             "verifyOptions": [
-              "will had",
-              "is having",
-              "had gone",
-              "are have"
+              "was working then",
+              "will be working",
+              "am working now",
+              "had worked there"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
@@ -5662,14 +5663,14 @@ export const CURRICULUM = {
               "Example: \"Your laptop is low—I'll bring a charger right now!\""
             ],
             "spokenStarter": "Try saying: \"Your laptop is low—I'll bring a charger right now!\"",
-            "verifyPrompt": "Which noun means the final place or city someone is traveling toward?",
+            "verifyPrompt": "Go around the circular ________ and take the second exit toward the harbor.",
             "verifyOptions": [
-              "Their morning routine",
-              "Their facial expression",
-              "Their final destination",
-              "Their broken keyboard"
+              "roundabout",
+              "crossroads",
+              "pavement",
+              "platform"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -5684,14 +5685,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+            "verifyPrompt": "A dispatcher says: 'Unload at Bay Nine.' How do you confirm the exact bay?",
             "verifyOptions": [
-              "Tell me fast where",
-              "Why you stand near",
-              "Go straight right now",
-              "Excuse me, how do I"
+              "Bay Nine is near Gate Two.",
+              "Please call the next driver.",
+              "So, Bay Nine for unloading?",
+              "When does Bay Nine open?"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -5699,11 +5700,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'I will' for quick offers made right now.",
-          "Use 'I am going to' for sudden unplanned offers.",
-          "Give directions once without checking if the guest followed."
+          "Give past-tense directions and pause on the map key.",
+          "Use 'was going' for sudden help offers at the desk.",
+          "Echo key spots and offer fast help with 'I will'."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -5732,113 +5733,113 @@ export const CURRICULUM = {
           "id": "S08_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+          "stem": "You dropped your folder near the lift! Wait a moment; I ________ pick it up.",
           "options": [
-            "will",
-            "am",
+            "have",
             "was",
-            "have"
+            "did",
+            "will"
           ],
-          "ans": 0,
-          "rationale": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
+          "ans": 3,
+          "rationale": "An immediate decision to help right now uses spontaneous 'will' before the base verb."
         },
         {
           "id": "S08_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+          "stem": "Please call me at ten tomorrow because I ________ from the Jeddah office then.",
           "options": [
-            "will had",
-            "is having",
-            "has had yesterday",
-            "having"
+            "was working then",
+            "will be working",
+            "am working now",
+            "had worked there"
           ],
           "ans": 1,
-          "rationale": "A pre-booked group dinner is a fixed future arrangement expressed with present continuous ('is having')."
+          "rationale": "Future continuous ('will be working') describes an action in progress at a specific future time."
         },
         {
           "id": "S08_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Which noun means the final place or city someone is traveling toward?",
+          "stem": "Go around the circular ________ and take the second exit toward the harbor.",
           "options": [
-            "Their morning routine",
-            "Their facial expression",
-            "Their final destination",
-            "Their broken keyboard"
+            "roundabout",
+            "crossroads",
+            "pavement",
+            "platform"
           ],
-          "ans": 2,
-          "rationale": "A destination is the target place where a traveler or shipment is going."
+          "ans": 0,
+          "rationale": "A roundabout is the circular road junction where drivers choose a numbered exit."
         },
         {
           "id": "S08_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+          "stem": "A dispatcher says: 'Unload at Bay Nine.' How do you confirm the exact bay?",
           "options": [
-            "Tell me fast where",
-            "Why you stand near",
-            "Go straight right now",
-            "Excuse me, how do I"
+            "Bay Nine is near Gate Two.",
+            "Please call the next driver.",
+            "So, Bay Nine for unloading?",
+            "When does Bay Nine open?"
           ],
-          "ans": 3,
-          "rationale": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+          "ans": 2,
+          "rationale": "Echoing 'Bay Nine for unloading?' double-checks the number and task before moving cargo."
         },
         {
           "id": "S08_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+          "stem": "I hear the reception phone ringing again. Stay seated; I ________ answer it.",
           "options": [
-            "fragile glass",
-            "straight ahead",
-            "since Monday",
-            "a little noise"
+            "have",
+            "did",
+            "will",
+            "was"
           ],
-          "ans": 1,
-          "rationale": "'Straight ahead' directs someone to continue forward in a line without turning."
+          "ans": 2,
+          "rationale": "Responding instantly to a ringing phone uses spontaneous 'will' with 'answer'."
         },
         {
           "id": "S08_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "This time next Tuesday, our graduates ________ for the evening ceremony.",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "were preparing",
+            "have prepared",
+            "are prepared",
+            "will be preparing"
           ],
-          "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "ans": 3,
+          "rationale": "Time cue 'this time next Tuesday' triggers future continuous 'will be preparing'."
         },
         {
           "id": "S08_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "The visitor parking lot is right ________ the main lobby for quick check-in.",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "past of",
+            "next to",
+            "over at",
+            "near to"
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 1,
+          "rationale": "'Next to' shows two places sitting immediately side by side."
         },
         {
           "id": "S08_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 55–59) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+          "stem": "Which echo question checks the number of streets before you turn right?",
           "options": [
-            "Never talk to me again.",
-            "I have eaten lunch already.",
-            "Just to confirm, turn right?",
-            "Bamboo grows very fast."
+            "Two blocks, then turn right?",
+            "Two blocks feel quite long.",
+            "Should I stop at the bank?",
+            "Did you see the road sign?"
           ],
-          "ans": 2,
-          "rationale": "'Just to confirm, turn right?' politely verifies the turn direction."
+          "ans": 0,
+          "rationale": "Repeating 'Two blocks, then turn right?' confirms the exact distance before turning."
         }
       ],
       "slideRanges": {
@@ -6058,35 +6059,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Please add ________ cold water to the jug; the room feels warm today.",
+            "label": "1. Which sentence uses a mental state verb correctly in a briefing?",
             "opts": [
-              "a few",
-              "several",
-              "a little"
+              "I know this rule well.",
+              "I knowing this rule now.",
+              "I am knowing this rule."
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. Which sentence avoids the common uncountable plural trap in business writing?",
+            "label": "2. Tariq looks tired because he ________ crates since six this morning.",
             "opts": [
-              "We found three informations.",
-              "We found useful information.",
-              "We found many informations."
+              "is been loading",
+              "has been loading",
+              "was been loading"
             ],
             "best": 1
           },
           {
-            "label": "3. Families walk safely without cars inside downtown ________ lined with cafes.",
+            "label": "3. Our Dammam branch has trained new clerks ________ early January.",
             "opts": [
-              "pedestrian zones",
-              "highway roundabouts",
-              "exhaust fumes"
+              "from",
+              "for",
+              "since"
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Solid tense control and body-language cues at Dammam Port.",
+        "trapNote": "Re-check stative verbs without '-ing' and 'since' versus 'for' time markers."
       },
       "liveJigsaw": {
         "title": "Experience & Body-Language Interview",
@@ -6097,7 +6098,7 @@ export const CURRICULUM = {
           "Sure! At Dammam Port, we usually use simple vs. continuous.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"a little\" and confirm with your team.",
+        "gapSummary": "Mix routines, 'for/since' counts, and warm eye contact.",
         "roles": [
           {
             "key": "role_a",
@@ -6110,12 +6111,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (have been studying, since, for)."
             ],
             "spokenStarter": "Excuse me — Warm eye contact and smiles build instant trust.",
-            "verifyPrompt": "Please add ________ cold water to the jug; the room feels warm today.",
+            "verifyPrompt": "During meetings, sitting upright with relaxed shoulders shows open, confident ________.",
             "verifyOptions": [
-              "a few",
-              "a little",
-              "several",
-              "many"
+              "gesture",
+              "posture",
+              "accent",
+              "rhythm"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — لغة الجسد والمضارع التام والمضارع التام المستمر",
@@ -6133,14 +6134,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which sentence avoids the common uncountable plural trap in business writing?",
+            "verifyPrompt": "Choose the sentence that uses a stative verb accurately in present time.",
             "verifyOptions": [
-              "We found three informations.",
-              "We found many informations.",
-              "We found useful information.",
-              "We found several informations."
+              "I understand your plan.",
+              "I am understanding your plan.",
+              "I understanding your plan now.",
+              "I was understand your plan."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — لغة الجسد والمضارع التام والمضارع التام المستمر",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -6155,12 +6156,12 @@ export const CURRICULUM = {
               "Example: \"Warm eye contact and smiles build instant trust.\""
             ],
             "spokenStarter": "Try saying: \"Warm eye contact and smiles build instant trust.\"",
-            "verifyPrompt": "Families walk safely without cars inside downtown ________ lined with cafes.",
+            "verifyPrompt": "Our Riyadh team has ________ four customer surveys since the start of May.",
             "verifyOptions": [
-              "highway roundabouts",
-              "exhaust fumes",
-              "horror thrillers",
-              "pedestrian zones"
+              "completing",
+              "completes",
+              "complete",
+              "completed"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — لغة الجسد والمضارع التام والمضارع التام المستمر",
@@ -6177,14 +6178,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Waving your hand or nodding your head without speaking is an example of a ________.",
+            "verifyPrompt": "Ali's hands are dusty because he ________ cargo pallets for two straight hours.",
             "verifyOptions": [
-              "written contract",
-              "subway ticket",
-              "monthly salary",
-              "non-verbal gesture"
+              "was stacking then",
+              "had stacked before",
+              "has been stacking",
+              "is being stacked"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — لغة الجسد والمضارع التام والمضارع التام المستمر",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -6192,11 +6193,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use present simple for habits and continuous for now.",
-          "Use present continuous for every regular daily shift habit.",
-          "Skip time words when talking about past work experience."
+          "Use '-ing' forms with 'know' and 'believe' during class.",
+          "Mix routines, 'for/since' counts, and warm eye contact.",
+          "Pair 'since' with counted durations like 'three full hours'."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -6225,113 +6226,113 @@ export const CURRICULUM = {
           "id": "S09_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "Please add ________ cold water to the jug; the room feels warm today.",
+          "stem": "During meetings, sitting upright with relaxed shoulders shows open, confident ________.",
           "options": [
-            "a few",
-            "a little",
-            "several",
-            "many"
+            "gesture",
+            "posture",
+            "accent",
+            "rhythm"
           ],
           "ans": 1,
-          "rationale": "Uncountable noun 'water' pairs with 'a little', never countable quantifiers ('a few, several, many')."
+          "rationale": "Posture refers to how a person holds their body while sitting or standing."
         },
         {
           "id": "S09_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Which sentence avoids the common uncountable plural trap in business writing?",
+          "stem": "Choose the sentence that uses a stative verb accurately in present time.",
           "options": [
-            "We found three informations.",
-            "We found many informations.",
-            "We found useful information.",
-            "We found several informations."
+            "I understand your plan.",
+            "I am understanding your plan.",
+            "I understanding your plan now.",
+            "I was understand your plan."
           ],
-          "ans": 2,
-          "rationale": "'Information' is strictly uncountable in English and never takes plural '-s' or 'many/several'."
+          "ans": 0,
+          "rationale": "Stative verb 'understand' describes a mental state, so it uses present simple."
         },
         {
           "id": "S09_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "Families walk safely without cars inside downtown ________ lined with cafes.",
+          "stem": "Our Riyadh team has ________ four customer surveys since the start of May.",
           "options": [
-            "highway roundabouts",
-            "exhaust fumes",
-            "horror thrillers",
-            "pedestrian zones"
+            "completing",
+            "completes",
+            "complete",
+            "completed"
           ],
           "ans": 3,
-          "rationale": "Pedestrian zones are car-free street areas dedicated exclusively to people on foot."
+          "rationale": "Present perfect simple combines 'has' with past participle 'completed' to report results."
         },
         {
           "id": "S09_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Waving your hand or nodding your head without speaking is an example of a ________.",
+          "stem": "Ali's hands are dusty because he ________ cargo pallets for two straight hours.",
           "options": [
-            "written contract",
-            "subway ticket",
-            "monthly salary",
-            "non-verbal gesture"
+            "was stacking then",
+            "had stacked before",
+            "has been stacking",
+            "is being stacked"
           ],
-          "ans": 3,
-          "rationale": "A gesture is a body, hand, or head movement that communicates meaning without words."
+          "ans": 2,
+          "rationale": "Present perfect continuous ('has been stacking') highlights ongoing effort behind a visible result."
         },
         {
           "id": "S09_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #5",
-          "stem": "Choose the accurate sentence using a stative verb in a workplace conversation.",
+          "stem": "Tightly ________ arms and a turned shoulder often signal doubt or defensiveness.",
           "options": [
-            "I am believing this plan.",
-            "I believe this plan works.",
-            "I believing this plan now.",
-            "I was believe this plan."
+            "relaxed",
+            "opened",
+            "lowered",
+            "crossed"
           ],
-          "ans": 1,
-          "rationale": "Mental-state verb 'believe' is stative and uses present simple rather than continuous '-ing'."
+          "ans": 3,
+          "rationale": "Crossed arms are a classic closed body-language cue showing discomfort or resistance."
         },
         {
           "id": "S09_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #6",
-          "stem": "Hamad normally drives to class, ________ today he is riding the new metro.",
+          "stem": "Mona usually works in Dammam, but right now she ________ at Yanbu Port.",
           "options": [
-            "but right now",
-            "every single day",
-            "since five years",
-            "already twice"
+            "is working",
+            "was working",
+            "had worked",
+            "has worked"
           ],
           "ans": 0,
-          "rationale": "'Normally drives' (routine) contrasts with temporary present continuous ('today / right now he is riding')."
+          "rationale": "Routine present simple contrasts with a temporary continuous action ('is working') happening right now."
         },
         {
           "id": "S09_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #7",
-          "stem": "Our quality team has ________ three safety audits at the warehouse this month.",
+          "stem": "Has the supervisor ________ the revised truck schedule to the night team yet?",
           "options": [
-            "already complete",
-            "already completing",
-            "already completes",
-            "already completed"
+            "emailing",
+            "emailed",
+            "emails",
+            "email"
           ],
-          "ans": 3,
-          "rationale": "Present perfect ('has + past participle') requires V3 'completed' to report finished results."
+          "ans": 1,
+          "rationale": "In a present perfect question with 'has' and 'yet', use past participle 'emailed'."
         },
         {
           "id": "S09_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 59–67) • CLO 1.1, 2.1, 2.2 • ROUND #8",
-          "stem": "Nadia's eyes look red because she ________ shipping tables since seven o'clock.",
+          "stem": "How long ________ the trainees been practicing the safety dialogue in Room Four?",
           "options": [
-            "is check",
-            "checked since",
-            "has been checking",
-            "have checking"
+            "were",
+            "does",
+            "have",
+            "been"
           ],
           "ans": 2,
-          "rationale": "Present perfect continuous ('has been checking') explains a visible present result from ongoing effort since 7:00."
+          "rationale": "Plural subject 'the trainees' forms a present perfect continuous question with 'have'."
         }
       ],
       "slideRanges": {
@@ -6527,35 +6528,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Waving your hand or nodding your head without speaking is an example of a ________.",
+            "label": "1. There is ________ street noise near the quiet Yanbu corniche today.",
             "opts": [
-              "written contract",
-              "non-verbal gesture",
-              "subway ticket"
+              "very few",
+              "very little",
+              "several new"
             ],
             "best": 1
           },
           {
-            "label": "2. Choose the accurate sentence using a stative verb in a workplace conversation.",
+            "label": "2. Pick the correct note about tips shared by the port team.",
             "opts": [
-              "I am believing this plan.",
-              "I believe this plan works.",
-              "I believing this plan now."
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Hamad normally drives to class, ________ today he is riding the new metro.",
-            "opts": [
-              "but right now",
-              "every single day",
-              "since five years"
+              "We shared useful advice.",
+              "We shared many advices.",
+              "We shared several advices."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Which city zone keeps cars out so families can walk safely?",
+            "opts": [
+              "A highway lane",
+              "A busy roundabout",
+              "A pedestrian zone"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Clean quantifiers for describing Yanbu Industrial City.",
+        "trapNote": "Re-check count versus non-count nouns like noise, traffic, and advice."
       },
       "liveJigsaw": {
         "title": "Saudi City Spot Tour & Trivia Challenge",
@@ -6566,7 +6567,7 @@ export const CURRICULUM = {
           "Sure! At Yanbu Industrial City, we usually use non-count nouns.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"non-verbal gesture\" and confirm with your team.",
+        "gapSummary": "Match 'a few' with count nouns and 'a little' properly.",
         "roles": [
           {
             "key": "role_a",
@@ -6579,14 +6580,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (pedestrian zone, a lot of, very little)."
             ],
             "spokenStarter": "Excuse me — There are several museums and a few quiet parks.",
-            "verifyPrompt": "Waving your hand or nodding your head without speaking is an example of a ________.",
+            "verifyPrompt": "Only ________ spare pallets remain near Dock Two after the afternoon shipment.",
             "verifyOptions": [
-              "written contract",
-              "subway ticket",
-              "monthly salary",
-              "non-verbal gesture"
+              "a little",
+              "too much",
+              "a few",
+              "very much"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — محددات الكمية (Quantifiers) ووصف المدن السعودية",
             "stretchTrap": "a lot of • some • any • almost no + Count/Non-Count — e.g. \"There is almost no wind and a lot of history.\"",
             "stretchAns": "A gesture is a body, hand, or head movement that communicates meaning without words."
@@ -6602,14 +6603,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Choose the accurate sentence using a stative verb in a workplace conversation.",
+            "verifyPrompt": "Which workplace phrase uses the non-count noun 'equipment' without an error?",
             "verifyOptions": [
-              "I am believing this plan.",
-              "I believe this plan works.",
-              "I believing this plan now.",
-              "I was believe this plan."
+              "many new equipments",
+              "few new equipments",
+              "one new equipment",
+              "much new equipment"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — محددات الكمية (Quantifiers) ووصف المدن السعودية",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -6624,14 +6625,14 @@ export const CURRICULUM = {
               "Example: \"There are several museums and a few quiet parks.\""
             ],
             "spokenStarter": "Try saying: \"There are several museums and a few quiet parks.\"",
-            "verifyPrompt": "Hamad normally drives to class, ________ today he is riding the new metro.",
+            "verifyPrompt": "Do not rush; we still have ________ time to review both shipping charts today.",
             "verifyOptions": [
-              "but right now",
-              "every single day",
-              "since five years",
-              "already twice"
+              "several",
+              "plenty of",
+              "a couple",
+              "a number"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — محددات الكمية (Quantifiers) ووصف المدن السعودية",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -6646,14 +6647,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Our quality team has ________ three safety audits at the warehouse this month.",
+            "verifyPrompt": "Families enjoy cool evening walks along the seafront ________ in Jeddah and Dammam.",
             "verifyOptions": [
-              "already complete",
-              "already completing",
-              "already completes",
-              "already completed"
+              "corniche",
+              "harbor",
+              "terminal",
+              "highway"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — محددات الكمية (Quantifiers) ووصف المدن السعودية",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -6661,9 +6662,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'a little' for uncountable and 'a few' for plural.",
-          "Use 'a few' with uncountable nouns like water or noise.",
-          "Use 'many' with uncountable nouns like traffic or sun."
+          "Match 'a few' with count nouns and 'a little' properly.",
+          "Add plural '-s' to words like 'traffic', 'noise', and 'advice'.",
+          "Pair 'many' with uncountable words like 'water' and 'sunlight'."
         ],
         "bestDecision": 0
       },
@@ -6694,113 +6695,113 @@ export const CURRICULUM = {
           "id": "S10_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #1",
-          "stem": "Waving your hand or nodding your head without speaking is an example of a ________.",
+          "stem": "Only ________ spare pallets remain near Dock Two after the afternoon shipment.",
           "options": [
-            "written contract",
-            "subway ticket",
-            "monthly salary",
-            "non-verbal gesture"
+            "a little",
+            "too much",
+            "a few",
+            "very much"
           ],
-          "ans": 3,
-          "rationale": "A gesture is a body, hand, or head movement that communicates meaning without words."
+          "ans": 2,
+          "rationale": "Plural countable noun 'pallets' requires the countable quantifier 'a few'."
         },
         {
           "id": "S10_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #2",
-          "stem": "Choose the accurate sentence using a stative verb in a workplace conversation.",
+          "stem": "Which workplace phrase uses the non-count noun 'equipment' without an error?",
           "options": [
-            "I am believing this plan.",
-            "I believe this plan works.",
-            "I believing this plan now.",
-            "I was believe this plan."
+            "many new equipments",
+            "few new equipments",
+            "one new equipment",
+            "much new equipment"
           ],
-          "ans": 1,
-          "rationale": "Mental-state verb 'believe' is stative and uses present simple rather than continuous '-ing'."
+          "ans": 3,
+          "rationale": "'Equipment' is uncountable in English, so it takes 'much' and never a plural '-s'."
         },
         {
           "id": "S10_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #3",
-          "stem": "Hamad normally drives to class, ________ today he is riding the new metro.",
+          "stem": "Do not rush; we still have ________ time to review both shipping charts today.",
           "options": [
-            "but right now",
-            "every single day",
-            "since five years",
-            "already twice"
+            "several",
+            "plenty of",
+            "a couple",
+            "a number"
           ],
-          "ans": 0,
-          "rationale": "'Normally drives' (routine) contrasts with temporary present continuous ('today / right now he is riding')."
+          "ans": 1,
+          "rationale": "'Plenty of' is a universal quantifier that works smoothly before non-count 'time'."
         },
         {
           "id": "S10_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #4",
-          "stem": "Our quality team has ________ three safety audits at the warehouse this month.",
+          "stem": "Families enjoy cool evening walks along the seafront ________ in Jeddah and Dammam.",
           "options": [
-            "already complete",
-            "already completing",
-            "already completes",
-            "already completed"
+            "corniche",
+            "harbor",
+            "terminal",
+            "highway"
           ],
-          "ans": 3,
-          "rationale": "Present perfect ('has + past participle') requires V3 'completed' to report finished results."
+          "ans": 0,
+          "rationale": "A corniche is a scenic coastal walkway built beside the sea for leisure and views."
         },
         {
           "id": "S10_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #5",
-          "stem": "Nadia's eyes look red because she ________ shipping tables since seven o'clock.",
+          "stem": "The city opened ________ modern metro stations near offices and colleges last year.",
           "options": [
-            "is check",
-            "checked since",
-            "has been checking",
-            "have checking"
+            "little",
+            "several",
+            "much",
+            "less"
           ],
-          "ans": 2,
-          "rationale": "Present perfect continuous ('has been checking') explains a visible present result from ongoing effort since 7:00."
+          "ans": 1,
+          "rationale": "Countable plural noun 'stations' matches 'several', not non-count quantifiers."
         },
         {
           "id": "S10_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #6",
-          "stem": "We have known our English instructor ________ the start of Trimester 1.",
+          "stem": "My mentor gave me ________ helpful advice before my first client call.",
           "options": [
-            "since",
-            "for",
-            "ago",
-            "during"
+            "a few",
+            "many",
+            "several",
+            "a little"
           ],
-          "ans": 0,
-          "rationale": "Use 'since' before an exact starting point in time ('the start of Trimester 1') with present perfect."
+          "ans": 3,
+          "rationale": "'Advice' is uncountable, so it pairs with 'a little' rather than 'a few' or 'many'."
         },
         {
           "id": "S10_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #7",
-          "stem": "Please add ________ cold water to the jug; the room feels warm today.",
+          "stem": "Make sure every table has ________ brochures and pens for the arriving guests.",
           "options": [
-            "a few",
-            "a little",
-            "several",
-            "many"
+            "enough",
+            "much",
+            "little",
+            "less"
           ],
-          "ans": 1,
-          "rationale": "Uncountable noun 'water' pairs with 'a little', never countable quantifiers ('a few, several, many')."
+          "ans": 0,
+          "rationale": "Universal quantifier 'enough' works before plural count nouns like 'brochures and pens'."
         },
         {
           "id": "S10_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–74) • CLO 1.1, 2.1, 3.1 • ROUND #8",
-          "stem": "Which sentence avoids the common uncountable plural trap in business writing?",
+          "stem": "Visitors tour preserved coral-stone houses and museums inside the ________ district.",
           "options": [
-            "We found three informations.",
-            "We found many informations.",
-            "We found useful information.",
-            "We found several informations."
+            "industrial",
+            "commercial",
+            "historic",
+            "suburban"
           ],
           "ans": 2,
-          "rationale": "'Information' is strictly uncountable in English and never takes plural '-s' or 'many/several'."
+          "rationale": "A historic district preserves traditional architecture and cultural landmarks from earlier eras."
         }
       ],
       "slideRanges": {
@@ -6995,35 +6996,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "label": "1. Which word names the hotels and guest rooms booked for a trip?",
             "opts": [
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Do not risk one basket."
+              "accommodation",
+              "reservation",
+              "itinerary"
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. After sharing one app benefit, which linker adds a fair drawback?",
+            "opts": [
+              "For the same reason,",
+              "In addition to that,",
+              "On the other hand,"
             ],
             "best": 2
           },
           {
-            "label": "2. Winning the national skills medal after six months of practice was a proud ________.",
+            "label": "3. What order builds a balanced, persuasive workplace app review?",
             "opts": [
-              "personal achievement",
-              "daily traffic jam",
-              "broken ceramic cup"
+              "Verdict, pros, then title",
+              "Intro, pros/cons, verdict",
+              "Cons only, then greeting"
             ],
-            "best": 0
-          },
-          {
-            "label": "3. Which film genre features detectives, fast chases, and suspenseful plot twists?",
-            "opts": [
-              "An exciting thriller",
-              "A quiet weather report",
-              "A live cooking show"
-            ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Balanced travel and review language for NEOM Green Port.",
+        "trapNote": "Re-check travel nouns and the exact contrast phrase 'On the other hand,'."
       },
       "liveJigsaw": {
         "title": "Workplace App Debate & Travel Recommendation",
@@ -7034,7 +7035,7 @@ export const CURRICULUM = {
           "Sure! At NEOM Green Port, we usually use journey planning lexis.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"Do not risk one basket.\" and confirm with your team.",
+        "gapSummary": "Share pros, add 'On the other hand', and close cleanly.",
         "roles": [
           {
             "key": "role_a",
@@ -7047,12 +7048,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (One good thing is, On the other hand, I see what you mean)."
             ],
             "spokenStarter": "Excuse me — Overall, I recommend this app to busy students.",
-            "verifyPrompt": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "verifyPrompt": "What belongs in the final sentence of a helpful restaurant or hotel review?",
             "verifyOptions": [
-              "Do not risk one basket.",
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Never rest on weekends."
+              "A clear recommendation",
+              "A short menu summary",
+              "A full price table",
+              "A blank street address"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — كتابة المراجعات (Reviews) وموازنة الإيجابيات والسلبيات",
@@ -7070,12 +7071,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Winning the national skills medal after six months of practice was a proud ________.",
+            "verifyPrompt": "Please arrive two hours before ________ so security screening feels calm.",
             "verifyOptions": [
-              "daily traffic jam",
-              "personal achievement",
-              "broken ceramic cup",
-              "boring paper waste"
+              "arrival",
+              "departure",
+              "transit",
+              "luggage"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — كتابة المراجعات (Reviews) وموازنة الإيجابيات والسلبيات",
@@ -7092,12 +7093,12 @@ export const CURRICULUM = {
               "Example: \"Overall, I recommend this app to busy students.\""
             ],
             "spokenStarter": "Try saying: \"Overall, I recommend this app to busy students.\"",
-            "verifyPrompt": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+            "verifyPrompt": "The coastal hotel is clean and calm. ________, the bus ride takes forty minutes.",
             "verifyOptions": [
-              "A quiet weather report",
-              "A live cooking show",
-              "An exciting thriller",
-              "A math textbook page"
+              "Besides",
+              "Therefore",
+              "However",
+              "Indeed"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — كتابة المراجعات (Reviews) وموازنة الإيجابيات والسلبيات",
@@ -7114,12 +7115,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+            "verifyPrompt": "At kickoff, which term names the fixed date when a team task must finish?",
             "verifyOptions": [
-              "Tell me fast where",
-              "Why you stand near",
-              "Go straight right now",
-              "Excuse me, how do I"
+              "An agenda",
+              "A budget",
+              "A draft",
+              "A deadline"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — كتابة المراجعات (Reviews) وموازنة الإيجابيات والسلبيات",
@@ -7129,11 +7130,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Do not risk one basket.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "List only app flaws and skip giving a clear recommendation.",
+          "Praise one trip spot while skipping hotel and route details.",
+          "Share pros, add 'On the other hand', and close cleanly."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -7162,113 +7163,113 @@ export const CURRICULUM = {
           "id": "S11_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #1",
-          "stem": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+          "stem": "What belongs in the final sentence of a helpful restaurant or hotel review?",
           "options": [
-            "Do not risk one basket.",
-            "Judge books by covers.",
-            "Arrive late every day.",
-            "Never rest on weekends."
+            "A clear recommendation",
+            "A short menu summary",
+            "A full price table",
+            "A blank street address"
           ],
           "ans": 0,
-          "rationale": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+          "rationale": "A persuasive review ends with a clear recommendation stating who should visit."
         },
         {
           "id": "S11_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #2",
-          "stem": "Winning the national skills medal after six months of practice was a proud ________.",
+          "stem": "Please arrive two hours before ________ so security screening feels calm.",
           "options": [
-            "daily traffic jam",
-            "personal achievement",
-            "broken ceramic cup",
-            "boring paper waste"
+            "arrival",
+            "departure",
+            "transit",
+            "luggage"
           ],
           "ans": 1,
-          "rationale": "An achievement is a meaningful goal reached through sustained effort and skill."
+          "rationale": "'Departure' is the scheduled time when a flight, train, or ferry leaves."
         },
         {
           "id": "S11_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #3",
-          "stem": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+          "stem": "The coastal hotel is clean and calm. ________, the bus ride takes forty minutes.",
           "options": [
-            "A quiet weather report",
-            "A live cooking show",
-            "An exciting thriller",
-            "A math textbook page"
+            "Besides",
+            "Therefore",
+            "However",
+            "Indeed"
           ],
           "ans": 2,
-          "rationale": "Thrillers build excitement and suspense around mysteries, spies, or police investigations."
+          "rationale": "'However' introduces a balanced drawback after stating a positive point."
         },
         {
           "id": "S11_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #4",
-          "stem": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+          "stem": "At kickoff, which term names the fixed date when a team task must finish?",
           "options": [
-            "Tell me fast where",
-            "Why you stand near",
-            "Go straight right now",
-            "Excuse me, how do I"
+            "An agenda",
+            "A budget",
+            "A draft",
+            "A deadline"
           ],
           "ans": 3,
-          "rationale": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+          "rationale": "A deadline sets the fixed finish date so every team member delivers tasks on time."
         },
         {
           "id": "S11_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #5",
-          "stem": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+          "stem": "Guests praised the hotel's ________ location right beside the central train hall.",
           "options": [
-            "fragile glass",
-            "straight ahead",
-            "since Monday",
-            "a little noise"
+            "careless",
+            "crowded",
+            "convenient",
+            "delayed"
           ],
-          "ans": 1,
-          "rationale": "'Straight ahead' directs someone to continue forward in a line without turning."
+          "ans": 2,
+          "rationale": "'Convenient' describes a place that saves time and is easy to reach."
         },
         {
           "id": "S11_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #6",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "The tour package includes a Saturday morning ________ to the desert oasis.",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "excursion",
+            "departure",
+            "brochure",
+            "direction"
           ],
           "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "rationale": "An excursion is a short organized day trip to see an interesting place."
         },
         {
           "id": "S11_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #7",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "________ the seafood prices were high, every guest loved the fresh grill.",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "Because",
+            "Although",
+            "Therefore",
+            "Moreover"
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 1,
+          "rationale": "'Although' connects an expected drawback directly with a contrasting positive opinion."
         },
         {
           "id": "S11_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–80) • CLO 1.2, 2.2, 3.1 • ROUND #8",
-          "stem": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+          "stem": "Good team leaders ________ early so nobody repeats the same slide twice.",
           "options": [
-            "Never talk to me again.",
-            "I have eaten lunch already.",
-            "Just to confirm, turn right?",
-            "Bamboo grows very fast."
+            "skip meetings",
+            "hide drafts",
+            "delay checks",
+            "assign roles"
           ],
-          "ans": 2,
-          "rationale": "'Just to confirm, turn right?' politely verifies the turn direction."
+          "ans": 3,
+          "rationale": "Assigning clear roles divides tasks fairly and prevents duplicated work at launch."
         }
       ],
       "slideRanges": {
@@ -7459,35 +7460,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. A visitor stops you near the gate. Which question asks for the clinic politely?",
+            "label": "1. Our three-day AlUla ________ lists exact stops, times, and desert tours.",
             "opts": [
-              "Tell me fast where",
-              "Why you stand near",
-              "Excuse me, how do I"
+              "opinion",
+              "cuisine",
+              "itinerary"
             ],
             "best": 2
           },
           {
-            "label": "2. Walk ________ past the cafeteria, and you will see Hall B on your right.",
+            "label": "2. Walking paths offer many shops and ________ traffic noise at night.",
             "opts": [
-              "fragile glass",
-              "straight ahead",
-              "since Monday"
+              "very few",
+              "very little",
+              "several new"
             ],
             "best": 1
           },
           {
-            "label": "3. Where should drivers turn left according to standard street navigation instructions?",
+            "label": "3. Which opener closes a destination review with a clear final verdict?",
             "opts": [
-              "At the traffic lights",
-              "Since three hours ago",
-              "By binge-watching TV"
+              "Overall, I advise",
+              "Next, I highlight",
+              "First, I describe"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your destination pitch works well at Madinah Airport Cargo.",
+        "trapNote": "Re-check pairing 'very little' with non-count nouns and closing with 'Overall,'."
       },
       "liveJigsaw": {
         "title": "60s Saudi Destination Pitch & Service Shark Tank",
@@ -7498,7 +7499,7 @@ export const CURRICULUM = {
           "Sure! At Madinah Airport Cargo, we usually use count vs. non-count.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"Excuse me, how do I\" and confirm with your team.",
+        "gapSummary": "Combine trip details, quantifiers, a fair con, and a final verdict.",
         "roles": [
           {
             "key": "role_a",
@@ -7511,14 +7512,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (One good thing, On the other hand, I see what you mean)."
             ],
             "spokenStarter": "Excuse me — There are many cafes and very little noise along the path.",
-            "verifyPrompt": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+            "verifyPrompt": "A guest asks for a five-day Abha plan showing daily stops and hotel nights. Which term fits?",
             "verifyOptions": [
-              "Tell me fast where",
-              "Why you stand near",
-              "Go straight right now",
-              "Excuse me, how do I"
+              "Hotel booking",
+              "Flight refund",
+              "Trip itinerary",
+              "Group passport"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — عرض الوجهات السعودية ومشروع الوحدة (المرحلة الأولى)",
             "stretchTrap": "On the other hand, + Clause — e.g. \"Prices are reasonable; on the other hand, parking is tight.\"",
             "stretchAns": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
@@ -7534,14 +7535,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+            "verifyPrompt": "Which sentence uses a quantifier correctly with a non-count noun in a travel tip?",
             "verifyOptions": [
-              "fragile glass",
-              "straight ahead",
-              "since Monday",
-              "a little noise"
+              "Bring a little warm clothing.",
+              "Bring too many warm clothing.",
+              "Bring a couple warm clothing.",
+              "Bring several warm clothings."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — عرض الوجهات السعودية ومشروع الوحدة (المرحلة الأولى)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -7556,14 +7557,14 @@ export const CURRICULUM = {
               "Example: \"There are many cafes and very little noise along the path.\""
             ],
             "spokenStarter": "Try saying: \"There are many cafes and very little noise along the path.\"",
-            "verifyPrompt": "Where should drivers turn left according to standard street navigation instructions?",
+            "verifyPrompt": "Our hotel sits two minutes on foot from Jeddah Corniche. Which idiom matches best?",
             "verifyOptions": [
-              "At the traffic lights",
-              "Since three hours ago",
-              "By binge-watching TV",
-              "With much informations"
+              "Under the weather today",
+              "Out of the blue moon",
+              "Once in a long while",
+              "A stone's throw away"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — عرض الوجهات السعودية ومشروع الوحدة (المرحلة الأولى)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -7578,14 +7579,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+            "verifyPrompt": "Which closing line gives a clear overall recommendation at the end of a site review?",
             "verifyOptions": [
-              "I hate riding lifts!",
-              "Who built this lift?",
-              "Give me your salary!",
-              "Beside the lift, thanks!"
+              "We parked beside Gate Two.",
+              "Overall, I recommend it.",
+              "The tour began at nine.",
+              "Tickets cost forty riyals."
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — عرض الوجهات السعودية ومشروع الوحدة (المرحلة الأولى)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -7593,9 +7594,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Excuse me, how do I\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Combine trip details, quantifiers, a fair con, and a final verdict.",
+          "Describe only food photos and leave out prices, noise, or drawbacks.",
+          "Give two opposite claims without saying what you recommend overall."
         ],
         "bestDecision": 0
       },
@@ -7630,113 +7631,113 @@ export const CURRICULUM = {
           "id": "S12_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #1",
-          "stem": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+          "stem": "A guest asks for a five-day Abha plan showing daily stops and hotel nights. Which term fits?",
           "options": [
-            "Tell me fast where",
-            "Why you stand near",
-            "Go straight right now",
-            "Excuse me, how do I"
+            "Hotel booking",
+            "Flight refund",
+            "Trip itinerary",
+            "Group passport"
           ],
-          "ans": 3,
-          "rationale": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+          "ans": 2,
+          "rationale": "An itinerary lists each day's stops, timing, and overnight stays in a travel plan."
         },
         {
           "id": "S12_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #2",
-          "stem": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+          "stem": "Which sentence uses a quantifier correctly with a non-count noun in a travel tip?",
           "options": [
-            "fragile glass",
-            "straight ahead",
-            "since Monday",
-            "a little noise"
+            "Bring a little warm clothing.",
+            "Bring too many warm clothing.",
+            "Bring a couple warm clothing.",
+            "Bring several warm clothings."
           ],
-          "ans": 1,
-          "rationale": "'Straight ahead' directs someone to continue forward in a line without turning."
+          "ans": 0,
+          "rationale": "Clothing is non-count in English, so it pairs with 'a little' rather than plural quantifiers."
         },
         {
           "id": "S12_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "Our hotel sits two minutes on foot from Jeddah Corniche. Which idiom matches best?",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "Under the weather today",
+            "Out of the blue moon",
+            "Once in a long while",
+            "A stone's throw away"
           ],
-          "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "ans": 3,
+          "rationale": "The idiom 'a stone's throw away' means a place is located very close by."
         },
         {
           "id": "S12_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "Which closing line gives a clear overall recommendation at the end of a site review?",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "We parked beside Gate Two.",
+            "Overall, I recommend it.",
+            "The tour began at nine.",
+            "Tickets cost forty riyals."
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 1,
+          "rationale": "Starting with 'Overall,' clearly delivers your final verdict after sharing details."
         },
         {
           "id": "S12_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+          "stem": "Hotels near AlUla fill fast in winter, so visitors should book ________ early.",
           "options": [
-            "Never talk to me again.",
-            "I have eaten lunch already.",
-            "Just to confirm, turn right?",
-            "Bamboo grows very fast."
+            "accommodation",
+            "luggage tag",
+            "weather alert",
+            "bus schedule"
           ],
-          "ans": 2,
-          "rationale": "'Just to confirm, turn right?' politely verifies the turn direction."
+          "ans": 0,
+          "rationale": "Accommodation refers to hotels, camps, or rooms where travelers stay overnight."
         },
         {
           "id": "S12_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+          "stem": "Which question correctly asks about the number of local cafés inside the heritage souq?",
           "options": [
-            "will",
-            "am",
-            "was",
-            "have"
+            "How much cafés are open?",
+            "How little cafés are open?",
+            "How many cafés are open?",
+            "How plenty cafés are open?"
           ],
-          "ans": 0,
-          "rationale": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
+          "ans": 2,
+          "rationale": "Cafés is a plural count noun, so questions about quantity use 'How many'."
         },
         {
           "id": "S12_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+          "stem": "Yanbu beaches feel calm in spring. ________, summer midday heat rises very quickly.",
           "options": [
-            "will had",
-            "is having",
-            "has had yesterday",
-            "having"
+            "For example",
+            "In contrast",
+            "As a result",
+            "In addition"
           ],
           "ans": 1,
-          "rationale": "A pre-booked group dinner is a fixed future arrangement expressed with present continuous ('is having')."
+          "rationale": "'In contrast' introduces a balancing drawback right after a positive point."
         },
         {
           "id": "S12_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 80–85) • CLO 1.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Which noun means the final place or city someone is traveling toward?",
+          "stem": "Which adjective best describes an old Diriyah mud-brick street that looks like a painting?",
           "options": [
-            "Their morning routine",
-            "Their facial expression",
-            "Their final destination",
-            "Their broken keyboard"
+            "Delayed",
+            "Crowded",
+            "Missing",
+            "Scenic"
           ],
-          "ans": 2,
-          "rationale": "A destination is the target place where a traveler or shipment is going."
+          "ans": 3,
+          "rationale": "'Scenic' describes a destination with attractive views worth photographing and visiting."
         }
       ],
       "slideRanges": {
@@ -7956,35 +7957,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+            "label": "1. Visitors ________ wear a green badge inside the Riyadh Dry Port hall.",
             "opts": [
-              "do",
-              "are",
-              "have"
+              "don't",
+              "must",
+              "might"
             ],
             "best": 1
           },
           {
-            "label": "2. Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "label": "2. A guest from Dammam asks politely for Room 2B at reception.",
             "opts": [
-              "do",
-              "are",
-              "have"
+              "Where is Room 2B now?",
+              "Tell me where is 2B.",
+              "Do you know where 2B is?"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. ________ the new warehouse trainee speak fluent English during phone calls?",
+            "label": "3. Which closing fits a polite 3-part email to a visiting supplier?",
             "opts": [
-              "Does",
-              "Is",
-              "Has"
+              "Best regards,",
+              "See you later",
+              "Send it fast!"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Reception rules and emails are crisp for Jeddah Islamic Port.",
+        "trapNote": "Re-check mandatory 'must' rules and statement order in polite questions."
       },
       "liveJigsaw": {
         "title": "Front-Desk Visitor Check-In & Meeting Handover",
@@ -7995,7 +7996,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use clear entry rules.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"are\" and confirm with your team.",
+        "gapSummary": "Greet warmly, state ID rules, and confirm the email.",
         "roles": [
           {
             "key": "role_a",
@@ -8008,14 +8009,14 @@ export const CURRICULUM = {
               "Optional rule: guests do not have to pay for visitor parking at Gate C."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+            "verifyPrompt": "A supplier arrives at the Riyadh reception desk for a ten-o'clock meeting. What do you say?",
             "verifyOptions": [
-              "are",
-              "do",
-              "have",
-              "is"
+              "Stand behind that yellow door.",
+              "Welcome, how may I help you?",
+              "Write faster and wait outside.",
+              "You arrived very late today."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل الاستقبال والبريد المهني (مراجعة الوحدتين 1 و 2)",
             "stretchTrap": "Use 'Could you tell me where the meeting room is?' — always keep Subject + Verb order with zero do/does/did.",
             "stretchAns": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
@@ -8031,14 +8032,14 @@ export const CURRICULUM = {
               "You already sent the delivery list by email yesterday and want to confirm Mr. Faisal received it."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "verifyPrompt": "No visitor is allowed inside the battery room without steel boots. Which sentence states this?",
             "verifyOptions": [
-              "do",
-              "are",
-              "have",
-              "was"
+              "Visitors do not enter often.",
+              "Visitors might wear steel boots.",
+              "Visitors may leave their helmets.",
+              "Visitors must wear steel boots."
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل الاستقبال والبريد المهني (مراجعة الوحدتين 1 و 2)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -8053,14 +8054,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "________ the new warehouse trainee speak fluent English during phone calls?",
+            "verifyPrompt": "Choose the polite indirect question asking a receptionist for the Wi-Fi password.",
             "verifyOptions": [
-              "Is",
-              "Has",
-              "Does",
-              "Are"
+              "Could you tell me the code?",
+              "Tell me the code right now.",
+              "Give me your desk code now.",
+              "Why is the code not here?"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل الاستقبال والبريد المهني (مراجعة الوحدتين 1 و 2)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -8075,14 +8076,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "verifyPrompt": "Which subject line clearly fits a short confirmation email sent to an external visitor?",
             "verifyOptions": [
-              "was not",
-              "has not",
-              "does not",
-              "did not"
+              "Hey quick note for you",
+              "Check this stuff soon",
+              "Visit Details: May 14",
+              "Big meeting tomorrow ok"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل الاستقبال والبريد المهني (مراجعة الوحدتين 1 و 2)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -8090,11 +8091,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use correct 'be' verbs and clear 'have to' rules.",
-          "Drop helping verbs when explaining gate entry rules fast.",
-          "Switch 'is' and 'are' while reading visitor badge numbers."
+          "Point toward the lift without checking the guest badge.",
+          "Ask the supplier to pay parking that is already free.",
+          "Greet warmly, state ID rules, and confirm the email."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -8123,113 +8124,113 @@ export const CURRICULUM = {
           "id": "S13_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #1",
-          "stem": "Look at the dispatch screen! Three cargo vans ________ entering Gate B right now.",
+          "stem": "A supplier arrives at the Riyadh reception desk for a ten-o'clock meeting. What do you say?",
           "options": [
-            "are",
-            "do",
-            "have",
-            "is"
+            "Stand behind that yellow door.",
+            "Welcome, how may I help you?",
+            "Write faster and wait outside.",
+            "You arrived very late today."
           ],
-          "ans": 0,
-          "rationale": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
+          "ans": 1,
+          "rationale": "A warm, open greeting makes visitors feel respected from the first moment."
         },
         {
           "id": "S13_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #2",
-          "stem": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+          "stem": "No visitor is allowed inside the battery room without steel boots. Which sentence states this?",
           "options": [
-            "do",
-            "are",
-            "have",
-            "was"
+            "Visitors do not enter often.",
+            "Visitors might wear steel boots.",
+            "Visitors may leave their helmets.",
+            "Visitors must wear steel boots."
           ],
-          "ans": 1,
-          "rationale": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
+          "ans": 3,
+          "rationale": "'Must' expresses a strict mandatory safety rule with no optional exception."
         },
         {
           "id": "S13_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #3",
-          "stem": "________ the new warehouse trainee speak fluent English during phone calls?",
+          "stem": "Choose the polite indirect question asking a receptionist for the Wi-Fi password.",
           "options": [
-            "Is",
-            "Has",
-            "Does",
-            "Are"
+            "Could you tell me the code?",
+            "Tell me the code right now.",
+            "Give me your desk code now.",
+            "Why is the code not here?"
           ],
-          "ans": 2,
-          "rationale": "Present simple questions with base verb 'speak' and singular subject 'trainee' start with 'Does'."
+          "ans": 0,
+          "rationale": "'Could you tell me' softens a direct demand into a courteous desk request."
         },
         {
           "id": "S13_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #4",
-          "stem": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+          "stem": "Which subject line clearly fits a short confirmation email sent to an external visitor?",
           "options": [
-            "was not",
-            "has not",
-            "does not",
-            "did not"
+            "Hey quick note for you",
+            "Check this stuff soon",
+            "Visit Details: May 14",
+            "Big meeting tomorrow ok"
           ],
-          "ans": 3,
-          "rationale": "Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+          "ans": 2,
+          "rationale": "A specific topic and date let the visitor recognize the email immediately."
         },
         {
           "id": "S13_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #5",
-          "stem": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+          "stem": "________ the morning receptionist already print visitor badges for the Dammam team?",
           "options": [
-            "am",
-            "do",
-            "have",
-            "were"
+            "Is",
+            "Was",
+            "Do",
+            "Did"
           ],
-          "ans": 1,
-          "rationale": "Auxiliary 'do' before a base verb ('do want') adds strong spoken emphasis."
+          "ans": 3,
+          "rationale": "A past yes/no question with the base verb 'print' begins with the auxiliary 'Did'."
         },
         {
           "id": "S13_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #6",
-          "stem": "Every trainee ________ show an official SLA ID badge to enter the testing hall.",
+          "stem": "Contractors may use the south gate during deliveries. Which rule protects the loading ramp?",
           "options": [
-            "must",
-            "cannot",
-            "might",
-            "does"
+            "Trucks may wait on it.",
+            "Trucks must not block it.",
+            "Trucks can always stop.",
+            "Trucks have to rest here."
           ],
-          "ans": 0,
-          "rationale": "'Must' expresses a mandatory entry rule for all exam candidates."
+          "ans": 1,
+          "rationale": "'Must not' clearly prohibits blocking a ramp, keeping the delivery lane safe and open."
         },
         {
           "id": "S13_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #7",
-          "stem": "Friday is a weekend holiday, so office staff ________ attend morning briefings.",
+          "stem": "Which indirect question uses accurate English statement word order after 'Do you know'?",
           "options": [
-            "must not",
-            "should not",
-            "have to",
-            "do not have to"
+            "Do you know where is Hall B?",
+            "Do you know where does Hall B?",
+            "Do you know where Hall B is?",
+            "Do you know Hall B where is?"
           ],
-          "ans": 3,
-          "rationale": "'Do not need to' (or 'don't have to') shows that attendance is not required on a day off."
+          "ans": 2,
+          "rationale": "Indirect questions keep subject-before-verb order ('where Hall B is'), with no inversion."
         },
         {
           "id": "S13_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–2 Lab (pp. 10–36) • CLO 1.1, 1.2, 2.2 • ROUND #8",
-          "stem": "Which noun means a formal written agreement signed between a worker and an employer?",
+          "stem": "Which closing line sounds most professional in a short email confirming a guest pass?",
           "options": [
-            "An hourly wage",
-            "A college major",
-            "An employment contract",
-            "A pension retirement"
+            "Kind regards, Tariq",
+            "Catch you later, Tariq",
+            "See ya around, Tariq",
+            "Ping me soon, Tariq"
           ],
-          "ans": 2,
-          "rationale": "A contract is the legal agreement outlining job duties, hours, and pay."
+          "ans": 0,
+          "rationale": "'Kind regards,' keeps workplace correspondence polite and appropriately formal."
         }
       ],
       "slideRanges": {
@@ -8425,35 +8426,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Did ________ from the morning logistics group call while I was in the lab?",
+            "label": "1. Carry the two heavy projector boxes ________ up to Hall C.",
             "opts": [
-              "no one",
-              "nothing",
-              "anyone"
+              "careful",
+              "smooth",
+              "slowly"
             ],
             "best": 2
           },
           {
-            "label": "2. Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "label": "2. If you reach Hall C early, I ________ connect the laptop for you.",
             "opts": [
-              "Do not risk one basket.",
-              "Judge books by covers.",
-              "Arrive late every day."
+              "have",
+              "will",
+              "did"
             ],
-            "best": 0
+            "best": 1
           },
           {
-            "label": "3. Winning the national skills medal after six months of practice was a proud ________.",
+            "label": "3. Did ________ leave the spare HDMI cable near the Floor Two lift?",
             "opts": [
-              "personal achievement",
-              "daily traffic jam",
-              "broken ceramic cup"
+              "anyone",
+              "no one",
+              "someone"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Directions and setup promises fit Riyadh Logistics Hub.",
+        "trapNote": "Re-check '-ly' adverbs, 'will' in promises, and 'anyone' in questions."
       },
       "liveJigsaw": {
         "title": "Campus Wayfinding & Urgent Workshop Setup Relay",
@@ -8464,7 +8465,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use first conditional promises.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"anyone\" and confirm with your team.",
+        "gapSummary": "Give three landmarks, echo Hall C, and add an 'If' promise.",
         "roles": [
           {
             "key": "role_a",
@@ -8477,14 +8478,14 @@ export const CURRICULUM = {
               "If the trainee arrives before 9:10 AM, you will help connect the laptop and projector immediately."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Did ________ from the morning logistics group call while I was in the lab?",
+            "verifyPrompt": "Fragile medical cartons break easily, so forklift drivers must lift every pallet ________.",
             "verifyOptions": [
-              "no one",
-              "nothing",
-              "anyone",
-              "everywhere"
+              "confident",
+              "careless",
+              "cautious",
+              "carefully"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل الاتجاهات والوعود الشرطية (مراجعة الوحدتين 3 و 4)",
             "stretchTrap": "Someone (positive), Anyone (questions/negatives), Everyone (all + singular verb: 'Everyone arrives on time').",
             "stretchAns": "Open neutral questions checking whether any person called use 'anyone'."
@@ -8500,12 +8501,12 @@ export const CURRICULUM = {
               "You need to repeat the directions back to confirm and promise to set up carefully if you arrive early."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+            "verifyPrompt": "Choose the accurate first conditional promise to send a worried warehouse client.",
             "verifyOptions": [
-              "Do not risk one basket.",
-              "Judge books by covers.",
-              "Arrive late every day.",
-              "Never rest on weekends."
+              "If it ships now, it will arrive.",
+              "If it ships now, it arrived.",
+              "If it will ship, it arrives now.",
+              "If it shipped, it will arrive."
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل الاتجاهات والوعود الشرطية (مراجعة الوحدتين 3 و 4)",
@@ -8522,14 +8523,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Winning the national skills medal after six months of practice was a proud ________.",
+            "verifyPrompt": "The dispatch office looks empty, yet ________ left the signed manifest on the counter.",
             "verifyOptions": [
-              "daily traffic jam",
-              "personal achievement",
-              "broken ceramic cup",
-              "boring paper waste"
+              "nothing",
+              "nowhere",
+              "someone",
+              "anywhere"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل الاتجاهات والوعود الشرطية (مراجعة الوحدتين 3 و 4)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -8544,14 +8545,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+            "verifyPrompt": "A guard says, 'Walk past Bay 4 and take the third lift.' Which echo-check confirms best?",
             "verifyOptions": [
-              "A quiet weather report",
-              "A live cooking show",
-              "An exciting thriller",
-              "A math textbook page"
+              "Past Bay 4, first lift?",
+              "Past Bay 4, third lift?",
+              "Past Bay 3, fourth lift?",
+              "Past Bay 2, third lift?"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل الاتجاهات والوعود الشرطية (مراجعة الوحدتين 3 و 4)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -8559,9 +8560,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Check directions clearly and use 'anyone' in questions.",
-          "Give all three turns fast without pausing to confirm.",
-          "Use 'something' when asking a negative gate-pass question."
+          "Give three landmarks, echo Hall C, and add an 'If' promise.",
+          "List Floor 2 turns fast without checking if anyone heard.",
+          "Start the workshop note without naming the library turn clearly."
         ],
         "bestDecision": 0
       },
@@ -8592,113 +8593,113 @@ export const CURRICULUM = {
           "id": "S14_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Did ________ from the morning logistics group call while I was in the lab?",
+          "stem": "Fragile medical cartons break easily, so forklift drivers must lift every pallet ________.",
           "options": [
-            "no one",
-            "nothing",
-            "anyone",
-            "everywhere"
+            "confident",
+            "careless",
+            "cautious",
+            "carefully"
           ],
-          "ans": 2,
-          "rationale": "Open neutral questions checking whether any person called use 'anyone'."
+          "ans": 3,
+          "rationale": "The adverb 'carefully' ends in '-ly' and correctly modifies the action verb 'lift'."
         },
         {
           "id": "S14_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+          "stem": "Choose the accurate first conditional promise to send a worried warehouse client.",
           "options": [
-            "Do not risk one basket.",
-            "Judge books by covers.",
-            "Arrive late every day.",
-            "Never rest on weekends."
+            "If it ships now, it will arrive.",
+            "If it ships now, it arrived.",
+            "If it will ship, it arrives now.",
+            "If it shipped, it will arrive."
           ],
           "ans": 0,
-          "rationale": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+          "rationale": "First conditional pairs 'If + present simple' with 'will + base verb' for real promises."
         },
         {
           "id": "S14_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Winning the national skills medal after six months of practice was a proud ________.",
+          "stem": "The dispatch office looks empty, yet ________ left the signed manifest on the counter.",
           "options": [
-            "daily traffic jam",
-            "personal achievement",
-            "broken ceramic cup",
-            "boring paper waste"
+            "nothing",
+            "nowhere",
+            "someone",
+            "anywhere"
           ],
-          "ans": 1,
-          "rationale": "An achievement is a meaningful goal reached through sustained effort and skill."
+          "ans": 2,
+          "rationale": "'Someone' refers to one unknown person in an affirmative sentence."
         },
         {
           "id": "S14_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Which film genre features detectives, fast chases, and suspenseful plot twists?",
+          "stem": "A guard says, 'Walk past Bay 4 and take the third lift.' Which echo-check confirms best?",
           "options": [
-            "A quiet weather report",
-            "A live cooking show",
-            "An exciting thriller",
-            "A math textbook page"
+            "Past Bay 4, first lift?",
+            "Past Bay 4, third lift?",
+            "Past Bay 3, fourth lift?",
+            "Past Bay 2, third lift?"
           ],
-          "ans": 2,
-          "rationale": "Thrillers build excitement and suspense around mysteries, spies, or police investigations."
+          "ans": 1,
+          "rationale": "Repeating the key landmark and lift number catches mistakes before you walk away."
         },
         {
           "id": "S14_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "A visitor stops you near the gate. Which question asks for the clinic politely?",
+          "stem": "The new clerk read the safety checklist ________ before unlocking the cold-storage door.",
           "options": [
-            "Tell me fast where",
-            "Why you stand near",
-            "Go straight right now",
-            "Excuse me, how do I"
+            "quiet",
+            "quietly",
+            "quickness",
+            "quieter"
           ],
-          "ans": 3,
-          "rationale": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+          "ans": 1,
+          "rationale": "'Quietly' is the adverb of manner explaining how the clerk performed the verb 'read'."
         },
         {
           "id": "S14_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Walk ________ past the cafeteria, and you will see Hall B on your right.",
+          "stem": "If the road crew ________ the lane before noon, all Riyadh vans will reach the depot.",
           "options": [
-            "fragile glass",
-            "straight ahead",
-            "since Monday",
-            "a little noise"
+            "will clear",
+            "cleared",
+            "clearing",
+            "clears"
           ],
-          "ans": 1,
-          "rationale": "'Straight ahead' directs someone to continue forward in a line without turning."
+          "ans": 3,
+          "rationale": "Never put 'will' inside the 'if' clause; singular 'crew' takes present simple 'clears'."
         },
         {
           "id": "S14_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "Have you seen my blue pallet scanner ________ near the north loading dock this morning?",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "anywhere",
+            "someone",
+            "everyone",
+            "nothing"
           ],
           "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "rationale": "Yes/no questions asking about an unknown location use the place pronoun 'anywhere'."
         },
         {
           "id": "S14_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 3–4 Lab (pp. 37–59) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "Go straight down King Road and turn right ________ the roundabout beside the clinic.",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "with",
+            "into",
+            "at",
+            "from"
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 2,
+          "rationale": "We use the preposition 'at' to name a specific intersection or roundabout turning point."
         }
       ],
       "slideRanges": {
@@ -8893,35 +8894,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which travel term covers hotels, resorts, and guest apartments where visitors sleep?",
+            "label": "1. The city ________ six new metro stations since the year 2022.",
             "opts": [
-              "Sightseeing landmark",
-              "Public bus ticket",
-              "Overnight accommodation"
+              "was opened",
+              "is opening",
+              "has opened"
             ],
             "best": 2
           },
           {
-            "label": "2. After naming one advantage of digital schedules, Sara adds a second positive point.",
+            "label": "2. Evening walking zones now have many cafes and ________ loud noise.",
             "opts": [
-              "The worst downside is",
-              "Another benefit is that",
-              "On the opposite hand"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Which phrase signals that a speaker is summarizing both pros and cons at the end?",
-            "opts": [
-              "To sum up, overall",
-              "Excuse me, turn left",
-              "Did someone call me"
+              "very little",
+              "several new",
+              "very few"
             ],
             "best": 0
+          },
+          {
+            "label": "3. After naming wider parks, which linker adds the rush-hour drawback?",
+            "opts": [
+              "First of all, also,",
+              "On the other hand,",
+              "As a clear result,"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your city update brief is sharp for Dammam Port.",
+        "trapNote": "Re-check present perfect with 'since' and balanced contrast linkers."
       },
       "liveJigsaw": {
         "title": "Saudi City Transformation & Visitor Recommendation Brief",
@@ -8932,7 +8933,7 @@ export const CURRICULUM = {
           "Sure! At Dammam Port, we usually use count vs. non-count.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"Overnight accommodation\" and confirm with your team.",
+        "gapSummary": "Share changes with 'since', add one drawback, and give a verdict.",
         "roles": [
           {
             "key": "role_a",
@@ -8945,14 +8946,14 @@ export const CURRICULUM = {
               "One small drawback: rush-hour highway traffic is still busy between 4:00 PM and 6:00 PM."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Which travel term covers hotels, resorts, and guest apartments where visitors sleep?",
+            "verifyPrompt": "Jeddah Islamic Port has operated modern automated cranes ________ nearly five years now.",
             "verifyOptions": [
-              "Sightseeing landmark",
-              "Public bus ticket",
-              "Overnight accommodation",
-              "Daily trip itinerary"
+              "for",
+              "since",
+              "during",
+              "from"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل تطور المدن السعودية والمراجعة المتوازنة (الوحدتان 5 و 6)",
             "stretchTrap": "State 1 clear strength, then contrast smoothly: 'On the other hand, parking is tight near downtown.'",
             "stretchAns": "Accommodation means a place where travelers stay overnight."
@@ -8968,14 +8969,14 @@ export const CURRICULUM = {
               "You want to write a short balanced recommendation for your visiting colleagues."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "After naming one advantage of digital schedules, Sara adds a second positive point.",
+            "verifyPrompt": "Which sentence correctly treats a non-count urban noun in a city progress report?",
             "verifyOptions": [
-              "Another benefit is that",
-              "The worst downside is",
-              "On the opposite hand",
-              "Never use schedules"
+              "New lanes cut many traffic.",
+              "New lanes cut a few traffic.",
+              "New lanes cut much traffic.",
+              "New lanes cut two traffics."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل تطور المدن السعودية والمراجعة المتوازنة (الوحدتان 5 و 6)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -8990,12 +8991,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which phrase signals that a speaker is summarizing both pros and cons at the end?",
+            "verifyPrompt": "Metro trains save time each day; ________, stations still feel crowded at seven o'clock.",
             "verifyOptions": [
-              "Excuse me, turn left",
-              "To sum up, overall",
-              "Did someone call me",
-              "Once upon a childhood"
+              "therefore",
+              "however",
+              "similarly",
+              "moreover"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل تطور المدن السعودية والمراجعة المتوازنة (الوحدتان 5 و 6)",
@@ -9012,12 +9013,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Waving your hand or nodding your head without speaking is an example of a ________.",
+            "verifyPrompt": "Which sentence states a clear final verdict after comparing a city park's pros and cons?",
             "verifyOptions": [
-              "written contract",
-              "subway ticket",
-              "monthly salary",
-              "non-verbal gesture"
+              "The park gates open every Friday.",
+              "Two public buses stop right outside.",
+              "Several benches stand near the lake.",
+              "Overall, it suits quiet family days."
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل تطور المدن السعودية والمراجعة المتوازنة (الوحدتان 5 و 6)",
@@ -9027,11 +9028,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'have/has' + past participle with exact city details.",
-          "Use past simple with 'since last year' city upgrades.",
-          "Give one-word answers without adding a fair review reason."
+          "Describe only 2022 streets and leave out every new upgrade today.",
+          "Share changes with 'since', add one drawback, and give a verdict.",
+          "Skip the rush-hour traffic issue to sound overly positive only."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -9060,113 +9061,113 @@ export const CURRICULUM = {
           "id": "S15_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Which travel term covers hotels, resorts, and guest apartments where visitors sleep?",
+          "stem": "Jeddah Islamic Port has operated modern automated cranes ________ nearly five years now.",
           "options": [
-            "Sightseeing landmark",
-            "Public bus ticket",
-            "Overnight accommodation",
-            "Daily trip itinerary"
+            "for",
+            "since",
+            "during",
+            "from"
           ],
-          "ans": 2,
-          "rationale": "Accommodation means a place where travelers stay overnight."
+          "ans": 0,
+          "rationale": "'For' introduces a total length of time ('nearly five years'), not a starting point."
         },
         {
           "id": "S15_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "After naming one advantage of digital schedules, Sara adds a second positive point.",
+          "stem": "Which sentence correctly treats a non-count urban noun in a city progress report?",
           "options": [
-            "Another benefit is that",
-            "The worst downside is",
-            "On the opposite hand",
-            "Never use schedules"
+            "New lanes cut many traffic.",
+            "New lanes cut a few traffic.",
+            "New lanes cut much traffic.",
+            "New lanes cut two traffics."
           ],
-          "ans": 0,
-          "rationale": "'Another benefit is that...' smoothly adds a second supporting advantage in discussions."
+          "ans": 2,
+          "rationale": "Traffic is non-count, so it pairs with 'much' and never takes a plural '-s'."
         },
         {
           "id": "S15_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Which phrase signals that a speaker is summarizing both pros and cons at the end?",
+          "stem": "Metro trains save time each day; ________, stations still feel crowded at seven o'clock.",
           "options": [
-            "Excuse me, turn left",
-            "To sum up, overall",
-            "Did someone call me",
-            "Once upon a childhood"
+            "therefore",
+            "however",
+            "similarly",
+            "moreover"
           ],
           "ans": 1,
-          "rationale": "'To sum up,' and 'Overall,' introduce a balanced concluding judgment after weighing both sides."
+          "rationale": "'However' connects a clear strength with a realistic limitation in a balanced review."
         },
         {
           "id": "S15_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Waving your hand or nodding your head without speaking is an example of a ________.",
+          "stem": "Which sentence states a clear final verdict after comparing a city park's pros and cons?",
           "options": [
-            "written contract",
-            "subway ticket",
-            "monthly salary",
-            "non-verbal gesture"
+            "The park gates open every Friday.",
+            "Two public buses stop right outside.",
+            "Several benches stand near the lake.",
+            "Overall, it suits quiet family days."
           ],
           "ans": 3,
-          "rationale": "A gesture is a body, hand, or head movement that communicates meaning without words."
+          "rationale": "'Overall,' introduces a crisp concluding judgment showing who benefits most."
         },
         {
           "id": "S15_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Choose the accurate sentence using a stative verb in a workplace conversation.",
+          "stem": "Riyadh's new transit network ________ thousands of daily commuters since December 2024.",
           "options": [
-            "I am believing this plan.",
-            "I believe this plan works.",
-            "I believing this plan now.",
-            "I was believe this plan."
+            "had served",
+            "are served",
+            "has served",
+            "is serving"
           ],
-          "ans": 1,
-          "rationale": "Mental-state verb 'believe' is stative and uses present simple rather than continuous '-ing'."
+          "ans": 2,
+          "rationale": "'Since December 2024' links past start to now, requiring present perfect 'has served'."
         },
         {
           "id": "S15_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Hamad normally drives to class, ________ today he is riding the new metro.",
+          "stem": "City planners planted ________ shade trees along the new Corniche walking track this year.",
           "options": [
-            "but right now",
-            "every single day",
-            "since five years",
-            "already twice"
+            "several",
+            "a little",
+            "too much",
+            "much"
           ],
           "ans": 0,
-          "rationale": "'Normally drives' (routine) contrasts with temporary present continuous ('today / right now he is riding')."
+          "rationale": "'Several' correctly modifies plural count nouns like 'trees' in a positive statement."
         },
         {
           "id": "S15_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Our quality team has ________ three safety audits at the warehouse this month.",
+          "stem": "Which urban term refers to wide shaded sidewalks built safely for people walking on foot?",
           "options": [
-            "already complete",
-            "already completing",
-            "already completes",
-            "already completed"
+            "Cargo pier",
+            "Fuel depot",
+            "Truck lane",
+            "Footpath"
           ],
           "ans": 3,
-          "rationale": "Present perfect ('has + past participle') requires V3 'completed' to report finished results."
+          "rationale": "A footpath (pedestrian walkway) separates walkers safely from moving road traffic."
         },
         {
           "id": "S15_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 5–6 Lab (pp. 59–85) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Nadia's eyes look red because she ________ shipping tables since seven o'clock.",
+          "stem": "Most local residents ________ the upgraded evening bus route across central Dammam.",
           "options": [
-            "is check",
-            "checked since",
-            "has been checking",
-            "have checking"
+            "are preferring",
+            "prefer",
+            "were prefer",
+            "preferring"
           ],
-          "ans": 2,
-          "rationale": "Present perfect continuous ('has been checking') explains a visible present result from ongoing effort since 7:00."
+          "ans": 1,
+          "rationale": "'Prefer' is a stative verb expressing opinion, so it stays in present simple."
         }
       ],
       "slideRanges": {
@@ -9352,35 +9353,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Please rinse empty milk bottles ________ with warm water before recycling them.",
+            "label": "1. Daily dispatch sheets ________ checked by the team lead at seven.",
             "opts": [
-              "thorough",
-              "thoroughly",
-              "noisy"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. The customer was upset, yet the helpdesk agent answered every question ________.",
-            "opts": [
-              "polite",
-              "politely",
-              "angry"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. If our study group ________ early tonight, we will review Unit 3 together.",
-            "opts": [
-              "finishes dinner",
-              "will finish dinner",
-              "finished dinner"
+              "are",
+              "have",
+              "do"
             ],
             "best": 0
+          },
+          {
+            "label": "2. Pick the polite indirect question about the morning shuttle bus.",
+            "opts": [
+              "Do you know when did it go?",
+              "Do you know when does it go?",
+              "Do you know when it leaves?"
+            ],
+            "best": 2
+          },
+          {
+            "label": "3. If every clerk packs boxes ________, zero fragile items will break.",
+            "opts": [
+              "careful",
+              "safely",
+              "quick"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Units 1 to 3 are solid for Yanbu Industrial City.",
+        "trapNote": "Re-check passive 'be + V3', dropping do/does/did, and '-ly' adverbs."
       },
       "liveJigsaw": {
         "title": "Units 1–3 Speed Quiz & Repair Relay",
@@ -9391,7 +9392,7 @@ export const CURRICULUM = {
           "Sure! At Yanbu Industrial City, we usually use indirect questions.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"thoroughly\" and confirm with your team.",
+        "gapSummary": "Quiz modals, indirect questions, and 'If' clauses aloud.",
         "roles": [
           {
             "key": "role_a",
@@ -9404,14 +9405,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (don't have to, Could you tell me, durable)."
             ],
             "spokenStarter": "Excuse me — Forms are checked daily. You must bring ID.",
-            "verifyPrompt": "Please rinse empty milk bottles ________ with warm water before recycling them.",
+            "verifyPrompt": "All yard staff ________ wear high-visibility vests whenever forklifts operate in Bay 3.",
             "verifyOptions": [
-              "thorough",
-              "noisy",
-              "thoroughly",
-              "careless"
+              "might",
+              "must",
+              "need",
+              "do"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 1 (الوحدات 1–3)",
             "stretchTrap": "durable <-> fragile • congestion • fumes • shortage — e.g. \"Bamboo is durable. Congestion slows city buses.\"",
             "stretchAns": "Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
@@ -9427,14 +9428,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "The customer was upset, yet the helpdesk agent answered every question ________.",
+            "verifyPrompt": "Which polite indirect question correctly asks when the morning shuttle bus leaves?",
             "verifyOptions": [
-              "polite",
-              "angry",
-              "loud",
-              "politely"
+              "Do you know when does it go?",
+              "Do you know when it go does?",
+              "Do you know when it leaves?",
+              "Do you know does it leave?"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 1 (الوحدات 1–3)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -9449,14 +9450,14 @@ export const CURRICULUM = {
               "Example: \"Forms are checked daily. You must bring ID.\""
             ],
             "spokenStarter": "Try saying: \"Forms are checked daily. You must bring ID.\"",
-            "verifyPrompt": "If our study group ________ early tonight, we will review Unit 3 together.",
+            "verifyPrompt": "Shipping crates lined with foam stay dry during sea rain because foam is ________.",
             "verifyOptions": [
-              "will finish dinner",
-              "finishes dinner",
-              "finished dinner",
-              "finishing dinner"
+              "delicate",
+              "breakable",
+              "disposable",
+              "waterproof"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 1 (الوحدات 1–3)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -9471,12 +9472,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "You ________ strained eyes if you stare at a bright laptop screen all night.",
+            "verifyPrompt": "If the scanner battery runs low, the dock screen ________ a red warning sign.",
             "verifyOptions": [
-              "will get",
-              "got yesterday",
-              "getting now",
-              "are got"
+              "will show",
+              "showed",
+              "is shown",
+              "has shown"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 1 (الوحدات 1–3)",
@@ -9486,11 +9487,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Check verb slots, polite questions, and '-ly' adverbs clearly.",
-          "Read full printed model lines straight from class notes.",
-          "Focus on Unit 1 only and skip Units 2 and 3."
+          "Read full model lines from notes without asking questions.",
+          "Practice Unit 1 verbs only while ignoring other units.",
+          "Quiz modals, indirect questions, and 'If' clauses aloud."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -9519,113 +9520,113 @@ export const CURRICULUM = {
           "id": "R01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Please rinse empty milk bottles ________ with warm water before recycling them.",
+          "stem": "All yard staff ________ wear high-visibility vests whenever forklifts operate in Bay 3.",
           "options": [
-            "thorough",
-            "noisy",
-            "thoroughly",
-            "careless"
+            "might",
+            "must",
+            "need",
+            "do"
           ],
-          "ans": 2,
-          "rationale": "Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
+          "ans": 1,
+          "rationale": "'Must' expresses a compulsory safety duty across the active forklift zone."
         },
         {
           "id": "R01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "The customer was upset, yet the helpdesk agent answered every question ________.",
+          "stem": "Which polite indirect question correctly asks when the morning shuttle bus leaves?",
           "options": [
-            "polite",
-            "angry",
-            "loud",
-            "politely"
+            "Do you know when does it go?",
+            "Do you know when it go does?",
+            "Do you know when it leaves?",
+            "Do you know does it leave?"
           ],
-          "ans": 3,
-          "rationale": "'Politely' is the adverb of manner showing respectful speaking behavior."
+          "ans": 2,
+          "rationale": "Indirect questions drop 'do/does' and keep normal subject-verb order ('it leaves')."
         },
         {
           "id": "R01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "If our study group ________ early tonight, we will review Unit 3 together.",
+          "stem": "Shipping crates lined with foam stay dry during sea rain because foam is ________.",
           "options": [
-            "will finish dinner",
-            "finishes dinner",
-            "finished dinner",
-            "finishing dinner"
+            "delicate",
+            "breakable",
+            "disposable",
+            "waterproof"
           ],
-          "ans": 1,
-          "rationale": "Singular collective subject 'group' in a first conditional 'if' clause takes present simple 'finishes'."
+          "ans": 3,
+          "rationale": "'Waterproof' describes a material that blocks rainwater from soaking inside."
         },
         {
           "id": "R01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "You ________ strained eyes if you stare at a bright laptop screen all night.",
+          "stem": "If the scanner battery runs low, the dock screen ________ a red warning sign.",
           "options": [
-            "will get",
-            "got yesterday",
-            "getting now",
-            "are got"
+            "will show",
+            "showed",
+            "is shown",
+            "has shown"
           ],
           "ans": 0,
-          "rationale": "The main result clause of a first conditional uses 'will + base verb' ('will get')."
+          "rationale": "In first conditional cause-and-effect sentences, the result uses 'will + base verb'."
         },
         {
           "id": "R01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "________ left a blue notebook on the front desk; let us ask the instructor.",
+          "stem": "Every container seal ________ checked twice by customs officers before release from port.",
           "options": [
-            "Anyone",
-            "Nowhere",
-            "Anything",
-            "Someone"
+            "do",
+            "have",
+            "is",
+            "are"
           ],
-          "ans": 3,
-          "rationale": "In a positive statement referring to one unknown person, use 'Someone'."
+          "ans": 2,
+          "rationale": "Singular subject 'seal' in a present passive clause takes 'is + past participle'."
         },
         {
           "id": "R01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Did ________ from the morning logistics group call while I was in the lab?",
+          "stem": "Tablets already show the live yard map, so trainees ________ print paper copies today.",
           "options": [
-            "no one",
-            "nothing",
-            "anyone",
-            "everywhere"
+            "must not ever",
+            "are forbidden to",
+            "are unable to",
+            "don't have to"
           ],
-          "ans": 2,
-          "rationale": "Open neutral questions checking whether any person called use 'anyone'."
+          "ans": 3,
+          "rationale": "'Don't have to' explains that printing is optional rather than strictly forbidden."
         },
         {
           "id": "R01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Lina applies to three companies instead of relying on one offer. Which proverb fits?",
+          "stem": "Which adjective names a wooden box that can be used many times instead of thrown away?",
           "options": [
-            "Do not risk one basket.",
-            "Judge books by covers.",
-            "Arrive late every day.",
-            "Never rest on weekends."
+            "Disposable",
+            "Reusable",
+            "Temporary",
+            "Harmful"
           ],
-          "ans": 0,
-          "rationale": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+          "ans": 1,
+          "rationale": "'Reusable' means strong enough to serve safely across repeated trips and tasks."
         },
         {
           "id": "R01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 (pp. 10–50) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Winning the national skills medal after six months of practice was a proud ________.",
+          "stem": "________ in our morning shift group needs a valid ID badge to open the gate.",
           "options": [
-            "daily traffic jam",
-            "personal achievement",
-            "broken ceramic cup",
-            "boring paper waste"
+            "Everyone",
+            "Nowhere",
+            "Anything",
+            "Several"
           ],
-          "ans": 1,
-          "rationale": "An achievement is a meaningful goal reached through sustained effort and skill."
+          "ans": 0,
+          "rationale": "'Everyone' refers to all people as a singular unit and pairs with singular 'needs'."
         }
       ],
       "slideRanges": {
@@ -9841,35 +9842,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Where should drivers turn left according to standard street navigation instructions?",
+            "label": "1. Reception says Gate Two is beside the lift. Which reply echoes clearly?",
             "opts": [
-              "Since three hours ago",
-              "By binge-watching TV",
-              "At the traffic lights"
+              "I can drive very fast!",
+              "When does the lift stop?",
+              "Beside the lift, got it!"
             ],
             "best": 2
           },
           {
-            "label": "2. Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+            "label": "2. Sara ________ four progress reports since she arrived at seven.",
             "opts": [
-              "Beside the lift, thanks!",
-              "I hate riding lifts!",
-              "Who built this lift?"
+              "has been sent",
+              "has sent",
+              "is sending"
             ],
-            "best": 0
+            "best": 1
           },
           {
-            "label": "3. Which follow-up phrase neatly double-checks a direction before you start walking?",
+            "label": "3. How many clean 12-word sentences hit the 30–40 word exam window?",
             "opts": [
-              "Just to confirm, turn right?",
-              "Could you repeat your name?",
-              "Is lunch ready at noon?"
+              "Three lines",
+              "Four lines",
+              "Two lines"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Directions, perfect tenses, and pacing fit NEOM Green Port.",
+        "trapNote": "Re-check active present perfect 'has sent' versus passive 'has been sent'."
       },
       "liveJigsaw": {
         "title": "Midterm Dress-Rehearsal Speaking Challenge!",
@@ -9880,7 +9881,7 @@ export const CURRICULUM = {
           "Sure! At NEOM Green Port, we usually use perfect tenses &.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"At the traffic lights\" and confirm with your team.",
+        "gapSummary": "Link directions, 'since' updates, and a short 3-line review.",
         "roles": [
           {
             "key": "role_a",
@@ -9893,14 +9894,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (opposite, have been studying, very little)."
             ],
             "spokenStarter": "Excuse me — Floor two, got it! We're meeting at 9; I'll bring pens.",
-            "verifyPrompt": "Where should drivers turn left according to standard street navigation instructions?",
+            "verifyPrompt": "The printer just ran out of paper! Which reply shows a spontaneous offer?",
             "verifyOptions": [
-              "At the traffic lights",
-              "Since three hours ago",
-              "By binge-watching TV",
-              "With much informations"
+              "I grabbed a fresh box.",
+              "I had grabbed fresh paper.",
+              "I was grabbing fresh paper.",
+              "I will grab a fresh box."
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
             "stretchTrap": "many/a few (count) vs. much/a little (non-count) — e.g. \"Many commuters ride subways with very little noise.\"",
             "stretchAns": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
@@ -9916,14 +9917,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+            "verifyPrompt": "Our Yanbu logistics team has shipped solar panels abroad ________ early last summer.",
             "verifyOptions": [
-              "I hate riding lifts!",
-              "Who built this lift?",
-              "Give me your salary!",
-              "Beside the lift, thanks!"
+              "since",
+              "until",
+              "during",
+              "while"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -9938,14 +9939,14 @@ export const CURRICULUM = {
               "Example: \"Floor two, got it! We're meeting at 9; I'll bring pens.\""
             ],
             "spokenStarter": "Try saying: \"Floor two, got it! We're meeting at 9; I'll bring pens.\"",
-            "verifyPrompt": "Which follow-up phrase checks a direction before you start walking?",
+            "verifyPrompt": "We have ________ spare helmets in the locker, so two visitors still need gear.",
             "verifyOptions": [
-              "Where is the main cafe?",
-              "When does the bus leave?",
-              "Just to confirm, turn right?",
-              "How far is the station?"
+              "too much",
+              "only a few",
+              "very little",
+              "much fewer"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -9960,14 +9961,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+            "verifyPrompt": "In a balanced 3-sentence city or site review, what belongs in the second sentence?",
             "verifyOptions": [
-              "will",
-              "am",
-              "was",
-              "have"
+              "Your full home address",
+              "A second unrelated story",
+              "One clear drawback",
+              "Ten extra buzzwords"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -9975,11 +9976,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"At the traffic lights\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Confuse 'since' with durations and skip repeating landmarks.",
+          "Link directions, 'since' updates, and a short 3-line review.",
+          "Reply in short fragments instead of writing full sentences."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -10008,113 +10009,113 @@ export const CURRICULUM = {
           "id": "R02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #1",
-          "stem": "Where should drivers turn left according to standard street navigation instructions?",
+          "stem": "The printer just ran out of paper! Which reply shows a spontaneous offer?",
           "options": [
-            "At the traffic lights",
-            "Since three hours ago",
-            "By binge-watching TV",
-            "With much informations"
+            "I grabbed a fresh box.",
+            "I had grabbed fresh paper.",
+            "I was grabbing fresh paper.",
+            "I will grab a fresh box."
           ],
-          "ans": 0,
-          "rationale": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+          "ans": 3,
+          "rationale": "A spontaneous offer decided at the moment of speaking uses 'will + base verb'."
         },
         {
           "id": "R02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #2",
-          "stem": "Reception says: 'Room 12 is beside the lift.' Which reply uses active confirmation?",
+          "stem": "Our Yanbu logistics team has shipped solar panels abroad ________ early last summer.",
           "options": [
-            "I hate riding lifts!",
-            "Who built this lift?",
-            "Give me your salary!",
-            "Beside the lift, thanks!"
+            "since",
+            "until",
+            "during",
+            "while"
           ],
-          "ans": 3,
-          "rationale": "Repeating 'Beside the lift' confirms the listener caught the exact location detail."
+          "ans": 0,
+          "rationale": "'Since' marks a specific starting time ('early last summer') in present perfect."
         },
         {
           "id": "R02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #3",
-          "stem": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+          "stem": "We have ________ spare helmets in the locker, so two visitors still need gear.",
           "options": [
-            "Never talk to me again.",
-            "I have eaten lunch already.",
-            "Just to confirm, turn right?",
-            "Bamboo grows very fast."
+            "too much",
+            "only a few",
+            "very little",
+            "much fewer"
           ],
-          "ans": 2,
-          "rationale": "'Just to confirm, turn right?' politely verifies the turn direction."
+          "ans": 1,
+          "rationale": "'Only a few' correctly modifies the plural count noun 'helmets' to show a small number."
         },
         {
           "id": "R02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #4",
-          "stem": "Oh no, I left my pen in my locker! Wait a second—I ________ borrow one.",
+          "stem": "In a balanced 3-sentence city or site review, what belongs in the second sentence?",
           "options": [
-            "will",
-            "am",
-            "was",
-            "have"
+            "Your full home address",
+            "A second unrelated story",
+            "One clear drawback",
+            "Ten extra buzzwords"
           ],
-          "ans": 0,
-          "rationale": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
+          "ans": 2,
+          "rationale": "A balanced 30–40 word review moves from benefit (S1) to drawback (S2) to verdict (S3)."
         },
         {
           "id": "R02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #5",
-          "stem": "Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+          "stem": "Walk ________ the security booth, and the training annex will appear directly ahead.",
           "options": [
-            "will had",
-            "is having",
-            "has had yesterday",
-            "having"
+            "past",
+            "since",
+            "until",
+            "during"
           ],
-          "ans": 1,
-          "rationale": "A pre-booked group dinner is a fixed future arrangement expressed with present continuous ('is having')."
+          "ans": 0,
+          "rationale": "'Walk past' tells someone to continue moving beyond a visible landmark."
         },
         {
           "id": "R02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #6",
-          "stem": "Which noun means the final place or city someone is traveling toward?",
+          "stem": "Faris looks tired at noon because he ________ pallet weights since seven o'clock.",
           "options": [
-            "Their morning routine",
-            "Their facial expression",
-            "Their final destination",
-            "Their broken keyboard"
+            "is still checking",
+            "was just checking",
+            "had been checking",
+            "has been checking"
           ],
-          "ans": 2,
-          "rationale": "A destination is the target place where a traveler or shipment is going."
+          "ans": 3,
+          "rationale": "Present perfect continuous emphasizes an ongoing effort explaining a visible present sign."
         },
         {
           "id": "R02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #7",
-          "stem": "Waving your hand or nodding your head without speaking is an example of a ________.",
+          "stem": "Which travel adjective means a hotel price is fair and fits a trainee's monthly budget?",
           "options": [
-            "written contract",
-            "subway ticket",
-            "monthly salary",
-            "non-verbal gesture"
+            "Overpriced",
+            "Crowded",
+            "Affordable",
+            "Delayed"
           ],
-          "ans": 3,
-          "rationale": "A gesture is a body, hand, or head movement that communicates meaning without words."
+          "ans": 2,
+          "rationale": "'Affordable' describes goods or stays that most travelers can comfortably pay for."
         },
         {
           "id": "R02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–6 (pp. 50–85) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #8",
-          "stem": "Choose the accurate sentence using a stative verb in a workplace conversation.",
+          "stem": "Which sequence orders three cohesive linkers for a crisp 30–40 word city review?",
           "options": [
-            "I am believing this plan.",
-            "I believe this plan works.",
-            "I believing this plan now.",
-            "I was believe this plan."
+            "Finally, However, Firstly",
+            "Firstly, However, Overall",
+            "Because, Although, Overall",
+            "Firstly, Similarly, Before"
           ],
           "ans": 1,
-          "rationale": "Mental-state verb 'believe' is stative and uses present simple rather than continuous '-ing'."
+          "rationale": "'Firstly / However / Overall' smoothly marks point one, contrast, and final verdict."
         }
       ],
       "slideRanges": {
@@ -10310,35 +10311,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "label": "1. Trainees ________ use mobile phones inside the testing hall.",
             "opts": [
-              "do",
-              "have",
-              "are"
-            ],
-            "best": 2
-          },
-          {
-            "label": "2. ________ the new warehouse trainee speak fluent English during phone calls?",
-            "opts": [
-              "Is",
-              "Does",
-              "Has"
+              "need not",
+              "must not",
+              "ought to"
             ],
             "best": 1
           },
           {
-            "label": "3. Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "label": "2. You look busy carrying forms; ________ the door for you right now.",
             "opts": [
-              "did not",
-              "was not",
-              "has not"
+              "I will grab",
+              "I had grabbed",
+              "I am grabbed"
             ],
             "best": 0
+          },
+          {
+            "label": "3. Which connector shifts smoothly from a strength to a weakness?",
+            "opts": [
+              "First of all, also,",
+              "In the same way,",
+              "On the other hand,"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You are ready for the Units 1 to 6 check at Madinah Airport Cargo.",
+        "trapNote": "Re-check prohibition 'must not', instant 'will' offers, and contrast linkers."
       },
       "liveJigsaw": {
         "title": "Midterm Exam Readiness Coaching Clinic (Units 1–6)",
@@ -10349,7 +10350,7 @@ export const CURRICULUM = {
           "Sure! At Madinah Airport Cargo, we usually use units 3–4 check.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"are\" and confirm with your team.",
+        "gapSummary": "Review the 60-minute plan, ID rules, and 30-40 word cap.",
         "roles": [
           {
             "key": "role_a",
@@ -10362,14 +10363,14 @@ export const CURRICULUM = {
               "Writing tip: stay strictly between 30 and 40 words and cover all 3 numbered points."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+            "verifyPrompt": "Before locking the dock at night, ________ the supervisor sign the daily safety sheet?",
             "verifyOptions": [
-              "do",
-              "are",
-              "have",
+              "is",
+              "has",
+              "does",
               "was"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — البروفة النهائية للاختبار النصفي (الوحدات 1–6 وكتابة 30–40 كلمة)",
             "stretchTrap": "Present Perfect (have/has + V3 + since/for), count vs non-count quantifiers, and balanced pros/cons ('On the other hand' / 'Overall').",
             "stretchAns": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
@@ -10385,14 +10386,14 @@ export const CURRICULUM = {
               "You will repeat the timing plan back aloud and promise to double-check your word count."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "________ the new warehouse trainee speak fluent English during phone calls?",
+            "verifyPrompt": "Workers must handle glass lab jars ________ so nothing cracks on the steel bench.",
             "verifyOptions": [
-              "Is",
-              "Has",
-              "Does",
-              "Are"
+              "gentle",
+              "careless",
+              "slow",
+              "gently"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — البروفة النهائية للاختبار النصفي (الوحدات 1–6 وكتابة 30–40 كلمة)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -10407,14 +10408,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+            "verifyPrompt": "Choose the sentence that correctly contrasts a daily habit with a temporary weekly change.",
             "verifyOptions": [
-              "was not",
-              "has not",
-              "does not",
-              "did not"
+              "He drives; now he is cycling.",
+              "He drove; now he is cycling.",
+              "He drives; now he cycled far.",
+              "He drove; now he cycled home."
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — البروفة النهائية للاختبار النصفي (الوحدات 1–6 وكتابة 30–40 كلمة)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -10429,12 +10430,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+            "verifyPrompt": "Which feature helps a 30–40 word exam paragraph earn full practical writing marks?",
             "verifyOptions": [
-              "am",
-              "do",
-              "have",
-              "were"
+              "Sixty words of repetition",
+              "All three prompt points",
+              "Casual text abbreviations",
+              "Only one sentence fragment"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — البروفة النهائية للاختبار النصفي (الوحدات 1–6 وكتابة 30–40 كلمة)",
@@ -10444,9 +10445,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Explain the 60-minute plan and verify each verb form.",
-          "Spend all practice time chatting without checking exam rules.",
-          "Write a full essay instead of the 30-40 word target."
+          "Review the 60-minute plan, ID rules, and 30-40 word cap.",
+          "Study random facts while skipping the exam time budget.",
+          "Write an 80-word essay past the 40-word exam limit."
         ],
         "bestDecision": 0
       },
@@ -10477,113 +10478,113 @@ export const CURRICULUM = {
           "id": "R03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Every morning before six, all forklifts ________ inspected by the shift mechanic.",
+          "stem": "Before locking the dock at night, ________ the supervisor sign the daily safety sheet?",
           "options": [
-            "do",
-            "are",
-            "have",
+            "is",
+            "has",
+            "does",
             "was"
           ],
-          "ans": 1,
-          "rationale": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
+          "ans": 2,
+          "rationale": "Present simple questions with singular 'supervisor' and base verb 'sign' use 'does'."
         },
         {
           "id": "R03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "________ the new warehouse trainee speak fluent English during phone calls?",
+          "stem": "Workers must handle glass lab jars ________ so nothing cracks on the steel bench.",
           "options": [
-            "Is",
-            "Has",
-            "Does",
-            "Are"
+            "gentle",
+            "careless",
+            "slow",
+            "gently"
           ],
-          "ans": 2,
-          "rationale": "Present simple questions with base verb 'speak' and singular subject 'trainee' start with 'Does'."
+          "ans": 3,
+          "rationale": "Manner adverb 'gently' modifies the verb 'handle' to describe careful action."
         },
         {
           "id": "R03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Our supervisor ________ approve overtime hours yesterday because the shipment arrived early.",
+          "stem": "Choose the sentence that correctly contrasts a daily habit with a temporary weekly change.",
           "options": [
-            "was not",
-            "has not",
-            "does not",
-            "did not"
+            "He drives; now he is cycling.",
+            "He drove; now he is cycling.",
+            "He drives; now he cycled far.",
+            "He drove; now he cycled home."
           ],
-          "ans": 3,
-          "rationale": "Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+          "ans": 0,
+          "rationale": "Present simple ('drives') marks regular habit while 'is cycling' shows a temporary switch."
         },
         {
           "id": "R03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Wait—I ________ want to join the speaking team, even though I look nervous!",
+          "stem": "Which feature helps a 30–40 word exam paragraph earn full practical writing marks?",
           "options": [
-            "am",
-            "do",
-            "have",
-            "were"
+            "Sixty words of repetition",
+            "All three prompt points",
+            "Casual text abbreviations",
+            "Only one sentence fragment"
           ],
           "ans": 1,
-          "rationale": "Auxiliary 'do' before a base verb ('do want') adds strong spoken emphasis."
+          "rationale": "Full-mark responses stay within 30–40 words and cover every numbered prompt task."
         },
         {
           "id": "R03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Every trainee ________ show an official SLA ID badge to enter the testing hall.",
+          "stem": "Which opening phrase greets a returning partner respectfully at a Riyadh depot office?",
           "options": [
-            "must",
-            "cannot",
-            "might",
-            "does"
+            "Why did you stop by?",
+            "Sit down and be quiet.",
+            "Wait over by the door.",
+            "Lovely to see you again."
           ],
-          "ans": 0,
-          "rationale": "'Must' expresses a mandatory entry rule for all exam candidates."
+          "ans": 3,
+          "rationale": "'Lovely to see you again' builds instant warmth with a familiar workplace guest."
         },
         {
           "id": "R03_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Friday is a weekend holiday, so office staff ________ attend morning briefings.",
+          "stem": "A coworker says the cold room is on Floor 2, Door 7. Which reply confirms accurately?",
           "options": [
-            "must not",
-            "should not",
-            "have to",
-            "do not have to"
+            "Floor 7, Door 2, correct?",
+            "Floor 2, Door 9, correct?",
+            "Floor 2, Door 7, correct?",
+            "Floor 3, Door 7, correct?"
           ],
-          "ans": 3,
-          "rationale": "'Do not need to' (or 'don't have to') shows that attendance is not required on a day off."
+          "ans": 2,
+          "rationale": "Echoing key floor and door numbers prevents delivery errors in busy buildings."
         },
         {
           "id": "R03_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Which noun means a formal written agreement signed between a worker and an employer?",
+          "stem": "Pick the accurate sentence using a non-continuous stative verb in a briefing.",
           "options": [
-            "An hourly wage",
-            "A college major",
-            "An employment contract",
-            "A pension retirement"
+            "I am owning two scanners.",
+            "I own two barcode scanners.",
+            "I owning two bar scanners.",
+            "I was own two scanners."
           ],
-          "ans": 2,
-          "rationale": "A contract is the legal agreement outlining job duties, hours, and pay."
+          "ans": 1,
+          "rationale": "Possession verb 'own' is stative and normally takes present simple, not '-ing'."
         },
         {
           "id": "R03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–6 Integrated Midterm Clinic (pp. 10–85) • CLO 1.1, 1.2, 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "After forty years of hospital service, Dr. Mansour celebrated his official ________.",
+          "stem": "The bus lane is very fast; ________, ticket kiosks near Gate 1 break down often.",
           "options": [
-            "career retirement",
-            "hourly wage",
-            "job dismissal",
-            "course syllabus"
+            "however",
+            "therefore",
+            "similarly",
+            "finally"
           ],
           "ans": 0,
-          "rationale": "Retirement is the stage when an older worker permanently leaves active employment."
+          "rationale": "'However' connects a positive transport feature to a contrasting weakness clearly."
         }
       ],
       "slideRanges": {
@@ -10773,35 +10774,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Spot the clean unreal conditional sentence that avoids the 'would-in-if' error.",
+            "label": "1. Complete this unreal present rule for Jeddah Islamic Port: '________ two lanes, trucks could pass together.'",
             "opts": [
-              "If costs would drop, we",
-              "If costs were lower, we",
-              "If costs will drop, we"
+              "If Gate 4 will have",
+              "If Gate 4 had",
+              "If Gate 4 would"
             ],
             "best": 1
           },
           {
-            "label": "2. Two graduates decided to ________ a small customs-clearing agency in Jubail.",
+            "label": "2. Give clear hypothetical advice to a new clerk before a busy morning inspection.",
             "opts": [
-              "break down",
-              "set up",
-              "give up"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Your current job offers great training! You should not ________ so easily.",
-            "opts": [
-              "give it up",
-              "give up it",
-              "look it after"
+              "If I were you, I would check seals.",
+              "If I am you, I will check seals now.",
+              "If I would be you, I check seals."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Express a past regret after a late container pickup at Jeddah Islamic Port.",
+            "opts": [
+              "If we called early, we would save fees.",
+              "If we would call early, we saved fees.",
+              "If we had called early, we'd have saved."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your conditional clauses are sharp.",
+        "trapNote": "Check the red box: never place 'would' inside the 'if' clause."
       },
       "liveJigsaw": {
         "title": "'What If?' Hot-Seat & Past-Lesson Swap",
@@ -10812,7 +10813,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use subjunctive 'were'.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"If costs were lower, we\" and confirm with your team.",
+        "gapSummary": "Combine 'If I were' tips with 'If I had' lessons.",
         "roles": [
           {
             "key": "role_a",
@@ -10825,12 +10826,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (If I were you, I would, If I had known)."
             ],
             "spokenStarter": "Excuse me — If I lived near the sea, I would swim daily.",
-            "verifyPrompt": "Spot the clean unreal conditional sentence that avoids the 'would-in-if' error.",
+            "verifyPrompt": "If our Jeddah depot ________ two electric vans, fuel bills would fall next quarter.",
             "verifyOptions": [
-              "If costs were lower, we",
-              "If costs would drop, we",
-              "If costs will drop, we",
-              "If costs are drop, we"
+              "bought",
+              "will buy",
+              "buys",
+              "has bought"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الشرط الثاني والثالث (2nd & 3rd Conditionals) والنصيحة الافتراضية",
@@ -10848,14 +10849,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Two graduates decided to ________ a small customs-clearing agency in Jubail.",
+            "verifyPrompt": "Which sentence uses formal subjunctive 'were' correctly in hypothetical job advice?",
             "verifyOptions": [
-              "break down",
-              "set up",
-              "give up",
-              "sleep in"
+              "If I am you, I would call.",
+              "If I was you, I will wait.",
+              "If I be you, I would wait.",
+              "If I were you, I would go."
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الشرط الثاني والثالث (2nd & 3rd Conditionals) والنصيحة الافتراضية",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -10870,12 +10871,12 @@ export const CURRICULUM = {
               "Example: \"If I lived near the sea, I would swim daily.\""
             ],
             "spokenStarter": "Try saying: \"If I lived near the sea, I would swim daily.\"",
-            "verifyPrompt": "Your current job offers great training! You should not ________ so easily.",
+            "verifyPrompt": "Our van broke down last night. If we ________ the tires, we would have arrived.",
             "verifyOptions": [
-              "give up it",
-              "look it after",
-              "give it up",
-              "run into it"
+              "checked",
+              "check",
+              "had checked",
+              "would check"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الشرط الثاني والثالث (2nd & 3rd Conditionals) والنصيحة الافتراضية",
@@ -10892,14 +10893,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Bright safety vests help yard supervisors ________ clearly near moving trucks.",
+            "verifyPrompt": "Spot the sentence that avoids placing 'would' inside the unreal 'if' clause.",
             "verifyOptions": [
-              "turn down",
-              "break down",
-              "give up",
-              "stand out"
+              "If it would rain, we wait.",
+              "If it rained, we would wait.",
+              "If it would rained, we wait.",
+              "If it rain, we would waited."
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — الشرط الثاني والثالث (2nd & 3rd Conditionals) والنصيحة الافتراضية",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -10907,11 +10908,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"If costs were lower, we\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'will' only for imaginary advice and past tips.",
+          "Combine 'If I were' tips with 'If I had' lessons.",
+          "Skip unreal clauses and list plain port facts now."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -10940,113 +10941,113 @@ export const CURRICULUM = {
           "id": "S19_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Spot the clean unreal conditional sentence that avoids the 'would-in-if' error.",
+          "stem": "If our Jeddah depot ________ two electric vans, fuel bills would fall next quarter.",
           "options": [
-            "If costs were lower, we",
-            "If costs would drop, we",
-            "If costs will drop, we",
-            "If costs are drop, we"
+            "bought",
+            "will buy",
+            "buys",
+            "has bought"
           ],
           "ans": 0,
-          "rationale": "Never place 'would' or 'will' inside an unreal 'if' clause; use simple past / 'were'."
+          "rationale": "Second conditional uses past simple ('bought') in the 'if' clause for unreal futures."
         },
         {
           "id": "S19_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Two graduates decided to ________ a small customs-clearing agency in Jubail.",
+          "stem": "Which sentence uses formal subjunctive 'were' correctly in hypothetical job advice?",
           "options": [
-            "break down",
-            "set up",
-            "give up",
-            "sleep in"
+            "If I am you, I would call.",
+            "If I was you, I will wait.",
+            "If I be you, I would wait.",
+            "If I were you, I would go."
           ],
-          "ans": 1,
-          "rationale": "To 'set up' a company or project means to start and establish it."
+          "ans": 3,
+          "rationale": "Standard second conditional advice always uses 'If I were you, I would + base verb'."
         },
         {
           "id": "S19_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Your current job offers great training! You should not ________ so easily.",
+          "stem": "Our van broke down last night. If we ________ the tires, we would have arrived.",
           "options": [
-            "give up it",
-            "look it after",
-            "give it up",
-            "run into it"
+            "checked",
+            "check",
+            "had checked",
+            "would check"
           ],
           "ans": 2,
-          "rationale": "'Give up' is separable, so the short object pronoun 'it' must go between 'give' and 'up'."
+          "rationale": "Third conditional imagines an unreal past change using 'If + had + past participle'."
         },
         {
           "id": "S19_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Bright safety vests help yard supervisors ________ clearly near moving trucks.",
+          "stem": "Spot the sentence that avoids placing 'would' inside the unreal 'if' clause.",
           "options": [
-            "turn down",
-            "break down",
-            "give up",
-            "stand out"
+            "If it would rain, we wait.",
+            "If it rained, we would wait.",
+            "If it would rained, we wait.",
+            "If it rain, we would waited."
           ],
-          "ans": 3,
-          "rationale": "To 'stand out' means to be easily visible or noticeable in a crowd or busy area."
+          "ans": 1,
+          "rationale": "Never place 'would' right after 'if'; keep past simple in the condition clause."
         },
         {
           "id": "S19_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Your speaking fluency improved this month—________ the great daily practice!",
+          "stem": "Where ________ you build the new cargo hub if you had unlimited city funding?",
           "options": [
-            "turn off",
-            "keep up",
-            "break down",
-            "settle for"
+            "did",
+            "will",
+            "have",
+            "would"
           ],
-          "ans": 1,
-          "rationale": "'Keep up' ('Keep up the good work!') encourages someone to continue performing well."
+          "ans": 3,
+          "rationale": "Hypothetical questions with 'if + past simple' form the main clause with 'would'."
         },
         {
           "id": "S19_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Every major career decision involves weighing positive rewards against possible ________.",
+          "stem": "We forgot to lock Bay 2 yesterday. If the latch ________ shut, nothing would have fallen.",
           "options": [
-            "future risks",
-            "past smiles",
-            "clay bowls",
-            "bus stops"
+            "had stayed",
+            "has stayed",
+            "stayed",
+            "will stay"
           ],
           "ans": 0,
-          "rationale": "Decision-making balances opportunities and rewards against potential risks."
+          "rationale": "Unchangeable past conditions require past perfect ('had stayed') in the 'if' clause."
         },
         {
           "id": "S19_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "If I ________ five languages fluently, I would guide international port delegations.",
+          "stem": "Which clue tells you a speaker needs the third conditional instead of the second?",
           "options": [
-            "will speak",
-            "spoke",
-            "would speak",
-            "have spoken"
+            "Imagine owning a plane",
+            "Last Tuesday's missed flight",
+            "Next month's possible budget",
+            "Dreaming about future jobs"
           ],
           "ans": 1,
-          "rationale": "Second conditional imagines an unreal present skill using 'If + past simple' ('spoke')."
+          "rationale": "Third conditional focuses strictly on finished past events that cannot be changed."
         },
         {
           "id": "S19_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 86–93) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "What ________ you change first if you became director of our training center?",
+          "stem": "If the team had more training hours, they ________ run the new scanner smoothly.",
           "options": [
-            "would",
+            "can",
             "will",
-            "did",
-            "have"
+            "could",
+            "had"
           ],
-          "ans": 0,
-          "rationale": "Questions about a hypothetical 'if + past simple' situation use 'would + subject + base verb'."
+          "ans": 2,
+          "rationale": "'Could' expresses hypothetical ability inside a second conditional result clause."
         }
       ],
       "slideRanges": {
@@ -11237,35 +11238,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Bright safety vests help yard supervisors ________ clearly near moving trucks.",
+            "label": "1. The handheld scanner froze at Riyadh Logistics Hub, so Noura worked to ________.",
             "opts": [
-              "turn down",
-              "break down",
-              "stand out"
+              "figure out it",
+              "out figure it",
+              "figure it out"
             ],
             "best": 2
           },
           {
-            "label": "2. Your speaking fluency improved this month—________ the great daily practice!",
+            "label": "2. After a tense dock delay last week, Majed needed two calm days to ________.",
             "opts": [
-              "keep up",
-              "turn off",
-              "break down"
+              "get it over",
+              "get over it",
+              "over get it"
             ],
-            "best": 0
+            "best": 1
           },
           {
-            "label": "3. Every major career decision involves weighing positive rewards against possible ________.",
+            "label": "3. After winning a supervisor trial, Mona worked hard to ________ among new trainees.",
             "opts": [
-              "future risks",
-              "past smiles",
-              "clay bowls"
+              "stand out",
+              "turn down",
+              "break off"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Great phrasal verb control.",
+        "trapNote": "Check pronoun order: separable verbs split around 'it', inseparable ones keep 'it' after."
       },
       "liveJigsaw": {
         "title": "Career Opportunity & Setback Coaching",
@@ -11276,7 +11277,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use pronoun after particle.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"stand out\" and confirm with your team.",
+        "gapSummary": "Use 'take it on' and 'stand out' to coach growth.",
         "roles": [
           {
             "key": "role_a",
@@ -11289,14 +11290,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (take it on, figure it out, overcome)."
             ],
             "spokenStarter": "Excuse me — The offer was weak, so she turned it down.",
-            "verifyPrompt": "Bright safety vests help yard supervisors ________ clearly near moving trucks.",
+            "verifyPrompt": "The client sent a new contract today. Please read the clauses and ________ carefully.",
             "verifyOptions": [
-              "turn down",
-              "break down",
-              "give up",
-              "stand out"
+              "fill out it",
+              "look after it",
+              "fill it out",
+              "deal with it"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الأفعال المركبة للنجاح والمخاطر (Phrasal Verbs)",
             "stretchTrap": "set up • work out • stand out • keep up — e.g. \"They set up an online store and stood out.\"",
             "stretchAns": "To 'stand out' means to be easily visible or noticeable in a crowd or busy area."
@@ -11312,12 +11313,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Your speaking fluency improved this month—________ the great daily practice!",
+            "verifyPrompt": "Two new interns need safety coaching today. Which mentor sentence places 'them' right?",
             "verifyOptions": [
-              "turn off",
-              "keep up",
-              "break down",
-              "settle for"
+              "Please look them after.",
+              "Please look after them.",
+              "Please look them to.",
+              "Please look for after."
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — الأفعال المركبة للنجاح والمخاطر (Phrasal Verbs)",
@@ -11334,12 +11335,12 @@ export const CURRICULUM = {
               "Example: \"The offer was weak, so she turned it down.\""
             ],
             "spokenStarter": "Try saying: \"The offer was weak, so she turned it down.\"",
-            "verifyPrompt": "Every major career decision involves weighing positive rewards against possible ________.",
+            "verifyPrompt": "Which phrasal verb means refusing a job offer politely because the shift is too far?",
             "verifyOptions": [
-              "future risks",
-              "past smiles",
-              "clay bowls",
-              "bus stops"
+              "Turn down",
+              "Set up",
+              "Keep up",
+              "Carry out"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الأفعال المركبة للنجاح والمخاطر (Phrasal Verbs)",
@@ -11356,14 +11357,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "If I ________ five languages fluently, I would guide international port delegations.",
+            "verifyPrompt": "A port expansion brings higher profits along with heavy costs. What is the extra cost?",
             "verifyOptions": [
-              "will speak",
-              "spoke",
-              "would speak",
-              "have spoken"
+              "Reward",
+              "Success",
+              "Comfort",
+              "Challenge"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الأفعال المركبة للنجاح والمخاطر (Phrasal Verbs)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -11371,9 +11372,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'stand out' and 'take on' with clear examples.",
-          "Avoid phrasal verbs and use single short nouns only.",
-          "Give general advice without linking to the job chance."
+          "Use 'take it on' and 'stand out' to coach growth.",
+          "Tell your partner to turn down every task with risks.",
+          "List job titles only without naming any phrasal verbs."
         ],
         "bestDecision": 0
       },
@@ -11404,113 +11405,113 @@ export const CURRICULUM = {
           "id": "S20_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "Bright safety vests help yard supervisors ________ clearly near moving trucks.",
+          "stem": "The client sent a new contract today. Please read the clauses and ________ carefully.",
           "options": [
-            "turn down",
-            "break down",
-            "give up",
-            "stand out"
+            "fill out it",
+            "look after it",
+            "fill it out",
+            "deal with it"
           ],
-          "ans": 3,
-          "rationale": "To 'stand out' means to be easily visible or noticeable in a crowd or busy area."
+          "ans": 2,
+          "rationale": "With separable 'fill out', the short pronoun 'it' must sit between verb and particle."
         },
         {
           "id": "S20_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Your speaking fluency improved this month—________ the great daily practice!",
+          "stem": "Two new interns need safety coaching today. Which mentor sentence places 'them' right?",
           "options": [
-            "turn off",
-            "keep up",
-            "break down",
-            "settle for"
+            "Please look them after.",
+            "Please look after them.",
+            "Please look them to.",
+            "Please look for after."
           ],
           "ans": 1,
-          "rationale": "'Keep up' ('Keep up the good work!') encourages someone to continue performing well."
+          "rationale": "'Look after' is inseparable, so the object pronoun 'them' stays after the particle."
         },
         {
           "id": "S20_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "Every major career decision involves weighing positive rewards against possible ________.",
+          "stem": "Which phrasal verb means refusing a job offer politely because the shift is too far?",
           "options": [
-            "future risks",
-            "past smiles",
-            "clay bowls",
-            "bus stops"
+            "Turn down",
+            "Set up",
+            "Keep up",
+            "Carry out"
           ],
           "ans": 0,
-          "rationale": "Decision-making balances opportunities and rewards against potential risks."
+          "rationale": "'Turn down' means to decline an offer, request, or invitation respectfully."
         },
         {
           "id": "S20_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "If I ________ five languages fluently, I would guide international port delegations.",
+          "stem": "A port expansion brings higher profits along with heavy costs. What is the extra cost?",
           "options": [
-            "will speak",
-            "spoke",
-            "would speak",
-            "have spoken"
+            "Reward",
+            "Success",
+            "Comfort",
+            "Challenge"
           ],
-          "ans": 1,
-          "rationale": "Second conditional imagines an unreal present skill using 'If + past simple' ('spoke')."
+          "ans": 3,
+          "rationale": "A challenge is a difficult demand or hurdle balanced against an opportunity."
         },
         {
           "id": "S20_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #5",
-          "stem": "What ________ you change first if you became director of our training center?",
+          "stem": "Our dispatch lead checked the damaged pallets and decided to ________ before noon.",
           "options": [
-            "would",
-            "will",
-            "did",
-            "have"
+            "sort out them",
+            "sort them out",
+            "sort them to",
+            "sort it off"
           ],
-          "ans": 0,
-          "rationale": "Questions about a hypothetical 'if + past simple' situation use 'would + subject + base verb'."
+          "ans": 1,
+          "rationale": "'Sort out' is separable, so plural pronoun 'them' goes strictly between 'sort' and 'out'."
         },
         {
           "id": "S20_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #6",
-          "stem": "If the team had tested the projector early, the briefing ________ on schedule.",
+          "stem": "While auditing freight bills, Mona ________ an unexpected double charge from May.",
           "options": [
-            "will start",
-            "would start",
-            "had started",
-            "would have started"
+            "turned down",
+            "gave up",
+            "came across",
+            "set up"
           ],
-          "ans": 3,
-          "rationale": "Third conditional pairs 'If + had V3' with 'would have + past participle' ('would have started')."
+          "ans": 2,
+          "rationale": "'Come across' is an inseparable phrasal verb meaning to find something by chance."
         },
         {
           "id": "S20_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #7",
-          "stem": "Mona missed the flight because of traffic. If she ________ earlier, she would have flown.",
+          "stem": "Two trainees worked overtime and ________ the warehouse inventory ahead of schedule.",
           "options": [
-            "leaves home",
-            "would leave home",
-            "had left home",
-            "is leaving home"
+            "turned down",
+            "gave up on",
+            "backed away",
+            "carried out"
           ],
-          "ans": 2,
-          "rationale": "Imagining a different past action requires 'If + past perfect' ('had left')."
+          "ans": 3,
+          "rationale": "'Carry out' means to perform and complete an assigned task, audit, or plan."
         },
         {
           "id": "S20_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–100) • CLO 1.1, 2.1, 2.2 • ROUND #8",
-          "stem": "Spot the clean unreal conditional sentence that avoids the 'would-in-if' error.",
+          "stem": "Smart managers weigh potential gain against loss before taking a ________ risk.",
           "options": [
-            "If costs were lower, we",
-            "If costs would drop, we",
-            "If costs will drop, we",
-            "If costs are drop, we"
+            "calculated",
+            "reckless",
+            "dangerous",
+            "accidental"
           ],
           "ans": 0,
-          "rationale": "Never place 'would' or 'will' inside an unreal 'if' clause; use simple past / 'were'."
+          "rationale": "A 'calculated risk' is a thoughtful decision made after studying likely outcomes."
         }
       ],
       "slideRanges": {
@@ -11727,35 +11728,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+            "label": "1. Ask a colleague politely for help checking a manifest at Dammam Port.",
             "opts": [
-              "to plug in",
-              "plug in",
-              "plugging in"
+              "Would you mind checking Bay 3?",
+              "Would you mind to check Bay 3?",
+              "Would you mind checked Bay 3?"
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. Which line adds a practical future guardrail after a missed dispatch call?",
+            "opts": [
+              "We ignored the board last time.",
+              "Let us hope nobody calls later.",
+              "We can prevent it with alerts."
             ],
             "best": 2
           },
           {
-            "label": "2. Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+            "label": "3. Choose the calm opener for explaining a gate booking mix-up to your lead.",
             "opts": [
-              "No, I am happy to!",
-              "Sure, I am happy to!",
-              "Sorry, do it right away!"
+              "Someone failed to tell us today.",
+              "There seems to be a mix-up.",
+              "You wrote the wrong date again."
             ],
             "best": 1
-          },
-          {
-            "label": "3. Which workplace noun means an official step-by-step method for doing a task safely?",
-            "opts": [
-              "A standard procedure",
-              "An accidental mistake",
-              "A casual rumour"
-            ],
-            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Calm, polite problem-solving.",
+        "trapNote": "Remember: 'Would you mind' is followed by verb-ing, not 'to' + verb."
       },
       "liveJigsaw": {
         "title": "Workplace Crisis Fix & Polite Favour Role-Play!",
@@ -11766,7 +11767,7 @@ export const CURRICULUM = {
           "Sure! At Dammam Port, we usually use fix & future.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"plugging in\" and confirm with your team.",
+        "gapSummary": "Explain calmly, use 'Would you mind', and set one rule.",
         "roles": [
           {
             "key": "role_a",
@@ -11779,14 +11780,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (misunderstanding, Let's focus on, Would you mind)."
             ],
             "spokenStarter": "Excuse me — I realized there was a deadline misunderstanding.",
-            "verifyPrompt": "Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+            "verifyPrompt": "A pallet left early by mistake. Which opener explains the error calmly without blame?",
             "verifyOptions": [
-              "to plug in",
-              "plug in",
-              "plugging in",
-              "plugged in"
+              "Drivers always mix things up.",
+              "Here is what happened today.",
+              "Nobody reads my clear notes.",
+              "Stop calling about that box."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — حل مشكلات العمل والطلبات المهذبة (Would you mind + V-ing?)",
             "stretchTrap": "Could you...? | Would you mind + Verb-ing? — e.g. \"Would you mind checking this slide? — Not at all!\"",
             "stretchAns": "'Would you mind...' is always followed by the gerund ('verb-ing')."
@@ -11802,14 +11803,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+            "verifyPrompt": "After sharing a fix for a late invoice, what should a strong team member add next?",
             "verifyOptions": [
-              "No, I am happy to!",
-              "Sorry, do it right away!",
-              "Yes, I cannot today!",
-              "Sure, I am happy to!"
+              "A rule preventing repeats",
+              "Blame toward night staff",
+              "A complaint about traffic",
+              "An excuse from last year"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — حل مشكلات العمل والطلبات المهذبة (Would you mind + V-ing?)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -11824,14 +11825,14 @@ export const CURRICULUM = {
               "Example: \"I realized there was a deadline misunderstanding.\""
             ],
             "spokenStarter": "Try saying: \"I realized there was a deadline misunderstanding.\"",
-            "verifyPrompt": "Which workplace noun means an official step-by-step method for doing a task safely?",
+            "verifyPrompt": "Choose the most polite way to ask a busy director to sign an urgent travel form.",
             "verifyOptions": [
-              "An accidental mistake",
-              "A standard procedure",
-              "A casual rumour",
-              "A sudden phobia"
+              "Sign this paper right now.",
+              "Give me your signature today.",
+              "You must sign my form today.",
+              "Could you possibly sign this?"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — حل مشكلات العمل والطلبات المهذبة (Would you mind + V-ing?)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -11846,14 +11847,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Combining personal strengths with daily tasks you value helps create a ________.",
+            "verifyPrompt": "Noura loves solving data puzzles and helping teams save fuel. What makes her role fit?",
             "verifyOptions": [
-              "meaningful career role",
-              "repetitive typing error",
-              "polluted city street",
-              "fragile glass bottle"
+              "Long unpaid weekend shifts",
+              "Unclear rules every week",
+              "Skills aligned with values",
+              "Avoiding all team feedback"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — حل مشكلات العمل والطلبات المهذبة (Would you mind + V-ing?)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -11861,11 +11862,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use polite 'Could you help?' requests with clear steps.",
-          "State the problem only without asking for a clear action.",
-          "Use short direct orders when speaking with a coworker."
+          "Blame the morning clerk first and delay any repair plan.",
+          "Ask a favour with direct orders and skip any guardrail.",
+          "Explain calmly, use 'Would you mind', and set one rule."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -11894,113 +11895,113 @@ export const CURRICULUM = {
           "id": "S21_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #1",
-          "stem": "Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+          "stem": "A pallet left early by mistake. Which opener explains the error calmly without blame?",
           "options": [
-            "to plug in",
-            "plug in",
-            "plugging in",
-            "plugged in"
+            "Drivers always mix things up.",
+            "Here is what happened today.",
+            "Nobody reads my clear notes.",
+            "Stop calling about that box."
           ],
-          "ans": 2,
-          "rationale": "'Would you mind...' is always followed by the gerund ('verb-ing')."
+          "ans": 1,
+          "rationale": "A neutral factual opener keeps the listener calm and ready to solve the problem."
         },
         {
           "id": "S21_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #2",
-          "stem": "Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+          "stem": "After sharing a fix for a late invoice, what should a strong team member add next?",
           "options": [
-            "No, I am happy to!",
-            "Sorry, do it right away!",
-            "Yes, I cannot today!",
-            "Sure, I am happy to!"
+            "A rule preventing repeats",
+            "Blame toward night staff",
+            "A complaint about traffic",
+            "An excuse from last year"
           ],
-          "ans": 3,
-          "rationale": "'Sure, I am happy to help!' accepts a peer's request clearly and positively."
+          "ans": 0,
+          "rationale": "Pairing an immediate fix with a future guardrail prevents the same error recurring."
         },
         {
           "id": "S21_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #3",
-          "stem": "Which workplace noun means an official step-by-step method for doing a task safely?",
+          "stem": "Choose the most polite way to ask a busy director to sign an urgent travel form.",
           "options": [
-            "An accidental mistake",
-            "A standard procedure",
-            "A casual rumour",
-            "A sudden phobia"
+            "Sign this paper right now.",
+            "Give me your signature today.",
+            "You must sign my form today.",
+            "Could you possibly sign this?"
           ],
-          "ans": 1,
-          "rationale": "A procedure is an established sequence of steps to perform an operation accurately."
+          "ans": 3,
+          "rationale": "'Could you possibly' sits high on the polite request ladder for senior colleagues."
         },
         {
           "id": "S21_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #4",
-          "stem": "Combining personal strengths with daily tasks you value helps create a ________.",
+          "stem": "Noura loves solving data puzzles and helping teams save fuel. What makes her role fit?",
           "options": [
-            "meaningful career role",
-            "repetitive typing error",
-            "polluted city street",
-            "fragile glass bottle"
+            "Long unpaid weekend shifts",
+            "Unclear rules every week",
+            "Skills aligned with values",
+            "Avoiding all team feedback"
           ],
-          "ans": 0,
-          "rationale": "A meaningful role aligns a worker's abilities and interests with purposeful work."
+          "ans": 2,
+          "rationale": "Meaningful work happens when daily strengths match what a person truly values."
         },
         {
           "id": "S21_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #5",
-          "stem": "Which opener calmly explains a shipping delay to a manager without panic?",
+          "stem": "Would you mind ________ the revised loading sheet to Jeddah customs before three?",
           "options": [
-            "Nobody told me anything",
-            "Stop asking about trucks",
-            "It is all your fault",
-            "I would like to explain"
+            "emailing",
+            "to email",
+            "emailed",
+            "email"
           ],
-          "ans": 3,
-          "rationale": "'I would like to explain what happened' opens problem discussions professionally and calmly."
+          "ans": 0,
+          "rationale": "Always follow 'Would you mind' with a gerund ('verb-ing'), never an infinitive."
         },
         {
           "id": "S21_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #6",
-          "stem": "When a staff member reports an honest mistake, which manager reply builds trust?",
+          "stem": "A colleague asks, 'Could you help label these bins?' Which reply agrees warmly?",
           "options": [
-            "Leave this building today.",
-            "Never send emails again.",
-            "Thanks for explaining clearly.",
-            "Why are you so slow?"
+            "Of course not right now.",
+            "Sure, I can help you.",
+            "No, that looks boring.",
+            "Maybe next month instead."
           ],
-          "ans": 2,
-          "rationale": "Thanking someone for honesty lowers defensiveness so both sides can focus on fixing the issue."
+          "ans": 1,
+          "rationale": "'Sure, I can help you' gives a clear, cooperative, and positive confirmation."
         },
         {
           "id": "S21_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #7",
-          "stem": "Which collaborative sentence suggests a practical fix during a team meeting?",
+          "stem": "Which workplace noun means clear step-by-step instructions followed to stay safe?",
           "options": [
-            "What if we try this",
-            "You ruined every table",
-            "I refuse every change",
-            "Close the whole branch"
+            "Confusion",
+            "Complaint",
+            "Procedure",
+            "Challenge"
           ],
-          "ans": 0,
-          "rationale": "'What if we try this instead?' invites collaborative problem solving politely."
+          "ans": 2,
+          "rationale": "A standard procedure outlines the exact safe sequence for completing a job."
         },
         {
           "id": "S21_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–105) • CLO 1.2, 2.2, 3.1 • ROUND #8",
-          "stem": "Choose the most polite way to ask a busy senior colleague for a quick favour.",
+          "stem": "Which starter suggests a practical schedule adjustment politely during a meeting?",
           "options": [
-            "Check my paper right now",
-            "I was wondering if you",
-            "Hurry up with my slides",
-            "Give me your notes fast"
+            "You must take my Friday shift.",
+            "Never ask me to swap shifts.",
+            "Swap shifts with me right now.",
+            "What if we swap our shifts?"
           ],
-          "ans": 1,
-          "rationale": "'I was wondering if you could...' softens workplace requests with high professional politeness."
+          "ans": 3,
+          "rationale": "'What if we' invites the whole team to test a collaborative solution."
         }
       ],
       "slideRanges": {
@@ -12196,35 +12197,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Combining personal strengths with daily tasks you value helps create a ________.",
+            "label": "1. A planner asks, 'Would you mind moving Truck B?' Which reply says you are happy to help?",
             "opts": [
-              "repetitive typing error",
-              "meaningful career role",
-              "polluted city street"
+              "Yes, I mind very much.",
+              "Yes, please do it now.",
+              "Not at all, glad to."
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "2. Which opener calmly explains a shipping delay to a manager without panic?",
+            "label": "2. Two pallets share one bay at Yanbu Industrial City, so Rashed promises to ________.",
             "opts": [
-              "Nobody told me anything",
-              "I would like to explain",
-              "Stop asking about trucks"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. When a staff member reports an honest mistake, which manager reply builds trust?",
-            "opts": [
-              "Thanks for explaining clearly.",
-              "Leave this building today.",
-              "Never send emails again."
+              "sort it out fast",
+              "sort out it fast",
+              "sort out them now"
             ],
             "best": 0
+          },
+          {
+            "label": "3. Suggest a calm 2nd-conditional bay plan during the double-booking huddle.",
+            "opts": [
+              "If we will swap bays, both would fit.",
+              "If we swapped bays, both would fit.",
+              "If we would swap bays, both fit now."
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Smooth crisis negotiation.",
+        "trapNote": "Double-check: 'Not at all' accepts 'Would you mind', and 'it' sits between verb and particle."
       },
       "liveJigsaw": {
         "title": "Dispatch Crisis Hot-Seat & Prevention Pact",
@@ -12235,7 +12236,7 @@ export const CURRICULUM = {
           "Sure! At Yanbu Industrial City, we usually use would you mind.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"meaningful career role\" and confirm with your team.",
+        "gapSummary": "De-escalate calmly, sort it out, and add one safeguard.",
         "roles": [
           {
             "key": "role_a",
@@ -12248,14 +12249,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (misunderstanding, figure it out, Would you mind)."
             ],
             "spokenStarter": "Excuse me — There seems to be a mix-up with today's delivery time.",
-            "verifyPrompt": "Combining personal strengths with daily tasks you value helps create a ________.",
+            "verifyPrompt": "An upset client shouts about a missing box. Which reply de-escalates the call best?",
             "verifyOptions": [
-              "meaningful career role",
-              "repetitive typing error",
-              "polluted city street",
-              "fragile glass bottle"
+              "Stop yelling at my desk.",
+              "Call someone else tomorrow.",
+              "You typed the wrong number.",
+              "I understand; let us check."
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
             "stretchTrap": "Verb + it/them + Particle (figure it out) — e.g. \"The barcode froze, yet our team figured it out quickly.\"",
             "stretchAns": "A meaningful role aligns a worker's abilities and interests with purposeful work."
@@ -12271,14 +12272,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which opener calmly explains a shipping delay to a manager without panic?",
+            "verifyPrompt": "A partner asks, 'Would you mind holding Bay 2?' Which reply means 'Yes, happy to'?",
             "verifyOptions": [
-              "Nobody told me anything",
-              "Stop asking about trucks",
-              "It is all your fault",
-              "I would like to explain"
+              "Yes, I hate waiting.",
+              "Maybe you should leave.",
+              "Not at all, no problem.",
+              "Please stop asking me."
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -12293,14 +12294,14 @@ export const CURRICULUM = {
               "Example: \"There seems to be a mix-up with today's delivery time.\""
             ],
             "spokenStarter": "Try saying: \"There seems to be a mix-up with today's delivery time.\"",
-            "verifyPrompt": "When a staff member reports an honest mistake, which manager reply builds trust?",
+            "verifyPrompt": "A shipping glitch delayed two crates. We must ________ before the truck departs.",
             "verifyOptions": [
-              "Leave this building today.",
-              "Never send emails again.",
-              "Thanks for explaining clearly.",
-              "Why are you so slow?"
+              "sort out it",
+              "sort it out",
+              "put off it",
+              "call back it"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -12315,12 +12316,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which teamwork sentence suggests a practical fix during a team meeting?",
+            "verifyPrompt": "Which diplomatic second conditional proposes shifting a delivery window?",
             "verifyOptions": [
-              "What if we try this plan?",
-              "Please move this table right now.",
-              "Let us wait until next week.",
-              "We should keep the old form."
+              "If we moved it, we'd save time.",
+              "If we move it, we saved time.",
+              "If we'd move it, we save time.",
+              "If we moved it, we'll save it."
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
@@ -12330,11 +12331,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Suggest 'What if we swap' and agree on bay times.",
-          "Book both trucks at once and decide after arrival.",
-          "Tell one driver to leave without offering a new slot."
+          "Hold both trucks outside the gate and cancel one order.",
+          "De-escalate calmly, sort it out, and add one safeguard.",
+          "Tell your teammate to pick a slot without checking maps."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -12367,113 +12368,113 @@ export const CURRICULUM = {
           "id": "S22_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Combining personal strengths with daily tasks you value helps create a ________.",
+          "stem": "An upset client shouts about a missing box. Which reply de-escalates the call best?",
           "options": [
-            "meaningful career role",
-            "repetitive typing error",
-            "polluted city street",
-            "fragile glass bottle"
+            "Stop yelling at my desk.",
+            "Call someone else tomorrow.",
+            "You typed the wrong number.",
+            "I understand; let us check."
           ],
-          "ans": 0,
-          "rationale": "A meaningful role aligns a worker's abilities and interests with purposeful work."
+          "ans": 3,
+          "rationale": "Acknowledging frustration calmly before checking facts lowers anger immediately."
         },
         {
           "id": "S22_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Which opener calmly explains a shipping delay to a manager without panic?",
+          "stem": "A partner asks, 'Would you mind holding Bay 2?' Which reply means 'Yes, happy to'?",
           "options": [
-            "Nobody told me anything",
-            "Stop asking about trucks",
-            "It is all your fault",
-            "I would like to explain"
+            "Yes, I hate waiting.",
+            "Maybe you should leave.",
+            "Not at all, no problem.",
+            "Please stop asking me."
           ],
-          "ans": 3,
-          "rationale": "'I would like to explain what happened' opens problem discussions professionally and calmly."
+          "ans": 2,
+          "rationale": "Since 'mind' means 'be bothered', saying 'Not at all' politely agrees to help."
         },
         {
           "id": "S22_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "When a staff member reports an honest mistake, which manager reply builds trust?",
+          "stem": "A shipping glitch delayed two crates. We must ________ before the truck departs.",
           "options": [
-            "Leave this building today.",
-            "Never send emails again.",
-            "Thanks for explaining clearly.",
-            "Why are you so slow?"
+            "sort out it",
+            "sort it out",
+            "put off it",
+            "call back it"
           ],
-          "ans": 2,
-          "rationale": "Thanking someone for honesty lowers defensiveness so both sides can focus on fixing the issue."
+          "ans": 1,
+          "rationale": "With separable 'sort out', singular pronoun 'it' must sit between 'sort' and 'out'."
         },
         {
           "id": "S22_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Which collaborative sentence suggests a practical fix during a team meeting?",
+          "stem": "Which diplomatic second conditional proposes shifting a delivery window?",
           "options": [
-            "What if we try this",
-            "You ruined every table",
-            "I refuse every change",
-            "Close the whole branch"
+            "If we moved it, we'd save time.",
+            "If we move it, we saved time.",
+            "If we'd move it, we save time.",
+            "If we moved it, we'll save it."
           ],
           "ans": 0,
-          "rationale": "'What if we try this instead?' invites collaborative problem solving politely."
+          "rationale": "Hypothetical proposals soften pressure using 'If + past simple, would + base verb'."
         },
         {
           "id": "S22_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Choose the most polite way to ask a busy senior colleague for a quick favour.",
+          "stem": "Before offering a replacement van in a crisis, why should you state the issue clearly?",
           "options": [
-            "Check my paper right now",
-            "I was wondering if you",
-            "Hurry up with my slides",
-            "Give me your notes fast"
+            "To blame the loading crew",
+            "To show honest accountability",
+            "To end the call quickly",
+            "To hide the late departure"
           ],
           "ans": 1,
-          "rationale": "'I was wondering if you could...' softens workplace requests with high professional politeness."
+          "rationale": "Honest accountability builds trust so the client accepts your practical fix."
         },
         {
           "id": "S22_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+          "stem": "Would you mind ________ the customs officer back once the corrected invoice prints?",
           "options": [
-            "to plug in",
-            "plug in",
-            "plugging in",
-            "plugged in"
+            "calling",
+            "to call",
+            "called",
+            "call"
           ],
-          "ans": 2,
-          "rationale": "'Would you mind...' is always followed by the gerund ('verb-ing')."
+          "ans": 0,
+          "rationale": "'Would you mind' always requires the '-ing' gerund form ('calling')."
         },
         {
           "id": "S22_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+          "stem": "The storm closed the highway, so we must ________ the outdoor audit until Thursday.",
           "options": [
-            "No, I am happy to!",
-            "Sorry, do it right away!",
-            "Yes, I cannot today!",
-            "Sure, I am happy to!"
+            "turn on",
+            "give up",
+            "put off",
+            "pay off"
           ],
-          "ans": 3,
-          "rationale": "'Sure, I am happy to help!' accepts a peer's request clearly and positively."
+          "ans": 2,
+          "rationale": "'Put off' means to postpone a scheduled event or task to a later time."
         },
         {
           "id": "S22_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 105–109) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Which workplace noun means an official step-by-step method for doing a task safely?",
+          "stem": "Which phrase disagrees politely with a risky delivery plan during crisis negotiations?",
           "options": [
-            "An accidental mistake",
-            "A standard procedure",
-            "A casual rumour",
-            "A sudden phobia"
+            "You should cancel this route.",
+            "Your route plan never works.",
+            "Never use that route again.",
+            "May I suggest another route?"
           ],
-          "ans": 1,
-          "rationale": "A procedure is an established sequence of steps to perform an operation accurately."
+          "ans": 3,
+          "rationale": "'May I suggest another route?' shows respect while raising a safer alternative."
         }
       ],
       "slideRanges": {
@@ -12663,35 +12664,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Before climbing the tall wall, Ali practiced slow breathing to calm his ________.",
+            "label": "1. Complete the past mistake story: 'While Saad ________ the pallet sheet, he skipped Line 4.'",
             "opts": [
-              "monthly salary",
-              "email signature",
-              "intense anxiety"
+              "is scanning",
+              "was scanning",
+              "has scanned"
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Which phrase describes facing a nervous task at NEOM Green Port in small steps?",
+            "opts": [
+              "avoiding every new shift",
+              "waiting inside safe work",
+              "leaving the comfort zone"
             ],
             "best": 2
           },
           {
-            "label": "2. With steady practice and friend support, learners can ________ fear of public speaking.",
+            "label": "3. Close a mistake-to-mastery reflection by shifting into a clear present habit.",
             "opts": [
-              "gradually overcome",
-              "recklessly repeat",
-              "passively ignore"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. While Leila ________ to finish her morning notes, she accidentally spilled hot coffee.",
-            "opts": [
-              "was rushing",
-              "is rushing",
-              "has rushed"
+              "Now I always verify totals.",
+              "Now I always verified totals.",
+              "Now I have verified last week."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Great growth-story structure.",
+        "trapNote": "Use 'was/were + verb-ing' for the longer background action in a past story."
       },
       "liveJigsaw": {
         "title": "My Mistake-to-Mastery & Comfort-Zone Story!",
@@ -12702,7 +12703,7 @@ export const CURRICULUM = {
           "Sure! At NEOM Green Port, we usually use managing phobias.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"intense anxiety\" and confirm with your team.",
+        "gapSummary": "Move from a 'While I was' mistake to a present habit.",
         "roles": [
           {
             "key": "role_a",
@@ -12715,14 +12716,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (comfort zone, step by step, While I was)."
             ],
             "spokenStarter": "Excuse me — Giving your first English talk expands your limits.",
-            "verifyPrompt": "Before climbing the tall wall, Ali practiced slow breathing to calm his ________.",
+            "verifyPrompt": "A trainee only accepts easy packing lists she already knows well. Which zone keeps her skills flat?",
             "verifyOptions": [
-              "intense anxiety",
-              "monthly salary",
-              "email signature",
-              "bullet points"
+              "Her steady growth zone",
+              "Her active stretch zone",
+              "Her daily comfort zone",
+              "Her sudden panic zone"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الخروج من منطقة الراحة والتعلم من الأخطاء (الماضي البسيط)",
             "stretchTrap": "Past Error (V2) -> Reflection -> New Habit (V1) — e.g. \"Leila reflected and now tests her mic early.\"",
             "stretchAns": "Anxiety is strong nervousness or worry before a frightening or demanding event."
@@ -12738,14 +12739,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "With steady practice and friend support, learners can ________ fear of public speaking.",
+            "verifyPrompt": "Nasser freezes when a forklift lifts pallets high near him. Which step helps him manage this fear?",
             "verifyOptions": [
-              "recklessly repeat",
-              "gradually overcome",
-              "passively ignore",
-              "rudely blame"
+              "Face it step by step",
+              "Skip all yard shifts",
+              "Rush to the top rack",
+              "Ignore all height alerts"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — الخروج من منطقة الراحة والتعلم من الأخطاء (الماضي البسيط)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -12760,14 +12761,14 @@ export const CURRICULUM = {
               "Example: \"Giving your first English talk expands your limits.\""
             ],
             "spokenStarter": "Try saying: \"Giving your first English talk expands your limits.\"",
-            "verifyPrompt": "While Leila ________ to finish her morning notes, she spilled hot coffee.",
+            "verifyPrompt": "Omar missed one customs code on a Jeddah manifest and logged the check he skipped. What habit follows?",
             "verifyOptions": [
-              "is rush",
-              "has rushed",
-              "was rushing",
-              "were rushing"
+              "He hides the next slip",
+              "He avoids all manifests",
+              "He blames the scanner",
+              "He uses a short list"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الخروج من منطقة الراحة والتعلم من الأخطاء (الماضي البسيط)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -12782,14 +12783,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Why did Leila's technical presentation mistake turn into a positive career habit?",
+            "verifyPrompt": "For ENG101 Project Slide 3, what core content should your team share about a real setback?",
             "verifyOptions": [
-              "She blamed her whole team",
-              "She stopped giving talks",
-              "She broke another laptop",
-              "She reflected and now tests"
+              "Your contact details",
+              "Your challenge and fix",
+              "Your job ad keywords",
+              "Your CV course history"
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — الخروج من منطقة الراحة والتعلم من الأخطاء (الماضي البسيط)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -12797,9 +12798,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use past continuous for the action stopped by past simple.",
-          "Use present simple throughout the whole past mistake story.",
-          "Tell the ending first without explaining what you learned."
+          "Move from a 'While I was' mistake to a present habit.",
+          "Speak in present tense only and hide what went wrong.",
+          "Repeat your past problem twice with no new growth step."
         ],
         "bestDecision": 0
       },
@@ -12830,113 +12831,113 @@ export const CURRICULUM = {
           "id": "S23_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Before climbing the tall wall, Ali practiced slow breathing to calm his ________.",
+          "stem": "A trainee only accepts easy packing lists she already knows well. Which zone keeps her skills flat?",
           "options": [
-            "intense anxiety",
-            "monthly salary",
-            "email signature",
-            "bullet points"
+            "Her steady growth zone",
+            "Her active stretch zone",
+            "Her daily comfort zone",
+            "Her sudden panic zone"
           ],
-          "ans": 0,
-          "rationale": "Anxiety is strong nervousness or worry before a frightening or demanding event."
+          "ans": 2,
+          "rationale": "Staying in the comfort zone feels safe but blocks new learning until a learner tries harder tasks."
         },
         {
           "id": "S23_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #2",
-          "stem": "With steady practice and friend support, learners can ________ fear of public speaking.",
+          "stem": "Nasser freezes when a forklift lifts pallets high near him. Which step helps him manage this fear?",
           "options": [
-            "recklessly repeat",
-            "gradually overcome",
-            "passively ignore",
-            "rudely blame"
+            "Face it step by step",
+            "Skip all yard shifts",
+            "Rush to the top rack",
+            "Ignore all height alerts"
           ],
-          "ans": 1,
-          "rationale": "To 'overcome' a fear or challenge means succeeding in managing and moving past it."
+          "ans": 0,
+          "rationale": "Gradual step-by-step exposure with support reduces fear safely instead of avoiding or rushing."
         },
         {
           "id": "S23_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #3",
-          "stem": "While Leila ________ to finish her morning notes, she accidentally spilled hot coffee.",
+          "stem": "Omar missed one customs code on a Jeddah manifest and logged the check he skipped. What habit follows?",
           "options": [
-            "is rush",
-            "has rushed tomorrow",
-            "was rushing",
-            "were rushing"
+            "He hides the next slip",
+            "He avoids all manifests",
+            "He blames the scanner",
+            "He uses a short list"
           ],
-          "ans": 2,
-          "rationale": "Past continuous ('was rushing') sets the ongoing background action interrupted by past simple ('spilled')."
+          "ans": 3,
+          "rationale": "Reviewing the cause of an error and building a short checklist turns a mistake into lasting growth."
         },
         {
           "id": "S23_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Why did Leila's technical presentation mistake turn into a positive career habit?",
+          "stem": "For ENG101 Project Slide 3, what core content should your team share about a real setback?",
           "options": [
-            "She blamed her whole team",
-            "She stopped giving talks",
-            "She broke another laptop",
-            "She reflected and now tests"
+            "Your contact details",
+            "Your challenge and fix",
+            "Your job ad keywords",
+            "Your CV course history"
           ],
-          "ans": 3,
-          "rationale": "Mistakes drive improvement only when we reflect on the cause and adopt a preventive habit."
+          "ans": 1,
+          "rationale": "Slide 3 covers a real challenge or mistake and the step taken to fix it before Slide 4 states the goal."
         },
         {
           "id": "S23_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Tariq drinks the same coffee at 7:00 a.m. every day; he is a ________.",
+          "stem": "Moving from quiet reading to live roleplay caused short-term ________ for Sam at first.",
           "options": [
-            "modal of deduction",
-            "creature of habit",
-            "letter of complaint",
-            "source of fumes"
+            "nervous anxiety",
+            "steady mastery",
+            "deep confidence",
+            "calm readiness"
           ],
-          "ans": 1,
-          "rationale": "A 'creature of habit' is someone who prefers doing daily routines in the exact same way."
+          "ans": 0,
+          "rationale": "Anxiety means temporary worry or nervousness when trying an unfamiliar or demanding task."
         },
         {
           "id": "S23_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #6",
-          "stem": "The training lab is ________ closed for two hours while technicians upgrade Wi-Fi.",
+          "stem": "The Dammam loading bay is ________ closed while engineers inspect the bay door sensors.",
           "options": [
-            "temporarily",
-            "permanently forever",
-            "accidentally rude",
-            "irrationally afraid"
+            "permanently",
+            "recklessly",
+            "accidentally",
+            "temporarily"
           ],
-          "ans": 0,
-          "rationale": "'Temporarily' means for a short, limited period rather than permanently."
+          "ans": 3,
+          "rationale": "Temporarily means for a short, limited period until normal warehouse operations restart."
         },
         {
           "id": "S23_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Staying only in familiar tasks without ever trying new skills keeps you inside ________.",
+          "stem": "Which phrase describes a worker who repeats the exact same desk and break routine every day?",
           "options": [
-            "your career peak",
-            "your formal report",
-            "your cover email",
-            "your comfort zone"
+            "A calm team mentor",
+            "A creature of habit",
+            "A smart risk taker",
+            "A clear role model"
           ],
-          "ans": 3,
-          "rationale": "A comfort zone feels safe and predictable, whereas growth happens when we step beyond it."
+          "ans": 1,
+          "rationale": "A creature of habit prefers familiar routines and rarely changes how they do daily tasks."
         },
         {
           "id": "S23_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 109–114) • CLO 1.1, 2.2, 3.1 • ROUND #8",
-          "stem": "According to Unit 9, what does taking a smart developmental risk actually mean?",
+          "stem": "While Huda ________ the pallet labels carefully, the handheld scanner suddenly lost power.",
           "options": [
-            "Acting recklessly without rules",
-            "Ignoring every safety helmet",
-            "Considering outcomes and preparing",
-            "Quitting after one small try"
+            "is checking",
+            "has checked",
+            "was checking",
+            "checks often"
           ],
           "ans": 2,
-          "rationale": "Healthy risk-taking means setting small goals, weighing outcomes, and preparing—never acting recklessly."
+          "rationale": "Past continuous ('was checking') shows the longer action interrupted by past simple ('lost')."
         }
       ],
       "slideRanges": {
@@ -13127,35 +13128,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Why did Leila's technical presentation mistake turn into a positive career habit?",
+            "label": "1. Fix the past negative line from a briefing at Madinah Airport Cargo.",
             "opts": [
-              "She blamed her whole team",
-              "She stopped giving talks",
-              "She reflected and now tests"
+              "I didn't test the radio early.",
+              "I didn't tested the radio early.",
+              "I didn't testing the radio early."
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. Tariq drinks the same coffee at 7:00 a.m. every day; he is a ________.",
+            "label": "2. Which verb phrase best fits turning an error into a stronger workplace habit?",
             "opts": [
-              "modal of deduction",
-              "creature of habit",
-              "letter of complaint"
+              "ignore your past errors",
+              "reflect on past errors",
+              "hide your past errors"
             ],
             "best": 1
           },
           {
-            "label": "3. The training lab is ________ closed for two hours while technicians upgrade Wi-Fi.",
+            "label": "3. Choose the cleanest present-habit ending after sharing a past loading delay.",
             "opts": [
-              "temporarily",
-              "permanently forever",
-              "accidentally rude"
+              "Today I always checked my list.",
+              "Today I was checking my list.",
+              "Today I always check my list."
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Clean resilience storytelling.",
+        "trapNote": "After 'didn't', always return to the bare base verb (V1)."
       },
       "liveJigsaw": {
         "title": "Fear-to-Confidence Coaching Carousel",
@@ -13166,7 +13167,7 @@ export const CURRICULUM = {
           "Sure! At Madinah Airport Cargo, we usually use clean 'didn't +.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"She reflected and now tests\" and confirm with your team.",
+        "gapSummary": "Share a past story, coach gently, and add a habit.",
         "roles": [
           {
             "key": "role_a",
@@ -13179,14 +13180,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (While I was, didn't, comfort zone)."
             ],
             "spokenStarter": "Excuse me — While I was speaking to clients, my tablet battery died.",
-            "verifyPrompt": "Why did Leila's technical presentation mistake turn into a positive career habit?",
+            "verifyPrompt": "Pick the accurate opening for a past story about an interrupted warehouse phone call:",
             "verifyOptions": [
-              "She blamed her whole team",
-              "She stopped giving talks",
-              "She broke another laptop",
-              "She reflected and now tests"
+              "While I walked home,",
+              "While I was walking,",
+              "While I am walking,",
+              "While I will walk,"
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — سرد قصص الصمود والتغلب على التوتر (Past Continuous + Past Simple)",
             "stretchTrap": "overcome fear/anxiety | reflect on mistakes — e.g. \"Honest reflection helped me overcome public-speaking anxiety.\"",
             "stretchAns": "Mistakes drive improvement only when we reflect on the cause and adopt a preventive habit."
@@ -13202,14 +13203,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Tariq drinks the same coffee at 7:00 a.m. every day; he is a ________.",
+            "verifyPrompt": "Which past-negative line correctly tells how Tariq responded to a late delivery slip?",
             "verifyOptions": [
-              "modal of deduction",
-              "creature of habit",
-              "letter of complaint",
-              "source of fumes"
+              "He didn't gave up.",
+              "He didn't giving up.",
+              "He didn't give up.",
+              "He didn't given up."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — سرد قصص الصمود والتغلب على التوتر (Past Continuous + Past Simple)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -13224,12 +13225,12 @@ export const CURRICULUM = {
               "Example: \"While I was speaking to clients, my tablet battery died.\""
             ],
             "spokenStarter": "Try saying: \"While I was speaking to clients, my tablet battery died.\"",
-            "verifyPrompt": "The training lab is ________ closed for two hours while technicians upgrade Wi-Fi.",
+            "verifyPrompt": "Which pair of verbs best closes a resilience story about learning from a speaking error?",
             "verifyOptions": [
-              "temporarily",
-              "permanently forever",
-              "accidentally rude",
-              "irrationally afraid"
+              "Overcame and reflected",
+              "Avoided and forgot",
+              "Repeated and blamed",
+              "Ignored and worried"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — سرد قصص الصمود والتغلب على التوتر (Past Continuous + Past Simple)",
@@ -13246,12 +13247,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Staying only in familiar tasks without ever trying new skills keeps you inside ________.",
+            "verifyPrompt": "Which final sentence shifts accurately to a positive present habit after a past mistake?",
             "verifyOptions": [
-              "your career peak",
-              "your formal report",
-              "your cover email",
-              "your comfort zone"
+              "Now I tested my mic.",
+              "Now I testing my mic.",
+              "Now I had test my mic.",
+              "Now I test my mic."
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — سرد قصص الصمود والتغلب على التوتر (Past Continuous + Past Simple)",
@@ -13261,11 +13262,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"She reflected and now tests\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Skip the mistake step and read daily cargo logs aloud.",
+          "Give strict orders to your partner instead of warm tips.",
+          "Share a past story, coach gently, and add a habit."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -13294,113 +13295,113 @@ export const CURRICULUM = {
           "id": "S24_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #1",
-          "stem": "Why did Leila's technical presentation mistake turn into a positive career habit?",
+          "stem": "Pick the accurate opening for a past story about an interrupted warehouse phone call:",
           "options": [
-            "She blamed her whole team",
-            "She stopped giving talks",
-            "She broke another laptop",
-            "She reflected and now tests"
+            "While I walked home,",
+            "While I was walking,",
+            "While I am walking,",
+            "While I will walk,"
           ],
-          "ans": 3,
-          "rationale": "Mistakes drive improvement only when we reflect on the cause and adopt a preventive habit."
+          "ans": 1,
+          "rationale": "Use 'while + was/were + verb-ing' to set the ongoing background action of a past story."
         },
         {
           "id": "S24_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #2",
-          "stem": "Tariq drinks the same coffee at 7:00 a.m. every day; he is a ________.",
+          "stem": "Which past-negative line correctly tells how Tariq responded to a late delivery slip?",
           "options": [
-            "modal of deduction",
-            "creature of habit",
-            "letter of complaint",
-            "source of fumes"
+            "He didn't gave up.",
+            "He didn't giving up.",
+            "He didn't give up.",
+            "He didn't given up."
           ],
-          "ans": 1,
-          "rationale": "A 'creature of habit' is someone who prefers doing daily routines in the exact same way."
+          "ans": 2,
+          "rationale": "After 'didn't', always use the clean base verb (V1) 'give' without past endings."
         },
         {
           "id": "S24_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #3",
-          "stem": "The training lab is ________ closed for two hours while technicians upgrade Wi-Fi.",
+          "stem": "Which pair of verbs best closes a resilience story about learning from a speaking error?",
           "options": [
-            "temporarily",
-            "permanently forever",
-            "accidentally rude",
-            "irrationally afraid"
+            "Overcame and reflected",
+            "Avoided and forgot",
+            "Repeated and blamed",
+            "Ignored and worried"
           ],
           "ans": 0,
-          "rationale": "'Temporarily' means for a short, limited period rather than permanently."
+          "rationale": "Strong reflection stories explain how the speaker overcame the hurdle and reflected on the lesson."
         },
         {
           "id": "S24_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #4",
-          "stem": "Staying only in familiar tasks without ever trying new skills keeps you inside ________.",
+          "stem": "Which final sentence shifts accurately to a positive present habit after a past mistake?",
           "options": [
-            "your career peak",
-            "your formal report",
-            "your cover email",
-            "your comfort zone"
+            "Now I tested my mic.",
+            "Now I testing my mic.",
+            "Now I had test my mic.",
+            "Now I test my mic."
           ],
           "ans": 3,
-          "rationale": "A comfort zone feels safe and predictable, whereas growth happens when we step beyond it."
+          "rationale": "Present simple ('Now I test') shows the lasting routine you follow today because of the lesson."
         },
         {
           "id": "S24_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #5",
-          "stem": "According to Unit 9, what does taking a smart developmental risk actually mean?",
+          "stem": "Your classmate feels shaky before a tall-ladder safety drill. Which coaching line helps most?",
           "options": [
-            "Acting recklessly without rules",
-            "Ignoring every safety helmet",
-            "Considering outcomes and preparing",
-            "Quitting after one small try"
+            "Pause your shift today.",
+            "Try one low step first.",
+            "Climb to the top rail.",
+            "Avoid all tall ladders."
           ],
-          "ans": 2,
-          "rationale": "Healthy risk-taking means setting small goals, weighing outcomes, and preparing—never acting recklessly."
+          "ans": 1,
+          "rationale": "Supportive coaching breaks a frightening task into one small, safe step to build confidence."
         },
         {
           "id": "S24_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #6",
-          "stem": "Before climbing the tall wall, Ali practiced slow breathing to calm his ________.",
+          "stem": "Choose the clean verb pair for this sentence: Majed ________ calm when he ________ the gate error.",
           "options": [
-            "intense anxiety",
-            "monthly salary",
-            "email signature",
-            "bullet points"
+            "stayed / saw",
+            "stay / sees",
+            "stays / saw",
+            "stayed / seen"
           ],
           "ans": 0,
-          "rationale": "Anxiety is strong nervousness or worry before a frightening or demanding event."
+          "rationale": "Both finished past actions in a single story sequence use past simple ('stayed' and 'saw')."
         },
         {
           "id": "S24_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #7",
-          "stem": "With steady practice and friend support, learners can ________ fear of public speaking.",
+          "stem": "Which sentence accurately reports a team lesson without making a negative verb mistake?",
           "options": [
-            "recklessly repeat",
-            "gradually overcome",
-            "passively ignore",
-            "rudely blame"
+            "We didn't checked notes.",
+            "We didn't checking logs.",
+            "We didn't check notes.",
+            "We didn't checks notes."
           ],
-          "ans": 1,
-          "rationale": "To 'overcome' a fear or challenge means succeeding in managing and moving past it."
+          "ans": 2,
+          "rationale": "Negative past simple always follows 'didn't + base verb' ('didn't check')."
         },
         {
           "id": "S24_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 114–117) • CLO 1.2, 2.2, 3.1 • ROUND #8",
-          "stem": "While Leila ________ to finish her morning notes, she accidentally spilled hot coffee.",
+          "stem": "Which closing question invites a partner to reflect after finishing a two-minute talk?",
           "options": [
-            "is rush",
-            "has rushed tomorrow",
-            "was rushing",
-            "were rushing"
+            "Where is your folder?",
+            "Who wrote this slide?",
+            "Did you print charts?",
+            "What would you change?"
           ],
-          "ans": 2,
-          "rationale": "Past continuous ('was rushing') sets the ongoing background action interrupted by past simple ('spilled')."
+          "ans": 3,
+          "rationale": "Asking 'What would you change?' prompts useful reflection on the next step for improvement."
         }
       ],
       "slideRanges": {
@@ -13610,35 +13611,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+            "label": "1. Pick the sentence with clean formal capitalization and comma punctuation.",
             "opts": [
-              "fragile ceramic",
-              "cross-functional",
-              "single-person"
+              "I know Arabic, because, I grew up.",
+              "i know arabic, so I help guests.",
+              "I know Arabic, so I help guests."
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "2. Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
+            "label": "2. Early maintenance checks help Jeddah teams ________ unexpected truck delays.",
             "opts": [
-              "quickly increase",
-              "greatly reduce",
-              "slowly delay"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Ten years of on-time project delivery gives a candidate a strong ________.",
-            "opts": [
-              "proven track record",
-              "casual text message",
-              "childhood board game"
+              "mitigate",
+              "generate",
+              "allocate"
             ],
             "best": 0
+          },
+          {
+            "label": "3. Choose the strong formal opening for a personal statement to a hiring lead.",
+            "opts": [
+              "Hey boss, send me that port job.",
+              "Dear Mr. Saad, I want to apply.",
+              "Yo manager, I want work next week."
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Polished formal profile style.",
+        "trapNote": "Put a comma before 'so' or 'but', never before 'because', and avoid casual slang."
       },
       "liveJigsaw": {
         "title": "Spoken Personal Profile & Tone Makeover!",
@@ -13649,7 +13650,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use formal vs. informal.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"cross-functional\" and confirm with your team.",
+        "gapSummary": "Give a four-line profile and fix one casual line.",
         "roles": [
           {
             "key": "role_a",
@@ -13662,14 +13663,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (I have experience in, plan ahead, In the future, I would like to)."
             ],
             "spokenStarter": "Hello — Good leaders plan ahead and lower project risks early.",
-            "verifyPrompt": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+            "verifyPrompt": "Staff from sales, finance, and shipping solve a port delay together. Which term fits this team?",
             "verifyOptions": [
-              "fragile ceramic",
-              "single-person",
-              "informal slang",
-              "cross-functional"
+              "Short-term team",
+              "Entry-level unit",
+              "Cross-functional",
+              "Informal backup"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
             "stretchTrap": "Motivation + Present Perfect + Strengths + Thanks — e.g. \"Thank you for considering my application.\"",
             "stretchAns": "'Cross-functional' describes collaboration across several different departments in an organization."
@@ -13685,14 +13686,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Backup power units help warehouses ________ the risk of sudden power cuts.",
+            "verifyPrompt": "Which opening line suits a formal email to a Yanbu operations manager you do not know?",
             "verifyOptions": [
-              "quickly increase",
-              "slowly delay",
-              "greatly reduce",
-              "widely expand"
+              "Hey boss, quick ask:",
+              "Yo, please read this:",
+              "Hi buddy, send info:",
+              "Dear Ms. Al-Zahrani,"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -13707,12 +13708,12 @@ export const CURRICULUM = {
               "Example: \"Good leaders plan ahead and lower project risks early.\""
             ],
             "spokenStarter": "Try saying: \"Good leaders plan ahead and lower project risks early.\"",
-            "verifyPrompt": "Ten years of on-time project delivery gives a candidate a strong ________.",
+            "verifyPrompt": "Which statement best persuades a recruiter when applying for a trainee planner role?",
             "verifyOptions": [
-              "proven track record",
-              "casual text message",
-              "childhood board game",
-              "sudden panic attack"
+              "I have tracked stock.",
+              "I want shorter shifts.",
+              "I prefer quiet desks.",
+              "I need free parking."
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
@@ -13729,12 +13730,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which email sentence matches formal professional tone when requesting an updated file?",
+            "verifyPrompt": "Select the sentence that follows standard English capitalization and comma punctuation.",
             "verifyOptions": [
-              "Send that thing super quick",
-              "I am writing to request",
-              "Hey pal where is it",
-              "Drop the doc right now"
+              "I use English, because I work.",
+              "I use English, so I lead.",
+              "I use English so, I lead.",
+              "I use english, so I grow."
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
@@ -13744,9 +13745,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use formal profile phrases and replace casual email slang.",
-          "Keep friendly chat slang inside a formal job profile.",
-          "Read a long list of dates with no skill focus."
+          "Give a four-line profile and fix one casual line.",
+          "Read old school dates without naming your key skills.",
+          "Keep friendly chat slang inside a formal hiring email."
         ],
         "bestDecision": 0
       },
@@ -13781,113 +13782,113 @@ export const CURRICULUM = {
           "id": "S25_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #1",
-          "stem": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+          "stem": "Staff from sales, finance, and shipping solve a port delay together. Which term fits this team?",
           "options": [
-            "fragile ceramic",
-            "single-person",
-            "informal slang",
-            "cross-functional"
+            "Short-term team",
+            "Entry-level unit",
+            "Cross-functional",
+            "Informal backup"
           ],
-          "ans": 3,
-          "rationale": "'Cross-functional' describes collaboration across several different departments in an organization."
+          "ans": 2,
+          "rationale": "Cross-functional describes teams that combine people from several different departments."
         },
         {
           "id": "S25_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #2",
-          "stem": "Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
+          "stem": "Which opening line suits a formal email to a Yanbu operations manager you do not know?",
           "options": [
-            "carelessly increase",
-            "casually ignore",
-            "effectively mitigate",
-            "loudly celebrate"
+            "Hey boss, quick ask:",
+            "Yo, please read this:",
+            "Hi buddy, send info:",
+            "Dear Ms. Al-Zahrani,"
           ],
-          "ans": 2,
-          "rationale": "To 'mitigate' a risk means taking action to reduce its severity or negative impact."
+          "ans": 3,
+          "rationale": "Formal emails open with 'Dear' plus a title and family name rather than casual greetings."
         },
         {
           "id": "S25_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #3",
-          "stem": "Ten years of on-time project delivery gives a candidate a strong ________.",
+          "stem": "Which statement best persuades a recruiter when applying for a trainee planner role?",
           "options": [
-            "proven track record",
-            "casual text message",
-            "childhood board game",
-            "sudden panic attack"
+            "I have tracked stock.",
+            "I want shorter shifts.",
+            "I prefer quiet desks.",
+            "I need free parking."
           ],
           "ans": 0,
-          "rationale": "A 'track record' is a person's or company's past history of real achievements and reliability."
+          "rationale": "Present perfect experience ('I have tracked stock') gives concrete proof of relevant skills."
         },
         {
           "id": "S25_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #4",
-          "stem": "Which email sentence matches formal professional tone when requesting an updated file?",
+          "stem": "Select the sentence that follows standard English capitalization and comma punctuation.",
           "options": [
-            "Send that thing super quick",
-            "I am writing to request",
-            "Hey pal where is it",
-            "Drop the doc right now"
+            "I use English, because I work.",
+            "I use English, so I lead.",
+            "I use English so, I lead.",
+            "I use english, so I grow."
           ],
           "ans": 1,
-          "rationale": "'I am writing to request...' states the purpose of a formal business email clearly and politely."
+          "rationale": "Capitalize languages ('English'), place a comma before 'so', and never before 'because'."
         },
         {
           "id": "S25_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #5",
-          "stem": "Choose the sentence with accurate STEP capitalization and comma punctuation.",
+          "stem": "Adding solar backup batteries helps a cold store ________ the risk of sudden outages.",
           "options": [
-            "i speak arabic, So I",
-            "I speak Arabic, because, I",
-            "I speak Arabic, so I",
-            "I speak arabic because i"
+            "increase",
+            "ignore",
+            "mitigate",
+            "postpone"
           ],
           "ans": 2,
-          "rationale": "Capitalize 'I' and languages ('Arabic'), use a comma before 'so', and never before 'because'."
+          "rationale": "To mitigate a risk means taking practical action to lower its chance or damage."
         },
         {
           "id": "S25_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #6",
-          "stem": "Which tense fits best in a personal statement to highlight life experiences up to now?",
+          "stem": "Rana finishes warehouse checks early before errors grow. Which career power word describes her?",
           "options": [
-            "I am volunteer yesterday at",
-            "I volunteering last year at",
-            "I will volunteered twice at",
-            "I have volunteered twice at"
+            "Proactive",
+            "Reactive",
+            "Hesitant",
+            "Informal"
           ],
-          "ans": 3,
-          "rationale": "Present perfect ('have volunteered') connects past life/volunteer experiences to current suitability."
+          "ans": 0,
+          "rationale": "A proactive worker acts early to prevent issues instead of waiting for them to happen."
         },
         {
           "id": "S25_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #7",
-          "stem": "In a formal report, which phrase introduces survey data objectively without personal bias?",
+          "stem": "Three years of accurate customs filings gives Yousef a strong ________.",
           "options": [
-            "I really feel angry that",
-            "Most participants noted that",
-            "My best friend guessed that",
-            "Everybody knows for sure"
+            "draft outline",
+            "casual reply",
+            "short warning",
+            "track record"
           ],
-          "ans": 1,
-          "rationale": "'Most participants noted that...' reports collected evidence neutrally and professionally."
+          "ans": 3,
+          "rationale": "A track record is a proven history of reliable work results over time."
         },
         {
           "id": "S25_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 117–123) • CLO 1.1, 2.1, 3.1 • ROUND #8",
-          "stem": "Trainees practiced mock talks weekly; ________, their final speaking scores rose sharply.",
+          "stem": "Choose the formal closing line for an email attaching your updated English profile.",
           "options": [
-            "as a result",
-            "although",
-            "despite",
-            "whereas"
+            "Talk later, friend.",
+            "Yours sincerely, Ali",
+            "Cheers and bye, Ali",
+            "See you soon, Ali"
           ],
-          "ans": 0,
-          "rationale": "'As a result' links a clear cause (weekly practice) to its positive measurable outcome."
+          "ans": 1,
+          "rationale": "'Yours sincerely,' matches a formal business email where the recipient's name is known."
         }
       ],
       "slideRanges": {
@@ -14078,35 +14079,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which email sentence matches formal professional tone when requesting an updated file?",
+            "label": "1. Select the balanced report sentence using 'Although' without a double linker.",
             "opts": [
-              "Send that thing super quick",
-              "Hey pal where is it",
-              "I am writing to request"
+              "Although software costs rise, but teams gain.",
+              "Although software costs rise, teams gain.",
+              "Because software costs rise, but teams gain."
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Which formal opening clearly states the data source of a Riyadh report?",
+            "opts": [
+              "This report draws on forty surveys.",
+              "I guess most workers liked screens.",
+              "My friends chatted about tools today."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Choose the best impersonal closing recommendation for a formal committee report.",
+            "opts": [
+              "You guys really need better breaks.",
+              "Tell the boss right now to rest.",
+              "It is advised to take short breaks."
             ],
             "best": 2
-          },
-          {
-            "label": "2. Choose the sentence with accurate STEP capitalization and comma punctuation.",
-            "opts": [
-              "I speak Arabic, so I",
-              "i speak arabic, So I",
-              "I speak Arabic, because, I"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Which tense fits best in a personal statement to highlight life experiences up to now?",
-            "opts": [
-              "I have volunteered twice at",
-              "I am volunteer yesterday at",
-              "I volunteering last year at"
-            ],
-            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Balanced, objective report writing.",
+        "trapNote": "Never pair 'Although' and 'but' in the same sentence."
       },
       "liveJigsaw": {
         "title": "Tech Balance Debate & Formal Report Briefing",
@@ -14117,7 +14118,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use objective pros &.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"I am writing to request\" and confirm with your team.",
+        "gapSummary": "Share the survey source, balanced views, and clear advice.",
         "roles": [
           {
             "key": "role_a",
@@ -14130,14 +14131,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (Although, Most participants, As a result)."
             ],
             "spokenStarter": "Excuse me — Research was carried out through 80 student surveys.",
-            "verifyPrompt": "Which email sentence matches formal professional tone when requesting an updated file?",
+            "verifyPrompt": "Which line properly states both purpose and data source in a formal report introduction?",
             "verifyOptions": [
-              "Send that thing super quick",
-              "I am writing to request",
-              "Hey pal where is it",
-              "Drop the doc right now"
+              "I think delays happen.",
+              "Drivers hate gate wait.",
+              "This report uses surveys.",
+              "Everyone knows the news."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — كتابة التقارير الرسمية والحجج المتوازنة (Although & Formal Reports)",
             "stretchTrap": "Although • Also • So • As a result • Finally — e.g. \"Although costs are high, overseas work builds confidence.\"",
             "stretchAns": "'I am writing to request...' states the purpose of a formal business email clearly and politely."
@@ -14153,14 +14154,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Choose the sentence with accurate STEP capitalization and comma punctuation.",
+            "verifyPrompt": "Which wording presents survey pros and cons objectively inside a Main Findings section?",
             "verifyOptions": [
-              "i speak arabic, So I",
-              "I speak Arabic, because, I",
-              "I speak Arabic, so I",
-              "I speak arabic because i"
+              "Staff loved the change.",
+              "Most staff noted gains.",
+              "Many staff felt angry.",
+              "Every worker felt sure."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — كتابة التقارير الرسمية والحجج المتوازنة (Although & Formal Reports)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -14175,14 +14176,14 @@ export const CURRICULUM = {
               "Example: \"Research was carried out through 80 student surveys.\""
             ],
             "spokenStarter": "Try saying: \"Research was carried out through 80 student surveys.\"",
-            "verifyPrompt": "Which tense fits best in a personal statement to highlight life experiences up to now?",
+            "verifyPrompt": "Pick the best linker: New scanners raised speed; ________, training costs grew slightly.",
             "verifyOptions": [
-              "I am volunteer yesterday at",
-              "I volunteering last year at",
-              "I will volunteered twice at",
-              "I have volunteered twice at"
+              "however",
+              "therefore",
+              "similarly",
+              "moreover"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — كتابة التقارير الرسمية والحجج المتوازنة (Although & Formal Reports)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -14197,14 +14198,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "In a formal report, which phrase introduces survey data objectively without personal bias?",
+            "verifyPrompt": "Which recommendation sentence uses crisp, impersonal formal register for management?",
             "verifyOptions": [
-              "I really feel angry that",
-              "Most participants noted that",
-              "My best friend guessed that",
-              "Everybody knows for sure"
+              "Please buy them now.",
+              "You must fix it fast.",
+              "Grab new tablets now.",
+              "We advise one pilot."
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — كتابة التقارير الرسمية والحجج المتوازنة (Although & Formal Reports)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -14212,11 +14213,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"I am writing to request\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Give one personal opinion only and leave out survey facts.",
+          "Share the survey source, balanced views, and clear advice.",
+          "List digital tool risks only without naming one benefit."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -14245,113 +14246,113 @@ export const CURRICULUM = {
           "id": "S26_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #1",
-          "stem": "Which email sentence matches formal professional tone when requesting an updated file?",
+          "stem": "Which line properly states both purpose and data source in a formal report introduction?",
           "options": [
-            "Send that thing super quick",
-            "I am writing to request",
-            "Hey pal where is it",
-            "Drop the doc right now"
+            "I think delays happen.",
+            "Drivers hate gate wait.",
+            "This report uses surveys.",
+            "Everyone knows the news."
           ],
-          "ans": 1,
-          "rationale": "'I am writing to request...' states the purpose of a formal business email clearly and politely."
+          "ans": 2,
+          "rationale": "A strong report opening states why it is written and names the evidence source neutrally."
         },
         {
           "id": "S26_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #2",
-          "stem": "Choose the sentence with accurate STEP capitalization and comma punctuation.",
+          "stem": "Which wording presents survey pros and cons objectively inside a Main Findings section?",
           "options": [
-            "i speak arabic, So I",
-            "I speak Arabic, because, I",
-            "I speak Arabic, so I",
-            "I speak arabic because i"
+            "Staff loved the change.",
+            "Most staff noted gains.",
+            "Many staff felt angry.",
+            "Every worker felt sure."
           ],
-          "ans": 2,
-          "rationale": "Capitalize 'I' and languages ('Arabic'), use a comma before 'so', and never before 'because'."
+          "ans": 1,
+          "rationale": "Reporting what 'most staff noted' keeps the tone evidence-based and free of personal bias."
         },
         {
           "id": "S26_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #3",
-          "stem": "Which tense fits best in a personal statement to highlight life experiences up to now?",
+          "stem": "Pick the best linker: New scanners raised speed; ________, training costs grew slightly.",
           "options": [
-            "I am volunteer yesterday at",
-            "I volunteering last year at",
-            "I will volunteered twice at",
-            "I have volunteered twice at"
+            "however",
+            "therefore",
+            "similarly",
+            "moreover"
           ],
-          "ans": 3,
-          "rationale": "Present perfect ('have volunteered') connects past life/volunteer experiences to current suitability."
+          "ans": 0,
+          "rationale": "'However' connects a positive finding cleanly to a contrasting drawback in formal reports."
         },
         {
           "id": "S26_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #4",
-          "stem": "In a formal report, which phrase introduces survey data objectively without personal bias?",
+          "stem": "Which recommendation sentence uses crisp, impersonal formal register for management?",
           "options": [
-            "I really feel angry that",
-            "Most participants noted that",
-            "My best friend guessed that",
-            "Everybody knows for sure"
+            "Please buy them now.",
+            "You must fix it fast.",
+            "Grab new tablets now.",
+            "We advise one pilot."
           ],
-          "ans": 1,
-          "rationale": "'Most participants noted that...' reports collected evidence neutrally and professionally."
+          "ans": 3,
+          "rationale": "Neutral recommendations like 'We advise one pilot.' avoid blunt commands or personal emotion."
         },
         {
           "id": "S26_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #5",
-          "stem": "Trainees practiced mock talks weekly; ________, their final speaking scores rose sharply.",
+          "stem": "Select the linker that introduces a measurable result: Checks doubled; ________, errors fell.",
           "options": [
-            "as a result",
             "although",
-            "despite",
-            "whereas"
+            "consequently",
+            "meanwhile",
+            "otherwise"
           ],
-          "ans": 0,
-          "rationale": "'As a result' links a clear cause (weekly practice) to its positive measurable outcome."
+          "ans": 1,
+          "rationale": "'Consequently' links a clear cause (more checks) to its direct outcome (fewer errors)."
         },
         {
           "id": "S26_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #6",
-          "stem": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+          "stem": "Which clause correctly contrasts two options inside one balanced report sentence?",
           "options": [
-            "fragile ceramic",
-            "single-person",
-            "informal slang",
-            "cross-functional"
+            "Rail is slow, although.",
+            "Rail is slow, whereas.",
+            "Whereas rail is steady,",
+            "Because rail is steady,"
           ],
-          "ans": 3,
-          "rationale": "'Cross-functional' describes collaboration across several different departments in an organization."
+          "ans": 2,
+          "rationale": "'Whereas' opens a dependent clause that contrasts two balanced features in one sentence."
         },
         {
           "id": "S26_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #7",
-          "stem": "Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
+          "stem": "Where should a formal report place actionable suggestions for the next quarter?",
           "options": [
-            "carelessly increase",
-            "casually ignore",
-            "effectively mitigate",
-            "loudly celebrate"
+            "Recommendations",
+            "Email Signature",
+            "Personal Profile",
+            "Greeting Header"
           ],
-          "ans": 2,
-          "rationale": "To 'mitigate' a risk means taking action to reduce its severity or negative impact."
+          "ans": 0,
+          "rationale": "The Recommendations section closes a formal report with clear, practical next steps."
         },
         {
           "id": "S26_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 123–129) • CLO 1.2, 2.2, 3.1 • ROUND #8",
-          "stem": "Ten years of on-time project delivery gives a candidate a strong ________.",
+          "stem": "Which phrase signals a writer is adding a second supporting fact to the same point?",
           "options": [
-            "proven track record",
-            "casual text message",
-            "childhood board game",
-            "sudden panic attack"
+            "On the other hand,",
+            "For that same reason,",
+            "In sharp contrast,",
+            "In addition to this,"
           ],
-          "ans": 0,
-          "rationale": "A 'track record' is a person's or company's past history of real achievements and reliability."
+          "ans": 3,
+          "rationale": "'In addition to this,' formally adds another related fact supporting the same point."
         }
       ],
       "slideRanges": {
@@ -14546,35 +14547,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. That ________ be Manager Khaled at the gate—he flew to London this morning!",
+            "label": "1. Choose the accurate passive sentence for a Dammam Port briefing slide.",
             "opts": [
-              "must to",
-              "might to",
-              "cannot"
+              "All export crates are checked daily.",
+              "All export crates are check daily.",
+              "All export crates checking daily."
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. Which peer-feedback starter praises a partner constructively after a practice talk?",
+            "label": "2. Manager Bilal left his laptop glowing at noon; he ________ be nearby right now.",
             "opts": [
-              "Your grammar sounded awful when",
-              "It was very clear when",
-              "Nobody understood your slides"
+              "can to",
+              "might",
+              "musts"
             ],
             "best": 1
           },
           {
-            "label": "3. Which signposting phrase cleanly introduces a concrete real-world illustration during a talk?",
+            "label": "3. Pick the clean relative clause with no extra repeated pronoun.",
             "opts": [
-              "For example, in Jeddah,",
-              "In final conclusion, bye,",
-              "Dear Sir or Madam,"
+              "The scanner which it broke was sent.",
+              "The scanner who broke was sent out.",
+              "The scanner which broke was sent."
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Clear signposts and accurate clauses.",
+        "trapNote": "Check for passive 'be + V3', bare verb after modals, and no extra 'it/he' after 'which/who'."
       },
       "liveJigsaw": {
         "title": "Signposted Mini-Presentation & Peer Feedback!",
@@ -14585,7 +14586,7 @@ export const CURRICULUM = {
           "Sure! At Dammam Port, we usually use focus on action/result.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"cannot\" and confirm with your team.",
+        "gapSummary": "Deliver a signposted talk using passive and relative cues.",
         "roles": [
           {
             "key": "role_a",
@@ -14598,12 +14599,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (First of all, For example, which)."
             ],
             "spokenStarter": "Excuse me — Now let's move on to our second main benefit.",
-            "verifyPrompt": "That ________ be Manager Khaled at the gate—he flew to London this morning!",
+            "verifyPrompt": "Which signpost phrase guides listeners from point one smoothly into point two?",
             "verifyOptions": [
-              "must to",
-              "cannot",
-              "might to",
-              "should to"
+              "In final summary,",
+              "Now let's turn to",
+              "For example here,",
+              "To open this talk,"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — العروض التقديمية المنظمة وعبارات الانتقال (Signposting)",
@@ -14621,12 +14622,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which peer-feedback starter praises a partner constructively after a practice talk?",
+            "verifyPrompt": "Complete the passive line that focuses on the result: All parcels ________ before noon.",
             "verifyOptions": [
-              "It was very clear when",
-              "Your grammar sounded awful when",
-              "Nobody understood your slides",
-              "Stop using signposting words"
+              "can be sorted",
+              "can sorting",
+              "can to sort",
+              "can sorted"
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — العروض التقديمية المنظمة وعبارات الانتقال (Signposting)",
@@ -14643,14 +14644,14 @@ export const CURRICULUM = {
               "Example: \"Now let's move on to our second main benefit.\""
             ],
             "spokenStarter": "Try saying: \"Now let's move on to our second main benefit.\"",
-            "verifyPrompt": "Which signposting phrase cleanly introduces a concrete real-world illustration during a talk?",
+            "verifyPrompt": "Pick the accurate relative clause with zero extra repeated pronoun inside it:",
             "verifyOptions": [
-              "In final conclusion, bye,",
-              "Dear Sir or Madam,",
-              "To close my talk,",
-              "For example, in Jeddah,"
+              "The port which it grew",
+              "The nurse who she ran",
+              "The clerk who leads it",
+              "The clerk which leads"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — العروض التقديمية المنظمة وعبارات الانتقال (Signposting)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -14665,14 +14666,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At the very end of a presentation, how should a speaker invite audience questions?",
+            "verifyPrompt": "The warehouse lights are off and the lot is empty. Which logical guess is strongest?",
             "verifyOptions": [
-              "Why did nobody listen today?",
-              "Turn left at the corner.",
-              "Do you have any questions?",
-              "Send me your CV tomorrow."
+              "Staff can't be inside.",
+              "Staff must to leave.",
+              "Staff might leaves.",
+              "Staff should left."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — العروض التقديمية المنظمة وعبارات الانتقال (Signposting)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -14680,11 +14681,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use clear signposts like 'First', 'Next', and 'Finally'.",
-          "Speak non-stop with no opening, middle, or closing cues.",
-          "Give feedback only on speed and skip grammar accuracy."
+          "Skip feedback and speak straight through without closing cues.",
+          "Focus peer comments on speaking speed and ignore signposts.",
+          "Deliver a signposted talk using passive and relative cues."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -14713,113 +14714,113 @@ export const CURRICULUM = {
           "id": "S27_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "That ________ be Manager Khaled at the gate—he flew to London this morning!",
+          "stem": "Which signpost phrase guides listeners from point one smoothly into point two?",
           "options": [
-            "must to",
-            "cannot",
-            "might to",
-            "should to"
+            "In final summary,",
+            "Now let's turn to",
+            "For example here,",
+            "To open this talk,"
           ],
           "ans": 1,
-          "rationale": "When a guess is logically impossible, English uses 'cannot / can't + base verb' (not 'mustn't')."
+          "rationale": "'Now let's turn to' acts as a clear transition signal between two main talk sections."
         },
         {
           "id": "S27_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Which peer-feedback starter praises a partner constructively after a practice talk?",
+          "stem": "Complete the passive line that focuses on the result: All parcels ________ before noon.",
           "options": [
-            "It was very clear when",
-            "Your grammar sounded awful when",
-            "Nobody understood your slides",
-            "Stop using signposting words"
+            "can be sorted",
+            "can sorting",
+            "can to sort",
+            "can sorted"
           ],
           "ans": 0,
-          "rationale": "Constructive feedback highlights specific strengths first ('It was very clear when you...')."
+          "rationale": "Modal passive combines 'can + be + past participle' ('sorted') to highlight the action."
         },
         {
           "id": "S27_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Which signposting phrase cleanly introduces a concrete real-world illustration during a talk?",
+          "stem": "Pick the accurate relative clause with zero extra repeated pronoun inside it:",
           "options": [
-            "In final conclusion, bye,",
-            "Dear Sir or Madam,",
-            "To close my talk,",
-            "For example, in Jeddah,"
+            "The port which it grew",
+            "The nurse who she ran",
+            "The clerk who leads it",
+            "The clerk which leads"
           ],
-          "ans": 3,
-          "rationale": "'For example,' or 'Such as...' signals that the speaker is supporting a main point with evidence."
+          "ans": 2,
+          "rationale": "Use 'who' for people and drop any extra 'he' or 'she' because 'who' is already the subject."
         },
         {
           "id": "S27_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "At the very end of a presentation, how should a speaker invite audience questions?",
+          "stem": "The warehouse lights are off and the lot is empty. Which logical guess is strongest?",
           "options": [
-            "Why did nobody listen today?",
-            "Turn left at the corner.",
-            "Do you have any questions?",
-            "Send me your CV tomorrow."
+            "Staff can't be inside.",
+            "Staff must to leave.",
+            "Staff might leaves.",
+            "Staff should left."
           ],
-          "ans": 2,
-          "rationale": "Closing with 'Thank you for listening. Do you have any questions?' invites polite audience interaction."
+          "ans": 0,
+          "rationale": "'Can't + base verb' expresses a logical conclusion that something is impossible right now."
         },
         {
           "id": "S27_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Many administrative tasks ________ remotely today thanks to secure cloud software.",
+          "stem": "Which signpost phrase tells the audience you are giving one real-world illustration?",
           "options": [
-            "can be completed",
-            "can completing",
-            "can completed",
-            "can to complete"
+            "To wrap this up,",
+            "To open my talk,",
+            "Moving on next,",
+            "For instance now,"
           ],
-          "ans": 0,
-          "rationale": "Modal passive structure follows 'modal + be + past participle' ('can be completed')."
+          "ans": 3,
+          "rationale": "'For instance,' signals that an example or brief case supports the speaker's point."
         },
         {
           "id": "S27_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Choose the clean relative clause sentence with zero extra Arabic pronoun error.",
+          "stem": "Bader drove from Riyadh for five hours without stopping; he ________ tired now.",
           "options": [
-            "The engineer who he leads",
-            "The engineer who leads IT",
-            "The engineer which he leads",
-            "The engineer whom leads he"
+            "must to feel",
+            "must feel",
+            "can't feels",
+            "might feeling"
           ],
           "ans": 1,
-          "rationale": "Relative pronoun 'who' already acts as the subject—never add a redundant 'he' or 'she' after it!"
+          "rationale": "Use 'must + base verb' when clear evidence supports a strong logical guess."
         },
         {
           "id": "S27_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "This historic port, ________ was expanded in 2024, handles millions of containers.",
+          "stem": "The dry port, ________ opened in 1981, serves busy freight hubs across Riyadh.",
           "options": [
             "who",
             "whom",
             "which",
-            "whosever"
+            "whose"
           ],
           "ans": 2,
-          "rationale": "Non-defining relative clauses referring to a place/thing as subject ('was expanded') use 'which'."
+          "rationale": "Use 'which' after a comma to add extra information about a place, system, or thing."
         },
         {
           "id": "S27_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 130, 133–135) • CLO 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "Reem worked a twelve-hour shift without a break; she ________ exhausted right now!",
+          "stem": "Choose the polite ending line that invites listeners to ask questions after a briefing:",
           "options": [
-            "must to feel",
-            "can not feels",
-            "might feeling",
-            "must feel"
+            "Stop viewing my slides.",
+            "Ask me zero questions.",
+            "Close your notebooks.",
+            "Do you have questions?"
           ],
           "ans": 3,
-          "rationale": "Strong logical certainty from clear evidence uses modal of deduction 'must + base verb'."
+          "rationale": "Closing with 'Do you have questions?' welcomes audience Q&A clearly and politely."
         }
       ],
       "slideRanges": {
@@ -15010,35 +15011,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Where on a CV should you include 'Arabic (Native), English (B1), Spanish (A2)'?",
+            "label": "1. Select the strongest CV line for a job you do right now in Yanbu.",
             "opts": [
-              "Past Employers",
-              "Languages or Skills",
-              "Street Directions"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. Which CV bullet accurately describes a completed summer job from 2023?",
-            "opts": [
-              "Assist customers tomorrow morning",
-              "Assisted customers with orders",
-              "I am assisting nice shops"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. How should an interviewer welcome a candidate politely at the start of an interview?",
-            "opts": [
-              "Thank you for coming today.",
-              "Tell me your salary fast.",
-              "Why are you sitting there?"
+              "Track daily pallet counts closely.",
+              "Tracked daily pallet counts in June.",
+              "I am tracking maybe some counts."
             ],
             "best": 0
+          },
+          {
+            "label": "2. Choose the clean action-verb bullet for a completed summer role in 2024.",
+            "opts": [
+              "Coordinate customer pickups in 2024.",
+              "Coordinated customer pickups in 2024.",
+              "I coordinate customer pickups in 2024."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Under which scannable CV heading should you place your bachelor's degree dates?",
+            "opts": [
+              "Work Experience",
+              "Team Activities",
+              "Education"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Sharp, scannable CV formatting.",
+        "trapNote": "Drop 'I' on CV bullets, use present verbs for current roles, and past verbs for past roles."
       },
       "liveJigsaw": {
         "title": "Full Mock Job Interview (Interviewer <-> Candidate)!",
@@ -15049,7 +15050,7 @@ export const CURRICULUM = {
           "Sure! At Yanbu Industrial City, we usually use present vs. past.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"Languages or Skills\" and confirm with your team.",
+        "gapSummary": "Swap roles using action verbs and one solved issue.",
         "roles": [
           {
             "key": "role_a",
@@ -15062,14 +15063,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (One of my strengths is, I have experience in, I solved it by)."
             ],
             "spokenStarter": "Excuse me — Include clear dates and volunteer leadership.",
-            "verifyPrompt": "Where on a CV should you include 'Arabic (Native), English (B1), Spanish (A2)'?",
+            "verifyPrompt": "Which CV heading best holds 'Excel Pivot Tables, Arabic (Native), English (B1)'?",
             "verifyOptions": [
-              "Past Employers",
-              "Street Directions",
-              "Languages or Skills",
-              "Travel Souvenirs"
+              "Core Skills",
+              "Education",
+              "Experience",
+              "Activities"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — إعلانات الوظائف والسيرة الذاتية بأفعال قوية ومقابلة العمل الأولى",
             "stretchTrap": "One of my strengths is... / I solved it by... — e.g. \"A challenge I faced was..., and I solved it by...\"",
             "stretchAns": "Spoken and written proficiency levels are listed cleanly under Languages or Skills."
@@ -15085,14 +15086,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which CV bullet accurately describes a completed summer job from 2023?",
+            "verifyPrompt": "Which bullet uses the accurate verb form for a student's current part-time desk job?",
             "verifyOptions": [
-              "Assisted customers with orders",
-              "Assist customers tomorrow morning",
-              "I am assisting nice shops",
-              "He will assist my team"
+              "Updated last July",
+              "Will update soon",
+              "Updates shift logs",
+              "I updating logs"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — إعلانات الوظائف والسيرة الذاتية بأفعال قوية ومقابلة العمل الأولى",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -15107,14 +15108,14 @@ export const CURRICULUM = {
               "Example: \"Include clear dates and volunteer leadership.\""
             ],
             "spokenStarter": "Try saying: \"Include clear dates and volunteer leadership.\"",
-            "verifyPrompt": "How should an interviewer welcome a candidate politely at the start of an interview?",
+            "verifyPrompt": "Which power starter directly answers why you fit a listed shipping coordinator job ad?",
             "verifyOptions": [
-              "Tell me your salary fast.",
-              "Thank you for coming today.",
-              "Why are you sitting there?",
-              "Finish in thirty seconds."
+              "My commute is very short",
+              "I prefer flexible hours",
+              "I avoid night schedules",
+              "I fit this role closely"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — إعلانات الوظائف والسيرة الذاتية بأفعال قوية ومقابلة العمل الأولى",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -15129,14 +15130,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which phrase best introduces your key ability during a job interview?",
+            "verifyPrompt": "In a 3-role mock interview triangle, what does the Observer deliver right after Q&A?",
             "verifyOptions": [
-              "My biggest phobia is",
-              "On the opposite hand",
-              "One of my strengths is",
-              "Excuse me where is"
+              "A revised job offer",
+              "A calm feedback note",
+              "A new room schedule",
+              "A formal grade slip"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — إعلانات الوظائف والسيرة الذاتية بأفعال قوية ومقابلة العمل الأولى",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -15144,9 +15145,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Answer with action verbs showing real skills and results.",
-          "Give yes-or-no answers with no work task examples.",
-          "Skip job-ad skills and talk only about school hobbies."
+          "Swap roles using action verbs and one solved issue.",
+          "Reply with short yes-or-no answers without past proof.",
+          "Talk about weekend hobbies and skip core job skills."
         ],
         "bestDecision": 0
       },
@@ -15177,113 +15178,113 @@ export const CURRICULUM = {
           "id": "S28_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Where on a CV should you include 'Arabic (Native), English (B1), Spanish (A2)'?",
+          "stem": "Which CV heading best holds 'Excel Pivot Tables, Arabic (Native), English (B1)'?",
           "options": [
-            "Past Employers",
-            "Street Directions",
-            "Languages or Skills",
-            "Travel Souvenirs"
+            "Core Skills",
+            "Education",
+            "Experience",
+            "Activities"
           ],
-          "ans": 2,
-          "rationale": "Spoken and written proficiency levels are listed cleanly under Languages or Skills."
+          "ans": 0,
+          "rationale": "Technical tools and language levels belong clearly under Skills so recruiters scan them fast."
         },
         {
           "id": "S28_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #2",
-          "stem": "Which CV bullet accurately describes a completed summer job from 2023?",
+          "stem": "Which bullet uses the accurate verb form for a student's current part-time desk job?",
           "options": [
-            "Assisted customers with orders",
-            "Assist customers tomorrow morning",
-            "I am assisting nice shops",
-            "He will assist my team"
+            "Updated last July",
+            "Will update soon",
+            "Updates shift logs",
+            "I updating logs"
           ],
-          "ans": 0,
-          "rationale": "Completed past roles on a CV use concise past-tense action verbs ('Assisted') without 'I'."
+          "ans": 2,
+          "rationale": "Current roles drop 'I' and lead with present-tense action verbs, while past roles use past tense."
         },
         {
           "id": "S28_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #3",
-          "stem": "How should an interviewer welcome a candidate politely at the start of an interview?",
+          "stem": "Which power starter directly answers why you fit a listed shipping coordinator job ad?",
           "options": [
-            "Tell me your salary fast.",
-            "Thank you for coming today.",
-            "Why are you sitting there?",
-            "Finish in thirty seconds."
+            "My commute is very short",
+            "I prefer flexible hours",
+            "I avoid night schedules",
+            "I fit this role closely"
           ],
-          "ans": 1,
-          "rationale": "A courteous welcome ('Good morning. Thank you for coming today.') sets a professional interview tone."
+          "ans": 3,
+          "rationale": "Strong starters connect your skills and interest straight to the listed role requirements."
         },
         {
           "id": "S28_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Which phrase best introduces your key ability during a job interview?",
+          "stem": "In a 3-role mock interview triangle, what does the Observer deliver right after Q&A?",
           "options": [
-            "My biggest phobia is",
-            "On the opposite hand",
-            "One of my strengths is",
-            "Excuse me where is"
+            "A revised job offer",
+            "A calm feedback note",
+            "A new room schedule",
+            "A formal grade slip"
           ],
-          "ans": 2,
-          "rationale": "'One of my strengths is...' clearly signals a core professional competency before giving an example."
+          "ans": 1,
+          "rationale": "The Observer listens carefully and shares specific feedback on clarity, verbs, and eye contact."
         },
         {
           "id": "S28_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #5",
-          "stem": "An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+          "stem": "Which CV bullet accurately describes a completed summer internship at Dammam Port?",
           "options": [
-            "I have zero human flaws.",
-            "I hate waking up early.",
-            "I never listen to managers.",
-            "I practice public speaking weekly."
+            "Track cargo loads now",
+            "Tracked cargo loads",
+            "I am tracking cargo",
+            "Will track cargo soon"
           ],
-          "ans": 3,
-          "rationale": "Strong candidates name a manageable skill area and show concrete active steps taken to improve it."
+          "ans": 1,
+          "rationale": "Finished past internships use concise past-tense action verbs ('Tracked') with no 'I'."
         },
         {
           "id": "S28_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Which starter explains why you applied for a specific logistics coordinator role?",
+          "stem": "Why should applicants match exact words from the job ad inside their resume bullets?",
           "options": [
-            "I only want easy rest",
-            "I am interested in this",
-            "My house is quite big",
-            "Do you mind closing doors"
+            "To make pages longer",
+            "To hide missing dates",
+            "To show strong fit",
+            "To drop all headings"
           ],
-          "ans": 1,
-          "rationale": "'I am interested in this role because...' links candidate motivation directly to the position."
+          "ans": 2,
+          "rationale": "Echoing real job-ad keywords helps busy recruiters quickly confirm your skills match the role."
         },
         {
           "id": "S28_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #7",
-          "stem": "In a three-person mock interview triangle, what is the third trainee's job?",
+          "stem": "Under which CV section should you place a Logistics Diploma and expected finish year?",
           "options": [
-            "Observer taking feedback notes",
-            "Driver parking outside gate",
-            "Chef cooking team lunch",
-            "Guard locking all phones"
+            "Activities",
+            "Experience",
+            "Key Skills",
+            "Education"
           ],
-          "ans": 0,
-          "rationale": "Rotating Interviewer, Candidate, and Observer lets the third peer note clarity, grammar, and confidence."
+          "ans": 3,
+          "rationale": "Diplomas, degrees, academy names, and graduation years always belong under Education."
         },
         {
           "id": "S28_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 130–133, 137–140) • CLO 1.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Under which resume heading should a candidate list a High School Diploma and dates?",
+          "stem": "Which CV bullet follows strong action-verb style without unnecessary personal pronouns?",
           "options": [
-            "Interests",
-            "References",
-            "Greetings",
-            "Education"
+            "Sorted daily orders",
+            "I helped pack items",
+            "I did office filing",
+            "I ran check sheets"
           ],
-          "ans": 3,
-          "rationale": "Degrees, diplomas, colleges, and graduation dates belong under the Education section of a CV."
+          "ans": 0,
+          "rationale": "Starting directly with an active verb ('Sorted') makes CV bullets sharp and easy to scan."
         }
       ],
       "slideRanges": {
@@ -15503,35 +15504,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which phrase best introduces your key ability during a job interview?",
+            "label": "1. Choose the polite closing question for a hiring panel at NEOM Green Port.",
             "opts": [
-              "My biggest phobia is",
-              "On the opposite hand",
-              "One of my strengths is"
+              "Could you tell me when training starts?",
+              "Could you tell me when does it start?",
+              "Tell me right away when starts training."
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. Select the grammatically accurate strength opener for a mock interview.",
+            "opts": [
+              "One of my main strengths are planning.",
+              "One of my main strengths is planning.",
+              "One of my main strength is planning."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Complete the interview line: 'I fixed the stock error ________ every tag twice.'",
+            "opts": [
+              "for checking",
+              "to checking",
+              "by checking"
             ],
             "best": 2
-          },
-          {
-            "label": "2. An interviewer asks about a weakness you are improving. Which answer sounds mature?",
-            "opts": [
-              "I practice public speaking weekly.",
-              "I have zero human flaws.",
-              "I hate waking up early."
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Which starter explains why you applied for a specific logistics coordinator role?",
-            "opts": [
-              "I am interested in this",
-              "I only want easy rest",
-              "My house is quite big"
-            ],
-            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Confident hiring-panel English.",
+        "trapNote": "Use 'One of my strengths IS', 'by + verb-ing', and statement order in polite questions."
       },
       "liveJigsaw": {
         "title": "3-Role Mock Interview Triangle (Prep for S30!)",
@@ -15542,7 +15543,7 @@ export const CURRICULUM = {
           "Sure! At NEOM Green Port, we usually use by / in.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"One of my strengths is\" and confirm with your team.",
+        "gapSummary": "Run all three roles using 'strengths is' and 'by'.",
         "roles": [
           {
             "key": "role_a",
@@ -15555,12 +15556,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (One of my strengths is, experience in, solved it by)."
             ],
             "spokenStarter": "Excuse me — One of my main strengths is proactive bilingual teamwork.",
-            "verifyPrompt": "Which phrase best introduces your key ability during a job interview?",
+            "verifyPrompt": "Choose the accurate verb agreement for this hiring-panel interview sentence:",
             "verifyOptions": [
-              "My biggest phobia is",
-              "On the opposite hand",
-              "One of my strengths is",
-              "Excuse me where is"
+              "One of my goals are",
+              "One of my goals were",
+              "One of my goals is",
+              "One of my goals be"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل المقابلة الثلاثية (STAR) وطرح الأسئلة على لجنة التوظيف",
@@ -15578,14 +15579,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+            "verifyPrompt": "I cut dock wait time ________ schedules early before the morning trucks arrived.",
             "verifyOptions": [
-              "I have zero human flaws.",
-              "I hate waking up early.",
-              "I never listen to managers.",
-              "I practice public speaking weekly."
+              "by checking",
+              "by to check",
+              "in checked",
+              "for check"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل المقابلة الثلاثية (STAR) وطرح الأسئلة على لجنة التوظيف",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -15600,12 +15601,12 @@ export const CURRICULUM = {
               "Example: \"One of my main strengths is proactive bilingual teamwork.\""
             ],
             "spokenStarter": "Try saying: \"One of my main strengths is proactive bilingual teamwork.\"",
-            "verifyPrompt": "Which starter explains why you applied for a specific logistics coordinator role?",
+            "verifyPrompt": "Pick the strongest action-verb lead when explaining how you solved a team error:",
             "verifyOptions": [
-              "I only want easy rest",
-              "I am interested in this",
-              "My house is quite big",
-              "Do you mind closing doors"
+              "Stuff just happened",
+              "I verified each tag",
+              "There were problems",
+              "My shift felt messy"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل المقابلة الثلاثية (STAR) وطرح الأسئلة على لجنة التوظيف",
@@ -15622,14 +15623,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "In a three-person mock interview triangle, what is the third trainee's job?",
+            "verifyPrompt": "The hiring panel asks if you have any questions. Which question sounds most prepared?",
             "verifyOptions": [
-              "Observer taking feedback notes",
-              "Driver parking outside gate",
-              "Chef cooking team lunch",
-              "Guard locking all phones"
+              "When is lunch break?",
+              "How early do I leave?",
+              "Are Fridays paid off?",
+              "How is success judged?"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل المقابلة الثلاثية (STAR) وطرح الأسئلة على لجنة التوظيف",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -15637,11 +15638,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"One of my strengths is\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Answer briefly without sharing how you solved a problem.",
+          "Run all three roles using 'strengths is' and 'by'.",
+          "Skip the closing panel question to end the chat fast."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -15670,113 +15671,113 @@ export const CURRICULUM = {
           "id": "S29_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Which phrase best introduces your key ability during a job interview?",
+          "stem": "Choose the accurate verb agreement for this hiring-panel interview sentence:",
           "options": [
-            "My biggest phobia is",
-            "On the opposite hand",
-            "One of my strengths is",
-            "Excuse me where is"
+            "One of my goals are",
+            "One of my goals were",
+            "One of my goals is",
+            "One of my goals be"
           ],
           "ans": 2,
-          "rationale": "'One of my strengths is...' clearly signals a core professional competency before giving an example."
+          "rationale": "The true subject is singular 'One', so it always takes the singular verb 'is'."
         },
         {
           "id": "S29_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+          "stem": "I cut dock wait time ________ schedules early before the morning trucks arrived.",
           "options": [
-            "I have zero human flaws.",
-            "I hate waking up early.",
-            "I never listen to managers.",
-            "I practice public speaking weekly."
+            "by checking",
+            "by to check",
+            "in checked",
+            "for check"
           ],
-          "ans": 3,
-          "rationale": "Strong candidates name a manageable skill area and show concrete active steps taken to improve it."
+          "ans": 0,
+          "rationale": "Prepositions like 'by' and 'in' are followed immediately by the gerund form ('verb-ing')."
         },
         {
           "id": "S29_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Which starter explains why you applied for a specific logistics coordinator role?",
+          "stem": "Pick the strongest action-verb lead when explaining how you solved a team error:",
           "options": [
-            "I only want easy rest",
-            "I am interested in this",
-            "My house is quite big",
-            "Do you mind closing doors"
+            "Stuff just happened",
+            "I verified each tag",
+            "There were problems",
+            "My shift felt messy"
           ],
           "ans": 1,
-          "rationale": "'I am interested in this role because...' links candidate motivation directly to the position."
+          "rationale": "Leading with an active verb ('I verified') shows ownership and clear personal contribution."
         },
         {
           "id": "S29_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "In a three-person mock interview triangle, what is the third trainee's job?",
+          "stem": "The hiring panel asks if you have any questions. Which question sounds most prepared?",
           "options": [
-            "Observer taking feedback notes",
-            "Driver parking outside gate",
-            "Chef cooking team lunch",
-            "Guard locking all phones"
+            "When is lunch break?",
+            "How early do I leave?",
+            "Are Fridays paid off?",
+            "How is success judged?"
           ],
-          "ans": 0,
-          "rationale": "Rotating Interviewer, Candidate, and Observer lets the third peer note clarity, grammar, and confidence."
+          "ans": 3,
+          "rationale": "Asking how success is measured shows curiosity about performance standards and team goals."
         },
         {
           "id": "S29_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Under which resume heading should a candidate list a High School Diploma and dates?",
+          "stem": "One of my strongest workplace skills ________ clear shift reporting to supervisors.",
           "options": [
-            "Interests",
-            "References",
-            "Greetings",
-            "Education"
+            "are",
+            "is",
+            "were",
+            "be"
           ],
-          "ans": 3,
-          "rationale": "Degrees, diplomas, colleges, and graduation dates belong under the Education section of a CV."
+          "ans": 1,
+          "rationale": "Ignore the plural noun 'skills'; 'One' is singular and requires 'is'."
         },
         {
           "id": "S29_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Where on a CV should you include 'Arabic (Native), English (B1), Spanish (A2)'?",
+          "stem": "Which reply shows a mature approach to a skill weakness during a panel interview?",
           "options": [
-            "Past Employers",
-            "Street Directions",
-            "Languages or Skills",
-            "Travel Souvenirs"
+            "I have zero weaknesses.",
+            "I dislike peer feedback.",
+            "I practice Excel weekly.",
+            "I avoid tough briefings."
           ],
           "ans": 2,
-          "rationale": "Spoken and written proficiency levels are listed cleanly under Languages or Skills."
+          "rationale": "Name one real, manageable gap and immediately pair it with an active habit you use to grow."
         },
         {
           "id": "S29_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Which CV bullet accurately describes a completed summer job from 2023?",
+          "stem": "Lama succeeds in ________ calm even when three freight trucks arrive at once.",
           "options": [
-            "Assisted customers with orders",
-            "Assist customers tomorrow morning",
-            "I am assisting nice shops",
-            "He will assist my team"
+            "stays",
+            "stayed",
+            "to stay",
+            "staying"
           ],
-          "ans": 0,
-          "rationale": "Completed past roles on a CV use concise past-tense action verbs ('Assisted') without 'I'."
+          "ans": 3,
+          "rationale": "Always follow 'succeed in' with a gerund ('verb-ing'): 'succeeds in staying'."
         },
         {
           "id": "S29_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 (pp. 140–142) • CLO 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "How should an interviewer welcome a candidate politely at the start of an interview?",
+          "stem": "Which feedback note is most helpful from the Observer after a mock panel round?",
           "options": [
-            "Tell me your salary fast.",
-            "Thank you for coming today.",
-            "Why are you sitting there?",
-            "Finish in thirty seconds."
+            "Clear eye contact used.",
+            "Your answers ran long.",
+            "Skip all hand gestures.",
+            "You seemed quite tired."
           ],
-          "ans": 1,
-          "rationale": "A courteous welcome ('Good morning. Thank you for coming today.') sets a professional interview tone."
+          "ans": 0,
+          "rationale": "Specific positive notes first build speaker confidence before naming one clear fix."
         }
       ],
       "slideRanges": {
@@ -15967,35 +15968,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Choose the clean relative clause sentence with zero extra Arabic pronoun error.",
+            "label": "1. On Slide 1 of your pitch, state one core duty for a cargo clerk accurately.",
             "opts": [
-              "The engineer who he leads",
-              "The engineer which he leads",
-              "The engineer who leads IT"
+              "Cargo clerks must verify every ID.",
+              "Cargo clerks must to verify every ID.",
+              "Cargo clerks must verifying every ID."
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. This historic port, ________ was expanded in 2024, handles millions of containers.",
+            "label": "2. Choose the Slide 3 line that gives calm advice in a team problem.",
             "opts": [
-              "who",
-              "which",
-              "whom"
+              "If I am you, I check it.",
+              "If I were you, I'd check it.",
+              "If I would be you, check it."
             ],
             "best": 1
           },
           {
-            "label": "3. Reem worked a twelve-hour shift without a break; she ________ exhausted right now!",
+            "label": "3. Which Slide 4 line cleanly closes your team showcase and opens live Q&A?",
             "opts": [
-              "must feel",
-              "must to feel",
-              "can not feels"
+              "So that covers our whole slide.",
+              "First of all, thank you now.",
+              "In conclusion, ask us now."
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Ready for the live showcase.",
+        "trapNote": "Use 'must + base verb', 'If I were you, I would', and 'In conclusion' to close cleanly."
       },
       "liveJigsaw": {
         "title": "Post-Showcase Peer Applause & Reflection Pair Debrief (2 Minutes)",
@@ -16006,7 +16007,7 @@ export const CURRICULUM = {
           "Sure! At Madinah Airport Cargo, we usually use speaker 2 •.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"The engineer who leads IT\" and confirm with your team.",
+        "gapSummary": "Share two specific compliments plus one final prep focus.",
         "roles": [
           {
             "key": "role_a",
@@ -16019,14 +16020,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (I liked the way you, It was clear when, comfort zone)."
             ],
             "spokenStarter": "Excuse me — Port Clerks must verify IDs. I have studied...",
-            "verifyPrompt": "Choose the clean relative clause sentence with zero extra Arabic pronoun error.",
+            "verifyPrompt": "On Showcase Slide 1, what should Speaker 1 introduce clearly in the first 30 seconds?",
             "verifyOptions": [
-              "The engineer who he leads",
-              "The engineer who leads IT",
-              "The engineer which he leads",
-              "The engineer whom leads he"
+              "Final Q&A wrap-up",
+              "Past fear reflection",
+              "Full CV date history",
+              "Team role and aim"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — العرض الحي لمشروع المادة والمقابلة التقييمية (20 درجة)",
             "stretchTrap": "Calm Problem-Solving + Polite Request + 2nd Cond — e.g. \"Would you mind checking...? If I were you, I'd...\"",
             "stretchAns": "Relative pronoun 'who' already acts as the subject—never add a redundant 'he' or 'she' after it!"
@@ -16042,14 +16043,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "This historic port, ________ was expanded in 2024, handles millions of containers.",
+            "verifyPrompt": "Which sentence helps Speaker 2 present strengths and skills cleanly on Slide 2?",
             "verifyOptions": [
-              "who",
-              "whom",
-              "which",
-              "whosever"
+              "One key skill is focus.",
+              "One key skill are focus.",
+              "Do you have questions?",
+              "Thank you for listening."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — العرض الحي لمشروع المادة والمقابلة التقييمية (20 درجة)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -16064,14 +16065,14 @@ export const CURRICULUM = {
               "Example: \"Port Clerks must verify IDs. I have studied...\""
             ],
             "spokenStarter": "Try saying: \"Port Clerks must verify IDs. I have studied...\"",
-            "verifyPrompt": "Reem worked a twelve-hour shift without a break; she ________ exhausted right now!",
+            "verifyPrompt": "Which handover phrase lets Speaker 3 smoothly take over for the challenge slide?",
             "verifyOptions": [
-              "must to feel",
-              "can not feels",
-              "might feeling",
-              "must feel"
+              "We close our talk now.",
+              "Next comes our challenge.",
+              "To our hiring manager,",
+              "Ignore our past error."
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — العرض الحي لمشروع المادة والمقابلة التقييمية (20 درجة)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -16086,14 +16087,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "That ________ be Manager Khaled at the gate—he flew to London this morning!",
+            "verifyPrompt": "What is Speaker 4's main closing job after sharing the future goal on Slide 4?",
             "verifyOptions": [
-              "must to",
-              "cannot",
-              "might to",
-              "should to"
+              "Read Slide 1 again",
+              "Skip panel comments",
+              "Open polite Q&A",
+              "Review old slides"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — العرض الحي لمشروع المادة والمقابلة التقييمية (20 درجة)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -16101,11 +16102,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"The engineer who leads IT\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Focus only on slide colors and skip live speaking praise.",
+          "Point out small errors only without naming one strong point.",
+          "Share two specific compliments plus one final prep focus."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -16138,113 +16139,113 @@ export const CURRICULUM = {
           "id": "S30_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Choose the clean relative clause sentence with zero extra Arabic pronoun error.",
+          "stem": "On Showcase Slide 1, what should Speaker 1 introduce clearly in the first 30 seconds?",
           "options": [
-            "The engineer who he leads",
-            "The engineer who leads IT",
-            "The engineer which he leads",
-            "The engineer whom leads he"
+            "Final Q&A wrap-up",
+            "Past fear reflection",
+            "Full CV date history",
+            "Team role and aim"
           ],
-          "ans": 1,
-          "rationale": "Relative pronoun 'who' already acts as the subject—never add a redundant 'he' or 'she' after it!"
+          "ans": 3,
+          "rationale": "Speaker 1 hooks the audience with the team identity, roles, and clear goal of the showcase."
         },
         {
           "id": "S30_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "This historic port, ________ was expanded in 2024, handles millions of containers.",
+          "stem": "Which sentence helps Speaker 2 present strengths and skills cleanly on Slide 2?",
           "options": [
-            "who",
-            "whom",
-            "which",
-            "whosever"
+            "One key skill is focus.",
+            "One key skill are focus.",
+            "Do you have questions?",
+            "Thank you for listening."
           ],
-          "ans": 2,
-          "rationale": "Non-defining relative clauses referring to a place/thing as subject ('was expanded') use 'which'."
+          "ans": 0,
+          "rationale": "Slide 2 highlights core strengths and evidence using accurate singular agreement ('One skill is')."
         },
         {
           "id": "S30_Q3",
           "kind": "ROGUE_AI",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Reem worked a twelve-hour shift without a break; she ________ exhausted right now!",
+          "stem": "Which handover phrase lets Speaker 3 smoothly take over for the challenge slide?",
           "options": [
-            "must to feel",
-            "can not feels",
-            "might feeling",
-            "must feel"
+            "We close our talk now.",
+            "Next comes our challenge.",
+            "To our hiring manager,",
+            "Ignore our past error."
           ],
-          "ans": 3,
-          "rationale": "Strong logical certainty from clear evidence uses modal of deduction 'must + base verb'."
+          "ans": 1,
+          "rationale": "'Next comes our challenge.' gives a crisp signpost transition from Slide 2 into Slide 3."
         },
         {
           "id": "S30_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "That ________ be Manager Khaled at the gate—he flew to London this morning!",
+          "stem": "What is Speaker 4's main closing job after sharing the future goal on Slide 4?",
           "options": [
-            "must to",
-            "cannot",
-            "might to",
-            "should to"
+            "Read Slide 1 again",
+            "Skip panel comments",
+            "Open polite Q&A",
+            "Review old slides"
           ],
-          "ans": 1,
-          "rationale": "When a guess is logically impossible, English uses 'cannot / can't + base verb' (not 'mustn't')."
+          "ans": 2,
+          "rationale": "Speaker 4 closes with the team's next goal, thanks listeners, and invites panel questions."
         },
         {
           "id": "S30_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Which peer-feedback starter praises a partner constructively after a practice talk?",
+          "stem": "During a live 4-speaker showcase, what ensures every member earns equal speaking credit?",
           "options": [
-            "It was very clear when",
-            "Your grammar sounded awful when",
-            "Nobody understood your slides",
-            "Stop using signposting words"
+            "One person reads all",
+            "Shared timed turns",
+            "Silent backup notes",
+            "Fast skipped slides"
           ],
-          "ans": 0,
-          "rationale": "Constructive feedback highlights specific strengths first ('It was very clear when you...')."
+          "ans": 1,
+          "rationale": "Giving each speaker one timed slide ensures fair assessment of every trainee's English."
         },
         {
           "id": "S30_Q6",
           "kind": "ROGUE_AI",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Under which resume heading should a candidate list a High School Diploma and dates?",
+          "stem": "A panelist asks a tough question you did not expect. Which opening buys calm thinking time?",
           "options": [
-            "Interests",
-            "References",
-            "Greetings",
-            "Education"
+            "Skip that question now.",
+            "Ask my silent teammate.",
+            "That is a good question.",
+            "We covered that already."
           ],
-          "ans": 3,
-          "rationale": "Degrees, diplomas, colleges, and graduation dates belong under the Education section of a CV."
+          "ans": 2,
+          "rationale": "A calm starter like 'That is a good question.' lets you pause briefly and answer clearly."
         },
         {
           "id": "S30_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Where on a CV should you include 'Arabic (Native), English (B1), Spanish (A2)'?",
+          "stem": "Which peer comment gives useful delivery feedback during the S30 clinic rehearsal?",
           "options": [
-            "Past Employers",
-            "Street Directions",
-            "Languages or Skills",
-            "Travel Souvenirs"
+            "Slow down on Slide 3.",
+            "Fix every slide fast.",
+            "Lower your voice tone.",
+            "Drop your eye contact."
           ],
-          "ans": 2,
-          "rationale": "Spoken and written proficiency levels are listed cleanly under Languages or Skills."
+          "ans": 0,
+          "rationale": "Actionable clinic feedback points to one exact slide and one simple delivery improvement."
         },
         {
           "id": "S30_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Project (Units 1–12) • CLO 1.1, 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Which CV bullet accurately describes a completed summer job from 2023?",
+          "stem": "Which phrase properly passes the speaking turn from Speaker 1 to Speaker 2 live?",
           "options": [
-            "Assisted customers with orders",
-            "Assist customers tomorrow morning",
-            "I am assisting nice shops",
-            "He will assist my team"
+            "Check the handout now.",
+            "Wait until we finish.",
+            "Read Slide 2 silently.",
+            "Now over to Fahad."
           ],
-          "ans": 0,
-          "rationale": "Completed past roles on a CV use concise past-tense action verbs ('Assisted') without 'I'."
+          "ans": 3,
+          "rationale": "Naming the next speaker ('Now over to Fahad.') keeps transitions crisp and confident."
         }
       ],
       "slideRanges": {
@@ -16439,35 +16440,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which collaborative sentence suggests a practical fix during a team meeting?",
+            "label": "1. Complete this polite workplace request for the Units 7 to 9 revision relay.",
             "opts": [
-              "You ruined every table",
-              "What if we try this",
-              "I refuse every change"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. Choose the most polite way to ask a busy senior colleague for a quick favour.",
-            "opts": [
-              "Check my paper right now",
-              "I was wondering if you",
-              "Hurry up with my slides"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Complete the polite favour request: 'Would you mind ________ the projector cable?'",
-            "opts": [
-              "plugging in",
-              "to plug in",
-              "plug in"
+              "Would you mind checking the invoice?",
+              "Would you mind to check the invoice?",
+              "Would you mind checked the invoice?"
             ],
             "best": 0
+          },
+          {
+            "label": "2. Choose the phrasal verb sentence with accurate object pronoun placement.",
+            "opts": [
+              "The route changed, so we worked out it.",
+              "The route changed, so we worked it out.",
+              "The route changed, so we out worked it."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Spot the accurate third conditional sentence about a missed morning ferry.",
+            "opts": [
+              "If he left early, he would have boarded.",
+              "If he would leave early, he had boarded.",
+              "If he had left early, he would have boarded."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Units 7 to 9 locked in.",
+        "trapNote": "Watch 'Would you mind + V-ing', pronoun splitting, and 'If + had + V3'."
       },
       "liveJigsaw": {
         "title": "Units 7–9 Dilemma & Growth Relay!",
@@ -16478,7 +16479,7 @@ export const CURRICULUM = {
           "Sure! At Jeddah Islamic Port, we usually use phrasal verbs &.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"What if we try this\" and confirm with your team.",
+        "gapSummary": "Drill conditionals, phrasal verbs, and polite requests.",
         "roles": [
           {
             "key": "role_a",
@@ -16491,14 +16492,14 @@ export const CURRICULUM = {
               "Use: 2 phrases (If I had, figure it out, Would you mind)."
             ],
             "spokenStarter": "Excuse me — If I were you, I'd ask. If he'd left, he'd have caught it.",
-            "verifyPrompt": "Which teamwork sentence suggests a practical fix during a team meeting?",
+            "verifyPrompt": "Pick the accurate 3rd conditional condition for a missed shipment from yesterday:",
             "verifyOptions": [
-              "What if we try this plan?",
-              "Please move this table right now.",
-              "Let us wait until next week.",
-              "We should keep the old form."
+              "If he left earlier,",
+              "If he leaves early,",
+              "If he would leave,",
+              "If he had left early,"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",
             "stretchTrap": "misunderstanding -> prevent | Would you mind + V-ing — e.g. \"Would you mind helping? — I don't mind at all!\"",
             "stretchAns": "'What if we try this instead?' invites collaborative problem solving politely."
@@ -16514,12 +16515,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Choose the most polite way to ask a busy senior colleague for a quick favour.",
+            "verifyPrompt": "Replace 'the meeting' with 'it' inside a separable phrasal verb accurately:",
             "verifyOptions": [
-              "Check my paper right now",
-              "I was wondering if you",
-              "Hurry up with my slides",
-              "Give me your notes fast"
+              "They put off it.",
+              "They put it off.",
+              "They it put off.",
+              "They off put it."
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",
@@ -16536,12 +16537,12 @@ export const CURRICULUM = {
               "Example: \"If I were you, I'd ask. If he'd left, he'd have caught it.\""
             ],
             "spokenStarter": "Try saying: \"If I were you, I'd ask. If he'd left, he'd have caught it.\"",
-            "verifyPrompt": "Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+            "verifyPrompt": "Which request asks a coworker to check a packing list with polite workplace tone?",
             "verifyOptions": [
-              "to plug in",
-              "plug in",
-              "plugging in",
-              "plugged in"
+              "Check this list fast.",
+              "Would you mind look?",
+              "Could you check this?",
+              "You will check this."
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",
@@ -16558,12 +16559,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+            "verifyPrompt": "Majed asked to present Friday's port delay chart even though he feels nervous. What step is this?",
             "verifyOptions": [
-              "No, I am happy to!",
-              "Sorry, do it right away!",
-              "Yes, I cannot today!",
-              "Sure, I am happy to!"
+              "Staying safe forever",
+              "Hiding past errors",
+              "Quitting early today",
+              "Stepping out to grow"
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",
@@ -16573,9 +16574,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"What if we try this\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Drill conditionals, phrasal verbs, and polite requests.",
+          "Memorize isolated word lists and skip spoken checks.",
+          "Practice first conditionals and avoid workplace favours."
         ],
         "bestDecision": 0
       },
@@ -16606,113 +16607,113 @@ export const CURRICULUM = {
           "id": "R04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Which collaborative sentence suggests a practical fix during a team meeting?",
+          "stem": "Pick the accurate 3rd conditional condition for a missed shipment from yesterday:",
           "options": [
-            "What if we try this",
-            "You ruined every table",
-            "I refuse every change",
-            "Close the whole branch"
+            "If he left earlier,",
+            "If he leaves early,",
+            "If he had left early,",
+            "If he would leave,"
           ],
-          "ans": 0,
-          "rationale": "'What if we try this instead?' invites collaborative problem solving politely."
+          "ans": 2,
+          "rationale": "Third conditional uses 'If + had + V3' to imagine a different result for a finished past event."
         },
         {
           "id": "R04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Choose the most polite way to ask a busy senior colleague for a quick favour.",
+          "stem": "Replace 'the meeting' with 'it' inside a separable phrasal verb accurately:",
           "options": [
-            "Check my paper right now",
-            "I was wondering if you",
-            "Hurry up with my slides",
-            "Give me your notes fast"
+            "They put off it.",
+            "They put it off.",
+            "They it put off.",
+            "They off put it."
           ],
           "ans": 1,
-          "rationale": "'I was wondering if you could...' softens workplace requests with high professional politeness."
+          "rationale": "With separable phrasal verbs, short object pronouns like 'it' must sit between verb and particle."
         },
         {
           "id": "R04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "Complete the polite favour request: 'Would you mind ________ the projector cable?'",
+          "stem": "Which request asks a coworker to check a packing list with polite workplace tone?",
           "options": [
-            "to plug in",
-            "plug in",
-            "plugging in",
-            "plugged in"
+            "Check this list fast.",
+            "Would you mind look?",
+            "Could you check this?",
+            "You will check this."
           ],
           "ans": 2,
-          "rationale": "'Would you mind...' is always followed by the gerund ('verb-ing')."
+          "rationale": "'Could you + base verb?' softens a request politely compared to a blunt command."
         },
         {
           "id": "R04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Your teammate asks, 'Could you carry this poster board?' Which reply accepts warmly?",
+          "stem": "Majed asked to present Friday's port delay chart even though he feels nervous. What step is this?",
           "options": [
-            "No, I am happy to!",
-            "Sorry, do it right away!",
-            "Yes, I cannot today!",
-            "Sure, I am happy to!"
+            "Staying safe forever",
+            "Hiding past errors",
+            "Quitting early today",
+            "Stepping out to grow"
           ],
           "ans": 3,
-          "rationale": "'Sure, I am happy to help!' accepts a peer's request clearly and positively."
+          "rationale": "Taking a supported step outside your comfort zone builds real confidence and skill growth."
         },
         {
           "id": "R04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #5",
-          "stem": "Which workplace noun means an official step-by-step method for doing a task safely?",
+          "stem": "If I ________ you, I would verify the customs invoice twice before dispatch.",
           "options": [
-            "An accidental mistake",
-            "A standard procedure",
-            "A casual rumour",
-            "A sudden phobia"
+            "were",
+            "am",
+            "had",
+            "will"
           ],
-          "ans": 1,
-          "rationale": "A procedure is an established sequence of steps to perform an operation accurately."
+          "ans": 0,
+          "rationale": "Standard second conditional advice always uses 'If I were you, I would + base verb'."
         },
         {
           "id": "R04_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #6",
-          "stem": "Combining personal strengths with daily tasks you value helps create a ________.",
+          "stem": "Would you mind ________ the gate pass before the afternoon courier arrives?",
           "options": [
-            "meaningful career role",
-            "repetitive typing error",
-            "polluted city street",
-            "fragile glass bottle"
+            "to sign",
+            "sign",
+            "signed",
+            "signing"
           ],
-          "ans": 0,
-          "rationale": "A meaningful role aligns a worker's abilities and interests with purposeful work."
+          "ans": 3,
+          "rationale": "'Would you mind' is always followed by the gerund ('verb-ing'): 'signing'."
         },
         {
           "id": "R04_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #7",
-          "stem": "Staying only in familiar tasks without ever trying new skills keeps you inside ________.",
+          "stem": "A coworker admits a counting mistake on today's stock sheet. What response stays calm?",
           "options": [
-            "your career peak",
-            "your formal report",
-            "your cover email",
-            "your comfort zone"
+            "Let's fix it together.",
+            "You ruin every shift.",
+            "Never touch this bay.",
+            "Leave the file broken."
           ],
-          "ans": 3,
-          "rationale": "A comfort zone feels safe and predictable, whereas growth happens when we step beyond it."
+          "ans": 0,
+          "rationale": "Calm, solution-focused language lowers stress and gets the count corrected faster."
         },
         {
           "id": "R04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 7–9 (pp. 86–117) • CLO 1.1, 1.2, 2.1, 2.2 • ROUND #8",
-          "stem": "According to Unit 9, what does taking a smart developmental risk actually mean?",
+          "stem": "Choose the phrasal verb that means solving a tricky route problem step by step:",
           "options": [
-            "Acting recklessly without rules",
-            "Ignoring every safety helmet",
-            "Considering outcomes and preparing",
-            "Quitting after one small try"
+            "Call it off",
+            "Work it out",
+            "Give it up",
+            "Put it off"
           ],
-          "ans": 2,
-          "rationale": "Healthy risk-taking means setting small goals, weighing outcomes, and preparing—never acting recklessly."
+          "ans": 1,
+          "rationale": "'Work it out' means finding a practical solution to a problem, with 'it' in the middle."
         }
       ],
       "slideRanges": {
@@ -16898,35 +16899,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+            "label": "1. Pick the formal report recommendation closing for Final Revision 2.",
             "opts": [
-              "I have zero human flaws.",
-              "I hate waking up early.",
-              "I practice public speaking weekly."
+              "It is advised that staff check seals.",
+              "You guys really must check those seals.",
+              "Please tell Bob to check seals fast."
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. Choose the interview sentence using 'by + verb-ing' accurately.",
+            "opts": [
+              "I fixed delays by call backup vans.",
+              "I fixed delays by calling backup vans.",
+              "I fixed delays by called backup vans."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Complete the spoken guess: 'The office door is locked; Omar ________ be at lunch.'",
+            "opts": [
+              "might to",
+              "could to",
+              "might"
             ],
             "best": 2
-          },
-          {
-            "label": "2. Which starter explains why you applied for a specific logistics coordinator role?",
-            "opts": [
-              "I am interested in this",
-              "I only want easy rest",
-              "My house is quite big"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. In a three-person mock interview triangle, what is the third trainee's job?",
-            "opts": [
-              "Observer taking feedback notes",
-              "Driver parking outside gate",
-              "Chef cooking team lunch"
-            ],
-            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Ready for the Final Exam.",
+        "trapNote": "Keep reports impersonal, use 'by + verb-ing', and drop 'to' after 'might/could'."
       },
       "liveJigsaw": {
         "title": "Final Exam Oral & Career Readiness Finale!",
@@ -16937,7 +16938,7 @@ export const CURRICULUM = {
           "Sure! At Riyadh Logistics Hub, we usually use objective 3-part reports.",
           "Let's double-check that sentence together before we finish."
         ],
-        "gapSummary": "Follow \"I practice public speaking weekly.\" and confirm with your team.",
+        "gapSummary": "Pair a signposted report with a crisp profile pitch.",
         "roles": [
           {
             "key": "role_a",
@@ -16950,12 +16951,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (First of all, Although, One of my strengths is)."
             ],
             "spokenStarter": "Excuse me — I speak Arabic, so I assist guests because I care.",
-            "verifyPrompt": "An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+            "verifyPrompt": "Which line accurately states why you are emailing an HR office about an open role?",
             "verifyOptions": [
-              "I have zero human flaws.",
-              "I hate waking up early.",
-              "I never listen to managers.",
-              "I practice public speaking weekly."
+              "Hey, send me that job.",
+              "Yo, I need work soon.",
+              "Got any open shifts?",
+              "I am writing to apply."
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 2 (الوحدات 10–12 والاستعداد للامتحان)",
@@ -16973,14 +16974,14 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which starter explains why you applied for a specific logistics coordinator role?",
+            "verifyPrompt": "A safety officer drafted Advice first, Findings next, and Intro last. Which order fixes the flow?",
             "verifyOptions": [
-              "I only want easy rest",
-              "I am interested in this",
-              "My house is quite big",
-              "Do you mind closing doors"
+              "Intro, Findings, Advice",
+              "Advice, Intro, Findings",
+              "Findings, Advice, Intro",
+              "Summary, Profile, Title"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 2 (الوحدات 10–12 والاستعداد للامتحان)",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -16995,14 +16996,14 @@ export const CURRICULUM = {
               "Example: \"I speak Arabic, so I assist guests because I care.\""
             ],
             "spokenStarter": "Try saying: \"I speak Arabic, so I assist guests because I care.\"",
-            "verifyPrompt": "In a three-person mock interview triangle, what is the third trainee's job?",
+            "verifyPrompt": "Choose the clean relative clause for a speaking script with zero extra pronoun:",
             "verifyOptions": [
-              "Observer taking feedback notes",
-              "Driver parking outside gate",
-              "Chef cooking team lunch",
-              "Guard locking all phones"
+              "The bay which it shut",
+              "The bay which closed",
+              "The bay who it closed",
+              "The bay whom closed"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 2 (الوحدات 10–12 والاستعداد للامتحان)",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -17017,14 +17018,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+            "verifyPrompt": "Which resume bullet correctly describes a current warehouse safety duty without 'I'?",
             "verifyOptions": [
-              "fragile ceramic",
-              "single-person",
-              "informal slang",
-              "cross-functional"
+              "Checked last summer",
+              "I am checking floors",
+              "Checks floor markings",
+              "Will check next week"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 2 (الوحدات 10–12 والاستعداد للامتحان)",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -17032,11 +17033,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"I practice public speaking weekly.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Speak casually without linkers or interview action verbs.",
+          "Pair a signposted report with a crisp profile pitch.",
+          "Read bullet notes silently and skip partner feedback turns."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -17065,113 +17066,113 @@ export const CURRICULUM = {
           "id": "R05_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #1",
-          "stem": "An interviewer asks about a weakness you are improving. Which answer sounds mature?",
+          "stem": "Which line accurately states why you are emailing an HR office about an open role?",
           "options": [
-            "I have zero human flaws.",
-            "I hate waking up early.",
-            "I never listen to managers.",
-            "I practice public speaking weekly."
+            "Hey, send me that job.",
+            "Yo, I need work soon.",
+            "Got any open shifts?",
+            "I am writing to apply."
           ],
           "ans": 3,
-          "rationale": "Strong candidates name a manageable skill area and show concrete active steps taken to improve it."
+          "rationale": "'I am writing to apply' opens a formal application email clearly and respectfully."
         },
         {
           "id": "R05_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #2",
-          "stem": "Which starter explains why you applied for a specific logistics coordinator role?",
+          "stem": "A safety officer drafted Advice first, Findings next, and Intro last. Which order fixes the flow?",
           "options": [
-            "I only want easy rest",
-            "I am interested in this",
-            "My house is quite big",
-            "Do you mind closing doors"
+            "Intro, Findings, Advice",
+            "Advice, Intro, Findings",
+            "Findings, Advice, Intro",
+            "Summary, Profile, Title"
           ],
-          "ans": 1,
-          "rationale": "'I am interested in this role because...' links candidate motivation directly to the position."
+          "ans": 0,
+          "rationale": "Formal reports move logically from purpose (Intro) to facts (Findings) to action (Advice)."
         },
         {
           "id": "R05_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #3",
-          "stem": "In a three-person mock interview triangle, what is the third trainee's job?",
+          "stem": "Choose the clean relative clause for a speaking script with zero extra pronoun:",
           "options": [
-            "Observer taking feedback notes",
-            "Driver parking outside gate",
-            "Chef cooking team lunch",
-            "Guard locking all phones"
+            "The bay which it shut",
+            "The bay which closed",
+            "The bay who it closed",
+            "The bay whom closed"
           ],
-          "ans": 0,
-          "rationale": "Rotating Interviewer, Candidate, and Observer lets the third peer note clarity, grammar, and confidence."
+          "ans": 1,
+          "rationale": "Use 'which' for places or things and avoid adding a redundant 'it' after the pronoun."
         },
         {
           "id": "R05_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #4",
-          "stem": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
+          "stem": "Which resume bullet correctly describes a current warehouse safety duty without 'I'?",
           "options": [
-            "fragile ceramic",
-            "single-person",
-            "informal slang",
-            "cross-functional"
+            "Checked last summer",
+            "I am checking floors",
+            "Checks floor markings",
+            "Will check next week"
           ],
-          "ans": 3,
-          "rationale": "'Cross-functional' describes collaboration across several different departments in an organization."
+          "ans": 2,
+          "rationale": "Current CV duties drop 'I' and use clear present-tense action verbs."
         },
         {
           "id": "R05_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #5",
-          "stem": "Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
+          "stem": "Pick the accurate punctuation sentence suitable for a polished personal statement:",
           "options": [
-            "carelessly increase",
-            "casually ignore",
-            "effectively mitigate",
-            "loudly celebrate"
+            "I train hard, because I care.",
+            "I train hard so, I pass.",
+            "I train hard, so I pass.",
+            "I train hard, So I grow."
           ],
           "ans": 2,
-          "rationale": "To 'mitigate' a risk means taking action to reduce its severity or negative impact."
+          "rationale": "Place a comma before 'so' to show result, and omit any comma before 'because'."
         },
         {
           "id": "R05_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #6",
-          "stem": "Ten years of on-time project delivery gives a candidate a strong ________.",
+          "stem": "Choose the passive form for a formal report slide: New tags ________ every Friday.",
           "options": [
-            "proven track record",
-            "casual text message",
-            "childhood board game",
-            "sudden panic attack"
+            "are scanned",
+            "are scanning",
+            "is scanned",
+            "were scan"
           ],
           "ans": 0,
-          "rationale": "A 'track record' is a person's or company's past history of real achievements and reliability."
+          "rationale": "Plural subject 'New tags' in a regular routine takes present passive 'are + V3' ('are scanned')."
         },
         {
           "id": "R05_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #7",
-          "stem": "Which email sentence matches formal professional tone when requesting an updated file?",
+          "stem": "Which phrase offers balanced, impersonal advice at the end of a formal report?",
           "options": [
-            "Send that thing super quick",
-            "I am writing to request",
-            "Hey pal where is it",
-            "Drop the doc right now"
+            "You must buy it now.",
+            "We dislike old vans.",
+            "Try fixing it buddy.",
+            "A pilot is advised."
           ],
-          "ans": 1,
-          "rationale": "'I am writing to request...' states the purpose of a formal business email clearly and politely."
+          "ans": 3,
+          "rationale": "Impersonal frames like 'A pilot is advised.' keep report recommendations calm and objective."
         },
         {
           "id": "R05_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–12 (pp. 117–142) • CLO 1.1, 1.2, 2.1, 3.1 • ROUND #8",
-          "stem": "Choose the sentence with accurate STEP capitalization and comma punctuation.",
+          "stem": "One of my strongest interview habits ________ calm listening before I answer.",
           "options": [
-            "i speak arabic, So I",
-            "I speak Arabic, because, I",
-            "I speak Arabic, so I",
-            "I speak arabic because i"
+            "are",
+            "is",
+            "were",
+            "be"
           ],
-          "ans": 2,
-          "rationale": "Capitalize 'I' and languages ('Arabic'), use a comma before 'so', and never before 'because'."
+          "ans": 1,
+          "rationale": "Because 'One' is singular, use 'is' even when followed by plural 'habits'."
         }
       ],
       "slideRanges": {
