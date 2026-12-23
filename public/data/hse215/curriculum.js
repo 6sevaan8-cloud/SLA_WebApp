@@ -914,7 +914,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 25,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Riyadh Smart Fulfillment Hub",
@@ -953,7 +953,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:34",
+          "title": "Astutis - A Short Guide to ISO 45001",
+          "youtubeId": "kNRdco1pFaQ"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:58",
+          "title": "Safety ROI: Indirect Costs",
+          "youtubeId": "1TXOBgwAcjQ"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "السلامة الاستباقية تحمي الأرواح وتقلل الخسائر المالية المخفية في المستودعات، وتدعم معايير ISO 45001 ودورة PDCA.",
         "points": [
@@ -1318,23 +1333,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          20
         ],
         "DELIVERABLE": [
-          22,
-          23
+          21,
+          22
         ],
         "ARENA": [
-          24,
-          26
+          23,
+          25
         ]
       },
       "mixerPrompts": [
@@ -1370,7 +1385,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 23,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Jeddah Islamic Port",
@@ -1405,7 +1420,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:29",
+          "title": "Health and safety risk assessment and management",
+          "youtubeId": "xyANahuhGs0"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:47",
+          "title": "Job Talks - Health and Safety Manager - Ketan Explains his Management Job",
+          "youtubeId": "DQmfiDp3prk"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "السلامة مسؤولية مشتركة: الإدارة العليا تموّل وتعتمد السياسة، المشرفون يضبطون العمل اليومي، مسؤول HSE ينصح ويدقق، والعمال يلتزمون ويبلّغون.",
         "points": [
@@ -1790,23 +1820,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          18
         ],
         "DELIVERABLE": [
-          22,
-          23
+          19,
+          20
         ],
         "ARENA": [
-          24,
-          26
+          21,
+          23
         ]
       },
       "mixerPrompts": [
@@ -1842,7 +1872,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Dammam Cold Chain Depot",
@@ -1881,7 +1911,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:42",
+          "title": "ILO Occupational Safety and Health Conventions (C155 and C187) explainer video: Bangladesh",
+          "youtubeId": "7LFAuE7PID8"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:36",
+          "title": "Health and Safety Regulations | What You Need to Know",
+          "youtubeId": "QnP7p9iisMs"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "الالتزام النظامي في السعودية واجب إجباري (نظام العمل والتأمينات الاجتماعية والدفاع المدني)، بينما ILO-OSH 2001 و ISO 45001 يبنيان نظام إدارة سلامة منظم.",
         "points": [
@@ -2241,23 +2286,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          22
         ],
         "DELIVERABLE": [
-          22,
-          23
+          23,
+          24
         ],
         "ARENA": [
-          24,
-          26
+          25,
+          27
         ]
       },
       "mixerPrompts": [
@@ -2293,7 +2338,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 24,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Yanbu Refinery Logistics Yard",
@@ -2332,7 +2377,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:57",
+          "title": "Scafftag Tagging System | Smart Equipment Inspections Record | Workplace Safety Tools",
+          "youtubeId": "X3pN4NoQp_A"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:57",
+          "title": "What to expect during OSHA inspections",
+          "youtubeId": "vRKbMCt-i4w"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "التدقيق المفاجئ يمر بنجاح عندما تكون السجلات منظمة ومؤرخة وموقعة وقابلة للاسترجاع الفوري كدليل موثوق.",
         "points": [
@@ -2672,23 +2732,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          19
         ],
         "DELIVERABLE": [
-          22,
-          23
+          20,
+          21
         ],
         "ARENA": [
-          24,
-          26
+          22,
+          24
         ]
       },
       "mixerPrompts": [
@@ -2724,7 +2784,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "NEOM Construction Yard",
@@ -2759,7 +2819,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:50",
+          "title": "Hot Enough For You? - Avoid Heat Illness and Injury - Safety Training Video",
+          "youtubeId": "D5dGCuRdtSs"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:26",
+          "title": "Hearing Safety Video. Prevent hearing damage",
+          "youtubeId": "MO30K5jz1nY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "مخاطر الصحة المهنية الفيزيائية (الضوضاء، الاهتزاز، الإجهاد الحراري) قد تسبب أضراراً دائمة إذا لم نتحكم بها عند المصدر قبل اللجوء إلى PPE.",
         "points": [
@@ -3124,23 +3199,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          22
         ],
         "DELIVERABLE": [
-          22,
-          23
+          23,
+          24
         ],
         "ARENA": [
-          24,
-          26
+          25,
+          27
         ]
       },
       "mixerPrompts": [
@@ -3176,7 +3251,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 23,
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Sudair Distribution Center",
@@ -3211,7 +3286,22 @@ export const CURRICULUM = {
           }
         ]
       },
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "0:53",
+          "title": "Industrial Hygiene Basics Training",
+          "youtubeId": "4aKAdcUFGbs"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:38",
+          "title": "Preventing Fatigue at Work – Safety Tips",
+          "youtubeId": "xcV4SV8AOHw"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "الصحة الصناعية تقيس التعرض قبل ظهور الأمراض المزمنة، وتجمع بين الرصد العملي والمراقبة الصحية ودعم رفاهية العاملين.",
         "points": [
@@ -3596,23 +3686,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          18
         ],
         "DELIVERABLE": [
-          22,
-          23
+          19,
+          20
         ],
         "ARENA": [
-          24,
-          26
+          21,
+          23
         ]
       },
       "mixerPrompts": [
@@ -3648,7 +3738,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Accident Causation (Domino & Swiss-Cheese), Ergonomics & TILE",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:48",
+          "title": "Identifying error Swiss cheese model",
+          "youtubeId": "JRCMxfBULB4"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:59",
+          "title": "T.I.L.E. Manual Handling Risk Assessment #manualhandling #tile #riskassessment",
+          "youtubeId": "ho9ZnVlRmHQ"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "الحوادث لا تقع بسبب خطأ واحد، بل عند اجتماع ثغرات النظام مع ظروف العمل غير المريحة.",
         "points": [
@@ -3982,23 +4087,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          20
         ],
         "DELIVERABLE": [
-          22,
-          23
+          21,
+          22
         ],
         "ARENA": [
-          24,
-          26
+          23,
+          25
         ]
       },
       "mixerPrompts": [
@@ -4026,7 +4131,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L07 Brief",
@@ -4048,7 +4153,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Confined Spaces, Slips/Trips, PUWER Guarding & DSE Design",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:00",
+          "title": "Safety Precautions For Confined Space | Safety Animation Video | TECH EHS",
+          "youtubeId": "SJ5L0n52WqQ"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "0:55",
+          "title": "Sliding Lathe Chuck Safety Guard Available with Safety Glass and Work Lighting",
+          "youtubeId": "6ABkGabzUW8"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "العمل في الأماكن المغلقة والآلات المتحركة يتطلب تصاريح وحواجز ثابتة ومراقبة دقيقة قبل التشغيل.",
         "points": [
@@ -4402,23 +4522,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          19
         ],
         "DELIVERABLE": [
-          22,
-          23
+          20,
+          21
         ],
         "ARENA": [
-          24,
-          26
+          22,
+          24
         ]
       },
       "mixerPrompts": [
@@ -4446,7 +4566,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L08 Brief",
@@ -4468,7 +4588,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Chemical & Hazmat Safety: COSHH, GHS Symbols, SDS & Storage",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "1:01",
+          "title": "GHS Pictograms | Hazard Pictograms for Chemical Products | Hazard Signs | Hazard Labels",
+          "youtubeId": "XzTI1AsY2iI"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:56",
+          "title": "What is the purpose of a Safety Data Sheet (SDS), and why is it important in the workplace? - Safety",
+          "youtubeId": "DfITZHjK9l4"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "المواد الكيميائية تحتاج إلى تقييم COSHH، وقراءة رموز GHS وصحيفة SDS، وتخزين مفصول داخل أحواض احتواء.",
         "points": [
@@ -4827,23 +4962,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          22
         ],
         "DELIVERABLE": [
-          22,
-          23
+          23,
+          24
         ],
         "ARENA": [
-          24,
-          26
+          25,
+          27
         ]
       },
       "mixerPrompts": [
@@ -4871,7 +5006,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L09 Brief",
@@ -4893,7 +5028,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Spill Response, Gas Detectors, LEV Ventilation & 5-Whys RCA",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:53",
+          "title": "How to Use a Spill Kit: Spill Kit Training and Procedure",
+          "youtubeId": "7_fU8hlwhec"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:02",
+          "title": "What is 5 Why - A Root Cause Analysis Technique",
+          "youtubeId": "-_nN_YTDsuk"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "الاستجابة السريعة للانسكابات تبدأ بحماية الأرواح والمصارف، ثم كشف السبب الجذري بأداة لماذا 5 مرات.",
         "points": [
@@ -5227,23 +5377,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          18
         ],
         "DELIVERABLE": [
-          22,
-          23
+          19,
+          20
         ],
         "ARENA": [
-          24,
-          26
+          21,
+          23
         ]
       },
       "mixerPrompts": [
@@ -5271,7 +5421,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L10 Brief",
@@ -5293,7 +5443,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Midterm Revision & Applied HSE Case Clinic (Units 1–5)",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "1:46",
+          "title": "Hierarchy of Controls Explained | Workplace Safety",
+          "youtubeId": "npWXxgKDA3c"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:49",
+          "title": "Risk Assessment 5 Steps | QUICKLY! 😅",
+          "youtubeId": "b9dtWEN8VTs"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "هذه المراجعة تربط الوحدات الخمس الأولى معاً عبر سيناريوهات عملية بميناء جدة الإسلامي استعداداً للاختبار النصفي.",
         "points": [
@@ -5672,23 +5837,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          16
         ],
         "DELIVERABLE": [
-          22,
-          23
+          17,
+          18
         ],
         "ARENA": [
-          24,
-          26
+          19,
+          21
         ]
       },
       "mixerPrompts": [
@@ -5716,7 +5881,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 21,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "R01 Brief",
@@ -5738,7 +5903,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety Program Maturity, Gap Analysis, SOPs & Contractors",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "1:17",
+          "title": "Safety Culture Maturity Model",
+          "youtubeId": "g75B8E-Tg6g"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "0:54",
+          "title": "Contractor Safety - Managing Risk, Responsibility & Control",
+          "youtubeId": "pBZ50y4_myY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يتعلم المتدرب في هذه الجلسة كيفية تقييم مستوى نضج برنامج السلامة في المستودعات السعودية، وتنفيذ تحليل الفجوات مقارنة بمعيار ISO 45001، وضبط إصدارات إجراءات التشغيل القياسية (SOPs)، وإدارة المقاولين قبل دخولهم الموقع وأثناء العمل.",
         "points": [
@@ -6101,23 +6281,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          20
         ],
         "DELIVERABLE": [
-          22,
-          23
+          21,
+          22
         ],
         "ARENA": [
-          24,
-          26
+          23,
+          25
         ]
       },
       "mixerPrompts": [
@@ -6145,7 +6325,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L11 Brief",
@@ -6167,7 +6347,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Permit-to-Work (PTW) Systems, Roles & Safe Systems of Work",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:30",
+          "title": "What is Permit to Work System | 8 Types of PTW you Must Know",
+          "youtubeId": "Ws_MJ1n2jSo"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "0:46",
+          "title": "Safe Systems Of Work",
+          "youtubeId": "XmylzS7nFRY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "تركز هذه الجلسة على الفرق بين نظام العمل الآمن (SSoW) وتصريح العمل الرسمي (PTW)، ومتى يكون التصريح إلزامياً في ساحات اللوجستيات عالية الخطورة مثل ينبع، مع توزيع واضح للأدوار المستقلة لمنع تعارض المصالح.",
         "points": [
@@ -6530,23 +6725,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
         ],
-        "DELIVERABLE": [
-          22,
+        "JIGSAW": [
+          12,
           23
         ],
-        "ARENA": [
+        "DELIVERABLE": [
           24,
-          26
+          25
+        ],
+        "ARENA": [
+          26,
+          28
         ]
       },
       "mixerPrompts": [
@@ -6574,7 +6769,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 28,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L12 Brief",
@@ -6596,7 +6791,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Human Factors in PTW, Renewal/Revocation & Contractors",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:27",
+          "title": "Human Factors and Safety At Work | Health and Safety Authority",
+          "youtubeId": "RdQ_bFEAaC0"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:34",
+          "title": "Hot Work Permit Training",
+          "youtubeId": "EAOhN8O9mp0"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "تتناول هذه الجلسة لماذا تفشل تصاريح العمل رغم وجود الورق، مثل النسخ واللصق، وضغط الوقت، وحواجز اللغة، والتعب، وتوضح الخطوات الخمس الصحيحة لدورة حياة التصريح من الفحص الميداني وحتى الإغلاق الآمن.",
         "points": [
@@ -6939,23 +7149,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          19
         ],
         "DELIVERABLE": [
-          22,
-          23
+          20,
+          21
         ],
         "ARENA": [
-          24,
-          26
+          22,
+          24
         ]
       },
       "mixerPrompts": [
@@ -6983,7 +7193,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L13 Brief",
@@ -7005,7 +7215,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety Culture Leadership, Toolbox Talks & Frontline Coaching",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:12",
+          "title": "How to Conduct a Toolbox Talk",
+          "youtubeId": "CYa8Xi3s7GE"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:18",
+          "title": "The Role of Leadership in Creating a Safety Culture",
+          "youtubeId": "nhw3XDhlNP8"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "تركز هذه الجلسة على دور القائد في بناء ثقافة سلامة إيجابية في ساحة شحن مطار الملك خالد: القيادة الميدانية المرئية، التمييز العادل في ثقافة العدالة (Just Culture)، وتقديم محادثات سلامة عملية قصيرة وتوجيه محترم للعمال.",
         "points": [
@@ -7393,23 +7618,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          22
         ],
         "DELIVERABLE": [
-          22,
-          23
+          23,
+          24
         ],
         "ARENA": [
-          24,
-          26
+          25,
+          27
         ]
       },
       "mixerPrompts": [
@@ -7437,7 +7662,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L14 Brief",
@@ -7459,7 +7684,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Crisis Communication, Change Resistance & Safety Campaigns",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:22",
+          "title": "I Choose Safety (NWSH Campaign 2026)",
+          "youtubeId": "vX_z1sHClL8"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:14",
+          "title": "The Truth About CHANGE | Simon Sinek",
+          "youtubeId": "vR1af-Q7Z7U"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يتعلم المتدرب كيفية إدارة التواصل أثناء الطوارئ في مركز الرياض الذكي بحقائق مؤكدة وصوت رسمي واحد، والتعامل العملي مع مقاومة العمال للتغييرات الجديدة عبر التجربة المصغرة والاستماع، وتصميم حملات سلامة قابلة للقياس.",
         "points": [
@@ -7826,23 +8066,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          18
         ],
         "DELIVERABLE": [
-          22,
-          23
+          19,
+          20
         ],
         "ARENA": [
-          24,
-          26
+          21,
+          23
         ]
       },
       "mixerPrompts": [
@@ -7870,7 +8110,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L15 Brief",
@@ -7892,7 +8132,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety KPIs (LTIR, TRIR, Near-Miss Rate) & Dashboard Trends",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "1:25",
+          "title": "Understanding TRIR: Your Guide to Tracking Workplace Safety 📈🚧",
+          "youtubeId": "e3xw1f0dw0A"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:05",
+          "title": "Near Miss Reporting: Why It’s More Important Than Accidents",
+          "youtubeId": "82BHC169JbY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يتعلم المتدرب في هذه الجلسة الفرق بين المؤشرات الاستباقية واللاحقة، وطريقة حساب LTIR وTRIR باستخدام ساعات العمل الفعلية، وكيفية قراءة اتجاهات لوحة المتابعة وتجنب مخاطر التلاعب بالأرقام.",
         "points": [
@@ -8280,23 +8535,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          20
         ],
         "DELIVERABLE": [
-          22,
-          23
+          21,
+          22
         ],
         "ARENA": [
-          24,
-          26
+          23,
+          25
         ]
       },
       "mixerPrompts": [
@@ -8324,7 +8579,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L16 Brief",
@@ -8346,7 +8601,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Internal Auditing, Sampling, Interviews, Non-Conformities & CAPA",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:08",
+          "title": "ISO 9001 Clause 9.2.1 Explained: General Internal Audit Requirements",
+          "youtubeId": "JHiGZWPQmO8"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:06",
+          "title": "CAPA Corrective Action and Preventative Action - Medical Devices",
+          "youtubeId": "cy83EuTWvoY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يتناول هذا الدرس خطوات التدقيق الداخلي في ميناء جدة الإسلامي: تحديد النطاق، اختيار العينات العشوائية، جمع الأدلة الموضوعية، تصنيف حالات عدم المطابقة، وإغلاق الإجراءات التصحيحية والوقائية بعد التحقق الميداني.",
         "points": [
@@ -8701,23 +8971,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
         ],
-        "DELIVERABLE": [
-          22,
+        "JIGSAW": [
+          12,
           23
         ],
-        "ARENA": [
+        "DELIVERABLE": [
           24,
-          26
+          25
+        ],
+        "ARENA": [
+          26,
+          28
         ]
       },
       "mixerPrompts": [
@@ -8745,7 +9015,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 28,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L17 Brief",
@@ -8767,7 +9037,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Fire Load, Evacuation Routes, Drills & Emergency Response Teams",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "0:42",
+          "title": "The Fire Triangle and Fire Safety",
+          "youtubeId": "0_T9Y2Cn3mY"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:05",
+          "title": "How to Conduct a Fire Drill and Save Lives",
+          "youtubeId": "MFmEYVtaqGY"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يركز هذا الدرس على تقليل حمل الحريق داخل مركز الرياض الذكي، إبقاء مخارج الطوارئ مفتوحة ومضاءة، تنفيذ الإخلاء نحو نقطة تجمع عكس اتجاه الريح، وتنسيق أدوار مشرفي الإخلاء مع الدفاع المدني.",
         "points": [
@@ -9147,23 +9432,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          19
         ],
         "DELIVERABLE": [
-          22,
-          23
+          20,
+          21
         ],
         "ARENA": [
-          24,
-          26
+          22,
+          24
         ]
       },
       "mixerPrompts": [
@@ -9191,7 +9476,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L18 Brief",
@@ -9213,7 +9498,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Electrical Safety: PAT, LOTO, Earthing, RCDs & Post-Fire Review",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "0:40",
+          "title": "Lockout Tagout Machinery Example (Safe and Unsafe) | Safety Animation",
+          "youtubeId": "MFee525FOtU"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:30",
+          "title": "Electrical Earthing Explained ⚡ | Working Principle, Types, Earthing vs Neutral & Safety",
+          "youtubeId": "xgAokiMOEBQ"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يشرح هذا الدرس فحص الأجهزة المحمولة (PAT)، خطوات العزل والأقفال (LOTO)، أهمية التأريض وقواطع الحماية من التسرب الأرضي، ومراجعة ما بعد الحريق الكهربائي في مركز شحن مطار الملك خالد.",
         "points": [
@@ -9588,23 +9888,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          22
         ],
         "DELIVERABLE": [
-          22,
-          23
+          23,
+          24
         ],
         "ARENA": [
-          24,
-          26
+          25,
+          27
         ]
       },
       "mixerPrompts": [
@@ -9632,7 +9932,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L19 Brief",
@@ -9654,7 +9954,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Environmental Safety, ISO 14001 PDCA & Hazardous Waste Control",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "2:13",
+          "title": "What is ISO 14001 Environment Management Systems EMS training",
+          "youtubeId": "XDaNmdBPwqM"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "1:10",
+          "title": "Hazardous Material Handling in the Workplace",
+          "youtubeId": "MZMO-G8tkYs"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "يتناول الدرس دورة التخطيط والتنفيذ والتحقق والتحسين (PDCA) وفق ISO 14001، والتمييز بين الجانب البيئي والأثر البيئي، وفرز النفايات الخطرة وتتبع بوليصة النقل حتى التخلص المرخص في مستودع الجبيل.",
         "points": [
@@ -10054,23 +10369,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          18
         ],
         "DELIVERABLE": [
-          22,
-          23
+          19,
+          20
         ],
         "ARENA": [
-          24,
-          26
+          21,
+          23
         ]
       },
       "mixerPrompts": [
@@ -10098,7 +10413,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "L20 Brief",
@@ -10120,7 +10435,22 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "ESG, Accident Environmental Impact (AIE), Pitch & Final Review",
       "audioFile": "",
-      "videos": [],
+      "videos": [
+        {
+          "slot": 1,
+          "slide": 7,
+          "duration": "1:40",
+          "title": "Environmental aspects and impacts | ISO 14001:2026",
+          "youtubeId": "lMXeibaDrts"
+        },
+        {
+          "slot": 2,
+          "slide": 11,
+          "duration": "2:55",
+          "title": "Why Supply Chain and ESG Compliance are critical in 2024",
+          "youtubeId": "REvDJyU55Ho"
+        }
+      ],
       "arabicGuide": {
         "bigIdea": "تربط جلسة المراجعة النهائية وحدات 6 إلى 11 في عرض استشاري عملي لمستودع الرياض الذكي: معايير الحوكمة والبيئة والمجتمع (ESG)، تقييم الأثر البيئي للحوادث (AIE)، وترتيب أولويات الإصلاح للعرض أمام الإدارة.",
         "points": [
@@ -10500,23 +10830,23 @@ export const CURRICULUM = {
       "slideRanges": {
         "BRIEFING": [
           1,
-          9
-        ],
-        "SIMULATOR": [
-          10,
           10
         ],
-        "JIGSAW": [
+        "SIMULATOR": [
           11,
-          21
+          11
+        ],
+        "JIGSAW": [
+          12,
+          20
         ],
         "DELIVERABLE": [
-          22,
-          23
+          21,
+          22
         ],
         "ARENA": [
-          24,
-          26
+          23,
+          25
         ]
       },
       "mixerPrompts": [
@@ -10544,7 +10874,7 @@ export const CURRICULUM = {
       "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
         "title": "R02 Brief",
