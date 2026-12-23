@@ -7,7 +7,7 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=40';
+} from './course-loader.js?v=42';
 import {
   filterCourses,
   renderRootLoginHtml,
@@ -84,7 +84,7 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=41';
+} from './views-shift.js?v=42';
 import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=35';
 import {
   renderExtraTimePanelHtml,
@@ -92,13 +92,13 @@ import {
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
 } from './views-extra-time.js?v=32';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=41';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=42';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=41';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=41';
+} from './collab-engine.js?v=42';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=42';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -5800,7 +5800,8 @@ function renderGlossaryModalBody(highlightKey = '') {
 
   const sel = document.getElementById('glossLangSelect');
   if (sel && sel.dataset.course !== cur.courseCode) {
-    const langs = Array.isArray(cur.languages) && cur.languages.length ? cur.languages : [['ar', 'العربية (Arabic)']];
+    const rawLangs = Array.isArray(cur.languages) && cur.languages.length ? cur.languages : [['ar', 'العربية (Arabic)']];
+    const langs = rawLangs.map((it) => (Array.isArray(it) ? it : [it, it === 'ar' ? 'العربية (Arabic)' : String(it).toUpperCase()]));
     sel.innerHTML = langs
       .map(([code, lbl]) => `<option value="${esc(code)}">${esc(lbl)}</option>`)
       .join('');
@@ -5819,7 +5820,7 @@ function renderGlossaryModalBody(highlightKey = '') {
 
   box.innerHTML = ordered
     .map((g) => {
-      const tr = g.translations?.[state.glossLang] || g.translations?.ar || '';
+      const tr = g.translations?.[state.glossLang] || g.translations?.ar || g.ar || '';
       const isHi = highlightKey && g.term.toLowerCase() === highlightKey.toLowerCase();
       return `
         <div class="mini-card" style="margin-bottom:8px;background:${isHi ? '#E0F2FE' : '#F8FAFC'};border-color:${isHi ? '#0284C7' : 'var(--bdr)'};">

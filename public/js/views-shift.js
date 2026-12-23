@@ -1,4 +1,4 @@
-import { getCurriculum } from './course-loader.js?v=32';
+import { getCurriculum } from './course-loader.js?v=42';
 import { splitPillarRuleAndExample } from './mixer-engine.js?v=32';
 
 export function getStageSlideRange(ses, phaseId) {
@@ -39,8 +39,9 @@ function ensureGlossMatcher() {
   const code = cur?.courseCode || '';
   if (code === cachedGlossCode && cachedGlossRegex !== null) return;
   cachedGlossCode = code;
-  const keys = Object.keys(cur?.glossary || {})
-    .filter((k) => k && k.trim().length >= 2)
+  const rawGloss = cur?.glossary;
+  const keys = (Array.isArray(rawGloss) ? rawGloss.map((g) => g?.term) : Object.keys(rawGloss || {}))
+    .filter((k) => k && String(k).trim().length >= 2)
     .sort((a, b) => b.length - a.length);
   if (!keys.length) {
     cachedGlossRegex = null;
@@ -1206,7 +1207,7 @@ export function renderPhase1BriefingHtml(state, ses) {
           <button type="button" class="btn ${(state.audioSpeed || 1) >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(1.0)">▶ 1.0x</button>
         </div>
       </div>
-      <audio id="lessonAudioPlayer" controls preload="none" style="width:100%;margin-top:10px;" src="${esc(ses.audioFile)}" onplay="this.playbackRate=${state.audioSpeed || 1}"></audio>
+      <audio id="lessonAudioPlayer" controls preload="metadata" style="width:100%;margin-top:10px;" src="${esc(ses.audioFile)}" onplay="this.playbackRate=${state.audioSpeed || 1}"></audio>
     </div>`
         : ''
     }

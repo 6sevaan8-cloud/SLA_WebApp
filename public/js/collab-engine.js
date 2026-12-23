@@ -100,7 +100,12 @@ function slugId(prefix, key) {
 function shortPillarLabel(pillar) {
   const raw = String(pillar?.title || '').split('—')[0].split(':')[0].trim();
   const words = raw.replace(/^\d+[\.\)]\s*/, '').split(/\s+/).filter(Boolean);
-  return words.slice(0, 3).join(' ').slice(0, 26);
+  let out = words.slice(0, 3).join(' ');
+  if (out.length > 26) {
+    const cut = out.lastIndexOf(' ', 26);
+    out = cut > 8 ? out.slice(0, cut) : out.slice(0, 26);
+  }
+  return out.replace(/[\s,&;:\-–—]+$/, '').replace(/\b(vs|and|of|the|a|an|for|in|to)\.?$/i, '').trim();
 }
 
 /**
@@ -110,18 +115,39 @@ export function buildCollabPresets(ses, curriculum) {
   const code = String(curriculum?.courseCode || 'SLA').toUpperCase();
   const hub = ses?.corridorHub || ses?.title || 'Today’s Site';
   const pillars = Array.isArray(ses?.stage1?.pillars) ? ses.stage1.pillars : [];
-  const glossary = Array.isArray(curriculum?.glossary) ? curriculum.glossary : [];
+  const glossEntries = Array.isArray(curriculum?.glossary)
+    ? curriculum.glossary
+    : Object.values(curriculum?.glossary || {});
   const arena = Array.isArray(ses?.arenaItems) ? ses.arenaItems : [];
 
-  // Extract 6-8 crisp tappable Lesson Vocab Chips
+  // Extract 8 crisp lesson-relevant tappable Vocab Chips (pillars + best-matching glossary terms)
   const chipSet = new Set();
   for (const p of pillars.slice(0, 4)) {
     const lbl = shortPillarLabel(p);
     if (lbl && lbl.length >= 3) chipSet.add(lbl);
   }
-  for (const g of glossary.slice(0, 8)) {
-    const t = String(g?.term || '').trim();
-    if (t && t.length <= 24 && chipSet.size < 8) chipSet.add(t);
+  const sesCorpus = [
+    ses?.title || '',
+    ...pillars.map((p) => `${p?.title || ''} ${p?.body || ''}`),
+    ...arena.slice(0, 6).map((q) => `${q?.stem || ''} ${(q?.options || []).join(' ')}`)
+  ].join(' ').toLowerCase();
+  const scoredGloss = glossEntries
+    .map((g, idx) => {
+      const t = String(g?.term || '').trim();
+      if (!t || t.length > 24) return null;
+      const tl = t.toLowerCase();
+      let score = 0;
+      if (sesCorpus.includes(tl)) score += 10;
+      for (const w of tl.split(/\s+/)) {
+        if (w.length >= 4 && sesCorpus.includes(w)) score += 2;
+      }
+      return { t, score, idx };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score || a.idx - b.idx);
+  for (const g of scoredGloss) {
+    if (chipSet.size >= 8) break;
+    chipSet.add(g.t);
   }
   const vocabChips = [...chipSet].slice(0, 8);
 

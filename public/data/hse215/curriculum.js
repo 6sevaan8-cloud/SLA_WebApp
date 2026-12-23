@@ -25,231 +25,362 @@ export const CURRICULUM = {
     "Spill Containment Kit"
   ],
   "languages": [
-    "en",
-    "ar"
+    ["ar", "العربية (Arabic)"]
   ],
-  "glossary": [
-    {
+  "glossary": {
+    "ISO 14001": {
       "term": "ISO 14001",
-      "ar": "المعيار البيئي الدولي",
-      "def": "Global standard for managing workplace environmental impacts, waste, and compliance using PDCA."
+      "role": "HSE",
+      "def": "Global standard for managing workplace environmental impacts, waste, and compliance using PDCA.",
+      "translations": {
+        "ar": "المعيار البيئي الدولي"
+      }
     },
-    {
+    "ISO 45001": {
       "term": "ISO 45001",
-      "ar": "معيار السلامة المهنية الدولي",
-      "def": "Global auditable standard for building and improving an occupational health and safety management system."
+      "role": "HSE",
+      "def": "Global auditable standard for building and improving an occupational health and safety management system.",
+      "translations": {
+        "ar": "معيار السلامة المهنية الدولي"
+      }
     },
-    {
+    "ILO-OSH": {
       "term": "ILO-OSH",
-      "ar": "إرشادات منظمة العمل الدولية للسلامة",
-      "def": "International guidance framework helping employers organize workplace safety without mandatory certification."
+      "role": "HSE",
+      "def": "International guidance framework helping employers organize workplace safety without mandatory certification.",
+      "translations": {
+        "ar": "إرشادات منظمة العمل الدولية للسلامة"
+      }
     },
-    {
+    "LTIR": {
       "term": "LTIR",
-      "ar": "معدل الإصابات المضيعة للوقت",
-      "def": "Lost-Time Injury Rate measuring injuries causing missed workdays per set number of hours worked."
+      "role": "HSE",
+      "def": "Lost-Time Injury Rate measuring injuries causing missed workdays per set number of hours worked.",
+      "translations": {
+        "ar": "معدل الإصابات المضيعة للوقت"
+      }
     },
-    {
+    "TRIR": {
       "term": "TRIR",
-      "ar": "معدل الحوادث المسجلة الكلي",
-      "def": "Total Recordable Incident Rate tracking all medical, restricted, and lost-time injuries per hours worked."
+      "role": "HSE",
+      "def": "Total Recordable Incident Rate tracking all medical, restricted, and lost-time injuries per hours worked.",
+      "translations": {
+        "ar": "معدل الحوادث المسجلة الكلي"
+      }
     },
-    {
+    "PTW": {
       "term": "PTW",
-      "ar": "تصريح العمل الآمن",
-      "def": "Permit-to-Work written authorization required before starting high-risk non-routine maintenance tasks."
+      "role": "HSE",
+      "def": "Permit-to-Work written authorization required before starting high-risk non-routine maintenance tasks.",
+      "translations": {
+        "ar": "تصريح العمل الآمن"
+      }
     },
-    {
+    "SSoW": {
       "term": "SSoW",
-      "ar": "نظام العمل الآمن",
-      "def": "Safe System of Work formal procedure defining steps, tools, and controls for a risky job."
+      "role": "HSE",
+      "def": "Safe System of Work formal procedure defining steps, tools, and controls for a risky job.",
+      "translations": {
+        "ar": "نظام العمل الآمن"
+      }
     },
-    {
+    "LOTO": {
       "term": "LOTO",
-      "ar": "إجراء القفل والوسم",
-      "def": "Lockout/Tagout steps that isolate energy sources with personal padlocks and tags before repair."
+      "role": "HSE",
+      "def": "Lockout/Tagout steps that isolate energy sources with personal padlocks and tags before repair.",
+      "translations": {
+        "ar": "إجراء القفل والوسم"
+      }
     },
-    {
+    "PAT": {
       "term": "PAT",
-      "ar": "فحص الأجهزة الكهربائية المحمولة",
-      "def": "Portable Appliance Testing combining visual checks and electrical tests on corded tools and chargers."
+      "role": "HSE",
+      "def": "Portable Appliance Testing combining visual checks and electrical tests on corded tools and chargers.",
+      "translations": {
+        "ar": "فحص الأجهزة الكهربائية المحمولة"
+      }
     },
-    {
+    "RCD": {
       "term": "RCD",
-      "ar": "قاطع التيار التفاضلي",
-      "def": "Residual Current Device that cuts power in milliseconds during a leak to prevent deadly shock."
+      "role": "HSE",
+      "def": "Residual Current Device that cuts power in milliseconds during a leak to prevent deadly shock.",
+      "translations": {
+        "ar": "قاطع التيار التفاضلي"
+      }
     },
-    {
+    "PUWER": {
       "term": "PUWER",
-      "ar": "لوائح سلامة معدات العمل",
-      "def": "Rules requiring work equipment to be suitable, guarded, maintained, and operated by trained staff."
+      "role": "HSE",
+      "def": "Rules requiring work equipment to be suitable, guarded, maintained, and operated by trained staff.",
+      "translations": {
+        "ar": "لوائح سلامة معدات العمل"
+      }
     },
-    {
+    "COSHH": {
       "term": "COSHH",
-      "ar": "ضبط المواد الخطرة صحياً",
-      "def": "System for assessing and controlling worker exposure to harmful dust, fumes, liquids, and gases."
+      "role": "HSE",
+      "def": "System for assessing and controlling worker exposure to harmful dust, fumes, liquids, and gases.",
+      "translations": {
+        "ar": "ضبط المواد الخطرة صحياً"
+      }
     },
-    {
+    "GHS": {
       "term": "GHS",
-      "ar": "النظام المنسق عالمياً للمواد الكيميائية",
-      "def": "Globally Harmonized System using standard diamond symbols and labels to warn about chemical hazards."
+      "role": "HSE",
+      "def": "Globally Harmonized System using standard diamond symbols and labels to warn about chemical hazards.",
+      "translations": {
+        "ar": "النظام المنسق عالمياً للمواد الكيميائية"
+      }
     },
-    {
+    "SDS": {
       "term": "SDS",
-      "ar": "صحيفة بيانات السلامة",
-      "def": "Safety Data Sheet with 16 sections listing chemical hazards, safe storage, PPE, and spill steps."
+      "role": "HSE",
+      "def": "Safety Data Sheet with 16 sections listing chemical hazards, safe storage, PPE, and spill steps.",
+      "translations": {
+        "ar": "صحيفة بيانات السلامة"
+      }
     },
-    {
+    "LEV": {
       "term": "LEV",
-      "ar": "التهوية الموضعية لسحب الأبخرة",
-      "def": "Local Exhaust Ventilation hood and duct capturing dust, mist, or fumes right at the source."
+      "role": "HSE",
+      "def": "Local Exhaust Ventilation hood and duct capturing dust, mist, or fumes right at the source.",
+      "translations": {
+        "ar": "التهوية الموضعية لسحب الأبخرة"
+      }
     },
-    {
+    "TILE": {
       "term": "TILE",
-      "ar": "تحليل المناولة اليدوية",
-      "def": "Checklist reviewing Task, Individual, Load, and Environment before lifting or moving heavy items."
+      "role": "HSE",
+      "def": "Checklist reviewing Task, Individual, Load, and Environment before lifting or moving heavy items.",
+      "translations": {
+        "ar": "تحليل المناولة اليدوية"
+      }
     },
-    {
+    "DSE": {
       "term": "DSE",
-      "ar": "معدات شاشات العرض",
-      "def": "Display Screen Equipment rules for adjusting monitors, chairs, and desks to stop strain injuries."
+      "role": "HSE",
+      "def": "Display Screen Equipment rules for adjusting monitors, chairs, and desks to stop strain injuries.",
+      "translations": {
+        "ar": "معدات شاشات العرض"
+      }
     },
-    {
+    "Domino Theory": {
       "term": "Domino Theory",
-      "ar": "نظرية الدومينو للحوادث",
-      "def": "Causation model showing how removing one early failure stops the chain before injury happens."
+      "role": "HSE",
+      "def": "Causation model showing how removing one early failure stops the chain before injury happens.",
+      "translations": {
+        "ar": "نظرية الدومينو للحوادث"
+      }
     },
-    {
+    "Swiss-Cheese Model": {
       "term": "Swiss-Cheese Model",
-      "ar": "نموذج الجبن السويسري",
-      "def": "Model showing accidents occur when holes in multiple safety barrier layers line up together."
+      "role": "HSE",
+      "def": "Model showing accidents occur when holes in multiple safety barrier layers line up together.",
+      "translations": {
+        "ar": "نموذج الجبن السويسري"
+      }
     },
-    {
+    "HAVS": {
       "term": "HAVS",
-      "ar": "متلازمة اهتزاز اليد والذراع",
-      "def": "Hand-Arm Vibration Syndrome causing numbness, white fingers, and weak grip from vibrating tools."
+      "role": "HSE",
+      "def": "Hand-Arm Vibration Syndrome causing numbness, white fingers, and weak grip from vibrating tools.",
+      "translations": {
+        "ar": "متلازمة اهتزاز اليد والذراع"
+      }
     },
-    {
+    "WBV": {
       "term": "WBV",
-      "ar": "اهتزاز الجسم بالكامل",
-      "def": "Whole-Body Vibration entering through vehicle seats over rough floors and causing lower back pain."
+      "role": "HSE",
+      "def": "Whole-Body Vibration entering through vehicle seats over rough floors and causing lower back pain.",
+      "translations": {
+        "ar": "اهتزاز الجسم بالكامل"
+      }
     },
-    {
+    "Heat Stroke": {
       "term": "Heat Stroke",
-      "ar": "ضربة الشمس القاتلة",
-      "def": "Life-threatening heat emergency with hot dry skin and confusion needing fast cooling and ambulance."
+      "role": "HSE",
+      "def": "Life-threatening heat emergency with hot dry skin and confusion needing fast cooling and ambulance.",
+      "translations": {
+        "ar": "ضربة الشمس القاتلة"
+      }
     },
-    {
+    "AIE": {
       "term": "AIE",
-      "ar": "الأثر البيئي للحوادث",
-      "def": "Accident Environmental Impact review assessing smoke, runoff, soil, and waste damage after an event."
+      "role": "HSE",
+      "def": "Accident Environmental Impact review assessing smoke, runoff, soil, and waste damage after an event.",
+      "translations": {
+        "ar": "الأثر البيئي للحوادث"
+      }
     },
-    {
+    "ESG": {
       "term": "ESG",
-      "ar": "الحوكمة والبيئة والمسؤولية الاجتماعية",
-      "def": "Environmental, Social, and Governance reporting framework tracking sustainability and ethical operations."
+      "role": "HSE",
+      "def": "Environmental, Social, and Governance reporting framework tracking sustainability and ethical operations.",
+      "translations": {
+        "ar": "الحوكمة والبيئة والمسؤولية الاجتماعية"
+      }
     },
-    {
+    "CAPA": {
       "term": "CAPA",
-      "ar": "الإجراءات التصحيحية والوقائية",
-      "def": "Corrective and Preventive Action log tracking fixes, owners, due dates, and closure verification."
+      "role": "HSE",
+      "def": "Corrective and Preventive Action log tracking fixes, owners, due dates, and closure verification.",
+      "translations": {
+        "ar": "الإجراءات التصحيحية والوقائية"
+      }
     },
-    {
+    "5 Whys": {
       "term": "5 Whys",
-      "ar": "تحليل الأسباب الخمسة",
-      "def": "Simple questioning technique repeating Why to move past surface blame and find the true root cause."
+      "role": "HSE",
+      "def": "Simple questioning technique repeating Why to move past surface blame and find the true root cause.",
+      "translations": {
+        "ar": "تحليل الأسباب الخمسة"
+      }
     },
-    {
+    "ERT": {
       "term": "ERT",
-      "ar": "فريق الاستجابة للطوارئ",
-      "def": "Emergency Response Team trained in fire sweeping, first aid, spill control, and safe evacuations."
+      "role": "HSE",
+      "def": "Emergency Response Team trained in fire sweeping, first aid, spill control, and safe evacuations.",
+      "translations": {
+        "ar": "فريق الاستجابة للطوارئ"
+      }
     },
-    {
+    "ROI": {
       "term": "ROI",
-      "ar": "العائد على الاستثمار",
-      "def": "Return on Investment comparing money saved from fewer incidents against safety program costs."
+      "role": "HSE",
+      "def": "Return on Investment comparing money saved from fewer incidents against safety program costs.",
+      "translations": {
+        "ar": "العائد على الاستثمار"
+      }
     },
-    {
+    "Fire Load": {
       "term": "Fire Load",
-      "ar": "الحمل الحراري القابل للاشتعال",
-      "def": "Total heat energy stored in combustible goods like pallets, boxes, and wraps inside one area."
+      "role": "HSE",
+      "def": "Total heat energy stored in combustible goods like pallets, boxes, and wraps inside one area.",
+      "translations": {
+        "ar": "الحمل الحراري القابل للاشتعال"
+      }
     },
-    {
+    "Near-Miss Rate": {
       "term": "Near-Miss Rate",
-      "ar": "معدل الحوادث الوشيكة",
-      "def": "Leading metric counting close calls reported before anyone suffers injury or property damage."
+      "role": "HSE",
+      "def": "Leading metric counting close calls reported before anyone suffers injury or property damage.",
+      "translations": {
+        "ar": "معدل الحوادث الوشيكة"
+      }
     },
-    {
+    "PDCA Cycle": {
       "term": "PDCA Cycle",
-      "ar": "دورة التخطيط والتنفيذ والتحقق والتصحيح",
-      "def": "Continuous improvement loop of Plan, Do, Check, and Act used across ISO management systems."
+      "role": "HSE",
+      "def": "Continuous improvement loop of Plan, Do, Check, and Act used across ISO management systems.",
+      "translations": {
+        "ar": "دورة التخطيط والتنفيذ والتحقق والتصحيح"
+      }
     },
-    {
+    "Hazard": {
       "term": "Hazard",
-      "ar": "مصدر الخطر",
-      "def": "Anything with the potential to cause harm, such as wet oil, toxic fumes, or moving trucks."
+      "role": "HSE",
+      "def": "Anything with the potential to cause harm, such as wet oil, toxic fumes, or moving trucks.",
+      "translations": {
+        "ar": "مصدر الخطر"
+      }
     },
-    {
+    "Risk Matrix": {
       "term": "Risk Matrix",
-      "ar": "مصفوفة تقييم المخاطر",
-      "def": "Grid multiplying Likelihood by Severity to score hazards and rank urgent control actions."
+      "role": "HSE",
+      "def": "Grid multiplying Likelihood by Severity to score hazards and rank urgent control actions.",
+      "translations": {
+        "ar": "مصفوفة تقييم المخاطر"
+      }
     },
-    {
+    "Hierarchy of Control": {
       "term": "Hierarchy of Control",
-      "ar": "هرم التحكم في المخاطر",
-      "def": "Five-level ranking from Elimination at the top down to PPE as the last layer of protection."
+      "role": "HSE",
+      "def": "Five-level ranking from Elimination at the top down to PPE as the last layer of protection.",
+      "translations": {
+        "ar": "هرم التحكم في المخاطر"
+      }
     },
-    {
+    "Confined Space": {
       "term": "Confined Space",
-      "ar": "الأماكن المحصورة",
-      "def": "Enclosed area like a tank or pit with poor airflow, limited exits, and toxic or low-oxygen risks."
+      "role": "HSE",
+      "def": "Enclosed area like a tank or pit with poor airflow, limited exits, and toxic or low-oxygen risks.",
+      "translations": {
+        "ar": "الأماكن المحصورة"
+      }
     },
-    {
+    "Hot Work": {
       "term": "Hot Work",
-      "ar": "الأعمال الساخنة",
-      "def": "Welding, cutting, or grinding that creates sparks and needs a formal fire-watch permit."
+      "role": "HSE",
+      "def": "Welding, cutting, or grinding that creates sparks and needs a formal fire-watch permit.",
+      "translations": {
+        "ar": "الأعمال الساخنة"
+      }
     },
-    {
+    "Gap Analysis": {
       "term": "Gap Analysis",
-      "ar": "تحليل الفجوات",
-      "def": "Structured check comparing current site safety practices against target ISO or legal rules."
+      "role": "HSE",
+      "def": "Structured check comparing current site safety practices against target ISO or legal rules.",
+      "translations": {
+        "ar": "تحليل الفجوات"
+      }
     },
-    {
+    "SOP": {
       "term": "SOP",
-      "ar": "إجراءات التشغيل القياسية",
-      "def": "Standard Operating Procedure giving short clear steps so every shift does a task safely."
+      "role": "HSE",
+      "def": "Standard Operating Procedure giving short clear steps so every shift does a task safely.",
+      "translations": {
+        "ar": "إجراءات التشغيل القياسية"
+      }
     },
-    {
+    "Toolbox Talk": {
       "term": "Toolbox Talk",
-      "ar": "لقاء التوعية القصير",
-      "def": "Short pre-shift team briefing covering one specific job hazard and practical safety controls."
+      "role": "HSE",
+      "def": "Short pre-shift team briefing covering one specific job hazard and practical safety controls.",
+      "translations": {
+        "ar": "لقاء التوعية القصير"
+      }
     },
-    {
+    "Safety Culture": {
       "term": "Safety Culture",
-      "ar": "ثقافة السلامة",
-      "def": "Shared habits, beliefs, and leadership attitudes that shape how workers act when rushing."
+      "role": "HSE",
+      "def": "Shared habits, beliefs, and leadership attitudes that shape how workers act when rushing.",
+      "translations": {
+        "ar": "ثقافة السلامة"
+      }
     },
-    {
+    "Non-Conformity": {
       "term": "Non-Conformity",
-      "ar": "عدم المطابقة",
-      "def": "Audit finding where a site fails to meet a legal rule, ISO clause, or internal safety SOP."
+      "role": "HSE",
+      "def": "Audit finding where a site fails to meet a legal rule, ISO clause, or internal safety SOP.",
+      "translations": {
+        "ar": "عدم المطابقة"
+      }
     },
-    {
+    "Earthing": {
       "term": "Earthing",
-      "ar": "التأريض الكهربائي",
-      "def": "Safe metal path sending fault electricity straight into the ground so metal cases stay safe."
+      "role": "HSE",
+      "def": "Safe metal path sending fault electricity straight into the ground so metal cases stay safe.",
+      "translations": {
+        "ar": "التأريض الكهربائي"
+      }
     },
-    {
+    "Secondary Containment": {
       "term": "Secondary Containment",
-      "ar": "الاحتواء الثانوي للانسكابات",
-      "def": "Sealed wall or spill pallet beneath chemical drums holding 110 percent of the largest container."
+      "role": "HSE",
+      "def": "Sealed wall or spill pallet beneath chemical drums holding 110 percent of the largest container.",
+      "translations": {
+        "ar": "الاحتواء الثانوي للانسكابات"
+      }
     },
-    {
+    "Spill Kit": {
       "term": "Spill Kit",
-      "ar": "حقيبة الاستجابة للانسكابات",
-      "def": "Ready set of absorbent pads, socks, drain covers, and disposal bags kept beside chemical racks."
+      "role": "HSE",
+      "def": "Ready set of absorbent pads, socks, drain covers, and disposal bags kept beside chemical racks.",
+      "translations": {
+        "ar": "حقيبة الاستجابة للانسكابات"
+      }
     }
-  ],
+  },
   "projectScenarios": [
     {
       "id": "ZONE_A",
