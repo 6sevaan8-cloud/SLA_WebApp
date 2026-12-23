@@ -1,6 +1,158 @@
-// Auto-generated live FTO211 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"Introduction to Freight Transport Operations","keyTerms":["Freight","Bulk Cargo","General Cargo","Cold Chain","Perishables","Hazmat"],"summary":"Covers freight components, general/perishable/hazmat cargo, handling rules, market segments, and Najd Dates case."},{"unit":"Unit 2","exam":"Midterm","sessions":"L03–R01","title":"Freight Market Dynamics","keyTerms":["Supply and Demand","Freight Rate","Domestic Flow","International Flow","Fuel Surcharge","Freight"],"summary":"Covers supply and demand, domestic vs. international flows, fuel/regulation influencers, and Riyadh Season surge."},{"unit":"Unit 3","exam":"Midterm","sessions":"L05–R01","title":"Freight Transport Modes","keyTerms":["Road Freight","Rail Freight","Sea Freight","Air Freight","Intermodal","Multimodal"],"summary":"Covers road, rail, sea, air pros/cons, mode selection factors, intermodal vs. multimodal, and Jubail petrochemicals."},{"unit":"Unit 4","exam":"Midterm","sessions":"L07–R02","title":"Freight Operations Planning","keyTerms":["Route Optimization","Load Unitization","Pallet","Container","Cross-Docking","Lead Time"],"summary":"Covers route planning, scheduling, pallets/containers/break-bulk unitization, cross-docking, and Dammam supermarkets."},{"unit":"Unit 5","exam":"Midterm","sessions":"L09–R02","title":"Freight Performance Monitoring","keyTerms":["GPS Tracking","TMS","Fleet Management","KPI","Control Tower","OTIF"],"summary":"Covers GPS tracking, TMS, fleet KPIs, Control Towers, and Arabian Sands Haulage."},{"unit":"Unit 6","exam":"Final","sessions":"L11–R03","title":"Documentation & Transport Regulations","keyTerms":["Bill of Lading","Commercial Invoice","Packing List","Customs Clearance","Incoterms","EXW"],"summary":"Covers B/L, Commercial Invoice, Packing List, ZATCA customs/duties, Incoterms, Free Trade Areas, and quotas."},{"unit":"Unit 7","exam":"Final","sessions":"L13–R03","title":"Freight Cost Management","keyTerms":["Fixed Cost","Variable Cost","Fuel Surcharge","Freight Rate","Cost-Plus Pricing","Incoterms"],"summary":"Covers fixed/variable cost components, fuel surcharges, pricing strategies, and Jeddah Swift Delivery."},{"unit":"Unit 8","exam":"Final","sessions":"L15–R04","title":"Risk Management & Insurance","keyTerms":["Contingency Plan","Risk Mitigation","Cold Chain","Cargo Insurance","Bill of Lading","Green Logistics"],"summary":"Covers contingency planning, cargo insurance, risk transfer, and Hijaz Pharma Logistics."},{"unit":"Unit 9","exam":"Final","sessions":"L17–R04","title":"Sustainability & Future Trends in Freight","keyTerms":["Green Logistics","Carbon Footprint","Rail Freight","Backhaul","Autonomous Vehicle","Control Tower"],"summary":"Covers green logistics, emissions reduction, robotics, autonomous vehicles, AI platforms, and NEOM future logistics."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1: مكونات نقل البضائع وأنواع الشحنات وشروط المناولة الخاصة.","Unit 2":"الوحدة 2: العرض والطلب والتدفقات المحلية والدولية ومؤثرات سوق الشحن.","Unit 3":"الوحدة 3: مقارنة وسائل النقل البري والحديدي والبحري والجوي والنقل المتعدد.","Unit 4":"الوحدة 4: تخطيط المسارات والجدولة وتوحيد الأحمال والتحميل المباشر.","Unit 5":"الوحدة 5: تتبع GPS ونظام TMS ومؤشرات أداء الأسطول وبرج التحكم.","Unit 6":"الوحدة 6: مستندات الشحن والجمارك والإنكوتيرمز ومناطق التجارة الحرة.","Unit 7":"الوحدة 7: مكونات تكلفة الشحن واستراتيجيات التسعير وحساب الأسعار.","Unit 8":"الوحدة 8: إدارة المخاطر وخطط الطوارئ والتأمين على البضائع.","Unit 9":"الوحدة 9: النقل الأخضر والاستدامة والروبوتات والمركبات الذاتية في نيوم."};
+/**
+ * FTO211 — Offline 150-Question Exam Study Hub
+ * 9 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
+ */
+
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01–R01",
+    "title": "Introduction to Freight Transport Operations",
+    "keyTerms": [
+      "Freight",
+      "Bulk Cargo",
+      "General Cargo",
+      "Cold Chain",
+      "Perishables",
+      "Hazmat"
+    ],
+    "summary": "Covers freight components, general/perishable/hazmat cargo, handling rules, market segments, and Najd Dates case."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L03–R01",
+    "title": "Freight Market Dynamics",
+    "keyTerms": [
+      "Supply and Demand",
+      "Freight Rate",
+      "Domestic Flow",
+      "International Flow",
+      "Fuel Surcharge",
+      "Freight"
+    ],
+    "summary": "Covers supply and demand, domestic vs. international flows, fuel/regulation influencers, and Riyadh Season surge."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L05–R01",
+    "title": "Freight Transport Modes",
+    "keyTerms": [
+      "Road Freight",
+      "Rail Freight",
+      "Sea Freight",
+      "Air Freight",
+      "Intermodal",
+      "Multimodal"
+    ],
+    "summary": "Covers road, rail, sea, air pros/cons, mode selection factors, intermodal vs. multimodal, and Jubail petrochemicals."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Midterm",
+    "sessions": "L07–R02",
+    "title": "Freight Operations Planning",
+    "keyTerms": [
+      "Route Optimization",
+      "Load Unitization",
+      "Pallet",
+      "Container",
+      "Cross-Docking",
+      "Lead Time"
+    ],
+    "summary": "Covers route planning, scheduling, pallets/containers/break-bulk unitization, cross-docking, and Dammam supermarkets."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Midterm",
+    "sessions": "L09–R02",
+    "title": "Freight Performance Monitoring",
+    "keyTerms": [
+      "GPS Tracking",
+      "TMS",
+      "Fleet Management",
+      "KPI",
+      "Control Tower",
+      "OTIF"
+    ],
+    "summary": "Covers GPS tracking, TMS, fleet KPIs, Control Towers, and Arabian Sands Haulage."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Final",
+    "sessions": "L11–R03",
+    "title": "Documentation & Transport Regulations",
+    "keyTerms": [
+      "Bill of Lading",
+      "Commercial Invoice",
+      "Packing List",
+      "Customs Clearance",
+      "Incoterms",
+      "EXW"
+    ],
+    "summary": "Covers B/L, Commercial Invoice, Packing List, ZATCA customs/duties, Incoterms, Free Trade Areas, and quotas."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Final",
+    "sessions": "L13–R03",
+    "title": "Freight Cost Management",
+    "keyTerms": [
+      "Fixed Cost",
+      "Variable Cost",
+      "Fuel Surcharge",
+      "Freight Rate",
+      "Cost-Plus Pricing",
+      "Incoterms"
+    ],
+    "summary": "Covers fixed/variable cost components, fuel surcharges, pricing strategies, and Jeddah Swift Delivery."
+  },
+  {
+    "unit": "Unit 8",
+    "exam": "Final",
+    "sessions": "L15–R04",
+    "title": "Risk Management & Insurance",
+    "keyTerms": [
+      "Contingency Plan",
+      "Risk Mitigation",
+      "Cold Chain",
+      "Cargo Insurance",
+      "Bill of Lading",
+      "Green Logistics"
+    ],
+    "summary": "Covers contingency planning, cargo insurance, risk transfer, and Hijaz Pharma Logistics."
+  },
+  {
+    "unit": "Unit 9",
+    "exam": "Final",
+    "sessions": "L17–R04",
+    "title": "Sustainability & Future Trends in Freight",
+    "keyTerms": [
+      "Green Logistics",
+      "Carbon Footprint",
+      "Rail Freight",
+      "Backhaul",
+      "Autonomous Vehicle",
+      "Control Tower"
+    ],
+    "summary": "Covers green logistics, emissions reduction, robotics, autonomous vehicles, AI platforms, and NEOM future logistics."
+  }
+];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "الوحدة 1: مكونات نقل البضائع وأنواع الشحنات وشروط المناولة الخاصة.",
+  "Unit 2": "الوحدة 2: العرض والطلب والتدفقات المحلية والدولية ومؤثرات سوق الشحن.",
+  "Unit 3": "الوحدة 3: مقارنة وسائل النقل البري والحديدي والبحري والجوي والنقل المتعدد.",
+  "Unit 4": "الوحدة 4: تخطيط المسارات والجدولة وتوحيد الأحمال والتحميل المباشر.",
+  "Unit 5": "الوحدة 5: تتبع GPS ونظام TMS ومؤشرات أداء الأسطول وبرج التحكم.",
+  "Unit 6": "الوحدة 6: مستندات الشحن والجمارك والإنكوتيرمز ومناطق التجارة الحرة.",
+  "Unit 7": "الوحدة 7: مكونات تكلفة الشحن واستراتيجيات التسعير وحساب الأسعار.",
+  "Unit 8": "الوحدة 8: إدارة المخاطر وخطط الطوارئ والتأمين على البضائع.",
+  "Unit 9": "الوحدة 9: النقل الأخضر والاستدامة والروبوتات والمركبات الذاتية في نيوم."
+};
+
 export const PRACTICE_150Q = [
   {
     "id": "FTO211-M-MCQ-001",
@@ -11,15 +163,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1",
     "inference": "L1",
-    "stem": "What does \"freight\" mean in logistics?",
+    "stem": "What does the term \"freight\" mean in Saudi logistics?",
     "options": [
+      "Paid passenger travel between cities",
+      "Empty containers stored at dry ports",
       "Commercial goods moved for business",
-      "Paid passenger travel across cities",
-      "Empty containers stored at depots",
-      "Staff commutes inside port gates"
+      "Daily worker buses inside port gates"
     ],
-    "answer": 0,
-    "coaching": "Freight refers strictly to goods transported commercially."
+    "answer": 2,
+    "coaching": "Freight means commercial goods transported for trade, not passenger travel or idle boxes."
   },
   {
     "id": "FTO211-M-MCQ-002",
@@ -30,15 +182,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 1.2, 2.3",
     "inference": "L1",
-    "stem": "Wheat loaded loose directly inside a ship hold is:",
+    "stem": "A ship carries loose wheat directly inside its hold with no bags. What cargo type is this?",
     "options": [
-      "Perishable cargo",
-      "Bulk cargo",
-      "Parcel courier",
-      "Express air mail"
+      "Dry bulk cargo",
+      "Cold fresh cargo",
+      "Small parcel post",
+      "Heavy steel units"
     ],
-    "answer": 1,
-    "coaching": "Loose unpackaged cargo like grain or ore is bulk cargo."
+    "answer": 0,
+    "coaching": "Loose unpackaged commodities like grain, sand, or ore move as dry bulk cargo."
   },
   {
     "id": "FTO211-M-MCQ-003",
@@ -49,15 +201,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "When cargo demand rises above available trucks, freight rates:",
+    "stem": "What happens to spot rates when shipper demand exceeds available trucks?",
     "options": [
-      "Drop slowly",
-      "Stay unchanged",
-      "Increase sharply",
-      "Convert to demurrage"
+      "Rates drop slowly",
+      "Rates stay steady",
+      "Rates freeze flat",
+      "Rates rise quickly"
     ],
-    "answer": 2,
-    "coaching": "Scarce capacity pushes market prices upward."
+    "answer": 3,
+    "coaching": "When fewer trucks are open than shippers need, carriers raise spot market rates."
   },
   {
     "id": "FTO211-M-MCQ-004",
@@ -68,15 +220,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "Why do carriers add a Fuel Surcharge to freight bills?",
+    "stem": "Diesel jumps 18% overnight on the Riyadh lane. Which line item adjusts a monthly bill fairly?",
     "options": [
-      "To pay driver overtime on peak routes",
-      "To cover port storage past free days",
-      "To fund annual truck lease insurance",
-      "To cover sudden fuel price rises fairly"
+      "Demurrage charge",
+      "Fuel surcharge",
+      "Detention fee",
+      "Customs bond fee"
     ],
-    "answer": 3,
-    "coaching": "Fuel surcharges adjust prices when diesel or jet fuel moves."
+    "answer": 1,
+    "coaching": "A fuel surcharge lets carriers adjust bills when diesel or jet fuel prices swing suddenly."
   },
   {
     "id": "FTO211-M-MCQ-005",
@@ -87,7 +239,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which mode offers the BEST door-to-door flexibility?",
+    "stem": "Which freight mode gives the best door-to-door delivery access across cities?",
     "options": [
       "Road freight",
       "Sea freight",
@@ -95,7 +247,7 @@ export const PRACTICE_150Q = [
       "Air freight"
     ],
     "answer": 0,
-    "coaching": "Trucks travel on public roads directly to buyer gates."
+    "coaching": "Trucks use public highways and city streets to reach seller and buyer docks directly."
   },
   {
     "id": "FTO211-M-MCQ-006",
@@ -106,15 +258,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "What is the MAIN difference between Intermodal and Multimodal?",
+    "stem": "What separates intermodal shipping from multimodal shipping?",
     "options": [
-      "Type of steel container used on board",
-      "Number of transport contracts (many vs. one)",
-      "Kind of customs duty paid at borders",
-      "Maximum pallet weight allowed per truck"
+      "Size of the steel container",
+      "Type of border import tariff",
+      "Number of transport contracts",
+      "Max pallet weight per truck"
     ],
-    "answer": 1,
-    "coaching": "Intermodal = separate contracts; Multimodal = one single contract."
+    "answer": 2,
+    "coaching": "Intermodal uses a separate contract per carrier, while multimodal uses one contract."
   },
   {
     "id": "FTO211-M-MCQ-007",
@@ -125,15 +277,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "What is the main goal of route optimization?",
+    "stem": "What does a dispatcher try to achieve with route optimization?",
     "options": [
-      "Max out idle waiting at dock doors",
-      "Ship every order by express air jet",
-      "Cut distance, fuel, and late deliveries",
-      "Hold extra stock inside every trailer"
+      "Add stops at regional hubs",
+      "Cut fuel, miles, and delays",
+      "Keep trucks longer at docks",
+      "Ship all orders by air lane"
     ],
-    "answer": 2,
-    "coaching": "Smart routing saves time, money, and emissions."
+    "answer": 1,
+    "coaching": "Good route planning orders stops smartly to reduce distance, fuel cost, and late drops."
   },
   {
     "id": "FTO211-M-MCQ-008",
@@ -144,15 +296,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "What is the key hallmark of cross-docking?",
+    "stem": "Which feature defines a working cross-docking terminal?",
     "options": [
-      "Long-term storage in high-bay racking",
-      "Final retail packing inside port offices",
-      "Weekly customs audits on parked trailers",
-      "Little or no storage between dock doors"
+      "Long storage in high shelving",
+      "Full retail packing in offices",
+      "Monthly audits of parked vans",
+      "Fast transfer with no racking"
     ],
     "answer": 3,
-    "coaching": "Cross-docking transfers cargo directly across the terminal."
+    "coaching": "Cross-docking moves arriving cargo straight to outbound trucks with little or no storage."
   },
   {
     "id": "FTO211-M-MCQ-009",
@@ -163,15 +315,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What is the PRIMARY job of GPS tracking in freight?",
+    "stem": "What is the main job of GPS tracking on a freight truck?",
     "options": [
-      "Show live vehicle location and route",
-      "Calculate import duty and VAT totals",
-      "Issue signed Bills of Lading online",
-      "Schedule annual truck lease renewals"
+      "Calculate import duty totals",
+      "Issue signed Bills of Lading",
+      "Book yearly truck insurance",
+      "Show live location and route"
     ],
-    "answer": 0,
-    "coaching": "GPS provides real-time geographic visibility."
+    "answer": 3,
+    "coaching": "GPS tracking gives dispatchers real-time visibility into truck position and route path."
   },
   {
     "id": "FTO211-M-MCQ-010",
@@ -182,15 +334,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What does \"Management by Exception\" mean in a Control Tower?",
+    "stem": "What does \"Management by Exception\" ask a Control Tower team to do?",
     "options": [
-      "Call every on-time truck each half hour",
-      "Act fast on red delays while green runs",
-      "Pause normal orders until all delays clear",
-      "Review only monthly paper summary logs"
+      "Call every on-time truck daily",
+      "Focus fast on late shipments",
+      "Freeze orders until delays end",
+      "Check only monthly paper logs"
     ],
     "answer": 1,
-    "coaching": "Attention goes strictly where risk or delay appears."
+    "coaching": "Teams act quickly on red-alert exceptions while letting normal on-time trips run smoothly."
   },
   {
     "id": "FTO211-M-MCQ-011",
@@ -201,15 +353,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which mode is fastest for urgent lightweight medical valves?",
+    "stem": "Which mode moves urgent, light medical valves internationally in the shortest time?",
     "options": [
-      "Sea freight",
-      "Rail freight",
       "Air freight",
-      "Bulk barge"
+      "Ocean freight",
+      "Rail freight",
+      "Road freight"
     ],
-    "answer": 2,
-    "coaching": "Air minimizes transit time."
+    "answer": 0,
+    "coaching": "Air freight offers the fastest international transit time for urgent, high-value cargo."
   },
   {
     "id": "FTO211-M-MCQ-012",
@@ -220,15 +372,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which pallets sit right at the trailer rear door under LIFO?",
+    "stem": "A truck delivers to Khobar, Jubail, Dammam, and Hofuf in that order. Why use LIFO loading?",
     "options": [
-      "Stop #2",
-      "Stop #3",
-      "Stop #4",
-      "Stop #1"
+      "Heavy pallets always sit by doors",
+      "Customs scans the rear boxes last",
+      "First stop unloads without shifting",
+      "Drivers avoid weighing axle loads"
     ],
-    "answer": 3,
-    "coaching": "First out must be loaded last."
+    "answer": 2,
+    "coaching": "Under Last-In, First-Out loading, Stop 1 sits at the rear door for quick unloading."
   },
   {
     "id": "FTO211-M-MCQ-013",
@@ -239,15 +391,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1",
     "inference": "L1",
-    "stem": "Which item is part of freight infrastructure?",
+    "stem": "Which group belongs to fixed freight infrastructure?",
     "options": [
-      "Highways, ports, and rail tracks",
-      "Reefer trailers and cargo vans",
-      "TMS dashboards and GPS trackers",
-      "Dock supervisors and truck drivers"
+      "Reefer boxes and dry vans",
+      "Highways, ports, and rail",
+      "TMS apps and GPS trackers",
+      "Dock staff and van drivers"
     ],
-    "answer": 0,
-    "coaching": "Infrastructure covers the fixed paths and terminals used by vehicles."
+    "answer": 1,
+    "coaching": "Infrastructure covers fixed physical assets like roads, ports, airports, and rail tracks."
   },
   {
     "id": "FTO211-M-MCQ-014",
@@ -258,15 +410,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 1.2, 2.3",
     "inference": "L1",
-    "stem": "Which document MUST ride with hazmat chemicals?",
+    "stem": "Which safety document must travel with hazardous chemicals on the road?",
     "options": [
-      "Certificate of Origin (COO)",
-      "Safety Data Sheet (SDS)",
-      "Standard Delivery Slip (POD)",
-      "Commercial Price List (INV)"
+      "Packing List Sheet",
+      "Proof of Delivery",
+      "Commercial Invoice",
+      "Safety Data Sheet"
     ],
-    "answer": 1,
-    "coaching": "SDS sheets instruct responders on chemical hazards."
+    "answer": 3,
+    "coaching": "A Safety Data Sheet guides drivers and emergency teams on chemical risks and safe handling."
   },
   {
     "id": "FTO211-M-MCQ-015",
@@ -277,15 +429,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "A truck driving goods from Jeddah to Riyadh is a:",
+    "stem": "How do planners classify a truck moving electronics from Jeddah to Riyadh?",
     "options": [
       "Ocean import",
-      "Air export",
+      "Export shipment",
       "Domestic flow",
       "Bonded transit"
     ],
     "answer": 2,
-    "coaching": "Both cities lie inside Saudi Arabia."
+    "coaching": "A move starting and ending inside Saudi Arabia is a domestic freight flow with no customs."
   },
   {
     "id": "FTO211-M-MCQ-016",
@@ -296,15 +448,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "Stricter driver rest-hour laws usually cause:",
+    "stem": "What usually follows when stricter driver rest-hour laws take effect?",
     "options": [
-      "Faster transit times and lower spot rates",
-      "Longer non-stop legs across Saudi highways",
-      "Higher pallet weights on standard trailers",
-      "Safer roads but tighter daily truck supply"
+      "Safer roads, tighter capacity",
+      "Faster trips, cheaper pricing",
+      "Longer drives, fewer stopovers",
+      "Bigger loads, wider containers"
     ],
-    "answer": 3,
-    "coaching": "Rest rules protect lives while limiting hours per driver."
+    "answer": 0,
+    "coaching": "Mandatory rest rules lower fatigue accidents while reducing daily driving hours per truck."
   },
   {
     "id": "FTO211-M-MCQ-017",
@@ -315,7 +467,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which mode moves 15,000 containers internationally at lowest unit cost?",
+    "stem": "A buyer ships 12,000 dry containers across oceans at minimal unit cost. Which mode fits?",
     "options": [
       "Sea freight",
       "Air freight",
@@ -323,7 +475,7 @@ export const PRACTICE_150Q = [
       "Rail wagons"
     ],
     "answer": 0,
-    "coaching": "Ocean ships unlock unmatched economies of scale."
+    "coaching": "Large ocean container ships spread fuel and crew costs over thousands of boxes per trip."
   },
   {
     "id": "FTO211-M-MCQ-018",
@@ -334,15 +486,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Who takes end-to-end responsibility under Multimodal transport?",
+    "stem": "Who holds single end-to-end responsibility under a multimodal contract?",
     "options": [
-      "Each separate road and sea carrier",
-      "One Multimodal Transport Operator (MTO)",
-      "The origin factory packing supervisor",
-      "The destination customs tariff officer"
+      "Origin factory clerk",
+      "Border tariff officer",
+      "Each separate carrier",
+      "Multimodal operator"
     ],
-    "answer": 1,
-    "coaching": "One MTO simplifies claims, billing, and tracking."
+    "answer": 3,
+    "coaching": "One Multimodal Transport Operator manages every leg, billing, and cargo claim for the buyer."
   },
   {
     "id": "FTO211-M-MCQ-019",
@@ -353,15 +505,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "Grouping 40 loose boxes onto 1 wrapped base is called:",
+    "stem": "Placing 40 loose cartons onto one shrink-wrapped wooden pallet is called what?",
     "options": [
-      "Cross-docking (direct transfer)",
-      "Customs clearance (duty filing)",
-      "Load unitization (palletizing)",
-      "Spot pricing (daily rate quote)"
+      "Cross-docking",
+      "Load unitization",
+      "Customs clearance",
+      "Carrier tendering"
     ],
-    "answer": 2,
-    "coaching": "Unitization speeds handling and lowers damage."
+    "answer": 1,
+    "coaching": "Unitization groups small cartons into one strong pallet so forklifts move cargo faster."
   },
   {
     "id": "FTO211-M-MCQ-020",
@@ -372,15 +524,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which product fits cross-docking BEST?",
+    "stem": "Which product group gains the most from a fast cross-docking hub?",
     "options": [
-      "Slow-selling antique home furniture",
-      "Reserve spare motors held two years",
-      "Seasonal winter coats stored off-peak",
-      "Fresh daily supermarket milk & bread"
+      "Slow antique home goods",
+      "Spare motors kept yearly",
+      "Fresh daily food items",
+      "Winter coats held off-peak"
     ],
-    "answer": 3,
-    "coaching": "Perishable fast-movers gain most from zero storage delay."
+    "answer": 2,
+    "coaching": "Fast-moving perishable goods benefit most because cross-docking cuts rack storage time."
   },
   {
     "id": "FTO211-M-MCQ-021",
@@ -391,15 +543,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Which software plans loads, picks carriers, and audits freight bills?",
+    "stem": "Which software plans routes, selects carriers, and checks freight invoices?",
     "options": [
-      "TMS (Transport Management App)",
-      "WMS (Warehouse Bin Software)",
-      "ERP (Payroll & HR Software)",
-      "GPS (Map Location Receiver)"
+      "WMS software",
+      "ERP software",
+      "TMS software",
+      "GPS receiver"
     ],
-    "answer": 0,
-    "coaching": "TMS connects planning, execution, and billing."
+    "answer": 2,
+    "coaching": "A Transport Management System links load planning, carrier booking, and freight bill audits."
   },
   {
     "id": "FTO211-M-MCQ-022",
@@ -410,15 +562,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "An order arrives ON TIME but missing 3 cartons. OTIF = ?",
+    "stem": "An order reaches Dammam on schedule, yet 3 cartons are missing. What is the OTIF result?",
     "options": [
-      "YES (passes OTIF)",
-      "NO (fails In-Full)",
-      "NO (fails On-Time)",
-      "HOLD (needs audit)"
+      "Pass both checks",
+      "Fail on In-Full",
+      "Fail on On-Time",
+      "Hold for re-audit"
     ],
     "answer": 1,
-    "coaching": "OTIF requires BOTH On-Time AND In-Full."
+    "coaching": "OTIF counts as a pass only when an order arrives both On-Time and completely In-Full."
   },
   {
     "id": "FTO211-M-MCQ-023",
@@ -429,15 +581,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which freight flow pays ZERO import customs duty?",
+    "stem": "Which shipping lane requires no import customs duty or border clearance?",
     "options": [
-      "China → Dammam (sea)",
-      "UK → Riyadh (air)",
-      "Jeddah → Riyadh (road)",
-      "USA → Jeddah (sea)"
+      "Shanghai to Dammam",
+      "London to Riyadh",
+      "Houston to Jeddah",
+      "Jeddah to Riyadh"
     ],
-    "answer": 2,
-    "coaching": "No border crossed = domestic flow."
+    "answer": 3,
+    "coaching": "Moving cargo between two Saudi cities stays inside one country, so no import duty applies."
   },
   {
     "id": "FTO211-M-MCQ-024",
@@ -448,15 +600,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Best cargo for cross-docking?",
+    "stem": "A hub combines three half-full Riyadh vans into one full trailer. What is the main gain?",
     "options": [
-      "Slow spare parts held two years",
-      "Heavy concrete blocks for storage",
-      "Seasonal stock held for winter",
-      "Fast daily perishables & parcels"
+      "Lower cost per carton",
+      "Higher empty return miles",
+      "Slower dock turn times",
+      "Extra manual box sorting"
     ],
-    "answer": 3,
-    "coaching": "Cross-docking eliminates rack dwell time."
+    "answer": 0,
+    "coaching": "Consolidating partial loads fills trailer space and lowers transport cost for each carton."
   },
   {
     "id": "FTO211-M-MCQ-025",
@@ -467,15 +619,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1",
     "inference": "L1",
-    "stem": "Why do freight systems need IT control systems like TMS?",
+    "stem": "Why do modern freight networks rely on IT platforms like a TMS?",
     "options": [
-      "To track loads and spot delays early",
-      "To replace customs duty rules online",
-      "To waive axle weight limits on roads",
-      "To skip physical cargo checks at docks"
+      "Replace vessel space bookings",
+      "Avoid checking trailer seals",
+      "Cancel written carrier bills",
+      "Share live status and alerts"
     ],
-    "answer": 0,
-    "coaching": "IT systems give visibility and coordination across the trip."
+    "answer": 3,
+    "coaching": "Digital control tools give teams shared visibility to coordinate carriers and flag delays early."
   },
   {
     "id": "FTO211-M-MCQ-026",
@@ -486,15 +638,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 1.2, 2.3",
     "inference": "L1",
-    "stem": "When should you choose LTL instead of FTL?",
+    "stem": "When is LTL (Less-than-Truckload) a smarter choice than FTL?",
     "options": [
-      "When filling a 26-pallet trailer",
-      "When shipping only 2–4 pallets",
-      "When booking a whole 40ft container",
-      "When moving bulk ore by rail car"
+      "Shipping only 3 pallets",
+      "Filling a 26-pallet load",
+      "Booking one 40ft container",
+      "Hauling bulk grain by rail"
     ],
-    "answer": 1,
-    "coaching": "LTL shares trailer space so small shippers save money."
+    "answer": 0,
+    "coaching": "LTL lets small shippers share one trailer and pay only for the pallet space they use."
   },
   {
     "id": "FTO211-M-MCQ-027",
@@ -505,15 +657,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "Which rate type locks a predictable price for 6–12 months?",
+    "stem": "Which freight agreement fixes a predictable rate for 6 to 12 months?",
     "options": [
-      "Same-day spot rate",
-      "Emergency charter fee",
+      "Daily spot rate",
+      "Air charter fee",
       "Contract rate",
-      "Late demurrage fine"
+      "Demurrage fine"
     ],
     "answer": 2,
-    "coaching": "Contracts protect shippers from seasonal price swings."
+    "coaching": "Long-term contract rates shield shippers from sudden seasonal jumps in the spot market."
   },
   {
     "id": "FTO211-M-MCQ-028",
@@ -524,15 +676,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "A new import tariff on foreign goods often pushes buyers to:",
+    "stem": "A sudden new import tariff on foreign steel often leads Saudi buyers to:",
     "options": [
-      "Switch from sea to express air",
-      "Ship cargo under an EXW invoice",
-      "Drop all safety checks on imports",
-      "Check local domestic suppliers too"
+      "Move steel by express flights",
+      "Review local supplier quotes",
+      "Switch orders to EXW terms",
+      "Delay orders in port yards"
     ],
-    "answer": 3,
-    "coaching": "Tariffs raise foreign landed cost, making local supply attractive."
+    "answer": 1,
+    "coaching": "Higher tariffs lift landed import costs, making domestic suppliers more price competitive."
   },
   {
     "id": "FTO211-M-MCQ-029",
@@ -543,15 +695,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Why is Air freight rarely used for sand, gravel, or cement?",
+    "stem": "Why do shippers almost never move sand, gravel, or cement by cargo plane?",
     "options": [
-      "Price per kg exceeds the cargo value",
-      "Airports cannot store loose bulk loads",
-      "Air transit is too slow for cement",
-      "Cargo planes lack customs clearance"
+      "Planes reject sealed bags",
+      "Rate exceeds product value",
+      "Air transit takes too long",
+      "Airports ban import filings"
     ],
-    "answer": 0,
-    "coaching": "High air rates only fit urgent or high-value cargo."
+    "answer": 1,
+    "coaching": "High air cost per kilogram makes low-value heavy bulk goods uneconomical to fly."
   },
   {
     "id": "FTO211-M-MCQ-030",
@@ -562,15 +714,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Why do sealed containers cut damage during mode switches?",
+    "stem": "Why do sealed intermodal containers lower cargo damage across mode changes?",
     "options": [
-      "Shippers unpack goods at every terminal",
-      "Cargo stays untouched inside the steel box",
-      "Drivers inspect every carton on highways",
-      "Customs opens seals before each leg"
+      "Staff repack every pallet",
+      "Drivers check boxes often",
+      "Goods stay packed inside",
+      "Ports inspect each carton"
     ],
-    "answer": 1,
-    "coaching": "Lifting the whole container removes manual carton handling."
+    "answer": 2,
+    "coaching": "Cranes lift the sealed steel container directly, avoiding manual box handling at each hub."
   },
   {
     "id": "FTO211-M-MCQ-031",
@@ -581,15 +733,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which stop should be loaded LAST near the truck rear door?",
+    "stem": "On a four-stop delivery route, which stop should be loaded last near the rear door?",
     "options": [
-      "Stop #4 (final delivery)",
-      "Stop #3 (third delivery)",
-      "Stop #1 (first delivery)",
-      "Stop #2 (second delivery)"
+      "First delivery stop",
+      "Final delivery stop",
+      "Third delivery stop",
+      "Second delivery stop"
     ],
-    "answer": 2,
-    "coaching": "LIFO loading cuts re-handling at every stop."
+    "answer": 0,
+    "coaching": "Loading Stop 1 last puts it right at the door so drivers unload in clean order."
   },
   {
     "id": "FTO211-M-MCQ-032",
@@ -600,15 +752,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "What IT tool keeps inbound and outbound cross-docking synced?",
+    "stem": "Which tool pair keeps inbound and outbound docks timed cleanly during cross-docking?",
     "options": [
-      "Monthly sales charts + paper ledgers",
-      "Spot quote sheets + fuel invoices",
-      "Customs tariffs + HS code tables",
-      "ASN barcode labels + WMS/GPS ETA"
+      "Sales charts and ledgers",
+      "Fuel bills and rate cards",
+      "HS codes and duty tables",
+      "ASN labels and ETA feeds"
     ],
     "answer": 3,
-    "coaching": "Advance shipping notices allow instant sorting on arrival."
+    "coaching": "Advance Shipping Notices and live ETAs tell dock teams what arrives before trucks open."
   },
   {
     "id": "FTO211-M-MCQ-033",
@@ -619,15 +771,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Preventive fleet maintenance mainly aims to:",
+    "stem": "What is the main purpose of preventive fleet maintenance?",
     "options": [
-      "Fix wear before highway breakdowns hit",
-      "Repair trucks only after road failures",
-      "Extend driver hours past legal limits",
-      "Replace GPS trackers on every journey"
+      "Repair trucks after stalls",
+      "Cut driver overtime bills",
+      "Fix wear before breakdowns",
+      "Upgrade office Wi-Fi gear"
     ],
-    "answer": 0,
-    "coaching": "Scheduled servicing cuts emergency downtime and risk."
+    "answer": 2,
+    "coaching": "Scheduled oil, tire, and brake checks cut costly highway breakdowns and safety risks."
   },
   {
     "id": "FTO211-M-MCQ-034",
@@ -638,15 +790,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What makes a Logistics Control Tower better than isolated Excel sheets?",
+    "stem": "How does a Logistics Control Tower outperform separate spreadsheets?",
     "options": [
-      "Static weekly reports sent by email files",
-      "Live end-to-end carrier data on one screen",
-      "Separate carrier portals checked by phone",
-      "Manual paper logs kept at each warehouse"
+      "Weekly files sent by email",
+      "Many portals checked daily",
+      "Paper notes kept at gates",
+      "Live data on one dashboard"
     ],
-    "answer": 1,
-    "coaching": "Live integrated feeds enable instant action."
+    "answer": 3,
+    "coaching": "Integrating live GPS, carrier, and warehouse feeds on one screen speeds up decisions."
   },
   {
     "id": "FTO211-M-MCQ-035",
@@ -657,15 +809,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Intermodal differs from Multimodal because Intermodal uses:",
+    "stem": "A shipper wants to pick the cheapest separate carrier for rail, truck, and sea legs. Which option fits?",
     "options": [
-      "One single contract (MTO)",
-      "Loose bulk cargo only",
-      "Separate contracts per carrier",
-      "Domestic road trips only"
+      "Intermodal booking plan",
+      "Multimodal deal",
+      "Direct air lift",
+      "Express courier"
     ],
-    "answer": 2,
-    "coaching": "Separate contracts define Intermodal."
+    "answer": 0,
+    "coaching": "Intermodal shipping lets experienced buyers negotiate separate contracts on each transport leg."
   },
   {
     "id": "FTO211-M-MCQ-036",
@@ -676,15 +828,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which tool tracks live reefer temperature on Highway 40?",
+    "stem": "Which device monitors cold-box temperature live along Highway 40?",
     "options": [
-      "TMS invoice audit tool",
-      "ASN barcode dock scanner",
-      "Paper packing list sheet",
-      "GPS + IoT sensor telematics"
+      "TMS invoice checker",
+      "GPS with IoT sensor",
+      "Dock barcode reader",
+      "Paper packing sheet"
     ],
-    "answer": 3,
-    "coaching": "Telematics stream real-time location and temperature."
+    "answer": 1,
+    "coaching": "Telematics units pair GPS with IoT sensors to send live location and temperature alerts."
   },
   {
     "id": "FTO211-M-MCQ-037",
@@ -695,15 +847,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1",
     "inference": "L1",
-    "stem": "Najd Dates spoiling during a 5-hour gate wait shows:",
+    "stem": "Fresh dates spoil after a five-hour port gate delay. What system lesson does this show?",
     "options": [
-      "One weak link breaks the whole system",
-      "Reefer trucks need no port bookings",
-      "Fast driving fixes all gate delays",
-      "Cold cargo stays safe in dock queues"
+      "Reefer trucks skip bookings",
+      "One weak link breaks delivery",
+      "Cold cargo stays safe outside",
+      "Ports remove customs checks"
     ],
-    "answer": 0,
-    "coaching": "System parts depend on each other for on-time delivery."
+    "answer": 1,
+    "coaching": "Every part of a freight system must work together because one bottleneck harms the whole load."
   },
   {
     "id": "FTO211-M-MCQ-038",
@@ -714,15 +866,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 1.2, 2.3",
     "inference": "L1",
-    "stem": "What is a \"reefer\" container?",
+    "stem": "What describes a \"reefer\" shipping container accurately?",
     "options": [
-      "An open steel flat-rack platform",
-      "A temperature-controlled refrigerated box",
-      "A sealed dry cargo steel container",
-      "A bulk hopper container for grain"
+      "Cold-controlled cargo box",
+      "Open flat-rack steel deck",
+      "Sealed dry-goods box unit",
+      "Top-load dry grain hopper"
     ],
-    "answer": 1,
-    "coaching": "Reefers maintain exact cold or frozen temperatures."
+    "answer": 0,
+    "coaching": "Reefer containers hold exact chilled or frozen temperatures for food and medicine."
   },
   {
     "id": "FTO211-M-MCQ-039",
@@ -733,15 +885,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "What is a \"backhaul\" trip?",
+    "stem": "A carrier picks up paying cargo from Dammam to Riyadh instead of returning empty. What is that return trip?",
     "options": [
-      "Empty trailer parked at a depot",
-      "Extra fee charged for dock waiting",
-      "Paid cargo moved on the return trip",
-      "Short local hop inside one city"
+      "Deadhead run",
+      "Demurrage fee",
+      "Local shuttle",
+      "Backhaul trip"
     ],
-    "answer": 2,
-    "coaching": "Backhauls turn empty return miles into revenue."
+    "answer": 3,
+    "coaching": "Backhauling fills the return leg with paying cargo so carriers avoid empty wasted miles."
   },
   {
     "id": "FTO211-M-MCQ-040",
@@ -752,15 +904,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "What penalty hits an overloaded truck at highway scales?",
+    "stem": "What happens when a truck fails a highway weighbridge check for being overweight?",
     "options": [
-      "Small fuel rebate and express clearance",
-      "Higher contract rate and faster routing",
-      "Extra port free days and duty waiver",
-      "Heavy fines and mandatory offload delay"
+      "Duty credit and gate pass",
+      "Higher rate and fast lane",
+      "Heavy fine and offload wait",
+      "Extra dock days and audit"
     ],
-    "answer": 3,
-    "coaching": "Weight compliance prevents road damage and brake failures."
+    "answer": 2,
+    "coaching": "Overloaded trucks face fines and must offload excess weight before returning to the road."
   },
   {
     "id": "FTO211-M-MCQ-041",
@@ -771,15 +923,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "What is a key advantage of Rail over Road for heavy bulk?",
+    "stem": "Why do shippers prefer rail over trucks for heavy bulk minerals across long land routes?",
     "options": [
-      "Lower fuel cost and CO2 per ton-km",
-      "Direct door-to-door urban truck drop",
-      "Faster speed than express air cargo",
-      "Zero loading needed at port yards"
+      "Direct store door drops",
+      "Faster speed than planes",
+      "Zero yard transfer steps",
+      "Lower fuel cost per ton"
     ],
-    "answer": 0,
-    "coaching": "Trains pull huge weight smoothly on low-friction steel rails."
+    "answer": 3,
+    "coaching": "Low-friction steel rails let one train haul huge weight using far less fuel per ton-km."
   },
   {
     "id": "FTO211-M-MCQ-042",
@@ -790,15 +942,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which mode combo moves bulk factory exports cheapest inland-to-overseas?",
+    "stem": "Which mode pair ships heavy factory exports inland to overseas buyers at lowest cost?",
     "options": [
-      "Air to port + Small vans",
-      "Rail to port + Sea ship",
-      "Road to port + Air jet",
-      "Vans to hub + Charter air"
+      "Air leg plus small vans",
+      "Road leg plus cargo jet",
+      "Rail leg plus ocean ship",
+      "Van leg plus air charter"
     ],
-    "answer": 1,
-    "coaching": "Rail + Sea delivers massive volume at low cost and emissions."
+    "answer": 2,
+    "coaching": "Combining rail to the seaport with ocean shipping delivers the lowest unit cost for bulk exports."
   },
   {
     "id": "FTO211-M-MCQ-043",
@@ -809,15 +961,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "When should cargo ship as break-bulk instead of in a container?",
+    "stem": "Which shipment must move as break-bulk instead of inside a standard container?",
     "options": [
-      "Cargo fitting inside 20ft dry boxes",
-      "Twenty stacked standard Euro pallets",
-      "Cargo too huge for a 40ft container",
-      "Small urgent parcels for city vans"
+      "Cartons inside 20ft containers",
+      "Oversized wind turbine blades",
+      "Twenty standard Euro pallets",
+      "Small parcels for city vans"
     ],
-    "answer": 2,
-    "coaching": "Oversized turbines and beams move as break-bulk."
+    "answer": 1,
+    "coaching": "Break-bulk handles cargo too big or heavy to fit inside normal 20ft or 40ft containers."
   },
   {
     "id": "FTO211-M-MCQ-044",
@@ -828,15 +980,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "Which cost drops MOST under cross-docking?",
+    "stem": "Which warehouse expense drops the most when switching to cross-docking?",
     "options": [
-      "Highway diesel and toll charges",
-      "Ocean freight and marine duty",
-      "Truck lease and driver insurance",
-      "Storage rent and put-away labor"
+      "Storage rent and put-away",
+      "Highway diesel and tolls",
+      "Ocean freight and duties",
+      "Truck lease and insurance"
     ],
-    "answer": 3,
-    "coaching": "Skipping racks eliminates double handling and huge floor space."
+    "answer": 0,
+    "coaching": "Skipping storage racks removes long-term floor rent and cuts double pallet handling labor."
   },
   {
     "id": "FTO211-M-MCQ-045",
@@ -847,15 +999,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "If 36 of 40 deliveries arrive on time, OTD KPI is:",
+    "stem": "A carrier delivers 36 out of 40 scheduled orders on time. What is the OTD score?",
     "options": [
       "90%",
       "72%",
       "99%",
-      "50%"
+      "80%"
     ],
     "answer": 0,
-    "coaching": "36 ÷ 40 = 0.90 = 90%."
+    "coaching": "On-Time Delivery divides 36 on-time orders by 40 total orders, giving exactly 90%."
   },
   {
     "id": "FTO211-M-MCQ-046",
@@ -866,15 +1018,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "Which KPI set gives a balanced view of freight health?",
+    "stem": "Which KPI mix gives managers a balanced picture of freight health?",
     "options": [
-      "Truck speed + Fuel bill only",
-      "OTIF + Cost/km + Damage + CO2",
-      "Empty trips + Dock age only",
-      "Driver count + Gate tax only"
+      "Speed and diesel only",
+      "OTIF, cost, damage, CO2",
+      "Idle trips and dock age",
+      "Staff count and fees"
     ],
     "answer": 1,
-    "coaching": "Balanced KPIs stop winning one metric by breaking another."
+    "coaching": "Tracking service, cost, quality, and emissions together stops teams from hiding trade-offs."
   },
   {
     "id": "FTO211-M-MCQ-047",
@@ -885,15 +1037,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Fuel surcharges help carriers manage:",
+    "stem": "Why do shippers separate variable fuel clauses from the fixed base line-haul rate?",
     "options": [
-      "Monthly truck lease payments",
-      "Annual office rent invoices",
-      "Unpredictable diesel price swings",
-      "Fixed port gate access fees"
+      "Cover yearly truck leases",
+      "Pay fixed office utilities",
+      "Track diesel price swings",
+      "Set flat port entry fees"
     ],
     "answer": 2,
-    "coaching": "Surcharges float with fuel cost."
+    "coaching": "Separating base rates from fuel indices keeps core pricing stable while oil markets move."
   },
   {
     "id": "FTO211-M-MCQ-048",
@@ -904,15 +1056,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "On-Time = 100%, In-Full = 90%. OTIF =",
+    "stem": "Every order arrives on schedule (100%), yet 10% miss cartons (90% full). What is OTIF?",
     "options": [
       "100%",
-      "190%",
-      "50%",
+      "95%",
+      "80%",
       "90%"
     ],
     "answer": 3,
-    "coaching": "Both conditions must hold together."
+    "coaching": "If all orders are on time but 90% are complete, only 90% pass both OTIF checks."
   },
   {
     "id": "FTO211-M-MCQ-049",
@@ -923,15 +1075,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1",
     "inference": "L1",
-    "stem": "Which vision plan grows Saudi Arabia as a global freight hub?",
+    "stem": "Which national strategy builds Saudi Arabia into a global logistics hub?",
     "options": [
-      "Saudi Vision 2030",
       "GCC Customs Union",
+      "Saudi Vision 2030",
       "Local Port Tariff",
       "Inland Rail Quota"
     ],
-    "answer": 0,
-    "coaching": "Vision 2030 invests heavily in ports, rail, and logistics zones."
+    "answer": 1,
+    "coaching": "Vision 2030 funds major upgrades across Saudi ports, freight rail, airports, and trade zones."
   },
   {
     "id": "FTO211-M-MCQ-050",
@@ -942,15 +1094,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 1.2, 2.3",
     "inference": "L1",
-    "stem": "Fresh flowers flying from Nairobi to Riyadh belong to:",
+    "stem": "Cut flowers flying from Nairobi to Riyadh belong to which cargo category?",
     "options": [
-      "Bulk ore cargo",
-      "Perishable cargo",
-      "Heavy break-bulk steel",
-      "Dry furniture cargo"
+      "Dry bulk cargo",
+      "Break-bulk cargo",
+      "General cartons",
+      "Perishable cargo"
     ],
-    "answer": 1,
-    "coaching": "Flowers spoil fast and require cold air handling."
+    "answer": 3,
+    "coaching": "Fresh flowers lose value quickly and need fast temperature-controlled air transport."
   },
   {
     "id": "FTO211-M-MCQ-051",
@@ -961,15 +1113,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "Why does the \"Riyadh Season\" tighten truck supply?",
+    "stem": "Why does a major event like Riyadh Season tighten regional truck supply?",
     "options": [
-      "Major highways close for three months",
-      "Sea imports shift to inland air hubs",
-      "Many event loads arrive in one city",
-      "Truckers drop annual contract rates"
+      "Event loads surge fast",
+      "Main highways close down",
+      "Sea goods shift to jets",
+      "Carriers cut fleet size"
     ],
-    "answer": 2,
-    "coaching": "Event surges spike inbound demand rapidly."
+    "answer": 0,
+    "coaching": "Large festivals pull thousands of extra deliveries into one city at the same time."
   },
   {
     "id": "FTO211-M-MCQ-052",
@@ -980,15 +1132,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.3",
     "inference": "L1",
-    "stem": "Which shock happens at a closed canal or storm-hit port?",
+    "stem": "What market shock follows a blocked canal or storm-closed seaport?",
     "options": [
-      "Shorter lead times and lower fuel charges",
-      "Stable weekly schedules and excess capacity",
-      "Lower port fees and relaxed customs checks",
-      "Longer transit times and higher global rates"
+      "Shorter legs, lower prices",
+      "Steady plans, spare ships",
+      "Longer waits, higher rates",
+      "Cheaper docks, open yards"
     ],
-    "answer": 3,
-    "coaching": "Global bottlenecks cut effective ship supply and raise rates."
+    "answer": 2,
+    "coaching": "Bottlenecks tie up vessels at sea, shrinking active ship supply and pushing rates upward."
   },
   {
     "id": "FTO211-M-MCQ-053",
@@ -999,15 +1151,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "A major weakness of Sea freight is:",
+    "stem": "What is a major drawback of ocean freight compared with air transport?",
     "options": [
-      "Slow transit time and port delays",
-      "Tiny volume capacity per vessel",
-      "Highest freight price per kilogram",
-      "Limited access to standard containers"
+      "Tiny space on each vessel",
+      "High rate per single kilo",
+      "Slow speed and port waits",
+      "No standard box sizes"
     ],
-    "answer": 0,
-    "coaching": "Ocean voyages take weeks and face congestion risks."
+    "answer": 2,
+    "coaching": "Sea voyages take weeks and face extra risk of berth queues and customs congestion."
   },
   {
     "id": "FTO211-M-MCQ-054",
@@ -1018,15 +1170,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.2, 2.1, 2.3",
     "inference": "L1",
-    "stem": "An advantage of Intermodal for a large experienced shipper is:",
+    "stem": "What key benefit does intermodal shipping offer a large, skilled logistics team?",
     "options": [
-      "Use one single invoice for every carrier",
-      "Pick the best carrier rate on each leg",
-      "Skip container seals at rail transfers",
-      "Shift full transit risk to the port"
+      "Choose best rate per leg",
+      "Pay one single invoice",
+      "Skip seals at rail yards",
+      "Shift risk onto the port"
     ],
-    "answer": 1,
-    "coaching": "Experienced teams can optimize price carrier by carrier."
+    "answer": 0,
+    "coaching": "Skilled buyers can contract each road, rail, or sea leg separately for lower cost."
   },
   {
     "id": "FTO211-M-MCQ-055",
@@ -1037,15 +1189,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "A supermarket delivery window of 06:00–08:00 AM means:",
+    "stem": "A Riyadh store sets a 06:00–08:00 AM delivery window. What must the truck do?",
     "options": [
-      "Truck loads cargo at origin before 08:00",
-      "Customs clears papers during those hours",
-      "Truck arrives and unloads in that slot",
-      "Driver takes mandatory rest at the dock"
+      "Load stock at origin by 08:00",
+      "File customs during that time",
+      "Take driver rest near the dock",
+      "Arrive and unload inside slot"
     ],
-    "answer": 2,
-    "coaching": "Missed windows trigger rejection or re-delivery fees."
+    "answer": 3,
+    "coaching": "Missing a strict retail receiving slot can trigger refused loads or re-delivery fees."
   },
   {
     "id": "FTO211-M-MCQ-056",
@@ -1056,15 +1208,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.3",
     "inference": "L1",
-    "stem": "A major risk if an inbound cross-dock truck runs 3 hours late is:",
+    "stem": "What happens when an inbound cross-dock trailer arrives three hours late?",
     "options": [
-      "Pallet wrap loses strength on cold floors",
-      "Customs cancels the domestic invoice code",
-      "WMS deletes all barcode label records",
-      "Outbound trucks wait idle and miss slots"
+      "Shrink wrap loosens indoors",
+      "Outbound vans wait and stall",
+      "Cold rooms freeze over limits",
+      "Carrier leases rise instantly"
     ],
-    "answer": 3,
-    "coaching": "Tight sync means late arrivals cascade to outbound vans."
+    "answer": 1,
+    "coaching": "Tight dock schedules mean one delayed arrival quickly holds up connected outbound trucks."
   },
   {
     "id": "FTO211-M-MCQ-057",
@@ -1075,15 +1227,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "What does \"line haul\" describe?",
+    "stem": "What part of a freight journey does the term \"line haul\" describe?",
     "options": [
-      "Long intercity trip between major hubs",
-      "Final urban drop to a buyer doorstep",
-      "Short forklift move inside one depot",
-      "Port crane lift from ship to quay"
+      "Long trip between major hubs",
+      "Short drop to a buyer door",
+      "Quick lift by yard forklift",
+      "Crane move off a cargo ship"
     ],
     "answer": 0,
-    "coaching": "Line haul moves bulk volume between hub cities."
+    "coaching": "Line haul moves large consolidated volumes over long distances between major hub cities."
   },
   {
     "id": "FTO211-M-MCQ-058",
@@ -1094,15 +1246,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 3.1",
     "inference": "L1",
-    "stem": "If 90% arrive On-Time and 90% In-Full, estimated OTIF is around:",
+    "stem": "Suppose 90% of loads arrive promptly and 90% arrive complete. What is estimated OTIF?",
     "options": [
-      "90% (same rate)",
-      "81% (0.90 × 0.90)",
-      "95% (avg score)",
-      "85% (low bound)"
+      "About 90%",
+      "About 95%",
+      "About 81%",
+      "About 85%"
     ],
-    "answer": 1,
-    "coaching": "Combined dual-condition probability multiplies both rates."
+    "answer": 2,
+    "coaching": "Multiplying independent rates (0.90 × 0.90) gives an estimated OTIF score near 81%."
   },
   {
     "id": "FTO211-M-MCQ-059",
@@ -1113,15 +1265,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Loose unpacked wheat inside a rail hopper is:",
+    "stem": "A factory ships 500 wrapped cartons stacked on Euro pallets. What cargo type is this?",
     "options": [
-      "Express parcel",
-      "Break-bulk cars",
-      "Bulk cargo",
-      "General cartons"
+      "Dry bulk cargo",
+      "Unitized cargo",
+      "Liquid tankers",
+      "Live dairy stock"
     ],
-    "answer": 2,
-    "coaching": "Unpackaged loose commodities are bulk."
+    "answer": 1,
+    "coaching": "Standard cartons secured onto pallets move efficiently as unitized general cargo."
   },
   {
     "id": "FTO211-M-MCQ-060",
@@ -1132,15 +1284,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Why do Control Towers use Management by Exception?",
+    "stem": "One truck on Highway 40 stops 4 hours while 19 trucks run green. What comes first?",
     "options": [
-      "To track every green truck hourly",
-      "To export extra daily Excel logs",
-      "To delay alerts until next week",
-      "To act fast on the few red delays"
+      "Call all 19 green drivers",
+      "Export weekly Excel logs",
+      "Wait until the next shift",
+      "Contact delayed truck fast"
     ],
     "answer": 3,
-    "coaching": "Exception focus prevents information overload."
+    "coaching": "Acting immediately on the single red exception keeps the other 19 normal runs uninterrupted."
   },
   {
     "id": "FTO211-M-WR-001",
@@ -1376,15 +1528,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which document is contract, receipt, AND proof of ownership for sea freight?",
+    "stem": "A Jeddah importer must claim a container at the terminal using one negotiable shipping record. Which record transfers cargo title?",
     "options": [
-      "Bill of Lading (B/L)",
-      "Packing List sheet",
-      "Commercial Invoice",
-      "Certificate of Origin"
+      "Signed Commercial Invoice",
+      "Original Bill of Lading",
+      "Detailed Packing List",
+      "GCC Certificate of Origin"
     ],
-    "answer": 0,
-    "coaching": "An original Sea B/L conveys title to the cargo."
+    "answer": 1,
+    "coaching": "An original ocean Bill of Lading is the only negotiable record that transfers legal title to sea cargo."
   },
   {
     "id": "FTO211-F-MCQ-002",
@@ -1395,15 +1547,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which Incoterm puts the MOST responsibility on the seller?",
+    "stem": "Which Incoterm assigns the seller maximum duties, from factory loading through import clearance in Riyadh?",
     "options": [
-      "EXW (Ex Works factory)",
-      "DDP (Delivered Duty Paid)",
-      "FOB (Free On Board sea)",
-      "FCA (Free Carrier hub)"
+      "EXW (Ex Works)",
+      "FCA (Free Carrier)",
+      "FOB (On Board)",
+      "DDP (Duty Paid)"
     ],
-    "answer": 1,
-    "coaching": "Under DDP the seller handles freight, duties, and delivery."
+    "answer": 3,
+    "coaching": "Under DDP, the seller pays transport, handles import customs, covers duties, and delivers to the buyer door."
   },
   {
     "id": "FTO211-F-MCQ-003",
@@ -1414,15 +1566,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Which expense is a FIXED freight cost?",
+    "stem": "A fleet manager pays the same bill even when a Dammam truck stays parked all week. Which cost is this?",
     "options": [
+      "Monthly trailer lease",
+      "Intercity bridge toll",
       "Highway diesel fuel",
-      "Per-trip toll gate",
-      "Monthly truck lease & insurance",
-      "Overtime driver bonus"
+      "Driver trip overtime"
     ],
-    "answer": 2,
-    "coaching": "Fixed costs stay constant regardless of kilometers driven."
+    "answer": 0,
+    "coaching": "A monthly trailer lease is a fixed cost that does not change with kilometers driven or trips completed."
   },
   {
     "id": "FTO211-F-MCQ-004",
@@ -1433,15 +1585,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Adding 15% profit on top of exact trip cost is:",
+    "stem": "A forwarder calculates exact trip cost and adds a steady 15% profit margin. Which pricing method is this?",
     "options": [
-      "Value-Based pricing",
-      "Market-Rate pricing",
-      "Spot-Bid quoting",
-      "Cost-Plus pricing"
+      "Value-based pricing",
+      "Market-rate pricing",
+      "Cost-plus pricing",
+      "Spot-market quoting"
     ],
-    "answer": 3,
-    "coaching": "Cost-Plus starts from total cost and adds a margin."
+    "answer": 2,
+    "coaching": "Cost-plus pricing builds every quote from verified total trip cost plus a set percentage margin."
   },
   {
     "id": "FTO211-F-MCQ-005",
@@ -1452,15 +1604,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "What is a freight Contingency Plan?",
+    "stem": "What makes a freight contingency plan useful when a Red Sea port shuts down?",
     "options": [
-      "A pre-built Plan B before disruption",
-      "A daily report sent after deliveries",
-      "A spot quote requested during storms",
-      "A claim form filed after cargo loss"
+      "Cargo claims are sent fast",
+      "Daily delivery logs are filed",
+      "Spot rates are checked hourly",
+      "Backup lanes are ready early"
     ],
-    "answer": 0,
-    "coaching": "Preparation cuts panic and downtime when crises strike."
+    "answer": 3,
+    "coaching": "A contingency plan pre-approves alternate routes and carriers before a disruption delays customer deliveries."
   },
   {
     "id": "FTO211-F-MCQ-006",
@@ -1471,15 +1623,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Why is standard carrier liability NOT enough for electronics?",
+    "stem": "Why should a Riyadh shipper buy extra cover for light, costly laptops instead of relying on carrier liability?",
     "options": [
-      "It only applies to domestic trucks",
-      "It caps payout by low weight limits",
-      "It pays double value after ten days",
-      "It covers only air express parcels"
+      "Liability skips local routes",
+      "Payout caps use cargo weight",
+      "Claims pay after sixty days",
+      "Cover applies to sea freight"
     ],
     "answer": 1,
-    "coaching": "Weight-based caps pay pennies for light expensive goods."
+    "coaching": "Standard carrier liability limits payouts by weight, which leaves light electronics heavily under-protected."
   },
   {
     "id": "FTO211-F-MCQ-007",
@@ -1490,15 +1642,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Which freight mode emits the MOST CO2 per ton-km?",
+    "stem": "Across global lanes, which freight mode produces the highest CO2 emissions per ton-kilometer?",
     "options": [
-      "Sea freight",
-      "Rail freight",
-      "Air freight",
-      "Electric van"
+      "Ocean container ship",
+      "Electric freight rail",
+      "Long-haul air cargo",
+      "Hybrid delivery van"
     ],
     "answer": 2,
-    "coaching": "High-speed jet engines burn large fuel per ton carried."
+    "coaching": "Jet aircraft burn far more fuel per ton moved than ships, trains, or ground delivery vans."
   },
   {
     "id": "FTO211-F-MCQ-008",
@@ -1509,15 +1661,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Where should autonomous freight vehicles launch FIRST?",
+    "stem": "Which site gives the safest starting point for testing autonomous freight shuttles in Saudi Arabia?",
     "options": [
-      "Busy unmarked urban market streets",
-      "Unpaved desert dunes during storms",
-      "Steep mountain highways in heavy fog",
-      "Closed, predictable port or yard loops"
+      "Fenced container port yards",
+      "Open intercity toll lanes",
+      "Shared airport taxi aprons",
+      "Crowded downtown ring roads"
     ],
-    "answer": 3,
-    "coaching": "Controlled zones maximize safety during early rollout."
+    "answer": 0,
+    "coaching": "Fenced port yards restrict outside traffic and create predictable loops suited to early autonomous pilots."
   },
   {
     "id": "FTO211-F-MCQ-009",
@@ -1528,15 +1680,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which sheet proves sea cargo ownership?",
+    "stem": "A bank checks a marine export file to confirm who legally owns goods sailing to Yanbu. Which paper governs title?",
     "options": [
-      "Bill of Lading",
-      "Packing List",
-      "Export Invoice",
-      "Origin Sheet"
+      "Warehouse Tally Receipt",
+      "Consignee Delivery Order",
+      "Negotiable Bill of Lading",
+      "Customs Release Summary"
     ],
-    "answer": 0,
-    "coaching": "Original B/L conveys title."
+    "answer": 2,
+    "coaching": "Banks hold or endorse the negotiable Bill of Lading because it legally controls ownership of sea cargo."
   },
   {
     "id": "FTO211-F-MCQ-010",
@@ -1547,15 +1699,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which policy protects against partial seawater damage?",
+    "stem": "Seawater leaks into one container and ruins half the pallets. Which policy usually pays for partial cargo loss?",
     "options": [
-      "Basic Total-Loss only",
-      "All-Risk cargo insurance",
-      "Standard carrier cap",
-      "Port storage waiver"
+      "All-risk cargo insurance",
+      "Total-loss marine cover",
+      "Basic carrier liability",
+      "Demurrage waiver bond"
     ],
-    "answer": 1,
-    "coaching": "All-Risk covers partial transit losses."
+    "answer": 0,
+    "coaching": "All-risk cargo insurance covers partial water and handling damage, whereas total-loss only covers major disasters."
   },
   {
     "id": "FTO211-F-MCQ-011",
@@ -1566,15 +1718,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why is the HS Code critical on a Commercial Invoice?",
+    "stem": "Why must exporters enter the exact HS code for every line item on a Commercial Invoice?",
     "options": [
-      "Carriers use it to book ship berths",
-      "Drivers use it to pick road routes",
-      "Customs uses it to set exact duty",
-      "Buyers use it to track live trucks"
+      "Ports use it to assign berths",
+      "Carriers use it to load decks",
+      "Drivers use it to pick lanes",
+      "Customs uses it to set duties"
     ],
-    "answer": 2,
-    "coaching": "HS Codes classify traded items globally."
+    "answer": 3,
+    "coaching": "ZATCA and global customs agencies read HS codes to classify each product and apply the correct duty rate."
   },
   {
     "id": "FTO211-F-MCQ-012",
@@ -1585,15 +1737,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which Incoterm puts the MOST responsibility on the buyer?",
+    "stem": "Under which Incoterm does the buyer shoulder nearly all transport tasks, risks, and clearance steps?",
     "options": [
       "DDP (Duty Paid)",
-      "CIF (Sea Cover)",
+      "EXW (Ex Works)",
       "DAP (At Place)",
-      "EXW (Ex Works)"
+      "CIF (Sea Cover)"
     ],
-    "answer": 3,
-    "coaching": "Buyer picks up at seller gate and handles export + import."
+    "answer": 1,
+    "coaching": "EXW places pickup, export customs, main freight, and import clearance entirely on the buyer."
   },
   {
     "id": "FTO211-F-MCQ-013",
@@ -1604,15 +1756,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Which expense is a VARIABLE freight cost?",
+    "stem": "Which operating expense rises directly whenever a Jeddah-to-Riyadh truck completes extra trips?",
     "options": [
-      "Diesel fuel and tire wear",
-      "Annual office rent",
-      "Vehicle registration fee",
-      "Truck loan payment"
+      "Highway diesel and tires",
+      "Annual depot rent fee",
+      "Yearly plate renewal fee",
+      "Monthly fleet loan bill"
     ],
     "answer": 0,
-    "coaching": "Variable costs increase directly with distance traveled."
+    "coaching": "Variable costs like diesel and tire wear grow directly with every additional kilometer driven."
   },
   {
     "id": "FTO211-F-MCQ-014",
@@ -1623,15 +1775,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Which pricing fits an urgent 5 kg jet engine part saving millions?",
+    "stem": "A courier flies an urgent 5 kg turbine valve to keep a factory running all night. Which pricing best fits this job?",
     "options": [
-      "Cost-Plus pricing",
-      "Value-Based pricing",
-      "Market-Rate pricing",
-      "Volume-Tier pricing"
+      "Cost-plus pricing",
+      "Market-rate pricing",
+      "Value-based pricing",
+      "Volume-tier pricing"
     ],
-    "answer": 1,
-    "coaching": "Value-Based captures the worth of speed and uptime."
+    "answer": 2,
+    "coaching": "Value-based pricing reflects the huge downtime loss avoided by fast delivery rather than weight alone."
   },
   {
     "id": "FTO211-F-MCQ-015",
@@ -1642,15 +1794,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Relying on ONE single carrier for 100% of hospital cargo creates:",
+    "stem": "A clinic sends 100% of its urgent medical freight with one trucking firm. What risk does this create?",
     "options": [
-      "A lower contract fuel surcharge",
-      "A faster customs release record",
-      "A risky Single Point of Failure",
-      "A stronger backup carrier network"
+      "Lower contract fuel rebate",
+      "High single-point failure",
+      "Slower border pre-clearance",
+      "Extra backup fleet expense"
     ],
-    "answer": 2,
-    "coaching": "Multi-carrier backup prevents total shutdown."
+    "answer": 1,
+    "coaching": "Relying on a single carrier creates a single point of failure if that fleet suffers a breakdown or strike."
   },
   {
     "id": "FTO211-F-MCQ-016",
@@ -1661,15 +1813,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Which policy covers theft, drops, and partial water damage?",
+    "stem": "Which cargo cover protects an importer against theft, rough handling, and partial rain damage?",
     "options": [
-      "Total-Loss marine cover",
-      "Basic carrier liability",
-      "Port demurrage waiver",
-      "All-Risk cargo insurance"
+      "Total-loss ocean policy",
+      "Standard carrier limit",
+      "Terminal storage waiver",
+      "All-risk transit policy"
     ],
     "answer": 3,
-    "coaching": "All-Risk offers the widest practical transit protection."
+    "coaching": "All-risk transit policies offer broad protection across theft, drops, and partial wet damage."
   },
   {
     "id": "FTO211-F-MCQ-017",
@@ -1680,15 +1832,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Why does Green Logistics often SAVE money too?",
+    "stem": "How does green logistics help a Saudi distribution fleet lower operating bills at the same time?",
     "options": [
-      "Cutting empty miles and idle time saves",
-      "Buying air slots cuts diesel use more",
-      "Holding extra safety stock lowers bills",
-      "Skipping route plans saves port fees"
+      "Extra trips cut idle hours",
+      "Faster air drops cut diesel",
+      "Larger stock cuts port fees",
+      "Fewer empty miles cut fuel"
     ],
-    "answer": 0,
-    "coaching": "Efficiency and sustainability share the same fuel waste target."
+    "answer": 3,
+    "coaching": "Eliminating empty return legs and idle waiting cuts both diesel spending and carbon emissions together."
   },
   {
     "id": "FTO211-F-MCQ-018",
@@ -1699,15 +1851,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "How does predictive AI improve a TMS Control Tower?",
+    "stem": "What key benefit does predictive AI add inside a freight control tower?",
     "options": [
-      "Replaces every physical customs check",
-      "Spots delay risks hours or days early",
-      "Cancels all weekly driver rest stops",
-      "Removes the need for GPS units"
+      "Flags delay risks very early",
+      "Skips required border checks",
+      "Removes driver rest schedules",
+      "Turns off live GPS trackers"
     ],
-    "answer": 1,
-    "coaching": "Forecasting prevents penalties before delays hit."
+    "answer": 0,
+    "coaching": "Predictive AI reads weather, traffic, and port data so teams reroute shipments before delays grow."
   },
   {
     "id": "FTO211-F-MCQ-019",
@@ -1718,15 +1870,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Under CIF Dammam, cargo risk shifts at:",
+    "stem": "When a buyer imports steel under CIF Dammam, at what point does transit loss risk pass to the buyer?",
     "options": [
-      "Dammam port gate exit",
+      "Dammam terminal gate exit",
       "Buyer warehouse dock door",
-      "Origin port on board ship",
-      "Seller factory gate yard"
+      "Loaded on ship at origin",
+      "Seller factory yard gate"
     ],
     "answer": 2,
-    "coaching": "Classic Incoterms rule!"
+    "coaching": "Under CIF, the seller pays freight and insurance to Dammam, but risk passes once cargo is aboard at origin."
   },
   {
     "id": "FTO211-F-MCQ-020",
@@ -1737,15 +1889,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Signing Clean POD on broken cargo:",
+    "stem": "What happens when a dock clerk signs a clean POD even though three pallets arrived crushed?",
     "options": [
-      "Doubles your insurance payout",
-      "Clears customs duty faster",
-      "Extends free port storage",
-      "Blocks or weakens your claim"
+      "Raises the insurer payout",
+      "Weakens the damage claim",
+      "Extends free yard storage",
+      "Speeds up duty clearance"
     ],
-    "answer": 3,
-    "coaching": "Always record exact damage before signing."
+    "answer": 1,
+    "coaching": "A clean POD confirms good condition at delivery, making it hard to prove carrier damage later."
   },
   {
     "id": "FTO211-F-MCQ-021",
@@ -1756,15 +1908,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which sheet lists carton count and weights WITHOUT showing prices?",
+    "stem": "Dock clerks need carton counts and box measurements, without reading sale prices. Which file should they open?",
     "options": [
+      "Sales Invoice",
       "Packing List",
-      "Commercial Invoice",
-      "Insurance policy",
-      "Sales contract"
+      "Marine Policy",
+      "Trade Contract"
     ],
-    "answer": 0,
-    "coaching": "Packing Lists help docks verify physical counts."
+    "answer": 1,
+    "coaching": "A Packing List gives physical carton counts and weights for warehouse checks while leaving out commercial prices."
   },
   {
     "id": "FTO211-F-MCQ-022",
@@ -1775,15 +1927,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Under CIF Jeddah, WHERE does cargo risk shift to the buyer?",
+    "stem": "A container sails from Busan to Jeddah under CIF Jeddah. Where does cargo damage risk shift to the Saudi buyer?",
     "options": [
-      "Inside buyer shop at Jeddah",
-      "On board ship at origin port",
-      "At Jeddah port customs gate",
-      "At seller factory yard door"
+      "Inside buyer depot in Jeddah",
+      "At Jeddah terminal exit gate",
+      "On vessel deck at Busan port",
+      "At Busan factory dock door"
     ],
-    "answer": 1,
-    "coaching": "Cost goes to Jeddah, but risk transfers at origin loading."
+    "answer": 2,
+    "coaching": "CIF splits cost and risk: freight is paid to Jeddah, yet risk transfers at the Busan loading port."
   },
   {
     "id": "FTO211-F-MCQ-023",
@@ -1794,15 +1946,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Carriers charge whichever is HIGHER between actual weight and:",
+    "stem": "A Riyadh air courier receives lightweight foam coolers that fill half a pallet. Besides scale weight, which figure determines the freight bill?",
     "options": [
-      "Net product carton weight",
-      "Container empty tare weight",
-      "Volumetric (dimensional) weight",
-      "Average fleet pallet weight"
+      "Calculated cubic dim weight",
+      "Empty unit tare mass figure",
+      "Declared carton net weight",
+      "Average pallet stack weight"
     ],
-    "answer": 2,
-    "coaching": "Bulky light cargo consumes scarce cargo space."
+    "answer": 0,
+    "coaching": "Carriers bill the higher of actual scale weight or volumetric (dimensional) weight because bulky items consume cargo space."
   },
   {
     "id": "FTO211-F-MCQ-024",
@@ -1813,7 +1965,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Trip cost = 5,000 SAR. Cost-Plus 10% quote =",
+    "stem": "A carrier’s full break-even cost for a Jubail run is 5,000 SAR. What is the quote with a 10% cost-plus margin?",
     "options": [
       "5,010 SAR",
       "6,500 SAR",
@@ -1821,7 +1973,7 @@ export const PRACTICE_150Q = [
       "5,500 SAR"
     ],
     "answer": 3,
-    "coaching": "10% of 5,000 = 500 → 5,500 SAR."
+    "coaching": "Adding 10% of 5,000 SAR (500 SAR) to the base cost produces a 5,500 SAR cost-plus quote."
   },
   {
     "id": "FTO211-F-MCQ-025",
@@ -1832,15 +1984,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "What comes FIRST during a zero-visibility desert sandstorm?",
+    "stem": "A driver on the Riyadh highway hits a sudden sandstorm with zero visibility. What action comes first?",
     "options": [
-      "Pull off road and park safely",
-      "Slow down in the left lane",
-      "Keep driving to beat the storm",
-      "Stop inside the active road lane"
+      "Maintain speed past the cloud",
+      "Slow down inside the left lane",
+      "Pull fully off the road safely",
+      "Brake hard in the active lane"
     ],
-    "answer": 0,
-    "coaching": "Safety of human life always beats ETA targets."
+    "answer": 2,
+    "coaching": "Stopping completely off the travel lane protects the driver and cargo until highway visibility returns."
   },
   {
     "id": "FTO211-F-MCQ-026",
@@ -1851,15 +2003,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Signing \"Clean Good Order\" on damaged cargo will:",
+    "stem": "If a receiver writes \"good order\" on a receipt for wet boxes, what is the likely result during claim review?",
     "options": [
-      "Double your marine insurance payout",
-      "Weaken or block your damage claim",
-      "Speed up your customs duty refund",
-      "Shift freight charges to the seller"
+      "The insurer doubles payout",
+      "The seller pays all tolls",
+      "Customs refunds import tax",
+      "The insurer rejects claims"
     ],
-    "answer": 1,
-    "coaching": "Clean POD claims cargo arrived undamaged."
+    "answer": 3,
+    "coaching": "Signing in good order removes clear delivery evidence and lets the carrier dispute responsibility for wet damage."
   },
   {
     "id": "FTO211-F-MCQ-027",
@@ -1870,15 +2022,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Best first move to green a crowded urban parcel fleet?",
+    "stem": "What is the most practical first step to cut emissions for a busy urban parcel fleet in Jeddah?",
     "options": [
-      "Switch urban parcels to air express",
-      "Run heavy diesel trucks half-empty",
-      "Pilot electric vans on short city loops",
-      "Add double packaging to small boxes"
+      "Add late-night air shuttles",
+      "Pilot electric city vans",
+      "Use larger rigid trucks",
+      "Lease older diesel lorries"
     ],
-    "answer": 2,
-    "coaching": "Short stop-start city loops maximize EV efficiency."
+    "answer": 1,
+    "coaching": "Short stop-and-go urban routes match electric van range well and cut city tailpipe emissions right away."
   },
   {
     "id": "FTO211-F-MCQ-028",
@@ -1889,15 +2041,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Moving from paper B/L to digital e-B/L platforms cuts:",
+    "stem": "What do shipping lines and banks cut most when they switch from paper Bills of Lading to digital e-B/L?",
     "options": [
-      "Ocean transit days across seas",
-      "Container steel weight on ships",
-      "Diesel burn on intercity highways",
-      "Wait times, typos, and lost papers"
+      "Release delays and key errors",
+      "Gross weight of steel boxes",
+      "Highway diesel fuel prices",
+      "Sailing days across oceans"
     ],
-    "answer": 3,
-    "coaching": "Digital platforms sync all parties instantaneously."
+    "answer": 0,
+    "coaching": "Digital e-B/L transfers instantly across shipper, bank, and port, avoiding courier delays and retyping mistakes."
   },
   {
     "id": "FTO211-F-MCQ-029",
@@ -1908,15 +2060,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "A fixed monthly truck lease is a:",
+    "stem": "A Dammam carrier pays 6,000 SAR every month to lease one parked tractor unit. Which budget category fits?",
     "options": [
-      "Fixed cost",
-      "Variable cost",
-      "Quota fee",
-      "Tariff"
+      "Fixed fleet cost",
+      "Variable trip cost",
+      "Border quota fee",
+      "Import tariff bill"
     ],
     "answer": 0,
-    "coaching": "Constant regardless of km."
+    "coaching": "A lease payment stays unchanged each month regardless of mileage, making it a fixed fleet cost."
   },
   {
     "id": "FTO211-F-MCQ-030",
@@ -1927,15 +2079,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Lowest CO2 per ton-km globally?",
+    "stem": "When moving heavy bulk goods long distances, which transport pair emits the least CO2 per ton-kilometer?",
     "options": [
-      "Air Express cargo",
-      "Sea & Rail freight",
-      "Long-haul diesel vans",
-      "Urban courier trucks"
+      "Air express cargo",
+      "Ocean and rail freight",
+      "Long-haul box vans",
+      "City courier pickups"
     ],
     "answer": 1,
-    "coaching": "Ships and trains carry huge tonnage efficiently."
+    "coaching": "Ocean vessels and freight trains spread fuel burn across huge tonnage, yielding the lowest carbon intensity."
   },
   {
     "id": "FTO211-F-MCQ-031",
@@ -1946,15 +2098,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "What is the air cargo equivalent of a sea Bill of Lading?",
+    "stem": "Which non-negotiable transport contract replaces the sea Bill of Lading for urgent air shipments?",
     "options": [
       "Packing List (PL)",
       "Dock Receipt (DR)",
-      "Air Waybill (AWB)",
-      "Delivery Note (POD)"
+      "Proof of Delivery",
+      "Air Waybill (AWB)"
     ],
-    "answer": 2,
-    "coaching": "AWB accompanies urgent air freight."
+    "answer": 3,
+    "coaching": "An Air Waybill acts as the receipt and carriage contract for air freight but does not transfer ownership."
   },
   {
     "id": "FTO211-F-MCQ-032",
@@ -1965,15 +2117,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which two Incoterms apply STRICTLY to sea transport?",
+    "stem": "Which pair of Incoterms is written strictly for ocean and inland waterway shipping?",
     "options": [
       "EXW and DDP",
       "DAP and EXW",
-      "FCA and CIP",
-      "FOB and CIF"
+      "FOB and CIF",
+      "FCA and CIP"
     ],
-    "answer": 3,
-    "coaching": "FOB/CIF reference vessel loading at sea ports."
+    "answer": 2,
+    "coaching": "FOB and CIF apply solely to sea and waterway cargo because risk transfers at vessel loading."
   },
   {
     "id": "FTO211-F-MCQ-033",
@@ -1984,15 +2136,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Fixed = 1,000 SAR, Variable = 4 SAR/km, Distance = 250 km. Total =",
+    "stem": "A trip has 1,000 SAR fixed overhead and 4 SAR/km variable cost. What is the total cost for 250 km?",
     "options": [
-      "2,000 SAR",
       "1,250 SAR",
+      "2,000 SAR",
       "4,000 SAR",
       "1,004 SAR"
     ],
-    "answer": 0,
-    "coaching": "1,000 + (4 × 250) = 2,000 SAR."
+    "answer": 1,
+    "coaching": "Multiply 4 SAR by 250 km to get 1,000 SAR variable cost, then add 1,000 SAR fixed cost for 2,000 SAR."
   },
   {
     "id": "FTO211-F-MCQ-034",
@@ -2003,15 +2155,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Why do carriers offer small volume discounts to big clients?",
+    "stem": "Why do trucking firms give modest contract discounts to shippers who book steady weekly volume?",
     "options": [
-      "Big clients pay higher spot rates",
-      "Guaranteed steady loads cut idle costs",
-      "Volume deals remove driver rest limits",
-      "Large orders cancel all fuel surcharges"
+      "Steady loads cut idle time",
+      "Spot rates cost far less",
+      "Deals waive safety limits",
+      "Volume ends fuel surcharges"
     ],
-    "answer": 1,
-    "coaching": "Predictable volume boosts fleet utilization."
+    "answer": 0,
+    "coaching": "Predictable weekly cargo raises fleet utilization and lowers the fixed cost spread across every paid trip."
   },
   {
     "id": "FTO211-F-MCQ-035",
@@ -2022,15 +2174,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Why test backup routes BEFORE an emergency?",
+    "stem": "Why should dispatch teams test backup lanes during normal weeks instead of waiting for a port closure?",
     "options": [
-      "To double regular weekly diesel bills",
-      "To replace primary carrier contracts",
-      "To verify contacts, costs, and limits",
-      "To bypass customs inspections online"
+      "To raise weekly diesel spend",
+      "To end main carrier contracts",
+      "To check contacts and transit",
+      "To skip live customs checks"
     ],
     "answer": 2,
-    "coaching": "Unverified plans often fail under real crisis pressure."
+    "coaching": "Dry-run checks verify contact numbers, transit times, and route fees before real emergencies create pressure."
   },
   {
     "id": "FTO211-F-MCQ-036",
@@ -2041,7 +2193,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Standard insured value on international CIF marine policies:",
+    "stem": "What minimum insured value is the global standard on a CIF marine cargo certificate?",
     "options": [
       "100% of EXW value",
       "50% of FOB value",
@@ -2049,7 +2201,7 @@ export const PRACTICE_150Q = [
       "110% of CIF value"
     ],
     "answer": 3,
-    "coaching": "110% protects goods plus handling and margin costs."
+    "coaching": "Insuring at 110% of CIF value covers cargo value plus expected handling expenses and modest buyer margin."
   },
   {
     "id": "FTO211-F-MCQ-037",
@@ -2060,15 +2212,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Digital port dock-slot booking mainly reduces:",
+    "stem": "What does a digital port gate appointment system directly reduce during peak container pickup hours?",
     "options": [
-      "Truck idling emissions & queue time",
-      "Vessel fuel use across open seas",
-      "Import customs duty at border gates",
-      "Average box weight on steel pallets"
+      "Duty owed on imported steel",
+      "Fuel used on ocean voyages",
+      "Truck idling and gate queues",
+      "Tare mass of steel pallets"
     ],
-    "answer": 0,
-    "coaching": "Eliminating queues stops hours of stationary exhaust."
+    "answer": 2,
+    "coaching": "Timed pickup slots keep trucks moving on schedule instead of burning diesel while waiting outside gates."
   },
   {
     "id": "FTO211-F-MCQ-038",
@@ -2079,15 +2231,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "What MUST stay in place even with advanced AI routing?",
+    "stem": "Even when automated routing tools plan daily dispatches, what safeguard must freight managers keep active?",
     "options": [
-      "Manual paper invoices at port gates",
-      "Human oversight for safety & exceptions",
-      "Phone-only driver tracking all day",
-      "Automatic order cancels without review"
+      "Duplicate carbon paper logs",
+      "Human review for exceptions",
+      "Manual check calls hourly",
+      "Fixed static lane tables"
     ],
     "answer": 1,
-    "coaching": "Humans carry legal and ethical responsibility."
+    "coaching": "Human dispatchers retain legal and safety accountability for road hazards, delays, and unusual cargo requests."
   },
   {
     "id": "FTO211-F-MCQ-039",
@@ -2098,15 +2250,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Cost = 3,000 SAR, +20% Cost-Plus =",
+    "stem": "A freight broker spends 3,000 SAR to move a pallet and adds a 20% markup. What price reaches the client?",
     "options": [
-      "3,020 SAR",
-      "2,400 SAR",
       "3,600 SAR",
+      "2,400 SAR",
+      "3,020 SAR",
       "4,000 SAR"
     ],
-    "answer": 2,
-    "coaching": "3,000 × 1.20 = 3,600 SAR."
+    "answer": 0,
+    "coaching": "Twenty percent of 3,000 SAR equals 600 SAR, so adding the markup yields a 3,600 SAR quote."
   },
   {
     "id": "FTO211-F-MCQ-040",
@@ -2117,15 +2269,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Predictive AI in freight towers helps:",
+    "stem": "How does an AI-enabled freight tower help planners react before a missed delivery slot occurs?",
     "options": [
-      "Replace signed POD checks",
-      "Waive ocean customs duty",
-      "Stop all dock scheduling",
-      "Spot delays early & reroute"
+      "Signs buyer POD forms",
+      "Cancels sea port duties",
+      "Halts dock slot alerts",
+      "Spots delays to reroute"
     ],
     "answer": 3,
-    "coaching": "Early warning beats late firefighting."
+    "coaching": "Early risk alerts let dispatchers adjust routes or notify customers hours before a shipment falls late."
   },
   {
     "id": "FTO211-F-MCQ-041",
@@ -2136,15 +2288,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Port fees charged when a cleared or uncleared container sits past free days:",
+    "stem": "A loaded container sits at Jeddah port past its free days because papers arrived late. Which penalty applies?",
     "options": [
-      "Demurrage / storage fees",
-      "Backhaul discount credit",
-      "Fuel surcharge rebate",
-      "Contract volume bonus"
+      "Volume tier discounts",
+      "Backhaul bonus credits",
+      "Fuel surcharge rebates",
+      "Port demurrage charges"
     ],
-    "answer": 0,
-    "coaching": "Slow docs trigger expensive daily port fees."
+    "answer": 3,
+    "coaching": "Terminals charge daily demurrage and storage fees once a container stays past its allowed free period."
   },
   {
     "id": "FTO211-F-MCQ-042",
@@ -2155,15 +2307,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "What unlocks lower/zero duty inside a Free Trade Area (e.g., GCC)?",
+    "stem": "Which trade document lets qualifying GCC-made goods receive reduced or zero customs duty at the border?",
     "options": [
-      "Signed clean Packing List",
-      "Valid Certificate of Origin",
-      "Basic All-Risk Cargo Policy",
-      "Prepaid ocean Bill of Lading"
+      "Standard Packing List",
+      "All-Risk Cargo Policy",
+      "Certificate of Origin",
+      "Ocean Bill of Lading"
     ],
-    "answer": 1,
-    "coaching": "Origin proof confirms qualifying member-country manufacture."
+    "answer": 2,
+    "coaching": "A Certificate of Origin proves the country of manufacture so customs can grant Free Trade Area duty relief."
   },
   {
     "id": "FTO211-F-MCQ-043",
@@ -2174,15 +2326,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Adding more paid trips per month lowers:",
+    "stem": "When a leased Saudi truck runs 30 paid trips per month instead of 15, which unit metric drops?",
     "options": [
-      "Fuel cost per liter",
-      "Variable cost per km",
+      "Diesel cost per liter",
       "Fixed cost per trip",
+      "Variable cost per km",
       "Import tariff rate"
     ],
-    "answer": 2,
-    "coaching": "Fixed costs spread across more trips reduce unit cost."
+    "answer": 1,
+    "coaching": "Higher trip volume spreads the same monthly lease and insurance bill over more paid loads, lowering cost per trip."
   },
   {
     "id": "FTO211-F-MCQ-044",
@@ -2193,15 +2345,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Matching rival rates on a standard crowded lane is:",
+    "stem": "A carrier sets its Riyadh-to-Khobar price right beside rival quotes on a standard lane. Which method is this?",
     "options": [
-      "Value-Based premium pricing",
-      "Cost-Plus fixed pricing",
-      "Peak-Season spot pricing",
-      "Market / Competitive pricing"
+      "Market-based rival pricing",
+      "Cost-plus fixed pricing",
+      "Peak-season spot pricing",
+      "Value-based premium pricing"
     ],
-    "answer": 3,
-    "coaching": "Commodity lanes respond heavily to rival benchmarks."
+    "answer": 0,
+    "coaching": "Competitive market pricing anchors rates near rival offers on busy, standardized corridors."
   },
   {
     "id": "FTO211-F-MCQ-045",
@@ -2212,15 +2364,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "A backup diesel generator for a pharma depot mitigates:",
+    "stem": "Installing a backup generator at a refrigerated vaccine warehouse mainly reduces which supply risk?",
     "options": [
-      "Power outage cold-chain failure",
+      "Power loss in cold storage",
       "Highway tire blowout delay",
-      "Missing HS code customs hold",
-      "Sudden import quota restriction"
+      "Missing HS code border hold",
+      "Sudden import quota limit"
     ],
     "answer": 0,
-    "coaching": "Generators protect temperature-sensitive stock."
+    "coaching": "Backup power keeps cooling units running during grid outages so temperature-sensitive medicines stay safe."
   },
   {
     "id": "FTO211-F-MCQ-046",
@@ -2231,15 +2383,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "After discovering crushed boxes, you should FIRST:",
+    "stem": "Warehouse staff open a trailer and find four crushed electronics cartons. What should they do first?",
     "options": [
-      "Sign clean POD and file later",
-      "Log damage on POD and take photos",
-      "Repack broken boxes before review",
-      "Wait one month for insurer audit"
+      "Sign clean POD right away",
+      "File claim after thirty days",
+      "Repack boxes before inspection",
+      "Note damage and snap photos"
     ],
-    "answer": 1,
-    "coaching": "Immediate evidence preserves claim rights."
+    "answer": 3,
+    "coaching": "Recording exact damage on the POD with clear photos protects the shipper right to claim from the carrier."
   },
   {
     "id": "FTO211-F-MCQ-047",
@@ -2250,15 +2402,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Saudi Arabia program pushing cleaner logistics & sustainability:",
+    "stem": "Which national framework drives cleaner rail corridors and low-emission hubs across Saudi Arabia?",
     "options": [
-      "GCC Paper-First Tariff Rule",
-      "Spot Rate Diesel Cap Plan",
-      "Saudi Green Initiative / Vision 2030",
-      "Open Highway Idle Policy"
+      "GCC Customs Valuation Code",
+      "Maritime Freight Tariff Act",
+      "Saudi Green Initiative Plan",
+      "Regional Axle Weight Decree"
     ],
     "answer": 2,
-    "coaching": "Vision 2030 targets cleaner hubs and rail expansion."
+    "coaching": "The Saudi Green Initiative under Vision 2030 targets cleaner transport fuels, green hubs, and expanded rail links."
   },
   {
     "id": "FTO211-F-MCQ-048",
@@ -2269,15 +2421,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Replacing 12-minute manual gates with 2-minute OCR gates cuts:",
+    "stem": "A terminal upgrades manual gate checks to automated OCR lanes, dropping waits from 12 minutes to 2. What falls most?",
     "options": [
-      "Container weight and cargo value",
-      "Ocean freight and tariff rates",
-      "Annual truck lease and insurance",
-      "Gate idling, fuel waste, and queues"
+      "Gross weight of each box",
+      "Gate idling and wait time",
+      "Yearly tractor lease cost",
+      "Ocean freight tariff rate"
     ],
-    "answer": 3,
-    "coaching": "Fast gates lower both cost and CO2."
+    "answer": 1,
+    "coaching": "Faster OCR gate scans shorten truck queues and sharply lower fuel wasted during stationary idling."
   },
   {
     "id": "FTO211-F-MCQ-049",
@@ -2288,15 +2440,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Bulky light cargo pays which weight?",
+    "stem": "A shipper sends light plastic chairs that fill a full air pallet. Which billing basis will the airline apply?",
     "options": [
-      "Volumetric weight (if higher)",
+      "Flat 100-kg base rate",
       "Lower actual scale weight",
-      "Standard 100 kg flat rate",
-      "Empty container tare weight"
+      "Higher volumetric weight",
+      "Empty unit tare weight"
     ],
-    "answer": 0,
-    "coaching": "Space consumption governs billing."
+    "answer": 2,
+    "coaching": "Airlines charge volumetric weight whenever large, low-density boxes consume more space than their scale mass."
   },
   {
     "id": "FTO211-F-MCQ-050",
@@ -2307,15 +2459,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Avoiding single-carrier reliance prevents:",
+    "stem": "Splitting monthly medical freight across two approved carriers mainly guards against which threat?",
     "options": [
-      "Volume discount savings",
-      "Single Point of Failure risk",
-      "Backhaul empty miles",
-      "Customs HS code fees"
+      "Single-point fleet failure",
+      "Lower volume rebate tiers",
+      "Empty backhaul road legs",
+      "Wrong HS classification"
     ],
-    "answer": 1,
-    "coaching": "Dual sourcing boosts resilience."
+    "answer": 0,
+    "coaching": "Dual sourcing keeps urgent shipments moving if one carrier faces strikes, breakdowns, or capacity shortages."
   },
   {
     "id": "FTO211-F-MCQ-051",
@@ -2326,15 +2478,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "If Invoice says 100 boxes and Packing List says 80, customs will:",
+    "stem": "ZATCA sees 100 cartons declared on the invoice but only 80 on the packing record. What happens next at the port?",
     "options": [
-      "Release cargo with zero duty fee",
-      "Apply a small backhaul discount",
-      "Hold the container for inspection",
-      "Shift risk back to the origin"
+      "Cargo clears with zero duty",
+      "Container stays held at port",
+      "Broker gets a freight rebate",
+      "Risk shifts back to origin"
     ],
-    "answer": 2,
-    "coaching": "Mismatched documents always raise compliance flags."
+    "answer": 1,
+    "coaching": "Any mismatch across customs documents triggers a physical inspection hold until the shipper corrects the counts."
   },
   {
     "id": "FTO211-F-MCQ-052",
@@ -2345,15 +2497,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A government limit on max quantity of imported goods is a:",
+    "stem": "What trade rule sets a strict yearly cap on how many units of a product may enter a country?",
     "options": [
-      "Bill of Lading",
-      "Fuel surcharge",
-      "Backhaul",
-      "Freight quota"
+      "Ocean Bill of Lading",
+      "Port Storage Charge",
+      "Import Duty Credit",
+      "Annual Import Quota"
     ],
     "answer": 3,
-    "coaching": "Quotas cap physical import volumes."
+    "coaching": "An import quota limits physical quantities brought into a country during a set period."
   },
   {
     "id": "FTO211-F-MCQ-053",
@@ -2364,15 +2516,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Fee charged when a buyer holds a truck waiting past free unload hours:",
+    "stem": "A buyer keeps a carrier trailer at the dock four hours past agreed unload time. Which fee applies?",
     "options": [
-      "Detention / wait fee",
       "Fuel rebate",
-      "Insurance payout",
-      "Origin discount"
+      "Detention fee",
+      "Claim payout",
+      "Origin credit"
     ],
-    "answer": 0,
-    "coaching": "Waiting trucks burn driver hours and lost revenue."
+    "answer": 1,
+    "coaching": "Carriers bill detention fees when shippers or buyers hold equipment beyond agreed free loading or unloading hours."
   },
   {
     "id": "FTO211-F-MCQ-054",
@@ -2383,15 +2535,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "What must EVERY freight quote stay above over the long run?",
+    "stem": "For a trucking company to survive over time, every contract quote must stay above which floor?",
     "options": [
-      "Monthly truck fuel cost alone",
-      "Total break-even cost (Fixed + Var)",
-      "Average port demurrage charge",
-      "One-way highway toll fee total"
+      "Diesel expense per trip",
+      "One-way road toll total",
+      "Port demurrage base fee",
+      "Fixed plus variable cost"
     ],
-    "answer": 1,
-    "coaching": "Quoting below total cost guarantees bankruptcy."
+    "answer": 3,
+    "coaching": "Long-term quotes must cover both fixed overhead and variable trip expenses to avoid operating at a loss."
   },
   {
     "id": "FTO211-F-MCQ-055",
@@ -2402,15 +2554,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "How fast should ops notify buyers when a major delay strikes?",
+    "stem": "A port delay pushes a key Riyadh delivery back by eight hours. When should operations alert the buyer?",
     "options": [
-      "At end of the shift day",
-      "Only after the truck arrives",
-      "Immediately with realistic ETA",
-      "Next week with the invoice"
+      "End of the night shift",
+      "After the dock check-in",
+      "Right away with new ETA",
+      "Next week with invoice"
     ],
     "answer": 2,
-    "coaching": "Early transparency lets buyers protect their own customers."
+    "coaching": "Sharing a realistic updated ETA immediately lets the buyer reschedule dock labor and inform end customers."
   },
   {
     "id": "FTO211-F-MCQ-056",
@@ -2421,15 +2573,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Basic Total-Loss cover pays mainly when:",
+    "stem": "Unlike All-Risk cover, when does a basic Total-Loss marine insurance policy pay out?",
     "options": [
-      "A few outer cartons show wet corners",
-      "One pallet arrives four hours overdue",
-      "Outer stretch wrap tears at the dock",
-      "Whole ship or cargo is lost in fire"
+      "Full ship or load is lost",
+      "One pallet arrives late today",
+      "Shrink wrap tears during lift",
+      "Two cartons show wet corners"
     ],
-    "answer": 3,
-    "coaching": "Partial losses require All-Risk clauses."
+    "answer": 0,
+    "coaching": "Total-loss cover pays only for catastrophic loss of the entire shipment, leaving partial damage uncovered."
   },
   {
     "id": "FTO211-F-MCQ-057",
@@ -2440,15 +2592,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "Replacing single-use cardboard with returnable plastic crates:",
+    "stem": "Why do fresh-food distributors switch from one-way cardboard boxes to returnable plastic crates?",
     "options": [
-      "Cuts waste and protects fragile food",
-      "Raises annual pallet wrap expenses",
-      "Lowers container stack weight limits",
-      "Adds customs inspection hold delays"
+      "Adds border review delays",
+      "Raises annual wrap costs",
+      "Cuts container load caps",
+      "Cuts waste and box damage"
     ],
-    "answer": 0,
-    "coaching": "Returnable loops cut both waste and damage."
+    "answer": 3,
+    "coaching": "Returnable crates withstand moisture and stacking better while removing single-use cardboard waste on closed loops."
   },
   {
     "id": "FTO211-F-MCQ-058",
@@ -2459,15 +2611,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.3, 3.1",
     "inference": "L1",
-    "stem": "How do warehouse & freight jobs change under smart tech?",
+    "stem": "As automated tools take over routine paperwork, how do warehouse and transport planner roles evolve?",
     "options": [
-      "Move from systems back to paper logs",
-      "Shift from typing to running KPIs",
-      "Drop safety training for dock staff",
-      "Replace planners with zero oversight"
+      "Back to hand-written logs",
+      "Focus on KPIs and flow",
+      "Drop routine dock checks",
+      "Run yards with zero staff"
     ],
     "answer": 1,
-    "coaching": "Skilled operators supervise automated fleets."
+    "coaching": "Smart tools free planners from repetitive data entry so they can monitor KPIs and handle live exceptions."
   },
   {
     "id": "FTO211-F-MCQ-059",
@@ -2478,15 +2630,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Free Trade zero duty requires:",
+    "stem": "Before granting zero duty on eligible regional trade, which proof does Saudi customs ask to review?",
     "options": [
-      "Packing List sheet",
+      "Origin Certificate",
       "Signed Clean POD",
-      "Certificate of Origin",
-      "Fuel Surcharge note"
+      "Packing List copy",
+      "Fuel Rate Sheet"
     ],
-    "answer": 2,
-    "coaching": "Origin proves qualifying country."
+    "answer": 0,
+    "coaching": "Customs verifies the Certificate of Origin to confirm goods were manufactured inside the Free Trade Area."
   },
   {
     "id": "FTO211-F-MCQ-060",
@@ -2497,15 +2649,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Safest first AV freight test site:",
+    "stem": "Which operating zone gives freight operators the lowest risk for a first driverless truck trial?",
     "options": [
-      "Busy urban market district",
-      "Unpaved highway work zone",
-      "Narrow old city intersection",
-      "Closed fenced port corridor"
+      "Busy urban market lane",
+      "Active highway work zone",
+      "Closed port yard route",
+      "Narrow city intersection"
     ],
-    "answer": 3,
-    "coaching": "Predictability ensures safe rollout."
+    "answer": 2,
+    "coaching": "A closed port corridor removes unpredictable pedestrians and mixed traffic during early autonomous trials."
   },
   {
     "id": "FTO211-F-WR-001",
