@@ -73,27 +73,34 @@ export function normalizeTraineeId(raw) {
     .replace(/[^a-z0-9_-]/g, '');
 }
 
+export function isValidEmailAddress(raw) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(raw || '').trim());
+}
+
 export function normalizeStudentNumber(raw) {
   let s = String(raw || '').trim();
   const domainSuffix = '@' + SLA_STUDENT_EMAIL_DOMAIN;
   if (s.toLowerCase().endsWith(domainSuffix)) {
     s = s.slice(0, -domainSuffix.length);
+  } else if (s.includes('@')) {
+    s = s.split('@')[0];
   }
   const clean = s.replace(/[^a-zA-Z0-9_-]/g, '');
   if (!clean || clean.length < 2) {
-    throw new Error('Enter your SLA student number (at least 2 characters).');
+    throw new Error('Enter your SLA student number or email address.');
   }
   return clean.toUpperCase();
 }
 
 export function slaStudentEmail(studentNumber) {
   const s = String(studentNumber || '').trim().toLowerCase();
-  const domainSuffix = '@' + SLA_STUDENT_EMAIL_DOMAIN;
-  if (s.endsWith(domainSuffix)) {
-    const prefix = s.slice(0, -domainSuffix.length).replace(/[^a-z0-9_-]/g, '');
-    if (!prefix || prefix.length < 2) throw new Error('Enter a valid SLA student number.');
-    return `${prefix}${domainSuffix}`;
+  if (s.includes('@')) {
+    if (!isValidEmailAddress(s)) {
+      throw new Error('Enter a valid email address (example: name@gmail.com).');
+    }
+    return s;
   }
+  const domainSuffix = '@' + SLA_STUDENT_EMAIL_DOMAIN;
   const cleanLower = normalizeStudentNumber(studentNumber).toLowerCase();
   return `${cleanLower}${domainSuffix}`;
 }
@@ -162,8 +169,11 @@ export async function findAllStudentEnrollments(courseCodes, email) {
 export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNumber, pin, isActivation }) {
   const singleCode = courseCode ? String(courseCode).trim().toUpperCase() : '';
   const allCodes = Array.isArray(courseCodes) && courseCodes.length ? courseCodes : (singleCode ? [singleCode] : ['AIS215']);
-  const cleanNum = normalizeStudentNumber(studentNumber);
-  const email = slaStudentEmail(cleanNum);
+  const rawInput = String(studentNumber || '').trim();
+  const email = slaStudentEmail(rawInput);
+  const cleanNum = rawInput.includes('@')
+    ? email.split('@')[0].replace(/[^a-zA-Z0-9_-]/g, '').toUpperCase().slice(0, 40) || 'STUDENT'
+    : normalizeStudentNumber(rawInput);
   const validPin = validateSixCharAlphanumericPin(pin);
   const password = `SLA#${validPin}`;
 
@@ -181,9 +191,9 @@ export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNum
       cred = await createUserWithEmailAndPassword(auth, email, password);
     } catch (err) {
       if (err.code === 'auth/email-already-in-use') {
-        throw new Error('This student number is already activated. Switch to "Sign In".');
+        throw new Error('This account is already activated. Switch to "Sign In".');
       }
-      throw new Error(err.message || 'Could not activate account. Check your student number and PIN.');
+      throw new Error(err.message || 'Could not activate account. Check your student number/email and PIN.');
     }
 
     const enrollments = await resolveEnrollments();
@@ -195,8 +205,8 @@ export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNum
       }
       throw new Error(
         singleCode
-          ? `Your student number (${cleanNum}) is not on the ${singleCode} class list. Ask your teacher.`
-          : `Your student number (${cleanNum}) is not on any SLA class list. Ask your teacher.`
+          ? `Your account (${email}) is not on the ${singleCode} class list. Ask your teacher.`
+          : `Your account (${email}) is not on any SLA class list. Ask your teacher.`
       );
     }
     const roster = enrollments[0];
@@ -234,7 +244,7 @@ export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNum
   try {
     cred = await signInWithEmailAndPassword(auth, email, password);
   } catch (_) {
-    throw new Error('Wrong student number or PIN. First time here? Tap "First Time".');
+    throw new Error('Wrong student number/email or PIN. First time here? Tap "First Time".');
   }
 
   const enrollments = await resolveEnrollments();
@@ -242,8 +252,8 @@ export async function slaRosterStudentAuth({ courseCode, courseCodes, studentNum
     await signOut(auth).catch(() => {});
     throw new Error(
       singleCode
-        ? `Your student number (${cleanNum}) is not on the ${singleCode} class list. Ask your teacher.`
-        : `Your student number (${cleanNum}) is not on any SLA class list. Ask your teacher.`
+        ? `Your account (${email}) is not on the ${singleCode} class list. Ask your teacher.`
+        : `Your account (${email}) is not on any SLA class list. Ask your teacher.`
     );
   }
   const roster = enrollments[0];

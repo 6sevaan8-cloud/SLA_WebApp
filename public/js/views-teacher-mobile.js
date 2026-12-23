@@ -1,7 +1,7 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=31';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=32';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=31';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=31';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=32';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=32';
 
 /**
  * SMARTPHONE TEACHER REMOTE & WHOLE-LESSON POCKET COCKPIT

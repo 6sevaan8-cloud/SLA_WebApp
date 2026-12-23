@@ -1,5 +1,5 @@
-import { SLA_COURSES } from '../data/courses.js?v=31';
-import { esc } from './views-shift.js?v=31';
+import { SLA_COURSES } from '../data/courses.js?v=32';
+import { esc } from './views-shift.js?v=32';
 
 export function filterCourses(search = '', statusFilter = 'ALL', trackFilter = 'ALL', allowedCodes = null) {
   const q = String(search || '').trim().toLowerCase();
@@ -59,10 +59,10 @@ export function renderRootLoginHtml(state) {
                   <button type="button" class="track-pill ${sub === 'ACTIVATE' ? 'active' : ''}" style="flex:1;" onclick="window.AIS.setStudentAuthSubTab('ACTIVATE')">First Time</button>
                 </div>
 
-                <label class="field-label">Student Number</label>
-                <input id="inpStudentNumber" class="input" type="text" placeholder="JD2616049" autocomplete="username" style="margin-bottom:4px;">
+                <label class="field-label">Student Number or Email</label>
+                <input id="inpStudentNumber" class="input" type="text" placeholder="JD2616049 or name@email.com" autocomplete="username" style="margin-bottom:4px;">
                 <div style="font-size:0.78rem;color:var(--muted);margin-bottom:10px;">
-                  Uses <code>@student.sla.edu.sa</code>
+                  Enter your SLA ID (auto-adds <code>@student.sla.edu.sa</code>) or your full email
                 </div>
 
                 <label class="field-label">6-Character PIN (letters &amp; numbers)</label>

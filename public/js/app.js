@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=31';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=32';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,24 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=31';
+} from './course-loader.js?v=32';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=31';
+} from './views-home.js?v=32';
 import {
   makeCohortId,
   parseBulkRosterText,
+  resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=31';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=31';
-import { renderAdminPanelHtml } from './views-admin.js?v=31';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=31';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=31';
+} from './views-roster.js?v=32';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=32';
+import { renderAdminPanelHtml } from './views-admin.js?v=32';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=32';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=32';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -33,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=31';
+} from './mixer-engine.js?v=32';
 import {
   auth,
   db,
@@ -65,7 +66,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=31';
+} from './firebase-config.js?v=32';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -81,15 +82,15 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=31';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=31';
+} from './views-shift.js?v=32';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=32';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=31';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=31';
+} from './views-extra-time.js?v=32';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=32';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -1301,7 +1302,7 @@ window.AIS = {
     render();
     try {
       await resendStudentVerification();
-      state.authError = 'Verification email sent! Check your @student.sla.edu.sa inbox.';
+      state.authError = `Verification email sent! Check ${state.user?.email || 'your email'} inbox.`;
       playTone('ok');
     } catch (err) {
       state.authError = err.message || 'Could not resend email right now. Wait a minute and try again.';
@@ -1319,7 +1320,7 @@ window.AIS = {
     try {
       const ok = await refreshEmailVerificationStatus();
       if (!ok) {
-        state.authError = 'Email not verified yet. Open the link in your @student.sla.edu.sa inbox first.';
+        state.authError = `Email not verified yet. Open the link in ${state.user?.email || 'your email'} inbox first.`;
         playTone('warn');
       } else {
         playTone('ok');
@@ -1510,41 +1511,69 @@ window.AIS = {
   },
 
   async addSingleRosterStudent() {
-    if (!state.isTeacher || !state.activeCourse || !state.activeCohortId) return;
-    const cohort = state.cohortsList.find((c) => c.cohortId === state.activeCohortId);
-    if (!cohort) return;
-    const rawNum = document.getElementById('singleStudentNum')?.value || '';
-    const fullName = (document.getElementById('singleStudentName')?.value || '').trim();
-    const parsed = parseBulkRosterText(`${rawNum}, ${fullName}`);
-    if (!parsed.length) {
-      state.rosterMsg = 'Enter a valid Student Number and Full Name.';
+    if (!state.isTeacher || !state.activeCourse) return;
+    const courseCode = state.activeCourse.toUpperCase();
+    const activeCohort = state.cohortsList.find((c) => c.cohortId === state.activeCohortId) || null;
+    const fullName = document.getElementById('singleStudentName')?.value || '';
+    const studentNumber = document.getElementById('singleStudentNum')?.value || '';
+    const email = document.getElementById('singleStudentEmail')?.value || '';
+    const cohortInput = document.getElementById('singleStudentCohort')?.value || '';
+
+    let s;
+    try {
+      s = resolveSingleStudentInput({
+        studentNumber,
+        fullName,
+        email,
+        cohortName: cohortInput,
+        fallbackCohort: activeCohort?.cohortName || 'General'
+      });
+    } catch (err) {
+      state.rosterMsg = err.message || 'Check the student details.';
       state.rosterMsgErr = true;
       render();
       return;
     }
-    const s = parsed[0];
-    const courseCode = state.activeCourse.toUpperCase();
+
+    const cohortId = makeCohortId(courseCode, s.cohortName);
+    const now = new Date().toISOString();
     try {
+      await setDoc(
+        doc(db, 'cohorts', cohortId),
+        {
+          cohortId,
+          courseCode,
+          cohortName: s.cohortName,
+          studentCount: 0,
+          createdAt: now,
+          updatedAt: now
+        },
+        { merge: true }
+      );
       await setDoc(doc(db, 'rosters', courseCode, 'students', s.email), {
         courseCode,
-        cohortId: cohort.cohortId,
-        cohortName: cohort.cohortName,
+        cohortId,
+        cohortName: s.cohortName,
         studentNumber: s.studentNumber,
         fullName: s.fullName,
         email: s.email,
         active: true,
-        createdAt: new Date().toISOString(),
-        updatedAt: new Date().toISOString()
+        createdAt: now,
+        updatedAt: now
       });
       await refreshRosterStudents(courseCode);
-      const cnt = state.rosterStudents.filter((x) => x.cohortId === cohort.cohortId).length;
-      await updateDoc(doc(db, 'cohorts', cohort.cohortId), {
+      const cnt = state.rosterStudents.filter((x) => x.cohortId === cohortId).length;
+      await updateDoc(doc(db, 'cohorts', cohortId), {
         studentCount: cnt,
-        updatedAt: new Date().toISOString()
+        updatedAt: now
       }).catch(() => {});
-      state.rosterMsg = `Added ${s.fullName} (${s.studentNumber}) to ${cohort.cohortName}.`;
+      state.rosterMsg = `Added ${s.fullName} (${s.email}) to ${s.cohortName}.`;
       state.rosterMsgErr = false;
       playTone('ok');
+      ['singleStudentName', 'singleStudentNum', 'singleStudentEmail'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
     } catch (err) {
       state.rosterMsg = err.message || 'Could not add student.';
       state.rosterMsgErr = true;
@@ -1630,6 +1659,103 @@ window.AIS = {
     document.querySelectorAll('input[name="admStudentCourse"]').forEach((el) => {
       el.checked = !!selectAll;
     });
+  },
+
+  toggleAllAdminSingleCourses(selectAll) {
+    document.querySelectorAll('input[name="admSingleCourse"]').forEach((el) => {
+      el.checked = !!selectAll;
+    });
+  },
+
+  async adminAddSingleStudent() {
+    if (!state.isAdmin || state.adminBusy) return;
+    const courseCodes = Array.from(document.querySelectorAll('input[name="admSingleCourse"]:checked')).map((el) =>
+      String(el.value).toUpperCase()
+    );
+    if (!courseCodes.length) {
+      state.adminMsg = 'Select at least 1 course to enroll the student into.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    const fullName = document.getElementById('admSingleName')?.value || '';
+    const studentNumber = document.getElementById('admSingleNum')?.value || '';
+    const email = document.getElementById('admSingleEmail')?.value || '';
+    const cohortName = document.getElementById('admSingleCohort')?.value || '';
+
+    let s;
+    try {
+      s = resolveSingleStudentInput({
+        studentNumber,
+        fullName,
+        email,
+        cohortName,
+        fallbackCohort: 'General'
+      });
+    } catch (err) {
+      state.adminMsg = err.message || 'Check the student details.';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+
+    state.adminBusy = true;
+    state.adminMsg = '';
+    render();
+    try {
+      const now = new Date().toISOString();
+      const ops = [];
+      const affectedCohortIds = [];
+      for (const code of courseCodes) {
+        const cohortId = makeCohortId(code, s.cohortName);
+        affectedCohortIds.push(cohortId);
+        ops.push({
+          ref: doc(db, 'cohorts', cohortId),
+          data: {
+            cohortId,
+            courseCode: code,
+            cohortName: s.cohortName.slice(0, 40),
+            studentCount: 0,
+            createdAt: now,
+            updatedAt: now
+          }
+        });
+        ops.push({
+          ref: doc(db, 'rosters', code, 'students', s.email),
+          data: {
+            courseCode: code,
+            cohortId,
+            cohortName: s.cohortName.slice(0, 40),
+            studentNumber: s.studentNumber.slice(0, 40),
+            fullName: s.fullName.slice(0, 100),
+            email: s.email.slice(0, 120),
+            active: true,
+            createdAt: now,
+            updatedAt: now
+          }
+        });
+      }
+      await commitRosterOps(ops);
+      await refreshAdminAllRosters();
+      await syncCohortCounts(affectedCohortIds);
+      if (state.activeCourse && courseCodes.includes(state.activeCourse.toUpperCase())) {
+        refreshRosterStudents(state.activeCourse);
+      }
+      state.adminMsg = `Added ${s.fullName} (${s.email}) in "${s.cohortName}" to ${courseCodes.join(', ')}.`;
+      state.adminMsgErr = false;
+      playTone('ok');
+      ['admSingleName', 'admSingleNum', 'admSingleEmail', 'admSingleCohort'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+    } catch (err) {
+      state.adminMsg = err.message || 'Could not add student.';
+      state.adminMsgErr = true;
+      playTone('err');
+    } finally {
+      state.adminBusy = false;
+      render();
+    }
   },
 
   loadAdminRosterFile(inputEl) {
@@ -5332,12 +5458,12 @@ function renderAuthGateHtml(courseMeta) {
                     <button type="button" class="track-pill ${sub === 'ACTIVATE' ? 'active' : ''}" style="flex:1;" onclick="window.AIS.setStudentAuthSubTab('ACTIVATE')">First Time</button>
                   </div>
 
-                  <label class="field-label">Student Number</label>
+                  <label class="field-label">Student Number or Email</label>
                   <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;">
-                    <input id="inpStudentNumber" class="input" type="text" placeholder="JD2616049" style="flex:1;" autocomplete="username">
+                    <input id="inpStudentNumber" class="input" type="text" placeholder="JD2616049 or name@email.com" style="flex:1;" autocomplete="username">
                   </div>
                   <div style="font-size:0.78rem;color:var(--muted);margin:-6px 0 10px;">
-                    Uses <code>@student.sla.edu.sa</code> (preloaded class list only)
+                    Enter your SLA ID (auto-adds <code>@student.sla.edu.sa</code>) or your full email
                   </div>
 
                   <label class="field-label">6-Character PIN (letters &amp; numbers)</label>

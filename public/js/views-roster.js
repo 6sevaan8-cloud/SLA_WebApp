@@ -1,4 +1,4 @@
-import { esc } from './views-shift.js?v=31';
+import { esc } from './views-shift.js?v=32';
 
 const STUDENT_DOMAIN = 'student.sla.edu.sa';
 
@@ -55,10 +55,14 @@ function splitRosterLine(line) {
   return out;
 }
 
+function isEmail(val) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(val || '').trim());
+}
+
 function looksLikeStudentId(val) {
   const s = String(val || '').trim();
   if (!s) return false;
-  if (s.toLowerCase().endsWith('@' + STUDENT_DOMAIN)) return true;
+  if (isEmail(s)) return true;
   if (s.includes(' ')) return false;
   return /^[A-Za-z]{0,6}\d{4,}$/.test(s);
 }
@@ -75,17 +79,48 @@ function cleanStudentNumber(raw) {
   let id = String(raw || '').trim();
   if (id.toLowerCase().endsWith('@' + STUDENT_DOMAIN)) {
     id = id.slice(0, -('@' + STUDENT_DOMAIN).length);
+  } else if (isEmail(id)) {
+    id = id.split('@')[0];
   }
   return id.replace(/[^a-zA-Z0-9_-]/g, '').toUpperCase().slice(0, 40);
 }
 
 /**
+ * Validate and normalize a single student form entry.
+ * Supports custom email (instead of @student.sla.edu.sa) and optional cohort (defaults to fallbackCohort or 'General').
+ */
+export function resolveSingleStudentInput({ studentNumber, fullName, email, cohortName, fallbackCohort = 'General' }) {
+  const cleanName = String(fullName || '').trim().replace(/\s+/g, ' ').slice(0, 100);
+  if (cleanName.length < 2) {
+    throw new Error('Enter the student Full Name.');
+  }
+  const rawEmail = String(email || '').trim().toLowerCase();
+  if (rawEmail && !isEmail(rawEmail)) {
+    throw new Error('Enter a valid email address (example: name@gmail.com) or leave it blank.');
+  }
+  const rawNum = cleanStudentNumber(studentNumber);
+  if (!rawEmail && rawNum.length < 2) {
+    throw new Error('Enter a Student Number or a custom Email Address.');
+  }
+  const resolvedEmail = rawEmail || `${rawNum.toLowerCase()}@${STUDENT_DOMAIN}`;
+  const resolvedNum = rawNum || resolvedEmail.split('@')[0].replace(/[^a-zA-Z0-9_-]/g, '').toUpperCase().slice(0, 40) || 'STUDENT';
+  const resolvedCohort = String(cohortName || fallbackCohort || 'General').trim().replace(/\s+/g, ' ').slice(0, 40) || 'General';
+  return {
+    studentNumber: resolvedNum,
+    fullName: cleanName,
+    email: resolvedEmail.slice(0, 120),
+    cohortName: resolvedCohort
+  };
+}
+
+/**
  * Parse pasted Excel / Google Sheets / CSV lines into deduplicated roster entries.
  * Supports:
- *   - 2-column: "JD2616049, Mohammed Majed" (uses defaultCohortName)
+ *   - 2-column: "JD2616049, Mohammed Majed" OR "ahmed@gmail.com, Ahmed Ali" (uses defaultCohortName)
  *   - 3-column: "C16 M1, JD2616049, Mohammed Majed" OR "JD2616049, Mohammed Majed, C16 M1"
+ *   - 4-column (with Email): "C16 M1, JD2616049, Mohammed Majed, mohammed@gmail.com"
  *   - Tab-separated (Excel/Sheets paste), comma-separated (with quotes), or semicolon-separated
- *   - Header rows auto-detected and skipped ("Cohort, Student Number, Full Name", etc.)
+ *   - Header rows auto-detected and skipped ("Cohort, Student Number, Full Name, Email", etc.)
  */
 export function parseBulkRosterText(rawText, defaultCohortName = '') {
   const lines = String(rawText || '').split(/\r?\n/);
@@ -93,7 +128,7 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
   const fallbackCohort = String(defaultCohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
 
   let headerChecked = false;
-  let colMap = null; // { cohortIdx, idIdx, nameIdx }
+  let colMap = null; // { cohortIdx, idIdx, nameIdx, emailIdx }
 
   for (const line of lines) {
     const trimmed = line.trim();
@@ -106,36 +141,48 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
       if (looksLikeHeaderRow(parts)) {
         const lower = parts.map((p) => p.toLowerCase());
         const cohortIdx = lower.findIndex((p) => /cohort|class|section|group/.test(p));
-        const idIdx = lower.findIndex((p) => /student\s*(id|no|number|#)|trainee\s*id|^(id|email|number|no\.?)$/.test(p));
+        const emailIdx = lower.findIndex((p) => /e-?mail/.test(p));
+        const idIdx = lower.findIndex((p) => /student\s*(id|no|number|#)|trainee\s*id|^(id|number|no\.?)$/.test(p));
         const nameIdx = lower.findIndex((p) => /name/.test(p));
-        colMap = { cohortIdx, idIdx, nameIdx };
+        colMap = { cohortIdx, idIdx, nameIdx, emailIdx };
         continue;
       }
     }
 
     let rawId = '';
+    let rawEmail = '';
     let fullName = '';
     let cohortName = fallbackCohort;
 
-    if (colMap && colMap.idIdx >= 0 && colMap.nameIdx >= 0 && parts.length > Math.max(colMap.idIdx, colMap.nameIdx)) {
-      rawId = parts[colMap.idIdx] || '';
+    if (colMap && colMap.nameIdx >= 0 && (colMap.idIdx >= 0 || colMap.emailIdx >= 0)) {
+      rawId = colMap.idIdx >= 0 ? parts[colMap.idIdx] || '' : '';
+      rawEmail = colMap.emailIdx >= 0 ? parts[colMap.emailIdx] || '' : '';
       fullName = parts[colMap.nameIdx] || '';
       if (colMap.cohortIdx >= 0 && parts[colMap.cohortIdx]) {
         cohortName = parts[colMap.cohortIdx];
       }
+    } else if (parts.length >= 4 && isEmail(parts[3])) {
+      cohortName = parts[0] || fallbackCohort;
+      rawId = parts[1] || '';
+      fullName = parts[2] || '';
+      rawEmail = parts[3] || '';
     } else if (parts.length >= 3) {
       const p0Id = looksLikeStudentId(parts[0]);
       const p1Id = looksLikeStudentId(parts[1]);
       if (p1Id && !p0Id) {
-        // Cohort, StudentNumber, Full Name
+        // Cohort, StudentNumber/Email, Full Name
         cohortName = parts[0] || fallbackCohort;
         rawId = parts[1] || '';
         fullName = parts.slice(2).join(' ');
       } else if (p0Id && !p1Id) {
-        // StudentNumber, Full Name, Cohort
+        // StudentNumber/Email, Full Name, Cohort/Email
         rawId = parts[0] || '';
         fullName = parts[1] || '';
-        cohortName = parts[2] || fallbackCohort;
+        if (isEmail(parts[2])) {
+          rawEmail = parts[2];
+        } else {
+          cohortName = parts[2] || fallbackCohort;
+        }
       } else {
         // Default 3-col fallback: Cohort, StudentNumber, Full Name
         cohortName = parts[0] || fallbackCohort;
@@ -143,22 +190,25 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
         fullName = parts.slice(2).join(' ');
       }
     } else {
-      // 2-column: StudentNumber, Full Name
+      // 2-column: StudentNumber/Email, Full Name
       rawId = parts[0] || '';
       fullName = parts.slice(1).join(' ');
     }
 
-    const cleanNum = cleanStudentNumber(rawId);
+    const emailCandidate = rawEmail.trim().toLowerCase() || (isEmail(rawId) ? rawId.trim().toLowerCase() : '');
+    const cleanNum = cleanStudentNumber(rawId || emailCandidate);
     const cleanName = String(fullName || '').trim().replace(/\s+/g, ' ').slice(0, 100);
     const cleanCohort = String(cohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
 
     // Secondary guard against stray header rows in the middle of pasted data
     if (/^(student|trainee|id|email|no\.?)$/i.test(cleanNum) && /name/i.test(cleanName)) continue;
-    if (cleanNum.length < 2 || cleanName.length < 2) continue;
+    if ((!emailCandidate && cleanNum.length < 2) || cleanName.length < 2) continue;
 
-    const email = `${cleanNum.toLowerCase()}@${STUDENT_DOMAIN}`;
+    const email = (emailCandidate && isEmail(emailCandidate))
+      ? emailCandidate.slice(0, 120)
+      : `${cleanNum.toLowerCase()}@${STUDENT_DOMAIN}`;
     map.set(email, {
-      studentNumber: cleanNum,
+      studentNumber: cleanNum || 'STUDENT',
       fullName: cleanName,
       email,
       cohortName: cleanCohort
@@ -212,7 +262,7 @@ export function renderRosterManagerHtml(state) {
         <div>
           <h1 style="margin:0;font-size:1.35rem;">👥 ${esc(courseCode)} Cohorts &amp; Roster</h1>
           <div style="font-size:0.86rem;color:#BAE6FD;margin-top:2px;">
-            Only preloaded student numbers can activate with <code>@student.sla.edu.sa</code>.
+            Preloaded students sign in with their Student Number (<code>@student.sla.edu.sa</code>) or a custom email.
           </div>
         </div>
         <span class="badge badge-info" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);">
@@ -262,13 +312,17 @@ export function renderRosterManagerHtml(state) {
       }
     </div>
 
+    <datalist id="courseCohortsList">
+      ${cohorts.map((c) => `<option value="${esc(c.cohortName)}"></option>`).join('')}
+    </datalist>
+
     ${
       activeCohort
         ? `<div class="grid-2" style="margin-bottom:16px;">
             <div class="card accent-ok" style="margin-bottom:0;">
               <h2 style="margin:0 0 6px;font-size:1.02rem;">2. Bulk Preload → ${esc(activeCohort.cohortName)}</h2>
               <p style="margin:0 0 8px;font-size:0.84rem;color:var(--muted);">
-                Paste <code>StudentNumber, Full Name</code> (one per line) or load a CSV file:
+                Paste <code>StudentNumber, Full Name</code> (or email) one per line, or load a CSV file:
               </p>
               <input id="rosterCsvFileInput" type="file" accept=".csv,.txt" style="margin-bottom:8px;font-size:0.82rem;" onchange="window.AIS.loadRosterCsvFile(this)" />
               <textarea id="bulkRosterTextarea" class="textarea" style="min-height:110px;font-family:monospace;font-size:0.85rem;" placeholder="JD2616049, Mohammed Majed&#10;JD2616023, Ibrahim Alnamlah"></textarea>
@@ -278,18 +332,46 @@ export function renderRosterManagerHtml(state) {
             </div>
 
             <div class="card" style="margin-bottom:0;">
-              <h2 style="margin:0 0 6px;font-size:1.02rem;">Quick Add 1 Student → ${esc(activeCohort.cohortName)}</h2>
+              <h2 style="margin:0 0 6px;font-size:1.02rem;">Quick Add 1 Student</h2>
               <form onsubmit="event.preventDefault();window.AIS.addSingleRosterStudent();">
-                <label class="field-label">Student Number</label>
-                <input id="singleStudentNum" class="input" type="text" placeholder="e.g. JD2616049" style="margin-bottom:8px;" />
                 <label class="field-label">Full Name</label>
-                <input id="singleStudentName" class="input" type="text" placeholder="e.g. Mohammed Majed" style="margin-bottom:10px;" />
+                <input id="singleStudentName" class="input" type="text" placeholder="e.g. Mohammed Majed" required style="margin-bottom:8px;" />
+                <label class="field-label">Student Number <span style="font-weight:400;color:var(--muted);">(optional if email given)</span></label>
+                <input id="singleStudentNum" class="input" type="text" placeholder="e.g. JD2616049" style="margin-bottom:8px;" />
+                <label class="field-label">Email Address <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+                <input id="singleStudentEmail" class="input" type="email" placeholder="Leave blank for ID@student.sla.edu.sa" style="margin-bottom:8px;" />
+                <label class="field-label">Cohort <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+                <input id="singleStudentCohort" class="input" type="text" list="courseCohortsList" maxlength="40" value="${esc(activeCohort.cohortName)}" placeholder="Leave blank for General" style="margin-bottom:10px;" />
                 <button type="submit" class="btn cyan" style="width:100%;">+ Add Student</button>
               </form>
             </div>
           </div>`
-        : `<div class="card" style="text-align:center;padding:18px;color:var(--muted);font-size:0.9rem;">
-            Select or create a cohort above (e.g. <strong>C16 M1</strong>) to preload students.
+        : `<div class="card accent-cyan" style="margin-bottom:16px;">
+            <h2 style="margin:0 0 6px;font-size:1.02rem;">Quick Add 1 Student → ${esc(courseCode)}</h2>
+            <div style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;">
+              Select a cohort above for bulk preload, or add a single student directly here (email &amp; cohort are optional).
+            </div>
+            <form onsubmit="event.preventDefault();window.AIS.addSingleRosterStudent();">
+              <div class="grid-2" style="gap:10px;margin-bottom:10px;">
+                <div>
+                  <label class="field-label">Full Name</label>
+                  <input id="singleStudentName" class="input" type="text" placeholder="e.g. Mohammed Majed" required />
+                </div>
+                <div>
+                  <label class="field-label">Student Number <span style="font-weight:400;color:var(--muted);">(optional if email given)</span></label>
+                  <input id="singleStudentNum" class="input" type="text" placeholder="e.g. JD2616049" />
+                </div>
+                <div>
+                  <label class="field-label">Email Address <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+                  <input id="singleStudentEmail" class="input" type="email" placeholder="Leave blank for ID@student.sla.edu.sa" />
+                </div>
+                <div>
+                  <label class="field-label">Cohort <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+                  <input id="singleStudentCohort" class="input" type="text" list="courseCohortsList" maxlength="40" placeholder="Leave blank for General" />
+                </div>
+              </div>
+              <button type="submit" class="btn cyan">+ Add Student</button>
+            </form>
           </div>`
     }
 

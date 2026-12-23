@@ -1,5 +1,5 @@
-import { SLA_COURSES } from '../data/courses.js?v=31';
-import { esc } from './views-shift.js?v=31';
+import { SLA_COURSES } from '../data/courses.js?v=32';
+import { esc } from './views-shift.js?v=32';
 
 const OWNER_EMAIL = '6sevaan8@gmail.com';
 
@@ -167,6 +167,61 @@ function renderStudentsTabHtml(state, sortedCourses) {
   const busy = !!state.adminBusy;
 
   return `
+    <datalist id="adminCohortsList">
+      ${cohortNames.map((cn) => `<option value="${esc(cn)}"></option>`).join('')}
+    </datalist>
+
+    <div class="card accent-cyan">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <h2 style="margin:0;font-size:1.05rem;">Add 1 Student (Single Enrollment)</h2>
+        <span class="badge badge-info">Custom email &amp; cohort are optional</span>
+      </div>
+      <form onsubmit="event.preventDefault();window.AIS.adminAddSingleStudent();">
+        <div class="grid-2" style="gap:10px;margin-bottom:12px;">
+          <div>
+            <label class="field-label">Full Name</label>
+            <input id="admSingleName" class="input" type="text" placeholder="e.g. Mohammed Majed" required />
+          </div>
+          <div>
+            <label class="field-label">Student Number <span style="font-weight:400;color:var(--muted);">(optional if email given)</span></label>
+            <input id="admSingleNum" class="input" type="text" placeholder="e.g. JD2616049" />
+          </div>
+          <div>
+            <label class="field-label">Custom Email <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+            <input id="admSingleEmail" class="input" type="email" placeholder="Leave blank for ID@student.sla.edu.sa" />
+          </div>
+          <div>
+            <label class="field-label">Cohort <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+            <input id="admSingleCohort" class="input" type="text" list="adminCohortsList" maxlength="40" placeholder="e.g. C16 M1 (blank = General)" />
+          </div>
+        </div>
+        <div style="margin-bottom:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+            <label class="field-label" style="margin:0;">Enroll in Courses</label>
+            <div style="display:flex;gap:6px;">
+              <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.toggleAllAdminSingleCourses(true)">Select All</button>
+              <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.toggleAllAdminSingleCourses(false)">Clear</button>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${sortedCourses
+              .map(
+                (c) => `
+              <label style="display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border:1.5px solid var(--bdr);border-radius:999px;background:#F8FAFC;font-size:0.84rem;font-weight:700;cursor:pointer;">
+                <input type="checkbox" name="admSingleCourse" value="${esc(c.code)}" />
+                ${c.icon} ${esc(c.code)}
+              </label>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+        <button type="submit" class="btn cyan" ${busy ? 'disabled' : ''}>
+          ${busy ? 'Adding...' : '+ Add Student'}
+        </button>
+      </form>
+    </div>
+
     <div class="card accent-ok">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
         <h2 style="margin:0;font-size:1.05rem;">Bulk Upload Students (Multi-Course)</h2>
@@ -270,7 +325,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
           class="input"
           style="flex:1;min-width:180px;padding:7px 10px;"
           type="text"
-          placeholder="Search student #, name, or cohort..."
+          placeholder="Search student #, name, email, or cohort..."
           value="${esc(state.adminStudentSearch || '')}"
           oninput="window.AIS.setAdminStudentFilter('search', this.value)"
         />
@@ -299,6 +354,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
                   <tr>
                     <th>Student #</th>
                     <th>Full Name</th>
+                    <th>Email</th>
                     <th>Cohort(s)</th>
                     <th>Enrolled Courses</th>
                     <th></th>
@@ -325,6 +381,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
                         <tr>
                           <td><strong>${esc(st.studentNumber)}</strong></td>
                           <td>${esc(st.fullName)}</td>
+                          <td style="font-size:0.82rem;color:var(--muted);">${esc(st.email)}</td>
                           <td>${cohortBadges || '<span style="color:var(--muted);font-size:0.8rem;">—</span>'}</td>
                           <td>${courseBadges}</td>
                           <td style="text-align:right;">
