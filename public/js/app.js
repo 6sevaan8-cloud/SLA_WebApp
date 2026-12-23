@@ -52,6 +52,8 @@ import {
   onSnapshot,
   getDocs,
   writeBatch,
+  arrayUnion,
+  arrayRemove,
   serverTimestamp,
   studentLoginOrRegister,
   slaRosterStudentAuth,
@@ -82,7 +84,7 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=35';
+} from './views-shift.js?v=41';
 import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=35';
 import {
   renderExtraTimePanelHtml,
@@ -90,7 +92,13 @@ import {
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
 } from './views-extra-time.js?v=32';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=34';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=41';
+import {
+  buildCollabPresets,
+  cleanCollabText,
+  aggregateCollabResponses
+} from './collab-engine.js?v=41';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=41';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -250,6 +258,10 @@ const state = {
   adminStudentCourseFilter: 'ALL',
   adminStudentCohortFilter: 'ALL',
   extraStudyOpen: initialExtraStudyOpen,
+  collabLocal: { roundId: 0, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null },
+  collabPendingList: [],
+  collabTeacherAuthors: {},
+  activeGlossary: [],
   extraStudyLoading: false,
   extraStudyTab: 'STEP',
   extraShowAr: true,
@@ -403,6 +415,13 @@ let unsubTeacherPresence = null;
 let unsubTeacherPods = null;
 let unsubTeacherDeliverables = null;
 let unsubTeacherArenaAnswers = null;
+let unsubTeacherCollab = null;
+let collabResponsesRaw = [];
+let collabFlushTimer = null;
+let collabResortTimer = null;
+let collabLastResortMs = 0;
+let collabLastMatrixWriteMs = 0;
+const MY_TAB_ID = `t_${Math.random().toString(36).slice(2, 9)}_${Date.now().toString(36).slice(-4)}`;
 let unsubStudentPod = null;
 let unsubProject = null;
 let heartbeatTimer = null;
@@ -477,11 +496,15 @@ function clearRoomListeners() {
     unsubTeacherPods,
     unsubTeacherDeliverables,
     unsubTeacherArenaAnswers,
+    unsubTeacherCollab,
     unsubStudentPod
   ].forEach((fn) => {
     if (typeof fn === 'function') fn();
   });
-  unsubRoom = unsubTeacherPresence = unsubTeacherPods = unsubTeacherDeliverables = unsubTeacherArenaAnswers = unsubStudentPod = null;
+  unsubRoom = unsubTeacherPresence = unsubTeacherPods = unsubTeacherDeliverables = unsubTeacherArenaAnswers = unsubTeacherCollab = unsubStudentPod = null;
+  collabResponsesRaw = [];
+  if (collabFlushTimer) { clearTimeout(collabFlushTimer); collabFlushTimer = null; }
+  if (collabResortTimer) { clearInterval(collabResortTimer); collabResortTimer = null; }
   if (heartbeatTimer) {
     clearInterval(heartbeatTimer);
     heartbeatTimer = null;
@@ -490,6 +513,54 @@ function clearRoomListeners() {
     clearInterval(autoUnlockTickTimer);
     autoUnlockTickTimer = null;
   }
+}
+
+function scheduleCollabAggregateFlush(forceResort = false) {
+  if (!state.isTeacher || !state.roomDoc?.liveCollab?.active || !state.activeRoomCode) return;
+  const lc = state.roomDoc.liveCollab;
+  const now = Date.now();
+  // Dual-tab 4s aggregator lease so two open teacher tabs don't double-write summaries
+  if (lc.aggTabId && lc.aggTabId !== MY_TAB_ID && now - Number(lc.aggAt || 0) < 4000) return;
+
+  const runFlush = async () => {
+    collabFlushTimer = null;
+    if (!state.isTeacher || !state.roomDoc?.liveCollab?.active || !state.activeRoomCode) return;
+    const curLc = state.roomDoc.liveCollab;
+    const tsNow = Date.now();
+    if (curLc.aggTabId && curLc.aggTabId !== MY_TAB_ID && tsNow - Number(curLc.aggAt || 0) < 4000) return;
+
+    const doResort = !!(forceResort && (tsNow - collabLastResortMs >= 4000 || curLc.frozen));
+    const prevSum = curLc.summary || null;
+    const res = aggregateCollabResponses(curLc, collabResponsesRaw, prevSum, doResort || !prevSum?.items?.length);
+    if (doResort) collabLastResortMs = tsNow;
+
+    state.collabPendingList = res.pendingList || [];
+    state.collabTeacherAuthors = res.teacherAuthorMap || {};
+
+    const norm = (s) => (s ? JSON.stringify({ n: s.n || 0, items: s.items || [], dots: s.dots || [], centroid: s.centroid || null, counts: s.counts || [], totalVotes: s.totalVotes || 0 }) : '');
+    const changed = norm(res.summary) !== norm(prevSum);
+    const staleHeartbeat = tsNow - Number(curLc.aggAt || 0) > 5000;
+
+    if (changed || doResort || staleHeartbeat) {
+      const nextSum = { ...res.summary, ts: tsNow };
+      try {
+        await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+          'liveCollab.summary': nextSum,
+          'liveCollab.aggTabId': MY_TAB_ID,
+          'liveCollab.aggAt': tsNow
+        });
+      } catch (_) {}
+    }
+    if (!activeElementIsInput()) render();
+  };
+
+  if (forceResort && now - collabLastResortMs >= 4000) {
+    if (collabFlushTimer) { clearTimeout(collabFlushTimer); collabFlushTimer = null; }
+    runFlush();
+    return;
+  }
+  if (collabFlushTimer) return;
+  collabFlushTimer = setTimeout(runFlush, 1500);
 }
 
 function computeOnlineStudents(presenceArr) {
@@ -758,6 +829,21 @@ function connectToRoom(rawCode) {
       state.currentRoundAnswerCount = arr.filter((a) => Number(a.qIndex) === Number(curQ)).length;
       if (!activeElementIsInput()) render();
     });
+
+    // Spark-Safe Single-Aggregator Leaf Listener: ONLY Teacher/Board reads collabResponses!
+    unsubTeacherCollab = onSnapshot(collection(db, 'rooms', code, 'collabResponses'), (snap) => {
+      const arr = [];
+      snap.forEach((d) => arr.push(d.data()));
+      collabResponsesRaw = arr;
+      scheduleCollabAggregateFlush(false);
+    });
+
+    if (collabResortTimer) clearInterval(collabResortTimer);
+    collabResortTimer = setInterval(() => {
+      if (state.roomDoc?.liveCollab?.active && !state.roomDoc.liveCollab.frozen) {
+        scheduleCollabAggregateFlush(true);
+      }
+    }, 4500);
   } else if (state.user) {
     // Student subscribes ONLY to their own assigned Jigsaw Pod (via array-contains memberUids)
     const podQ = query(
@@ -2582,6 +2668,329 @@ window.AIS = {
     playTone('click');
   },
 
+  // === LIVE CLASSROOM COLLABORATION STUDIO V1 (Spark-Safe Single-Aggregator) ===
+  async startLiveCollabPreset(presetKey) {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    const cur = getCur();
+    const ses = cur.sessions[state.sessionIdx] || cur.sessions[0];
+    state.activeGlossary = cur.glossary || [];
+    const { presets } = buildCollabPresets(ses, cur);
+    const preset = presets.find((p) => p.key === presetKey) || presets[0];
+    if (!preset) return;
+    const prevRound = Number(state.roomDoc.liveCollab?.roundId || 0);
+    const nextRound = Math.min(99999, prevRound + 1);
+    const payload = {
+      active: true,
+      open: true,
+      frozen: false,
+      roundId: nextRound,
+      mode: preset.mode,
+      presetKey: preset.key,
+      prompt: preset.prompt,
+      cols: preset.cols || [],
+      axes: preset.axes || null,
+      options: preset.options || [],
+      isSpectrum: !!preset.isSpectrum,
+      correctAns: typeof preset.correctAns === 'number' ? preset.correctAns : -1,
+      rationale: preset.rationale || '',
+      revealAns: false,
+      holdMode: state.roomDoc.liveCollab?.holdMode !== undefined ? !!state.roomDoc.liveCollab.holdMode : true,
+      vocabChips: preset.vocabChips || [],
+      seeds: preset.seeds || [],
+      pinnedIds: [],
+      hiddenIds: [],
+      approvedIds: [],
+      aggTabId: MY_TAB_ID,
+      aggAt: Date.now(),
+      summary: { n: 0, items: [], dots: [], centroid: null, counts: (preset.options || []).map(() => 0), totalVotes: 0, ts: Date.now() }
+    };
+    state.collabPendingList = [];
+    state.collabTeacherAuthors = {};
+    state.localUi = { ...(state.localUi || {}), remoteCollabOpen: true, collabPeekOpen: false };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, updatedAt: serverTimestamp() });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 200);
+    playTone('ok');
+  },
+
+  async startLiveCollabCustom() {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    const cur = getCur();
+    const ses = cur.sessions[state.sessionIdx] || cur.sessions[0];
+    const promptTxt = cleanCollabText(document.getElementById('collabCustomPrompt')?.value || '', 140);
+    const modePick = document.getElementById('collabCustomMode')?.value || 'cloud';
+    if (!promptTxt) {
+      window.alert('Enter a short prompt first (e.g., Biggest delay at Jeddah Port?).');
+      return;
+    }
+    const { vocabChips } = buildCollabPresets(ses, cur);
+    const prevRound = Number(state.roomDoc.liveCollab?.roundId || 0);
+    const nextRound = Math.min(99999, prevRound + 1);
+    const isBoard2 = modePick === 'board2';
+    const mode = modePick.startsWith('board') ? 'board' : modePick;
+    const payload = {
+      active: true,
+      open: true,
+      frozen: false,
+      roundId: nextRound,
+      mode,
+      presetKey: 'CUSTOM',
+      prompt: promptTxt,
+      cols: isBoard2 ? ['Problem / Risk', 'Best Fix'] : mode === 'board' ? ['Class Ideas'] : [],
+      axes: mode === 'matrix' ? { xLow: 'Low Effort', xHigh: 'High Effort', yLow: 'Low Impact', yHigh: 'High Impact' } : null,
+      options: [],
+      isSpectrum: false,
+      correctAns: -1,
+      rationale: '',
+      revealAns: false,
+      holdMode: true,
+      vocabChips: mode === 'cloud' || mode === 'board' ? vocabChips : [],
+      seeds: [],
+      pinnedIds: [],
+      hiddenIds: [],
+      approvedIds: [],
+      aggTabId: MY_TAB_ID,
+      aggAt: Date.now(),
+      summary: { n: 0, items: [], dots: [], centroid: null, counts: [], totalVotes: 0, ts: Date.now() }
+    };
+    state.collabPendingList = [];
+    state.collabTeacherAuthors = {};
+    state.localUi = { ...(state.localUi || {}), collabCustomOpen: false, collabPeekOpen: false };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, updatedAt: serverTimestamp() });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 200);
+    playTone('ok');
+  },
+
+  async stopLiveCollab() {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.active': false,
+      'liveCollab.open': false,
+      updatedAt: serverTimestamp()
+    });
+    playTone('click');
+  },
+
+  async toggleCollabFreeze() {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode) return;
+    const nextFrozen = !state.roomDoc.liveCollab.frozen;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.frozen': nextFrozen,
+      updatedAt: serverTimestamp()
+    });
+    if (nextFrozen) setTimeout(() => scheduleCollabAggregateFlush(true), 150);
+    playTone('click');
+  },
+
+  async toggleCollabHoldMode() {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode) return;
+    const nextHold = !(state.roomDoc.liveCollab.holdMode !== false);
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.holdMode': nextHold,
+      updatedAt: serverTimestamp()
+    });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 150);
+    playTone('click');
+  },
+
+  async clearLiveCollabRound() {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode) return;
+    const lc = state.roomDoc.liveCollab;
+    const nextRound = Math.min(99999, Number(lc.roundId || 0) + 1);
+    state.collabPendingList = [];
+    state.collabTeacherAuthors = {};
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.roundId': nextRound,
+      'liveCollab.frozen': false,
+      'liveCollab.revealAns': false,
+      'liveCollab.pinnedIds': [],
+      'liveCollab.hiddenIds': [],
+      'liveCollab.approvedIds': [],
+      'liveCollab.aggTabId': MY_TAB_ID,
+      'liveCollab.aggAt': Date.now(),
+      'liveCollab.summary': { n: 0, items: [], dots: [], centroid: null, counts: (lc.options || []).map(() => 0), totalVotes: 0, ts: Date.now() },
+      updatedAt: serverTimestamp()
+    });
+    playTone('ok');
+  },
+
+  async revealCollabPoll() {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode) return;
+    const nextRev = !state.roomDoc.liveCollab.revealAns;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.revealAns': nextRev,
+      'liveCollab.frozen': nextRev ? true : state.roomDoc.liveCollab.frozen,
+      updatedAt: serverTimestamp()
+    });
+    playTone('ok');
+  },
+
+  async approveCollabEntry(entryId) {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode || !entryId) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.approvedIds': arrayUnion(entryId),
+      updatedAt: serverTimestamp()
+    });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 120);
+    playTone('ok');
+  },
+
+  async approveAllCollabPending() {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode) return;
+    const ids = (state.collabPendingList || []).map((p) => p.id).filter(Boolean);
+    if (!ids.length) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.approvedIds': arrayUnion(...ids),
+      updatedAt: serverTimestamp()
+    });
+    state.localUi = { ...(state.localUi || {}), collabPeekOpen: false };
+    setTimeout(() => scheduleCollabAggregateFlush(true), 120);
+    playTone('ok');
+  },
+
+  async hideCollabEntry(entryId) {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode || !entryId) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.hiddenIds': arrayUnion(entryId),
+      updatedAt: serverTimestamp()
+    });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 120);
+    playTone('click');
+  },
+
+  async pinCollabEntry(entryId) {
+    if (!state.isTeacher || !state.roomDoc?.liveCollab || !state.activeRoomCode || !entryId) return;
+    const pinned = state.roomDoc.liveCollab.pinnedIds || [];
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      'liveCollab.pinnedIds': pinned.includes(entryId) ? arrayRemove(entryId) : arrayUnion(entryId),
+      updatedAt: serverTimestamp()
+    });
+    setTimeout(() => scheduleCollabAggregateFlush(true), 120);
+    playTone('click');
+  },
+
+  toggleCollabAnon(checked) {
+    state.collabLocal = { ...(state.collabLocal || {}), anon: !!checked };
+  },
+
+  setCollabStudentCol(colIdx) {
+    state.collabLocal = { ...(state.collabLocal || {}), col: Number(colIdx) === 1 ? 1 : 0 };
+    render();
+  },
+
+  submitCollabFromInput() {
+    const inp = document.getElementById('collabTextInput');
+    const txt = inp ? inp.value : '';
+    const col = Number(state.collabLocal?.col || 0);
+    if (!cleanCollabText(txt, 120)) return;
+    window.AIS.submitCollabEntry(txt, col, false);
+    if (inp) inp.value = '';
+  },
+
+  async submitCollabEntry(rawText, col = 0, isChip = false) {
+    const uid = state.user?.uid;
+    const lc = state.roomDoc?.liveCollab;
+    if (!uid || !state.activeRoomCode || !lc?.active || !lc.open || lc.frozen) return;
+    const roundId = Number(lc.roundId || 1);
+    const maxLen = lc.mode === 'cloud' ? 40 : 120;
+    const text = cleanCollabText(rawText, maxLen);
+    if (!text) return;
+
+    const prev = state.collabLocal && Number(state.collabLocal.roundId) === roundId ? state.collabLocal : { roundId, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null };
+    const entryId = `e_${uid.slice(0, 6)}_${Date.now().toString(36).slice(-5)}`;
+    const nextEntries = [...(prev.entries || []), { id: entryId, text, col: col === 1 ? 1 : 0, isChip: !!isChip }].slice(-3);
+    state.collabLocal = { ...prev, roundId, entries: nextEntries };
+    const payload = {
+      uid,
+      roundId,
+      anon: prev.anon !== false,
+      displayName: String(state.userProfile?.displayName || state.user?.displayName || 'Student').slice(0, 80),
+      entries: nextEntries,
+      echoIds: (prev.echoIds || []).slice(0, 8),
+      updatedAt: serverTimestamp()
+    };
+    if (typeof prev.choice === 'number' && prev.choice >= 0) payload.choice = prev.choice;
+    if (Array.isArray(prev.xy) && prev.xy.length === 2) payload.xy = prev.xy;
+    await setDoc(doc(db, 'rooms', state.activeRoomCode, 'collabResponses', uid), payload, { merge: true }).catch(() => {});
+    playTone('ok');
+    render();
+  },
+
+  async toggleCollabEcho(itemId) {
+    const uid = state.user?.uid;
+    const lc = state.roomDoc?.liveCollab;
+    if (!uid || !state.activeRoomCode || !lc?.active || !lc.open || lc.frozen || !itemId) return;
+    const roundId = Number(lc.roundId || 1);
+    const prev = state.collabLocal && Number(state.collabLocal.roundId) === roundId ? state.collabLocal : { roundId, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null };
+    const set = new Set(prev.echoIds || []);
+    if (set.has(itemId)) set.delete(itemId);
+    else if (set.size < 8) set.add(itemId);
+    const nextEcho = [...set].slice(0, 8);
+    state.collabLocal = { ...prev, roundId, echoIds: nextEcho };
+    await setDoc(doc(db, 'rooms', state.activeRoomCode, 'collabResponses', uid), {
+      uid,
+      roundId,
+      anon: prev.anon !== false,
+      displayName: String(state.userProfile?.displayName || state.user?.displayName || 'Student').slice(0, 80),
+      entries: (prev.entries || []).slice(0, 3),
+      echoIds: nextEcho,
+      updatedAt: serverTimestamp()
+    }, { merge: true }).catch(() => {});
+    playTone('click');
+    render();
+  },
+
+  async submitCollabVote(choiceIdx) {
+    const uid = state.user?.uid;
+    const lc = state.roomDoc?.liveCollab;
+    if (!uid || !state.activeRoomCode || !lc?.active || !lc.open || lc.frozen) return;
+    const roundId = Number(lc.roundId || 1);
+    const prev = state.collabLocal && Number(state.collabLocal.roundId) === roundId ? state.collabLocal : { roundId, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null };
+    const c = Math.max(0, Math.min(10, Number(choiceIdx)));
+    state.collabLocal = { ...prev, roundId, choice: c };
+    await setDoc(doc(db, 'rooms', state.activeRoomCode, 'collabResponses', uid), {
+      uid,
+      roundId,
+      anon: prev.anon !== false,
+      displayName: String(state.userProfile?.displayName || state.user?.displayName || 'Student').slice(0, 80),
+      choice: c,
+      updatedAt: serverTimestamp()
+    }, { merge: true }).catch(() => {});
+    playTone('ok');
+    render();
+  },
+
+  handleCollabMatrixPointerUp(evt) {
+    const pad = document.getElementById('collabMatrixPad');
+    if (!pad) return;
+    const now = Date.now();
+    if (now - collabLastMatrixWriteMs < 800) return; // Spark-safe 800ms cooldown, pointerup ONLY!
+    collabLastMatrixWriteMs = now;
+    const rect = pad.getBoundingClientRect();
+    const x = Math.max(0, Math.min(100, Math.round(((evt.clientX - rect.left) / rect.width) * 100)));
+    const y = Math.max(0, Math.min(100, Math.round((1 - (evt.clientY - rect.top) / rect.height) * 100)));
+    window.AIS.submitCollabMatrixDot(x, y);
+  },
+
+  async submitCollabMatrixDot(x, y) {
+    const uid = state.user?.uid;
+    const lc = state.roomDoc?.liveCollab;
+    if (!uid || !state.activeRoomCode || !lc?.active || !lc.open || lc.frozen) return;
+    const roundId = Number(lc.roundId || 1);
+    const prev = state.collabLocal && Number(state.collabLocal.roundId) === roundId ? state.collabLocal : { roundId, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null };
+    const xy = [Math.max(0, Math.min(100, Math.round(x))), Math.max(0, Math.min(100, Math.round(y)))];
+    state.collabLocal = { ...prev, roundId, xy };
+    await setDoc(doc(db, 'rooms', state.activeRoomCode, 'collabResponses', uid), {
+      uid,
+      roundId,
+      anon: prev.anon !== false,
+      displayName: String(state.userProfile?.displayName || state.user?.displayName || 'Student').slice(0, 80),
+      xy,
+      updatedAt: serverTimestamp()
+    }, { merge: true }).catch(() => {});
+    playTone('ok');
+    render();
+  },
+
   async markMixerPairDone() {
     const uid = state.user?.uid;
     if (!uid || !state.activeRoomCode || !state.roomDoc?.liveMixer) return;
@@ -2748,9 +3157,13 @@ window.AIS = {
     await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
       liveRunId: String(Date.now()),
       extraTimeBoard: null,
+      liveCollab: { active: false, open: false },
       updatedAt: new Date().toISOString()
     });
     state.localProjectedExtraTime = null;
+    state.collabPendingList = [];
+    state.collabTeacherAuthors = {};
+    collabResponsesRaw = [];
     playTone('ok');
   },
 
@@ -5938,6 +6351,7 @@ function render() {
   }
 
   if (state.mainTab === 'SHIFT' && state.isTeacher && state.teacherViewMode === 'MOBILE') {
+    state.activeGlossary = getCur()?.glossary || [];
     root.innerHTML = renderMobileRemoteHtml(state, ses);
     return;
   }
@@ -6051,6 +6465,7 @@ function render() {
         <div class="phase-bar">${phaseNavHtml}</div>
       </div>
       ${renderLiveMixerOverlayHtml(state, ses)}
+      ${renderStudentCollabOverlayHtml(state, ses)}
       ${state.roomDoc?.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(state.roomDoc.extraTimeBoard, false) : ''}
       ${phaseContent}
     `;

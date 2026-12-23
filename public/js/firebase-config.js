@@ -27,6 +27,8 @@ import {
   onSnapshot,
   getDocs,
   writeBatch,
+  arrayUnion,
+  arrayRemove,
   serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js';
 
@@ -63,6 +65,8 @@ export {
   onSnapshot,
   getDocs,
   writeBatch,
+  arrayUnion,
+  arrayRemove,
   serverTimestamp
 };
 

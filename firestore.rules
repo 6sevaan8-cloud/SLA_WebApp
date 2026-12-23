@@ -38,8 +38,9 @@ rules_version = '2';
 // 4. Collection: /rooms/{roomCode}
 //    Document ID: Exact live shift room code (<= 64 chars, supports deterministic
 //                 cohort room IDs like "ais215_c16-m1"; no student enumeration)
-//    Fields: Teacher-managed shift stage, timer, aggregated stats, and
-//            arena map ({ roundOpen: bool, qIndex: int, mode: string, ... }).
+//    Fields: Teacher-managed shift stage, timer, aggregated stats,
+//            arena map ({ roundOpen: bool, qIndex: int, mode: string, ... }),
+//            and liveCollab map ({ open: bool, frozen: bool, roundId: int, summary: map, ... }).
 //
 // 5. Subcollection: /rooms/{roomCode}/presence/{uid}
 //    Document ID: Student Firebase Auth UID (Single-Aggregator leaf doc;
@@ -156,6 +157,22 @@ rules_version = '2';
 //       - recentLogs: list (optional, <= 50 items)
 //       - paperWork: list (optional, <= 60 items — STRICTLY teacher-only!)
 //       - createdAt: timestamp | string | int | null (optional, immutable once set)
+//       - updatedAt: timestamp | string | int | null (optional)
+//
+// 16. Subcollection: /rooms/{roomCode}/collabResponses/{uid}
+//     Document ID: Student Firebase Auth UID (Single-Aggregator leaf doc;
+//                  1 overwritten doc per student per live room; NO student
+//                  `list` to prevent O(N^2) Spark reads; teacher/board reduces
+//                  responses into `liveCollab.summary` on /rooms/{roomCode})
+//     Fields:
+//       - uid: string (required, immutable, must equal {uid})
+//       - roundId: int (required, 1..100000, must match room liveCollab.roundId)
+//       - anon: bool (optional)
+//       - displayName: string | null (optional, <= 80 chars)
+//       - entries: list<map> (optional, <= 3 items: { id <= 64, text <= 120, col 0..2, isChip bool })
+//       - echoIds: list<string> (optional, <= 8 items, each <= 64 chars)
+//       - choice: int | null (optional, 0..10)
+//       - xy: list<int> | null (optional, exactly 2 ints each 0..100)
 //       - updatedAt: timestamp | string | int | null (optional)
 // ===============================================================
 
@@ -345,6 +362,18 @@ service cloud.firestore {
         (!('qIndex' in room.data.arena) || room.data.arena.qIndex == qIndex);
     }
 
+    function isRoomCollabOpen(roomCode, reqData) {
+      let room = get(/databases/$(database)/documents/rooms/$(roomCode));
+      return room != null &&
+        'liveCollab' in room.data &&
+        room.data.liveCollab is map &&
+        'open' in room.data.liveCollab &&
+        room.data.liveCollab.open == true &&
+        (!('frozen' in room.data.liveCollab) || room.data.liveCollab.frozen != true) &&
+        (!('roundId' in room.data.liveCollab) ||
+          ('roundId' in reqData && reqData.roundId == room.data.liveCollab.roundId));
+    }
+
     // ===============================================================
     // Domain Validators (Called on BOTH create AND update)
     // ===============================================================
@@ -405,7 +434,64 @@ service cloud.firestore {
       return data is map &&
         data.keys().size() <= 60 &&
         isValidOptionalString(data, 'roomCode', 64) &&
-        (!('arena' in data) || (data.arena is map && data.arena.keys().size() <= 30));
+        (!('arena' in data) || (data.arena is map && data.arena.keys().size() <= 30)) &&
+        (!('liveCollab' in data) || (data.liveCollab is map && data.liveCollab.keys().size() <= 25));
+    }
+
+    function isValidCollabEntry(entry) {
+      return entry is map &&
+        entry.keys().hasOnly(['id', 'text', 'col', 'isChip']) &&
+        'id' in entry && entry.id is string && entry.id.size() >= 1 && entry.id.size() <= 64 &&
+        'text' in entry && entry.text is string && entry.text.size() <= 120 &&
+        (!('col' in entry) || (entry.col is int && entry.col >= 0 && entry.col <= 2)) &&
+        (!('isChip' in entry) || entry.isChip is bool);
+    }
+
+    function isValidCollabEchoId(val) {
+      return val is string && val.size() >= 1 && val.size() <= 64;
+    }
+
+    function isValidCollabResponseDoc(data, uid) {
+      return data is map &&
+        data.keys().hasOnly([
+          'uid', 'roundId', 'anon', 'displayName', 'entries', 'echoIds', 'choice', 'xy', 'updatedAt'
+        ]) &&
+        uidMatchesPath(data, uid) &&
+        'roundId' in data &&
+        data.roundId is int &&
+        data.roundId >= 1 &&
+        data.roundId <= 100000 &&
+        isValidOptionalBool(data, 'anon') &&
+        isValidOptionalString(data, 'displayName', 80) &&
+        (!('entries' in data) || (
+          data.entries is list &&
+          data.entries.size() <= 3 &&
+          (data.entries.size() < 1 || isValidCollabEntry(data.entries[0])) &&
+          (data.entries.size() < 2 || isValidCollabEntry(data.entries[1])) &&
+          (data.entries.size() < 3 || isValidCollabEntry(data.entries[2]))
+        )) &&
+        (!('echoIds' in data) || (
+          data.echoIds is list &&
+          data.echoIds.size() <= 8 &&
+          (data.echoIds.size() < 1 || isValidCollabEchoId(data.echoIds[0])) &&
+          (data.echoIds.size() < 2 || isValidCollabEchoId(data.echoIds[1])) &&
+          (data.echoIds.size() < 3 || isValidCollabEchoId(data.echoIds[2])) &&
+          (data.echoIds.size() < 4 || isValidCollabEchoId(data.echoIds[3])) &&
+          (data.echoIds.size() < 5 || isValidCollabEchoId(data.echoIds[4])) &&
+          (data.echoIds.size() < 6 || isValidCollabEchoId(data.echoIds[5])) &&
+          (data.echoIds.size() < 7 || isValidCollabEchoId(data.echoIds[6])) &&
+          (data.echoIds.size() < 8 || isValidCollabEchoId(data.echoIds[7]))
+        )) &&
+        (!('choice' in data) ||
+          data.choice == null ||
+          (data.choice is int && data.choice >= 0 && data.choice <= 10)) &&
+        (!('xy' in data) ||
+          data.xy == null ||
+          (data.xy is list &&
+            data.xy.size() == 2 &&
+            data.xy[0] is int && data.xy[0] >= 0 && data.xy[0] <= 100 &&
+            data.xy[1] is int && data.xy[1] >= 0 && data.xy[1] <= 100)) &&
+        isValidOptionalTimeField(data, 'updatedAt');
     }
 
     function isValidPresenceDoc(data, uid) {
@@ -906,6 +992,24 @@ service cloud.firestore {
         allow update: if isTeacher() && isValidArenaAnswerDoc(request.resource.data);
         allow delete: if isTeacher();
       }
+
+      // =============================================================
+      // 16. /rooms/{roomCode}/collabResponses/{uid} — Live Collab Leaf
+      // =============================================================
+      match /collabResponses/{uid} {
+        allow get: if isOwner(uid) || isTeacher();
+        allow list: if isTeacher();
+        allow create: if (isOwner(uid) &&
+            isValidCollabResponseDoc(request.resource.data, uid) &&
+            isRoomCollabOpen(roomCode, request.resource.data)) ||
+          (isTeacher() && isValidCollabResponseDoc(request.resource.data, uid));
+        allow update: if (isOwner(uid) &&
+            uidNotModified() &&
+            isValidCollabResponseDoc(request.resource.data, uid) &&
+            isRoomCollabOpen(roomCode, request.resource.data)) ||
+          (isTeacher() && isValidCollabResponseDoc(request.resource.data, uid));
+        allow delete: if isTeacher();
+      }
     }
 
     // ===============================================================
@@ -1031,7 +1135,7 @@ service cloud.firestore {
     }
 
     // ===============================================================
-    // 16. Explicit Default Deny for Any Unmatched Path
+    // 17. Explicit Default Deny for Any Unmatched Path
     // ===============================================================
     match /{document=**} {
       allow read, write: if false;

@@ -280,6 +280,16 @@ export function renderTeacherCommandPanelHtml(state, ses) {
         ${room.liveMixer?.active ? `<button class="btn err" style="padding:5px 10px;font-size:0.78rem;margin-left:auto;" onclick="window.AIS.stopLiveMixer()">⏹ Stop</button>` : ''}
       </div>
 
+      <div style="margin-top:7px;padding-top:7px;border-top:1px dashed var(--bdr);display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <strong style="font-size:0.8rem;color:var(--muted);margin-right:2px;">🗣️ COLLAB:</strong>
+        <button class="btn cyan" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.startLiveCollabPreset('CLOUD_MAIN')">☁️ Word Cloud</button>
+        <button class="btn ok" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.startLiveCollabPreset('BOARD_1COL')">📌 Idea Wall</button>
+        <button class="btn purple" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.startLiveCollabPreset('BOARD_2COL')">🗂️ 2-Col Board</button>
+        <button class="btn warn" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.startLiveCollabPreset('MATRIX_2X2')">📍 2×2 Matrix</button>
+        <button class="btn ghost" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.startLiveCollabPreset('VOTE_ABCD')">📊 Quick Vote</button>
+        ${room.liveCollab?.active ? `<button class="btn err" style="padding:5px 10px;font-size:0.78rem;margin-left:auto;" onclick="window.AIS.stopLiveCollab()">⏹ Stop Collab</button>` : ''}
+      </div>
+
       ${
         state.showRosterDrawer
           ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr);">

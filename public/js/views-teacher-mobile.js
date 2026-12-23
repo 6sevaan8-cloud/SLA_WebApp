@@ -1,7 +1,8 @@
 import { getCurriculum, getTeacherPocket } from './course-loader.js?v=32';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
 import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=32';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=34';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=41';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=41';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -476,6 +477,8 @@ export function renderMobileRemoteHtml(state, ses) {
         </div>
 
         ${activeStepPanelHtml}
+
+        ${renderTeacherCollabRemoteCardHtml(state, ses)}
 
         <div class="card accent-ok" style="padding:12px 14px;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
@@ -1039,6 +1042,6 @@ export function renderProjectorViewHtml(state, ses) {
         <button class="btn ghost" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full Console</button>
       </div>
     </div>
-    ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : stageBody}
+    ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : room.liveCollab?.active ? renderProjectorCollabStageHtml(state) : stageBody}
   `;
 }
