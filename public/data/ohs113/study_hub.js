@@ -1,6 +1,115 @@
 // Auto-generated live OHS113 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–L07","title":"Foundations, Safety Culture, HRSD Law & The Cost Iceberg","keyTerms":["Hazard","Risk","Accident","Near Miss","Safety Culture","HRSD"],"summary":"Covers: Foundations, Safety Culture, HRSD Law & The Cost Iceberg • Midterm Field Audit Revision — Units 1–3 Applied Mastery • Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes."},{"unit":"Unit 2","exam":"Midterm","sessions":"L02–R01","title":"Safety Management Systems (ISO 45001), PDCA & HRSD Enfor…","keyTerms":["Safety Culture","HRSD","Direct Costs","Indirect Costs","ISO 45001","PDCA Cycle"],"summary":"Covers: Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement • Midterm Field Audit Revision — Units 1–3 Applied Mastery."},{"unit":"Unit 3","exam":"Midterm","sessions":"L03–R01","title":"Proactive Hazard Identification (JSA), 5 Categories & Tr…","keyTerms":["ISO 45001","PDCA Cycle","Improvement Notice","Prohibition Notice","JSA","Hierarchy of Control"],"summary":"Covers: Proactive Hazard Identification (JSA), 5 Categories & Transport Safety • 5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix • The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses."},{"unit":"Unit 4","exam":"Final","sessions":"R02","title":"CAPA Project Defense & Non-Cumulative Final Revision (Un…","keyTerms":["JSA","Hierarchy of Control","PPE","Fire Triangle","Means of Escape","Root Cause"],"summary":"Covers: CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7)."},{"unit":"Unit 5","exam":"Final","sessions":"R02","title":"CAPA Project Defense & Non-Cumulative Final Revision (Un…","keyTerms":["Means of Escape","Root Cause","5 Whys","Ergonomics","LITE Rule","Heat Stroke"],"summary":"Covers: CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7)."},{"unit":"Unit 6","exam":"Final","sessions":"L08–R02","title":"Open Witness Interviews, Immediate vs. Root Causes & 5-W…","keyTerms":["LITE Rule","Heat Stroke","DRSABCD","Permit to Work"],"summary":"Covers: Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA • CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7)."},{"unit":"Unit 7","exam":"Final","sessions":"L09–R02","title":"Occupational Health, LITE Ergonomics, Stressors, Signs &…","keyTerms":[],"summary":"Covers: Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR • CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7)."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1","Unit 2":"Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2","Unit 3":"Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2","Unit 4":"CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs","Unit 5":"CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs","Unit 6":"Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1","Unit 7":"Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1"};
+
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01, R01",
+    "title": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg",
+    "keyTerms": [
+      "Hazard",
+      "Risk",
+      "Accident",
+      "Near Miss",
+      "Safety Culture",
+      "HRSD",
+      "Direct Costs",
+      "Indirect Costs"
+    ],
+    "summary": "Covers hazard vs. risk, near miss reporting, positive safety culture, Saudi HRSD duties, and visible vs. hidden accident costs."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L02, R01",
+    "title": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement",
+    "keyTerms": [
+      "ISO 45001",
+      "PDCA Cycle",
+      "OHS Policy",
+      "Improvement Notice",
+      "Prohibition Notice",
+      "Audit Proof"
+    ],
+    "summary": "Covers ISO 45001 Plan-Do-Check-Act management systems, written audit evidence, and HRSD Improvement vs. Prohibition Notices."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L03–L05, R01",
+    "title": "JSA Hazard ID, 5-Step Risk Assessment & Hierarchy of Control",
+    "keyTerms": [
+      "JSA",
+      "5 Hazard Categories",
+      "Traffic Segregation",
+      "Vulnerable Groups",
+      "5×5 Risk Matrix",
+      "Hierarchy of Control"
+    ],
+    "summary": "Covers proactive Job Safety Analysis (3A), 5-step risk assessment and 5×5 scoring (3B), and the 5-tier Hierarchy of Control (3C)."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Final",
+    "sessions": "L06, R02",
+    "title": "Specific PPE Selection, Respirators & Face-Fit Limits",
+    "keyTerms": [
+      "PPE",
+      "Last Resort",
+      "Face-Fit Test",
+      "Powered Respirator",
+      "Maintenance",
+      "Limitations"
+    ],
+    "summary": "Covers why PPE is the final defense, matching gear to hazards, respirator face-fit rules, and proper inspection and storage."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Final",
+    "sessions": "L06–L07, R02",
+    "title": "Fire Triangle, Extinguisher Classes, EAP & Means of Escape",
+    "keyTerms": [
+      "Fire Triangle",
+      "Fire Classes A–F",
+      "Water / Foam / CO2",
+      "Emergency Action Plan",
+      "Means of Escape",
+      "Assembly Point"
+    ],
+    "summary": "Covers fire science and extinguisher selection (5A) plus evacuation alarms, exit doors, fire wardens, and roll-call rules (5B)."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Final",
+    "sessions": "L07–L08, R02",
+    "title": "Incident Scene 4 P's, Witness Interviews, Root Causes & CAPA",
+    "keyTerms": [
+      "4 P's Evidence",
+      "Open Questions",
+      "Immediate Cause",
+      "Root Cause",
+      "5 Whys",
+      "CAPA"
+    ],
+    "summary": "Covers scene preservation and the 4 P's (6A) plus open witness interviews, immediate vs. root causes, 5-Whys, and CAPA (6B)."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Final",
+    "sessions": "L09, R02",
+    "title": "Occupational Health, LITE Ergonomics, Safety Signs & DRSABCD",
+    "keyTerms": [
+      "Occupational Health",
+      "LITE Rule",
+      "Heat Stress",
+      "Noise & Vibration",
+      "Safety Signs",
+      "DRSABCD CPR"
+    ],
+    "summary": "Covers workplace health hazards, LITE manual handling checks, heat/noise stressors, standard sign shapes and colors, and first aid CPR."
+  }
+];
+
 export const PRACTICE_150Q = [
   {
     "id": "OHS-MCQ-001",
@@ -11,15 +120,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Dammam Port, an unmarked step trips nobody on Monday, yet could break ankles tomorrow. That step is:",
+    "stem": "At Dammam Port, a broken dock step trips nobody on Monday, yet it could hurt a loader tomorrow. This step is:",
     "options": [
-      "An uncontrolled physical workplace hazard",
-      "A completed medical claim payout",
-      "An approved administrative work permit",
-      "A reactive year-end injury statistic"
+      "A recorded near-miss warning event",
+      "A reportable lost-time injury case",
+      "A workplace hazard with harm risk",
+      "An indirect uninsured delay cost"
     ],
-    "answer": 0,
-    "coaching": "Any condition with the potential to cause harm is a Hazard."
+    "answer": 2,
+    "coaching": "A Hazard is any condition or object that has the potential to cause harm, even before anyone is hurt."
   },
   {
     "id": "OHS-MCQ-002",
@@ -30,15 +139,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A falling carton brushes past a picker's helmet without causing injury or damage. Log this immediately as:",
+    "stem": "A heavy carton drops from a shelf and misses a picker by centimeters with zero injury. Supervisors should log this as:",
     "options": [
-      "A fatal reportable lost-time injury",
-      "A high-priority warehouse Near Miss",
-      "An insured direct hospital cost",
-      "A scheduled preventive audit pass"
+      "A reportable near-miss warning",
+      "A minor workplace accident event",
+      "A direct insured medical claim",
+      "A scheduled proactive site audit"
     ],
-    "answer": 1,
-    "coaching": "No injury occurred, but high harm potential existed—making it a Near Miss warning."
+    "answer": 0,
+    "coaching": "A Near Miss is an unplanned event that caused no injury or damage but had real potential to harm someone."
   },
   {
     "id": "OHS-MCQ-003",
@@ -49,15 +158,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why does a blame-free safety culture reduce serious warehouse accidents over time?",
+    "stem": "Why does a blame-free reporting culture help a Riyadh warehouse stop serious injuries?",
     "options": [
-      "Managers skip buying steel barriers to save cash",
-      "HRSD cancels safety inspections for friendly teams",
-      "Staff report small near misses before injuries happen",
-      "Insurance firms pay bonuses for hidden accidents"
+      "Staff delay reports until shifts end",
+      "Supervisors drop daily aisle checks",
+      "Contractors skip site safety briefings",
+      "Staff report small hazards very early"
     ],
-    "answer": 2,
-    "coaching": "When workers aren't punished for honest reporting, near misses get fixed early."
+    "answer": 3,
+    "coaching": "When workers can report mistakes and near misses without fear of punishment, teams fix dangers before major injuries happen."
   },
   {
     "id": "OHS-MCQ-004",
@@ -68,15 +177,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Under Saudi HRSD safety law, when a visitor enters an active racking hall, who provides their hard hat?",
+    "stem": "A client tours an active Dammam warehouse hall. Under HRSD duty-of-care rules, who supplies the visitor helmet?",
     "options": [
-      "The visitor buys helmets at retail shops",
-      "The delivery driver lends his own helmet",
-      "Visitors walk bare-headed if staying brief",
-      "The host employer supplies visitor PPE free"
+      "The visitor at the front gate",
+      "The employer running the site",
+      "The guard inside the car park",
+      "The truck driver on the dock"
     ],
-    "answer": 3,
-    "coaching": "Employers hold legal duty of care for staff, contractors, and visitors on site."
+    "answer": 1,
+    "coaching": "Under HRSD duty-of-care rules, the host employer must provide required PPE free to staff, contractors, and site visitors."
   },
   {
     "id": "OHS-MCQ-005",
@@ -87,15 +196,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which cost after a forklift crash sits ABOVE the waterline as a Direct Cost?",
+    "stem": "After a forklift hits a pallet rack in Jeddah, which expense is a visible Direct Cost above the Cost Iceberg waterline?",
     "options": [
-      "Emergency clinic stitches for the injured driver",
-      "Three days of halted export container loading",
-      "Sixteen hours of manager accident report writing",
-      "Cancelled supermarket contract due to late freight"
+      "Time spent on internal incident logs",
+      "Overtime pay for cover warehouse staff",
+      "Lost client orders from late dispatch",
+      "Emergency clinic fees for treatment"
     ],
-    "answer": 0,
-    "coaching": "Medical bills directly tied to the injury are visible insured Direct Costs."
+    "answer": 3,
+    "coaching": "Direct Costs sit above the waterline and include insured, immediate expenses such as emergency clinic and hospital bills."
   },
   {
     "id": "OHS-MCQ-006",
@@ -106,15 +215,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Overtime paid to temporary staff covering an injured loader belongs to which Cost Iceberg zone?",
+    "stem": "A Yanbu depot pays extra wages to temporary loaders replacing an injured driver. Where does this cost sit?",
     "options": [
-      "Visible insured Direct Cost above water",
-      "Preventive new machine upgrade budget",
-      "Hidden uninsured Indirect Cost underwater",
-      "Tax-free government grant refund fund"
+      "Below water as hidden indirect cost",
+      "Inside the planned PPE gear budget",
+      "Above water as insured direct cost",
+      "Inside the annual audit fee account"
     ],
-    "answer": 2,
-    "coaching": "Replacement staffing, training, and lost productivity are uninsured Indirect Costs."
+    "answer": 0,
+    "coaching": "Replacement wages, lost output, and retraining are hidden Indirect Costs that sit underwater and are usually uninsured."
   },
   {
     "id": "OHS-MCQ-007",
@@ -125,15 +234,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which three pillars drive companies globally to manage workplace health and safety?",
+    "stem": "Which three core reasons push logistics firms to manage health and safety strongly?",
     "options": [
-      "Marketing slogans, overtime quotas, and speed contests",
-      "Moral duty, legal compliance, and financial protection",
-      "Verbal promises, cheap tools, and skipped breaks",
-      "Insurance loopholes, unpaid fines, and luck"
+      "Speed targets, shift bonuses, and luck",
+      "Sales growth, quick loads, and low fees",
+      "Moral duty, legal rules, and cost control",
+      "Brand ads, cheap gear, and fewer audits"
     ],
-    "answer": 1,
-    "coaching": "Organizations manage OHS for Moral, Legal (HRSD), and Financial (Cost Iceberg) reasons."
+    "answer": 2,
+    "coaching": "Organizations invest in OHS for Moral (protecting people), Legal (following HRSD law), and Financial (cutting Cost Iceberg losses) reasons."
   },
   {
     "id": "OHS-MCQ-008",
@@ -144,15 +253,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A supervisor tells loaders, 'Skip the wheel check so this truck leaves early.' This reveals:",
+    "stem": "A shift lead tells drivers to skip morning brake checks so export trucks leave early. What does this reveal?",
     "options": [
-      "An ISO 45001 continuous improvement milestone",
-      "A Tier-1 Elimination engineering breakthrough today",
-      "A compliant HRSD proactive inspection habit",
-      "A negative culture putting speed over safety"
+      "A weak culture chasing speed first",
+      "A standard ISO 45001 shift routine",
+      "A strong employer care commitment",
+      "A positive proactive safety climate"
     ],
-    "answer": 3,
-    "coaching": "Prioritizing rush quotas over basic safety checks signals a toxic negative safety culture."
+    "answer": 0,
+    "coaching": "Pressuring staff to skip basic safety checks to save time signals a negative safety culture that raises accident risk."
   },
   {
     "id": "OHS-MCQ-009",
@@ -163,15 +272,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Drafting a clear corporate OHS Policy and setting a 50% trip-reduction target belongs to which PDCA phase?",
+    "stem": "Management writes the site OHS policy and sets a goal to cut slips by 50%. Which PDCA step is this?",
     "options": [
-      "The Check accident audit phase",
-      "The Act year-end review phase",
-      "The Plan strategic goal-setting phase",
-      "The reactive claim payout phase"
+      "The Check audit monitoring step",
+      "The Act management upgrade step",
+      "The Do daily site rollout step",
+      "The Plan goal and policy step"
     ],
-    "answer": 2,
-    "coaching": "Setting policy, legal registers, and measurable safety objectives is 'Plan'."
+    "answer": 3,
+    "coaching": "In ISO 45001 PDCA, the Plan stage sets safety policy, legal duties, and measurable reduction targets."
   },
   {
     "id": "OHS-MCQ-010",
@@ -182,15 +291,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Delivering hands-on induction training and fitting dock barriers belongs to which ISO 45001 PDCA stage?",
+    "stem": "Supervisors run hands-on forklift training and fit new steel dock barriers. Which PDCA step is this?",
     "options": [
-      "The Do operational implementation stage",
-      "The Plan initial boardroom policy stage",
-      "The Check statistical trend audit stage",
-      "The external insurance court-case stage"
+      "The Plan yearly target setup step",
+      "The Do daily control rollout step",
+      "The Check trend review audit step",
+      "The Act policy revision plan step"
     ],
-    "answer": 0,
-    "coaching": "Executing procedures, controls, and staff training is the 'Do' stage."
+    "answer": 1,
+    "coaching": "Putting safety controls, procedures, and staff training into daily action belongs to the Do stage of PDCA."
   },
   {
     "id": "OHS-MCQ-011",
@@ -201,15 +310,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Jubail Hub, missing two monthly eyewash signatures. What is the right safety answer?",
+    "stem": "At Jubail Hub, an inspector finds two missing eyewash check dates with no active danger. What notice fits best?",
     "options": [
-      "Expect immediate permanent port demolition",
-      "Expect a Yellow Improvement Notice deadline",
-      "Expect criminal jail sentences for clerks",
-      "Expect cash rewards from external auditors"
+      "An instant red prohibition order",
+      "A yellow improvement notice date",
+      "A full building closure mandate",
+      "A final job termination warning"
     ],
     "answer": 1,
-    "coaching": "Minor record gaps with no immediate danger trigger an Improvement Notice."
+    "coaching": "An Improvement Notice gives a clear deadline to fix minor compliance or record gaps where no immediate severe harm exists."
   },
   {
     "id": "OHS-MCQ-012",
@@ -220,15 +329,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Yanbu Cold-Store, operating a meat saw with its blade housing completely unbolted. What is the right safety answer?",
+    "stem": "In a Tabuk cold store, a cutting saw runs with its blade guard removed completely. What inspector order applies?",
     "options": [
-      "Wait fourteen days while staff cut meat",
-      "Hang a polite poster beside spinning blades",
-      "Ask insurers whether blades need bolts",
-      "Stop the saw under Red Prohibition rules"
+      "A yellow notice with thirty days",
+      "A routine annual policy memo",
+      "A short informal verbal reminder",
+      "A red prohibition stop-work order"
     ],
     "answer": 3,
-    "coaching": "Imminent risk of losing a hand or finger triggers immediate Prohibition stop-work."
+    "coaching": "Imminent risk of serious injury such as losing fingers triggers an immediate Prohibition Notice that stops work at once."
   },
   {
     "id": "OHS-MCQ-013",
@@ -239,15 +348,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Tabuk Depot, verbal claims that brakes were tested without any logbook entry. What is the right safety answer?",
+    "stem": "A depot manager claims pallet-truck brakes were tested, but no signed checklist exists. What is the compliance gap?",
     "options": [
-      "Unwritten checks fail legal HRSD audit proof",
-      "Verbal promises satisfy every ISO auditor",
-      "Written logs are optional for electric trucks",
-      "Memory replaces maintenance files during winter"
+      "No peer review of shift rosters",
+      "No policy target for cost control",
+      "No written proof for HRSD audits",
+      "No verbal briefing from drivers"
     ],
-    "answer": 0,
-    "coaching": "Without signed written records, legal compliance cannot be proven."
+    "answer": 2,
+    "coaching": "Without dated, signed inspection records, a company cannot legally prove safety checks happened during an HRSD or ISO audit."
   },
   {
     "id": "OHS-MCQ-014",
@@ -258,15 +367,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Riyadh Gateway, adopting ISO 45001 across three regional distribution warehouses. What is the right safety answer?",
+    "stem": "What is the main role of ISO 45001 when a Riyadh logistics firm already follows Saudi HRSD labor law?",
     "options": [
-      "Replaces Saudi HRSD national labor laws",
-      "Provides a structured global SMS framework",
-      "Guarantees zero hazards exist inside buildings",
-      "Eliminates all need for staff training"
+      "It builds a clear safety system",
+      "It replaces all local HRSD rules",
+      "It removes all site hazard risks",
+      "It ends regular worker inductions"
     ],
-    "answer": 1,
-    "coaching": "ISO 45001 structures safety management systematically alongside national law."
+    "answer": 0,
+    "coaching": "ISO 45001 provides a structured global Safety Management System that works alongside mandatory national laws."
   },
   {
     "id": "OHS-MCQ-015",
@@ -277,15 +386,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Jeddah Berth 4, walking every aisle at 06:00 with a hazard checklist before shifts start. What is the right safety answer?",
+    "stem": "Walking every aisle at 06:00 with a checklist before the morning shift starts is an example of:",
     "options": [
-      "Reactive counting of last month's fractures",
-      "Biological sterilization of export containers",
-      "Proactive inspection catching hazards before harm",
-      "Psychosocial disciplinary hearing for drivers"
+      "Reactive review of past claims",
+      "Proactive daily hazard checks",
+      "Statutory HRSD notice issuance",
+      "Indirect cost recovery tracking"
     ],
-    "answer": 2,
-    "coaching": "Pre-shift inspections catch hazards proactively before exposure."
+    "answer": 1,
+    "coaching": "Scheduled pre-shift inspections catch unsafe conditions proactively before workers are exposed to harm."
   },
   {
     "id": "OHS-MCQ-016",
@@ -296,15 +405,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Dammam Packing, breaking 'battery swap' into six steps to list hazards and controls first. What is the right safety answer?",
+    "stem": "A team breaks forklift battery swapping into six ordered steps to spot dangers before work begins. This process is:",
     "options": [
-      "Filing a reactive hospital compensation claim",
-      "Issuing a Red Card government shutdown",
-      "Calculating annual corporate freight revenue",
-      "Conducting a proactive Job Safety Analysis"
+      "A reactive injury cost estimate",
+      "A formal management policy note",
+      "A proactive job safety analysis",
+      "A final post-crash claim audit"
     ],
-    "answer": 3,
-    "coaching": "Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
+    "answer": 2,
+    "coaching": "Breaking a task into steps to identify hazards and controls before starting is a Job Safety Analysis (JSA)."
   },
   {
     "id": "OHS-MCQ-017",
@@ -315,15 +424,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Sudair Warehouse, high-speed reversing reach trucks sharing narrow corridors. What is the right safety answer?",
+    "stem": "Fast-reversing reach trucks sharing a narrow aisle with walking pickers belong to which hazard group?",
     "options": [
-      "Biological bacterial contamination hazard",
-      "Physical moving-vehicle workplace hazard",
-      "Psychosocial overtime burnout hazard",
-      "Chemical corrosive solvent vapor hazard"
+      "A physical moving-vehicle risk",
+      "A biological contamination risk",
+      "A psychosocial work stress risk",
+      "A chemical toxic exposure risk"
     ],
-    "answer": 1,
-    "coaching": "Moving vehicles, machinery, noise, and electricity are Physical hazards."
+    "answer": 0,
+    "coaching": "Moving vehicles, machinery, sharp edges, and electricity sit inside the Physical hazard category."
   },
   {
     "id": "OHS-MCQ-018",
@@ -334,15 +443,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Al-Kharj Yard, leaking drum of industrial paint thinner evaporating inside a closed van. What is the right safety answer?",
+    "stem": "A leaking drum releases strong paint-thinner fumes inside a closed Al-Kharj delivery van. Identify this hazard class:",
     "options": [
-      "Chemical flammable and toxic vapor hazard",
-      "Ergonomic repeated wrist bending hazard",
-      "Psychosocial unfair shift roster hazard",
-      "Mechanical moving crane hazard"
+      "A biological germ hazard class",
+      "An ergonomic lifting hazard class",
+      "A psychosocial shift hazard class",
+      "A chemical vapor hazard class"
     ],
-    "answer": 0,
-    "coaching": "Flammable/toxic solvent vapors are Chemical hazards."
+    "answer": 3,
+    "coaching": "Solvents, fuels, acids, and toxic or flammable vapors belong to the Chemical hazard category."
   },
   {
     "id": "OHS-MCQ-019",
@@ -353,15 +462,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+    "stem": "Dock staff find rat droppings and biting insects inside damp grain sacks at Jeddah Port. Identify this hazard class:",
     "options": [
-      "Ergonomic bad bending posture hazard",
-      "Electrical unsafe power box hazard",
-      "Psychosocial working alone with no support hazard",
-      "Biological germ and pest workplace hazard"
+      "An ergonomic posture risk class",
+      "A physical electrical risk class",
+      "A biological pest hazard class",
+      "A psychosocial stress risk class"
     ],
-    "answer": 3,
-    "coaching": "Rodents, insects, bacteria, and mold are Biological hazards."
+    "answer": 2,
+    "coaching": "Bacteria, viruses, mold, insects, and animal droppings fall under the Biological hazard category."
   },
   {
     "id": "OHS-MCQ-020",
@@ -372,15 +481,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. What is the right safety answer?",
+    "stem": "Overhead barcode scanners force packing staff to raise both shoulders every ten seconds. This is:",
     "options": [
-      "Chemical acid mist inhalation hazard",
-      "Biological viral infection hazard",
-      "Ergonomic workstation design hazard",
-      "Thermal molten metal splash hazard"
+      "A chemical solvent splash hazard",
+      "An ergonomic workstation hazard",
+      "A biological infection risk type",
+      "A physical traffic impact hazard"
     ],
-    "answer": 2,
-    "coaching": "Poor workstation height causing muscle strain is an Ergonomic hazard."
+    "answer": 1,
+    "coaching": "Poorly positioned workstations that force awkward posture or repeated strain create Ergonomic hazards."
   },
   {
     "id": "OHS-MCQ-021",
@@ -391,15 +500,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+    "stem": "A lone night dispatcher faces verbal abuse and twelve-hour shifts with no breaks. Which hazard class is this?",
     "options": [
-      "Psychosocial stress and harassment hazard",
-      "Biological mold spore respiratory hazard",
-      "Chemical diesel spill slip hazard",
-      "Physical unguarded blade cut hazard"
+      "An ergonomic seat height hazard",
+      "A biological dust mold hazard",
+      "A chemical acid spill hazard",
+      "A psychosocial stress hazard"
     ],
-    "answer": 0,
-    "coaching": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
+    "answer": 3,
+    "coaching": "Harassment, lone-work pressure, fatigue, and excessive workload are Psychosocial hazards."
   },
   {
     "id": "OHS-MCQ-022",
@@ -410,15 +519,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+    "stem": "Workers leave loose plastic straps and empty cartons across an unpacking walkway. Which rule is broken?",
     "options": [
-      "Substitution upgrade reducing toxic fumes",
-      "Clean-As-You-Go breach causing trip hazards",
-      "Engineering interlock isolating power lines",
-      "Compliant fire exit keep-clear protection"
+      "Practicing Clean As You Go",
+      "Using safer chemical swaps",
+      "Fitting fixed guard plates",
+      "Rotating workers by shifts"
     ],
-    "answer": 1,
-    "coaching": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+    "answer": 0,
+    "coaching": "Clean-As-You-Go removes waste right away so loose straps and cartons do not cause slips or trips."
   },
   {
     "id": "OHS-MCQ-023",
@@ -429,15 +538,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+    "stem": "A Dammam terminal builds a steel-railed footbridge over the truck exit lane. This control is best known as:",
     "options": [
-      "Weakest personal protective footwear tier",
-      "Reactive post-crash witness questioning",
-      "Biological pest control pest spraying step",
-      "Gold-standard physical vehicle-pedestrian segregation"
+      "Basic worker protective gear",
+      "Administrative warning signs",
+      "Full physical lane separation",
+      "Painted floor walkway stripes"
     ],
-    "answer": 3,
-    "coaching": "Physical bridges/barriers completely separate people from trucks."
+    "answer": 2,
+    "coaching": "Physical structures like bridges and steel barriers give the strongest segregation between vehicles and pedestrians."
   },
   {
     "id": "OHS-MCQ-024",
@@ -448,15 +557,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+    "stem": "A safety officer spots hazards across Bay 2 and lists which staff could be hurt and how. Which steps are complete?",
     "options": [
-      "Steps Four and Five of Fire Drills",
-      "Final stage of post-crash court trials",
-      "Steps One and Two of Risk Assessment",
-      "Optional marketing steps for ISO logos"
+      "Steps Four and Five of review",
+      "Steps One and Two of checking",
+      "Steps Two and Three of matrix",
+      "Steps Three and Four of filing"
     ],
-    "answer": 2,
-    "coaching": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+    "answer": 1,
+    "coaching": "In the 5-Step Risk Assessment, Step 1 identifies hazards and Step 2 identifies who might be harmed and how."
   },
   {
     "id": "OHS-MCQ-025",
@@ -467,15 +576,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+    "stem": "A Hail depot welcomes new teen summer interns onto the sorting floor. Under Step 2, how should managers treat them?",
     "options": [
-      "Assign interns solo roof skylight repairs",
-      "Treat young interns as a vulnerable group",
-      "Skip inductions so interns learn faster",
-      "Charge interns cash for reflective vests"
+      "As a higher-risk new group",
+      "As exempt from daily checks",
+      "As full senior shift leads",
+      "As covered by signboards only"
     ],
-    "answer": 1,
-    "coaching": "Young/new trainees lack hazard awareness and need extra supervision."
+    "answer": 0,
+    "coaching": "Young, new, or temporary workers are vulnerable groups in Step 2 who need closer supervision and clear inductions."
   },
   {
     "id": "OHS-MCQ-026",
@@ -486,15 +595,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+    "stem": "In a Qassim cold room, likelihood rates 2 while harm severity rates 2 on the matrix. How should supervisors act?",
     "options": [
-      "Score four inside medium scheduled risk",
-      "Score twenty inside critical stop-work risk",
-      "Score fifteen inside emergency red risk",
-      "Score zero requiring zero housekeeping"
+      "Score fifteen, stop-work danger",
+      "Score ten, high urgent shutdown",
+      "Score four, low planned action",
+      "Score zero, no controls needed"
     ],
-    "answer": 0,
-    "coaching": "2 × 2 = 4 (Medium/Low scheduled control band)."
+    "answer": 2,
+    "coaching": "Multiplying Likelihood 2 by Severity 2 gives a score of 4, which sits in the low planned-control band."
   },
   {
     "id": "OHS-MCQ-027",
@@ -505,15 +614,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+    "stem": "An unguarded loading dock edge in Medina scores Likelihood 5 and Severity 4 on the 5x5 Matrix. What does this require?",
     "options": [
-      "Score nine allowing next-month review",
-      "Score three needing zero new controls",
-      "Score twenty requiring immediate stop-work action",
-      "Score one representing tiny scratch risk"
+      "Score nine, scheduled review",
+      "Score twelve, verbal warning",
+      "Score four, routine signoff",
+      "Score twenty, stop work now"
     ],
-    "answer": 2,
-    "coaching": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+    "answer": 3,
+    "coaching": "A score of 5 x 4 = 20 falls into the critical 15–25 red band, requiring immediate stop-work controls."
   },
   {
     "id": "OHS-MCQ-028",
@@ -524,15 +633,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+    "stem": "After scoring risks, a Makkah team writes down key hazards and controls and briefs the crew. Which step is this?",
     "options": [
-      "Step One ignoring minor electrical sparks",
-      "Reactive hiding of near-miss reports",
-      "Personal protective helmet face-fitting today",
-      "Step Four recording significant assessment findings"
+      "Step One of spotting hazards",
+      "Step Four of recording results",
+      "Step Three of matrix scoring",
+      "Step Two of naming risk groups"
     ],
-    "answer": 3,
-    "coaching": "Step 4 legally records significant findings and controls."
+    "answer": 1,
+    "coaching": "Step 4 of Risk Assessment requires recording significant findings, chosen controls, and sharing them with workers."
   },
   {
     "id": "OHS-MCQ-029",
@@ -543,15 +652,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+    "stem": "A near-miss rack strike happens at Jazan Port. Re-opening the risk assessment right afterward completes which step?",
     "options": [
-      "Step Five: reviewing and updating risk controls",
-      "Step One: spotting hazards for the first time",
-      "Step Two: counting workers inside the rack zone",
-      "Step Three: scoring likelihood on the 5×5 chart"
+      "Step Five: review and update",
+      "Step One: first hazard scan",
+      "Step Two: worker group count",
+      "Step Three: base score chart"
     ],
     "answer": 0,
-    "coaching": "Incidents, near misses, or layout changes trigger Step 5 Review."
+    "coaching": "Incidents, near misses, new machines, or layout changes trigger Step 5 to review and update controls."
   },
   {
     "id": "OHS-MCQ-030",
@@ -562,15 +671,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Khobar Hub, comparing Hazard X (L5×S1=5) against Hazard Y (L3×S5=15) for urgent budget. What is the right safety answer?",
+    "stem": "Khobar Hub has limited budget. Hazard X scores L5 x S1 = 5, while Hazard Y scores L3 x S5 = 15. Which comes first?",
     "options": [
-      "Fund Hazard X first at minor score five",
-      "Fund Hazard Y first at critical score fifteen",
-      "Ignore both hazards until next winter today",
-      "Spend all funds repainting office walls today"
+      "Hazard X with minor harm score",
+      "Both equally next fiscal year",
+      "Hazard Y with major harm score",
+      "Neither until a worker claims"
     ],
-    "answer": 1,
-    "coaching": "Score 15 (potential fatality) takes immediate priority over Score 5."
+    "answer": 2,
+    "coaching": "Hazard Y carries a critical score of 15 with fatal severity potential, so it takes priority over a minor score of 5."
   },
   {
     "id": "OHS-MCQ-031",
@@ -581,15 +690,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Rack Design, storing all fast-moving heavy drums at ground level instead of 6m high. What is the right safety answer?",
+    "stem": "A warehouse stores all heavy chemical drums at floor level instead of 6-meter racks. Which control tier is this?",
     "options": [
-      "Personal protective steel-boot reliance only",
-      "Administrative poster warning below racks",
-      "Elimination of high-level falling-drum hazard",
-      "Reactive insurance claim after drops"
+      "Tier 5 personal gear reliance",
+      "Tier 1 hazard removal design",
+      "Tier 4 written policy reminder",
+      "Tier 3 fixed steel dock guard"
     ],
-    "answer": 2,
-    "coaching": "Storing heavy drums on the ground eliminates overhead drop risk (Tier 1)."
+    "answer": 1,
+    "coaching": "Moving heavy drums to floor level removes the falling-from-height hazard completely—Tier 1 Elimination."
   },
   {
     "id": "OHS-MCQ-032",
@@ -600,15 +709,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Paint Booth, switching from solvent-based stencil ink to non-toxic soy-based ink. What is the right safety answer?",
+    "stem": "A stencil bay swaps toxic solvent-based ink for safe water-based ink. Which Hierarchy tier does this apply?",
     "options": [
-      "Engineering steel guardrail installation",
-      "Personal protective ear-defender rule",
-      "Reactive hospital blood screening",
-      "Substitution replacing hazardous chemical ink"
+      "Tier 3 engineering fan hood",
+      "Tier 5 personal ear protection",
+      "Tier 4 written shift procedure",
+      "Tier 2 safer item replacement"
     ],
     "answer": 3,
-    "coaching": "Swapping toxic ink for non-toxic ink is Tier 2 Substitution."
+    "coaching": "Replacing a hazardous chemical with a much safer material is Tier 2 Substitution."
   },
   {
     "id": "OHS-MCQ-033",
@@ -619,15 +728,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Dock Edge 8, fitting automatic rising steel safety barriers across empty loading bays. What is the right safety answer?",
+    "stem": "Engineers install self-closing steel safety gates across empty loading dock bays. Which control tier is this?",
     "options": [
-      "Administrative memo reminding staff weekly",
-      "Engineering physical fall-prevention control",
-      "Personal protective hard-hat distribution",
-      "Indirect uninsured downtime accounting"
+      "Tier 3 engineering hard barrier",
+      "Tier 4 admin briefing sheets",
+      "Tier 5 personal safety harness",
+      "Tier 2 safer material change"
     ],
-    "answer": 1,
-    "coaching": "Physical dock barriers block falls automatically—Tier 3 Engineering."
+    "answer": 0,
+    "coaching": "Fixed automatic gates physically block workers from dock falls, making them a Tier 3 Engineering control."
   },
   {
     "id": "OHS-MCQ-034",
@@ -638,15 +747,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Conveyor Hall, mounting local exhaust ventilation hoods directly above soldering benches. What is the right safety answer?",
+    "stem": "A maintenance shop places exhaust hoods right over soldering benches to pull fumes away. Which control tier is this?",
     "options": [
-      "Engineering extraction removing fumes at source",
-      "Personal paper mask handout for clerks",
-      "Administrative overtime limit on Fridays",
-      "Reactive sick-day logging by HR"
+      "Tier 4 daily shift rotation",
+      "Tier 5 personal dust mask use",
+      "Tier 3 engineering air capture",
+      "Tier 1 full task cancellation"
     ],
-    "answer": 0,
-    "coaching": "Local exhaust ventilation (LEV) removes fumes physically (Tier 3 Engineering)."
+    "answer": 2,
+    "coaching": "Local exhaust ventilation physically removes harmful fumes at the source, which is Tier 3 Engineering."
   },
   {
     "id": "OHS-MCQ-035",
@@ -657,15 +766,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Welding Bay, requiring a signed Permit-to-Work checklist before any roof hot-work begins. What is the right safety answer?",
+    "stem": "Before roof welding starts, contractors must get a signed Permit-to-Work checklist. Which Hierarchy tier is this?",
     "options": [
-      "Tier 1 hazard elimination control",
-      "Tier 2 safer-material substitution control",
-      "Tier 4 administrative work-permission control",
-      "Tier 5 personal protective equipment"
+      "Tier 4 admin permit system",
+      "Tier 2 material swap control",
+      "Tier 1 hazard removal step",
+      "Tier 5 personal gear defense"
     ],
-    "answer": 2,
-    "coaching": "Permits-to-Work and checklists are Tier 4 Administrative controls."
+    "answer": 0,
+    "coaching": "Permits-to-Work, checklists, signage, and safe procedures belong to Tier 4 Administrative controls."
   },
   {
     "id": "OHS-MCQ-036",
@@ -676,15 +785,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Sorting Line, rotating packers every forty-five minutes between scanning and boxing. What is the right safety answer?",
+    "stem": "A packing line rotates staff every 45 minutes between scanning and lifting to cut strain. Which tier is this?",
     "options": [
-      "Tier 1 elimination of parcel tasks",
-      "Tier 3 engineering robotic conveyor fix",
-      "Tier 5 personal protective gear choice",
-      "Tier 4 administrative work-schedule control"
+      "Tier 1 full hazard removal",
+      "Tier 3 fixed robotic lifter",
+      "Tier 4 admin shift rotation",
+      "Tier 5 personal wrist brace"
     ],
-    "answer": 3,
-    "coaching": "Job rotation limits repetitive strain duration—an Administrative control."
+    "answer": 2,
+    "coaching": "Job rotation changes how long staff face a task rather than removing the hazard—a Tier 4 Administrative control."
   },
   {
     "id": "OHS-MCQ-037",
@@ -695,15 +804,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Grinding Bench, issuing polycarbonate impact goggles as the SOLE protection without machine shields. What is the right safety answer?",
+    "stem": "A workshop hands out safety goggles for grinding but leaves machine guards off. Why is this control weak?",
     "options": [
-      "Weakest PPE tier leaving flying sparks active",
-      "Strongest Elimination tier removing all sparks",
-      "Tier-2 Substitution of steel with rubber",
-      "Complete ISO 45001 closed-loop audit today"
+      "Elimination stops every task",
+      "PPE leaves sparks active still",
+      "Substitution shifts metal type",
+      "Engineering blocks sparks first"
     ],
-    "answer": 0,
-    "coaching": "Relying on PPE alone leaves the flying-spark hazard active if goggles fog or slip."
+    "answer": 1,
+    "coaching": "Relying only on Tier 5 PPE leaves the hazard active; if goggles slip or fog, flying sparks still hit the eyes."
   },
   {
     "id": "OHS-MCQ-038",
@@ -714,15 +823,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Forklift Fleet, wiring seat-belt and speed-governor limiters capped at 10 km/h indoors. What is the right safety answer?",
+    "stem": "All indoor forklifts are fitted with wired speed limiters capped at 10 km/h. Which control tier is this?",
     "options": [
-      "Administrative speed-limit poster on pillars",
-      "Engineering speed control working automatically",
-      "Personal protective vest worn by drivers",
-      "Reactive fine after hitting racking"
+      "Tier 4 speed warning sticker",
+      "Tier 2 electric truck swap",
+      "Tier 5 high-vis vest policy",
+      "Tier 3 built-in speed limit"
     ],
-    "answer": 1,
-    "coaching": "Mechanical speed governors cap speed physically (Tier 3 Engineering)."
+    "answer": 3,
+    "coaching": "A built-in speed governor limits speed physically without relying on driver memory—Tier 3 Engineering."
   },
   {
     "id": "OHS-MCQ-039",
@@ -733,15 +842,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At NEOM Logistics, managers wearing full PPE every time they step onto the warehouse floor. What is the right safety answer?",
+    "stem": "At NEOM Logistics, every senior manager wears a vest and boots on the warehouse floor. What does this build?",
     "options": [
-      "Wasteful spending on direct insured costs",
-      "Reactive enforcement after an HRSD fine",
-      "Visible leadership modeling positive safety culture",
-      "Bypassing administrative visitor sign-in today"
+      "Strong visible safety culture",
+      "Strict blame-based reporting",
+      "Higher insured direct claims",
+      "Lower hidden downtime losses"
     ],
-    "answer": 2,
-    "coaching": "Leaders walking the talk build authentic Safety Culture."
+    "answer": 0,
+    "coaching": "Leaders who consistently follow site safety rules model positive behavior and build authentic Safety Culture."
   },
   {
     "id": "OHS-MCQ-040",
@@ -752,15 +861,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Jeddah Cold Hub, calculating four SAR of hidden disruption for every one SAR of medical bills. What is the right safety answer?",
+    "stem": "A Jeddah depot finds that hidden disruption costs 4 SAR for every 1 SAR of medical bills. This proves:",
     "options": [
-      "Proves insurance pays all business losses",
-      "Cancels employer duties under HRSD law",
-      "Eliminates need for near-miss logs",
-      "Demonstrates the Cost Iceberg indirect ratio"
+      "Insurance covers total losses",
+      "Indirect costs dwarf medicals",
+      "Safety audits raise injuries",
+      "Direct costs exceed downtime"
     ],
-    "answer": 3,
-    "coaching": "Indirect uninsured losses regularly outweigh direct costs 4:1 or more."
+    "answer": 1,
+    "coaching": "The Cost Iceberg shows uninsured Indirect Costs often outweigh visible Direct medical costs by four to one or more."
   },
   {
     "id": "OHS-MCQ-041",
@@ -771,15 +880,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Dammam Bonded, keeping checked gas-alarm records in an indexed digital/paper binder. What is the right safety answer?",
+    "stem": "Dammam Bonded Hub stores all signed gas-sensor check logs inside an indexed binder. Why does this matter?",
     "options": [
-      "Replaces monthly physical gas-detector bump checks",
-      "Maintains clear written ISO 45001 proof for audits",
-      "Serves as a Tier 3 engineering control barrier",
-      "Removes the need for local exhaust ventilation fans"
+      "It replaces daily sensor tests",
+      "It stops every chemical leak",
+      "It acts as a physical barrier",
+      "It gives solid ISO audit proof"
     ],
-    "answer": 1,
-    "coaching": "Organized tool-check and training records prove SMS compliance."
+    "answer": 3,
+    "coaching": "Organized, signed inspection records give objective documentary proof during ISO 45001 and HRSD audits."
   },
   {
     "id": "OHS-MCQ-042",
@@ -790,15 +899,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Riyadh Dry Port, using global NEBOSH safety standards alongside Saudi HRSD law. What is the right safety answer?",
+    "stem": "Riyadh Dry Port applies global NEBOSH training methods alongside mandatory Saudi HRSD rules. What is the result?",
     "options": [
-      "Strengthens workforce competence and local compliance",
-      "Exempts depots from Saudi ministry visits",
-      "Replaces Engineering guards with textbooks",
-      "Transfers employer liability onto trainees"
+      "Zero need for machine guards",
+      "Full exemption from local law",
+      "Stronger skills and compliance",
+      "Lower duties for site bosses"
     ],
-    "answer": 0,
-    "coaching": "International frameworks (ISO 45001, NEBOSH) complement mandatory Saudi HRSD law."
+    "answer": 2,
+    "coaching": "International standards like NEBOSH and ISO 45001 strengthen staff competence while supporting national HRSD law."
   },
   {
     "id": "OHS-MCQ-043",
@@ -809,15 +918,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Container Strip, checking inside dark sea containers for shifted toppling boxes before entering. What is the right safety answer?",
+    "stem": "Before entering a dark sea container, a crew checks for shifted, leaning boxes near the doors. This is:",
     "options": [
-      "Reactive witness interview after collapse",
-      "Psychosocial team morale survey form",
-      "Proactive hazard check preventing crush injuries",
-      "Biological water purity lab test"
+      "A proactive entry risk check",
+      "A psychosocial survey step",
+      "A reactive post-crash check",
+      "A biological hygiene test"
     ],
-    "answer": 2,
-    "coaching": "Inspecting load stability before entry is proactive hazard identification."
+    "answer": 0,
+    "coaching": "Checking load stability before stepping inside identifies crush hazards proactively before injury can occur."
   },
   {
     "id": "OHS-MCQ-044",
@@ -828,15 +937,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Battery Room, providing an emergency acid-neutralizing spill kit beside charging racks. What is the right safety answer?",
+    "stem": "A charging bay mounts a neutralizing spill kit beside wet-cell batteries. Which hazard class does this address?",
     "options": [
-      "Ergonomic fix for lower-back twisting",
-      "Psychosocial fix for shift scheduling",
-      "Elimination of electric reach trucks",
-      "Preparedness control for chemical spill hazards"
+      "An ergonomic twisting hazard",
+      "A chemical corrosive hazard",
+      "A physical impact zone hazard",
+      "A psychosocial stress hazard"
     ],
-    "answer": 3,
-    "coaching": "Acid spill kits target Chemical hazards."
+    "answer": 1,
+    "coaching": "Battery acid can burn skin and damage floors, so neutralizing spill kits prepare crews for a Chemical hazard."
   },
   {
     "id": "OHS-MCQ-045",
@@ -847,15 +956,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Lone Night Guard, equipping lone warehouse patrollers with automatic man-down check-in radios. What is the right safety answer?",
+    "stem": "Night patrollers working alone carry auto check-in radios that alert dispatch if someone falls. This protects:",
     "options": [
-      "Protects lone workers identified in Step Two",
-      "Eliminates perimeter security fencing needs today",
-      "Increases 5×5 severity scores to twenty-five",
-      "Replaces fire extinguishers across bays today"
+      "Dock edges from heavy rain",
+      "Site fences from truck hits",
+      "Audit binders from data loss",
+      "Lone staff noted in Step Two"
     ],
-    "answer": 0,
-    "coaching": "Lone workers are a vulnerable group needing reliable check-in safeguards."
+    "answer": 3,
+    "coaching": "Lone workers face extra risk if injured without help nearby, making them a vulnerable group noted in Step 2."
   },
   {
     "id": "OHS-MCQ-046",
@@ -866,15 +975,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Rack Repair, dropping Likelihood from 4 down to 1 after bolting steel column guards (Severity 4). What is the right safety answer?",
+    "stem": "Steel rack guards lower collision Likelihood from 4 down to 1 while Severity stays at 4. How does the 5x5 score change?",
     "options": [
-      "Raises risk score from sixteen to twenty",
-      "Drops risk score from sixteen down to four",
-      "Eliminates forklifts from the building today",
-      "Leaves the risk score stuck at sixteen"
+      "It drops from sixteen to four",
+      "It rises from sixteen to twenty",
+      "It drops from twenty to eight",
+      "It stays unchanged at sixteen"
     ],
-    "answer": 1,
-    "coaching": "4×4=16 drops to 1×4=4 once Engineering guards reduce collision likelihood."
+    "answer": 0,
+    "coaching": "Before guards, 4 x 4 = 16 (High/Critical); after guards cut likelihood, 1 x 4 = 4 (Low/Planned)."
   },
   {
     "id": "OHS-MCQ-047",
@@ -885,15 +994,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Mezzanine Chute, replacing manual stair carrying of cartons with an enclosed gravity slide chute. What is the right safety answer?",
+    "stem": "A mezzanine adds an enclosed box chute so staff stop carrying heavy parcels down stairs. What is the key benefit?",
     "options": [
-      "Adds administrative stair-walking posters today",
-      "Requires thicker gloves on stairwells",
-      "Increases reactive injury claim filings",
-      "Eliminates stair-carrying slip and strain risk"
+      "It adds printed stair warnings",
+      "It removes manual stair carrying",
+      "It splits stairs into narrow lanes",
+      "It requires thicker work gloves"
     ],
-    "answer": 3,
-    "coaching": "Enclosed chutes remove manual stair-carrying hazards at high Hierarchy tiers."
+    "answer": 1,
+    "coaching": "Using a mechanical chute removes manual stair carrying, lowering slip and strain risks at a high Hierarchy tier."
   },
   {
     "id": "OHS-MCQ-048",
@@ -904,15 +1013,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Chemical Store, combining locked ventilated cabinets (Engineering) with trained sign-out rules (Admin). What is the right safety answer?",
+    "stem": "A chemical store uses locked vented cabinets (Engineering) plus trained sign-out logs (Admin). This shows:",
     "options": [
-      "Redundant waste of warehouse safety funds",
-      "Illegal replacement of HRSD regulations",
-      "Layered Safe System of Work teamwork",
-      "Pure reliance on last-resort PPE"
+      "Wasted overlap in spending",
+      "Last-resort reliance on gear",
+      "Layered safe system controls",
+      "Weak hazard control pairing"
     ],
     "answer": 2,
-    "coaching": "Pairing Engineering hardware with Administrative rules creates robust strong layered protection."
+    "coaching": "Combining Engineering hardware with Administrative rules creates a layered Safe System of Work if one layer slips."
   },
   {
     "id": "OHS-MCQ-049",
@@ -923,15 +1032,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Dock Ramp 1, driver reports a loose brake pedal before starting shift and mechanic locks it out. What is the right safety answer?",
+    "stem": "A driver spots a soft brake pedal during pre-shift checks and mechanics lock the truck out. This action:",
     "options": [
-      "Prevents an accident by acting on hazard early",
-      "Counts as a lost-time reportable fatality today",
-      "Violates production targets under ISO 45001 today",
-      "Creates an uninsured indirect legal fine today"
+      "Counts as a lost-time injury",
+      "Prevents harm via early action",
+      "Breaks the ISO 45001 Plan step",
+      "Creates an indirect delay cost"
     ],
-    "answer": 0,
-    "coaching": "Reporting defects pre-shift stops hazards before they become accidents."
+    "answer": 1,
+    "coaching": "Acting on a reported defect before the shift starts prevents an accident instead of reacting after harm occurs."
   },
   {
     "id": "OHS-MCQ-050",
@@ -942,15 +1051,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Quarterly Audit, finding trip rates rose 20% in Check stage and adding cord-reels in Act stage. What is the right safety answer?",
+    "stem": "A quarterly audit spots a 20% rise in cable trips (Check), so teams fit spring cord reels (Act). This demonstrates:",
     "options": [
-      "Reactive fault-finding to fire night cleaners",
-      "Closed-loop PDCA continuous safety improvement",
-      "Substitution of electricity with diesel lamps",
-      "Bypassing Step Four written documentation"
+      "Reactive blame after a fall",
+      "Step Four record filing gaps",
+      "Tier 2 safer item substitution",
+      "Closed-loop PDCA upgrade step"
     ],
-    "answer": 1,
-    "coaching": "Using Check data to drive Act system upgrades completes the PDCA loop."
+    "answer": 3,
+    "coaching": "Using Check audit findings to drive targeted Act fixes closes the ISO 45001 PDCA loop for continuous improvement."
   },
   {
     "id": "OHS-MCQ-001",
@@ -961,15 +1070,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why is PPE always classified as the final defense rather than the first choice?",
+    "stem": "Why does the hierarchy of controls place PPE as the last layer of protection?",
     "options": [
-      "It protects one wearer without removing hazards",
-      "It eliminates dangerous energy across entire halls",
-      "It works automatically when left inside lockers",
-      "It costs more than redesigning warehouse floors"
+      "It removes dangerous energy across the bay",
+      "It shields only the wearer from risk",
+      "It locks moving machinery behind guards",
+      "It replaces permits for routine tasks"
     ],
-    "answer": 0,
-    "coaching": "PPE leaves the hazard present and fails immediately if unworn or damaged."
+    "answer": 1,
+    "coaching": "PPE leaves the hazard active in the room and fails the moment it slips, tears, or goes unworn."
   },
   {
     "id": "OHS-MCQ-002",
@@ -980,15 +1089,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A bearded loader needs respiratory protection inside a solvent-vapor mixing bay. Which gear works safely?",
+    "stem": "A bearded loader mixes solvent coatings inside a Riyadh workshop. Which respirator protects safely?",
     "options": [
-      "Tight half-mask relying on bare-skin rubber seal",
-      "Loose-hood powered air respirator needing no face seal",
-      "Thin paper dust mask tied over beard",
-      "Cotton neck scarf dipped in cold water"
+      "Tight half-mask with a rubber cheek seal",
+      "Tight full-face mask over thick stubble",
+      "Disposable dust mask tied at the chin",
+      "Loose powered hood with no skin seal"
     ],
-    "answer": 1,
-    "coaching": "Tight-fitting masks leak over beards; powered air-purifying hoods (PAPR) protect without a skin seal."
+    "answer": 3,
+    "coaching": "Facial hair breaks the seal of tight-fitting respirators, so bearded workers need a loose-fitting PAPR hood."
   },
   {
     "id": "OHS-MCQ-003",
@@ -999,15 +1108,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which hand protection prevents cuts when strapping sharp steel cargo bands?",
+    "stem": "Which gloves guard hands against deep cuts when strapping sharp steel bands at Jeddah Port?",
     "options": [
-      "Thin disposable latex medical exam gloves",
-      "Wet cotton kitchen mittens without grip",
-      "Cut-resistant Kevlar or heavy leather gauntlets",
-      "Loose wool winter gloves near rollers"
+      "Cut-resistant Kevlar gloves",
+      "Thin nitrile splash-work gloves",
+      "Insulated live-switch gloves",
+      "Cotton light-sorting liners"
     ],
-    "answer": 2,
-    "coaching": "Match glove material directly to the hazard: cut-resistant gloves for sharp steel edges."
+    "answer": 0,
+    "coaching": "Always match glove material to the exact hazard, using cut-resistant gloves for sharp steel strapping."
   },
   {
     "id": "OHS-MCQ-004",
@@ -1018,15 +1127,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Safety footwear worn inside pallet handling bays must feature:",
+    "stem": "Safety boots worn inside busy pallet-loading bays should always include which feature?",
     "options": [
-      "Smooth leather dress soles for fast sliding",
-      "Open-toe ventilation straps for summer air",
-      "Soft canvas tops without midsole protection",
-      "Steel or composite toe-caps plus slip-resistant soles"
+      "Smooth leather soles for turning",
+      "Open vents for summer airflow",
+      "Toe-caps and anti-slip soles",
+      "Soft canvas uppers without shanks"
     ],
-    "answer": 3,
-    "coaching": "Protective toe-caps and anti-slip soles guard against dropped pallets and oily floors."
+    "answer": 2,
+    "coaching": "Steel or composite toe-caps block crushing loads, and anti-slip soles prevent falls on oily dock floors."
   },
   {
     "id": "OHS-MCQ-005",
@@ -1037,15 +1146,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When grinding rust off container Twist-Locks, which eye/face PPE protects against high-speed metal shards?",
+    "stem": "When grinding rust off container locks at Dammam terminal, which eye protection is best?",
     "options": [
-      "Impact-rated goggles paired with full face shield",
-      "Standard tinted sunglasses from truck cabs",
-      "Thin reading glasses without side shields",
-      "Paper surgical masks pulled near cheekbones"
+      "Dark shaded lenses meant for outdoor sun",
+      "Impact goggles paired with a face shield",
+      "Basic reading glasses with open sides",
+      "Chemical splash goggles without a visor"
     ],
-    "answer": 0,
-    "coaching": "High-energy flying particles require impact-rated sealed eye and face protection."
+    "answer": 1,
+    "coaching": "High-speed metal sparks and shards demand impact-rated goggles together with a full face shield."
   },
   {
     "id": "OHS-MCQ-006",
@@ -1056,15 +1165,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Spraying water onto burning wooden pallets puts out the fire primarily by:",
+    "stem": "Spraying water onto burning wooden pallets breaks the Fire Triangle mostly by:",
     "options": [
-      "Starving surrounding air of nitrogen gas",
-      "Conducting electrical sparks into steel racks",
-      "Cooling burning wood below ignition temperature",
-      "Adding chemical fuel across dry floors"
+      "Cooling fuel below its ignition point",
+      "Smothering flames to block room oxygen",
+      "Starving flames of nearby wood supply",
+      "Breaking a hot chemical flame chain"
     ],
-    "answer": 2,
-    "coaching": "Water absorbs massive heat, breaking the Heat side of the Fire Triangle (Cooling)."
+    "answer": 0,
+    "coaching": "Water absorbs heat quickly from burning wood, breaking the Heat leg of the Fire Triangle."
   },
   {
     "id": "OHS-MCQ-007",
@@ -1075,15 +1184,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Cardboard cartons and wooden pallets burning in Aisle 2 belong to which Fire Class?",
+    "stem": "Cardboard cartons and wooden pallets catch fire in Aisle 2. Which fire class applies?",
     "options": [
-      "Class B flammable liquid fuel fire",
-      "Class A solid ordinary material fire",
-      "Class C pressurized flammable gas fire",
-      "Class D reactive burnable metal fire"
+      "Class B flammable liquids",
+      "Class C pressurized gases",
+      "Class F cooking-oil fires",
+      "Class A solid materials"
     ],
-    "answer": 1,
-    "coaching": "Wood, paper, cloth, and cardboard are Class A solid fires."
+    "answer": 3,
+    "coaching": "Ordinary solid combustibles like wood, paper, and cardboard belong to Class A fires."
   },
   {
     "id": "OHS-MCQ-008",
@@ -1094,15 +1203,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Spilled petrol and solvent paint burning in a maintenance tray belong to which Fire Class?",
+    "stem": "Spilled diesel and solvent paint ignite inside a maintenance tray. Which fire class applies?",
     "options": [
-      "Class A solid timber pallet fire",
-      "Class F deep-fat kitchen fryer fire",
-      "Biological organic compost heat",
-      "Class B flammable liquid fire"
+      "Class A ordinary solid fire",
+      "Class D reactive metal fire",
+      "Class B flammable liquid fire",
+      "Class F kitchen fryer oil fire"
     ],
-    "answer": 3,
-    "coaching": "Flammable liquids (petrol, diesel, oil, solvents) are Class B fires."
+    "answer": 2,
+    "coaching": "Flammable liquids such as petrol, diesel, oils, and paint solvents belong to Class B fires."
   },
   {
     "id": "OHS-MCQ-009",
@@ -1113,15 +1222,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which extinguisher color code safely fights BOTH Class A wood fires and Class B diesel puddle fires?",
+    "stem": "Which fire extinguisher handles BOTH burning wood pallets and spilled diesel?",
     "options": [
-      "Red-label pure water fire extinguisher",
-      "Black-label CO2 gas fire extinguisher",
-      "Cream-label AFFF foam fire extinguisher",
-      "Yellow-label wet chemical fire extinguisher"
+      "Cream-label AFFF foam",
+      "Red-label pure water",
+      "Black-label CO2 unit",
+      "Yellow wet chemical"
     ],
-    "answer": 2,
-    "coaching": "Cream-label Foam smothers Class B liquids and cools Class A solids."
+    "answer": 0,
+    "coaching": "Cream-label foam cools Class A solids and blankets Class B liquids to seal out oxygen."
   },
   {
     "id": "OHS-MCQ-010",
@@ -1132,15 +1241,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In the PASS fire-extinguisher sequence, what does the final 'S' instruct you to do?",
+    "stem": "A worker pulls the pin, aims low, and squeezes the handle on a bin fire. What comes next?",
     "options": [
-      "Sweep nozzle side-to-side across fire base",
-      "Spray straight upward into ceiling smoke",
-      "Spin cylinder around before pulling pin",
-      "Stand ten meters away behind closed doors"
+      "Spray upward into smoke",
+      "Step closer near flames",
+      "Shake tank before bursts",
+      "Sweep nozzle at the base"
     ],
-    "answer": 0,
-    "coaching": "Pull, Aim at base, Squeeze, and Sweep side to side across the base of flames."
+    "answer": 3,
+    "coaching": "The final 'S' in PASS is Sweep: move the nozzle side to side across the base of the flames."
   },
   {
     "id": "OHS-MCQ-011",
@@ -1151,15 +1260,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (WMS Server Rack): arcing 220V power supply smoking inside an enclosed IT room. What is the right safety rule?",
+    "stem": "Smoke pours from an arcing 220V UPS unit inside a closed Yanbu IT room. Which action is safest?",
     "options": [
-      "Spray Red-label water straight into servers",
-      "Use Black-label CO2 after cutting breaker power",
-      "Throw wet mop buckets across circuit boards",
-      "Lock yourself inside server room without exit"
+      "Spray water at the rack",
+      "Coat live vents in foam",
+      "Cut power, use black CO2",
+      "Use yellow wet chemical"
     ],
-    "answer": 1,
-    "coaching": "Black CO2 is does not carry electricity and mess left behind-free for live electrical equipment."
+    "answer": 2,
+    "coaching": "Isolating power reduces shock risk, and black-label CO2 extinguishes electrical fires without messy residue."
   },
   {
     "id": "OHS-MCQ-012",
@@ -1170,15 +1279,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Small Bin Fire): rule deciding whether a worker may use a portable extinguisher or evacuate immediately. What is the right safety rule?",
+    "stem": "When may a trained worker fight a bin fire using a portable extinguisher instead of leaving?",
     "options": [
-      "Fight roaring ceiling fires alone in thick smoke",
-      "Empty three powder cylinders inside dark rooms",
-      "Wait for manager email approval before leaving the building",
-      "Fight only tiny fires with clear exit behind"
+      "Small flames, clear exit path",
+      "Thick smoke along bay walls",
+      "Flames climbing pallet racks",
+      "Gas bottles beside the bin"
     ],
-    "answer": 3,
-    "coaching": "Never fight a fire if smoke fills the room or flames threaten your exit route."
+    "answer": 0,
+    "coaching": "Only tackle small, early fires when you have a safe escape path directly behind you."
   },
   {
     "id": "OHS-MCQ-013",
@@ -1189,15 +1298,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (North Escape Door): direction a legal warehouse emergency fire exit door must swing. What is the right safety rule?",
+    "stem": "Which way must a warehouse emergency exit door open along the main escape route?",
     "options": [
-      "Swing outward in direction of escaping crowd",
-      "Slide downward requiring two heavy padlocks",
-      "Swing inward against pushing panicked crowds",
-      "Revolve slowly allowing one person per minute"
+      "Inward against the escaping crowd",
+      "Outward toward the path of escape",
+      "Upward on a powered steel shutter",
+      "Sideways with a keyed thumb lock"
     ],
-    "answer": 0,
-    "coaching": "Outward-opening push-bar doors prevent crush jams during evacuations."
+    "answer": 1,
+    "coaching": "Outward-opening doors with push bars stop crushing crowds from jamming the exit during an evacuation."
   },
   {
     "id": "OHS-MCQ-014",
@@ -1208,15 +1317,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Assembly Point B): why nobody may drive home during a fire alarm before the Fire Warden's roll-call. What is the right safety rule?",
+    "stem": "During an alarm at Assembly Point B, why must nobody drive home before roll-call finishes?",
     "options": [
-      "HRSD charges parking fees during fire drills",
-      "Missing staff trigger dangerous rescue searches inside",
-      "Wardens hand out overtime cheques outside",
-      "Cars block sprinkler pipes fifty meters away"
+      "Gate guards lose the vehicle barrier",
+      "Wardens must lock internal fire doors",
+      "Alarms stay muted until cars move out",
+      "Missing names send crews back inside"
     ],
-    "answer": 1,
-    "coaching": "Unaccounted workers may be thought to be trapped inside, risking firefighters' lives."
+    "answer": 3,
+    "coaching": "Unaccounted staff make rescuers assume someone is trapped inside, putting firefighters in needless danger."
   },
   {
     "id": "OHS-MCQ-015",
@@ -1227,15 +1336,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Mezzanine Lift): using electric freight or passenger elevators during an active warehouse fire alarm. What is the right safety rule?",
+    "stem": "The fire alarm rings while a clerk stands near the mezzanine lift in Riyadh. What should they do?",
     "options": [
-      "Recommended so managers reach ground faster today",
-      "Allowed whenever carrying heavy laptop bags today",
-      "Strictly forbidden due to power failure and smoke shafts",
-      "Mandatory for visitors wearing safety boots today"
+      "Take stairs, never the lift",
+      "Share the lift with managers",
+      "Use lifts during lobby smoke",
+      "Ride lifts with heavy cartons"
     ],
-    "answer": 2,
-    "coaching": "Elevators fail or open onto fire floors; always use protected fire stairs."
+    "answer": 0,
+    "coaching": "Elevators can lose power or open onto a burning floor, so always evacuate using protected fire stairs."
   },
   {
     "id": "OHS-MCQ-016",
@@ -1246,15 +1355,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Annual Fire Drill): running timed unannounced evacuation drills every quarter across all shifts. What is the right safety rule?",
+    "stem": "What is the main benefit of holding timed evacuation drills every quarter across all shifts?",
     "options": [
-      "Replaces monthly smoke-alarm sounder tests",
-      "Cancels required extinguisher tag checks",
-      "Replaces written fire evacuation plans",
-      "Builds fast calm evacuation habits"
+      "Replaces weekly sounder checks",
+      "Cancels monthly cylinder checks",
+      "Builds calm, fast roll-call exits",
+      "Replaces updating floor maps"
     ],
-    "answer": 3,
-    "coaching": "Regular drills test alarm how well everyone hears the alarm, exit clarity, and roll-call speed."
+    "answer": 2,
+    "coaching": "Regular drills test alarm audibility, exit speed, and roll-call accuracy under realistic shift conditions."
   },
   {
     "id": "OHS-MCQ-017",
@@ -1265,15 +1374,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Dock 4 Crush): loader suffers a bleeding leg fracture under a fallen crate while traffic still moves nearby. What is the right safety rule?",
+    "stem": "A heavy crate traps a loader's bleeding leg in Dock 4 while forklifts still drive past. What comes first?",
     "options": [
-      "Measure pallet dimensions for insurance forms first",
-      "Stop aisle traffic and give fast first aid",
-      "Call five witnesses into a group debate",
-      "Sweep broken crate slats into trash bins"
+      "Measure pallet marks on the bay",
+      "Pull driver logs from the desk",
+      "Gather staff into one briefing",
+      "Stop traffic and give first aid"
     ],
-    "answer": 1,
-    "coaching": "Rescuer safety and first aid for the injured worker always come first."
+    "answer": 3,
+    "coaching": "Controlling ongoing danger and treating the injured worker always come before evidence collection."
   },
   {
     "id": "OHS-MCQ-018",
@@ -1284,15 +1393,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Scene Tape): stretching red barrier tape around Bay 7 right after paramedics depart with the injured person. What is the right safety rule?",
+    "stem": "Right after paramedics leave Bay 7, a supervisor runs red barrier tape around the area. Why?",
     "options": [
-      "Preserves easy-to-lose 4 P's scene evidence",
-      "Signals cleaners to mop hydraulic oil fast",
-      "Allows forklifts to resume loading inside Bay 7",
-      "Cancels legal Saudi HRSD accident reporting duties"
+      "Starts oil-spill cleanup work",
+      "Saves 4 P's scene evidence",
+      "Opens lanes for forklift runs",
+      "Marks pallets for rack repair"
     ],
-    "answer": 0,
-    "coaching": "Cordoning freezes Position and Parts evidence before disturbance."
+    "answer": 1,
+    "coaching": "Cordoning protects Position and Parts evidence so facts remain accurate for the investigation."
   },
   {
     "id": "OHS-MCQ-019",
@@ -1303,15 +1412,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (4 P's Check): bagging a cracked hydraulic relief valve removed from a tipped mobile crane. What is the right safety rule?",
+    "stem": "Bagging and tagging a cracked hydraulic valve from a tipped crane records which 4 P's category?",
     "options": [
-      "Captures spoken People eyewitness evidence",
-      "Archives digital Paper roster evidence",
-      "Replaces government safety inspection",
-      "Preserves physical Parts hardware evidence"
+      "People evidence from witness notes",
+      "Position evidence from crash marks",
+      "Parts evidence from the failed item",
+      "Paper evidence from service records"
     ],
-    "answer": 3,
-    "coaching": "Broken mechanical components belong to 'Parts' in the 4 P's."
+    "answer": 2,
+    "coaching": "Broken mechanical components and damaged equipment belong to the 'Parts' group of the 4 P's."
   },
   {
     "id": "OHS-MCQ-020",
@@ -1322,15 +1431,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (4 P's Check): exporting WMS scanner timestamps, JSA sheets, and driver license expiry logs. What is the right safety rule?",
+    "stem": "Exporting WMS scan timestamps and driver permit expiry logs gathers which 4 P's category?",
     "options": [
-      "Measures Position floor skid distances",
-      "Tests Parts steel metal strength",
-      "Secures Paper documentary compliance evidence",
-      "Eliminates witness interview steps"
+      "Paper evidence showing dated logs",
+      "Parts evidence showing worn bolts",
+      "Position evidence showing skid gaps",
+      "People evidence showing staff views"
     ],
-    "answer": 2,
-    "coaching": "Logs, permits, timestamps, and certificates are 'Paper' evidence."
+    "answer": 0,
+    "coaching": "Digital logs, permits, checklists, and training files all fall under 'Paper' evidence."
   },
   {
     "id": "OHS-MCQ-021",
@@ -1341,15 +1450,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Witness Room): starting an eyewitness talk by reassuring the picker 'We are fixing the process, not blaming people'. What is the right safety rule?",
+    "stem": "Before asking questions, a lead tells a picker the review fixes the process rather than blaming staff. Why?",
     "options": [
-      "Builds trust for honest fact-finding recall",
-      "Violates strict HRSD disciplinary rules",
-      "Encourages staff to invent false stories",
-      "Replaces physical scene photographs today"
+      "Slows down official log filing",
+      "Builds trust for honest recall",
+      "Shifts fault onto shift peers",
+      "Replaces checking site cameras"
     ],
-    "answer": 0,
-    "coaching": "Psychological safety ensures witnesses reveal true real work-system problems."
+    "answer": 1,
+    "coaching": "A blame-free start lowers fear so witnesses share honest facts about how the work actually happened."
   },
   {
     "id": "OHS-MCQ-022",
@@ -1360,15 +1469,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Interview Prompt): asking 'What did the dashboard display right before the brakes locked?'. What is the right safety rule?",
+    "stem": "\"What did the dashboard display right before the brakes locked?\" Which interview question type is this?",
     "options": [
-      "Biased leading question forcing false guilt",
-      "Neutral open question ask foring exact facts",
-      "Closed threat shutting down witness cooperation",
-      "Irrelevant personal gossip outside OHS scope"
+      "Leading question pushing blame",
+      "Closed yes-or-no reply question",
+      "Blaming question pressuring staff",
+      "Neutral open fact question"
     ],
-    "answer": 1,
-    "coaching": "What/How/Describe questions gather clean factual detail."
+    "answer": 3,
+    "coaching": "Open questions starting with What, How, or Describe let witnesses explain exact facts in their own words."
   },
   {
     "id": "OHS-MCQ-023",
@@ -1379,15 +1488,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Causal Layer): a wet mop patch left unmarked at 09:15 that made a visitor slip. What is the right safety rule?",
+    "stem": "A wet mop patch left unmarked at 09:15 makes a visitor slip inside the hub. That wet floor is:",
     "options": [
-      "Deep organizational five-year budget root cause",
-      "Mandatory blue PPE circular sign rule",
-      "Long-term long-term vibration HAVS illness",
-      "Immediate unsafe condition symptom on floor"
+      "Immediate unsafe floor hazard",
+      "Deep management root cause gap",
+      "Closed preventive action note",
+      "Dated staff induction record"
     ],
-    "answer": 3,
-    "coaching": "The wet unmarked floor is the Immediate Cause."
+    "answer": 0,
+    "coaching": "The unmarked wet floor directly triggered the slip, making it the Immediate Cause."
   },
   {
     "id": "OHS-MCQ-024",
@@ -1398,15 +1507,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Causal Layer): discovering cleaners never received wet-floor cones because procurement cut safety supplies. What is the right safety rule?",
+    "stem": "Cleaners lacked wet-floor cones because purchasing stopped buying safety gear last quarter. That decision is:",
     "options": [
-      "Immediate physical slip impact event",
-      "Direct insured ambulance invoice bill",
-      "Underlying management system Root Cause",
-      "Class A solid burnable fire fuel"
+      "An immediate unsafe floor act",
+      "A minor spill housekeeping gap",
+      "A management system root cause",
+      "A witness memory recall lapse"
     ],
     "answer": 2,
-    "coaching": "Procurement cutting safety cones is the systemic Root Cause."
+    "coaching": "Cutting safety supply budgets is an underlying management failure, so it is the Root Cause."
   },
   {
     "id": "OHS-MCQ-025",
@@ -1417,15 +1526,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (5-Whys Chain): stopping an investigation at Why #1 ('Worker dropped box') and closing the file. What is the right safety rule?",
+    "stem": "Closing a 5-Whys form at Why #1 (\"Worker dropped the box\") causes what outcome?",
     "options": [
-      "Satisfies ISO 45001 root-cause excellence today",
-      "Leaves system flaws active causing repeat injuries",
-      "Eliminates ergonomic lifting risks permanently today",
-      "Reduces uninsured indirect costs to zero"
+      "Preventive fixes close ahead of time",
+      "Root-cause audits pass without flags",
+      "Near-miss counts drop to zero fast",
+      "System flaws stay active for repeats"
     ],
-    "answer": 1,
-    "coaching": "Stopping at 'worker error' fixes nothing and guarantees the same accident happening again."
+    "answer": 3,
+    "coaching": "Stopping at the first surface error misses the real system cause, so the same incident happens again."
   },
   {
     "id": "OHS-MCQ-026",
@@ -1436,15 +1545,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (CAPA Quality): writing 'Warehouse Manager installs convex mirror at Aisle 6 corner by Monday 12:00'. What is the right safety rule?",
+    "stem": "\"Site Lead mounts a convex mirror at Aisle 6 corner by Monday 12:00.\" Why is this strong CAPA?",
     "options": [
-      "Meets SMART Specific, Owned, Time-bound rules",
-      "Fails SMART due to vague unowned wording",
-      "Represents reactive blaming and punishing today",
-      "Substitutes electric trucks for diesel"
+      "Vague target lacking due date",
+      "Clear fix, owner, and deadline",
+      "Blame note on forklift drivers",
+      "Quick patch hiding root cause"
     ],
-    "answer": 0,
-    "coaching": "Specific action + Named Owner + Exact Deadline = SMART CAPA."
+    "answer": 1,
+    "coaching": "Strong SMART CAPA statements name the exact fix, one accountable owner, and a clear completion date."
   },
   {
     "id": "OHS-MCQ-027",
@@ -1455,15 +1564,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Chronic Exposure): forklift mechanic developing work skin rash after years of bare-hand degreasing. What is the right safety rule?",
+    "stem": "A mechanic gets a chronic skin rash after years of bare-hand degreasing. Which category fits best?",
     "options": [
-      "Sudden acute Occupational Safety fall trauma",
-      "Psychosocial shift-handover conflict mode",
-      "Long-term Occupational Health skin illness",
-      "Class C flammable gas leak incident"
+      "Chronic occupational illness",
+      "Acute workplace safety injury",
+      "Sudden dock slip-fall trauma",
+      "Brief loud-noise ear ringing"
     ],
-    "answer": 2,
-    "coaching": "Gradual chemical skin rash is an Occupational Health illness."
+    "answer": 0,
+    "coaching": "Slowly developing illnesses from repeated chemical exposure are Occupational Health conditions."
   },
   {
     "id": "OHS-MCQ-028",
@@ -1474,15 +1583,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (LITE Factor L): checking whether a 28 kg carton has shifting liquid inside or sharp un-grippable edges. What is the right safety rule?",
+    "stem": "Checking if a 28 kg drum has shifting liquid or weak side grips assesses which LITE letter?",
     "options": [
-      "Assessing lighting inside Environment only",
-      "Testing Fire Warden evacuation roll-calls",
-      "Checking CO2 extinguisher horn frost",
-      "Assessing the Load factor inside LITE"
+      "Individual: skill and stamina",
+      "Task: twist, bend, and height",
+      "Load: weight, grip, and shift",
+      "Environment: floor and lights"
     ],
-    "answer": 3,
-    "coaching": "Weight, stability, center of gravity, and handles belong to 'Load'."
+    "answer": 2,
+    "coaching": "In LITE manual handling, weight, stability, edges, and handles belong to the Load factor."
   },
   {
     "id": "OHS-MCQ-029",
@@ -1493,15 +1602,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (LITE Factor E): checking for uneven dock plates, poor lighting, and cramped headroom before lifting. What is the right safety rule?",
+    "stem": "Checking for uneven dock plates, dim lights, and tight headroom assesses which LITE letter?",
     "options": [
-      "Assessing the Environment factor inside LITE",
-      "Assessing only worker age under Individual",
-      "Running a 5-Whys post-fire tribunal",
-      "Applying PASS to electrical fires"
+      "Individual: age and fitness level",
+      "Environment: floor, space, light",
+      "Load: weight and shifting liquid",
+      "Task: reach distance and speed"
     ],
-    "answer": 0,
-    "coaching": "Floor condition, space, lighting, and temperature are 'Environment'."
+    "answer": 1,
+    "coaching": "Surface quality, lighting, clearance, and temperature belong to the Environment factor in LITE."
   },
   {
     "id": "OHS-MCQ-030",
@@ -1512,15 +1621,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Safe Spine Lift): bending knees, keeping back naturally straight, and holding the carton tight against the waist. What is the right safety rule?",
+    "stem": "A loader bends both knees, keeps the spine neutral, and hugs a box near the waist. This shows:",
     "options": [
-      "High-risk straight-leg bent-back lift",
-      "Safe ergonomic lifting method",
-      "Guaranteed trigger for slipped lower back",
-      "Substitute for mechanical forklifts on 500kg"
+      "Twisted lift straining lower back",
+      "Over-reach pull hurting shoulders",
+      "Straight-leg bend raising load",
+      "Safe posture protecting the spine"
     ],
-    "answer": 1,
-    "coaching": "Close waist load + leg drive protects lower back."
+    "answer": 3,
+    "coaching": "Driving upward with the legs while keeping the load close to the waist protects the lower back."
   },
   {
     "id": "OHS-MCQ-031",
@@ -1531,15 +1640,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (August Apron): scheduling shaded AC cool-down breaks and chilled electrolyte stations during 44°C afternoons. What is the right safety rule?",
+    "stem": "Scheduling shaded AC rest breaks and chilled water during 44°C August apron shifts in Jeddah is:",
     "options": [
-      "Reactive post-collapse hospital billing step",
-      "Class B foam fire-suppression technique",
-      "Proactive administrative & welfare heat-stress control",
-      "HAVS power-tool vibration damping fix"
+      "Planned administrative control",
+      "Heat-stroke emergency response",
+      "Mechanical load-lifting device",
+      "Acoustic noise-barrier panel"
     ],
-    "answer": 2,
-    "coaching": "Work-rest cycles, shade/AC, and hydration prevent heat illness."
+    "answer": 0,
+    "coaching": "Planned work-rest cycles, cool shade, and hydration prevent heat illness before symptoms start."
   },
   {
     "id": "OHS-MCQ-032",
@@ -1550,15 +1659,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slurs. What is the right safety rule?",
+    "stem": "A driver stops sweating, looks confused, and has hot dry skin on a 45°C dock. First action?",
     "options": [
-      "Heat cramps—stretch legs and drink salted water",
-      "Heat exhaustion—rest in shade and sip water",
-      "Mild dehydration—move inside and take ten minutes",
-      "Heat stroke emergency—call 997 and cool fast"
+      "Give salty water for cramps",
+      "Rest briefly inside the van",
+      "Call 997 and cool quickly",
+      "Stretch legs and resume work"
     ],
-    "answer": 3,
-    "coaching": "Dry hot skin + confusion = life-threatening Heat Stroke."
+    "answer": 2,
+    "coaching": "Hot dry skin with confusion signals life-threatening heat stroke, requiring 997 and rapid cooling immediately."
   },
   {
     "id": "OHS-MCQ-033",
@@ -1569,15 +1678,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Compressor Bay): fitting rubber anti-vibration mounts and sound-blocking panels that drop hall noise from 91 dB to 76 dB. What is the right safety rule?",
+    "stem": "Adding rubber mounts and sound panels drops compressor room noise from 91 dB to 76 dB. This shows:",
     "options": [
-      "Weakest PPE ear-plug reliance leaving 91 dB active",
-      "Engineering noise reduction below 85 dB action threshold",
-      "Biological mold eradication inside air ducts today",
-      "Red Prohibition shutdown of entire city today"
+      "Ear-plug reliance above 90 dB",
+      "Engineering cut below 85 dB level",
+      "Shift rotation limiting dock time",
+      "Warning sign update on bay doors"
     ],
     "answer": 1,
-    "coaching": "Engineering damping below 85 dB protects everyone's hearing permanently."
+    "coaching": "Cutting noise at the source below the 85 dB action threshold protects every worker permanently."
   },
   {
     "id": "OHS-MCQ-034",
@@ -1588,15 +1697,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Tool Rotation): limiting pneumatic strapping-gun use to 20-minute blocks with low-vibration gloves. What is the right safety rule?",
+    "stem": "Capping pneumatic strapping-gun use to 20-minute turns with damped gloves helps prevent:",
     "options": [
-      "Controls Hand-Arm Vibration Syndrome (HAVS) risk",
-      "Extinguishes Class C propane gas leaks",
-      "Replaces outward-opening fire exit panic bars",
-      "Increases 5×5 severity scores to deadly"
+      "Summer heat-exhaustion risk",
+      "Chemical degreaser rash",
+      "Noise-induced ear damage",
+      "Hand-arm vibration syndrome"
     ],
-    "answer": 0,
-    "coaching": "Exposure caps + low-vibration tools prevent HAVS nerve and blood-flow damage."
+    "answer": 3,
+    "coaching": "Trigger-time limits and anti-vibration gloves reduce nerve and blood-flow damage linked to HAVS."
   },
   {
     "id": "OHS-MCQ-035",
@@ -1607,15 +1716,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (ISO Red Sign): white sign showing a red circle and diagonal slash across a burning match. What is the right safety rule?",
+    "stem": "A white sign shows a red circle and diagonal slash across a burning match. Which ISO type is it?",
     "options": [
-      "Mandatory sign—Must Carry Safety Matches",
-      "Safe Condition sign—Fire Assembly Point Here",
-      "Prohibition sign—No Smoking or Naked Flames",
-      "Warning sign—Slippery Ice Ahead today"
+      "Mandatory sign requiring matches",
+      "Warning sign alerting hot metal",
+      "Prohibition sign banning flames",
+      "Safe-condition sign for exits"
     ],
     "answer": 2,
-    "coaching": "Red circle with diagonal crossbar = Prohibition ('Do Not')."
+    "coaching": "A red circle with a diagonal crossbar always marks a Prohibition sign meaning 'Do Not'."
   },
   {
     "id": "OHS-MCQ-036",
@@ -1626,15 +1735,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (ISO Yellow Sign): yellow triangle with black border displaying a skull-and-crossbones or biohazard icon. What is the right safety rule?",
+    "stem": "A yellow triangle with a black border displays a skull-and-crossbones icon. Which ISO type is it?",
     "options": [
-      "Safe Condition sign—Drinking Water Fountain",
-      "Mandatory sign—Wash Hands Before Canteen",
-      "Fire Equipment sign—Red Hose Reel Location",
-      "Hazard Warning sign—Toxic or Biohazard Risk"
+      "Warning sign for toxic hazards",
+      "Mandatory sign for wash points",
+      "Safe-condition sign for water",
+      "Prohibition sign for gas drums"
     ],
-    "answer": 3,
-    "coaching": "Yellow triangles warn of nearby hazards ('Caution / Danger')."
+    "answer": 0,
+    "coaching": "Yellow triangles warn workers about nearby dangers such as toxic, corrosive, or biohazard risks."
   },
   {
     "id": "OHS-MCQ-037",
@@ -1645,15 +1754,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (ISO Blue Sign): solid blue circle displaying white safety boots and white hard hat icons. What is the right safety rule?",
+    "stem": "A solid blue circle shows white safety boots and a hard hat. Which ISO sign type is it?",
     "options": [
-      "Mandatory sign—Foot and Head PPE Required",
-      "Prohibition sign—No Boots Allowed Indoors",
-      "Safe Condition sign—Locker Room Exit",
-      "Warning sign—Falling Pallets Overhead today"
+      "Warning sign for falling loads",
+      "Mandatory sign for required PPE",
+      "Prohibition sign for work boots",
+      "Safe-condition sign for lockers"
     ],
-    "answer": 0,
-    "coaching": "Blue circles mandate required protective behavior/PPE."
+    "answer": 1,
+    "coaching": "Solid blue circular signs communicate Mandatory actions such as required head and foot PPE."
   },
   {
     "id": "OHS-MCQ-038",
@@ -1664,15 +1773,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. What is the right safety rule?",
+    "stem": "A green rectangle shows a white running figure pointing toward a door. Which ISO sign type is it?",
     "options": [
-      "Prohibition sign—No Running Inside Offices",
-      "Safe Condition sign—Emergency Escape Route",
-      "Mandatory sign—Sprint Training Required",
-      "Fire Fighting sign—Dry Powder Cylinder"
+      "Fire-equipment sign for hoses",
+      "Mandatory sign for fast drills",
+      "Safe-condition sign for escape",
+      "Prohibition sign for slow walk"
     ],
-    "answer": 1,
-    "coaching": "Green signs mark safe escape routes, assembly points, and first aid."
+    "answer": 2,
+    "coaching": "Green rectangular signs identify safe conditions, including escape routes, exits, and first aid."
   },
   {
     "id": "OHS-MCQ-039",
@@ -1683,15 +1792,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
+    "stem": "After checking the lane is safe, you tap a collapsed clerk and call \"Can you hear me?\". Which step?",
     "options": [
-      "Starting thirty chest compressions for Step C",
-      "Clearing the blocked mouth airway for Step A",
-      "Checking if the person responds after Danger",
-      "Calling emergency ambulance support for Step S"
+      "R: check worker response",
+      "A: open the blocked airway",
+      "B: check normal breathing",
+      "S: call 997 for ambulance"
     ],
-    "answer": 2,
-    "coaching": "R = Response check (voice & gentle shoulder tap) right after Danger."
+    "answer": 0,
+    "coaching": "In DRSABCD, 'R' stands for Response—using voice and a gentle shoulder tap right after checking Danger."
   },
   {
     "id": "OHS-MCQ-040",
@@ -1702,15 +1811,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (DRSABCD Step A): using a gentle head-tilt and chin-lift on an worker who does not wake up lying on their back. What is the right safety rule?",
+    "stem": "Gently tilting the head back and lifting the chin of a non-responsive worker performs which step?",
     "options": [
-      "Testing spinal ergonomic lifting capacity today",
-      "Checking Paper training logs in pockets",
-      "Starving a Class A cardboard fire",
-      "Opening the Airway before checking normal Breathing"
+      "D: clearing nearby hazards",
+      "A: opening the airway first",
+      "R: checking voice response",
+      "C: starting chest presses"
     ],
-    "answer": 3,
-    "coaching": "Head-tilt chin-lift clears the tongue to open the Airway ('A')."
+    "answer": 1,
+    "coaching": "The head-tilt, chin-lift move lifts the tongue forward to open the Airway ('A') before checking breathing."
   },
   {
     "id": "OHS-MCQ-041",
@@ -1721,15 +1830,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (AED Defibrillator): attaching automated AED pads to a non-breathing injured person while CPR continues. What is the right safety rule?",
+    "stem": "How does a workplace AED assist once pads are stuck onto a non-breathing worker during CPR?",
     "options": [
-      "Shocks every person regardless of normal pulse",
-      "Follows voice prompts to restore heart rhythm safely",
-      "Requires a licensed hospital surgeon to unlock",
-      "Replaces calling 997 ambulance paramedics today"
+      "Shocks every collapsed person",
+      "Needs doctor key activation",
+      "Replaces calling 997 rescue",
+      "Reads rhythm and guides CPR"
     ],
-    "answer": 1,
-    "coaching": "Workplace AEDs analyze heart rhythm automatically and shock only when needed."
+    "answer": 3,
+    "coaching": "An AED automatically reads heart rhythm and gives clear voice prompts, shocking only when required."
   },
   {
     "id": "OHS-MCQ-042",
@@ -1740,15 +1849,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Chemical Apron): inspecting acid gloves for pinholes and expiry cracks BEFORE opening battery cells. What is the right safety rule?",
+    "stem": "Inspecting acid gloves for pinholes and cracks before servicing forklift batteries is called:",
     "options": [
-      "Essential pre-use PPE integrity check",
-      "Reactive 4 P's post-injury parts lab",
-      "Elimination of battery acid from forklifts",
-      "Psychosocial stress reduction huddle"
+      "Mask seal face-fit testing",
+      "Pre-use PPE integrity check",
+      "Glove hazard-rating upgrade",
+      "Ventilation system redesign"
     ],
-    "answer": 0,
-    "coaching": "Damaged PPE offers zero protection—always inspect PPE before use."
+    "answer": 1,
+    "coaching": "Damaged gloves give zero chemical protection, so workers must inspect PPE before every task."
   },
   {
     "id": "OHS-MCQ-043",
@@ -1759,15 +1868,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Kitchen Canteen): deep-fat cooking oil igniting inside the warehouse staff canteen fryer. What is the right safety rule?",
+    "stem": "Hot cooking oil catches fire inside the Jubail warehouse canteen fryer. Which match is safe?",
     "options": [
-      "Class A paper fire needing Red Water jet",
-      "Electrical server fire needing tap water",
-      "Class F cooking-oil fire needing Wet Chemical",
-      "Minor spill needing bare-hand wiping today"
+      "Class F with wet chemical",
+      "Class A with pure red water",
+      "Class B with black CO2 gas",
+      "Class D with wet foam spray"
     ],
-    "answer": 2,
-    "coaching": "Burning cooking oils/fats are Class F fires (never throw water onto boiling oil!)."
+    "answer": 0,
+    "coaching": "Burning cooking oils and fats are Class F fires and require a yellow-label wet chemical extinguisher."
   },
   {
     "id": "OHS-MCQ-044",
@@ -1778,15 +1887,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Emergency Lighting): battery-backed LED emergency lights glowing automatically along corridors when main grid power fails. What is the right safety rule?",
+    "stem": "What is the job of battery-backed LED corridor lights when main power drops during a fire?",
     "options": [
-      "Powers 400V reach-truck chargers during fires",
-      "Replaces outward-opening panic push bars today",
-      "Cancels quarterly fire-warden evacuation drills today",
-      "Maintains well-lit escape routes during blackouts"
+      "Powers reach-truck chargers",
+      "Replaces exit push bars",
+      "Lights dark escape routes",
+      "Cancels quarterly drills"
     ],
-    "answer": 3,
-    "coaching": "Emergency backup lighting guides safe escape when fire cuts main power."
+    "answer": 2,
+    "coaching": "Emergency lighting keeps hallways and exit signs visible when a fire knocks out normal electricity."
   },
   {
     "id": "OHS-MCQ-045",
@@ -1797,15 +1906,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Witness Timing): taking brief individual witness statements within hours rather than waiting two weeks. What is the right safety rule?",
+    "stem": "Taking short individual witness notes within two hours of an incident rather than two weeks helps to:",
     "options": [
-      "Captures accurate People memories before details fade",
-      "Guarantees witnesses invent identical group excuses",
-      "Skips cordoning physical Position skid marks",
-      "Replaces legal Saudi HRSD injury reporting today"
+      "Align one shared team story",
+      "Protect fresh People recall",
+      "Skip Position skid photos",
+      "Replace broken Parts checks"
     ],
-    "answer": 0,
-    "coaching": "Human memory fades and distorts rapidly; interview witnesses fast and calmly."
+    "answer": 1,
+    "coaching": "Witness memory fades quickly, so calm individual interviews right away preserve accurate facts."
   },
   {
     "id": "OHS-MCQ-046",
@@ -1816,15 +1925,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (System Learning): sharing anonymized 5-Whys lessons across all five Saudi regional depots after a near miss. What is the right safety rule?",
+    "stem": "Sharing anonymous 5-Whys lessons across all five Saudi regional depots after a near miss helps to:",
     "options": [
-      "Publicly shames one worker to scare peers",
-      "Multiplies proactive prevention across the entire network",
-      "Violates ISO 45001 confidentiality clauses today",
-      "Turns direct medical bills into indirect fines"
+      "Prevents repeat depot risks",
+      "Hides root causes from staff",
+      "Punishes crews linked to error",
+      "Closes files before any fix"
     ],
-    "answer": 1,
-    "coaching": "Sharing root-cause fixes prevents sibling warehouses from repeating the accident."
+    "answer": 0,
+    "coaching": "Sharing root-cause learning helps sister depots fix the same hidden risk before another injury occurs."
   },
   {
     "id": "OHS-MCQ-047",
@@ -1835,15 +1944,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Ergonomic Aid): using a powered pallet jack and spring-level turntable instead of hand-stacking 25 kg bags. What is the right safety rule?",
+    "stem": "Using a powered pallet jack and spring lift table instead of hand-stacking 25 kg bags helps to:",
     "options": [
-      "Increases psychosocial stress across loading bays today",
-      "Replaces fire doors along escape stairwells today",
-      "Mandates tight vapour masks for every driver",
-      "Reduces MSD back injuries via mechanical handling aids"
+      "Speeds deep bending tasks",
+      "Tests worker body fitness",
+      "Replaces blue boot signs",
+      "Cuts manual lifting strain"
     ],
     "answer": 3,
-    "coaching": "Mechanical handling aids remove heavy repetitive lifting strain."
+    "coaching": "Mechanical handling aids remove heavy lifting strain and reduce musculoskeletal back injuries."
   },
   {
     "id": "OHS-MCQ-048",
@@ -1854,15 +1963,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Recovery Position): rolling an unconscious injured person who IS breathing normally onto their side (assuming no spinal trauma). What is the right safety rule?",
+    "stem": "Rolling a non-responsive worker who breathes normally onto their side (no spine injury) helps to:",
     "options": [
-      "Stops normal breathing within thirty seconds",
-      "Prepares the chest for AED shock pads",
-      "Keeps the airway clear and prevents choking",
-      "Replaces calling 997 medical responders today"
+      "Prepares chest for AED pads",
+      "Keeps airway clear of fluid",
+      "Restarts a stopped heartbeat",
+      "Replaces calling 997 teams"
     ],
-    "answer": 2,
-    "coaching": "The recovery position keeps an unconscious breathing injured person's airway open and clear."
+    "answer": 1,
+    "coaching": "The recovery position keeps a breathing unconscious worker's airway open and lets fluids drain safely."
   },
   {
     "id": "OHS-MCQ-049",
@@ -1873,15 +1982,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Fire Triangle Heat): hot welding slag landing on dry shrink-wrap stacked carelessly under a rack repair. What is the right safety rule?",
+    "stem": "Hot welding slag drops onto dry shrink-wrap stacked under a rack. Which Fire Triangle element did it add?",
     "options": [
-      "Supplies ignition Heat to Fuel and air Oxygen",
-      "Smothers flames by removing room Oxygen today",
-      "Cools cardboard below flash temperature today",
-      "Eliminates Class A fuels from warehouses today"
+      "Oxygen forced into steel racks",
+      "Fuel added under dry cartons",
+      "Cooling water lowering heat",
+      "Heat joining fuel and oxygen"
     ],
-    "answer": 0,
-    "coaching": "Welding sparks provide the Heat source completing the Fire Triangle."
+    "answer": 3,
+    "coaching": "Welding sparks supply the Heat ignition source that completes the Fire Triangle with fuel and oxygen."
   },
   {
     "id": "OHS-MCQ-050",
@@ -1892,15 +2001,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Scenario (Rescuer Rule): refusing to enter a confined tank where a cleaner just collapsed from unknown fumes without breathing apparatus. What is the right safety rule?",
+    "stem": "A cleaner collapses inside a tank from unknown fumes. Why stop coworkers entering without breathing gear?",
     "options": [
-      "Violates employee teamwork duties under HRSD",
-      "Follows Danger-first rule preventing a second fatality",
-      "Counts as fault-finding witness intimidation today",
-      "Replaces calling 998 emergency rescue crews"
+      "Waits for deck permit checks",
+      "Protects witness bay accounts",
+      "Prevents extra rescuer deaths",
+      "Delays calling 998 fire teams"
     ],
-    "answer": 1,
-    "coaching": "Entering toxic confined spaces without BA turns rescuers into additional fatalities!"
+    "answer": 2,
+    "coaching": "Entering toxic confined spaces without breathing apparatus puts the rescuer at risk of dying too."
   },
   {
     "id": "OHS-SAQ-01",
@@ -2719,3 +2828,13 @@ export const PRACTICE_150Q = [
     "modelAnswer": "Check Danger first by switching off the wet machine power before approaching. Test Response, shout for backup, call 997, and fetch the AED. Open the Airway, check normal Breathing for ten seconds, and start thirty-to-two CPR if absent."
   }
 ];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+  "Unit 2": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+  "Unit 3": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+  "Unit 4": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
+  "Unit 5": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
+  "Unit 6": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+  "Unit 7": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1"
+};

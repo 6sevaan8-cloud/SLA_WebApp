@@ -1,4 +1,5 @@
 // Auto-generated live OHS113 curriculum (zero PINs / zero confidential exams)
+
 export const CURRICULUM = {
   "courseCode": "OHS113",
   "courseName": "OHS113 — Occupational Health & Safety",
@@ -1340,35 +1341,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Dammam Port, an unmarked step trips nobody on Monday, yet could break ankles tomorrow. That step is:",
+            "label": "1. At Riyadh Hub Bay 3, a leaking roof wets the ramp, but nobody has slipped yet. What is this?",
             "opts": [
-              "A completed medical claim payout",
-              "An uncontrolled physical workplace hazard",
-              "An approved administrative work permit"
+              "An insured direct loss claim",
+              "An active slip hazard today",
+              "A logged near miss warning"
             ],
             "best": 1
           },
           {
-            "label": "2. A falling carton brushes past a picker's helmet without causing injury or damage. Log this immediately as:",
+            "label": "2. A stacked carton drops beside a loader and cracks zero goods. How should you record it?",
             "opts": [
-              "A fatal reportable lost-time injury",
-              "A high-priority warehouse Near Miss",
-              "An insured direct hospital cost"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Why does a blame-free safety culture reduce serious warehouse accidents over time?",
-            "opts": [
-              "Staff report small near misses before injuries happen",
-              "Managers skip buying steel barriers to save cash",
-              "HRSD cancels safety inspections for friendly teams"
+              "Log a free near miss warning",
+              "File a lost-time injury claim",
+              "Pay an uninsured repair fine"
             ],
             "best": 0
+          },
+          {
+            "label": "3. A forklift hits a rack and shuts the bay for six hours. Which cost stays hidden from insurance?",
+            "opts": [
+              "The driver clinic bill",
+              "The bent steel beam",
+              "The lost bay downtime"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "All 3 safety basics are solid at Riyadh Hub Bay 3—you separated hazards, near misses, and hidden costs.",
+        "trapNote": "Re-check the L01 rule separating hazards, near misses, and uninsured indirect costs before trying again."
       },
       "liveJigsaw": {
         "title": "Dual-Account Forklift Collision & Cost Audit",
@@ -1379,7 +1380,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"An uncontrolled physical workplace hazard\" and confirm with your team.",
+        "gapSummary": "Total direct plus hidden costs and start near miss logs.",
         "roles": [
           {
             "key": "role_a",
@@ -1392,12 +1393,12 @@ export const CURRICULUM = {
               "HRSD fined the depot 15,000 SAR because no pre-shift safety inspection was logged."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Dammam Port, an unmarked step trips nobody on Monday, yet could break ankles tomorrow. That step is:",
+            "verifyPrompt": "A cracked pallet edge sticks out into Aisle 3 before any worker walks past it. How should a team classify it?",
             "verifyOptions": [
-              "An uncontrolled physical workplace hazard",
-              "A completed medical claim payout",
-              "An approved administrative work permit",
-              "A reactive year-end injury statistic"
+              "A physical workplace hazard",
+              "A recorded medical claim case",
+              "An indirect financial expense",
+              "A closed near-miss event log"
             ],
             "verifyAns": 0,
             "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
@@ -1415,14 +1416,14 @@ export const CURRICULUM = {
               "Hiring and training a temporary certified forklift driver will cost 8,000 SAR this week."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "A falling carton brushes past a picker's helmet without causing injury or damage. Log this immediately as:",
+            "verifyPrompt": "A loose strap snaps near a loader's face at Yanbu Hub, leaving zero injury and zero damage. What is this event?",
             "verifyOptions": [
-              "A fatal reportable lost-time injury",
-              "A high-priority warehouse Near Miss",
-              "An insured direct hospital cost",
-              "A scheduled preventive audit pass"
+              "A direct insured clinic loss",
+              "A minor lost-time accident",
+              "A reportable near-miss event",
+              "A hidden overtime replacement"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -1437,14 +1438,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Why does a blame-free safety culture reduce serious warehouse accidents over time?",
+            "verifyPrompt": "In a cold-store hub, management supplies safe racking while staff wear issued coats and report loose bolts. What HRSD principle fits?",
             "verifyOptions": [
-              "Managers skip buying steel barriers to save cash",
-              "HRSD cancels safety inspections for friendly teams",
-              "Staff report small near misses before injuries happen",
-              "Insurance firms pay bonuses for hidden accidents"
+              "Unpaid contractor shift rule",
+              "Shared workplace safety duty",
+              "Single-owner manager liability",
+              "Optional insurance bonus plan"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -1459,12 +1460,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Under Saudi HRSD safety law, when a visitor enters an active racking hall, who provides their hard hat?",
+            "verifyPrompt": "After a rack scrape halts loading at Jeddah Port, which expense sits below the Cost Iceberg waterline?",
             "verifyOptions": [
-              "The visitor buys helmets at retail shops",
-              "The delivery driver lends his own helmet",
-              "Visitors walk bare-headed if staying brief",
-              "The host employer supplies visitor PPE free"
+              "First-aid dressing for a cut",
+              "Hospital x-ray billing fees",
+              "Insured vehicle repair bill",
+              "Lost orders from late trucks"
             ],
             "verifyAns": 3,
             "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
@@ -1474,11 +1475,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Hub Bay 3: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"An uncontrolled physical workplace hazard\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Report only the insured rack bill and blame the driver today.",
+          "Total direct plus hidden costs and start near miss logs.",
+          "Clear the fallen pallets fast and skip the HRSD depot fine."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -1507,113 +1508,113 @@ export const CURRICULUM = {
           "id": "L01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #1",
-          "stem": "At Dammam Port, an unmarked step trips nobody on Monday, yet could break ankles tomorrow. That step is:",
+          "stem": "A cracked pallet edge sticks out into Aisle 3 before any worker walks past it. How should a team classify it?",
           "options": [
-            "An uncontrolled physical workplace hazard",
-            "A completed medical claim payout",
-            "An approved administrative work permit",
-            "A reactive year-end injury statistic"
+            "A physical workplace hazard",
+            "A recorded medical claim case",
+            "An indirect financial expense",
+            "A closed near-miss event log"
           ],
           "ans": 0,
-          "rationale": "Any condition with the potential to cause harm is a Hazard."
+          "rationale": "A hazard is any object or condition that has the potential to cause harm."
         },
         {
           "id": "L01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #2",
-          "stem": "A falling carton brushes past a picker's helmet without causing injury or damage. Log this immediately as:",
+          "stem": "A loose strap snaps near a loader's face at Yanbu Hub, leaving zero injury and zero damage. What is this event?",
           "options": [
-            "A fatal reportable lost-time injury",
-            "A high-priority warehouse Near Miss",
-            "An insured direct hospital cost",
-            "A scheduled preventive audit pass"
+            "A direct insured clinic loss",
+            "A minor lost-time accident",
+            "A reportable near-miss event",
+            "A hidden overtime replacement"
           ],
-          "ans": 1,
-          "rationale": "No injury occurred, but high harm potential existed—making it a Near Miss warning."
+          "ans": 2,
+          "rationale": "A near miss involves no injury or damage, yet it warns that harm nearly happened."
         },
         {
           "id": "L01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #3",
-          "stem": "Why does a blame-free safety culture reduce serious warehouse accidents over time?",
+          "stem": "In a cold-store hub, management supplies safe racking while staff wear issued coats and report loose bolts. What HRSD principle fits?",
           "options": [
-            "Managers skip buying steel barriers to save cash",
-            "HRSD cancels safety inspections for friendly teams",
-            "Staff report small near misses before injuries happen",
-            "Insurance firms pay bonuses for hidden accidents"
+            "Unpaid contractor shift rule",
+            "Shared workplace safety duty",
+            "Single-owner manager liability",
+            "Optional insurance bonus plan"
           ],
-          "ans": 2,
-          "rationale": "When workers aren't punished for honest reporting, near misses get fixed early."
+          "ans": 1,
+          "rationale": "Saudi HRSD safety works as a partnership: employers provide safe gear and sites, while workers follow rules and report faults."
         },
         {
           "id": "L01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #4",
-          "stem": "Under Saudi HRSD safety law, when a visitor enters an active racking hall, who provides their hard hat?",
+          "stem": "After a rack scrape halts loading at Jeddah Port, which expense sits below the Cost Iceberg waterline?",
           "options": [
-            "The visitor buys helmets at retail shops",
-            "The delivery driver lends his own helmet",
-            "Visitors walk bare-headed if staying brief",
-            "The host employer supplies visitor PPE free"
+            "First-aid dressing for a cut",
+            "Hospital x-ray billing fees",
+            "Insured vehicle repair bill",
+            "Lost orders from late trucks"
           ],
           "ans": 3,
-          "rationale": "Employers hold legal duty of care for staff, contractors, and visitors on site."
+          "rationale": "Lost orders, delays, and extra training are uninsured indirect costs hidden below the waterline."
         },
         {
           "id": "L01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #5",
-          "stem": "Which cost after a forklift crash sits ABOVE the waterline as a Direct Cost?",
+          "stem": "Two docks have oil spills: Dock A is empty and locked, while Dock B has busy foot traffic. Why is Dock B higher risk?",
           "options": [
-            "Emergency clinic stitches for the injured driver",
-            "Three days of halted export container loading",
-            "Sixteen hours of manager accident report writing",
-            "Cancelled supermarket contract due to late freight"
+            "Oil is harmless in empty rooms",
+            "More staff can slip and fall",
+            "Direct bills apply only indoors",
+            "Moral duties skip locked bays"
           ],
-          "ans": 0,
-          "rationale": "Medical bills directly tied to the injury are visible insured Direct Costs."
+          "ans": 1,
+          "rationale": "Risk rises when more people are exposed and an injury becomes more likely to happen."
         },
         {
           "id": "L01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #6",
-          "stem": "Overtime paid to temporary staff covering an injured loader belongs to which Cost Iceberg zone?",
+          "stem": "A depot shows positive safety culture when loaders pause work after hearing an odd grinder noise. What proves this?",
           "options": [
-            "Visible insured Direct Cost above water",
-            "Preventive new machine upgrade budget",
-            "Hidden uninsured Indirect Cost underwater",
-            "Tax-free government grant refund fund"
+            "They push to hit daily quotas",
+            "They wait for annual inspections",
+            "They hide faults from line leads",
+            "They stop harm without pressure"
           ],
-          "ans": 2,
-          "rationale": "Replacement staffing, training, and lost productivity are uninsured Indirect Costs."
+          "ans": 3,
+          "rationale": "Positive culture means workers choose safe action on their own, even without a supervisor watching."
         },
         {
           "id": "L01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #7",
-          "stem": "Which three pillars drive companies globally to manage workplace health and safety?",
+          "stem": "A forklift pinches a driver's hand at Jubail Yard. Which item is a visible direct cost above the waterline?",
           "options": [
-            "Marketing slogans, overtime quotas, and speed contests",
-            "Moral duty, legal compliance, and financial protection",
-            "Verbal promises, cheap tools, and skipped breaks",
-            "Insurance loopholes, unpaid fines, and luck"
+            "Paid emergency clinic care",
+            "Hiring a temporary driver",
+            "Slow moral team recovery",
+            "Extra supervisor form work"
           ],
-          "ans": 1,
-          "rationale": "Organizations manage OHS for Moral, Legal (HRSD), and Financial (Cost Iceberg) reasons."
+          "ans": 0,
+          "rationale": "Emergency clinic bills linked straight to the injury are insured direct costs above the waterline."
         },
         {
           "id": "L01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 16–29) • CLOs 1.1, 3.1 • ROUND #8",
-          "stem": "A supervisor tells loaders, 'Skip the wheel check so this truck leaves early.' This reveals:",
+          "stem": "A logistics director funds safer lighting to protect staff lives, pass ministry checks, and avoid downtime. Which three drivers apply?",
           "options": [
-            "An ISO 45001 continuous improvement milestone",
-            "A Tier-1 Elimination engineering breakthrough today",
-            "A compliant HRSD proactive inspection habit",
-            "A negative culture putting speed over safety"
+            "Speed, bonus pay, and volume",
+            "Shift, route, and fuel targets",
+            "Moral, legal, and money duties",
+            "Audit, blame, and claim goals"
           ],
-          "ans": 3,
-          "rationale": "Prioritizing rush quotas over basic safety checks signals a toxic negative safety culture."
+          "ans": 2,
+          "rationale": "Sites manage safety for moral care, legal compliance, and financial protection against losses."
         }
       ],
       "slideRanges": {
@@ -1799,35 +1800,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Yanbu Cold-Store, operating a meat saw with its blade housing completely unbolted. What is the right safety answer?",
+            "label": "1. At Dammam Cold Store, a hoist wire is badly frayed above live walkways. What notice applies?",
             "opts": [
-              "Wait fourteen days while staff cut meat",
-              "Hang a polite poster beside spinning blades",
-              "Stop the saw under Red Prohibition rules"
+              "Yellow 14-day notice to fix",
+              "Routine memo for next audit",
+              "Red notice to stop all lifts"
             ],
             "best": 2
           },
           {
-            "label": "2. At Tabuk Depot, verbal claims that brakes were tested without any logbook entry. What is the right safety answer?",
+            "label": "2. Your safety team checks weekly training logs and audit KPIs under ISO 45001. Which PDCA step is this?",
             "opts": [
-              "Unwritten checks fail legal HRSD audit proof",
-              "Verbal promises satisfy every ISO auditor",
-              "Written logs are optional for electric trucks"
+              "Act step reviewing policy",
+              "Check step tracking results",
+              "Plan step setting targets"
             ],
-            "best": 0
+            "best": 1
           },
           {
-            "label": "3. At Riyadh Gateway, adopting ISO 45001 across three regional distribution warehouses. What is the right safety answer?",
+            "label": "3. An inspector asks to verify forklift brake checks, yet the supervisor has no signed log. What happens?",
             "opts": [
-              "Provides a structured global SMS framework",
-              "Replaces Saudi HRSD national labor laws",
-              "Guarantees zero hazards exist inside buildings"
+              "Unwritten checks fail proof",
+              "Verbal checks pass the audit",
+              "Old emails replace logbooks"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Strong audit judgment at Dammam Cold Store—you matched PDCA steps, HRSD notices, and written proof.",
+        "trapNote": "Re-check when L02 requires a Red Prohibition Notice, the PDCA Check phase, and signed written proof."
       },
       "liveJigsaw": {
         "title": "ISO 45001 Audit Trail & HRSD Notice Triage",
@@ -1838,7 +1839,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Stop the saw under Red Prohibition rules\" and confirm with your team.",
+        "gapSummary": "Stop Crane 2 (Red notice) and file the training sheet.",
         "roles": [
           {
             "key": "role_a",
@@ -1851,14 +1852,14 @@ export const CURRICULUM = {
               "Audit Finding: Crane #2 has no signed load-test certificate on file, and its steel hoist cable has 40% snapped wires."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Yanbu Cold-Store, operating a meat saw with its blade housing completely unbolted. What is the right safety answer?",
+            "verifyPrompt": "What main benefit does ISO 45001 give a warehouse network across Riyadh and Dammam?",
             "verifyOptions": [
-              "Wait fourteen days while staff cut meat",
-              "Hang a polite poster beside spinning blades",
-              "Ask insurers whether blades need bolts",
-              "Stop the saw under Red Prohibition rules"
+              "Cancels national labor inspections",
+              "Structures safety inside one system",
+              "Replaces required worker PPE checks",
+              "Eliminates every warehouse dock risk"
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
             "stretchTrap": "Improvement Notice sets a deadline to fix a breach; Prohibition Notice halts right-now deadly work immediately.",
             "stretchAns": "Imminent risk of losing a hand or finger triggers immediate Prohibition stop-work."
@@ -1874,14 +1875,14 @@ export const CURRICULUM = {
               "Ten new night-shift loaders completed fire training yesterday, but the attendance sheet wasn't filed yet."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Tabuk Depot, verbal claims that brakes were tested without any logbook entry. What is the right safety answer?",
+            "verifyPrompt": "A safety lead compares monthly slip totals against last year's target. Which PDCA step is this task?",
             "verifyOptions": [
-              "Unwritten checks fail legal HRSD audit proof",
-              "Verbal promises satisfy every ISO auditor",
-              "Written logs are optional for electric trucks",
-              "Memory replaces maintenance files during winter"
+              "The Plan policy setting",
+              "The Do training rollout",
+              "The Act upgrade action",
+              "The Check review stage"
             ],
-            "verifyAns": 0,
+            "verifyAns": 3,
             "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -1896,14 +1897,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Riyadh Gateway, adopting ISO 45001 across three regional distribution warehouses. What is the right safety answer?",
+            "verifyPrompt": "An inspector notes two torn floor signs with low danger and gives twenty-one days to fix them. What notice fits?",
             "verifyOptions": [
-              "Replaces Saudi HRSD national labor laws",
-              "Provides a structured global SMS framework",
-              "Guarantees zero hazards exist inside buildings",
-              "Eliminates all need for staff training"
+              "Yellow improvement notice",
+              "Red prohibition shutdown",
+              "Annual PDCA policy update",
+              "Formal audit sign-off log"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -1918,14 +1919,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Dammam Bonded, keeping checked gas-alarm records in an indexed binder. Which safety rule fits?",
+            "verifyPrompt": "During an audit, a supervisor claims weekly ladder checks happen, but no sheet is signed. What does the auditor conclude?",
             "verifyOptions": [
-              "Replaces air vents inside storage rooms",
-              "Keeps clear ISO 45001 audit records",
-              "Prevents gas leaks inside storage rooms",
-              "Sets direct fines under labor law"
+              "Oral claims prove safe work",
+              "Signed sheets are optional",
+              "Compliance cannot be proven",
+              "Ladders bypass ISO reviews"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -1933,9 +1934,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Cold Store: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Stop the saw under Red Prohibition rules\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Stop Crane 2 (Red notice) and file the training sheet.",
+          "Run Crane 2 slowly under a 14-day Yellow repair notice.",
+          "Shift load to Crane 1 and review Crane 2 next week."
         ],
         "bestDecision": 0
       },
@@ -1966,113 +1967,113 @@ export const CURRICULUM = {
           "id": "L02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #1",
-          "stem": "At Yanbu Cold-Store, operating a meat saw with its blade housing completely unbolted. What is the right safety answer?",
+          "stem": "What main benefit does ISO 45001 give a warehouse network across Riyadh and Dammam?",
           "options": [
-            "Wait fourteen days while staff cut meat",
-            "Hang a polite poster beside spinning blades",
-            "Ask insurers whether blades need bolts",
-            "Stop the saw under Red Prohibition rules"
+            "Cancels national labor inspections",
+            "Structures safety inside one system",
+            "Replaces required worker PPE checks",
+            "Eliminates every warehouse dock risk"
           ],
-          "ans": 3,
-          "rationale": "Imminent risk of losing a hand or finger triggers immediate Prohibition stop-work."
+          "ans": 1,
+          "rationale": "ISO 45001 gives a clear global management system that works alongside national HRSD law."
         },
         {
           "id": "L02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #2",
-          "stem": "At Tabuk Depot, verbal claims that brakes were tested without any logbook entry. What is the right safety answer?",
+          "stem": "A safety lead compares monthly slip totals against last year's target. Which PDCA step is this task?",
           "options": [
-            "Unwritten checks fail legal HRSD audit proof",
-            "Verbal promises satisfy every ISO auditor",
-            "Written logs are optional for electric trucks",
-            "Memory replaces maintenance files during winter"
+            "The Plan policy setting",
+            "The Do training rollout",
+            "The Act upgrade action",
+            "The Check review stage"
           ],
-          "ans": 0,
-          "rationale": "Without signed written records, legal compliance cannot be proven."
+          "ans": 3,
+          "rationale": "Tracking data and measuring results against targets belong to the Check step of PDCA."
         },
         {
           "id": "L02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #3",
-          "stem": "At Riyadh Gateway, adopting ISO 45001 across three regional distribution warehouses. What is the right safety answer?",
+          "stem": "An inspector notes two torn floor signs with low danger and gives twenty-one days to fix them. What notice fits?",
           "options": [
-            "Replaces Saudi HRSD national labor laws",
-            "Provides a structured global SMS framework",
-            "Guarantees zero hazards exist inside buildings",
-            "Eliminates all need for staff training"
+            "Yellow improvement notice",
+            "Red prohibition shutdown",
+            "Annual PDCA policy update",
+            "Formal audit sign-off log"
           ],
-          "ans": 1,
-          "rationale": "ISO 45001 structures safety management systematically alongside national law."
+          "ans": 0,
+          "rationale": "A Yellow Improvement Notice sets a deadline to fix non-critical gaps without stopping work."
         },
         {
           "id": "L02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #4",
-          "stem": "At Dammam Bonded, keeping checked gas-alarm records in an indexed digital/paper binder. What is the right safety answer?",
+          "stem": "During an audit, a supervisor claims weekly ladder checks happen, but no sheet is signed. What does the auditor conclude?",
           "options": [
-            "Replaces monthly physical gas-detector bump checks",
-            "Maintains clear written ISO 45001 proof for audits",
-            "Serves as a Tier 3 engineering control barrier",
-            "Removes the need for local exhaust ventilation fans"
+            "Oral claims prove safe work",
+            "Signed sheets are optional",
+            "Compliance cannot be proven",
+            "Ladders bypass ISO reviews"
           ],
-          "ans": 1,
-          "rationale": "Organized tool-check and training records prove SMS compliance."
+          "ans": 2,
+          "rationale": "Under the written proof rule, an undocumented check counts as no proof of compliance."
         },
         {
           "id": "L02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #5",
-          "stem": "At Riyadh Dry Port, using global NEBOSH safety standards alongside Saudi HRSD law. What is the right safety answer?",
+          "stem": "At Tabuk Hub, managers write clear safety goals and assign bay owners before the new quarter starts. Which PDCA step is this?",
           "options": [
-            "Strengthens workforce competence and local compliance",
-            "Exempts depots from Saudi ministry visits",
-            "Replaces Engineering guards with textbooks",
-            "Transfers employer liability onto trainees"
+            "The Act correction step",
+            "The Check metric step",
+            "The Plan setup step",
+            "The Do rollout step"
           ],
-          "ans": 0,
-          "rationale": "International frameworks (ISO 45001, NEBOSH) complement mandatory Saudi HRSD law."
+          "ans": 2,
+          "rationale": "Setting objectives, policies, and assigned responsibilities takes place in the Plan stage."
         },
         {
           "id": "L02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #6",
-          "stem": "At Quarterly Audit, finding trip rates rose 20% in Check stage and adding cord-reels in Act stage. What is the right safety answer?",
+          "stem": "An operator uses a hoist with frayed steel wire that could snap over a walkway at any moment. What action applies?",
           "options": [
-            "Reactive fault-finding to fire night cleaners",
-            "Closed-loop PDCA continuous safety improvement",
-            "Substitution of electricity with diesel lamps",
-            "Bypassing Step Four written documentation"
+            "Immediate red prohibition stop",
+            "Thirty-day yellow notice period",
+            "Next-quarter Act review action",
+            "Yearly policy update reminder"
           ],
-          "ans": 1,
-          "rationale": "Using Check data to drive Act system upgrades completes the PDCA loop."
+          "ans": 0,
+          "rationale": "Imminent risk of serious harm triggers a Red Prohibition Notice that halts the task at once."
         },
         {
           "id": "L02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #7",
-          "stem": "Drafting a clear corporate OHS Policy and setting a 50% trip-reduction target belongs to which PDCA phase?",
+          "stem": "Trainers run forklift induction classes and install new bay mirrors across Hall B. Which PDCA stage covers this?",
           "options": [
-            "The Check accident audit phase",
-            "The Act year-end review phase",
-            "The Plan strategic goal-setting phase",
-            "The reactive claim payout phase"
+            "The Plan target phase",
+            "The Check scoring phase",
+            "The Act closing phase",
+            "The Do action phase"
           ],
-          "ans": 2,
-          "rationale": "Setting policy, legal registers, and measurable safety objectives is 'Plan'."
+          "ans": 3,
+          "rationale": "Putting controls, procedures, and staff training into daily work is the Do stage."
         },
         {
           "id": "L02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #8",
-          "stem": "Delivering hands-on induction training and fitting dock barriers belongs to which ISO 45001 PDCA stage?",
+          "stem": "After audits find loose pallet wraps on night shifts, managers redesign the wrap rule and retrain teams. Which stage closes the loop?",
           "options": [
-            "The Do operational implementation stage",
-            "The Plan initial boardroom policy stage",
-            "The Check statistical trend audit stage",
-            "The external insurance court-case stage"
+            "The Check tracking stage",
+            "The Act improving stage",
+            "The Do briefing stage",
+            "The Plan hiring stage"
           ],
-          "ans": 0,
-          "rationale": "Executing procedures, controls, and staff training is the 'Do' stage."
+          "ans": 1,
+          "rationale": "Updating rules and retraining after Check findings completes the Act step of PDCA."
         }
       ],
       "slideRanges": {
@@ -2233,35 +2234,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+            "label": "1. At Jeddah Dock Yard, a team walks each aisle to spot frayed cords before any injury. What approach is this?",
             "opts": [
-              "Biological mold spore respiratory hazard",
-              "Chemical diesel spill slip hazard",
-              "Psychosocial stress and harassment hazard"
+              "Proactive hazard spot walk",
+              "Reactive crash investigation",
+              "Annual audit penalty review"
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. Workers twist their backs lifting heavy cartons onto high shelves all shift. Which hazard class is this?",
+            "opts": [
+              "Biological mold exposure",
+              "Chemical vapor exposure",
+              "Ergonomic lifting strain"
             ],
             "best": 2
           },
           {
-            "label": "2. At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+            "label": "3. Fast forklifts cross the same door where staff walk out at shift change. What fix works best?",
             "opts": [
-              "Substitution upgrade reducing toxic fumes",
-              "Clean-As-You-Go breach causing trip hazards",
-              "Engineering interlock isolating power lines"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
-            "opts": [
-              "Gold-standard physical vehicle-pedestrian segregation",
-              "Weakest personal protective footwear tier",
-              "Reactive post-crash witness questioning"
+              "Bolt steel rail barriers",
+              "Paint fresh yellow lines",
+              "Post louder horn signs"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Sharp spot-check at Jeddah Dock Yard—you nailed proactive walks, hazard classes, and steel segregation.",
+        "trapNote": "Re-check the L03 rule that paint lines fail and physical steel barriers must separate people from trucks."
       },
       "liveJigsaw": {
         "title": "Cross-Dock Traffic & JSA Redesign",
@@ -2272,7 +2273,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Psychosocial stress and harassment hazard\" and confirm with your team.",
+        "gapSummary": "Clear East Corridor and bolt steel rails on North Aisle.",
         "roles": [
           {
             "key": "role_a",
@@ -2285,14 +2286,14 @@ export const CURRICULUM = {
               "We have 24 meters of bolt-down steel guardrail available in Maintenance Bay C."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+            "verifyPrompt": "A team lists each step of changing a forklift tire, spots pinch points, and picks controls before starting. What is this tool?",
             "verifyOptions": [
-              "Psychosocial stress and harassment hazard",
-              "Biological mold spore respiratory hazard",
-              "Chemical diesel spill slip hazard",
-              "Physical unguarded blade cut hazard"
+              "A reactive loss register",
+              "A yellow warning notice",
+              "A job safety analysis",
+              "A post-crash cost sheet"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
             "stretchTrap": "Slips, trips, and falls cause top warehouse injuries—clear shrink-wrap, broken slats, and spills immediately.",
             "stretchAns": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
@@ -2308,14 +2309,14 @@ export const CURRICULUM = {
               "East Corridor connects the packing benches directly to the canteen without crossing any forklift bay, though boxes currently block it."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+            "verifyPrompt": "Open drums of strong degreaser release stinging fumes inside a packing room at Khobar Depot. Which hazard class applies?",
             "verifyOptions": [
-              "Substitution upgrade reducing toxic fumes",
-              "Clean-As-You-Go breach causing trip hazards",
-              "Engineering interlock isolating power lines",
-              "Compliant fire exit keep-clear protection"
+              "A chemical exposure hazard",
+              "A physical noise hazard",
+              "A biological mold hazard",
+              "A psychosocial shift hazard"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -2330,12 +2331,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+            "verifyPrompt": "Pickers reach high above shoulder level four hundred times per shift to scan parcels. Which hazard class is this?",
             "verifyOptions": [
-              "Weakest personal protective footwear tier",
-              "Reactive post-crash witness questioning",
-              "Biological pest control pest spraying step",
-              "Gold-standard physical vehicle-pedestrian segregation"
+              "A biological germ hazard",
+              "A chemical vapor hazard",
+              "A physical traffic hazard",
+              "An ergonomic body hazard"
             ],
             "verifyAns": 3,
             "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
@@ -2352,14 +2353,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+            "verifyPrompt": "Stretch-film scraps and broken wood strips pile up next to Packing Table 4. Which habit prevents trips right away?",
             "verifyOptions": [
-              "Steps Four and Five of Fire Drills",
-              "Final stage of post-crash court trials",
-              "Steps One and Two of Risk Assessment",
-              "Optional marketing steps for ISO logos"
+              "Waiting for Friday cleaners",
+              "Clearing waste as you work",
+              "Moving pallets to exit lanes",
+              "Adding a second tape stand"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -2367,11 +2368,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Yard: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Psychosocial stress and harassment hazard\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Repaint North Aisle stripes and tell drivers to beep more.",
+          "Give forty packers bright vests and sweep straps at shift end.",
+          "Clear East Corridor and bolt steel rails on North Aisle."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -2400,113 +2401,113 @@ export const CURRICULUM = {
           "id": "L03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+          "stem": "A team lists each step of changing a forklift tire, spots pinch points, and picks controls before starting. What is this tool?",
           "options": [
-            "Psychosocial stress and harassment hazard",
-            "Biological mold spore respiratory hazard",
-            "Chemical diesel spill slip hazard",
-            "Physical unguarded blade cut hazard"
+            "A reactive loss register",
+            "A yellow warning notice",
+            "A job safety analysis",
+            "A post-crash cost sheet"
           ],
-          "ans": 0,
-          "rationale": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
+          "ans": 2,
+          "rationale": "A Job Safety Analysis breaks a task into steps to spot and control hazards before work begins."
         },
         {
           "id": "L03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+          "stem": "Open drums of strong degreaser release stinging fumes inside a packing room at Khobar Depot. Which hazard class applies?",
           "options": [
-            "Substitution upgrade reducing toxic fumes",
-            "Clean-As-You-Go breach causing trip hazards",
-            "Engineering interlock isolating power lines",
-            "Compliant fire exit keep-clear protection"
+            "A chemical exposure hazard",
+            "A physical noise hazard",
+            "A biological mold hazard",
+            "A psychosocial shift hazard"
           ],
-          "ans": 1,
-          "rationale": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+          "ans": 0,
+          "rationale": "Toxic fumes, solvents, and corrosive liquids belong to the chemical hazard category."
         },
         {
           "id": "L03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+          "stem": "Pickers reach high above shoulder level four hundred times per shift to scan parcels. Which hazard class is this?",
           "options": [
-            "Weakest personal protective footwear tier",
-            "Reactive post-crash witness questioning",
-            "Biological pest control pest spraying step",
-            "Gold-standard physical vehicle-pedestrian segregation"
+            "A biological germ hazard",
+            "A chemical vapor hazard",
+            "A physical traffic hazard",
+            "An ergonomic body hazard"
           ],
           "ans": 3,
-          "rationale": "Physical bridges/barriers completely separate people from trucks."
+          "rationale": "Poor workstation height and repetitive awkward reaches create ergonomic hazards."
         },
         {
           "id": "L03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+          "stem": "Stretch-film scraps and broken wood strips pile up next to Packing Table 4. Which habit prevents trips right away?",
           "options": [
-            "Steps Four and Five of Fire Drills",
-            "Final stage of post-crash court trials",
-            "Steps One and Two of Risk Assessment",
-            "Optional marketing steps for ISO logos"
+            "Waiting for Friday cleaners",
+            "Clearing waste as you work",
+            "Moving pallets to exit lanes",
+            "Adding a second tape stand"
           ],
-          "ans": 2,
-          "rationale": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+          "ans": 1,
+          "rationale": "Clean-As-You-Go keeps aisles clear by removing scraps as soon as they appear."
         },
         {
           "id": "L03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #5",
-          "stem": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+          "stem": "Which activity is a proactive hazard check rather than a reactive task after an injury?",
           "options": [
-            "Assign interns solo roof skylight repairs",
-            "Treat young interns as a vulnerable group",
-            "Skip inductions so interns learn faster",
-            "Charge interns cash for reflective vests"
+            "Counting last year's sprains",
+            "Filing an insurance claim",
+            "Reviewing ambulance call logs",
+            "Walking bays before shifts"
           ],
-          "ans": 1,
-          "rationale": "Young/new trainees lack hazard awareness and need extra supervision."
+          "ans": 3,
+          "rationale": "Pre-shift bay inspections find and fix hazards before anyone gets hurt."
         },
         {
           "id": "L03_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #6",
-          "stem": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+          "stem": "Stagnant water behind a cold-store leaks near food crates, drawing insects and bacteria. Which hazard class is present?",
           "options": [
-            "Score four inside medium scheduled risk",
-            "Score twenty inside critical stop-work risk",
-            "Score fifteen inside emergency red risk",
-            "Score zero requiring zero housekeeping"
+            "A physical blade hazard",
+            "A biological germ hazard",
+            "An ergonomic lift hazard",
+            "A chemical fume hazard"
           ],
-          "ans": 0,
-          "rationale": "2 × 2 = 4 (Medium/Low scheduled control band)."
+          "ans": 1,
+          "rationale": "Bacteria, insects, rodents, and fungi all fall under biological hazards."
         },
         {
           "id": "L03_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+          "stem": "A busy cross-dock builds steel bollards and raised curbs separating foot paths from backing trailers. What control is this?",
           "options": [
-            "Score nine allowing next-month review",
-            "Score three needing zero new controls",
-            "Score twenty requiring immediate stop-work action",
-            "Score one representing tiny scratch risk"
+            "Physical route separation",
+            "Spoken horn warning rules",
+            "Painted yellow floor lines",
+            "Hi-vis vest issue policies"
           ],
-          "ans": 2,
-          "rationale": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+          "ans": 0,
+          "rationale": "Rigid bollards and raised curbs physically separate pedestrians from heavy vehicles."
         },
         {
           "id": "L03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 46–54) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+          "stem": "A solo night dispatcher faces nonstop rush orders, bullying messages, and skipped rest periods. Which hazard class fits?",
           "options": [
-            "Step One ignoring minor electrical sparks",
-            "Reactive hiding of near-miss reports",
-            "Personal protective helmet face-fitting today",
-            "Step Four recording significant assessment findings"
+            "A physical shock risk",
+            "A chemical gas hazard",
+            "A psychosocial threat",
+            "A biological pest risk"
           ],
-          "ans": 3,
-          "rationale": "Step 4 legally records significant findings and controls."
+          "ans": 2,
+          "rationale": "Bullying, lone-work pressure, and severe fatigue belong to psychosocial hazards."
         }
       ],
       "slideRanges": {
@@ -2687,35 +2688,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+            "label": "1. At Yanbu Loading Gate, two new trainees join a busy dock with zero induction. How should you treat them?",
             "opts": [
-              "Steps Four and Five of Fire Drills",
-              "Steps One and Two of Risk Assessment",
-              "Final stage of post-crash court trials"
+              "Pair them on night solo work",
+              "Flag them as vulnerable staff",
+              "Delay risk checks until Friday"
             ],
             "best": 1
           },
           {
-            "label": "2. At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+            "label": "2. A cracked steel rack leg scores Likelihood 3 and Severity 4. Which 5x5 priority band is 12?",
             "opts": [
-              "Assign interns solo roof skylight repairs",
-              "Treat young interns as a vulnerable group",
-              "Skip inductions so interns learn faster"
+              "Low watch-list score band",
+              "Critical stop-work band",
+              "High urgent-fix score band"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+            "label": "3. Management installs a faster shrink-wrap machine in Bay 2. Which Risk Assessment step runs next?",
             "opts": [
-              "Score four inside medium scheduled risk",
-              "Score twenty inside critical stop-work risk",
-              "Score fifteen inside emergency red risk"
+              "Step 2: list injured staff",
+              "Step 5: review and update",
+              "Step 1: erase old records"
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Accurate risk scoring at Yanbu Loading Gate—you protected trainees and prioritized the 5x5 matrix cleanly.",
+        "trapNote": "Re-check L04 matrix bands (8–12 High vs 15–25 Critical) and when Step 5 requires a full review."
       },
       "liveJigsaw": {
         "title": "Vulnerable Workers & Budget Triage Matrix",
@@ -2726,7 +2727,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Steps One and Two of Risk Assessment\" and confirm with your team.",
+        "gapSummary": "Halt Task Z ladder checks (score 20) and assign trained harness staff.",
         "roles": [
           {
             "key": "role_a",
@@ -2739,14 +2740,14 @@ export const CURRICULUM = {
               "Task Z (High-Bay Ladder Stock Check): Severity = 5 (Fatal 6-meter fall)."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+            "verifyPrompt": "An assessor walks a fuel bay, lists every leak source, and names drivers, cleaners, and guests nearby. Which steps are complete?",
             "verifyOptions": [
-              "Steps Four and Five of Fire Drills",
-              "Final stage of post-crash court trials",
-              "Steps One and Two of Risk Assessment",
-              "Optional marketing steps for ISO logos"
+              "Steps three and four",
+              "Steps four and five",
+              "Steps two and three",
+              "Steps one and two"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
             "stretchTrap": "Write down significant hazards, affected groups, and controls so every shift follows the exact same safe plan.",
             "stretchAns": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
@@ -2762,12 +2763,12 @@ export const CURRICULUM = {
               "Task Z was just assigned to two first-day temporary trainees with no harness, making fall Likelihood = 4!"
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+            "verifyPrompt": "Which worker group requires closer checks during Step 2 because they often lack site experience?",
             "verifyOptions": [
-              "Assign interns solo roof skylight repairs",
-              "Treat young interns as a vulnerable group",
-              "Skip inductions so interns learn faster",
-              "Charge interns cash for reflective vests"
+              "Senior licensed riggers",
+              "First-week teen interns",
+              "Day-shift audit leads",
+              "Full-time bay planners"
             ],
             "verifyAns": 1,
             "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
@@ -2784,12 +2785,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+            "verifyPrompt": "An assessor rates a low step slip at Likelihood 2 and Severity 3 using the five-by-five chart. What result applies?",
             "verifyOptions": [
-              "Score four inside medium scheduled risk",
-              "Score twenty inside critical stop-work risk",
-              "Score fifteen inside emergency red risk",
-              "Score zero requiring zero housekeeping"
+              "Score six, medium band",
+              "Score five, critical band",
+              "Score nine, stop-work band",
+              "Score twelve, trivial band"
             ],
             "verifyAns": 0,
             "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
@@ -2806,12 +2807,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+            "verifyPrompt": "Why must a depot with five or more staff save signed copies of its main risk-assessment findings?",
             "verifyOptions": [
-              "Score nine allowing next-month review",
-              "Score three needing zero new controls",
-              "Score twenty requiring immediate stop-work action",
-              "Score one representing tiny scratch risk"
+              "To skip future inspections",
+              "To replace worker induction",
+              "To prove Step 4 control",
+              "To pause Step 5 updates"
             ],
             "verifyAns": 2,
             "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
@@ -2821,11 +2822,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Loading Gate: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Steps One and Two of Risk Assessment\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Fix Task X acid drum first because its injury severity rating is four.",
+          "Halt Task Z ladder checks (score 20) and assign trained harness staff.",
+          "Resolve Task Y printer jams first because workers touch it every day."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -2858,113 +2859,113 @@ export const CURRICULUM = {
           "id": "L04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+          "stem": "An assessor walks a fuel bay, lists every leak source, and names drivers, cleaners, and guests nearby. Which steps are complete?",
           "options": [
-            "Steps Four and Five of Fire Drills",
-            "Final stage of post-crash court trials",
-            "Steps One and Two of Risk Assessment",
-            "Optional marketing steps for ISO logos"
+            "Steps three and four",
+            "Steps four and five",
+            "Steps two and three",
+            "Steps one and two"
           ],
-          "ans": 2,
-          "rationale": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+          "ans": 3,
+          "rationale": "Step 1 identifies hazards and Step 2 identifies who might be harmed and how."
         },
         {
           "id": "L04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+          "stem": "Which worker group requires closer checks during Step 2 because they often lack site experience?",
           "options": [
-            "Assign interns solo roof skylight repairs",
-            "Treat young interns as a vulnerable group",
-            "Skip inductions so interns learn faster",
-            "Charge interns cash for reflective vests"
+            "Senior licensed riggers",
+            "First-week teen interns",
+            "Day-shift audit leads",
+            "Full-time bay planners"
           ],
           "ans": 1,
-          "rationale": "Young/new trainees lack hazard awareness and need extra supervision."
+          "rationale": "New and young interns are vulnerable because they have less hazard awareness and training."
         },
         {
           "id": "L04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+          "stem": "An assessor rates a low step slip at Likelihood 2 and Severity 3 using the five-by-five chart. What result applies?",
           "options": [
-            "Score four inside medium scheduled risk",
-            "Score twenty inside critical stop-work risk",
-            "Score fifteen inside emergency red risk",
-            "Score zero requiring zero housekeeping"
+            "Score six, medium band",
+            "Score five, critical band",
+            "Score nine, stop-work band",
+            "Score twelve, trivial band"
           ],
           "ans": 0,
-          "rationale": "2 × 2 = 4 (Medium/Low scheduled control band)."
+          "rationale": "Likelihood 2 times Severity 3 equals 6, which falls in the medium scheduled-control band."
         },
         {
           "id": "L04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+          "stem": "Why must a depot with five or more staff save signed copies of its main risk-assessment findings?",
           "options": [
-            "Score nine allowing next-month review",
-            "Score three needing zero new controls",
-            "Score twenty requiring immediate stop-work action",
-            "Score one representing tiny scratch risk"
+            "To skip future inspections",
+            "To replace worker induction",
+            "To prove Step 4 control",
+            "To pause Step 5 updates"
           ],
           "ans": 2,
-          "rationale": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+          "rationale": "Step 4 requires recording main hazards, controls, and sharing them so compliance is clear."
         },
         {
           "id": "L04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #5",
-          "stem": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+          "stem": "Compare Task A (L=4, S=1, score 4) with Task B (L=2, S=5, score 10). Which task deserves action first?",
           "options": [
-            "Step One ignoring minor electrical sparks",
-            "Reactive hiding of near-miss reports",
-            "Personal protective helmet face-fitting today",
-            "Step Four recording significant assessment findings"
+            "Task A, higher likelihood",
+            "Neither until next audit",
+            "Task B, higher risk score",
+            "Both wait for complaints"
           ],
-          "ans": 3,
-          "rationale": "Step 4 legally records significant findings and controls."
+          "ans": 2,
+          "rationale": "Task B carries a higher score (10) and fatal severity (5), so it demands priority action."
         },
         {
           "id": "L04_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #6",
-          "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+          "stem": "A sorting hall buys faster conveyor rollers and changes night shift paths. What must happen next under Step 5?",
           "options": [
-            "Step Five: reviewing and updating risk controls",
-            "Step One: spotting hazards for the first time",
-            "Step Two: counting workers inside the rack zone",
-            "Step Three: scoring likelihood on the 5×5 chart"
+            "Review and update the sheet",
+            "Keep last year's risk sheet",
+            "Delete all Step 4 records",
+            "Wait until an injury occurs"
           ],
           "ans": 0,
-          "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
+          "rationale": "New machines, new layouts, or near misses trigger a Step 5 review and update."
         },
         {
           "id": "L04_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "At Khobar Hub, comparing Hazard X (L5×S1=5) against Hazard Y (L3×S5=15) for urgent budget. What is the right safety answer?",
+          "stem": "An unguarded press edge is scored Likelihood 4 and Severity 4. What does a score of 16 tell the manager?",
           "options": [
-            "Fund Hazard X first at minor score five",
-            "Fund Hazard Y first at critical score fifteen",
-            "Ignore both hazards until next winter today",
-            "Spend all funds repainting office walls today"
+            "Low risk, log it once yearly",
+            "High risk, halt and control",
+            "Medium risk, add warning sign",
+            "Zero risk, leave edge active"
           ],
           "ans": 1,
-          "rationale": "Score 15 (potential fatality) takes immediate priority over Score 5."
+          "rationale": "A score of 16 sits in the 15–25 critical band, requiring immediate stop-work action."
         },
         {
           "id": "L04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "At Rack Design, storing all fast-moving heavy drums at ground level instead of 6m high. What is the right safety answer?",
+          "stem": "Multiplying Likelihood by Severity and checking if current guards are enough belongs to which step?",
           "options": [
-            "Personal protective steel-boot reliance only",
-            "Administrative poster warning below racks",
-            "Elimination of high-level falling-drum hazard",
-            "Reactive insurance claim after drops"
+            "Step one, spotting hazards",
+            "Step two, listing exposure",
+            "Step four, filing findings",
+            "Step three, evaluate risk"
           ],
-          "ans": 2,
-          "rationale": "Storing heavy drums on the ground eliminates overhead drop risk (Tier 1)."
+          "ans": 3,
+          "rationale": "Step 3 evaluates risk by weighing current controls and scoring likelihood against severity."
         }
       ],
       "slideRanges": {
@@ -3130,35 +3131,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+            "label": "1. At Jazan Chemical Bay, you swap harsh solvent wash for a safe soap cleaner. Which control tier is this?",
             "opts": [
-              "Score nine allowing next-month review",
-              "Score three needing zero new controls",
-              "Score twenty requiring immediate stop-work action"
+              "Administrative work rule",
+              "Personal protective gear",
+              "Substitution of hazard"
             ],
             "best": 2
           },
           {
-            "label": "2. At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+            "label": "2. A guard switch stops the conveyor belt automatically when lifted open. Which control tier is this?",
             "opts": [
-              "Step Four recording significant assessment findings",
-              "Step One ignoring minor electrical sparks",
-              "Reactive hiding of near-miss reports"
+              "Engineering physical guard",
+              "Elimination of whole task",
+              "Mandatory eye protection"
             ],
             "best": 0
           },
           {
-            "label": "3. At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+            "label": "3. Workers keep pulling off dust masks in 43 C heat during unloading. Why is PPE the weakest tier?",
             "opts": [
-              "Step Five updating the risk assessment right away",
-              "Waiting until next year for the routine review",
-              "Giving drivers a written warning with no review"
+              "PPE replaces safe guards",
+              "PPE never removes hazards",
+              "PPE stops heat exhaustion"
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Top-tier thinking at Jazan Chemical Bay—you picked higher controls over weak posters and PPE alone.",
+        "trapNote": "Re-check the L05 Hierarchy of Control order: Eliminate and Substitute beat Engineering, Admin, and PPE."
       },
       "liveJigsaw": {
         "title": "Designing a Multi-Layer Safe System of Work",
@@ -3169,7 +3170,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Score twenty requiring immediate stop-work action\" and confirm with your team.",
+        "gapSummary": "Buy water sealer (6k) and magnetic dock locks (9k) today.",
         "roles": [
           {
             "key": "role_a",
@@ -3182,14 +3183,14 @@ export const CURRICULUM = {
               "Option 3: Buy 50 vapour respirators (Cost: 4,000 SAR, requires monthly cartridge & face-fit checks)."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+            "verifyPrompt": "A warehouse removes a manual high-shelf task by storing heavy drums only on ground pallets. Which tier is this?",
             "verifyOptions": [
-              "Score nine allowing next-month review",
-              "Score three needing zero new controls",
-              "Score twenty requiring immediate stop-work action",
-              "Score one representing tiny scratch risk"
+              "Tier 1, hazard elimination",
+              "Tier 2, safer substitution",
+              "Tier 3, engineering guard",
+              "Tier 4, admin work rule"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
             "stretchTrap": "Training, warning signs, Permits-to-Work, and job rotation guide safe behavior—but fail when workers rush or tire.",
             "stretchAns": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
@@ -3205,14 +3206,14 @@ export const CURRICULUM = {
               "Last month two highway drivers pulled away from the dock early while a pallet jack was still half-inside the trailer."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+            "verifyPrompt": "At Abha Yard, painters stop using toxic lead primer and switch to low-fume water paint. Which control tier applies?",
             "verifyOptions": [
-              "Step One ignoring minor electrical sparks",
-              "Reactive hiding of near-miss reports",
-              "Personal protective helmet face-fitting today",
-              "Step Four recording significant assessment findings"
+              "Tier 5, dust respirator PPE",
+              "Tier 4, shift rotation schedule",
+              "Tier 2, material substitution",
+              "Tier 1, complete elimination"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -3227,14 +3228,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Jazan Port, updating the risk assessment right after a near-miss rack bump. Which safety rule fits?",
+            "verifyPrompt": "Engineers mount fume-capture hoods right over battery-charging tables at Sudair Hub. Which tier is used?",
             "verifyOptions": [
-              "Step Five updates the risk assessment",
-              "Driver warnings replace the risk review",
-              "Next year's check replaces early action",
-              "Closing the bay skips root checks"
+              "Tier 4, admin poster rule",
+              "Tier 3, engineering fix",
+              "Tier 2, fluid swap plan",
+              "Tier 5, respirator gear"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -3249,14 +3250,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Khobar Hub, comparing Hazard X (L5×S1=5) against Hazard Y (L3×S5=15) for urgent budget. What is the right safety answer?",
+            "verifyPrompt": "A cold-store adds twenty-minute warm-up breaks and job rotation charts for order pickers. Which tier is this?",
             "verifyOptions": [
-              "Fund Hazard X first at minor score five",
-              "Fund Hazard Y first at critical score fifteen",
-              "Ignore both hazards until next winter today",
-              "Spend all funds repainting office walls today"
+              "Tier 1, cold elimination",
+              "Tier 2, ice substitution",
+              "Tier 3, heater enclosure",
+              "Tier 4, admin scheduling"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -3264,9 +3265,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jazan Chemical Bay: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Score twenty requiring immediate stop-work action\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Buy water sealer (6k) and magnetic dock locks (9k) today.",
+          "Buy vapour masks (4k) and spend 11k on safety posters.",
+          "Buy vapour masks (4k) and dock locks (9k), keeping solvent."
         ],
         "bestDecision": 0
       },
@@ -3297,113 +3298,113 @@ export const CURRICULUM = {
           "id": "L05_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+          "stem": "A warehouse removes a manual high-shelf task by storing heavy drums only on ground pallets. Which tier is this?",
           "options": [
-            "Score nine allowing next-month review",
-            "Score three needing zero new controls",
-            "Score twenty requiring immediate stop-work action",
-            "Score one representing tiny scratch risk"
+            "Tier 1, hazard elimination",
+            "Tier 2, safer substitution",
+            "Tier 3, engineering guard",
+            "Tier 4, admin work rule"
           ],
-          "ans": 2,
-          "rationale": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+          "ans": 0,
+          "rationale": "Removing the hazard completely from the workplace is Tier 1 Elimination, the strongest control."
         },
         {
           "id": "L05_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+          "stem": "At Abha Yard, painters stop using toxic lead primer and switch to low-fume water paint. Which control tier applies?",
           "options": [
-            "Step One ignoring minor electrical sparks",
-            "Reactive hiding of near-miss reports",
-            "Personal protective helmet face-fitting today",
-            "Step Four recording significant assessment findings"
+            "Tier 5, dust respirator PPE",
+            "Tier 4, shift rotation schedule",
+            "Tier 2, material substitution",
+            "Tier 1, complete elimination"
           ],
-          "ans": 3,
-          "rationale": "Step 4 legally records significant findings and controls."
+          "ans": 2,
+          "rationale": "Replacing a hazardous chemical with a less harmful option is Tier 2 Substitution."
         },
         {
           "id": "L05_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+          "stem": "Engineers mount fume-capture hoods right over battery-charging tables at Sudair Hub. Which tier is used?",
           "options": [
-            "Step Five: reviewing and updating risk controls",
-            "Step One: spotting hazards for the first time",
-            "Step Two: counting workers inside the rack zone",
-            "Step Three: scoring likelihood on the 5×5 chart"
+            "Tier 4, admin poster rule",
+            "Tier 3, engineering fix",
+            "Tier 2, fluid swap plan",
+            "Tier 5, respirator gear"
           ],
-          "ans": 0,
-          "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
+          "ans": 1,
+          "rationale": "Local exhaust ventilation captures fumes at the source, making it a Tier 3 Engineering control."
         },
         {
           "id": "L05_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "At Khobar Hub, comparing Hazard X (L5×S1=5) against Hazard Y (L3×S5=15) for urgent budget. What is the right safety answer?",
+          "stem": "A cold-store adds twenty-minute warm-up breaks and job rotation charts for order pickers. Which tier is this?",
           "options": [
-            "Fund Hazard X first at minor score five",
-            "Fund Hazard Y first at critical score fifteen",
-            "Ignore both hazards until next winter today",
-            "Spend all funds repainting office walls today"
+            "Tier 1, cold elimination",
+            "Tier 2, ice substitution",
+            "Tier 3, heater enclosure",
+            "Tier 4, admin scheduling"
           ],
-          "ans": 1,
-          "rationale": "Score 15 (potential fatality) takes immediate priority over Score 5."
+          "ans": 3,
+          "rationale": "Rules, training, permits, and timed shift rotations belong to Tier 4 Administrative controls."
         },
         {
           "id": "L05_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #5",
-          "stem": "At Rack Design, storing all fast-moving heavy drums at ground level instead of 6m high. What is the right safety answer?",
+          "stem": "Why does PPE sit at the bottom of the 5-tier Hierarchy of Control?",
           "options": [
-            "Personal protective steel-boot reliance only",
-            "Administrative poster warning below racks",
-            "Elimination of high-level falling-drum hazard",
-            "Reactive insurance claim after drops"
+            "It stops hazards at source",
+            "It relies on proper wearing",
+            "It costs nothing to replace",
+            "It works for every worker"
           ],
-          "ans": 2,
-          "rationale": "Storing heavy drums on the ground eliminates overhead drop risk (Tier 1)."
+          "ans": 1,
+          "rationale": "PPE does not remove the hazard and fails fast if worn badly, damaged, or left off."
         },
         {
           "id": "L05_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #6",
-          "stem": "At Paint Booth, switching from solvent-based stencil ink to non-toxic soy-based ink. What is the right safety answer?",
+          "stem": "Why is an automatic rising bay gate stronger than a painted 'Stay Back' floor sign?",
           "options": [
-            "Engineering steel guardrail installation",
-            "Personal protective ear-defender rule",
-            "Reactive hospital blood screening",
-            "Substitution replacing hazardous chemical ink"
+            "Gates remove worker rest breaks",
+            "Signs stop reversing trucks fast",
+            "Gates reduce manager audit hours",
+            "Gates work despite tired staff"
           ],
           "ans": 3,
-          "rationale": "Swapping toxic ink for non-toxic ink is Tier 2 Substitution."
+          "rationale": "Engineering barriers protect people automatically without depending on human memory or attention."
         },
         {
           "id": "L05_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "At Dock Edge 8, fitting automatic rising steel safety barriers across empty loading bays. What is the right safety answer?",
+          "stem": "A noisy packer runs inside an acoustic box while staff still wear earplugs near open doors. What principle is shown?",
           "options": [
-            "Administrative memo reminding staff weekly",
-            "Engineering physical fall-prevention control",
-            "Personal protective hard-hat distribution",
-            "Indirect uninsured downtime accounting"
+            "Layering higher and lower tiers",
+            "Skipping rigid engineering fixes",
+            "Using PPE as sole protection",
+            "Trading guards for warning signs"
           ],
-          "ans": 1,
-          "rationale": "Physical dock barriers block falls automatically—Tier 3 Engineering."
+          "ans": 0,
+          "rationale": "Strong sites layer higher-tier controls first and add PPE only for remaining risk."
         },
         {
           "id": "L05_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "At Conveyor Hall, mounting local exhaust ventilation hoods directly above soldering benches. What is the right safety answer?",
+          "stem": "Which change removes the hazard fully rather than swapping it for a milder version?",
           "options": [
-            "Engineering extraction removing fumes at source",
-            "Personal paper mask handout for clerks",
-            "Administrative overtime limit on Fridays",
-            "Reactive sick-day logging by HR"
+            "Using milder floor soap",
+            "Buying lighter steel carts",
+            "Ending overhead box lifts",
+            "Adding a second shift sign"
           ],
-          "ans": 0,
-          "rationale": "Local exhaust ventilation (LEV) removes fumes physically (Tier 3 Engineering)."
+          "ans": 2,
+          "rationale": "Ending the task removes the hazard completely (Elimination); milder soap is only Substitution."
         }
       ],
       "slideRanges": {
@@ -3588,35 +3589,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Dammam Packing, breaking 'battery swap' into six steps to list hazards and controls first. What is the right safety answer?",
+            "label": "1. At NEOM Safety Zone, a sharp rack edge slices zero hands this week yet sits at eye level. Classify it:",
             "opts": [
-              "Filing a reactive hospital compensation claim",
-              "Issuing a Red Card government shutdown",
-              "Conducting a proactive Job Safety Analysis"
+              "An open physical hazard",
+              "A closed near miss file",
+              "An indirect cost bill"
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. At Sudair Warehouse, high-speed reversing reach trucks sharing narrow corridors. What is the right safety answer?",
+            "label": "2. After reviewing audit scores, senior leaders fund permanent steel dock guards. Which PDCA step is this?",
             "opts": [
-              "Biological bacterial contamination hazard",
-              "Physical moving-vehicle workplace hazard",
-              "Psychosocial overtime burnout hazard"
+              "Check step counting flaws",
+              "Act step upgrading safety",
+              "Do step running one drill"
             ],
             "best": 1
           },
           {
-            "label": "3. At Al-Kharj Yard, leaking drum of industrial paint thinner evaporating inside a closed van. What is the right safety answer?",
+            "label": "3. An unguarded dock task scores Likelihood 4 and Severity 5 (total 20). Which action follows Units 1–3?",
             "opts": [
-              "Chemical flammable and toxic vapor hazard",
-              "Ergonomic repeated wrist bending hazard",
-              "Psychosocial unfair shift roster hazard"
+              "Issue PPE and finish shift",
+              "Add warning tape for Friday",
+              "Halt work and add a barrier"
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Midterm-ready mastery at NEOM Safety Zone—you united Units 1–3 across law, matrix scores, and controls.",
+        "trapNote": "Re-check R01 links between PDCA Act, score 15–25 stop-work rules, and physical controls before PPE."
       },
       "liveJigsaw": {
         "title": "Mock HRSD Inspection Defense (Units 1–3 Synthesis)",
@@ -3627,7 +3628,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Conducting a proactive Job Safety Analysis\" and confirm with your team.",
+        "gapSummary": "Halt Breach 2 (Red), grind outside, bolt Aisle 3 rails.",
         "roles": [
           {
             "key": "role_a",
@@ -3640,14 +3641,14 @@ export const CURRICULUM = {
               "Question: Ask the HSE Manager which notice applies to Breach 2 and which Hierarchy tier solves Breach 1."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Dammam Packing, breaking 'battery swap' into six steps to list hazards and controls first. What is the right safety answer?",
+            "verifyPrompt": "Three empty crates drop beside a loading bay at Al-Kharj without hurting staff. Why must managers still log it?",
             "verifyOptions": [
-              "Filing a reactive hospital compensation claim",
-              "Issuing a Red Card government shutdown",
-              "Calculating annual corporate freight revenue",
-              "Conducting a proactive Job Safety Analysis"
+              "To raise direct medical bills",
+              "To fix causes before injury",
+              "To issue a yellow PPE card",
+              "To lower audit record counts"
             ],
-            "verifyAns": 3,
+            "verifyAns": 1,
             "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
             "stretchTrap": "Segregate forklifts with steel barriers (not paint). Score 15–25 = Critical Stop; always check vulnerable newcomers.",
             "stretchAns": "Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
@@ -3663,14 +3664,14 @@ export const CURRICULUM = {
               "Remember: relocating grinding outdoors eliminates indoor drum ignition completely!"
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Sudair Warehouse, high-speed reversing reach trucks sharing narrow corridors. What is the right safety answer?",
+            "verifyPrompt": "After a conveyor jam hurts an operator, which cost is an uninsured indirect loss for the depot?",
             "verifyOptions": [
-              "Biological bacterial contamination hazard",
-              "Physical moving-vehicle workplace hazard",
-              "Psychosocial overtime burnout hazard",
-              "Chemical corrosive solvent vapor hazard"
+              "Paid ambulance transport fee",
+              "Insured clinic stitch charge",
+              "Hospital medicine claim bill",
+              "Training a backup new hire"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -3685,12 +3686,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Al-Kharj Yard, leaking drum of industrial paint thinner evaporating inside a closed van. What is the right safety answer?",
+            "verifyPrompt": "A site earns ISO 45001 approval in Medina. Does it still have to obey Saudi HRSD safety checks?",
             "verifyOptions": [
-              "Chemical flammable and toxic vapor hazard",
-              "Ergonomic repeated wrist bending hazard",
-              "Psychosocial unfair shift roster hazard",
-              "Mechanical moving crane hazard"
+              "Yes, both duties apply daily",
+              "No, ISO cancels state visits",
+              "Only after a major incident",
+              "Only for night truck drivers"
             ],
             "verifyAns": 0,
             "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
@@ -3707,14 +3708,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+            "verifyPrompt": "Quarterly audits show dock mirror blind spots cause bumps, so managers fit convex mirrors right away. Which PDCA link is this?",
             "verifyOptions": [
-              "Ergonomic bad bending posture hazard",
-              "Electrical unsafe power box hazard",
-              "Psychosocial working alone with no support hazard",
-              "Biological germ and pest workplace hazard"
+              "Plan goals into Do posters",
+              "Do classes into Plan budgets",
+              "Check data into Act upgrades",
+              "Act rules into claim payouts"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -3722,11 +3723,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Safety Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Conducting a proactive Job Safety Analysis\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Issue a Yellow notice and repaint Aisle 3 paint lines.",
+          "Keep grinding indoors with blank permits and crew vests.",
+          "Halt Breach 2 (Red), grind outside, bolt Aisle 3 rails."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -3755,113 +3756,113 @@ export const CURRICULUM = {
           "id": "R01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "At Dammam Packing, breaking 'battery swap' into six steps to list hazards and controls first. What is the right safety answer?",
+          "stem": "Three empty crates drop beside a loading bay at Al-Kharj without hurting staff. Why must managers still log it?",
           "options": [
-            "Filing a reactive hospital compensation claim",
-            "Issuing a Red Card government shutdown",
-            "Calculating annual corporate freight revenue",
-            "Conducting a proactive Job Safety Analysis"
+            "To raise direct medical bills",
+            "To fix causes before injury",
+            "To issue a yellow PPE card",
+            "To lower audit record counts"
           ],
-          "ans": 3,
-          "rationale": "Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
+          "ans": 1,
+          "rationale": "Near-miss reports reveal weak controls early so serious accidents can be stopped first."
         },
         {
           "id": "R01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "At Sudair Warehouse, high-speed reversing reach trucks sharing narrow corridors. What is the right safety answer?",
+          "stem": "After a conveyor jam hurts an operator, which cost is an uninsured indirect loss for the depot?",
           "options": [
-            "Biological bacterial contamination hazard",
-            "Physical moving-vehicle workplace hazard",
-            "Psychosocial overtime burnout hazard",
-            "Chemical corrosive solvent vapor hazard"
+            "Paid ambulance transport fee",
+            "Insured clinic stitch charge",
+            "Hospital medicine claim bill",
+            "Training a backup new hire"
           ],
-          "ans": 1,
-          "rationale": "Moving vehicles, machinery, noise, and electricity are Physical hazards."
+          "ans": 3,
+          "rationale": "Recruiting and training a replacement worker are hidden indirect costs outside insurance payouts."
         },
         {
           "id": "R01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "At Al-Kharj Yard, leaking drum of industrial paint thinner evaporating inside a closed van. What is the right safety answer?",
+          "stem": "A site earns ISO 45001 approval in Medina. Does it still have to obey Saudi HRSD safety checks?",
           "options": [
-            "Chemical flammable and toxic vapor hazard",
-            "Ergonomic repeated wrist bending hazard",
-            "Psychosocial unfair shift roster hazard",
-            "Mechanical moving crane hazard"
+            "Yes, both duties apply daily",
+            "No, ISO cancels state visits",
+            "Only after a major incident",
+            "Only for night truck drivers"
           ],
           "ans": 0,
-          "rationale": "Flammable/toxic solvent vapors are Chemical hazards."
+          "rationale": "ISO 45001 is a voluntary management standard and never overrides mandatory Saudi HRSD law."
         },
         {
           "id": "R01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+          "stem": "Quarterly audits show dock mirror blind spots cause bumps, so managers fit convex mirrors right away. Which PDCA link is this?",
           "options": [
-            "Ergonomic bad bending posture hazard",
-            "Electrical unsafe power box hazard",
-            "Psychosocial working alone with no support hazard",
-            "Biological germ and pest workplace hazard"
+            "Plan goals into Do posters",
+            "Do classes into Plan budgets",
+            "Check data into Act upgrades",
+            "Act rules into claim payouts"
           ],
-          "ans": 3,
-          "rationale": "Rodents, insects, bacteria, and mold are Biological hazards."
+          "ans": 2,
+          "rationale": "Turning audit findings (Check) into lasting physical fixes (Act) drives continuous improvement."
         },
         {
           "id": "R01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. What is the right safety answer?",
+          "stem": "Constant 89 dB noise from steel banding tools at Dammam Hub falls into which hazard category?",
           "options": [
-            "Chemical acid mist inhalation hazard",
-            "Biological viral infection hazard",
-            "Ergonomic workstation design hazard",
-            "Thermal molten metal splash hazard"
+            "A chemical dust hazard",
+            "A biological mold hazard",
+            "A psychosocial role hazard",
+            "A physical energy hazard"
           ],
-          "ans": 2,
-          "rationale": "Poor workstation height causing muscle strain is an Ergonomic hazard."
+          "ans": 3,
+          "rationale": "Noise, vibration, electricity, and moving trucks are all Physical hazards."
         },
         {
           "id": "R01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+          "stem": "A steep wet ramp moves from score 15 down to score 3 after adding anti-slip grates. What changed?",
           "options": [
-            "Psychosocial stress and harassment hazard",
-            "Biological mold spore respiratory hazard",
-            "Chemical diesel spill slip hazard",
-            "Physical unguarded blade cut hazard"
+            "Hazard class became biological",
+            "Controls cut crash likelihood",
+            "Audit logs stopped being kept",
+            "Severity dropped to zero harm"
           ],
-          "ans": 0,
-          "rationale": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
+          "ans": 1,
+          "rationale": "Good controls reduce the chance of harm, lowering the overall risk score on the 5×5 matrix."
         },
         {
           "id": "R01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+          "stem": "Dock leads fit auto wheel-locks on trucks instead of asking drivers to drop wooden chocks. Which tier is this?",
           "options": [
-            "Substitution upgrade reducing toxic fumes",
-            "Clean-As-You-Go breach causing trip hazards",
-            "Engineering interlock isolating power lines",
-            "Compliant fire exit keep-clear protection"
+            "Tier 3, engineering lock",
+            "Tier 1, truck elimination",
+            "Tier 4, admin reminder",
+            "Tier 5, safety boot PPE"
           ],
-          "ans": 1,
-          "rationale": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+          "ans": 0,
+          "rationale": "Automatic wheel-locks physically stop roll-aways without relying on driver memory (Tier 3 Engineering)."
         },
         {
           "id": "R01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+          "stem": "Before a new contractor cleans a live dock pit for the first time, which two checks protect him best?",
           "options": [
-            "Weakest personal protective footwear tier",
-            "Reactive post-crash witness questioning",
-            "Biological pest control pest spraying step",
-            "Gold-standard physical vehicle-pedestrian segregation"
+            "Accident file and red notice",
+            "Training list and floor sign",
+            "Pre-task JSA and close guide",
+            "Shift rota and yearly review"
           ],
-          "ans": 3,
-          "rationale": "Physical bridges/barriers completely separate people from trucks."
+          "ans": 2,
+          "rationale": "A step-by-step JSA plus close guidance protects unfamiliar workers who face higher risk."
         }
       ],
       "slideRanges": {
@@ -4052,35 +4053,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+            "label": "1. At Riyadh Hub Bay 3, spilled diesel and wooden pallets burn together outdoors. Which cylinder fits best?",
             "opts": [
-              "Ergonomic bad bending posture hazard",
-              "Biological germ and pest workplace hazard",
-              "Electrical unsafe power box hazard"
+              "Red water jet cylinder",
+              "Cream foam cylinder",
+              "Black CO2 gas cylinder"
             ],
             "best": 1
           },
           {
-            "label": "2. At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. What is the right safety answer?",
+            "label": "2. Closing an oven door to cut off fresh air puts flames out. Which Fire Triangle leg did you remove?",
             "opts": [
-              "Chemical acid mist inhalation hazard",
-              "Ergonomic workstation design hazard",
-              "Biological viral infection hazard"
+              "Fuel leg by starving fire",
+              "Heat leg by cooling fire",
+              "Oxygen leg by smothering"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+            "label": "3. A painter wears a thin paper dust mask while spraying strong solvent primer. Why does protection fail?",
             "opts": [
-              "Psychosocial stress and harassment hazard",
-              "Biological mold spore respiratory hazard",
-              "Chemical diesel spill slip hazard"
+              "Paper misses toxic vapors",
+              "Filters fail after 5 mins",
+              "Dust masks cool warm air"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Clean pass at Riyadh Hub Bay 3—you matched targeted PPE, the Fire Triangle, and extinguisher color codes.",
+        "trapNote": "Re-check L06 fire classes (Cream Foam vs Red Water/CO2 outdoors) and why N95 masks fail on solvent vapors."
       },
       "liveJigsaw": {
         "title": "Dual-Zone Emergency Equipment Readiness Check",
@@ -4091,7 +4092,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Biological germ and pest workplace hazard\" and confirm with your team.",
+        "gapSummary": "Put Water in Bay A, CO2 in Bay B, Foam in Bay C, plus vapor masks.",
         "roles": [
           {
             "key": "role_a",
@@ -4104,14 +4105,14 @@ export const CURRICULUM = {
               "Warning 2: Paper N95 dust masks block wood dust, NOT solvent paint vapors (which require organic-vapor cartridges)."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+            "verifyPrompt": "A picker cuts steel straps under heavy snap tension at Hofuf Hub. Which targeted PPE matches this risk?",
             "verifyOptions": [
-              "Ergonomic bad bending posture hazard",
-              "Electrical unsafe power box hazard",
-              "Psychosocial working alone with no support hazard",
-              "Biological germ and pest workplace hazard"
+              "Light cotton parcel gloves",
+              "Soft foam ear defenders",
+              "Rated goggles and cut gloves",
+              "Simple paper dust respirators"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "Water (Red) = Class A solids only; Foam (Cream) = A & B liquids; CO2 (Black) = Live Electrical & B; Powder (Blue) = Multi-class outdoor.",
             "stretchAns": "Rodents, insects, bacteria, and mold are Biological hazards."
@@ -4127,14 +4128,14 @@ export const CURRICULUM = {
               "Bay C is an outdoor diesel refueling pad where two mechanics also spray solvent rust-primer wearing paper dust masks!"
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. What is the right safety answer?",
+            "verifyPrompt": "When must a tight-fitting respirator user complete a fresh Face-Fit test?",
             "verifyOptions": [
-              "Chemical acid mist inhalation hazard",
-              "Biological viral infection hazard",
-              "Ergonomic workstation design hazard",
-              "Thermal molten metal splash hazard"
+              "After weight shift or new mask",
+              "After wiping dust off lenses",
+              "After placing a helmet inside",
+              "After moving to outdoor bays"
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -4149,14 +4150,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+            "verifyPrompt": "A thick fire blanket covers burning cooking grease in the canteen kitchen. Which triangle side does it remove?",
             "verifyOptions": [
-              "Psychosocial stress and harassment hazard",
-              "Biological mold spore respiratory hazard",
-              "Chemical diesel spill slip hazard",
-              "Physical unguarded blade cut hazard"
+              "Heat via cold water spray",
+              "Oxygen via tight smother",
+              "Fuel via gas valve shutoff",
+              "Power via breaker lockout"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -4171,14 +4172,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+            "verifyPrompt": "Pressurized propane cylinders leak and ignite beside a repair shed. Which fire class describes flammable gas?",
             "verifyOptions": [
-              "Substitution upgrade reducing toxic fumes",
-              "Clean-As-You-Go breach causing trip hazards",
-              "Engineering interlock isolating power lines",
-              "Compliant fire exit keep-clear protection"
+              "Class A solid wood fire",
+              "Class B diesel pool fire",
+              "Class F cooking oil fire",
+              "Class C burning gas fire"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -4186,11 +4187,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Hub Bay 3: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Biological germ and pest workplace hazard\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Put Foam in Bay A, Water in Bay B, and CO2 outdoors in Bay C wind.",
+          "Put Water in Bay A, CO2 in Bay B, Foam in Bay C, plus vapor masks.",
+          "Put CO2 in Bay A, Foam in Bay B, Water in Bay C, plus N95 masks."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -4219,113 +4220,113 @@ export const CURRICULUM = {
           "id": "L06_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "At Port Quarantine, rat droppings and ticks discovered inside damp agricultural sacks. What is the right safety answer?",
+          "stem": "A picker cuts steel straps under heavy snap tension at Hofuf Hub. Which targeted PPE matches this risk?",
           "options": [
-            "Ergonomic bad bending posture hazard",
-            "Electrical unsafe power box hazard",
-            "Psychosocial working alone with no support hazard",
-            "Biological germ and pest workplace hazard"
+            "Light cotton parcel gloves",
+            "Soft foam ear defenders",
+            "Rated goggles and cut gloves",
+            "Simple paper dust respirators"
           ],
-          "ans": 3,
-          "rationale": "Rodents, insects, bacteria, and mold are Biological hazards."
+          "ans": 2,
+          "rationale": "Snapping steel straps threaten eyes and hands, so impact goggles and cut-resistant gloves are needed."
         },
         {
           "id": "L06_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. What is the right safety answer?",
+          "stem": "When must a tight-fitting respirator user complete a fresh Face-Fit test?",
           "options": [
-            "Chemical acid mist inhalation hazard",
-            "Biological viral infection hazard",
-            "Ergonomic workstation design hazard",
-            "Thermal molten metal splash hazard"
+            "After weight shift or new mask",
+            "After wiping dust off lenses",
+            "After placing a helmet inside",
+            "After moving to outdoor bays"
           ],
-          "ans": 2,
-          "rationale": "Poor workstation height causing muscle strain is an Ergonomic hazard."
+          "ans": 0,
+          "rationale": "A changed mask model or facial shape change alters the seal, so a new Face-Fit test is required."
         },
         {
           "id": "L06_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "At Night Dispatch, lone coordinator facing verbal abuse and zero rest breaks for twelve hours. What is the right safety answer?",
+          "stem": "A thick fire blanket covers burning cooking grease in the canteen kitchen. Which triangle side does it remove?",
           "options": [
-            "Psychosocial stress and harassment hazard",
-            "Biological mold spore respiratory hazard",
-            "Chemical diesel spill slip hazard",
-            "Physical unguarded blade cut hazard"
+            "Heat via cold water spray",
+            "Oxygen via tight smother",
+            "Fuel via gas valve shutoff",
+            "Power via breaker lockout"
           ],
-          "ans": 0,
-          "rationale": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
+          "ans": 1,
+          "rationale": "A fire blanket seals the flames off from air, putting out the fire by removing Oxygen."
         },
         {
           "id": "L06_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+          "stem": "Pressurized propane cylinders leak and ignite beside a repair shed. Which fire class describes flammable gas?",
           "options": [
-            "Substitution upgrade reducing toxic fumes",
-            "Clean-As-You-Go breach causing trip hazards",
-            "Engineering interlock isolating power lines",
-            "Compliant fire exit keep-clear protection"
+            "Class A solid wood fire",
+            "Class B diesel pool fire",
+            "Class F cooking oil fire",
+            "Class C burning gas fire"
           ],
-          "ans": 1,
-          "rationale": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+          "ans": 3,
+          "rationale": "Flammable gases such as propane and butane are classified as Class C fires."
         },
         {
           "id": "L06_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+          "stem": "A deep fat fryer flashes into tall flames inside the staff canteen. Which extinguisher matches Class F fires?",
           "options": [
-            "Weakest personal protective footwear tier",
-            "Reactive post-crash witness questioning",
-            "Biological pest control pest spraying step",
-            "Gold-standard physical vehicle-pedestrian segregation"
+            "Yellow wet-chemical unit",
+            "Red plain-water cylinder",
+            "Black CO2 gas cylinder",
+            "Cream foam spray cylinder"
           ],
-          "ans": 3,
-          "rationale": "Physical bridges/barriers completely separate people from trucks."
+          "ans": 0,
+          "rationale": "Wet Chemical (yellow label) cools hot oil and forms a seal to extinguish Class F grease fires."
         },
         {
           "id": "L06_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+          "stem": "During PASS extinguisher use, where must you aim the nozzle for maximum effect on flames?",
           "options": [
-            "Steps Four and Five of Fire Drills",
-            "Final stage of post-crash court trials",
-            "Steps One and Two of Risk Assessment",
-            "Optional marketing steps for ISO logos"
+            "Straight at top black smoke",
+            "High above the burning crate",
+            "Directly at the metal pin",
+            "Low right at the fire base"
           ],
-          "ans": 2,
-          "rationale": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+          "ans": 3,
+          "rationale": "Aiming at the base of the fire hits the burning fuel rather than harmless smoke above."
         },
         {
           "id": "L06_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+          "stem": "Firefighters spray a fine mist on hot stacked wood pallets after flames fade. What triangle method prevents re-ignition?",
           "options": [
-            "Assign interns solo roof skylight repairs",
-            "Treat young interns as a vulnerable group",
-            "Skip inductions so interns learn faster",
-            "Charge interns cash for reflective vests"
+            "Starving by removing wood",
+            "Cooling by lowering heat",
+            "Smothering with dry sand",
+            "Isolating the main cable"
           ],
           "ans": 1,
-          "rationale": "Young/new trainees lack hazard awareness and need extra supervision."
+          "rationale": "Lowering fuel temperature with water breaks the Heat side of the Fire Triangle so fire cannot restart."
         },
         {
           "id": "L06_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+          "stem": "A small tray of spilled hydraulic oil catches fire outdoors. Why is a cream foam unit effective here?",
           "options": [
-            "Score four inside medium scheduled risk",
-            "Score twenty inside critical stop-work risk",
-            "Score fifteen inside emergency red risk",
-            "Score zero requiring zero housekeeping"
+            "It freezes live metal wires",
+            "It sinks deep under hot oil",
+            "It seals air off fuel top",
+            "It cools solid wood embers"
           ],
-          "ans": 0,
-          "rationale": "2 × 2 = 4 (Medium/Low scheduled control band)."
+          "ans": 2,
+          "rationale": "Cream-label foam blankets Class B liquid fires, cutting off oxygen without splashing burning oil."
         }
       ],
       "slideRanges": {
@@ -4486,35 +4487,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+            "label": "1. At Dammam Cold Store, a heavy crate holds a corridor fire door wide open. Why must you remove it?",
             "opts": [
-              "Substitution upgrade reducing toxic fumes",
-              "Engineering interlock isolating power lines",
-              "Clean-As-You-Go breach causing trip hazards"
+              "Wedges drain battery lights",
+              "Wedges jam warehouse carts",
+              "Open doors let smoke spread"
             ],
             "best": 2
           },
           {
-            "label": "2. At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+            "label": "2. You cordon a forklift crash and bag a snapped steering bolt right away. Which of the 4 P's is this?",
             "opts": [
-              "Gold-standard physical vehicle-pedestrian segregation",
-              "Weakest personal protective footwear tier",
-              "Reactive post-crash witness questioning"
+              "Parts physical evidence",
+              "Paper training log proof",
+              "People witness accounts"
             ],
             "best": 0
           },
           {
-            "label": "3. At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+            "label": "3. A warden finishes sweeping Bay 4 after the fire siren rings. What is the warden's next duty?",
             "opts": [
-              "Steps One and Two of Risk Assessment",
-              "Steps Four and Five of Fire Drills",
-              "Final stage of post-crash court trials"
+              "Photograph damaged racks",
+              "Re-enter to grab laptops",
+              "Check headcount outside"
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Solid scene command at Dammam Cold Store—you protected escape routes, life safety, and the 4 P's order.",
+        "trapNote": "Re-check L07 escape-door rules, warden roll-calls, and Parts vs Paper vs Position in the 4 P's grid."
       },
       "liveJigsaw": {
         "title": "Tipped Scissor-Lift Investigation",
@@ -4525,7 +4526,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Clean-As-You-Go breach causing trip hazards\" and confirm with your team.",
+        "gapSummary": "Log 4 P's clues, clear fire exit, check lift license.",
         "roles": [
           {
             "key": "role_a",
@@ -4538,14 +4539,14 @@ export const CURRICULUM = {
               "Casualty status: Paramedics treated the operator's sprained wrist and cleared the bay for investigation."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+            "verifyPrompt": "During an alarm evacuation, why must staff gather at the marked outdoor assembly point?",
             "verifyOptions": [
-              "Substitution upgrade reducing toxic fumes",
-              "Clean-As-You-Go breach causing trip hazards",
-              "Engineering interlock isolating power lines",
-              "Compliant fire exit keep-clear protection"
+              "So wardens count every person",
+              "So crews park closer to bays",
+              "So loaders collect spare vests",
+              "So drivers finish pallet logs"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "Human life always comes before paperwork: make the scene safe for rescuers, provide First Aid, and call emergency services.",
             "stretchAns": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
@@ -4561,14 +4562,14 @@ export const CURRICULUM = {
               "Emergency exit check: One fire exit beside Aisle 9 was blocked by empty pallets, delaying paramedics by 3 minutes."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+            "verifyPrompt": "While alarms ring, a trained Fire Warden checks toilets and break rooms before leaving. What is the goal?",
             "verifyOptions": [
-              "Weakest personal protective footwear tier",
-              "Reactive post-crash witness questioning",
-              "Biological pest control pest spraying step",
-              "Gold-standard physical vehicle-pedestrian segregation"
+              "Closing every active window",
+              "Locking side office drawers",
+              "Confirming empty room sweep",
+              "Packing loose paper binders"
             ],
-            "verifyAns": 3,
+            "verifyAns": 2,
             "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -4583,14 +4584,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+            "verifyPrompt": "Why are lifts banned during a warehouse office fire evacuation?",
             "verifyOptions": [
-              "Steps Four and Five of Fire Drills",
-              "Final stage of post-crash court trials",
-              "Steps One and Two of Risk Assessment",
-              "Optional marketing steps for ISO logos"
+              "Lifts drain sprinkler pressure",
+              "Power loss can trap riders",
+              "Stairs hold fewer staff fast",
+              "Alarms silence lift speakers"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -4605,14 +4606,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+            "verifyPrompt": "Right after a bay incident, the investigator notes names of injured staff and nearby witnesses. Which of the 4 P's is this?",
             "verifyOptions": [
-              "Assign interns solo roof skylight repairs",
-              "Treat young interns as a vulnerable group",
-              "Skip inductions so interns learn faster",
-              "Charge interns cash for reflective vests"
+              "Position scene layout data",
+              "Parts broken gear items",
+              "Paper signed log files",
+              "People witness statements"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -4620,9 +4621,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Cold Store: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Clean-As-You-Go breach causing trip hazards\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Log 4 P's clues, clear fire exit, check lift license.",
+          "Blame the temp driver and reopen the aisle right away.",
+          "Reconnect the tilt buzzer wire and check logs later."
         ],
         "bestDecision": 0
       },
@@ -4657,113 +4658,113 @@ export const CURRICULUM = {
           "id": "L07_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the right safety answer?",
+          "stem": "During an alarm evacuation, why must staff gather at the marked outdoor assembly point?",
           "options": [
-            "Substitution upgrade reducing toxic fumes",
-            "Clean-As-You-Go breach causing trip hazards",
-            "Engineering interlock isolating power lines",
-            "Compliant fire exit keep-clear protection"
+            "So wardens count every person",
+            "So crews park closer to bays",
+            "So loaders collect spare vests",
+            "So drivers finish pallet logs"
           ],
-          "ans": 1,
-          "rationale": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+          "ans": 0,
+          "rationale": "Assembly points let wardens take a fast roll call and tell rescuers if anyone is missing."
         },
         {
           "id": "L07_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safety answer?",
+          "stem": "While alarms ring, a trained Fire Warden checks toilets and break rooms before leaving. What is the goal?",
           "options": [
-            "Weakest personal protective footwear tier",
-            "Reactive post-crash witness questioning",
-            "Biological pest control pest spraying step",
-            "Gold-standard physical vehicle-pedestrian segregation"
+            "Closing every active window",
+            "Locking side office drawers",
+            "Confirming empty room sweep",
+            "Packing loose paper binders"
           ],
-          "ans": 3,
-          "rationale": "Physical bridges/barriers completely separate people from trucks."
+          "ans": 2,
+          "rationale": "Wardens sweep their zone quickly when safe so no staff or visitors are left behind."
         },
         {
           "id": "L07_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "At Abha Depot, identifying hazards first, then listing who may be harmed and how. What is the right safety answer?",
+          "stem": "Why are lifts banned during a warehouse office fire evacuation?",
           "options": [
-            "Steps Four and Five of Fire Drills",
-            "Final stage of post-crash court trials",
-            "Steps One and Two of Risk Assessment",
-            "Optional marketing steps for ISO logos"
+            "Lifts drain sprinkler pressure",
+            "Power loss can trap riders",
+            "Stairs hold fewer staff fast",
+            "Alarms silence lift speakers"
           ],
-          "ans": 2,
-          "rationale": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+          "ans": 1,
+          "rationale": "Fire can cut power or fill shafts with smoke, trapping people inside stalled lifts."
         },
         {
           "id": "L07_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right safety answer?",
+          "stem": "Right after a bay incident, the investigator notes names of injured staff and nearby witnesses. Which of the 4 P's is this?",
           "options": [
-            "Assign interns solo roof skylight repairs",
-            "Treat young interns as a vulnerable group",
-            "Skip inductions so interns learn faster",
-            "Charge interns cash for reflective vests"
+            "Position scene layout data",
+            "Parts broken gear items",
+            "Paper signed log files",
+            "People witness statements"
           ],
-          "ans": 1,
-          "rationale": "Young/new trainees lack hazard awareness and need extra supervision."
+          "ans": 3,
+          "rationale": "People evidence covers everyone who saw, experienced, or supervised the event."
         },
         {
           "id": "L07_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "At Qassim Cold-Vault, scoring Likelihood 2 times Severity 2 on the 5×5 Risk Matrix. What is the right safety answer?",
+          "stem": "A driver leaves his wallet and mobile phone near Dock 2 as sirens sound. What rule applies right now?",
           "options": [
-            "Score four inside medium scheduled risk",
-            "Score twenty inside critical stop-work risk",
-            "Score fifteen inside emergency red risk",
-            "Score zero requiring zero housekeeping"
+            "Sprint back before smoke grows",
+            "Send another driver back inside",
+            "Leave items and exit outside",
+            "Wait inside the office doorway"
           ],
-          "ans": 0,
-          "rationale": "2 × 2 = 4 (Medium/Low scheduled control band)."
+          "ans": 2,
+          "rationale": "Human life comes first; never stop or re-enter a burning building to collect belongings."
         },
         {
           "id": "L07_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "At Medina Hub, scoring Likelihood 5 times Severity 4 for unguarded dock drop-offs. What is the right safety answer?",
+          "stem": "A worker cuts his arm badly on a bander while loose coils still hang overhead. What happens before taking photos?",
           "options": [
-            "Score nine allowing next-month review",
-            "Score three needing zero new controls",
-            "Score twenty requiring immediate stop-work action",
-            "Score one representing tiny scratch risk"
+            "Make safe and give first aid",
+            "Tag every coil as Parts",
+            "Print last week's JSA sheet",
+            "Call all shift leads together"
           ],
-          "ans": 2,
-          "rationale": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+          "ans": 0,
+          "rationale": "First secure the area from danger and care for the injured person before collecting evidence."
         },
         {
           "id": "L07_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the right safety answer?",
+          "stem": "Inspectors bag a snapped metal tow-hook from a yard trailer without cleaning off grease. Which P does it represent?",
           "options": [
-            "Step One ignoring minor electrical sparks",
-            "Reactive hiding of near-miss reports",
-            "Personal protective helmet face-fitting today",
-            "Step Four recording significant assessment findings"
+            "Position distance marks",
+            "Parts failed gear items",
+            "Paper training records",
+            "People spoken memories"
           ],
-          "ans": 3,
-          "rationale": "Step 4 legally records significant findings and controls."
+          "ans": 1,
+          "rationale": "Broken tools, snapped hooks, and failed machine pieces belong to Parts evidence."
         },
         {
           "id": "L07_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+          "stem": "What ensures workers can still find escape doors if main power fails in a smoky hall?",
           "options": [
-            "Step Five: reviewing and updating risk controls",
-            "Step One: spotting hazards for the first time",
-            "Step Two: counting workers inside the rack zone",
-            "Step Three: scoring likelihood on the 5×5 chart"
+            "Standard locked key boxes",
+            "Printed bay shift rosters",
+            "Painted yellow floor spots",
+            "Battery-lit green exit signs"
           ],
-          "ans": 0,
-          "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
+          "ans": 3,
+          "rationale": "Battery-backed emergency lights and glowing exit signs guide safe movement during blackouts."
         }
       ],
       "slideRanges": {
@@ -4948,35 +4949,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Scenario (System Learning): sharing anonymized 5-Whys lessons across all five Saudi regional depots after a near miss. What is the right safety rule?",
+            "label": "1. At Jeddah Dock Yard, a supervisor blames a loader before reading maintenance logs. What is the risk?",
             "opts": [
-              "Publicly shames one worker to scare peers",
-              "Violates ISO 45001 confidentiality clauses today",
-              "Multiplies proactive prevention across the entire network"
+              "Staff hide system flaws",
+              "Auditors close the case",
+              "Repairs finish two days fast"
             ],
-            "best": 2
+            "best": 0
           },
           {
-            "label": "2. Scenario (Rescuer Rule): refusing to enter a confined tank where a cleaner just collapsed from unknown fumes without breathing apparatus. What is the right safety rule?",
+            "label": "2. Which question helps a witness recall facts honestly right after a pallet drop?",
             "opts": [
-              "Violates employee teamwork duties under HRSD",
-              "Follows Danger-first rule preventing a second fatality",
-              "Counts as fault-finding witness intimidation today"
+              "He drove too fast, right?",
+              "Tell me what you saw next.",
+              "You missed the cone, right?"
             ],
             "best": 1
           },
           {
-            "label": "3. Scenario (Dock 4 Crush): loader suffers a bleeding leg fracture under a fallen crate while traffic still moves nearby. What is the right safety rule?",
+            "label": "3. A belt bites a sleeve because night shifts skipped lockout padlocks for months. Which action is SMART?",
             "opts": [
-              "Stop aisle traffic and give fast first aid",
-              "Measure pallet dimensions for insurance forms first",
-              "Call five witnesses into a group debate"
+              "Tell staff to stay careful",
+              "Issue locks by Friday 15:00",
+              "Discuss belt safety sometime"
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Sharp detective work at Jeddah Dock Yard—you chose open prompts, system root causes, and SMART fixes.",
+        "trapNote": "Re-check L08 rules: avoid leading blame questions and always name an owner plus deadline in SMART CAPAs."
       },
       "liveJigsaw": {
         "title": "Dual-Witness 5-Whys Root Cause Detective Lab",
@@ -4987,7 +4988,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Multiplies proactive prevention across the entire network\" and confirm with your team.",
+        "gapSummary": "Refit Belt 2 guard, issue LOTO locks, and cap shift hours.",
         "roles": [
           {
             "key": "role_a",
@@ -5000,12 +5001,12 @@ export const CURRICULUM = {
               "Sami also mentioned this was his 13th straight hour on shift covering an absent colleague."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Scenario (System Learning): sharing anonymized 5-Whys lessons across all five Saudi regional depots after a near miss. What is the right safety rule?",
+            "verifyPrompt": "Why should an incident investigator focus on system facts instead of punishing one driver?",
             "verifyOptions": [
-              "Publicly shames one worker to scare peers",
-              "Multiplies proactive prevention across the entire network",
-              "Violates ISO 45001 confidentiality clauses today",
-              "Turns direct medical bills into indirect fines"
+              "Penalties prevent future hazards",
+              "Blame hides deeper system gaps",
+              "Rules forbid speaking to drivers",
+              "Facts replace written site logs"
             ],
             "verifyAns": 1,
             "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
@@ -5023,14 +5024,14 @@ export const CURRICULUM = {
               "Why #5 (HR Roster): Overtime software automatically approved 13-hour back-to-back shifts with zero fatigue cap."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Scenario (Rescuer Rule): refusing to enter a confined tank where a cleaner just collapsed from unknown fumes without breathing apparatus. What is the right safety rule?",
+            "verifyPrompt": "Which interview prompt avoids pushing a witness toward one fixed answer?",
             "verifyOptions": [
-              "Violates employee teamwork duties under HRSD",
-              "Follows Danger-first rule preventing a second fatality",
-              "Counts as fault-finding witness intimidation today",
-              "Replaces calling 998 emergency rescue crews"
+              "Did Ali skip his brake check?",
+              "Was the horn clearly broken?",
+              "You saw him speed, right?",
+              "How did the truck slow down?"
             ],
-            "verifyAns": 1,
+            "verifyAns": 3,
             "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -5045,14 +5046,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Scenario (Dock 4 Crush): loader suffers a bleeding leg fracture under a fallen crate while traffic still moves nearby. What is the right safety rule?",
+            "verifyPrompt": "A worker slips on oil leaked from an overdue seal replacement. What is the oil puddle itself?",
             "verifyOptions": [
-              "Measure pallet dimensions for insurance forms first",
-              "Stop aisle traffic and give fast first aid",
-              "Call five witnesses into a group debate",
-              "Sweep broken crate slats into trash bins"
+              "The immediate unsafe state",
+              "The root management failure",
+              "The final SMART CAPA plan",
+              "The hidden direct cost bill"
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -5067,14 +5068,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Scenario (Scene Tape): stretching red barrier tape around Bay 7 right after paramedics depart with the injured person. What is the right safety rule?",
+            "verifyPrompt": "A team gets a surface answer like 'driver slipped,' then keeps asking 'Why?' four more times. What do they uncover?",
             "verifyOptions": [
-              "Preserves easy-to-lose 4 P's scene evidence",
-              "Signals cleaners to mop hydraulic oil fast",
-              "Allows forklifts to resume loading inside Bay 7",
-              "Cancels legal Saudi HRSD accident reporting duties"
+              "Faster daily pick bonuses",
+              "Which worker to suspend next",
+              "The hidden root system cause",
+              "New client delivery deadlines"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -5082,11 +5083,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Yard: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Multiplies proactive prevention across the entire network\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Discipline Sami and buy one push-stick for the night team.",
+          "Interview all witnesses together and post a Belt 2 notice.",
+          "Refit Belt 2 guard, issue LOTO locks, and cap shift hours."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -5119,113 +5120,113 @@ export const CURRICULUM = {
           "id": "L08_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Scenario (System Learning): sharing anonymized 5-Whys lessons across all five Saudi regional depots after a near miss. What is the right safety rule?",
+          "stem": "Why should an incident investigator focus on system facts instead of punishing one driver?",
           "options": [
-            "Publicly shames one worker to scare peers",
-            "Multiplies proactive prevention across the entire network",
-            "Violates ISO 45001 confidentiality clauses today",
-            "Turns direct medical bills into indirect fines"
+            "Penalties prevent future hazards",
+            "Blame hides deeper system gaps",
+            "Rules forbid speaking to drivers",
+            "Facts replace written site logs"
           ],
           "ans": 1,
-          "rationale": "Sharing root-cause fixes prevents sibling warehouses from repeating the accident."
+          "rationale": "Blaming people hides broken processes and stops staff from reporting near misses honestly."
         },
         {
           "id": "L08_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "Scenario (Rescuer Rule): refusing to enter a confined tank where a cleaner just collapsed from unknown fumes without breathing apparatus. What is the right safety rule?",
+          "stem": "Which interview prompt avoids pushing a witness toward one fixed answer?",
           "options": [
-            "Violates employee teamwork duties under HRSD",
-            "Follows Danger-first rule preventing a second fatality",
-            "Counts as fault-finding witness intimidation today",
-            "Replaces calling 998 emergency rescue crews"
+            "Did Ali skip his brake check?",
+            "Was the horn clearly broken?",
+            "You saw him speed, right?",
+            "How did the truck slow down?"
           ],
-          "ans": 1,
-          "rationale": "Entering toxic confined spaces without BA turns rescuers into additional fatalities!"
+          "ans": 3,
+          "rationale": "Open questions starting with What, How, or Describe let witnesses give exact facts freely."
         },
         {
           "id": "L08_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Scenario (Dock 4 Crush): loader suffers a bleeding leg fracture under a fallen crate while traffic still moves nearby. What is the right safety rule?",
+          "stem": "A worker slips on oil leaked from an overdue seal replacement. What is the oil puddle itself?",
           "options": [
-            "Measure pallet dimensions for insurance forms first",
-            "Stop aisle traffic and give fast first aid",
-            "Call five witnesses into a group debate",
-            "Sweep broken crate slats into trash bins"
+            "The immediate unsafe state",
+            "The root management failure",
+            "The final SMART CAPA plan",
+            "The hidden direct cost bill"
           ],
-          "ans": 1,
-          "rationale": "Rescuer safety and first aid for the injured worker always come first."
+          "ans": 0,
+          "rationale": "The visible spill right before the fall is the Immediate Cause; missing maintenance is deeper."
         },
         {
           "id": "L08_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Scenario (Scene Tape): stretching red barrier tape around Bay 7 right after paramedics depart with the injured person. What is the right safety rule?",
+          "stem": "A team gets a surface answer like 'driver slipped,' then keeps asking 'Why?' four more times. What do they uncover?",
           "options": [
-            "Preserves easy-to-lose 4 P's scene evidence",
-            "Signals cleaners to mop hydraulic oil fast",
-            "Allows forklifts to resume loading inside Bay 7",
-            "Cancels legal Saudi HRSD accident reporting duties"
+            "Faster daily pick bonuses",
+            "Which worker to suspend next",
+            "The hidden root system cause",
+            "New client delivery deadlines"
           ],
-          "ans": 0,
-          "rationale": "Cordoning freezes Position and Parts evidence before disturbance."
+          "ans": 2,
+          "rationale": "Repeating 'Why?' peels back surface symptoms to expose the underlying root cause in the system."
         },
         {
           "id": "L08_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Scenario (4 P's Check): bagging a cracked hydraulic relief valve removed from a tipped mobile crane. What is the right safety rule?",
+          "stem": "Which corrective action shows a complete owner, clear fix, and real deadline?",
           "options": [
-            "Captures spoken People eyewitness evidence",
-            "Archives digital Paper roster evidence",
-            "Replaces government safety inspection",
-            "Preserves physical Parts hardware evidence"
+            "Staff will stay alert this shift",
+            "Drivers try to slow down more",
+            "Teams plan to review bay signs",
+            "Ali fits dock rail by May 9"
           ],
           "ans": 3,
-          "rationale": "Broken mechanical components belong to 'Parts' in the 4 P's."
+          "rationale": "SMART CAPA states the exact fix, a named owner, and a firm finish date."
         },
         {
           "id": "L08_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Scenario (4 P's Check): exporting WMS scanner timestamps, JSA sheets, and driver license expiry logs. What is the right safety rule?",
+          "stem": "When is the best time to speak privately with eyewitnesses after first aid and scene control?",
           "options": [
-            "Measures Position floor skid distances",
-            "Tests Parts steel metal strength",
-            "Secures Paper documentary compliance evidence",
-            "Eliminates witness interview steps"
+            "Three weeks after repairs end",
+            "Soon while memory stays clear",
+            "During an open shift meeting",
+            "Only if insurers ask in court"
           ],
-          "ans": 2,
-          "rationale": "Logs, permits, timestamps, and certificates are 'Paper' evidence."
+          "ans": 1,
+          "rationale": "Memories fade quickly, so private witness talks should happen as soon as everyone is safe."
         },
         {
           "id": "L08_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Scenario (Witness Room): starting an eyewitness talk by reassuring the picker 'We are fixing the process, not blaming people'. What is the right safety rule?",
+          "stem": "After Bay 6 adds a new guard rail as a CAPA fix, how does the manager confirm it works?",
           "options": [
-            "Builds trust for honest fact-finding recall",
-            "Violates strict HRSD disciplinary rules",
-            "Encourages staff to invent false stories",
-            "Replaces physical scene photographs today"
+            "Audit the site weeks later",
+            "Close the file on day one",
+            "Skip checks if cost is high",
+            "Ask only office desk clerks"
           ],
           "ans": 0,
-          "rationale": "Psychological safety ensures witnesses reveal true real work-system problems."
+          "rationale": "A follow-up check verifies the corrective action was built right and stopped the risk for good."
         },
         {
           "id": "L08_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Scenario (Interview Prompt): asking 'What did the dashboard display right before the brakes locked?'. What is the right safety rule?",
+          "stem": "After fixing a dock-plate sensor fault in Yanbu, safety sends a one-page alert to all four Saudi hubs. Why?",
           "options": [
-            "Biased leading question forcing false guilt",
-            "Neutral open question ask foring exact facts",
-            "Closed threat shutting down witness cooperation",
-            "Irrelevant personal gossip outside OHS scope"
+            "To name the worker responsible",
+            "To replace local risk matrices",
+            "To stop repeat flaws elsewhere",
+            "To double monthly safety audits"
           ],
-          "ans": 1,
-          "rationale": "What/How/Describe questions gather clean factual detail."
+          "ans": 2,
+          "rationale": "Sharing root-cause lessons without blame prevents similar failures across sister warehouses."
         }
       ],
       "slideRanges": {
@@ -5416,35 +5417,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Scenario (ISO Blue Sign): solid blue circle displaying white safety boots and white hard hat icons. What is the right safety rule?",
+            "label": "1. At Yanbu Loading Gate, a yellow triangle sign shows a forklift icon. What does it signal?",
             "opts": [
-              "Prohibition sign—No Boots Allowed Indoors",
-              "Mandatory sign—Foot and Head PPE Required",
-              "Safe Condition sign—Locker Room Exit"
+              "Prohibition: stop entry",
+              "Warning: truck crossing",
+              "Mandatory: wear goggles"
             ],
             "best": 1
           },
           {
-            "label": "2. Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. What is the right safety rule?",
+            "label": "2. A loader bends at the knees and holds a 15 kg crate tight to the waist. Which LITE factor is improved?",
             "opts": [
-              "Prohibition sign—No Running Inside Offices",
-              "Safe Condition sign—Emergency Escape Route",
-              "Mandatory sign—Sprint Training Required"
+              "Environment light check",
+              "Individual age screening",
+              "Task safe lifting posture"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
+            "label": "3. A worker on the sunny apron feels dizzy with pale, clammy skin and heavy sweat. What is the first aid?",
             "opts": [
-              "Check response right after making the area safe",
-              "Start thirty chest pushes right away on arrival",
-              "Call a supervisor before checking the worker state"
+              "Cool room and water sips",
+              "Run CPR compressions now",
+              "Finish stacking two loads"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Ready for the yard at Yanbu Loading Gate—you read ISO signs, LITE lifting, heat triage, and first aid right.",
+        "trapNote": "Re-check L09 differences between Heat Exhaustion (heavy sweat) and Heat Stroke (hot dry skin + 997 call)."
       },
       "liveJigsaw": {
         "title": "Summer Yard Health Audit & DRSABCD Emergency Response",
@@ -5455,7 +5456,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Mandatory sign—Foot and Head PPE Required\" and confirm with your team.",
+        "gapSummary": "Call 997 for Rami first, cool Adel in shade, fix Bay 9 earmuffs.",
         "roles": [
           {
             "key": "role_a",
@@ -5468,12 +5469,12 @@ export const CURRICULUM = {
               "Clinical Rule 3: Continuous noise ≥ 85 dB damages hearing permanently; vibrating grinders cause HAVS numb fingers if unrotated."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Scenario (ISO Blue Sign): solid blue circle displaying white safety boots and white hard hat icons. What is the right safety rule?",
+            "verifyPrompt": "Under the LITE manual-handling check, which detail belongs under the letter 'I' (Individual)?",
             "verifyOptions": [
-              "Mandatory sign—Foot and Head PPE Required",
-              "Prohibition sign—No Boots Allowed Indoors",
-              "Safe Condition sign—Locker Room Exit",
-              "Warning sign—Falling Pallets Overhead today"
+              "Strength and prior back injury",
+              "Carton weight and sharp edges",
+              "Wet concrete and dim bay light",
+              "Long reach and fast lift pace"
             ],
             "verifyAns": 0,
             "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
@@ -5491,14 +5492,14 @@ export const CURRICULUM = {
               "Bay 9 Maintenance: Sound meter reads 91 dB while one technician uses a vibrating hammer-drill for 4 straight hours under a Blue Circle earmuff sign without earmuffs."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. What is the right safety rule?",
+            "verifyPrompt": "A carton is slick, off-balance, and twenty-four kilograms heavy. Which letter of LITE covers those traits?",
             "verifyOptions": [
-              "Prohibition sign—No Running Inside Offices",
-              "Safe Condition sign—Emergency Escape Route",
-              "Mandatory sign—Sprint Training Required",
-              "Fire Fighting sign—Dry Powder Cylinder"
+              "Task posture and reach",
+              "Individual age and skill",
+              "Load weight and grip feel",
+              "Environment heat and slope"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -5513,14 +5514,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Scenario (DRSABCD Step R): gently tapping a fallen worker's shoulders and asking loudly 'Can you hear me?'. Which rule fits?",
+            "verifyPrompt": "At Rabigh Yard, a yellow triangle shows a black forklift icon. What does this ISO sign mean?",
             "verifyOptions": [
-              "Start thirty chest pushes right away",
-              "Bring an AED before checking danger",
-              "Check response after danger is cleared",
-              "Fill out witness forms on site"
+              "Mandatory rule to drive",
+              "Caution for moving trucks",
+              "Safe path to escape yard",
+              "Ban on parking red vans"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -5535,12 +5536,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Scenario (DRSABCD Step A): using a gentle head-tilt and chin-lift on an worker who does not wake up lying on their back. What is the right safety rule?",
+            "verifyPrompt": "Cooling a small steam burn with clean water to stop deeper skin damage matches which First Aid aim?",
             "verifyOptions": [
-              "Testing spinal ergonomic lifting capacity today",
-              "Checking Paper training logs in pockets",
-              "Starving a Class A cardboard fire",
-              "Opening the Airway before checking normal Breathing"
+              "Preserving paper evidence",
+              "Passing legal audit checks",
+              "Picking witness questions",
+              "Preventing injury worsening"
             ],
             "verifyAns": 3,
             "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
@@ -5550,9 +5551,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Loading Gate: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Mandatory sign—Foot and Head PPE Required\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Call 997 for Rami first, cool Adel in shade, fix Bay 9 earmuffs.",
+          "Help Adel first since he is dizzy, then drive Rami home slowly.",
+          "Stop Bay 9 noise first, give Rami cold water, keep Adel outside."
         ],
         "bestDecision": 0
       },
@@ -5583,113 +5584,113 @@ export const CURRICULUM = {
           "id": "L09_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Scenario (ISO Blue Sign): solid blue circle displaying white safety boots and white hard hat icons. What is the right safety rule?",
+          "stem": "Under the LITE manual-handling check, which detail belongs under the letter 'I' (Individual)?",
           "options": [
-            "Mandatory sign—Foot and Head PPE Required",
-            "Prohibition sign—No Boots Allowed Indoors",
-            "Safe Condition sign—Locker Room Exit",
-            "Warning sign—Falling Pallets Overhead today"
+            "Strength and prior back injury",
+            "Carton weight and sharp edges",
+            "Wet concrete and dim bay light",
+            "Long reach and fast lift pace"
           ],
           "ans": 0,
-          "rationale": "Blue circles mandate required protective behavior/PPE."
+          "rationale": "Individual covers personal traits such as strength, training, height, and past back injury."
         },
         {
           "id": "L09_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. What is the right safety rule?",
+          "stem": "A carton is slick, off-balance, and twenty-four kilograms heavy. Which letter of LITE covers those traits?",
           "options": [
-            "Prohibition sign—No Running Inside Offices",
-            "Safe Condition sign—Emergency Escape Route",
-            "Mandatory sign—Sprint Training Required",
-            "Fire Fighting sign—Dry Powder Cylinder"
+            "Task posture and reach",
+            "Individual age and skill",
+            "Load weight and grip feel",
+            "Environment heat and slope"
           ],
-          "ans": 1,
-          "rationale": "Green signs mark safe escape routes, assembly points, and first aid."
+          "ans": 2,
+          "rationale": "Load covers weight, size, shape, grip, and whether contents shift inside the box."
         },
         {
           "id": "L09_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
+          "stem": "At Rabigh Yard, a yellow triangle shows a black forklift icon. What does this ISO sign mean?",
           "options": [
-            "Starting thirty chest compressions for Step C",
-            "Clearing the blocked mouth airway for Step A",
-            "Checking if the person responds after Danger",
-            "Calling emergency ambulance support for Step S"
+            "Mandatory rule to drive",
+            "Caution for moving trucks",
+            "Safe path to escape yard",
+            "Ban on parking red vans"
           ],
-          "ans": 2,
-          "rationale": "R = Response check (voice & gentle shoulder tap) right after Danger."
+          "ans": 1,
+          "rationale": "Yellow triangular signs with black borders warn staff about nearby hazards."
         },
         {
           "id": "L09_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Scenario (DRSABCD Step A): using a gentle head-tilt and chin-lift on an worker who does not wake up lying on their back. What is the right safety rule?",
+          "stem": "Cooling a small steam burn with clean water to stop deeper skin damage matches which First Aid aim?",
           "options": [
-            "Testing spinal ergonomic lifting capacity today",
-            "Checking Paper training logs in pockets",
-            "Starving a Class A cardboard fire",
-            "Opening the Airway before checking normal Breathing"
+            "Preserving paper evidence",
+            "Passing legal audit checks",
+            "Picking witness questions",
+            "Preventing injury worsening"
           ],
           "ans": 3,
-          "rationale": "Head-tilt chin-lift clears the tongue to open the Airway ('A')."
+          "rationale": "First Aid aims to Preserve life, Prevent the condition from worsening, and Promote recovery."
         },
         {
           "id": "L09_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Scenario (AED Defibrillator): attaching automated AED pads to a non-breathing injured person while CPR continues. What is the right safety rule?",
+          "stem": "A loader stays unresponsive after you check Danger and Response. Which DRSABCD step comes next?",
           "options": [
-            "Shocks every person regardless of normal pulse",
-            "Follows voice prompts to restore heart rhythm safely",
-            "Requires a licensed hospital surgeon to unlock",
-            "Replaces calling 997 ambulance paramedics today"
+            "Start thirty chest pushes",
+            "Tilt the head back gently",
+            "Send someone to call 997",
+            "Roll onto side to rest"
           ],
-          "ans": 1,
-          "rationale": "Workplace AEDs analyze heart rhythm automatically and shock only when needed."
+          "ans": 2,
+          "rationale": "In DRSABCD, S (Send for help / call 997) comes straight after checking Danger and Response."
         },
         {
           "id": "L09_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Scenario (Ergonomic Aid): using a powered pallet jack and spring-level turntable instead of hand-stacking 25 kg bags. What is the right safety rule?",
+          "stem": "Which cooling step helps an awake, sweaty, dizzy yard worker recover from heat exhaustion?",
           "options": [
-            "Increases psychosocial stress across loading bays today",
-            "Replaces fire doors along escape stairwells today",
-            "Mandates tight vapour masks for every driver",
-            "Reduces MSD back injuries via mechanical handling aids"
+            "Rest in shade and sip water",
+            "Give warm tea under thick blankets",
+            "Send them back to light work",
+            "Wait until shift ends for help"
           ],
-          "ans": 3,
-          "rationale": "Mechanical handling aids remove heavy repetitive lifting strain."
+          "ans": 0,
+          "rationale": "Heat exhaustion calls for shade or AC, loosened clothing, cooling, and steady sips of water."
         },
         {
           "id": "L09_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "Scenario (Recovery Position): rolling an unconscious injured person who IS breathing normally onto their side (assuming no spinal trauma). What is the right safety rule?",
+          "stem": "A packing line runs above 85 dB all day. Beyond ear plugs, what stronger fix reduces hearing damage?",
           "options": [
-            "Stops normal breathing within thirty seconds",
-            "Prepares the chest for AED shock pads",
-            "Keeps the airway clear and prevents choking",
-            "Replaces calling 997 medical responders today"
+            "Adding louder warning bells",
+            "Fitting noise shields on gear",
+            "Giving staff thin dust masks",
+            "Extending shifts past ten hours"
           ],
-          "ans": 2,
-          "rationale": "The recovery position keeps an unconscious breathing injured person's airway open and clear."
+          "ans": 1,
+          "rationale": "Acoustic shields and quieter parts lower noise at the source instead of relying only on ear PPE."
         },
         {
           "id": "L09_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "Scenario (Chronic Exposure): forklift mechanic developing work skin rash after years of bare-hand degreasing. What is the right safety rule?",
+          "stem": "When should a trained helper place an unconscious colleague in the recovery position?",
           "options": [
-            "Sudden acute Occupational Safety fall trauma",
-            "Psychosocial shift-handover conflict mode",
-            "Long-term Occupational Health skin illness",
-            "Class C flammable gas leak incident"
+            "When breathing stops fully",
+            "When chest pushes just started",
+            "When severe neck trauma shows",
+            "When breathing stays normal"
           ],
-          "ans": 2,
-          "rationale": "Gradual chemical skin rash is an Occupational Health illness."
+          "ans": 3,
+          "rationale": "Use the recovery position only for an unconscious person who is breathing normally without neck trauma."
         }
       ],
       "slideRanges": {
@@ -5875,35 +5876,35 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Scenario (August Apron): scheduling shaded AC cool-down breaks and chilled electrolyte stations during 44°C afternoons. What is the right safety rule?",
+            "label": "1. At Jazan Chemical Bay, a burning 400V panel sits beside stacked cartons. Which cylinder acts first?",
             "opts": [
-              "Reactive post-collapse hospital billing step",
-              "Class B foam fire-suppression technique",
-              "Proactive administrative & welfare heat-stress control"
+              "Black CO2 gas cylinder",
+              "Red water jet cylinder",
+              "Cream foam liquid unit"
+            ],
+            "best": 0
+          },
+          {
+            "label": "2. A fallen clerk is safe from danger and answers loudly when called. Which DRSABCD step comes next?",
+            "opts": [
+              "Start chest compressions",
+              "Check airway and breaths",
+              "Shock with defibrillator"
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Under Units 4–7, what proves a SMART corrective action closed the root cause of a charger fire?",
+            "opts": [
+              "Staff promise extra care",
+              "Manager logs verbal talk",
+              "Named owner checks monthly"
             ],
             "best": 2
-          },
-          {
-            "label": "2. Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slurs. What is the right safety rule?",
-            "opts": [
-              "Medical emergency Heat Stroke—call 997 & cool fast",
-              "Mild thirst—finish unloading two more trailers today",
-              "Minor wrist pain—apply wrist splint today"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Scenario (Compressor Bay): fitting rubber anti-vibration mounts and sound-blocking panels that drop hall noise from 91 dB to 76 dB. What is the right safety rule?",
-            "opts": [
-              "Engineering noise reduction below 85 dB action threshold",
-              "Weakest PPE ear-plug reliance leaving 91 dB active",
-              "Biological mold eradication inside air ducts today"
-            ],
-            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "Final-ready command at Jazan Chemical Bay—you combined fire safety, DRSABCD triage, and SMART CAPA proof.",
+        "trapNote": "Re-check R02 links across Black CO2 safety, DRSABCD step order, and audited owner-led SMART actions."
       },
       "liveJigsaw": {
         "title": "Full-Spectrum Incident Command & Root-Cause Debrief",
@@ -5914,7 +5915,7 @@ export const CURRICULUM = {
           "We should fix the hazard with a guard before PPE.",
           "Let's log this hazard and assign a clear owner today."
         ],
-        "gapSummary": "Follow \"Proactive administrative & welfare heat-stress control\" and confirm with your team.",
+        "gapSummary": "Bolt East Exit bollards, run audited PM checks, and add CO2 drill.",
         "roles": [
           {
             "key": "role_a",
@@ -5927,14 +5928,14 @@ export const CURRICULUM = {
               "One technician had mild smoke dizziness; First Aider ran DRSABCD, confirmed clear airway/breathing, and handed to 997."
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Scenario (August Apron): scheduling shaded AC cool-down breaks and chilled electrolyte stations during 44°C afternoons. What is the right safety rule?",
+            "verifyPrompt": "A sprayer at Jeddah Hub switches from a disposable mask to a new rubber half-mask before painting. What check must happen first?",
             "verifyOptions": [
-              "Reactive post-collapse hospital billing step",
-              "Class B foam fire-suppression technique",
-              "Proactive administrative & welfare heat-stress control",
-              "HAVS power-tool vibration damping fix"
+              "One quick pass test run",
+              "One heat-break log check",
+              "One wet-chemical spray test",
+              "One tight face-fit check"
             ],
-            "verifyAns": 2,
+            "verifyAns": 3,
             "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
             "stretchTrap": "Private Open questions uncover system Root Causes via 5-Whys. Every CAPA needs a specific fix, named owner, and deadline.",
             "stretchAns": "Work-rest cycles, shade/AC, and hydration prevent heat illness."
@@ -5950,14 +5951,14 @@ export const CURRICULUM = {
               "5-Whys Root Causes: (1) Unaudited electrical PM schedule, and (2) No physical floor bollards protecting fire-exit keep-clear zones."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Scenario (Heat Triage): worker stops sweating, skin feels hot and dry, pulse races, speech slurs. Which rule fits?",
+            "verifyPrompt": "A worker grabs a red plain-water unit for sparks near live cables. Why is that choice dangerous?",
             "verifyOptions": [
-              "Mild thirst — finish unloading one more truck",
-              "Minor wrist strain — tape the sore wrist",
-              "Heat adjustment — rest five minutes indoors",
-              "Heat stroke — call 997 and cool fast"
+              "Water carries shock to user",
+              "Water starves Class C gas",
+              "Water freezes skin to metal",
+              "Water blocks green exit doors"
             ],
-            "verifyAns": 3,
+            "verifyAns": 0,
             "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
@@ -5972,14 +5973,14 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Scenario (Compressor Bay): fitting rubber anti-vibration mounts and sound-blocking panels that drop hall noise from 91 dB to 76 dB. What is the right safety rule?",
+            "verifyPrompt": "A warehouse keeps self-closing corridor fire doors free of wedges at all times. What do closed doors buy staff?",
             "verifyOptions": [
-              "Weakest PPE ear-plug reliance leaving 91 dB active",
-              "Engineering noise reduction below 85 dB action threshold",
-              "Biological mold eradication inside air ducts today",
-              "Red Prohibition shutdown of entire city today"
+              "Extra floor space for boxes",
+              "Louder siren volume indoors",
+              "Crucial minutes free of smoke",
+              "Automatic water spray flows"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
@@ -5994,14 +5995,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Scenario (Tool Rotation): limiting pneumatic strapping-gun use to 20-minute blocks with low-vibration gloves. What is the right safety rule?",
+            "verifyPrompt": "Measuring the gap from a tipped pallet to the rack aisle before cleanup gathers which 4 P's evidence?",
             "verifyOptions": [
-              "Controls Hand-Arm Vibration Syndrome (HAVS) risk",
-              "Extinguishes Class C propane gas leaks",
-              "Replaces outward-opening fire exit panic bars",
-              "Increases 5×5 severity scores to deadly"
+              "People witness statements",
+              "Position scene layout facts",
+              "Parts broken steel pieces",
+              "Paper signed check sheets"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -6009,11 +6010,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jazan Chemical Bay: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Proactive administrative & welfare heat-stress control\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Keep East Exit open with tape and replace the charger fan only.",
+          "Bolt East Exit bollards, run audited PM checks, and add CO2 drill.",
+          "Blame the night clerk for pallets and file the smoke report alone."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -6046,113 +6047,113 @@ export const CURRICULUM = {
           "id": "R02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #1",
-          "stem": "Scenario (August Apron): scheduling shaded AC cool-down breaks and chilled electrolyte stations during 44°C afternoons. What is the right safety rule?",
+          "stem": "A sprayer at Jeddah Hub switches from a disposable mask to a new rubber half-mask before painting. What check must happen first?",
           "options": [
-            "Reactive post-collapse hospital billing step",
-            "Class B foam fire-suppression technique",
-            "Proactive administrative & welfare heat-stress control",
-            "HAVS power-tool vibration damping fix"
+            "One quick pass test run",
+            "One heat-break log check",
+            "One wet-chemical spray test",
+            "One tight face-fit check"
           ],
-          "ans": 2,
-          "rationale": "Work-rest cycles, shade/AC, and hydration prevent heat illness."
+          "ans": 3,
+          "rationale": "Any new tight-fitting respirator model requires a proper Face-Fit test before chemical exposure."
         },
         {
           "id": "R02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #2",
-          "stem": "Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slurs. What is the right safety rule?",
+          "stem": "A worker grabs a red plain-water unit for sparks near live cables. Why is that choice dangerous?",
           "options": [
-            "Heat cramps—stretch legs and drink salted water",
-            "Heat exhaustion—rest in shade and sip water",
-            "Mild dehydration—move inside and take ten minutes",
-            "Heat stroke emergency—call 997 and cool fast"
+            "Water carries shock to user",
+            "Water starves Class C gas",
+            "Water freezes skin to metal",
+            "Water blocks green exit doors"
           ],
-          "ans": 3,
-          "rationale": "Dry hot skin + confusion = life-threatening Heat Stroke."
+          "ans": 0,
+          "rationale": "Plain water conducts electricity and can deliver a fatal electric shock back to the operator."
         },
         {
           "id": "R02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #3",
-          "stem": "Scenario (Compressor Bay): fitting rubber anti-vibration mounts and sound-blocking panels that drop hall noise from 91 dB to 76 dB. What is the right safety rule?",
+          "stem": "A warehouse keeps self-closing corridor fire doors free of wedges at all times. What do closed doors buy staff?",
           "options": [
-            "Weakest PPE ear-plug reliance leaving 91 dB active",
-            "Engineering noise reduction below 85 dB action threshold",
-            "Biological mold eradication inside air ducts today",
-            "Red Prohibition shutdown of entire city today"
+            "Extra floor space for boxes",
+            "Louder siren volume indoors",
+            "Crucial minutes free of smoke",
+            "Automatic water spray flows"
           ],
-          "ans": 1,
-          "rationale": "Engineering damping below 85 dB protects everyone's hearing permanently."
+          "ans": 2,
+          "rationale": "Closed fire doors hold back deadly heat and toxic smoke so people have time to escape."
         },
         {
           "id": "R02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #4",
-          "stem": "Scenario (Tool Rotation): limiting pneumatic strapping-gun use to 20-minute blocks with low-vibration gloves. What is the right safety rule?",
+          "stem": "Measuring the gap from a tipped pallet to the rack aisle before cleanup gathers which 4 P's evidence?",
           "options": [
-            "Controls Hand-Arm Vibration Syndrome (HAVS) risk",
-            "Extinguishes Class C propane gas leaks",
-            "Replaces outward-opening fire exit panic bars",
-            "Increases 5×5 severity scores to deadly"
+            "People witness statements",
+            "Position scene layout facts",
+            "Parts broken steel pieces",
+            "Paper signed check sheets"
           ],
-          "ans": 0,
-          "rationale": "Exposure caps + low-vibration tools prevent HAVS nerve and blood-flow damage."
+          "ans": 1,
+          "rationale": "Measurements, photos, and marks showing where items stopped belong to Position evidence."
         },
         {
           "id": "R02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #5",
-          "stem": "Scenario (ISO Red Sign): white sign showing a red circle and diagonal slash across a burning match. What is the right safety rule?",
+          "stem": "An aisle crash happened because a driver rushed; 5-Whys finds under-staffing left double loads per shift. What is under-staffing?",
           "options": [
-            "Mandatory sign—Must Carry Safety Matches",
-            "Safe Condition sign—Fire Assembly Point Here",
-            "Prohibition sign—No Smoking or Naked Flames",
-            "Warning sign—Slippery Ice Ahead today"
+            "The final surface near miss",
+            "The hidden root system cause",
+            "The visible skid mark clue",
+            "The direct clinic repair fee"
           ],
-          "ans": 2,
-          "rationale": "Red circle with diagonal crossbar = Prohibition ('Do Not')."
+          "ans": 1,
+          "rationale": "Workload pressure and missing staffing controls are deeper organizational root causes."
         },
         {
           "id": "R02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #6",
-          "stem": "Scenario (ISO Yellow Sign): yellow triangle with black border displaying a skull-and-crossbones or biohazard icon. What is the right safety rule?",
+          "stem": "Replacing hand-carried 30 kg sacks with a wheeled trolley and waist-height ramp fixes which LITE risk area?",
           "options": [
-            "Safe Condition sign—Drinking Water Fountain",
-            "Mandatory sign—Wash Hands Before Canteen",
-            "Fire Equipment sign—Red Hose Reel Location",
-            "Hazard Warning sign—Toxic or Biohazard Risk"
+            "Worker age and training level",
+            "Floor slope and bright lighting",
+            "Shift length and bonus rules",
+            "Load weight and task posture"
           ],
           "ans": 3,
-          "rationale": "Yellow triangles warn of nearby hazards ('Caution / Danger')."
+          "rationale": "Mechanical trolleys and waist-height ramps reduce heavy Load strain and awkward Task postures."
         },
         {
           "id": "R02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #7",
-          "stem": "Scenario (ISO Blue Sign): solid blue circle displaying white safety boots and white hard hat icons. What is the right safety rule?",
+          "stem": "Over ten years, a driver develops hearing loss from loud engines. Why is this an occupational health issue?",
           "options": [
-            "Mandatory sign—Foot and Head PPE Required",
-            "Prohibition sign—No Boots Allowed Indoors",
-            "Safe Condition sign—Locker Room Exit",
-            "Warning sign—Falling Pallets Overhead today"
+            "Harm builds up slowly over time",
+            "Damage hits in one sudden fall",
+            "Only acute cuts match this group",
+            "It clears after one short shift"
           ],
           "ans": 0,
-          "rationale": "Blue circles mandate required protective behavior/PPE."
+          "rationale": "Long-term illnesses like noise-induced hearing loss develop gradually from repeated exposure."
         },
         {
           "id": "R02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #8",
-          "stem": "Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. What is the right safety rule?",
+          "stem": "Once an AED arrives for a non-breathing worker, what step keeps rescuers safe during analysis and shock?",
           "options": [
-            "Prohibition sign—No Running Inside Offices",
-            "Safe Condition sign—Emergency Escape Route",
-            "Mandatory sign—Sprint Training Required",
-            "Fire Fighting sign—Dry Powder Cylinder"
+            "Hold both wrists firmly still",
+            "Pour cool water on the chest",
+            "Stand clear off the body",
+            "Pull pads off right away"
           ],
-          "ans": 1,
-          "rationale": "Green signs mark safe escape routes, assembly points, and first aid."
+          "ans": 2,
+          "rationale": "Everyone must stand clear so the AED analyzes heart rhythm cleanly and shocks only the casualty."
         }
       ],
       "slideRanges": {
