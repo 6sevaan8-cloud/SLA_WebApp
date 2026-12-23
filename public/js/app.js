@@ -83,7 +83,7 @@ import {
   renderPhase5ArenaHtml,
   renderArcadeHtml
 } from './views-shift.js?v=32';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=32';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=33';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,

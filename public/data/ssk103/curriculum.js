@@ -1,4 +1,3 @@
-// Auto-generated live SSK103 curriculum (zero PINs / zero confidential exams)
 export const CURRICULUM = {
   "courseCode": "SSK103",
   "courseName": "SSK103 — Soft Skills",
@@ -2005,44 +2004,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "Who starts a work message by turning an idea into spoken or written words?",
+              "situation": "A warehouse lead turns a new safety rule into a clear spoken briefing for the night crew. Which communication step is the lead doing?",
               "options": [
-                "The sender turns an idea into words.",
-                "The receiver reads the words and tone.",
-                "The channel carries the message to staff."
-              ],
-              "best": 0,
-              "reaction": "Correct answer matches the L01 lesson rule."
-            },
-            {
-              "situation": "What step does a receiver do when reading the words and tone of an email?",
-              "options": [
-                "Sending a reply back to the team lead.",
-                "Reading meaning from the words and tone.",
-                "Choosing the best tool for the message."
-              ],
-              "best": 1,
-              "reaction": "Correct answer matches the L01 lesson rule."
-            },
-            {
-              "situation": "A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which ",
-              "options": [
-                "Avoidance by skipping tough delivery time facts.",
-                "Dominance by forcing silent compliance from staff.",
-                "Completeness by giving every required action detail."
+                "Decoding the crew's facial cues.",
+                "Sending feedback back to management.",
+                "Encoding the idea into clear words."
               ],
               "best": 2,
-              "reaction": "Correct answer matches the L01 lesson rule."
+              "reaction": "Encoding is turning an internal idea into spoken or written words so others can receive it."
             },
             {
-              "situation": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs prin",
+              "situation": "Your shift email tells drivers the gate, date, and cargo count, with no missing details. Which 7 C's rule did you follow well?",
               "options": [
-                "Correctness through accurate facts and clean language.",
-                "Loafing through minimal effort inside group tasks.",
-                "Competing through strict tone and urgent threats."
+                "Completeness for full action details.",
+                "Conciseness for the shortest sentence.",
+                "Courtesy for warm closing greetings."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the L01 lesson rule."
+              "reaction": "Completeness means including every key fact so the driver does not need to reply asking what is missing."
+            },
+            {
+              "situation": "A customer invoice shows the exact SAR amount and a checked container ID with zero typos. Which 7 C's rule is strongest here?",
+              "options": [
+                "Clarity: plain direct words.",
+                "Correctness: checked numbers.",
+                "Coherence: smooth idea flow."
+              ],
+              "best": 1,
+              "reaction": "Correctness protects trust by verifying that numbers, IDs, and spelling are accurate before sending."
+            },
+            {
+              "situation": "A loud forklift passes while two coordinators discuss dock changes on the radio. Which communication element caused the mix-up?",
+              "options": [
+                "Noise blocking the clear signal.",
+                "Encoding inside the first message.",
+                "Feedback confirming the new dock."
+              ],
+              "best": 0,
+              "reaction": "Physical noise interferes with the channel and stops the receiver from hearing the message accurately."
             }
           ]
         }
@@ -2265,123 +2264,107 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L01_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Who starts a workplace message by turning an idea into spoken or written words?",
+          "q": "A Jeddah dispatcher turns a dock change into a short radio alert for drivers. Which Communication Loop step is this?",
           "options": [
-            "The barrier that blocks warehouse radio waves.",
-            "The schedule that tracks driver lunch breaks.",
-            "The sender who initiates and encodes meaning.",
-            "The auditor who closes yearly tax files."
+            "Giving feedback to confirm gate entry times.",
+            "Decoding a message after hearing radio noise.",
+            "Encoding the idea into clear spoken words.",
+            "Choosing a channel before any idea exists."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "rationale": "Encoding happens when the sender puts an idea into words or signals before sending it."
         },
         {
           "id": "L01_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
+          "q": "A driver reads a Riyadh delay email and figures out the new arrival hour. Which Communication Loop step occurs here?",
           "options": [
-            "Decoding the message to understand intended meaning.",
-            "Postponing the shift without telling any peer.",
-            "Bypassing the team to avoid daily updates.",
-            "Archiving the laptop inside a locked cabinet."
+            "Decoding the text into practical meaning.",
+            "Encoding a shift note into truck codes.",
+            "Selecting an email app for daily updates.",
+            "Blocking the signal through radio clutter."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "rationale": "Decoding is the receiver's job of reading or hearing a message to understand its real meaning."
         },
         {
           "id": "L01_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
+          "q": "A supervisor sends 'Move pallets to Gate 4 before 10:00 AM' with pallet counts and worker names. Which 7 C's rule is strongest?",
           "options": [
-            "Completeness by giving every required action detail.",
-            "Avoidance by skipping tough delivery time facts.",
-            "Dominance by forcing silent compliance from staff.",
-            "Ambiguity by leaving dock numbers open ended."
+            "Conciseness by removing key timing numbers.",
+            "Completeness with all needed task details.",
+            "Concreteness through vague shift reminders.",
+            "Courtesy by softening the team deadline."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 1,
+          "rationale": "Completeness means the receiver gets every fact needed to act right away without asking follow-up questions."
         },
         {
           "id": "L01_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
+          "q": "A five-paragraph email about a Dammam truck swap is cut down to three bullet lines. Which 7 C's rule improved it?",
           "options": [
-            "Loafing through minimal effort inside group tasks.",
-            "Correctness through accurate facts and clean language.",
-            "Competing through strict tone and urgent threats.",
-            "Procrastination through slow replies and late drafts."
+            "Completeness by adding extra history notes.",
+            "Consideration by praising every past trip.",
+            "Correctness by fixing each truck plate code.",
+            "Conciseness that keeps only core facts."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 3,
+          "rationale": "Conciseness removes extra words while keeping the main message sharp and easy to act on."
         },
         {
           "id": "L01_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+          "q": "Before emailing a Yanbu client, Tariq verifies container IDs, SAR totals, and dates twice. Which 7 C's rule is this?",
           "options": [
-            "Clarity tailored to the audience knowledge level.",
-            "Avoidance designed to shorten morning shift talks.",
-            "Rigidity designed to block trainee safety questions.",
-            "Secrecy designed to hide daily team targets."
+            "Correctness with verified facts and terms.",
+            "Clarity by swapping digits for estimates.",
+            "Conciseness by trimming long client names.",
+            "Courtesy by opening with warm greetings."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "rationale": "Correctness protects trust by ensuring every number, name, date, and spelling is fully accurate."
         },
         {
           "id": "L01_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+          "q": "A manager writes 'Send the cold-box log at 2:00 PM' instead of 'Send things soon.' Which 7 C's rule appears here?",
           "options": [
-            "A three-page unformatted block of dense prose.",
-            "A handwritten sticky note without any numbers.",
-            "A clean line chart or infographic summary.",
-            "A whispered rumour near the breakroom sink."
+            "Courtesy that keeps feedback extra soft.",
+            "Consideration for personal shift habits.",
+            "Conciseness by skipping the item title.",
+            "Concreteness using exact clock times."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 3,
+          "rationale": "Concreteness replaces vague words like 'soon' or 'things' with exact facts that guide action."
         },
         {
           "id": "L01_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+          "q": "A lead explains a ZATCA rule in plain words for first-week trainees instead of legal terms. Which 7 C's rule guides this?",
           "options": [
-            "Nonverbal body language supporting spoken listening cues.",
-            "Word-meaning slang confusing international freight partners.",
-            "Written legal contracts enforcing strict wage rules.",
-            "Physical noise disrupting microphone audio clarity."
+            "Correctness built on strict legal quotes.",
+            "Completeness listing every law section.",
+            "Clarity matched to the listener's level.",
+            "Conciseness cutting out basic steps."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 2,
+          "rationale": "Clarity adjusts word choice to fit the listener so trainees understand the task on the first try."
         },
         {
           "id": "L01_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 12–20) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+          "q": "When rejecting a late overtime claim, Sara thanks the worker for extra effort and explains the rule calmly. Which 7 C's pair fits?",
           "options": [
-            "Emotional contagion from negative corridor complaints.",
-            "Cognitive anchoring during supplier rate negotiations.",
-            "Social loafing across oversized warehouse project groups.",
-            "Digital etiquette across modern workplace messaging tools."
+            "Conciseness with technical shorthand.",
+            "Courtesy with listener consideration.",
+            "Correctness with blunt policy notices.",
+            "Concreteness with strict chart data."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 1,
+          "rationale": "Courtesy and consideration keep the tone respectful and focus on the listener's needs even during hard news."
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–22",
-        "ARENA": "Slides 23–25"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–23",
+        "ARENA": "Slides 24–26"
       },
       "mixerPrompts": [
         {
@@ -2763,115 +2746,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L02_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
+          "q": "Forklift engines roar loudly while a lead shouts a dock update across the yard. Which communication barrier is blocking clarity?",
           "options": [
-            "Loafing through minimal effort inside group tasks.",
-            "Correctness through accurate facts and clean language.",
-            "Competing through strict tone and urgent threats.",
-            "Procrastination through slow replies and late drafts."
+            "Emotional stress after long delays.",
+            "Word-meaning slang in printed forms.",
+            "Physical noise from heavy yard gear.",
+            "Cultural rules on direct spoken tone."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 2,
+          "rationale": "Physical barriers come from real surroundings such as engine noise, poor signal, or long distance."
         },
         {
           "id": "L02_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+          "q": "An overseas supplier reads 'ASAP' as tomorrow morning while the Riyadh buyer meant within one hour. Which barrier caused this gap?",
           "options": [
-            "Clarity tailored to the audience knowledge level.",
-            "Avoidance designed to shorten morning shift talks.",
-            "Rigidity designed to block trainee safety questions.",
-            "Secrecy designed to hide daily team targets."
+            "Emotional barrier from sudden anger.",
+            "Status barrier from office job titles.",
+            "Physical barrier from weak phone lines.",
+            "Word-meaning gap from unclear terms."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 3,
+          "rationale": "Word-meaning barriers occur when the same phrase or acronym means different things to two people."
         },
         {
           "id": "L02_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+          "q": "A new clerk stays silent about a packing mistake because he fears angering a senior manager. Which barrier is active?",
           "options": [
-            "A three-page unformatted block of dense prose.",
-            "A handwritten sticky note without any numbers.",
-            "A clean line chart or infographic summary.",
-            "A whispered rumour near the breakroom sink."
+            "Language barrier from clear form labels.",
+            "Technical barrier from slow email apps.",
+            "Emotional barrier from fear of error.",
+            "Physical barrier from thick depot walls."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "Emotional barriers like fear, worry, or pride stop staff from speaking up honestly at work."
         },
         {
           "id": "L02_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+          "q": "A direct manager gives blunt critique that feels normal to her team but rude to a partner abroad. Which barrier occurred?",
           "options": [
-            "Nonverbal body language supporting spoken listening cues.",
-            "Word-meaning slang confusing international freight partners.",
-            "Written legal contracts enforcing strict wage rules.",
-            "Physical noise disrupting microphone audio clarity."
+            "Cultural barrier in feedback habits.",
+            "Word-meaning barrier in invoice codes.",
+            "Physical barrier in meeting room sound.",
+            "Technical barrier in video link speed."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "Cultural barriers arise when groups follow different norms for politeness, eye contact, or direct feedback."
         },
         {
           "id": "L02_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+          "q": "You must deliver sensitive pay-cut news and answer worries right away. Which channel fits this message best?",
           "options": [
-            "Emotional contagion from negative corridor complaints.",
-            "Cognitive anchoring during supplier rate negotiations.",
-            "Social loafing across oversized warehouse project groups.",
-            "Digital etiquette across modern workplace messaging tools."
+            "A quick text sent after work.",
+            "A private live talk with both.",
+            "A short note in team chat.",
+            "A printed memo on the wall."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 1,
+          "rationale": "Sensitive, emotional news needs a high-trust, face-to-face channel so tone and care come through clearly."
         },
         {
           "id": "L02_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
+          "q": "Which channel works best to share monthly Jeddah-to-NEOM delay percentages so busy leaders spot trends fast?",
           "options": [
-            "A cultural barrier in feedback style norms.",
-            "A physical barrier from faulty fiber cables.",
-            "A hardware barrier from dead laptop batteries.",
-            "A lighting barrier inside the conference room."
+            "A clean line chart with key highlights.",
+            "A hallway briefing without visual aids.",
+            "An ungrouped table of raw trip logs.",
+            "A long voice note describing each week."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "Visual charts reveal upward or downward trends in seconds better than dense text or audio."
         },
         {
           "id": "L02_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+          "q": "A manager says 'Your idea sounds great' while checking her phone with crossed arms. Which signal will staff trust more?",
           "options": [
-            "Blaming to push roster duties onto HR.",
-            "Competing to win every single roster slot.",
-            "Avoiding to leave next week completely unscheduled.",
-            "Compromising to reach a quick middle ground."
+            "Her printed table notes.",
+            "Her polite opening remarks.",
+            "Her senior job title tag.",
+            "Her closed posture signals."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "When spoken words clash with body language, listeners usually believe the non-verbal cues."
         },
         {
           "id": "L02_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 21–30) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+          "q": "What describes respectful timing, clear subject lines, and polite tone across work chat apps and email?",
           "options": [
-            "Auditing to penalize minor style preferences harshly.",
-            "Sabotaging to delay uniform orders for months.",
-            "Accommodating to preserve goodwill on small matters.",
-            "Competing to enforce personal taste over peers."
+            "Emotional spread during morning shifts.",
+            "Digital etiquette for online work tools.",
+            "Iceberg listening in tense team chats.",
+            "Physical cues during face-to-face talks."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 1,
+          "rationale": "Digital etiquette sets clear habits for tone, reply speed, and formatting in online workplace messages."
         }
       ],
       "slideRanges": {
@@ -3262,115 +3229,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L03_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+          "q": "A cold-chain leak requires shutting Bay 2 right now before medicine spoils. Which Thomas-Kilmann mode fits best?",
           "options": [
-            "Nonverbal body language supporting spoken listening cues.",
-            "Word-meaning slang confusing international freight partners.",
-            "Written legal contracts enforcing strict wage rules.",
-            "Physical noise disrupting microphone audio clarity."
+            "Accommodating staff wanting open bays.",
+            "Compromising by cooling half the stock.",
+            "Competing with firm safety orders.",
+            "Avoiding the leak until shift ends."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 2,
+          "rationale": "Competing is high-assertive and fast, making it the right choice for urgent safety emergencies."
         },
         {
           "id": "L03_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+          "q": "Two hub teams need a lasting plan for shared pallet jacks without hurting either schedule. Which conflict mode fits?",
           "options": [
-            "Emotional contagion from negative corridor complaints.",
-            "Cognitive anchoring during supplier rate negotiations.",
-            "Social loafing across oversized warehouse project groups.",
-            "Digital etiquette across modern workplace messaging tools."
+            "Collaborating to meet both key needs.",
+            "Accommodating by losing half a plan.",
+            "Avoiding the shortage on both shifts.",
+            "Competing to hold every pallet jack."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 0,
+          "rationale": "Collaborating looks for a win-win fix when both sides' goals and long-term teamwork matter."
         },
         {
           "id": "L03_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
+          "q": "A shift roster must publish in ten minutes, so two leads each trade one small request. Which conflict mode is shown?",
           "options": [
-            "A cultural barrier in feedback style norms.",
-            "A physical barrier from faulty fiber cables.",
-            "A hardware barrier from dead laptop batteries.",
-            "A lighting barrier inside the conference room."
+            "Avoiding roster changes until Monday.",
+            "Competing to lock every favored slot.",
+            "Compromising for a fair middle fix.",
+            "Collaborating in a two-hour workshop."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 2,
+          "rationale": "Compromising trades small concessions to reach a quick, fair solution under time pressure."
         },
         {
           "id": "L03_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+          "q": "The depot debates a small sticker color change that matters little to Khalid, so he lets his peer pick. Which mode is this?",
           "options": [
-            "Blaming to push roster duties onto HR.",
-            "Competing to win every single roster slot.",
-            "Avoiding to leave next week completely unscheduled.",
-            "Compromising to reach a quick middle ground."
+            "Avoiding group chats for two days.",
+            "Collaborating on costly color tests.",
+            "Competing to win his color pick.",
+            "Accommodating to keep team goodwill."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "rationale": "Accommodating makes sense when the issue is minor to you and preserving goodwill matters more."
         },
         {
           "id": "L03_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+          "q": "Both leads feel angry right after a delayed truck, so they pause talks until tomorrow morning. Which conflict mode works here?",
           "options": [
-            "Auditing to penalize minor style preferences harshly.",
-            "Sabotaging to delay uniform orders for months.",
-            "Accommodating to preserve goodwill on small matters.",
-            "Competing to enforce personal taste over peers."
+            "Avoiding briefly so tempers cool.",
+            "Accommodating to take unfair fault.",
+            "Compromising before facts are checked.",
+            "Competing to force fault right now."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 0,
+          "rationale": "Avoiding is useful temporarily when emotions run hot or you need time to gather clear facts."
         },
         {
           "id": "L03_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
+          "q": "After hearing a driver complain about Gate 3, Mina says, 'So the scanner froze twice and cost 30 minutes?' Which skill is this?",
           "options": [
-            "Competing with decisive authority for urgent safety.",
-            "Journaling quietly about personal feelings for hours.",
-            "Avoiding the alarm until afternoon meetings end.",
-            "Brainstorming twenty exit routes inside smoke zones."
+            "Avoiding his core concern.",
+            "Paraphrasing to check accuracy.",
+            "Advising before hearing facts.",
+            "Interrupting to finish sooner."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 1,
+          "rationale": "Paraphrasing repeats key points in your own words to show active listening and catch errors early."
         },
         {
           "id": "L03_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "After listening to a driver's route complaint, Lamia says, 'So gate three delayed you forty minutes—did I get that right?' What skill is this?",
+          "q": "In the Iceberg Model of listening, a worker loudly fights over overtime hours but secretly fears unfair treatment. What lies below?",
           "options": [
-            "Interrupting to finish the conversation much faster.",
-            "Paraphrasing to confirm accurate active listening.",
-            "Stereotyping to judge drivers before hearing facts.",
-            "Stonewalling to block further schedule complaints."
+            "Public rules in the handbook.",
+            "Exact SAR figures on pay slips.",
+            "Surface times on the wall chart.",
+            "Hidden feelings and fairness needs."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 3,
+          "rationale": "The bottom of the Iceberg holds unseen emotions, values, and needs that drive surface complaints."
         },
         {
           "id": "L03_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 31–35) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "One cynical employee complains nonstop every morning, soon making three enthusiastic new hires feel discouraged too. What explains this spread?",
+          "q": "A clerk says 'I got it' to every radio call but still puts loads on the wrong dock. Which listening level is missing?",
           "options": [
-            "The contagious nature of workplace attitudes.",
-            "The legal rules of annual holiday pay.",
-            "The structure of horizontal Gantt timeline bars.",
-            "The technical limits of warehouse Wi-Fi routers."
+            "Passive hearing of loud truck sounds.",
+            "Active listening with clear checkbacks.",
+            "Silent nodding with closed body posture.",
+            "Competing talk during shift handovers."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 1,
+          "rationale": "Active listening requires checking understanding through questions or read-backs, not just hearing words."
         }
       ],
       "slideRanges": {
@@ -3756,115 +3707,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L04_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+          "q": "One negative supervisor sighs through every morning brief, and soon three upbeat interns turn gloomy too. What explains this?",
           "options": [
-            "Blaming to push roster duties onto HR.",
-            "Competing to win every single roster slot.",
-            "Avoiding to leave next week completely unscheduled.",
-            "Compromising to reach a quick middle ground."
+            "Emotional spread across team members.",
+            "Compromising styles in team scheduling.",
+            "Cultural rules on silent morning briefs.",
+            "Encoding errors in written shift notes."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 0,
+          "rationale": "Emotions spread rapidly inside teams, especially from leaders whose mood sets the daily tone."
         },
         {
           "id": "L04_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+          "q": "A Yanbu truck breakdown stalls a shipment. Which response models a practical positive attitude under pressure?",
           "options": [
-            "Auditing to penalize minor style preferences harshly.",
-            "Sabotaging to delay uniform orders for months.",
-            "Accommodating to preserve goodwill on small matters.",
-            "Competing to enforce personal taste over peers."
+            "Post general complaints in the crew chat.",
+            "Wait quietly until the manager asks why.",
+            "Check backup vans and update the client.",
+            "Pretend the cargo will still arrive on time."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "rationale": "A positive work attitude stays realistic while focusing energy on quick fixes and clear updates."
         },
         {
           "id": "L04_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
+          "q": "When opening a five-minute talk to port leaders, what hook earns strong attention in the first thirty seconds?",
           "options": [
-            "Competing with decisive authority for urgent safety.",
-            "Journaling quietly about personal feelings for hours.",
-            "Avoiding the alarm until afternoon meetings end.",
-            "Brainstorming twenty exit routes inside smoke zones."
+            "One sharp fact about SAR saved per month.",
+            "Explaining why the deck took days to make.",
+            "Starting with a full list of meeting dates.",
+            "Reading every slide title word for word."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "rationale": "Opening with a clear number, problem, or story grabs busy leaders faster than dull agenda reading."
         },
         {
           "id": "L04_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "After listening to a driver's route complaint, Lamia says, 'So gate three delayed you forty minutes—did I get that right?' What skill is this?",
+          "q": "A presenter fills one slide with 200 tiny words and reads them facing the screen. Which presentation flaw is strongest?",
           "options": [
-            "Interrupting to finish the conversation much faster.",
-            "Paraphrasing to confirm accurate active listening.",
-            "Stereotyping to judge drivers before hearing facts.",
-            "Stonewalling to block further schedule complaints."
+            "Clear structure with one main takeaway.",
+            "Concise visuals matched to audience needs.",
+            "Strong pauses between main data points.",
+            "Overloaded slides and lost eye contact."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 3,
+          "rationale": "Dense text slides force people to read instead of listen, and facing the screen breaks connection."
         },
         {
           "id": "L04_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "One cynical employee complains nonstop every morning, soon making three enthusiastic new hires feel discouraged too. What explains this spread?",
+          "q": "Why should a logistics speaker pause for two seconds after sharing a major safety drop number?",
           "options": [
-            "The contagious nature of workplace attitudes.",
-            "The legal rules of annual holiday pay.",
-            "The structure of horizontal Gantt timeline bars.",
-            "The technical limits of warehouse Wi-Fi routers."
+            "So slides pass faster over hard data.",
+            "So listeners absorb the key result.",
+            "So listeners skip asking hard questions.",
+            "So speakers read more tiny footnotes."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 1,
+          "rationale": "Strategic pauses highlight important facts and give audiences time to process what they just heard."
         },
         {
           "id": "L04_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Who starts a workplace message by turning an idea into spoken or written words?",
+          "q": "How should you handle an audience question when you do not know the exact customs tariff percentage?",
           "options": [
-            "The barrier that blocks warehouse radio waves.",
-            "The schedule that tracks driver lunch breaks.",
-            "The sender who initiates and encodes meaning.",
-            "The auditor who closes yearly tax files."
+            "Change the topic to an easier chart.",
+            "End Q&A early before more questions.",
+            "Admit it and promise a timed update.",
+            "Guess a rough figure to sound sure."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "rationale": "Honesty followed by a timed follow-up protects credibility far better than guessing facts."
         },
         {
           "id": "L04_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
+          "q": "Which ending gives a project pitch the strongest finish for busy Riyadh logistics managers?",
           "options": [
-            "Decoding the message to understand intended meaning.",
-            "Postponing the shift without telling any peer.",
-            "Bypassing the team to avoid daily updates.",
-            "Archiving the laptop inside a locked cabinet."
+            "A blank slide with no action step.",
+            "A soft wish they liked the talk.",
+            "Three extra charts on old delays.",
+            "One clear ask with a target date."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 3,
+          "rationale": "High-impact presentations close with a clear call to action so leaders know exactly what to approve next."
         },
         {
           "id": "L04_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 1 (pp. 36–47) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
+          "q": "Before a high-stakes client demo, Nora practices the opening out loud three times and checks the projector cable. What does this build?",
           "options": [
-            "Completeness by giving every required action detail.",
-            "Avoidance by skipping tough delivery time facts.",
-            "Dominance by forcing silent compliance from staff.",
-            "Ambiguity by leaving dock numbers open ended."
+            "Cultural distance from new buyers.",
+            "Calm poise built through readiness.",
+            "Emotional spread from nervous talk.",
+            "Passive delivery tied to stiff notes."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 1,
+          "rationale": "Rehearsing key parts and testing tools lowers speaking stress and creates natural confidence."
         }
       ],
       "slideRanges": {
@@ -4005,44 +3940,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
+              "situation": "You notice your voice rising when a supplier calls late, so you pause and breathe before replying. Which EI pillar are you using?",
               "options": [
-                "EI manages emotions and relationships beyond raw logic.",
-                "EI remains permanently frozen after childhood ends.",
-                "EI replaces all safety rules inside ports."
-              ],
-              "best": 0,
-              "reaction": "Correct answer matches the L05 lesson rule."
-            },
-            {
-              "situation": "Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relations",
-              "options": [
-                "Fixed mindset for avoiding unfamiliar software tasks.",
-                "Social skills for managing productive workplace relationsh",
-                "Physical barriers for isolating remote office staff."
-              ],
-              "best": 1,
-              "reaction": "Correct answer matches the L05 lesson rule."
-            },
-            {
-              "situation": "Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers.",
-              "options": [
-                "Public criticism to pressure slower junior clerks.",
-                "Task delay to avoid tomorrow's shift plan.",
-                "Reflective practice to strengthen daily self-awareness."
+                "Self-awareness of triggers.",
+                "Social skills in debates.",
+                "Self-regulation under stress."
               ],
               "best": 2,
-              "reaction": "Correct answer matches the L05 lesson rule."
+              "reaction": "Self-regulation helps you stay calm in the moment so frustration does not damage a supplier relationship."
             },
             {
-              "situation": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
+              "situation": "After a tense handover, Tariq writes down what triggered his impatience and how he could adjust next time. Which pillar is this?",
               "options": [
-                "Unnoticed emotional triggers cause erratic reactive behavi",
-                "Calm emotional check-ins make schedules too clear.",
-                "High empathy makes colleagues feel overly respected."
+                "Self-awareness via reflection.",
+                "Empathy via kind listening.",
+                "Motivation via shift goals."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the L05 lesson rule."
+              "reaction": "Reflecting on emotional triggers after a shift sharpens self-awareness and improves future reactions."
+            },
+            {
+              "situation": "A lead brings two disagreeing packers together and guides them toward a fair shared plan. Which Goleman EI pillar fits best?",
+              "options": [
+                "Self-awareness of personal habits.",
+                "Motivation to hit daily bonuses.",
+                "Social skills to settle disputes."
+              ],
+              "best": 2,
+              "reaction": "Social skills focus on managing relationships, resolving disagreements, and aligning people around a plan."
+            },
+            {
+              "situation": "During an audit, what matters more than raw IQ when keeping a stressed logistics crew focused and cooperative?",
+              "options": [
+                "Memory for policy codes.",
+                "EI for calm team relations.",
+                "Speed for math sheets."
+              ],
+              "best": 1,
+              "reaction": "Emotional Intelligence keeps communication calm and cooperative when technical pressure runs high."
             }
           ]
         }
@@ -4265,115 +4200,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L05_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
+          "q": "How does Emotional Intelligence (EI) differ most clearly from standard IQ in daily warehouse leadership?",
           "options": [
-            "EI remains permanently frozen after childhood ends.",
-            "EI replaces all safety rules inside ports.",
-            "EI manages emotions and relationships beyond raw logic.",
-            "EI measures math speed on timed paper tests."
+            "EI replaces math and customs paperwork.",
+            "EI measures raw speed on logic puzzles.",
+            "EI guides feelings and human teamwork.",
+            "EI stays fixed after finishing high school."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "IQ tracks logical skill, whereas EI helps you manage emotions and work smoothly with people."
         },
         {
           "id": "L05_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
+          "q": "During a tense delay, Rami notices his chest tightening and knows he feels worried about missing the NEOM truck. Which Goleman pillar is this?",
           "options": [
-            "Social skills for managing productive workplace relationships.",
-            "Fixed mindset for avoiding unfamiliar software tasks.",
-            "Physical barriers for isolating remote office staff.",
-            "Word confusion for hiding bad budget news."
+            "Social skill calming angry vendors.",
+            "Inner drive for career targets.",
+            "Empathy for tired dock drivers.",
+            "Self-awareness of live triggers."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 3,
+          "rationale": "Self-awareness means spotting your own feelings and physical cues as they happen."
         },
         {
           "id": "L05_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
+          "q": "A planner calms herself with slow breaths instead of snapping at a client who changed an order late. Which Goleman pillar is shown?",
           "options": [
-            "Public criticism to pressure slower junior clerks.",
-            "Task delay to avoid tomorrow's shift plan.",
-            "Confirmation bias to prove others were wrong.",
-            "Reflective practice to strengthen daily self-awareness."
+            "Outside reward tied to client bonuses.",
+            "Self-regulation under sudden shift stress.",
+            "Empathy aimed at junior dock workers.",
+            "Self-awareness without shifting daily habits."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 1,
+          "rationale": "Self-regulation is choosing a calm, thoughtful reaction instead of letting impulse take over."
         },
         {
           "id": "L05_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
+          "q": "Omar studies inventory forecasting at night purely because he loves solving port bottlenecks, not just for bonus pay. Which pillar drives him?",
           "options": [
-            "Calm emotional check-ins make schedules too clear.",
-            "Unnoticed emotional triggers cause erratic reactive behavior.",
-            "High empathy makes colleagues feel overly respected.",
-            "Clear values make promotion rules too fair."
+            "Outside reward from cash targets.",
+            "Social skill solving team fights.",
+            "Self-regulation in heated debates.",
+            "Inner drive from personal purpose."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 3,
+          "rationale": "Inner drive (intrinsic motivation) comes from curiosity, growth, and pride in meaningful work."
         },
         {
           "id": "L05_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
+          "q": "A team lead senses two clerks feel stressed after a double shift and adjusts break times fairly. Which Goleman pillar appears here?",
           "options": [
-            "Giving up her view to avoid conflict.",
-            "Reading others' feelings to build empathy.",
-            "Pausing before replying to practice self-regulation.",
-            "Noticing early fatigue through daily reflection."
+            "Empathy reading other people's feelings.",
+            "Inner drive chasing personal promotion.",
+            "Self-awareness tracking her own fatigue.",
+            "Self-regulation pausing her own anger."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 0,
+          "rationale": "Empathy is recognizing what others feel and responding with practical understanding."
         },
         {
           "id": "L05_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
+          "q": "Which Goleman EI pillar covers building trust, handling conflict smoothly, and guiding team effort toward goals?",
           "options": [
-            "Defensive denial hiding real schedule change facts.",
-            "Cognitive reframing toward a constructive learning angle.",
-            "Social loafing leaving teammates to work alone.",
-            "Emotional outburst aimed at the client director."
+            "Self-regulation in tense pauses.",
+            "Inner drive for solo goals.",
+            "Social skills for smooth teamwork.",
+            "Self-awareness in quiet review."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 2,
+          "rationale": "Social skills turn inner EI into smooth teamwork, influence, and healthy conflict fixes."
         },
         {
           "id": "L05_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which workplace outcome does research link consistently to leaders who model calm emotional self-regulation?",
+          "q": "Every Thursday, Huda reviews which meetings drained her focus and what tone helped her team act faster. Which habit builds EI?",
           "options": [
-            "Lower team burnout and stronger psychological stability.",
-            "Greater confusion over basic contractual wage dates.",
-            "Slower learning and fearful silence in huddles.",
-            "Higher staff turnover and frequent shouting matches."
+            "Weekly self-reflection on daily habits.",
+            "Competing tone to silence peer views.",
+            "Emotional spread during rushed mornings.",
+            "Fixed habits without checking outcomes."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "Regular reflection sharpens self-awareness by connecting your mood and habits to real results."
         },
         {
           "id": "L05_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "How does inner drive differ from outside motivation in workplace goal pursuit?",
+          "q": "Why do managers with low self-awareness often lose team trust during busy Saudi peak seasons?",
           "options": [
-            "Inner drive comes from inner purpose and growth.",
-            "Inner drive depends solely on cash bonuses.",
-            "Inner drive requires daily threats of fines.",
-            "Inner drive disappears whenever skills improve fast."
+            "Clear schedules block team creativity.",
+            "Unseen moods trigger sharp reactions.",
+            "Calm voices slow urgent dock actions.",
+            "High empathy hides key freight metrics."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 1,
+          "rationale": "When leaders do not spot their own stress triggers, they react sharply and leave teams feeling unsafe."
         }
       ],
       "slideRanges": {
@@ -4763,115 +4682,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L06_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
+          "q": "An angry email lands five minutes before lunch. Before replying, Faisal waits thirty minutes and walks outside. Which tactic is this?",
           "options": [
-            "Calm emotional check-ins make schedules too clear.",
-            "Unnoticed emotional triggers cause erratic reactive behavior.",
-            "High empathy makes colleagues feel overly respected.",
-            "Clear values make promotion rules too fair."
+            "Empathy mapping for angry senders.",
+            "Outside reward from boss targets.",
+            "A cooling pause for self-control.",
+            "Emotional spread across close peers."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 2,
+          "rationale": "Taking a brief pause stops reactive emails and lets rational judgment return."
         },
         {
           "id": "L06_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
+          "q": "A client moves a Jeddah launch back four days. Layla says, 'This lets us test cold sensors twice.' Which EI tool did she use?",
           "options": [
-            "Giving up her view to avoid conflict.",
-            "Reading others' feelings to build empathy.",
-            "Pausing before replying to practice self-regulation.",
-            "Noticing early fatigue through daily reflection."
+            "Avoiding calls all week.",
+            "Self-awareness with no plan.",
+            "Emotional spread cutting mood.",
+            "Reframing delay into value."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 3,
+          "rationale": "Reframing shifts perspective from frustration to practical opportunity without hiding the facts."
         },
         {
           "id": "L06_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
+          "q": "What are the four classic lanes of an Empathy Map when designing a better shift handover?",
           "options": [
-            "Defensive denial hiding real schedule change facts.",
-            "Cognitive reframing toward a constructive learning angle.",
-            "Social loafing leaving teammates to work alone.",
-            "Emotional outburst aimed at the client director."
+            "Says, thinks, does, and feels in context.",
+            "Plan, start, check, and act in cycles.",
+            "Urgent, steady, minor, and skipped tasks.",
+            "Strengths, gaps, chances, and key risks."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 0,
+          "rationale": "Empathy mapping looks at what a person says, thinks, does, and feels to uncover real needs."
         },
         {
           "id": "L06_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which workplace outcome does research link consistently to leaders who model calm emotional self-regulation?",
+          "q": "A night-shift picker says 'I'm fine' on camera but skips lunch and rushes scans with trembling hands. What does Empathy Mapping flag?",
           "options": [
-            "Lower team burnout and stronger psychological stability.",
-            "Greater confusion over basic contractual wage dates.",
-            "Slower learning and fearful silence in huddles.",
-            "Higher staff turnover and frequent shouting matches."
+            "A clear sign of weak technical training.",
+            "A gap between spoken words and actions.",
+            "A policy flaw in barcode label colors.",
+            "A strong match across all four map boxes."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 1,
+          "rationale": "Comparing what someone says against what they do reveals hidden stress that words alone hide."
         },
         {
           "id": "L06_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "How does inner drive differ from outside motivation in workplace goal pursuit?",
+          "q": "During a peak-season crunch, a leader pushes staff nonstop and stops checking how they cope. What weakens empathy most here?",
           "options": [
-            "Inner drive comes from inner purpose and growth.",
-            "Inner drive depends solely on cash bonuses.",
-            "Inner drive requires daily threats of fines.",
-            "Inner drive disappears whenever skills improve fast."
+            "Clear shift rules with steady loads.",
+            "Regular check-ins at morning briefs.",
+            "Active listening during quick breaks.",
+            "Heavy overload and rushed stress."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 3,
+          "rationale": "High workload stress narrows attention onto tasks and makes people miss human emotional cues."
         },
         {
           "id": "L06_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "During a busy shift handover, Mazen notices a normally cheerful loader looking exhausted and quiet, so Mazen checks in kindly. Which EI pillar is this?",
+          "q": "Before a tough customs audit, a supervisor spends two minutes asking each clerk for one word on their energy level. What is this?",
           "options": [
-            "Anchoring by judging last month's output numbers.",
-            "Competing by demanding faster pallet wrapping speeds.",
-            "Avoidance by walking past without making contact.",
-            "Empathy by reading emotional cues and supporting."
+            "A budget review cutting shift overtime.",
+            "A quick mood check-in to build care.",
+            "A strict rule locking late arrival times.",
+            "A skill audit measuring typing speed."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 1,
+          "rationale": "Brief emotional check-ins surface stress early so the team can support each other before pressure peaks."
         },
         {
           "id": "L06_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "What common workplace factor often makes consistent empathy harder if professionals do not stay mindful?",
+          "q": "Which sentence shows healthy self-regulation plus clear respect after a teammate breaks a pallet scanner?",
           "options": [
-            "Adequate night sleep and balanced daily schedules.",
-            "Clear role descriptions and supportive peer coaching.",
-            "Respectful listening and open cultural curiosity.",
-            "Heavy workload stress and unexamined personal biases."
+            "Nobody here guards firm gear.",
+            "I hate watching daily errors.",
+            "Let us log and check spares.",
+            "You always rush night shifts."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 2,
+          "rationale": "Calm, solution-focused language manages frustration and keeps accountability clear without attacking the person."
         },
         {
           "id": "L06_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "At the start of a high-pressure project huddle, a leader asks everyone to name their current energy and stress level briefly. What activity is this?",
+          "q": "What happens when a leader confuses empathy with agreeing to every unsafe employee request?",
           "options": [
-            "An emotional check-in building mutual team awareness.",
-            "A conflict of interest violating procurement rules.",
-            "A word-meaning barrier blocking clear task instructions.",
-            "A disciplinary hearing punishing honest fatigue reports."
+            "Clear standards slip under weak limits.",
+            "Safety logs finish twice as accurately.",
+            "Team trust doubles without clear rules.",
+            "Reframing skills replace shift training."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "rationale": "True empathy understands feelings while still holding firm on safety, fairness, and work rules."
         }
       ],
       "slideRanges": {
@@ -5262,115 +5165,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L07_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
+          "q": "A clerk cracks a tablet screen alone in Aisle 4 and reports it straight away to IT. Which core work ethic is shown?",
           "options": [
-            "Safe working conditions and clear hazard training.",
-            "Secret verbal promises without written safety rules.",
-            "Personal deductions for normal equipment wear.",
-            "Unpaid overtime whenever trucks arrive after midnight."
+            "Efficiency through faster pallet counts.",
+            "Flexibility across changed dock hours.",
+            "Punctuality through early shift arrival.",
+            "Integrity through honest reporting."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 3,
+          "rationale": "Integrity means doing the honest thing even when nobody watched the mistake happen."
         },
         {
           "id": "L07_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
+          "q": "Every shift for six months, Ziad joins the 7:00 AM briefing five minutes early with logs ready. Which ethic is strongest?",
           "options": [
-            "Ignore errors for friends while firing others.",
-            "Deduct half his salary without warning today.",
-            "Apply fair, fair coaching and transparent procedures.",
-            "Mock his mistakes loudly inside the cafeteria."
+            "Negotiation during carrier fee talks.",
+            "Empathy in coaching stressed new hires.",
+            "Punctuality and respect for team time.",
+            "Creativity in building new dock layouts."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "rationale": "Arriving prepared and on time shows respect for teammates and builds instant trust."
         },
         {
           "id": "L07_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
+          "q": "Reem delivers steady, error-free shipping reports every week so planners never worry about quality drops. Which ethic fits?",
           "options": [
-            "To identify whistleblowers for harsh public punishment.",
-            "To spot policy gaps early and strengthen trust.",
-            "To eliminate safety training budgets next trimester.",
-            "To replace written employment contracts with rumours."
+            "Reliability across weekly outputs.",
+            "Charisma during large town talks.",
+            "Ambition for quick yearly raises.",
+            "Courage rejecting unsafe loads."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 0,
+          "rationale": "Reliability means teammates can count on consistent quality week after week."
         },
         {
           "id": "L07_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+          "q": "A coordinator misses a client update, owns the slip openly, and shares a fix plan before noon. Which positive habit is this?",
           "options": [
-            "Run a private side business using office printers.",
-            "Use company resources diligently for legitimate duties.",
-            "Leave shift posts early whenever supervisors travel.",
-            "Share internal security codes with former staff."
+            "Hiding errors until next audit.",
+            "Passing duty to newer clerks.",
+            "Waiting quiet for boss orders.",
+            "Owning errors and fixing fast."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 3,
+          "rationale": "Accountability owns the mistake early and moves straight to a practical fix."
         },
         {
           "id": "L07_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+          "q": "Which toxic workplace habit quietly destroys team trust even if the worker still finishes daily tasks quickly?",
           "options": [
-            "A physical barrier requiring quieter headset speakers.",
-            "A Gantt dependency requiring updated bar dates.",
-            "A Pomodoro sprint requiring five-minute rest.",
-            "An ethical dilemma requiring structured principled reasoning."
+            "Checking pallet tags carefully.",
+            "Spreading gossip about teammates.",
+            "Asking questions in team briefs.",
+            "Logging late trucks on boards."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 1,
+          "rationale": "Gossip damages safe-to-speak comfort and breaks trust between peers even when technical output looks fine."
         },
         {
           "id": "L07_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+          "q": "Two junior staff always arrive twenty minutes late and let others cover morning safety checks. Which habit is hurting morale?",
           "options": [
-            "Delete competing bids from the shared folder.",
-            "Score her brother highest without telling anyone.",
-            "Disclose the tie immediately and step aside.",
-            "Tell her brother rival prices before Friday."
+            "Free-riding while peers cover work.",
+            "Sharing feedback openly with leads.",
+            "Delegating small tasks to interns.",
+            "Over-planning weekly dock shift slots."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 0,
+          "rationale": "Free-riding forces reliable teammates to do extra work and quickly sparks resentment."
         },
         {
           "id": "L07_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Arriving five minutes early for every shift briefing and submitting logs on schedule demonstrates which positive work ethic?",
+          "q": "A worker takes office credit for a route spreadsheet her quiet teammate built late at night. Which ethics breach happened?",
           "options": [
-            "Groupthink suppressing honest safety hazard alerts.",
-            "Conflict of interest harming vendor selection fairness.",
-            "Procrastination and delay forcing peers to wait.",
-            "Discipline and punctuality showing respect for colleagues."
+            "Unclear wording in freight memos.",
+            "Poor time-blocking for busy mornings.",
+            "Stealing credit instead of honesty.",
+            "Weak punctuality on daily shift logs."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 2,
+          "rationale": "Honesty and fairness require crediting teammates accurately for the work they actually did."
         },
         {
           "id": "L07_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 70–80) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "An inventory clerk reports a damaged barcode scanner immediately even though nobody saw him drop it. Which core ethic does this reflect?",
+          "q": "A capable clerk keeps submitting manifests late because his manager changes priority orders four times daily. What drives this?",
           "options": [
-            "Word confusion through confusing technical terms.",
-            "Integrity and honesty through transparent truth telling.",
-            "Cultural bias through unfair peer stereotyping.",
-            "Lack of initiative through passive task neglect."
+            "Fixed refusal to use web portals.",
+            "Unclear orders shifting every hour.",
+            "Low integrity in contract signing.",
+            "Strong inner drive for extra work."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "rationale": "Missed deadlines do not always mean poor ethics; shifting priorities often block good workers."
         }
       ],
       "slideRanges": {
@@ -5760,115 +5647,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L08_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+          "q": "Under Saudi Labor Law ethics, what must an employer provide before staff run forklifts inside a warehouse?",
           "options": [
-            "Run a private side business using office printers.",
-            "Use company resources diligently for legitimate duties.",
-            "Leave shift posts early whenever supervisors travel.",
-            "Share internal security codes with former staff."
+            "Safe gear and clear hazard training.",
+            "Verbal hints with no written rule book.",
+            "Extra shift hours for uncertified staff.",
+            "Fast bonuses for skipped safety stops."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 0,
+          "rationale": "Employers hold a clear duty to protect safety with training, safe tools, and clear procedures."
         },
         {
           "id": "L08_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+          "q": "When signing a Saudi work contract, what ethical duty governs how an employee uses company vans and fuel cards?",
           "options": [
-            "A physical barrier requiring quieter headset speakers.",
-            "A Gantt dependency requiring updated bar dates.",
-            "A Pomodoro sprint requiring five-minute rest.",
-            "An ethical dilemma requiring structured principled reasoning."
+            "Share fuel cards with friends on weekends.",
+            "Use firm assets strictly for work tasks.",
+            "Skip mileage logs on quiet side routes.",
+            "Keep vans idle all night during hot days."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 1,
+          "rationale": "Employees must care for employer property and use company resources solely for valid work duties."
         },
         {
           "id": "L08_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+          "q": "Noura evaluates three warehouse cleaning bids and sees her cousin owns one bidder. What is the ethical step?",
           "options": [
-            "Delete competing bids from the shared folder.",
-            "Score her brother highest without telling anyone.",
-            "Disclose the tie immediately and step aside.",
-            "Tell her brother rival prices before Friday."
+            "Pick her cousin to save time.",
+            "Ask her cousin to cut prices.",
+            "Reject her cousin with no note.",
+            "Declare the tie and step back."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 3,
+          "rationale": "Declaring a conflict of interest and stepping back keeps buying decisions fair and transparent."
         },
         {
           "id": "L08_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Arriving five minutes early for every shift briefing and submitting logs on schedule demonstrates which positive work ethic?",
+          "q": "A client offers a dispatcher a pricey watch to put their urgent truck first ahead of older bookings. Which ethics rule applies?",
           "options": [
-            "Groupthink suppressing honest safety hazard alerts.",
-            "Conflict of interest harming vendor selection fairness.",
-            "Procrastination and delay forcing peers to wait.",
-            "Discipline and punctuality showing respect for colleagues."
+            "Accept gifts shipped in secret.",
+            "Refuse gifts skewing fair calls.",
+            "Take gifts and share with peers.",
+            "Swap gifts for dinner coupons."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 1,
+          "rationale": "Gifts meant to buy special favors violate fairness and anti-bribery ethics across logistics firms."
         },
         {
           "id": "L08_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "An inventory clerk reports a damaged barcode scanner immediately even though nobody saw him drop it. Which core ethic does this reflect?",
+          "q": "A supplier's confidential SAR rate sheet accidentally lands in your inbox for a rival bid. What is your legal and ethical duty?",
           "options": [
-            "Word confusion through confusing technical terms.",
-            "Integrity and honesty through transparent truth telling.",
-            "Cultural bias through unfair peer stereotyping.",
-            "Lack of initiative through passive task neglect."
+            "Copy rates to win next tender.",
+            "Share rates with sales peers.",
+            "Stop reading and alert your boss.",
+            "Save rates for future quotes."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 2,
+          "rationale": "Protecting confidential commercial data safeguards legal compliance and honest market trust."
         },
         {
           "id": "L08_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Maintaining steady, high-quality output week after week so teammates never worry about sudden drops shows which positive ethic?",
+          "q": "How should an ethical Saudi supervisor handle repeated invoice mistakes by a newly hired coordinator?",
           "options": [
-            "Chronic tardiness during morning dock gate checks.",
-            "Reliability and consistency in professional task delivery.",
-            "Impulsive reaction during routine customer phone calls.",
-            "Rigid resistance against updated warehouse safety vests."
+            "Follow fair coaching and clear steps.",
+            "Cut monthly pay with no written warning.",
+            "Publicly mock the clerk in group chats.",
+            "Move the error onto another peer's file."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 0,
+          "rationale": "Fairness under workplace standards combines private coaching, clear records, and consistent policy steps."
         },
         {
           "id": "L08_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Why do some motivated employees still miss deadlines despite caring about good work ethics?",
+          "q": "Two honest duties collide: protect a friend who hid a minor late log, or report accurate audit data. What is this called?",
           "options": [
-            "Excessive clarity in written standard operating guides.",
-            "Too much constructive mentoring from senior leaders.",
-            "Overly fair distribution of weekly shift duties.",
-            "Unclear expectations or weak task prioritization skills."
+            "A scheduling trade across two workdays.",
+            "A skills gap solved by Excel training.",
+            "A physical barrier blocking safe access.",
+            "An ethical dilemma needing clear values."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "rationale": "An ethical dilemma happens when two real moral duties clash and there is no effortless choice."
         },
         {
           "id": "L08_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 3 (pp. 81–89) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "When a team member habitually submits customs manifests late, how does task delay harm the wider department?",
+          "q": "Why do Saudi logistics firms run regular HR audits and anonymous ethics reporting lines?",
           "options": [
-            "Client trust rises because dates stay flexible.",
-            "Downstream drivers finish routes two hours early.",
-            "Dependent teammates face delays and extra pressure.",
-            "Workload stress vanishes across adjacent hub desks."
+            "To lengthen routine hiring approval steps.",
+            "To remove written worker job contracts.",
+            "To catch gaps early and protect fairness.",
+            "To replace team leaders with phone bots."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "rationale": "Independent audits and safe reporting channels detect policy gaps before small issues turn into major breaches."
         }
       ],
       "slideRanges": {
@@ -6009,44 +5880,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "Which idea shows a team getting better results together than working alone?",
+              "situation": "A new trainee spots a labeling error and feels safe speaking up before the truck departs. What team factor makes that possible?",
               "options": [
-                "Strong teamwork where staff lift each other.",
-                "Avoiding talks so small problems stay hidden.",
-                "First-number bias that shapes early choices."
+                "Safe-to-speak trust on the floor.",
+                "Strict silence during shift peaks.",
+                "Fixed solo roles with no check-ins."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the L09 lesson rule."
+              "reaction": "Psychological safety lets staff flag small errors early before they become costly shipping mistakes."
             },
             {
-              "situation": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
+              "situation": "Your supervisor applies the exact same attendance rule to close friends and new hires alike. Which leadership trait is this?",
               "options": [
-                "Secrecy by hoarding schedule facts from teams.",
-                "Integrity by modeling fairness and core values.",
-                "Favoritism by rewarding close friends without merit."
+                "Delegation of routine checklists.",
+                "Integrity through fair standards.",
+                "Efficiency in morning briefings."
               ],
               "best": 1,
-              "reaction": "Correct answer matches the L09 lesson rule."
+              "reaction": "Integrity earns genuine respect because team members see fair rules applied consistently to everyone."
             },
             {
-              "situation": "Which duty belongs specifically to a team leader rather than an individual team member?",
+              "situation": "Which daily action belongs specifically to the team leader during a new Riyadh hub launch?",
               "options": [
-                "Working solo without sharing updates with peers.",
-                "Hiding personal task delays until deadlines pass.",
-                "Setting clear team objectives aligned with strategy."
+                "Scanning assigned inbound pallets.",
+                "Updating one personal shift log.",
+                "Aligning team goals with strategy."
               ],
               "best": 2,
-              "reaction": "Correct answer matches the L09 lesson rule."
+              "reaction": "Leaders connect daily team priorities to broader goals while members execute their assigned operational roles."
             },
             {
-              "situation": "Which responsibility belongs directly to every effective team member during daily operations?",
+              "situation": "Before a big deadline, three planners pool skills and catch risks none would spot alone. Which teamwork concept is this?",
               "options": [
-                "Completing assigned work reliably and communicating openly",
-                "Changing project scope unilaterally without leader input.",
-                "Approving annual company-wide executive bonus policies."
+                "Compromise over minor time slots.",
+                "Norming after early team clashes.",
+                "Synergy from joint collaboration."
               ],
-              "best": 0,
-              "reaction": "Correct answer matches the L09 lesson rule."
+              "best": 2,
+              "reaction": "Synergy happens when teammates combine different strengths to produce stronger results than working solo."
             }
           ]
         }
@@ -6269,115 +6140,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L09_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+          "q": "A crew shares packing tasks smoothly and clears 25% more orders together than each person working solo. What explains this?",
           "options": [
-            "Avoidance created through postponed conflict discussions.",
-            "Anchoring created through first-impression price bias.",
-            "Loafing created through vague unmonitored group roles.",
-            "Strong teamwork created through aligned collaborative team effort."
+            "Competing goals across each shift lane.",
+            "Strict silence inside daily dock huddles.",
+            "Solo speed without cross-team handoffs.",
+            "Aligned teamwork lifting total output."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "rationale": "True teamwork aligns skills and effort so the group achieves more than individuals working alone."
         },
         {
           "id": "L09_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
+          "q": "Which leadership trait builds genuine team respect instead of mere short-term obedience driven by fear?",
           "options": [
-            "Secrecy by hoarding schedule facts from teams.",
-            "Favoritism by rewarding close friends without merit.",
-            "Integrity by modeling fairness and core values.",
-            "Sarcasm by teasing slower learners during huddles."
+            "Control demanding quiet nods.",
+            "Integrity modeling fair values.",
+            "Distance outside shift talks.",
+            "Status relying on job titles."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 1,
+          "rationale": "Leaders earn lasting trust when their words match their fair actions every single day."
         },
         {
           "id": "L09_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which duty belongs specifically to a team leader rather than an individual team member?",
+          "q": "Which duty sits primarily with the team leader rather than an individual shift clerk?",
           "options": [
-            "Working solo without sharing updates with peers.",
-            "Setting clear team objectives aligned with strategy.",
-            "Hiding personal task delays until deadlines pass.",
-            "Waiting passively for teammates to fix conflicts."
+            "Setting clear goals linked to strategy.",
+            "Reporting personal sick leave by phone.",
+            "Scanning inbound pallets at Bay 5.",
+            "Updating one driver's gate arrival note."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 0,
+          "rationale": "Leaders align daily team goals with wider company plans and clear away shared blockers."
         },
         {
           "id": "L09_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which responsibility belongs directly to every effective team member during daily operations?",
+          "q": "Which behavior shows a junior worker acting with strong safe-to-speak trust during a morning meeting?",
           "options": [
-            "Changing project scope unilaterally without leader input.",
-            "Approving annual company-wide executive bonus policies.",
-            "Ignoring peer questions outside narrow personal tasks.",
-            "Completing assigned work reliably and communicating openly."
+            "Staying quiet to hide doubt.",
+            "Hiding notes in private files.",
+            "Flagging route risks before launch.",
+            "Waiting until deliveries miss."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 2,
+          "rationale": "Safe-to-speak teams welcome early risk flags and questions without fear of being embarrassed."
         },
         {
           "id": "L09_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+          "q": "During a Dammam planning call, one loud voice speaks for 20 minutes while four peers stay muted. What should the leader do?",
           "options": [
-            "Forming as strangers meet with polite uncertainty.",
-            "Storming as heated style clashes first erupt.",
-            "Norming as shared habits and cohesion solidify.",
-            "Dissolving as contracts expire after final audits."
+            "Invite quieter peers by name.",
+            "Let loud voices pick rules.",
+            "Mute all mics on next calls.",
+            "Close calls early for time."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 0,
+          "rationale": "Balanced airtime pulls useful facts from quiet specialists and stops groupthink."
         },
         {
           "id": "L09_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
+          "q": "According to Hackman and Katz, when do team members bring the highest ownership and steady care to their tasks?",
           "options": [
-            "Storming with daily arguments over shift authority.",
-            "Forming with hesitant questions about basic duties.",
-            "Stalling with chronic disengagement and missed cutoffs.",
-            "Performing with autonomous high-trust collective excellence."
+            "When praise stops after easy task wins.",
+            "When work connects to a clear purpose.",
+            "When rules list every tiny hand motion.",
+            "When teams work alone with zero targets."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 1,
+          "rationale": "People commit deeply when they understand why their role matters to customers and teammates."
         },
         {
           "id": "L09_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "According to Hackman and Katz, when do team members show the highest active involvement and ownership?",
+          "q": "A manager admits in front of her team, 'My first shift chart had an error—thanks for spotting it.' What does this create?",
           "options": [
-            "When they see their work serving meaningful purpose.",
-            "When dominant speakers silence quieter peers daily.",
-            "When leaders punish every honest question severely.",
-            "When tasks lack clear goals or feedback loops."
+            "Unclear rules on customs logs.",
+            "Slower action at peak dock hours.",
+            "Lower respect across shift clerks.",
+            "High trust and honest feedback."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 3,
+          "rationale": "Leaders who own errors openly prove that honesty is safe and rewarded on the team."
         },
         {
           "id": "L09_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 90–103) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "During meetings, one loud specialist talks over everyone else so four teammates stop sharing ideas. How should the leader respond?",
+          "q": "What is the key daily difference between a true team and a loose group sharing the same warehouse floor?",
           "options": [
-            "Cancel team meetings for the entire trimester.",
-            "Let one dominant voice make every team choice.",
-            "Balance airtime by inviting quieter members directly.",
-            "Scold quiet staff publicly for lacking courage."
+            "Using the same office email provider.",
+            "Matching badges and identical break times.",
+            "Shared goals and linked accountability.",
+            "Working inside the same city building."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "rationale": "Groups merely share space or bosses, while teams rely on each other to deliver shared goals."
         }
       ],
       "slideRanges": {
@@ -6767,115 +6622,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L10_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which responsibility belongs directly to every effective team member during daily operations?",
+          "q": "A brand-new Jeddah project team meets politely, asks basic role questions, and avoids disagreeing. Which Tuckman stage is this?",
           "options": [
-            "Changing project scope unilaterally without leader input.",
-            "Approving annual company-wide executive bonus policies.",
-            "Ignoring peer questions outside narrow personal tasks.",
-            "Completing assigned work reliably and communicating openly."
+            "Storming with open role clashes.",
+            "Forming with polite first steps.",
+            "Performing with self-led speed.",
+            "Norming with smooth shared habits."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 1,
+          "rationale": "In Forming, members stay polite and careful while learning goals, rules, and each other."
         },
         {
           "id": "L10_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+          "q": "Two weeks in, team leads argue sharply over who owns customs checks and how meetings run. Which Tuckman stage is active?",
           "options": [
-            "Forming as strangers meet with polite uncertainty.",
-            "Storming as heated style clashes first erupt.",
-            "Norming as shared habits and cohesion solidify.",
-            "Dissolving as contracts expire after final audits."
+            "Storming as roles clash openly.",
+            "Performing as results hit top goals.",
+            "Forming as polite strangers meet.",
+            "Norming as work habits lock smooth."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 0,
+          "rationale": "Storming brings healthy friction over roles, power, and methods that must be solved with clear rules."
         },
         {
           "id": "L10_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
+          "q": "After agreeing on meeting rules and owners, a Riyadh team shares honest updates and trusts each other. Which Tuckman stage is shown?",
           "options": [
-            "Storming with daily arguments over shift authority.",
-            "Forming with hesitant questions about basic duties.",
-            "Stalling with chronic disengagement and missed cutoffs.",
-            "Performing with autonomous high-trust collective excellence."
+            "Performing before norms form.",
+            "Storming with tense power fights.",
+            "Forming with unsure role lines.",
+            "Norming with steady team rules."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "rationale": "Norming starts once conflicts settle into clear roles, shared norms, and smooth cooperation."
         },
         {
           "id": "L10_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "According to Hackman and Katz, when do team members show the highest active involvement and ownership?",
+          "q": "A veteran port crew solves sudden delays calmly without waiting for boss commands and beats KPIs monthly. Which Tuckman stage is this?",
           "options": [
-            "When they see their work serving meaningful purpose.",
-            "When dominant speakers silence quieter peers daily.",
-            "When leaders punish every honest question severely.",
-            "When tasks lack clear goals or feedback loops."
+            "Norming with careful rule checks.",
+            "Forming with polite introductions.",
+            "Performing with self-led focus.",
+            "Storming with frequent task fights."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 2,
+          "rationale": "Performing teams run smoothly, adapt quickly, and share ownership of top-level results."
         },
         {
           "id": "L10_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "During meetings, one loud specialist talks over everyone else so four teammates stop sharing ideas. How should the leader respond?",
+          "q": "Why does saving performance feedback for an annual review four months after a missed deadline rarely work?",
           "options": [
-            "Cancel team meetings for the entire trimester.",
-            "Let one dominant voice make every team choice.",
-            "Balance airtime by inviting quieter members directly.",
-            "Scold quiet staff publicly for lacking courage."
+            "Details fade and trust feels hurt.",
+            "Managers gain sharper recall over time.",
+            "Goals stop changing during busy months.",
+            "Workers memorize every past shift note."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 0,
+          "rationale": "Feedback works best right after the event when facts stay fresh and habits can change fast."
         },
         {
           "id": "L10_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Why does delayed feedback—given four months after a mistake—rarely improve employee performance?",
+          "q": "Besides speaking privately, what turns critical feedback into helpful coaching rather than one-way scolding?",
           "options": [
-            "Early check-ins build excessive workplace trust.",
-            "Context fades and recipients feel unfairly blindsided.",
-            "Timely dialogue makes behavior rules too clear.",
-            "Prompt coaching hurts memory and blocks reflection."
+            "Copying the whole team on written notes.",
+            "Ending the talk before they can reply.",
+            "Asking the worker's view and next fix.",
+            "Reading a long list of old past flaws."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 2,
+          "rationale": "Two-way coaching invites the employee's perspective so both agree on a clear, doable fix."
         },
         {
           "id": "L10_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Besides delivering criticism privately, what makes constructive feedback genuinely two-way rather than top-down punishment?",
+          "q": "Which sentence shows behavior-based SBI feedback rather than attacking a worker's personality?",
           "options": [
-            "Listing twelve unrelated faults in one minute.",
-            "Sending a no-reply warning email on Friday.",
-            "Reading a scripted lecture without allowing replies.",
-            "Inviting the recipient to share views and solutions."
+            "Try acting more like a planner.",
+            "Your attitude hurts every morning.",
+            "You seem careless with team details.",
+            "Tuesday's brief had two off totals."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "rationale": "Strong feedback describes the exact situation and observable behavior instead of judging character."
         },
         {
           "id": "L10_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 4 (pp. 104–121) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which pair combines one quantitative indicator and one qualitative indicator of strong team performance?",
+          "q": "Which pair mixes one hard number KPI with one quality KPI to measure healthy team performance?",
           "options": [
-            "Broken scanner count paired with staff burnout.",
-            "On-time milestone rate paired with team morale.",
-            "Daily gossip volume paired with late invoices.",
-            "Role confusion paired with budget overruns."
+            "Staff mood with lounge chairs.",
+            "On-time rate with trust score.",
+            "Truck count with fuel total.",
+            "Email speed with chat volume."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "rationale": "Balanced dashboards track both quantitative output (on-time rate) and qualitative health (team trust)."
         }
       ],
       "slideRanges": {
@@ -7266,115 +7105,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "R01_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+          "q": "A memo lists exact truck IDs, bay numbers, and 3:00 PM drop times in three crisp bullets. Which 7 C's pair stands out?",
           "options": [
-            "Clarity tailored to the audience knowledge level.",
-            "Avoidance designed to shorten morning shift talks.",
-            "Rigidity designed to block trainee safety questions.",
-            "Secrecy designed to hide daily team targets."
+            "Clarity paired with long histories.",
+            "Courtesy paired with broad guesses.",
+            "Correctness paired with vague tags.",
+            "Conciseness paired with exactness."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 3,
+          "rationale": "Short bullets show conciseness while exact IDs and times deliver concreteness."
         },
         {
           "id": "R01_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+          "q": "A Riyadh team faults poor email speed when workers actually fear asking their manager questions. Which barrier was misread?",
           "options": [
-            "A three-page unformatted block of dense prose.",
-            "A handwritten sticky note without any numbers.",
-            "A clean line chart or infographic summary.",
-            "A whispered rumour near the breakroom sink."
+            "Physical barrier called emotional.",
+            "Cultural norm called digital noise.",
+            "Emotional barrier called technical.",
+            "Word-meaning issue called physical."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "Fear of speaking up is an emotional barrier, not a software or technical failure."
         },
         {
           "id": "R01_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+          "q": "Two managers face a high-stakes safety rule that cannot fail and affects both crews long term. Which Thomas-Kilmann mode fits?",
           "options": [
-            "Nonverbal body language supporting spoken listening cues.",
-            "Word-meaning slang confusing international freight partners.",
-            "Written legal contracts enforcing strict wage rules.",
-            "Physical noise disrupting microphone audio clarity."
+            "Collaborating for a safe win-win plan.",
+            "Avoiding the rule until next quarter.",
+            "Accommodating by dropping safety steps.",
+            "Compromising by checking half of trucks."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "When both safety goals and team trust are critical, collaborating finds a complete win-win fix."
         },
         {
           "id": "R01_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+          "q": "Which response uses both active paraphrasing and Iceberg empathy for a stressed Yanbu driver?",
           "options": [
-            "Emotional contagion from negative corridor complaints.",
-            "Cognitive anchoring during supplier rate negotiations.",
-            "Social loafing across oversized warehouse project groups.",
-            "Digital etiquette across modern workplace messaging tools."
+            "Every driver faces slow dock gates.",
+            "You waited an hour and feel rushed.",
+            "Next time call dispatch much faster.",
+            "Sign the log to close your shift."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 1,
+          "rationale": "Naming both the surface wait (paraphrase) and the hidden stress (Iceberg empathy) calms tension fast."
         },
         {
           "id": "R01_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
+          "q": "A presenter turns her back to read dense slides and never checks audience faces. Which two core rules fail together?",
           "options": [
-            "A cultural barrier in feedback style norms.",
-            "A physical barrier from faulty fiber cables.",
-            "A hardware barrier from dead laptop batteries.",
-            "A lighting barrier inside the conference room."
+            "Conflict mode and cultural respect.",
+            "Correct digits and fast pace.",
+            "Inner drive and cooling pauses.",
+            "Visual clarity and audience focus."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 3,
+          "rationale": "Overloaded slides break clarity, and facing the screen instead of people drops listener connection."
         },
         {
           "id": "R01_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+          "q": "A lead feels anger rising, names it silently, waits ten seconds, and asks a calm question. Which two Goleman pillars work together?",
           "options": [
-            "Blaming to push roster duties onto HR.",
-            "Competing to win every single roster slot.",
-            "Avoiding to leave next week completely unscheduled.",
-            "Compromising to reach a quick middle ground."
+            "Empathy and outside cash rewards.",
+            "Self-awareness and calm self-control.",
+            "Reframing and formal work ethics.",
+            "Social skill and inner curiosity."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 1,
+          "rationale": "Spotting the anger is self-awareness; pausing and choosing a calm question is self-regulation."
         },
         {
           "id": "R01_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+          "q": "When building a shift handover Empathy Map, why should teams check 'Does' alongside 'Says'?",
           "options": [
-            "Auditing to penalize minor style preferences harshly.",
-            "Sabotaging to delay uniform orders for months.",
-            "Accommodating to preserve goodwill on small matters.",
-            "Competing to enforce personal taste over peers."
+            "Actions replace safety rule books.",
+            "Words take too long in briefs.",
+            "Actions show stress words hide.",
+            "Maps track only email counts."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "People sometimes say 'everything is fine' while rushing or skipping breaks, showing real strain."
         },
         {
           "id": "R01_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–69) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
+          "q": "Which habit turns a tense setback into positive team momentum without hiding real delivery problems?",
           "options": [
-            "Competing with decisive authority for urgent safety.",
-            "Journaling quietly about personal feelings for hours.",
-            "Avoiding the alarm until afternoon meetings end.",
-            "Brainstorming twenty exit routes inside smoke zones."
+            "Honest reframing with one clear action.",
+            "Blunt competing rules with no listening.",
+            "Quiet avoidance until complaints fade.",
+            "Cheerful slogans with zero fact checks."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "Realistic reframing acknowledges the problem while directing team mood toward a workable next step."
         }
       ],
       "slideRanges": {
@@ -7760,115 +7583,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "R02_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+          "q": "An employee finds a cracked safety guard, stops the belt, and reports it before shifting fault. Which two ethics align here?",
           "options": [
-            "Run a private side business using office printers.",
-            "Use company resources diligently for legitimate duties.",
-            "Leave shift posts early whenever supervisors travel.",
-            "Share internal security codes with former staff."
+            "Reliability paired with silent loyalty.",
+            "Punctuality paired with fast ambition.",
+            "Courtesy paired with broad flexibility.",
+            "Integrity paired with accountability."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 3,
+          "rationale": "Stopping unsafe work honestly and owning the report combines integrity and accountability."
         },
         {
           "id": "R02_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+          "q": "Under Saudi Labor Law standards, which pair balances employer and employee ethical duties properly?",
           "options": [
-            "A physical barrier requiring quieter headset speakers.",
-            "A Gantt dependency requiring updated bar dates.",
-            "A Pomodoro sprint requiring five-minute rest.",
-            "An ethical dilemma requiring structured principled reasoning."
+            "Safe gear provided; tools cared for.",
+            "Extra hours forced; safety skipped.",
+            "Private bids hidden; errors silent.",
+            "Vague pay terms; side van trips."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 0,
+          "rationale": "Employers owe safe conditions and fair terms; employees owe diligent work and care for firm assets."
         },
         {
           "id": "R02_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+          "q": "A manager skips disclosing that a freight bidder is her brother-in-law because his quote looks cheapest. What ethics rule fails?",
           "options": [
-            "Delete competing bids from the shared folder.",
-            "Score her brother highest without telling anyone.",
-            "Disclose the tie immediately and step aside.",
-            "Tell her brother rival prices before Friday."
+            "Daily attendance and early arrival.",
+            "Keeping pay slip data private.",
+            "Openly sharing family tie conflicts.",
+            "Digital tone in vendor emails."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "rationale": "Even a good price cannot erase the duty to declare family ties and leave the selection vote."
         },
         {
           "id": "R02_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+          "q": "A newly formed team moves from tense fights over task owners into smooth shared ground rules. Which Tuckman shift occurred?",
           "options": [
-            "Avoidance created through postponed conflict discussions.",
-            "Anchoring created through first-impression price bias.",
-            "Loafing created through vague unmonitored group roles.",
-            "Strong teamwork created through aligned collaborative team effort."
+            "Staying stuck from Storming to Forming.",
+            "Advancing from Storming to Norming.",
+            "Skipping from Forming to Performing.",
+            "Dropping from Performing to Forming."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 1,
+          "rationale": "Resolving role conflict through clear rules moves a team cleanly from Storming into Norming."
         },
         {
           "id": "R02_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
+          "q": "A quiet warehouse analyst never speaks up in meetings because a senior lead mocks early guesses. What must change first?",
           "options": [
-            "Secrecy by hoarding schedule facts from teams.",
-            "Favoritism by rewarding close friends without merit.",
-            "Integrity by modeling fairness and core values.",
-            "Sarcasm by teasing slower learners during huddles."
+            "Cut weekly meetings shorter.",
+            "Add stricter brief dress rules.",
+            "Shift feedback to annual forms.",
+            "Build safe-to-speak team habits."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 3,
+          "rationale": "Safe-to-speak trust grows when leaders welcome early questions instead of punishing honest guesses."
         },
         {
           "id": "R02_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which duty belongs specifically to a team leader rather than an individual team member?",
+          "q": "Which leadership action directly supports Hackman and Katz's finding on high team engagement?",
           "options": [
-            "Working solo without sharing updates with peers.",
-            "Setting clear team objectives aligned with strategy.",
-            "Hiding personal task delays until deadlines pass.",
-            "Waiting passively for teammates to fix conflicts."
+            "Keep wider strategy locked from staff.",
+            "Give feedback once each fiscal year.",
+            "Link daily targets to customer impact.",
+            "Track bathroom breaks with strict clocks."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 2,
+          "rationale": "Connecting tasks to meaningful customer purpose drives stronger ownership and daily energy."
         },
         {
           "id": "R02_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which responsibility belongs directly to every effective team member during daily operations?",
+          "q": "A shift lead praises a clerk privately one hour after saving a late customs box and names the exact step. Which two rules fit?",
           "options": [
-            "Changing project scope unilaterally without leader input.",
-            "Approving annual company-wide executive bonus policies.",
-            "Ignoring peer questions outside narrow personal tasks.",
-            "Completing assigned work reliably and communicating openly."
+            "Timely delivery and specific examples.",
+            "Delayed timing and broad praise lines.",
+            "Yearly scoring and strict fault lists.",
+            "Public praise and vague task slogans."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 0,
+          "rationale": "Feedback works best for both praise and coaching when delivered promptly with clear specifics."
         },
         {
           "id": "R02_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Midterm Revision 2 — Units 3–4 (pp. 70–121) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+          "q": "Why should a team track 'number of on-time loads' alongside 'safe-to-speak survey score' every quarter?",
           "options": [
-            "Forming as strangers meet with polite uncertainty.",
-            "Storming as heated style clashes first erupt.",
-            "Norming as shared habits and cohesion solidify.",
-            "Dissolving as contracts expire after final audits."
+            "To replace safety checks with chat polls.",
+            "To pair hard output with human health.",
+            "To double paperwork for shift managers.",
+            "To hide slow docks inside soft opinions."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 1,
+          "rationale": "Mixing quantitative and qualitative KPIs prevents short-term output wins that quietly burn out the team."
         }
       ],
       "slideRanges": {
@@ -8009,44 +7816,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
+              "situation": "A customs hold threatens today's perishable cold-chain truck from Dammam. Where does this go on the Eisenhower Matrix?",
               "options": [
-                "Setting clear work-life limits to rest well.",
-                "Checking work chats late to stay alert.",
-                "Doing small tasks now to skip big ones."
-              ],
-              "best": 0,
-              "reaction": "Correct answer matches the L11 lesson rule."
-            },
-            {
-              "situation": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
-              "options": [
-                "Single-tasking wastes memory and slows every brain.",
-                "Fragmented attention increases errors and cognitive overlo",
-                "Focused sprints prevent tasks from ever finishing."
+                "Delegate: urgent, less important.",
+                "Do First: urgent and important.",
+                "Schedule: important, not urgent."
               ],
               "best": 1,
-              "reaction": "Correct answer matches the L11 lesson rule."
+              "reaction": "A live customs hold on perishable cargo is both urgent and high-impact, so it belongs in Do First."
             },
             {
-              "situation": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping ",
+              "situation": "Updating next quarter's safety training plan has big long-term value but no crisis today. Where does it go on the Eisenhower Matrix?",
               "options": [
-                "Spreading toxic gossip to undermine team leaders.",
-                "Anchoring decisions on emotional rumors alone.",
-                "Seeking social support for perspective and advice."
+                "Drop: low value, not urgent.",
+                "Schedule: key, not urgent.",
+                "Do First: urgent and key."
               ],
-              "best": 2,
-              "reaction": "Correct answer matches the L11 lesson rule."
+              "best": 1,
+              "reaction": "Important non-urgent work gets scheduled on the calendar so daily rushes never crowd it out."
             },
             {
-              "situation": "What is the central goal of effective workplace time management?",
+              "situation": "You run one focused 25-minute block on a freight report with alerts muted, then take a 5-minute break. Which method is this?",
               "options": [
-                "Prioritizing high-value work sustainably rather than rushi",
-                "Multitasking four chat windows during safety checks.",
-                "Skipping sleep to answer low-priority midnight mail."
+                "Pomodoro focused work sprints.",
+                "Multitasking across chat tools.",
+                "Delegation of weekly updates."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the L11 lesson rule."
+              "reaction": "The Pomodoro technique protects attention with short focused sprints separated by quick mental resets."
+            },
+            {
+              "situation": "Switching rapidly between four chat tabs, email, and a manifest sheet causes errors. What time obstacle is occurring?",
+              "options": [
+                "Scheduling long focus blocks.",
+                "Planning with written checklists.",
+                "Multitasking that splits focus."
+              ],
+              "best": 2,
+              "reaction": "Multitasking fragments working memory, raising both error rates and completion time."
             }
           ]
         }
@@ -8269,115 +8076,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L11_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+          "q": "In the Eisenhower Matrix, a cold-room temperature alarm threatening SAR 80,000 of medicine sits in which box?",
           "options": [
-            "Grouping similar office messages into one block.",
-            "Setting clear work boundaries to prevent burnout.",
-            "Delegating urgent evening alerts to junior peers.",
-            "Pausing briefly with slow mindful breathing steps."
+            "Do now: both urgent and high impact.",
+            "Schedule: important but not urgent now.",
+            "Delegate: urgent with low leader impact.",
+            "Drop: neither urgent nor high impact."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 0,
+          "rationale": "A live crisis threatening high value is Urgent and Important, so it goes into Do Now immediately."
         },
         {
           "id": "L11_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+          "q": "Where do quarterly safety training plans and skill coaching sit inside the Eisenhower Matrix?",
           "options": [
-            "Single-tasking wastes memory and slows every brain.",
-            "Focused sprints prevent tasks from ever finishing.",
-            "Fragmented attention increases errors and cognitive overload.",
-            "Clear priorities remove useful adrenaline from work."
+            "Delegate: routine low-skill task drop.",
+            "Drop: pure distraction with zero gain.",
+            "Schedule: high impact, not urgent yet.",
+            "Do now: active emergency needing speed."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "rationale": "Planning and training build long-term results without today-only panic, so schedule protected time for them."
         },
         {
           "id": "L11_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+          "q": "A supervisor gets five routine stationery orders right before a budget deadline. Which Eisenhower action fits best?",
           "options": [
-            "Spreading toxic gossip to undermine team leaders.",
-            "Seeking social support for perspective and advice.",
-            "Anchoring decisions on emotional rumors alone.",
-            "Avoiding personal ownership through dishonest excuses."
+            "Do them personally ahead of budgets.",
+            "Delegate clearly to a trained clerk.",
+            "Schedule them inside next week's plan.",
+            "Drop them with zero follow-up reply."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "rationale": "Urgent tasks that do not need leadership judgment should be delegated clearly to capable staff."
         },
         {
           "id": "L11_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What is the central goal of effective workplace time management?",
+          "q": "Scrolling unrelated social feeds during peak Jeddah morning dispatch belongs in which Eisenhower box?",
           "options": [
-            "Prioritizing high-value work sustainably rather than rushing.",
-            "Multitasking four chat windows during safety checks.",
-            "Skipping sleep to answer low-priority midnight mail.",
-            "Cramming random tasks into every waking minute."
+            "Schedule: weekly growth planning block.",
+            "Delegate: routine handover for juniors.",
+            "Do now: critical shift rescue priority.",
+            "Drop it: neither urgent nor important."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 3,
+          "rationale": "Activities with neither urgency nor work value waste peak energy and belong in Eliminate/Drop."
         },
         {
           "id": "L11_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
+          "q": "During a standard Pomodoro cycle, how do you structure deep focus on customs invoice audits?",
           "options": [
-            "Urgent and important, requiring immediate focused action.",
-            "Not urgent today, suitable for next month.",
-            "Neither urgent nor important, suitable for deletion.",
-            "Urgent yet unimportant, suitable for casual delay."
+            "Switch between 5 tasks every 10 minutes.",
+            "Focus 25 minutes, then rest 5 minutes.",
+            "Work 4 straight hours without any break.",
+            "Check chat alerts every 3 minutes flat."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 1,
+          "rationale": "Pomodoro uses short 25-minute single-task sprints with 5-minute resets to protect focus and stop fatigue."
         },
         {
           "id": "L11_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
+          "q": "Which time-management barrier below is an external obstacle rather than a personal inner habit?",
           "options": [
-            "Critical client compliance, so escalate to directors.",
-            "Urgent and important, so tackle it first.",
-            "Important long-term strategy, so block two hours.",
-            "Not urgent and not important, so eliminate it."
+            "Checking personal chats during key work.",
+            "Delaying hard reports until late Friday.",
+            "Frequent drop-in talks and vague orders.",
+            "Saying yes to every optional favor asked."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 2,
+          "rationale": "External obstacles come from your environment or others, such as surprise meetings or unclear priorities."
         },
         {
           "id": "L11_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "How should a supervisor treat tasks that feel urgent—like routine supply requests—but do not require leadership judgment?",
+          "q": "Logging every 30-minute task across three workdays to spot hidden time leaks is called what tool?",
           "options": [
-            "Work until midnight daily doing every clerk job.",
-            "Drop every strategic goal to type them personally.",
-            "Hide them inside a drawer until clients complain.",
-            "Delegate them clearly to capable team members."
+            "A SWOT table showing risk gaps.",
+            "A Pareto chart showing defects.",
+            "A Gantt chart showing end dates.",
+            "A time audit showing real habits."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "rationale": "A time audit records where hours truly go so you can replace low-value drains with focused work."
         },
         {
           "id": "L11_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "In ABC prioritization, what kind of work belongs inside Category B?",
+          "q": "In ABC task ranking, what kind of logistics work belongs accurately inside Category B?",
           "options": [
-            "Cancelled projects archived from two years ago.",
-            "Trivial distractions adding zero operational value.",
-            "Important tasks without immediate today-only urgency.",
-            "Top crises threatening immediate warehouse shutdown today."
+            "Important work due later this week.",
+            "Optional work adding minor neatness.",
+            "Critical work risking stoppages today.",
+            "Cancelled work from last year's logs."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 0,
+          "rationale": "Category A is top urgent-critical work, Category B is important mid-term work, and C is low-impact extras."
         }
       ],
       "slideRanges": {
@@ -8767,115 +8558,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L12_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What is the central goal of effective workplace time management?",
+          "q": "Muting non-emergency work app alerts after 6:00 PM so your mind recovers for tomorrow models which stress skill?",
           "options": [
-            "Prioritizing high-value work sustainably rather than rushing.",
-            "Multitasking four chat windows during safety checks.",
-            "Skipping sleep to answer low-priority midnight mail.",
-            "Cramming random tasks into every waking minute."
+            "Competing for reply speed.",
+            "Multitasking on late emails.",
+            "Avoiding duties on shift time.",
+            "Healthy limits for rest hours."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 3,
+          "rationale": "Clear work-rest boundaries allow daily recovery and prevent long-term fatigue and burnout."
         },
         {
           "id": "L12_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
+          "q": "Why does jumping nonstop between emails, phone calls, and spreadsheets spike workplace stress and mistakes?",
           "options": [
-            "Urgent and important, requiring immediate focused action.",
-            "Not urgent today, suitable for next month.",
-            "Neither urgent nor important, suitable for deletion.",
-            "Urgent yet unimportant, suitable for casual delay."
+            "Quiet hours hide customs deadlines.",
+            "Single-tasking slows urgent dock news.",
+            "Split focus raises fatigue and errors.",
+            "Short breaks reduce recall speeds."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 2,
+          "rationale": "Constant task-switching forces your brain to restart focus repeatedly, multiplying fatigue and errors."
         },
         {
           "id": "L12_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
+          "q": "A planner takes three slow breaths, notices tense shoulders, and refocuses on one next step. Which practice is this?",
           "options": [
-            "Critical client compliance, so escalate to directors.",
-            "Urgent and important, so tackle it first.",
-            "Important long-term strategy, so block two hours.",
-            "Not urgent and not important, so eliminate it."
+            "Reframing targets inside annual reviews.",
+            "Time-blocking a two-week cargo plan.",
+            "Delegation shifting load onto peers.",
+            "Mindfulness bringing calm present focus."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "Mindfulness anchors attention in the present moment, calming stress signals before they escalate."
         },
         {
           "id": "L12_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "How should a supervisor treat tasks that feel urgent—like routine supply requests—but do not require leadership judgment?",
+          "q": "When peak-season pressure builds up, talking openly with a trusted mentor gives which healthy coping boost?",
           "options": [
-            "Work until midnight daily doing every clerk job.",
-            "Drop every strategic goal to type them personally.",
-            "Hide them inside a drawer until clients complain.",
-            "Delegate them clearly to capable team members."
+            "Social support giving perspective.",
+            "Emotional spread raising anxiety.",
+            "Avoidance delaying hard deadlines.",
+            "Overwork adding weekend audits."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 0,
+          "rationale": "Trusted peers and mentors reduce isolation and help you spot practical options faster."
         },
         {
           "id": "L12_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In ABC prioritization, what kind of work belongs inside Category B?",
+          "q": "How does healthy short-term focus stress (eustress) differ from harmful chronic stress (distress)?",
           "options": [
-            "Cancelled projects archived from two years ago.",
-            "Trivial distractions adding zero operational value.",
-            "Important tasks without immediate today-only urgency.",
-            "Top crises threatening immediate warehouse shutdown today."
+            "Eustress sparks fear; distress heals.",
+            "Eustress motivates; distress drains.",
+            "Eustress lasts long; distress fades.",
+            "Eustress blocks work; distress calms."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 1,
+          "rationale": "Moderate short-term pressure energizes action, while constant unmanaged strain harms health and quality."
         },
         {
           "id": "L12_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A coordinator reserves 8:30 to 10:30 AM every morning on her calendar strictly for deep customs auditing with chat muted. What method is this?",
+          "q": "Which early warning sign often signals rising workplace burnout BEFORE someone quits their logistics job?",
           "options": [
-            "Procrastinating until afternoon fatigue slows accuracy.",
-            "Multitasking across phone calls and corridor visits.",
-            "Time-blocking uninterrupted windows for high-focus work.",
-            "Groupthink inside unscheduled two-hour open meetings."
+            "Stronger focus inside daily dock checks.",
+            "Faster recovery after quiet weekend rest.",
+            "Steady exhaustion and flat care for tasks.",
+            "Higher energy during morning safety talks."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "Emotional exhaustion, growing cynicism, and dropping sense of success are classic early burnout flags."
         },
         {
           "id": "L12_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Tracking every thirty-minute activity across three workdays to spot hidden time drains is called what?",
+          "q": "A clerk says, 'I can take the manifest check after 2:00 PM once Gate 4 clears.' Which boundary skill is this?",
           "options": [
-            "Drafting an employment contract under labor law.",
-            "Conducting a personal time audit for awareness.",
-            "Building a career sponsor network on LinkedIn.",
-            "Running a Thomas-Kilmann conflict style quiz."
+            "Sharp refusal shutting down team trust.",
+            "Respectful, clear negotiation of limits.",
+            "Passive agreement leading to late errors.",
+            "Silent delay skipping the promised task."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "Healthy boundaries protect quality by stating clearly when and how you can take on added work."
         },
         {
           "id": "L12_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 5 (pp. 131–139) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which obstacle below is an external time-management barrier rather than an internal habit?",
+          "q": "Why does keeping 8:30–10:00 AM blocked with chat muted lower stress across a busy Riyadh operations team?",
           "options": [
-            "Frequent unplanned meetings and unclear boss priorities.",
-            "Personal perfectionism delaying a simple first draft.",
-            "Fear of failure causing quiet task avoidance.",
-            "Habitual phone scrolling every six minutes."
+            "Deep blocks cut rushed crisis catch-up.",
+            "Late nights replace daytime shift plans.",
+            "Muted chats hide urgent dock breakdowns.",
+            "Open alerts double safe packing speeds."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "Protected focus time finishes high-impact work cleanly so fewer tasks turn into stressful emergencies."
         }
       ],
       "slideRanges": {
@@ -9270,115 +9045,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L13_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
+          "q": "Why is writing a sharp, fact-based problem statement Step 1 of the 6-Step Problem-Solving Model?",
           "options": [
-            "Stereotyping aimed at night-shift driver nationalities.",
-            "Inference grounded in available facts and caution.",
-            "Procrastination delaying urgent safety repairs indefinitely.",
-            "Anchoring locked onto one casual hallway rumor."
+            "Step 1 replaces checking outcomes.",
+            "Exact wording replaces real data.",
+            "Vague wording drives wrong fixes.",
+            "Short lines skip root-cause logs."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 2,
+          "rationale": "Defining the gap clearly in facts ensures every later step fixes the real problem, not a symptom."
         },
         {
           "id": "L13_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
+          "q": "In the 6-Step Model, what comes immediately AFTER defining the problem statement clearly?",
           "options": [
-            "Multitasking to finish three reports at once.",
-            "Reflection to catch personal biases and improve.",
-            "Competing to silence colleagues who ask questions.",
-            "Perfectionism to stall every future team choice."
+            "Launch the quickest fix on docks now.",
+            "Analyze data to find real root causes.",
+            "Score fault rates on shift crews first.",
+            "Close the log once one symptom fades."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "rationale": "Step 2 gathers facts and analyzes root causes so solutions attack why the failure actually happens."
         },
         {
           "id": "L13_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
+          "q": "A team asks 'Why did the label misprint?' five times in a row until finding skipped sensor cleaning. Which tool is this?",
           "options": [
-            "Frown whenever analysts mention potential budget risks.",
-            "Rush a unanimous vote within sixty seconds.",
-            "Invite dissenting views before sharing leader preferences.",
-            "State the boss's favorite answer at minute one."
+            "Pomodoro focus timing cycle.",
+            "SWOT four-box career review.",
+            "Pareto 80/20 defect ranking.",
+            "Five-Whys root-cause analysis."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 3,
+          "rationale": "Asking 'Why?' repeatedly peels past surface symptoms down to the hidden process root cause."
         },
         {
           "id": "L13_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+          "q": "A Dammam log shows 2 out of 10 delay reasons cause 80% of late trucks. Which problem-solving tool reveals that?",
           "options": [
-            "Ignoring long-term safety risks to save minutes.",
-            "Choosing whichever option costs zero riyals today.",
-            "Weighing expected gains fairly against full costs.",
-            "Replacing ethical rules with pure profit targets."
+            "Pareto spotting vital few causes.",
+            "Five-Whys tracing one print jam.",
+            "Gantt chart mapping month bars.",
+            "Empathy Map tracking crew mood."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 0,
+          "rationale": "Pareto analysis follows the 80/20 rule to focus limited effort on the few causes driving most defects."
         },
         {
           "id": "L13_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
+          "q": "In Step 3 (Brainstorm Options) of the 6-Step Model, why should teams hold off judging ideas early?",
           "options": [
-            "Decision journaling to build owning your work and judgment.",
-            "Trigger mapping to calm stage speaking nerves.",
-            "Time blocking to mute incoming phone alerts.",
-            "Cultural mapping to plan holiday shift swaps."
+            "All ideas need full consensus.",
+            "Quick cuts lock oldest habits.",
+            "Early doubt stops fresh options.",
+            "Silent critique saves writing."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 2,
+          "rationale": "Separating idea generation from judging lets teams explore bold options before picking the best one."
         },
         {
           "id": "L13_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
+          "q": "What turns a chosen fix in Step 5 (Implement the Solution) from a slide plan into real warehouse change?",
           "options": [
-            "Unethical shortcuts damage trust, compliance, and lasting success.",
-            "Legal rules apply only during external audits.",
-            "Fairness matters solely inside HR departments.",
-            "Ethical checks slow profits without adding value."
+            "Clear owners, budgets, and due dates.",
+            "General hopes shared in monthly emails.",
+            "Extra meetings with zero action lists.",
+            "Unchecked trials with no lead assigned."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "rationale": "Execution works only when every action names who owns it, what tools it needs, and when it finishes."
         },
         {
           "id": "L13_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+          "q": "Two weeks after adding a scanner check, why must the team complete Step 6 (Evaluate Results)?",
           "options": [
-            "Exact problem statements skip data gathering steps.",
-            "Broad vague complaints guarantee instant root fixes.",
-            "Vague problem definitions waste effort on wrong fixes.",
-            "Problem definitions replace post-launch outcome reviews."
+            "To skip coaching on new checks.",
+            "To confirm real errors went down.",
+            "To prove old plans looked clean.",
+            "To stop weekly dock defect logs."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 1,
+          "rationale": "Step 6 measures real post-change numbers to confirm the root cause stayed solved or needs adjusting."
         },
         {
           "id": "L13_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 140–147) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "In the Six-Step Problem-Solving Model, what happens immediately after defining the problem clearly?",
+          "q": "Which wording below models a strong Step 1 problem statement instead of a hidden solution?",
           "options": [
-            "Celebrate victory and close the project file.",
-            "Punish junior staff before checking shift logs.",
-            "Spend full budget on the first guess.",
-            "Analyze the issue by gathering data and causes."
+            "Buy five new cooling vans.",
+            "Hire extra dock leads.",
+            "Set stricter break rules.",
+            "Bay 3 delays rose 18%."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "rationale": "Good problem statements describe measurable facts about the gap without jumping early to a favorite fix."
         }
       ],
       "slideRanges": {
@@ -9764,115 +9523,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L14_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+          "q": "A buyer only saves emails praising his favorite carrier and sets aside three late-delivery reports. Which thinking trap is this?",
           "options": [
-            "Ignoring long-term safety risks to save minutes.",
-            "Choosing whichever option costs zero riyals today.",
-            "Weighing expected gains fairly against full costs.",
-            "Replacing ethical rules with pure profit targets."
+            "Sunk-cost trap on spent funds.",
+            "Confirmation bias favoring beliefs.",
+            "Groupthink seeking silent unity.",
+            "Anchoring bias on first numbers."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 1,
+          "rationale": "Confirmation bias filters facts to match what you already believe while sidelining opposing proof."
         },
         {
           "id": "L14_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
+          "q": "A vendor quotes SAR 90,000 first; even after checking SAR 55,000 market rates, the buyer stays near 85,000. Which trap hit?",
           "options": [
-            "Decision journaling to build owning your work and judgment.",
-            "Trigger mapping to calm stage speaking nerves.",
-            "Time blocking to mute incoming phone alerts.",
-            "Cultural mapping to plan holiday shift swaps."
+            "Bandwagon trap on rival picks.",
+            "Availability trap on rare news.",
+            "Anchoring bias on first quote.",
+            "Confirmation bias on old firms."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 2,
+          "rationale": "Anchoring pulls judgment too close to the first number heard, even when better market data exists."
         },
         {
           "id": "L14_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
+          "q": "A hub keeps funding a broken tracking app solely because SAR 200,000 was already spent last year. Which trap is this?",
           "options": [
-            "Unethical shortcuts damage trust, compliance, and lasting success.",
-            "Legal rules apply only during external audits.",
-            "Fairness matters solely inside HR departments.",
-            "Ethical checks slow profits without adding value."
+            "Sunk-cost trap tied to past spending.",
+            "Recency bias focused on today's news.",
+            "Anchoring bias tied to initial quotes.",
+            "Halo effect trusting one bright trait."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "rationale": "Sunk-cost thinking clings to failing choices because of past money that cannot be won back anyway."
         },
         {
           "id": "L14_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+          "q": "After hearing one dramatic storm news story, a planner moves safe inland routes for a month. Which thinking trap fits?",
           "options": [
-            "Exact problem statements skip data gathering steps.",
-            "Broad vague complaints guarantee instant root fixes.",
-            "Vague problem definitions waste effort on wrong fixes.",
-            "Problem definitions replace post-launch outcome reviews."
+            "Sunk-cost trap from past contract fees.",
+            "Availability bias from vivid news clips.",
+            "Groupthink inside quiet boardroom votes.",
+            "Confirmation bias from old vendor files."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 1,
+          "rationale": "Availability bias overrates dramatic, easy-to-recall events instead of checking true data odds."
         },
         {
           "id": "L14_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In the Six-Step Problem-Solving Model, what happens immediately after defining the problem clearly?",
+          "q": "Everyone nods quickly to the senior director's route plan without naming two obvious cost risks. Which trap took over?",
           "options": [
-            "Celebrate victory and close the project file.",
-            "Punish junior staff before checking shift logs.",
-            "Spend full budget on the first guess.",
-            "Analyze the issue by gathering data and causes."
+            "Groupthink pushing fast consent.",
+            "Anchoring bias on early quotes.",
+            "Sunk-cost trap on spent funds.",
+            "Inference from solid truck logs."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 0,
+          "rationale": "Groupthink suppresses healthy doubt because members value harmony or hierarchy over testing weak spots."
         },
         {
           "id": "L14_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Asking 'Why did the label misprint?' five times in sequence until uncovering skipped sensor calibration uses which technique?",
+          "q": "How does a weighted Decision Matrix help compare three freight carriers more fairly than gut feel?",
           "options": [
-            "LinkedIn self-branding for external job searches.",
-            "ABC time sorting for daily personal emails.",
-            "Empathy mapping for sensitive salary discussions.",
-            "Five-Whys root-cause analysis peeling past surface symptoms."
+            "It hides cost gaps behind group opinions.",
+            "It rewards only the fastest pitch deck.",
+            "It picks whichever logo looks most modern.",
+            "It scores options by clear weighted goals."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "rationale": "A Decision Matrix turns trade-offs like cost, speed, and safety into transparent, weighted scores."
         },
         {
           "id": "L14_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Pareto analysis helps problem-solving teams focus scarce effort by recognizing which common pattern?",
+          "q": "Before stating her own choice on a NEOM route, how can a manager reduce groupthink in a decision meeting?",
           "options": [
-            "A few key causes often drive most defects.",
-            "Surface patches solve eighty percent of root issues.",
-            "Random guessing beats reviewing defect frequency logs.",
-            "Every minor glitch carries identical financial cost."
+            "Vote fast before doubts slow the room.",
+            "Invite only allies who like her route.",
+            "Ask for risks and counter-views first.",
+            "Speak first so juniors match her view."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 2,
+          "rationale": "Leaders who invite honest risks before sharing preferences keep team thinking open and sharp."
         },
         {
           "id": "L14_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 (pp. 148–157) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "In Step 5 (Implement the Solution) of the Six-Step Model, what turns a chosen option into real execution?",
+          "q": "An analyst writes: 'Bay 2 delays peaked Tuesday, though rain data is still missing.' Which critical-thinking habit is shown?",
           "options": [
-            "Leaving task ownership open to volunteer chance.",
-            "Assigning clear owners, resources, and target deadlines.",
-            "Skipping timelines so nobody feels schedule pressure.",
-            "Keeping the plan secret from affected workers."
+            "Hasty jump past missing checks.",
+            "Emotional bias on loud voices.",
+            "Rigid habit keeping old guesses.",
+            "Careful inference noting gaps."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 3,
+          "rationale": "Strong critical thinking links conclusions strictly to evidence while flagging what is still unknown."
         }
       ],
       "slideRanges": {
@@ -10013,44 +9756,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
+              "situation": "You want an honest personal SWOT before applying for team lead. Which input should you gather before filling the four boxes?",
               "options": [
-                "Appraisal notes, project metrics, and peer feedback.",
-                "Only positive compliments while hiding skill gaps.",
-                "Idealized wishes copied from celebrity biographies."
-              ],
-              "best": 0,
-              "reaction": "Correct answer matches the L15 lesson rule."
-            },
-            {
-              "situation": "In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter",
-              "options": [
-                "Threats as an obstacle blocking career progress.",
-                "Opportunities as a favorable external growth condition.",
-                "Strengths as an internal personal character habit."
+                "Only praise from close friends.",
+                "Reviews, metrics, and peer notes.",
+                "Personal hopes with zero records."
               ],
               "best": 1,
-              "reaction": "Correct answer matches the L15 lesson rule."
+              "reaction": "Real performance reviews, metrics, and peer feedback ground a personal SWOT in facts rather than guesses."
             },
             {
-              "situation": "In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual cl",
+              "situation": "In a personal SWOT, 'Company opening two new Riyadh cold-chain hubs next year' belongs in which box?",
               "options": [
-                "Strengths as a proven internal leadership asset.",
-                "Values as an unchanging moral integrity rule.",
-                "Threats as an external shift requiring upskilling."
+                "Strengths: strong work habit.",
+                "Opportunities: outside growth.",
+                "Threats: outside job barriers."
+              ],
+              "best": 1,
+              "reaction": "New hubs created by the company are an external condition you can pursue, making them an Opportunity."
+            },
+            {
+              "situation": "In a personal SWOT, 'New automated tools replacing manual data-entry tasks' belongs in which box for a manual clerk?",
+              "options": [
+                "Weaknesses: inner work habit.",
+                "Opportunities: quick reward.",
+                "Threats: outside skill change."
               ],
               "best": 2,
-              "reaction": "Correct answer matches the L15 lesson rule."
+              "reaction": "Industry automation is an external shift that challenges manual roles, so it sits in Threats and calls for upskilling."
             },
             {
-              "situation": "Why should each person write a SWOT draft alone before group sharing?",
+              "situation": "Which personal goal follows the SMART rule best for a junior warehouse coordinator?",
               "options": [
-                "Solo drafts stop group bias and keep honesty.",
-                "Solo drafts save time by cutting team talks.",
-                "Group talks first bring more honest weak spots."
+                "Cut scan errors 20% by June 30.",
+                "Do better at dock checks soon.",
+                "Become the top worker this year."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the L15 lesson rule."
+              "reaction": "A SMART goal states a specific target, a clear number to measure, and a firm deadline."
             }
           ]
         }
@@ -10277,115 +10020,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L15_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
+          "q": "Before drafting an honest personal SWOT chart, what should a logistics trainee collect first?",
           "options": [
-            "Only positive compliments while hiding skill gaps.",
-            "Idealized wishes copied from celebrity biographies.",
-            "Random guesses written without checking past work.",
-            "Appraisal notes, project metrics, and peer feedback."
+            "Review notes and peer feedback.",
+            "Rival gossip from social posts.",
+            "Blank sheets with wild guesses.",
+            "Old pay charts from ten years."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 0,
+          "rationale": "Evidence from real feedback and metrics stops SWOT from becoming wishful thinking."
         },
         {
           "id": "L15_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
+          "q": "In a promotion SWOT, where does 'Firm opens two new cold hubs in Riyadh next quarter' belong?",
           "options": [
-            "Threats as an obstacle blocking career progress.",
-            "Opportunities as a favorable external growth condition.",
-            "Strengths as an internal personal character habit.",
-            "Weaknesses as a personal technical skill deficit."
+            "Weakness: inner gap needing work.",
+            "Strength: strong inner skill set.",
+            "Opportunity: outside growth chance.",
+            "Threat: outside risk to growth."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 2,
+          "rationale": "New company hubs sit outside your control and create positive growth chances, making them Opportunities."
         },
         {
           "id": "L15_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
+          "q": "For a purely manual data-entry clerk, where does 'New auto-scan portals cutting manual typing' sit in SWOT?",
           "options": [
-            "Strengths as a proven internal leadership asset.",
-            "Values as an unchanging moral integrity rule.",
-            "Opportunities if ignored without learning new tools.",
-            "Threats as an external shift requiring upskilling."
+            "Opportunity: extra shift hours.",
+            "Strength: calm paper accuracy.",
+            "Weakness: slow personal typing.",
+            "Threat: external shift to adapt."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "rationale": "Automation is an external trend posing risk to manual-only jobs, so it belongs under Threats."
         },
         {
           "id": "L15_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+          "q": "How does a TOWS strategy pair turn SWOT boxes into concrete action plans?",
           "options": [
-            "Skipping personal thought saves useful follow-up action.",
-            "Silent writing blocks teammates from ever collaborating.",
-            "Group conformity produces more honest weakness lists.",
-            "Independent reflection prevents groupthink and protects honesty."
+            "Lists extra strengths without goals.",
+            "Links inner traits to outside trends.",
+            "Replaces metrics with short slogans.",
+            "Drops threats to keep mood upbeat."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 1,
+          "rationale": "TOWS links S/W with O/T (such as SO growth moves or WT risk fixes) to build real action strategies."
         },
         {
           "id": "L15_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
+          "q": "Which goal below meets every part of SMART goal setting for a junior dispatch coordinator?",
           "options": [
-            "Specific, challenging goals paired with regular feedback.",
-            "Impossible goals punished harshly whenever missed.",
-            "Secret goals never reviewed after January first.",
-            "Vague, effortless goals without any target date."
+            "Build port skills later on.",
+            "Work faster on each shift.",
+            "Cut late logs 15% by June.",
+            "Get better at logs soon."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 2,
+          "rationale": "SMART goals are Specific, Measurable (15%), Achievable, Relevant, and Time-bound (June 30)."
         },
         {
           "id": "L15_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "What is a 'stretch goal' in professional self-development, and how must it be balanced?",
+          "q": "According to Locke and Latham, which goal style lifts real performance far more than 'Do your best'?",
           "options": [
-            "A trivial daily chore requiring zero new learning.",
-            "A flexible wish lacking measurable completion signs.",
-            "An ambitious target balanced carefully to avoid burnout.",
-            "An impossible demand designed to break team morale."
+            "Secret targets held by the boss.",
+            "Easy wishes with zero checkpoints.",
+            "Unfair goals past real tool limits.",
+            "Clear, stretching goals + feedback."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 3,
+          "rationale": "Clear, stretching goals paired with regular feedback focus effort better than vague encouragement."
         },
         {
           "id": "L15_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+          "q": "A trainee sets a bold stretch goal to lead a client brief in six months. How must it be managed wisely?",
           "options": [
-            "Safe-to-speak trust welcoming small pilot experiments.",
-            "Curious 'What if?' questions during team huddles.",
-            "Fear of criticism inside rigid zero-safety hierarchies.",
-            "Diverse cross-functional perspectives during ideation labs."
+            "Pair it with coaching and rest.",
+            "Expect zero slips on try one.",
+            "Hide progress until month six.",
+            "Drop daily work for the pitch."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 0,
+          "rationale": "Stretch goals spark growth only when matched with realistic support, milestones, and steady feedback."
         },
         {
           "id": "L15_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 158–174) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
+          "q": "How does workplace personality development view confidence, calm speech, and reliable organization?",
           "options": [
-            "A conflict of interest violating company ethics.",
-            "A task dependency governing logical learning order.",
-            "An emotional trigger disrupting calm self-regulation.",
-            "A word-meaning barrier confusing non-technical readers."
+            "As rare gifts owned by senior bosses.",
+            "As trainable habits built with practice.",
+            "As fixed traits locked at early birth.",
+            "As quick acts copied without reflection."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "rationale": "Confidence and steady habits are practical skills strengthened over time through coaching and practice."
         }
       ],
       "slideRanges": {
@@ -10775,115 +10502,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L16_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+          "q": "In Amabile's creativity model, which three parts must work together for fresh logistics ideas to thrive?",
           "options": [
-            "Skipping personal thought saves useful follow-up action.",
-            "Silent writing blocks teammates from ever collaborating.",
-            "Group conformity produces more honest weakness lists.",
-            "Independent reflection prevents groupthink and protects honesty."
+            "Rules, strict scripts, bonus fines.",
+            "Budget, senior rank, fast slogans.",
+            "Speed, overtime hours, solo desks.",
+            "Skills, thinking style, inner drive."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Amabile shows workplace creativity needs domain expertise, creative thinking skills, and inner drive."
         },
         {
           "id": "L16_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
+          "q": "Which workplace climate factor kills fresh problem-solving ideas fastest inside a warehouse team?",
           "options": [
-            "Specific, challenging goals paired with regular feedback.",
-            "Impossible goals punished harshly whenever missed.",
-            "Secret goals never reviewed after January first.",
-            "Vague, effortless goals without any target date."
+            "Mocking rough ideas in rigid hierarchies.",
+            "Asking juniors for route improvement tips.",
+            "Testing low-cost pilots on one dock bay.",
+            "Giving 30 calm minutes to sketch fixes."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Fear of ridicule shuts down risk-taking, stopping workers from sharing creative process improvements."
         },
         {
           "id": "L16_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What is a 'stretch goal' in professional self-development, and how must it be balanced?",
+          "q": "An analyst passes on a flashy short-term cost cut because it puts driver safety at risk. What guides that choice?",
           "options": [
-            "A trivial daily chore requiring zero new learning.",
-            "A flexible wish lacking measurable completion signs.",
-            "An ambitious target balanced carefully to avoid burnout.",
-            "An impossible demand designed to break team morale."
+            "Gantt timing on early end dates.",
+            "LinkedIn branding for wide views.",
+            "Core values guiding hard choices.",
+            "Anchoring bias on low vendor bids."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Core human values like safety, fairness, and honesty guide decisions when money clashes with duty."
         },
         {
           "id": "L16_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+          "q": "On a project Gantt chart, completing 'Basic Excel' strictly BEFORE 'Dashboard Automation' shows what rule?",
           "options": [
-            "Safe-to-speak trust welcoming small pilot experiments.",
-            "Curious 'What if?' questions during team huddles.",
-            "Fear of criticism inside rigid zero-safety hierarchies.",
-            "Diverse cross-functional perspectives during ideation labs."
+            "A task dependency fixing order.",
+            "A floating milestone with no link.",
+            "A resource slack hiding free time.",
+            "A sunk cost guarding old fees."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 0,
+          "rationale": "A dependency shows that one task cannot begin cleanly until an earlier required task finishes."
         },
         {
           "id": "L16_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
+          "q": "On a Gantt chart, what does a diamond symbol typically mark across a 12-week warehouse rollout?",
           "options": [
-            "A conflict of interest violating company ethics.",
-            "A task dependency governing logical learning order.",
-            "An emotional trigger disrupting calm self-regulation.",
-            "A word-meaning barrier confusing non-technical readers."
+            "A long vendor build phase.",
+            "A risk note with no date.",
+            "A holiday block for staff.",
+            "A milestone with zero duration."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 3,
+          "rationale": "Milestones mark major checkpoints or sign-offs (such as 'Go-Live Approved') with zero duration."
         },
         {
           "id": "L16_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "How do modern career paths typically differ from traditional twentieth-century career ladders?",
+          "q": "A planner builds two small tasks at the same time on separate bays instead of one after another. Which Gantt tool is used?",
           "options": [
-            "They require zero networking or digital self-branding.",
-            "They combine flexible lateral skill moves and continuous learning.",
-            "They guarantee one identical desk job for forty years.",
-            "They forbid switching specialties across supply-chain teams."
+            "Critical blocks stopping all work.",
+            "Parallel bars saving total time.",
+            "Serial delays stretching end date.",
+            "Dropped tasks cut from the scope."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Running independent tasks in parallel shortens the overall schedule without cutting quality."
         },
         {
           "id": "L16_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Comparing the skills required by your next target role against your current abilities is called what?",
+          "q": "Why do creative teams run quiet solo idea-writing for five minutes before open group brainstorming?",
           "options": [
-            "A Ringelmann audit shrinking oversized work groups.",
-            "A cultural map listing holiday calendar dates.",
-            "An Eisenhower drop box removing low-value mail.",
-            "A skill-gap analysis guiding targeted CPD training."
+            "Leaders skip hearing junior dock staff.",
+            "Loud speakers set the plan much faster.",
+            "Quiet voices share bold ideas fairly.",
+            "Teams copy the first spoken idea fast."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 2,
+          "rationale": "Silent idea-writing prevents dominant voices from steering the room and pulls out wider options."
         },
         {
           "id": "L16_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 175–183) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
+          "q": "Under Amabile's framework, why does controlling every tiny step crush inner creative drive?",
           "options": [
-            "They allow exaggerating degrees you never earned.",
-            "They guarantee promotions without doing daily duties.",
-            "They replace honest work ethics inside real jobs.",
-            "They provide trusted third-party proof of competence."
+            "High trust makes work slow.",
+            "Lost choice shrinks curiosity.",
+            "Skill checks drop safety.",
+            "Clear goals slow task ends."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 1,
+          "rationale": "People invent better fixes when leaders set clear goals yet leave room for how to solve them."
         }
       ],
       "slideRanges": {
@@ -11274,115 +10985,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L17_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+          "q": "How does a modern logistics career path differ most from an old straight-up company ladder?",
           "options": [
-            "Safe-to-speak trust welcoming small pilot experiments.",
-            "Curious 'What if?' questions during team huddles.",
-            "Fear of criticism inside rigid zero-safety hierarchies.",
-            "Diverse cross-functional perspectives during ideation labs."
+            "Side moves plus steady learning.",
+            "One locked role for twenty years.",
+            "No study after college degrees.",
+            "Zero need for peer connections."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 0,
+          "rationale": "Modern careers act like climbing frames: lateral skill moves build broader value across roles."
         },
         {
           "id": "L17_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
+          "q": "Comparing your current skills against the exact requirements of a Freight Coordinator role is called what?",
           "options": [
-            "A conflict of interest violating company ethics.",
-            "A task dependency governing logical learning order.",
-            "An emotional trigger disrupting calm self-regulation.",
-            "A word-meaning barrier confusing non-technical readers."
+            "A Pareto chart ranking late dock loads.",
+            "A Tuckman test rating crew harmony.",
+            "A skill-gap analysis guiding CPD plans.",
+            "A SWOT threat noting rival job boards."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 2,
+          "rationale": "A skill-gap analysis pinpoints missing abilities so you invest study time where it matters most."
         },
         {
           "id": "L17_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "How do modern career paths typically differ from traditional twentieth-century career ladders?",
+          "q": "Which LinkedIn headline builds stronger authentic personal branding for a graduating SLA logistics trainee?",
           "options": [
-            "They require zero networking or digital self-branding.",
-            "They combine flexible lateral skill moves and continuous learning.",
-            "They guarantee one identical desk job for forty years.",
-            "They forbid switching specialties across supply-chain teams."
+            "Student studying hard for next term.",
+            "Future CEO winning every huge deal.",
+            "Looking for any Saudi job right now.",
+            "SLA Trainee | Cold-Chain & Customs."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 3,
+          "rationale": "Specific, honest keywords tell recruiters your real focus areas without empty boasting or vague pleas."
         },
         {
           "id": "L17_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Comparing the skills required by your next target role against your current abilities is called what?",
+          "q": "Why do written supervisor recommendations carry more trust on LinkedIn than your own 'About' claim?",
           "options": [
-            "A Ringelmann audit shrinking oversized work groups.",
-            "A cultural map listing holiday calendar dates.",
-            "An Eisenhower drop box removing low-value mail.",
-            "A skill-gap analysis guiding targeted CPD training."
+            "Peer quotes replace work visas.",
+            "Extra lines unlock paid listings.",
+            "Others prove real work results.",
+            "Longer pages skip interviews."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 2,
+          "rationale": "Third-party stories from real managers give credible proof of your skills and reliability."
         },
         {
           "id": "L17_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
+          "q": "What is the clear practical difference between a career mentor and a career sponsor?",
           "options": [
-            "They allow exaggerating degrees you never earned.",
-            "They guarantee promotions without doing daily duties.",
-            "They replace honest work ethics inside real jobs.",
-            "They provide trusted third-party proof of competence."
+            "Mentors coach; sponsors open job doors.",
+            "Mentors block risks; sponsors write code.",
+            "Mentors hire crews; sponsors audit logs.",
+            "Mentors pay wages; sponsors grade tests."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 0,
+          "rationale": "Mentors share private advice and feedback; sponsors actively recommend you for real roles and stretch projects."
         },
         {
           "id": "L17_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "What is the key difference between a career mentor and a career sponsor?",
+          "q": "What does Continuing Professional Development (CPD) mean across a growing Vision 2030 supply-chain career?",
           "options": [
-            "Mentors work externally while sponsors avoid meetings.",
-            "Mentors block transfers while sponsors enforce fines.",
-            "Mentors give guidance while sponsors advocate opportunities.",
-            "Mentors pay salaries while sponsors grade exams."
+            "One single badge earned at graduation.",
+            "Ongoing intentional upgrading of skills.",
+            "Waiting passively for boss course picks.",
+            "Pausing study after your first promotion."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 1,
+          "rationale": "CPD treats learning as a lifelong habit through courses, certificates, mentoring, and reflection."
         },
         {
           "id": "L17_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "What does Continuing Professional Development (CPD) represent across a modern logistics career?",
+          "q": "When networking with a port manager on LinkedIn, which opening note builds authentic goodwill first?",
           "options": [
-            "Waiting passively for automatic seniority promotions.",
-            "One orientation lecture attended on hiring day.",
-            "Memorizing static rules without ever adapting habits.",
-            "Lifelong intentional upgrading of skills and knowledge."
+            "Send a blank invite with zero context.",
+            "Paste a four-page resume into the chat.",
+            "Ask for a job inside your first message.",
+            "Mention her talk and ask one smart line."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "rationale": "Genuine networking leads with respect, curiosity, and specific context before asking for favors."
         },
         {
           "id": "L17_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 (pp. 184–197) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "How does workplace personality development view traits like confidence, bounce-back skill, and organization?",
+          "q": "Why must your offline work habits match the polished claims written on your LinkedIn profile?",
           "options": [
-            "As trainable habits refined through careful practice.",
-            "As optional extras irrelevant to team leadership.",
-            "As rigid genetic labels frozen at birth.",
-            "As superficial masks hiding weak technical effort."
+            "Recruiters never check past work notes.",
+            "False polish breaks trust in week one.",
+            "Smart profiles replace daily dock work.",
+            "Online words outrank real shift output."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 1,
+          "rationale": "Authentic personal branding aligns online reputation with the real value you deliver every day."
         }
       ],
       "slideRanges": {
@@ -11768,115 +11463,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "L18_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
+          "q": "Assuming a quiet colleague from another country lacks leadership drive without asking shows which barrier?",
           "options": [
-            "Active listening guided by the Iceberg Model.",
-            "Unconscious stereotyping twisting fair workplace judgment.",
-            "Reciprocal networking across cross-functional hub teams.",
-            "Evidence-based SWOT validation using clear metrics."
+            "Clear feedback checking cultural norms.",
+            "Growth mindset coaching new strengths.",
+            "Bounce-back skill after sharp changes.",
+            "Unseen stereotyping twisting judgment."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 3,
+          "rationale": "Stereotypes judge individuals by broad group assumptions rather than learning their real strengths."
         },
         {
           "id": "L18_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
+          "q": "When led inclusively, how do mixed-culture Saudi logistics teams solve complex port problems better?",
           "options": [
-            "Varied life perspectives challenge blind spots creatively.",
-            "Uniform habits spot global client needs faster.",
-            "Identical backgrounds generate wider unconventional ideas.",
-            "Cultural silos eliminate every need for dialogue."
+            "Fewer views shorten debates.",
+            "Varied views spot blind spots.",
+            "Strict silence blocks clashes.",
+            "Same habits speed quiet nods."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 1,
+          "rationale": "Diverse backgrounds bring distinct ideas and experiences that catch blind spots uniform groups miss."
         },
         {
           "id": "L18_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
+          "q": "During a sudden ZATCA portal upgrade, which action shows healthy workplace flexibility?",
           "options": [
-            "Stay calm, clarify shared norms, and welcome questions.",
-            "Favor home-office staff during every role discussion.",
-            "Hide merger updates and demand silent obedience.",
-            "Dismiss staff anxieties as weak personal complaints."
+            "Sticking strictly to old paper sheets.",
+            "Pushing new rules away for two months.",
+            "Learning the portal and adapting steps.",
+            "Waiting silently for peers to fix logs."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 2,
+          "rationale": "Flexibility updates habits constructively when tools or rules change instead of fighting reality."
         },
         {
           "id": "L18_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
+          "q": "Which bundle of habits best builds bounce-back skill during a long warehouse merger?",
           "options": [
-            "Insisting paper forms beat every new system.",
-            "Complaining for weeks whenever shift software updates.",
-            "Learning a revised customs portal and adjusting workflows.",
-            "Waiting for peers to handle digital orders."
+            "Calm control, purpose, and peer support.",
+            "Rigid habits, high speed, and no breaks.",
+            "Solo worry, closed doors, and fast exits.",
+            "Silent doubts, fixed roles, and old logs."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 0,
+          "rationale": "Bounce-back skill grows from calm emotional regulation, clear purpose, problem-solving, and trusted support."
         },
         {
           "id": "L18_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which personal factors work together to strengthen an employee's bounce-back skill during prolonged organizational change?",
+          "q": "Why is 'try harder with the exact same failed method' NOT a true growth mindset?",
           "options": [
-            "Cynicism, avoidance, fixed beliefs, and solo silence.",
-            "Emotional regulation, purpose, problem-solving, and support networks.",
-            "Perfectionism, blame, multitasking, and midnight worry.",
-            "Isolation, rumination, skipped sleep, and rigid habits."
+            "Growth drops effort for luck and fate.",
+            "Growth avoids feedback on weak scores.",
+            "Growth copies only easy familiar tasks.",
+            "Growth pairs effort with new methods."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 3,
+          "rationale": "A real growth mindset combines steady effort with feedback, coaching, and smarter new strategies."
         },
         {
           "id": "L18_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Why is viewing a growth mindset as merely 'trying harder with the same failed method' a common misconception?",
+          "q": "After a rejected pitch, Rania asks: 'Which two cost facts were weak so I can strengthen version two?' Which mindset is this?",
           "options": [
-            "True growth mindset guarantees instant mastery without practice.",
-            "True growth mindset avoids reflecting on past errors.",
-            "True growth mindset pairs effort with new strategies.",
-            "True growth mindset rejects mentor feedback completely."
+            "Anchoring bias locking old price notes.",
+            "Growth mindset treating input as fuel.",
+            "Fixed mindset hiding from hard scores.",
+            "Groupthink echoing the boss's first line."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 1,
+          "rationale": "Seeing critique as actionable coaching instead of a personal verdict is the hallmark of growth mindset."
         },
         {
           "id": "L18_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "When a manager declines her proposal, Rania thinks, 'Let me ask which two points lacked data so my next pitch wins.' Which mindset is this?",
+          "q": "A planner says, 'I am just not a tech person, so I skip dashboard work.' Which mindset trap holds him back?",
           "options": [
-            "Fixed mindset taking critique as personal defeat.",
-            "Groupthink copying whatever peers pitched yesterday.",
-            "Confirmation bias rejecting every leadership concern.",
-            "Growth mindset treating critique as actionable coaching."
+            "Fixed mindset assuming skills stay set.",
+            "Cultural barrier around direct speech.",
+            "Sunk-cost trap guarding old paid tools.",
+            "Growth mindset testing new app guides."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 0,
+          "rationale": "Believing digital ability is fixed from birth blocks practice and limits modern career growth."
         },
         {
           "id": "L18_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 (pp. 198–215) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "A teammate says, 'I'm just not a tech person, so I avoid dashboard tasks.' Which mindset trap is limiting him?",
+          "q": "How do companies unintentionally weaken growth mindset inside their daily operations?",
           "options": [
-            "Fixed mindset assuming digital ability cannot grow.",
-            "Growth mindset seeking stretch dashboard practice.",
-            "High self-belief built from past tech wins.",
-            "Proactive initiative solving team reporting gaps."
+            "Sharing lessons from pilots.",
+            "Funding CPD tool workshops.",
+            "Punishing honest early slips.",
+            "Praising coaching and tries."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 2,
+          "rationale": "When leaders punish every learning mistake, staff stop trying new skills and play it overly safe."
         }
       ],
       "slideRanges": {
@@ -12017,44 +11696,44 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
+              "situation": "A routine print job can be handled smoothly by a trained assistant while you prepare a client pitch. Which Eisenhower choice fits?",
               "options": [
-                "Setting clear work-life limits to rest well.",
-                "Checking work chats late to stay alert.",
-                "Doing small tasks now to skip big ones."
+                "Delegate: urgent, low impact.",
+                "Drop: low value, not urgent.",
+                "Do First: critical crisis."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the R03 lesson rule."
+              "reaction": "Delegating routine urgent tasks frees your focus for high-impact work only you can complete."
             },
             {
-              "situation": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+              "situation": "After a stressful peak week, Omar shares his workload honestly with his mentor to reset priorities. Which healthy coping move is this?",
               "options": [
-                "Single-tasking wastes memory and slows every brain.",
-                "Fragmented attention increases errors and cognitive overlo",
-                "Focused sprints prevent tasks from ever finishing."
-              ],
-              "best": 1,
-              "reaction": "Correct answer matches the R03 lesson rule."
-            },
-            {
-              "situation": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping ",
-              "options": [
-                "Spreading toxic gossip to undermine team leaders.",
-                "Anchoring decisions on emotional rumors alone.",
-                "Seeking social support for perspective and advice."
+                "Delay tasks past target dates.",
+                "Carry heavy workloads alone.",
+                "Seek advice from your mentor."
               ],
               "best": 2,
-              "reaction": "Correct answer matches the R03 lesson rule."
+              "reaction": "Talking through pressure with a mentor gives fresh perspective and helps turn stress into a practical plan."
             },
             {
-              "situation": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+              "situation": "In 6-step problem-solving, why must teams write one exact problem statement before brainstorming fixes?",
               "options": [
-                "Vague problem definitions waste effort on wrong fixes.",
-                "Exact problem statements skip data gathering steps.",
-                "Broad vague complaints guarantee instant root fixes."
+                "It speeds up solo decisions.",
+                "It targets the true root cause.",
+                "It skips checking real metrics."
+              ],
+              "best": 1,
+              "reaction": "A precise problem statement stops teams from wasting time fixing symptoms instead of the real cause."
+            },
+            {
+              "situation": "A manager rejects new route data only because it disagrees with her first guess. Which thinking bias is affecting her choice?",
+              "options": [
+                "Confirmation bias on first beliefs.",
+                "Anchoring bias on starting numbers.",
+                "Groupthink bias in team meetings."
               ],
               "best": 0,
-              "reaction": "Correct answer matches the R03 lesson rule."
+              "reaction": "Confirmation bias favors evidence that supports an existing belief while brushing aside facts that challenge it."
             }
           ]
         }
@@ -12281,115 +11960,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "R03_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+          "q": "A hub lead skips safety coaching (important, not urgent) to fix tiny email typos. What cost follows soon?",
           "options": [
-            "Grouping similar office messages into one block.",
-            "Setting clear work boundaries to prevent burnout.",
-            "Delegating urgent evening alerts to junior peers.",
-            "Pausing briefly with slow mindful breathing steps."
+            "Schedule boxes shrink with zero effort.",
+            "Preventable crises fill the Do Now box.",
+            "Team skills double without formal plans.",
+            "Routine tasks vanish on their own soon."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "Neglecting Schedule (Q2) work causes training gaps and preventable breakdowns to explode into crises."
         },
         {
           "id": "R03_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+          "q": "Which daily combo cuts both wasted hours AND chronic work stress across a busy Jeddah dispatch desk?",
           "options": [
-            "Single-tasking wastes memory and slows every brain.",
-            "Focused sprints prevent tasks from ever finishing.",
-            "Fragmented attention increases errors and cognitive overload.",
-            "Clear priorities remove useful adrenaline from work."
+            "Open alerts plus late replies.",
+            "Dropped plans plus extra shifts.",
+            "Nonstop switching with no rest.",
+            "Focus blocks plus off-hour rest."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 3,
+          "rationale": "Morning time-blocks finish high-value tasks calmly while after-work boundaries let the brain recover."
         },
         {
           "id": "R03_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+          "q": "A crew solves late truck arrivals by adding overtime before checking why loading stalls. Which 6-Step rule failed?",
           "options": [
-            "Spreading toxic gossip to undermine team leaders.",
-            "Seeking social support for perspective and advice.",
-            "Anchoring decisions on emotional rumors alone.",
-            "Avoiding personal ownership through dishonest excuses."
+            "Writing a Step 1 fact note.",
+            "Running Step 6 metric checks.",
+            "Skipping Step 2 root analysis.",
+            "Using Five-Whys on dock staff."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 2,
+          "rationale": "Jumping to fixes before finding root causes wastes money while leaving the real bottleneck untouched."
         },
         {
           "id": "R03_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+          "q": "How do Pareto analysis and Five-Whys work best together on a warehouse damage project?",
           "options": [
-            "Exact problem statements skip data gathering steps.",
-            "Broad vague complaints guarantee instant root fixes.",
-            "Vague problem definitions waste effort on wrong fixes.",
-            "Problem definitions replace post-launch outcome reviews."
+            "Both tools set yearly staff pay scales.",
+            "Pareto picks top issue; Whys find root.",
+            "Pareto replaces data; Whys pick buyers.",
+            "Both tools score LinkedIn job profiles."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 1,
+          "rationale": "Pareto identifies which few defects hurt most, then Five-Whys digs to the root cause behind them."
         },
         {
           "id": "R03_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In the Six-Step Problem-Solving Model, what happens immediately after defining the problem clearly?",
+          "q": "A manager keeps using a losing route because 'we already signed three trucks last month' and skips fresh quotes. Which trap fits?",
           "options": [
-            "Celebrate victory and close the project file.",
-            "Punish junior staff before checking shift logs.",
-            "Spend full budget on the first guess.",
-            "Analyze the issue by gathering data and causes."
+            "Pareto ranking tracking top defects.",
+            "Mindfulness pausing rushed action.",
+            "Pomodoro sprint capping deep focus.",
+            "Sunk-cost trap blocking smart picks."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "Past contracts should not trap future choices when new evidence proves a better route exists."
         },
         {
           "id": "R03_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Asking 'Why did the label misprint?' five times in sequence until uncovering skipped sensor calibration uses which technique?",
+          "q": "During Step 4 (Choose Solution), which pair gives a fairer choice than picking the loudest speaker's favorite?",
           "options": [
-            "LinkedIn self-branding for external job searches.",
-            "ABC time sorting for daily personal emails.",
-            "Empathy mapping for sensitive salary discussions.",
-            "Five-Whys root-cause analysis peeling past surface symptoms."
+            "Weighted Matrix plus honest risk check.",
+            "Oldest habit plus fast solo decision.",
+            "First anchor quote plus quick group nod.",
+            "Vivid news story plus loose guess work."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 0,
+          "rationale": "Scoring options against weighted criteria and real risks defends the choice from bias and groupthink."
         },
         {
           "id": "R03_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Pareto analysis helps problem-solving teams focus scarce effort by recognizing which common pattern?",
+          "q": "A supervisor checks Step 6 metrics one month after retraining staff and finds damage fell 40%. What next?",
           "options": [
-            "A few key causes often drive most defects.",
-            "Surface patches solve eighty percent of root issues.",
-            "Random guessing beats reviewing defect frequency logs.",
-            "Every minor glitch carries identical financial cost."
+            "Drop all future damage audit records.",
+            "Remove checklists to save two minutes.",
+            "Lock the winning step as standard SOP.",
+            "Restart Step 1 before tracking gains."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 2,
+          "rationale": "When evaluation confirms real gains, teams standardize the new habit so old errors do not creep back."
         },
         {
           "id": "R03_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "In Step 5 (Implement the Solution) of the Six-Step Model, what turns a chosen option into real execution?",
+          "q": "Which sign distinguishes healthy stress recovery from unhelpful avoidance under a heavy Riyadh project deadline?",
           "options": [
-            "Leaving task ownership open to volunteer chance.",
-            "Assigning clear owners, resources, and target deadlines.",
-            "Skipping timelines so nobody feels schedule pressure.",
-            "Keeping the plan secret from affected workers."
+            "Short calm reset, then focused action.",
+            "Skipping tough tasks for a full week.",
+            "Muting boss calls during active crises.",
+            "Hiding delay counts from the team log."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 0,
+          "rationale": "Healthy stress tools restore calm so you can act clearly, whereas avoidance leaves the crisis to grow."
         }
       ],
       "slideRanges": {
@@ -12779,115 +12442,99 @@ export const CURRICULUM = {
       "arenaItems": [
         {
           "id": "R04_Q1",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
+          "q": "Linking your personal Weakness ('weak Excel pivot skills') to an Opportunity ('free SLA data lab') creates what plan?",
           "options": [
-            "They allow exaggerating degrees you never earned.",
-            "They guarantee promotions without doing daily duties.",
-            "They replace honest work ethics inside real jobs.",
-            "They provide trusted third-party proof of competence."
+            "A random wish lacking clear due dates.",
+            "A TOWS WO gap-closing growth action.",
+            "A groupthink move hiding real gaps.",
+            "A fixed belief locking current roles."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 1,
+          "rationale": "WO strategies use outside opportunities specifically to turn inner weaknesses into future strengths."
         },
         {
           "id": "R04_Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What is the key difference between a career mentor and a career sponsor?",
+          "q": "How do SMART goals and a Gantt chart strengthen each other during a six-month career upgrade plan?",
           "options": [
-            "Mentors work externally while sponsors avoid meetings.",
-            "Mentors block transfers while sponsors enforce fines.",
-            "Mentors give guidance while sponsors advocate opportunities.",
-            "Mentors pay salaries while sponsors grade exams."
+            "Both tools block peer feedback.",
+            "Both tools replace skill checks.",
+            "SMART sets goals; Gantt sets dates.",
+            "SMART adds wishes; Gantt adds drift."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "rationale": "SMART defines clear measurable targets, while Gantt lays out ordered milestones and dependencies over time."
         },
         {
           "id": "R04_Q3",
-          "kind": "ROGUE_AI",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
+          "q": "Under Amabile's model, why does giving a trainee both 'clear goal' and 'freedom to choose method' boost innovation?",
           "options": [
-            "Insisting paper forms beat every new system.",
-            "Complaining for weeks whenever shift software updates.",
-            "Learning a revised customs portal and adjusting workflows.",
-            "Waiting for peers to handle digital orders."
+            "Extra choice hides task errors.",
+            "Loose rules drop quality checks.",
+            "Solo work replaces team skills.",
+            "Freedom feeds inner creative drive."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 3,
+          "rationale": "Clear goals paired with method freedom protect focus while feeding curiosity and ownership."
         },
         {
           "id": "R04_Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which personal factors work together to strengthen an employee's bounce-back skill during prolonged organizational change?",
+          "q": "Which LinkedIn trio builds the strongest authentic trust for a young Saudi logistics specialist?",
           "options": [
-            "Cynicism, avoidance, fixed beliefs, and solo silence.",
-            "Emotional regulation, purpose, problem-solving, and support networks.",
-            "Perfectionism, blame, multitasking, and midnight worry.",
-            "Isolation, rumination, skipped sleep, and rigid habits."
+            "Clear niche, real work, peer proof.",
+            "Old selfie, vague plea, zero updates.",
+            "Copied posts, hidden name, cold asks.",
+            "Buzzword title, blank bio, spam notes."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 0,
+          "rationale": "A clear focus area, visible real project wins, and third-party recommendations earn durable credibility."
         },
         {
           "id": "R04_Q5",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Why is viewing a growth mindset as merely 'trying harder with the same failed method' a common misconception?",
+          "q": "Why does pairing a trusted mentor with a senior sponsor speed up career growth better than either alone?",
           "options": [
-            "True growth mindset guarantees instant mastery without practice.",
-            "True growth mindset avoids reflecting on past errors.",
-            "True growth mindset pairs effort with new strategies.",
-            "True growth mindset rejects mentor feedback completely."
+            "Both roles handle payroll checks.",
+            "Advice hides flaws; sponsors drop.",
+            "Both roles replace CPD study.",
+            "Advice builds skill; sponsors push."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 3,
+          "rationale": "Mentors sharpen your skills privately, while sponsors put your name forward for high-impact roles."
         },
         {
           "id": "R04_Q6",
-          "kind": "ROGUE_AI",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "When a manager declines her proposal, Rania thinks, 'Let me ask which two points lacked data so my next pitch wins.' Which mindset is this?",
+          "q": "When a mixed-culture NEOM team shifts to a new safety app, which leader move models adaptability plus inclusion?",
           "options": [
-            "Fixed mindset taking critique as personal defeat.",
-            "Groupthink copying whatever peers pitched yesterday.",
-            "Confirmation bias rejecting every leadership concern.",
-            "Growth mindset treating critique as actionable coaching."
+            "Clarify norms and welcome doubts.",
+            "Force fast clicks with no guide.",
+            "Keep cliques on old paper forms.",
+            "Mock quiet questions on terms."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 0,
+          "rationale": "Clear shared norms and open Q&A align diverse workers smoothly through fast operational change."
         },
         {
           "id": "R04_Q7",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "A teammate says, 'I'm just not a tech person, so I avoid dashboard tasks.' Which mindset trap is limiting him?",
+          "q": "A trainee fails a first dashboard demo, asks for two fixes, adjusts her chart, and passes cleanly next week. What pair shines?",
           "options": [
-            "Fixed mindset assuming digital ability cannot grow.",
-            "Growth mindset seeking stretch dashboard practice.",
-            "High self-belief built from past tech wins.",
-            "Proactive initiative solving team reporting gaps."
+            "Sunk-cost fear and compromise.",
+            "Growth mindset and resilience.",
+            "Anchoring bias and persistence.",
+            "Fixed mindset and avoidance."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 1,
+          "rationale": "Recovering calmly (bounce-back skill) and updating the method from feedback (growth mindset) turn slips into wins."
         },
         {
           "id": "R04_Q8",
-          "kind": "CASE_BLITZ",
-          "tag": "Final Revision 2 — Units 7–8 (pp. 158–215) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "How do organizations accidentally discourage growth mindsets among their workforce?",
+          "q": "Which closing career principle ties Unit 7 and Unit 8 together for SLA graduates entering Vision 2030 logistics?",
           "options": [
-            "Training managers to give specific developmental feedback.",
-            "Punishing honest learning errors and rewarding only instant wins.",
-            "Running safe pilot tests with lessons-learned reviews.",
-            "Celebrating steady skill growth alongside final metrics."
+            "Static skills plus old routines.",
+            "Fast titles plus skipping CPD.",
+            "Ongoing study plus adaptability.",
+            "Solo habits plus avoiding tools."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 2,
+          "rationale": "Rapidly changing logistics rewards graduates who keep updating skills honestly while adapting to change."
         }
       ],
       "slideRanges": {

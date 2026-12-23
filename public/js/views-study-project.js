@@ -17,6 +17,14 @@ function esc(s) {
     .replace(/'/g, '&#39;');
 }
 
+function truncateAtWord(str, maxLen) {
+  const s = String(str || '').trim();
+  if (s.length <= maxLen) return s;
+  const cut = s.lastIndexOf(' ', maxLen - 1);
+  if (cut > maxLen * 0.45) return `${s.slice(0, cut).replace(/[,;&–—\-]+$/, '').trim()}…`;
+  return `${s.slice(0, maxLen - 1).trim()}…`;
+}
+
 export function getActiveCourseTools() {
   return getProjectTools();
 }
@@ -152,7 +160,7 @@ function renderUnlimitedPracticeHtml(state, courseCode) {
             ${sessions
               .map((s) => {
                 const title = String(s.title || '');
-                const shortTitle = title.length > 36 ? `${title.slice(0, 35)}…` : title;
+                const shortTitle = truncateAtWord(title, 38);
                 const sel = selectedSes && s.code === selectedSes.code ? 'selected' : '';
                 return `<option value="${esc(s.code)}" ${sel}>${esc(s.code)} — ${esc(shortTitle)}</option>`;
               })
@@ -165,7 +173,7 @@ function renderUnlimitedPracticeHtml(state, courseCode) {
                   ${lessonPillars
                     .map((p, idx) => {
                       const pt = String(p.title || '');
-                      const shortPt = pt.length > 34 ? `${pt.slice(0, 33)}…` : pt;
+                      const shortPt = truncateAtWord(pt, 36);
                       return `<option value="${idx}" ${selectedPointIdx === idx ? 'selected' : ''}>Point ${idx + 1}: ${esc(shortPt)}</option>`;
                     })
                     .join('')}
@@ -692,7 +700,7 @@ export function renderStudyHubHtml(state) {
           <label class="field-label">Unit</label>
           <select class="select" onchange="window.AIS.setStudyFilter('unit', this.value)">
             <option value="ALL">All Units</option>
-            ${STUDY_UNITS.map((u) => `<option value="${esc(u.unit)}" ${f.unit === u.unit ? 'selected' : ''}>${esc(u.unit)}: ${esc(u.title.slice(0, 26))}</option>`).join('')}
+            ${STUDY_UNITS.map((u) => `<option value="${esc(u.unit)}" ${f.unit === u.unit ? 'selected' : ''}>${esc(u.unit)}: ${esc(truncateAtWord(u.title, 44))}</option>`).join('')}
           </select>
         </div>
         <div>

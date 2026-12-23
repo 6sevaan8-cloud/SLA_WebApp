@@ -1,6 +1,137 @@
-// Auto-generated live SSK103 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"The Communication Loop & The 7 C's in Action","keyTerms":["communication","building a message (encoding)","channel","feedback","short & clear (conciseness)","exact facts (concreteness)"],"summary":"Covers: The Communication Loop & The 7 C's in Action • Communication Channels, Non-Verbal Cues & Breaking Barriers • Thomas-Kilmann Conflict Modes & Active Listening (Iceberg Model)."},{"unit":"Unit 2","exam":"Midterm","sessions":"L05–R01","title":"Emotional Intelligence (Goleman's 5 Pillars) & Self-Awar…","keyTerms":["short & clear (conciseness)","exact facts (concreteness)","clear order (coherence)","polite tone (courtesy)","special work words (jargon)","active listening"],"summary":"Covers: Emotional Intelligence (Goleman's 5 Pillars) & Self-Awareness • Self-Regulation Under Pressure, Reframing & Empathy Mapping • Midterm Revision 1: 7 C's, Barriers, Conflict, Listening & EI."},{"unit":"Unit 3","exam":"Midterm","sessions":"L07–R02","title":"Positive Work Ethics to Build vs. Toxic Habits to Elimin…","keyTerms":["special work words (jargon)","active listening","win-win (collaborating)","compromising","emotional intelligence","self-awareness"],"summary":"Covers: Positive Work Ethics to Build vs. Toxic Habits to Eliminate • Employer & Employee Work Ethics Under Saudi Labor Law • Midterm Revision 2: Saudi Work Ethics, Leadership, Teams & 30–40W Clinic."},{"unit":"Unit 4","exam":"Midterm","sessions":"L09–R02","title":"High-Trust Teams, Leadership Traits & Safe-to-Speak Trus…","keyTerms":["emotional intelligence","self-awareness","self-control (self-regulation)","empathy","reframing","inner drive"],"summary":"Covers: High-Trust Teams, Leadership Traits & Safe-to-Speak Trust • Tuckman's 4 Team Stages, Constructive Feedback & Team KPIs • Midterm Revision 2: Saudi Work Ethics, Leadership, Teams & 30–40W Clinic."},{"unit":"Unit 5","exam":"Final","sessions":"L11–R03","title":"Smart Time Management, Obstacles, Eisenhower Matrix & Po…","keyTerms":["reframing","inner drive","owning mistakes (accountability)","honesty (integrity)","private data (confidentiality)","conflict of interest"],"summary":"Covers: Smart Time Management, Obstacles, Eisenhower Matrix & Pomodoro • Workplace Stress Management, Mindfulness & Healthy Boundaries • Final Revision 1: Eisenhower Matrix, Stress, 6-Step Fixes & Biases."},{"unit":"Unit 6","exam":"Final","sessions":"L13–R03","title":"Problem-Solving Concepts & The 6-Step Root-Cause Process","keyTerms":["private data (confidentiality)","conflict of interest","proactivity","task delay (procrastination)","synergy","safe-to-speak trust (psychological safety)"],"summary":"Covers: Problem-Solving Concepts & The 6-Step Root-Cause Process • Critical Thinking, Thinking Traps & Structured Decision Matrices • Final Revision 1: Eisenhower Matrix, Stress, 6-Step Fixes & Biases."},{"unit":"Unit 7","exam":"Final","sessions":"L15–R04","title":"Personality Development, Self-Belief, SWOT/TOWS & SMART …","keyTerms":["synergy","safe-to-speak trust (psychological safety)","delegation","setting priorities (prioritization)","burnout","mindfulness"],"summary":"Covers: Personality Development, Self-Belief, SWOT/TOWS & SMART Goals • Workplace Creativity (Amabile), Human Values & Gantt Chart Planning • Modern Career Paths, Authentic LinkedIn Branding & Networking."},{"unit":"Unit 8","exam":"Final","sessions":"L18–R04","title":"Flexibility, Bounce-Back Skill, Growth Mindset & Mixed-C…","keyTerms":["burnout","mindfulness","root cause","critical thinking","confirmation bias","groupthink"],"summary":"Covers: Flexibility, Bounce-Back Skill, Growth Mindset & Mixed-Culture Teams • Final Revision 2: SWOT/SMART, Gantt, LinkedIn, Growth Mindset & Diversity."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1 (التواصل): ركّز على حلقة التواصل (مرسل ← رسالة ← قناة ← مستقبل ← تغذية راجعة)، والسبع C (الوضوح، الإيجاز، الأرقام المحددة، اللطف)، وإزالة عوائق التواصل، والاستماع الفعّال.","Unit 2":"الوحدة 2 (الذكاء العاطفي): ركّز على ركائز دانيال جولمان الخمس (الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعية) وإعادة الصياغة الهادئة تحت الضغط.","Unit 3":"الوحدة 3 (أخلاقيات العمل): ميّز العادات الإيجابية (الالتزام، الأمانة، تحمّل المسؤولية) عن العادات السلبية، وتذكّر واجبات صاحب العمل والموظف في نظام العمل السعودي.","Unit 4":"الوحدة 4 (العمل الجماعي والقيادة): الأمان النفسي يسمح بالتحدث دون خوف؛ وتذكّر مراحل تاكمان الأربع (التشكيل، العصف، التنظيم، الأداء) وقواعد التغذية الراجعة البنّاءة.","Unit 5":"الوحدة 5 (الوقت والضغط): مصفوفة أيزنهاور (عاجل ومهم ← نفّذ الآن؛ مهم وغير عاجل ← خطّط)، تقنية بومودورو (25 دقيقة تركيز + 5 راحة)، والحدود الصحية لمنع الإرهاق.","Unit 6":"الوحدة 6 (حل المشكلات والتفكير النقدي): استخدم «لماذا الخمس؟» للوصول إلى السبب الجذري، وتجنّب فخاخ التفكير (الانحياز التأكيدي والتفكير الجماعي) بجدول قرار موزون.","Unit 7":"الوحدة 7 (التطوير المهني): تحليل SWOT الداخلي والخارجي + TOWS، أهداف SMART بالأرقام والتواريخ، الإبداع ومخطط جانت، وملف LinkedIn صادق وتواصل مهني متبادل.","Unit 8":"الوحدة 8 (المرونة والتنوّع): العقلية النامية (كارول دويك) تؤمن بتطور المهارة بالتدريب، والمرونة والتكيّف واحترام الثقافات المتعددة تصنع فرقاً ناجحة في رؤية 2030."};
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01–R01",
+    "title": "The Communication Loop & The 7 C's in Action",
+    "keyTerms": [
+      "communication",
+      "building a message (encoding)",
+      "channel",
+      "feedback",
+      "short & clear (conciseness)",
+      "exact facts (concreteness)"
+    ],
+    "summary": "Covers: The Communication Loop & The 7 C's in Action • Communication Channels, Non-Verbal Cues & Breaking Barriers • Thomas-Kilmann Conflict Modes & Active Listening (Iceberg Model)."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L05–R01",
+    "title": "Emotional Intelligence (Goleman's 5 Pillars)",
+    "keyTerms": [
+      "short & clear (conciseness)",
+      "exact facts (concreteness)",
+      "clear order (coherence)",
+      "polite tone (courtesy)",
+      "special work words (jargon)",
+      "active listening"
+    ],
+    "summary": "Covers: Emotional Intelligence (Goleman's 5 Pillars) & Self-Awareness • Self-Regulation Under Pressure, Reframing & Empathy Mapping • Midterm Revision 1: 7 C's, Barriers, Conflict, Listening & EI."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L07–R02",
+    "title": "Positive Work Ethics vs. Toxic Habits",
+    "keyTerms": [
+      "special work words (jargon)",
+      "active listening",
+      "win-win (collaborating)",
+      "compromising",
+      "emotional intelligence",
+      "self-awareness"
+    ],
+    "summary": "Covers: Positive Work Ethics to Build vs. Toxic Habits to Eliminate • Employer & Employee Work Ethics Under Saudi Labor Law • Midterm Revision 2: Saudi Work Ethics, Leadership, Teams & 30–40W Clinic."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Midterm",
+    "sessions": "L09–R02",
+    "title": "High-Trust Teams, Leadership & Team Stages",
+    "keyTerms": [
+      "emotional intelligence",
+      "self-awareness",
+      "self-control (self-regulation)",
+      "empathy",
+      "reframing",
+      "inner drive"
+    ],
+    "summary": "Covers: High-Trust Teams, Leadership Traits & Safe-to-Speak Trust • Tuckman's 4 Team Stages, Constructive Feedback & Team KPIs • Midterm Revision 2: Saudi Work Ethics, Leadership, Teams & 30–40W Clinic."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Final",
+    "sessions": "L11–R03",
+    "title": "Smart Time Management, Eisenhower & Stress",
+    "keyTerms": [
+      "reframing",
+      "inner drive",
+      "owning mistakes (accountability)",
+      "honesty (integrity)",
+      "private data (confidentiality)",
+      "conflict of interest"
+    ],
+    "summary": "Covers: Smart Time Management, Obstacles, Eisenhower Matrix & Pomodoro • Workplace Stress Management, Mindfulness & Healthy Boundaries • Final Revision 1: Eisenhower Matrix, Stress, 6-Step Fixes & Biases."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Final",
+    "sessions": "L13–R03",
+    "title": "Problem-Solving Concepts & The 6-Step Root-Cause Process",
+    "keyTerms": [
+      "private data (confidentiality)",
+      "conflict of interest",
+      "proactivity",
+      "task delay (procrastination)",
+      "synergy",
+      "safe-to-speak trust (psychological safety)"
+    ],
+    "summary": "Covers: Problem-Solving Concepts & The 6-Step Root-Cause Process • Critical Thinking, Thinking Traps & Structured Decision Matrices • Final Revision 1: Eisenhower Matrix, Stress, 6-Step Fixes & Biases."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Final",
+    "sessions": "L15–R04",
+    "title": "SWOT/TOWS, SMART Goals, Creativity & Career",
+    "keyTerms": [
+      "synergy",
+      "safe-to-speak trust (psychological safety)",
+      "delegation",
+      "setting priorities (prioritization)",
+      "burnout",
+      "mindfulness"
+    ],
+    "summary": "Covers: Personality Development, Self-Belief, SWOT/TOWS & SMART Goals • Workplace Creativity (Amabile), Human Values & Gantt Chart Planning • Modern Career Paths, Authentic LinkedIn Branding & Networking."
+  },
+  {
+    "unit": "Unit 8",
+    "exam": "Final",
+    "sessions": "L18–R04",
+    "title": "Flexibility, Growth Mindset & Diverse Teams",
+    "keyTerms": [
+      "burnout",
+      "mindfulness",
+      "root cause",
+      "critical thinking",
+      "confirmation bias",
+      "groupthink"
+    ],
+    "summary": "Covers: Flexibility, Bounce-Back Skill, Growth Mindset & Mixed-Culture Teams • Final Revision 2: SWOT/SMART, Gantt, LinkedIn, Growth Mindset & Diversity."
+  }
+];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "الوحدة 1 (التواصل): ركّز على حلقة التواصل (مرسل ← رسالة ← قناة ← مستقبل ← تغذية راجعة)، والسبع C (الوضوح، الإيجاز، الأرقام المحددة، اللطف)، وإزالة عوائق التواصل، والاستماع الفعّال.",
+  "Unit 2": "الوحدة 2 (الذكاء العاطفي): ركّز على ركائز دانيال جولمان الخمس (الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعية) وإعادة الصياغة الهادئة تحت الضغط.",
+  "Unit 3": "الوحدة 3 (أخلاقيات العمل): ميّز العادات الإيجابية (الالتزام، الأمانة، تحمّل المسؤولية) عن العادات السلبية، وتذكّر واجبات صاحب العمل والموظف في نظام العمل السعودي.",
+  "Unit 4": "الوحدة 4 (العمل الجماعي والقيادة): الأمان النفسي يسمح بالتحدث دون خوف؛ وتذكّر مراحل تاكمان الأربع (التشكيل، العصف، التنظيم، الأداء) وقواعد التغذية الراجعة البنّاءة.",
+  "Unit 5": "الوحدة 5 (الوقت والضغط): مصفوفة أيزنهاور (عاجل ومهم ← نفّذ الآن؛ مهم وغير عاجل ← خطّط)، تقنية بومودورو (25 دقيقة تركيز + 5 راحة)، والحدود الصحية لمنع الإرهاق.",
+  "Unit 6": "الوحدة 6 (حل المشكلات والتفكير النقدي): استخدم «لماذا الخمس؟» للوصول إلى السبب الجذري، وتجنّب فخاخ التفكير (الانحياز التأكيدي والتفكير الجماعي) بجدول قرار موزون.",
+  "Unit 7": "الوحدة 7 (التطوير المهني): تحليل SWOT الداخلي والخارجي + TOWS، أهداف SMART بالأرقام والتواريخ، الإبداع ومخطط جانت، وملف LinkedIn صادق وتواصل مهني متبادل.",
+  "Unit 8": "الوحدة 8 (المرونة والتنوّع): العقلية النامية (كارول دويك) تؤمن بتطور المهارة بالتدريب، والمرونة والتكيّف واحترام الثقافات المتعددة تصنع فرقاً ناجحة في رؤية 2030."
+};
+
 export const PRACTICE_150Q = [
   {
     "id": "MM01",
@@ -11,15 +142,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Who starts a workplace message by turning an idea into spoken or written words?",
+    "stem": "Who begins a workplace message by turning an idea into spoken or written words?",
     "options": [
-      "The barrier that blocks warehouse radio waves.",
-      "The schedule that tracks driver lunch breaks.",
-      "The sender who initiates and encodes meaning.",
-      "The auditor who closes yearly tax files."
+      "The feedback that confirms clear meaning.",
+      "The channel that carries the message out.",
+      "The receiver who decodes the sent words.",
+      "The sender who encodes the core message."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "The sender starts the communication loop by encoding an idea into clear words or signals."
   },
   {
     "id": "MM02",
@@ -30,15 +162,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What step does a receiver do when reading the words and tone of an email?",
+    "stem": "What step does a receiver perform when reading the words and tone of an email?",
     "options": [
-      "Reading meaning from the words and tone.",
-      "Sending a reply back to the team lead.",
-      "Choosing the best tool for the message.",
-      "Turning a new idea into clear words."
+      "Selecting the best channel for the memo.",
+      "Encoding a new idea into simple phrasing.",
+      "Decoding the meaning from words and tone.",
+      "Giving feedback to close the reply loop."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Decoding is the receiver's job of turning incoming words and tone into clear meaning."
   },
   {
     "id": "MM03",
@@ -49,15 +182,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A dispatch note gives dates, gates, and driver names so nobody asks for missing facts. Which 7 C's rule is this?",
+    "stem": "A dispatch note includes dates, gate numbers, and driver names so staff need not follow up. Which 7 C's rule is this?",
     "options": [
-      "Complete: gives all details staff need.",
-      "Short: keeps the message to one line.",
-      "Polite: uses kind and warm words.",
-      "Correct: checks names and times twice."
+      "Completeness: covers all needed details.",
+      "Courtesy: uses polite and warm language.",
+      "Correctness: checks every fact and figure.",
+      "Conciseness: cuts out all extra phrasing."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Completeness ensures the message supplies every fact a reader needs to act without extra questions."
   },
   {
     "id": "MM04",
@@ -68,15 +202,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
+    "stem": "Before emailing a customs letter to a client, Hind verifies every tracking number and spelling detail. Which 7 C's rule is she using?",
     "options": [
-      "Loafing through minimal effort inside group tasks.",
-      "Correctness through accurate facts and clean language.",
-      "Competing through strict tone and urgent threats.",
-      "Procrastination through slow replies and late drafts."
+      "Clarity: uses simple everyday wording.",
+      "Correctness: checks facts and spelling.",
+      "Courtesy: shows respect for the reader.",
+      "Coherence: links each idea in sequence."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Correctness focuses on accurate numbers, verified facts, and error-free language."
   },
   {
     "id": "MM05",
@@ -87,15 +222,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+    "stem": "A supervisor replaces heavy port jargon with plain words when briefing new trainees. Which 7 C's rule fits best?",
     "options": [
-      "Clarity tailored to the audience knowledge level.",
-      "Avoidance designed to shorten morning shift talks.",
-      "Rigidity designed to block trainee safety questions.",
-      "Secrecy designed to hide daily team targets."
+      "Correctness: removes all grammar errors.",
+      "Courtesy: greets each trainee politely.",
+      "Clarity: matches words to the listener.",
+      "Completeness: adds every background file."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Clarity means choosing simple, direct language that the specific audience understands right away."
   },
   {
     "id": "MM06",
@@ -106,15 +242,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+    "stem": "Which communication format works best to show monthly parcel delay trends during a short team briefing?",
     "options": [
-      "A three-page unformatted block of dense prose.",
-      "A handwritten sticky note without any numbers.",
-      "A clean line chart or infographic summary.",
-      "A whispered rumour near the breakroom sink."
+      "A long email with dense text blocks.",
+      "A clean line chart showing key shifts.",
+      "A quick phone call listing raw totals.",
+      "A printed memo with no visual summary."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "A line chart turns monthly figures into a visual trend that teams can read at a glance."
   },
   {
     "id": "MM07",
@@ -125,15 +262,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+    "stem": "During a video call, Adel nods steadily, smiles warmly, and keeps an open posture while listening. What cue supports his respect?",
     "options": [
-      "Nonverbal body language supporting spoken listening cues.",
-      "Word-meaning slang confusing international freight partners.",
-      "Written legal contracts enforcing strict wage rules.",
-      "Physical noise disrupting microphone audio clarity."
+      "Written policy handbook rules.",
+      "Nonverbal body language cues.",
+      "Visual data chart summaries.",
+      "Spoken meeting update tones."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Nonverbal cues such as nodding and open posture reinforce spoken attention and respect."
   },
   {
     "id": "MM08",
@@ -144,15 +282,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Knowing the right reply speed and polite tone on work chat apps is called what?",
+    "stem": "Choosing a polite tone and sensible reply speed on company chat apps is part of which workplace skill?",
     "options": [
-      "Team mood spreading in work meetings.",
-      "First-number bias during price talks.",
-      "Less effort inside a very big group.",
-      "Digital manners for polite work chats."
+      "Conflict resolution under stress.",
+      "Visual design for team briefings.",
+      "Active listening in live meetings.",
+      "Digital etiquette in online chats."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Digital etiquette guides how professionals write, react, and respond politely on work chat tools."
   },
   {
     "id": "MM09",
@@ -163,15 +302,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
+    "stem": "On a global call, direct feedback felt normal to one manager but rude to a partner from another country. Which barrier occurred?",
     "options": [
-      "A cultural barrier in feedback style norms.",
-      "A physical barrier from faulty fiber cables.",
-      "A hardware barrier from dead laptop batteries.",
-      "A lighting barrier inside the conference room."
+      "A semantic barrier in technical slang.",
+      "A channel barrier in message delivery.",
+      "A cultural barrier in feedback norms.",
+      "A physical barrier in room acoustics."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "A cultural barrier happens when different backgrounds shape what counts as polite or direct feedback."
   },
   {
     "id": "MM10",
@@ -182,15 +322,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+    "stem": "Two coordinators each drop one minor shift preference so next week's roster can go out on time. Which Thomas-Kilmann mode is this?",
     "options": [
-      "Blaming to push roster duties onto HR.",
-      "Competing to win every single roster slot.",
-      "Avoiding to leave next week completely unscheduled.",
-      "Compromising to reach a quick middle ground."
+      "Accommodating to yield full control.",
+      "Compromising to find middle ground.",
+      "Competing to win the first choice.",
+      "Avoiding to delay the final choice."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Compromising solves routine issues quickly because both sides give up a small point to meet halfway."
   },
   {
     "id": "MM11",
@@ -201,15 +342,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+    "stem": "On a minor team color choice, Rashed lets his teammate decide because harmony matters more to him. Which conflict mode is this?",
     "options": [
-      "Auditing to penalize minor style preferences harshly.",
-      "Sabotaging to delay uniform orders for months.",
-      "Accommodating to preserve goodwill on small matters.",
-      "Competing to enforce personal taste over peers."
+      "Avoiding to delay tough decisions.",
+      "Accommodating to keep team harmony.",
+      "Collaborating to build new designs.",
+      "Competing to win personal choices."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Accommodating yields on low-stakes points to protect goodwill and team relationships."
   },
   {
     "id": "MM12",
@@ -220,15 +362,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
+    "stem": "When a depot fire alarm rings, the safety lead gives firm, instant exit orders with no debate. Which conflict mode fits an emergency?",
     "options": [
-      "Competing with decisive authority for urgent safety.",
-      "Journaling quietly about personal feelings for hours.",
-      "Avoiding the alarm until afternoon meetings end.",
-      "Brainstorming twenty exit routes inside smoke zones."
+      "Competing for fast, safe action.",
+      "Avoiding to calm tense feelings.",
+      "Compromising for balanced timing.",
+      "Collaborating for joint planning."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Competing is appropriate in urgent safety emergencies when decisive, fast direction protects lives."
   },
   {
     "id": "MM13",
@@ -239,15 +382,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "After listening to a driver's route complaint, Lamia says, 'So gate three delayed you forty minutes—did I get that right?' What skill is this?",
+    "stem": "After a driver explains a delay, Lamia says, 'So gate three held you forty minutes—is that right?' Which listening skill is this?",
     "options": [
-      "Interrupting to finish the conversation much faster.",
-      "Paraphrasing to confirm accurate active listening.",
-      "Stereotyping to judge drivers before hearing facts.",
-      "Stonewalling to block further schedule complaints."
+      "Questioning to collect new facts.",
+      "Paraphrasing to check exact sense.",
+      "Redirecting to shift topic focus.",
+      "Advising to suggest faster routes."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Paraphrasing restates the speaker's main point in your own words to confirm accurate understanding."
   },
   {
     "id": "MM14",
@@ -258,15 +402,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "One cynical employee complains nonstop every morning, soon making three enthusiastic new hires feel discouraged too. What explains this spread?",
+    "stem": "One negative peer complains every morning, and soon three upbeat new hires feel discouraged too. What explains this change?",
     "options": [
-      "The contagious nature of workplace attitudes.",
-      "The legal rules of annual holiday pay.",
-      "The structure of horizontal Gantt timeline bars.",
-      "The technical limits of warehouse Wi-Fi routers."
+      "Written goals lacked clear deadlines.",
+      "Feedback rules slowed the briefing.",
+      "Workplace attitudes spread to others.",
+      "Team roles shifted after week one."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Attitudes are contagious, so steady complaints can lower the energy and morale of nearby teammates."
   },
   {
     "id": "MM15",
@@ -277,15 +422,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
+    "stem": "How does Emotional Intelligence (EI) mainly differ from traditional IQ at work?",
     "options": [
-      "EI remains permanently frozen after childhood ends.",
-      "EI replaces all safety rules inside ports.",
-      "EI manages emotions and relationships beyond raw logic.",
-      "EI measures math speed on timed paper tests."
+      "EI stays fixed after early youth.",
+      "EI checks daily technical tool work.",
+      "EI measures logic on timed papers.",
+      "EI guides feelings and social ties."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Unlike IQ's focus on logic, EI covers recognizing feelings, managing reactions, and building strong relationships."
   },
   {
     "id": "MM16",
@@ -296,15 +442,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
+    "stem": "Which Goleman EI pillar focuses on inspiring teams, resolving conflicts, and building strong networks?",
     "options": [
-      "Social skills for managing productive workplace relationships.",
-      "Fixed mindset for avoiding unfamiliar software tasks.",
-      "Physical barriers for isolating remote office staff.",
-      "Word confusion for hiding bad budget news."
+      "Social skills for team ties.",
+      "Motivation for daily work goals.",
+      "Self-awareness of shift moods.",
+      "Self-regulation of calm tone."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Social skills enable leaders to manage relationships, resolve disputes, and guide groups effectively."
   },
   {
     "id": "MM17",
@@ -315,15 +462,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
+    "stem": "Each evening, Fahad notes which meetings caused tension and how his tone affected peers. Which EI pillar is he building?",
     "options": [
-      "Public criticism to pressure slower junior clerks.",
-      "Task delay to avoid tomorrow's shift plan.",
-      "Confirmation bias to prove others were wrong.",
-      "Reflective practice to strengthen daily self-awareness."
+      "Self-regulation via calm pauses.",
+      "Social skills via team praise.",
+      "Self-awareness via daily notes.",
+      "Empathy via peer check-ins."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Daily reflection builds self-awareness by helping you spot your emotional triggers and their impact on others."
   },
   {
     "id": "MM18",
@@ -334,15 +482,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
+    "stem": "Why do leaders with low self-awareness often lose team trust during tight deadlines?",
     "options": [
-      "Calm emotional check-ins make schedules too clear.",
-      "Unnoticed emotional triggers cause erratic reactive behavior.",
-      "High empathy makes colleagues feel overly respected.",
-      "Clear values make promotion rules too fair."
+      "Strong empathy slows quick choices.",
+      "High calm hides urgent work dates.",
+      "Unseen triggers drive sudden moods.",
+      "Clear targets leave zero flexibility."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "When leaders do not notice their own triggers, their unpredictable reactions erode steady trust."
   },
   {
     "id": "MM19",
@@ -353,15 +502,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
+    "stem": "Before answering a sharp comment in a meeting, Dalal breathes slowly and counts to five. Which EI skill is she practicing?",
     "options": [
-      "Giving up her view to avoid conflict.",
-      "Reading others' feelings to build empathy.",
-      "Pausing before replying to practice self-regulation.",
-      "Noticing early fatigue through daily reflection."
+      "Empathy for stressed colleagues.",
+      "Self-awareness of team goals.",
+      "Motivation toward higher targets.",
+      "Self-regulation before replying."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Self-regulation lets you pause between a strong feeling and your reply so you respond constructively."
   },
   {
     "id": "MM20",
@@ -372,15 +522,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
+    "stem": "When a client delays a launch, Nasser thinks, 'This extra week helps us test quality twice.' Which mindset tool is this?",
     "options": [
-      "Defensive denial hiding real schedule change facts.",
-      "Cognitive reframing toward a constructive learning angle.",
-      "Social loafing leaving teammates to work alone.",
-      "Emotional outburst aimed at the client director."
+      "Reframing to find useful angles.",
+      "Suppressing all signs of worry.",
+      "Avoiding to forget the setback.",
+      "Yielding to match client moods."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Reframing shifts a setback into a practical learning chance while still dealing with real facts."
   },
   {
     "id": "MM21",
@@ -391,15 +542,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which workplace outcome does research link consistently to leaders who model calm emotional self-regulation?",
+    "stem": "What team result connects most strongly to leaders who model calm self-regulation under pressure?",
     "options": [
-      "Lower team burnout and stronger psychological stability.",
-      "Greater confusion over basic contractual wage dates.",
-      "Slower learning and fearful silence in huddles.",
-      "Higher staff turnover and frequent shouting matches."
+      "Faster exits from team meetings.",
+      "Lower burnout and steadier morale.",
+      "Fewer targets in weekly briefings.",
+      "Longer waits on routine requests."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Calm leadership lowers stress across the team and helps staff stay focused and psychologically steady."
   },
   {
     "id": "MM22",
@@ -410,15 +562,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How does inner drive differ from outside motivation in workplace goal pursuit?",
+    "stem": "How does inner motivation differ from outside motivation when chasing a tough work goal?",
     "options": [
-      "Inner drive comes from inner purpose and growth.",
-      "Inner drive depends solely on cash bonuses.",
-      "Inner drive requires daily threats of fines.",
-      "Inner drive disappears whenever skills improve fast."
+      "It depends on strict shift fines.",
+      "It fades when tasks get creative.",
+      "It grows from purpose and skill.",
+      "It relies mainly on cash bonuses."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Inner motivation comes from personal pride, growth, and purpose rather than outside rewards or penalties."
   },
   {
     "id": "MM23",
@@ -429,15 +582,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "During a busy shift handover, Mazen notices a normally cheerful loader looking exhausted and quiet, so Mazen checks in kindly. Which EI pillar is this?",
+    "stem": "At handover, Mazen sees a usually cheerful loader looking drained, so he checks in kindly. Which Goleman EI pillar is this?",
     "options": [
-      "Anchoring by judging last month's output numbers.",
-      "Competing by demanding faster pallet wrapping speeds.",
-      "Avoidance by walking past without making contact.",
-      "Empathy by reading emotional cues and supporting."
+      "Empathy for a teammate's state.",
+      "Self-awareness of his own pace.",
+      "Motivation for daily dock goals.",
+      "Self-regulation of quick anger."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Empathy means noticing subtle emotional cues in others and responding with genuine care and support."
   },
   {
     "id": "MM24",
@@ -448,15 +602,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What common workplace factor often makes consistent empathy harder if professionals do not stay mindful?",
+    "stem": "Which workplace factor most often blocks steady empathy when teams stay under heavy demand?",
     "options": [
-      "Adequate night sleep and balanced daily schedules.",
-      "Clear role descriptions and supportive peer coaching.",
-      "Respectful listening and open cultural curiosity.",
-      "Heavy workload stress and unexamined personal biases."
+      "High stress and unexamined bias.",
+      "Regular rest and calm planning.",
+      "Open listening and peer respect.",
+      "Clear roles and steady coaching."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Heavy workload stress and unchecked personal bias narrow attention and make empathy harder to maintain."
   },
   {
     "id": "MM25",
@@ -467,15 +622,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At the start of a high-pressure project huddle, a leader asks everyone to name their current energy and stress level briefly. What activity is this?",
+    "stem": "Before a busy project huddle, the lead asks each person to share their current energy level in one word. What practice is this?",
     "options": [
-      "An emotional check-in building mutual team awareness.",
-      "A conflict of interest violating procurement rules.",
-      "A word-meaning barrier blocking clear task instructions.",
-      "A disciplinary hearing punishing honest fatigue reports."
+      "A monthly budget risk check.",
+      "A formal policy audit review.",
+      "An emotional team check-in.",
+      "A project task handoff list."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "A brief emotional check-in surfaces team stress early so everyone stays aware and supportive."
   },
   {
     "id": "MM26",
@@ -486,15 +642,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Can adults improve their Emotional Intelligence over time, according to organizational research?",
+    "stem": "What does workplace research say about improving Emotional Intelligence as an adult?",
     "options": [
-      "Yes, simply by memorizing dictionary definitions once.",
-      "Yes, through careful reflection, feedback, and practice.",
-      "No, unless employees change industries every quarter.",
-      "No, because emotional traits lock permanently at ten."
+      "It comes only from reading guides.",
+      "It grows via feedback and practice.",
+      "It shifts only when changing roles.",
+      "It stops developing after age ten."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Unlike fixed myths, EI is a learnable skill that improves through honest feedback, reflection, and daily practice."
   },
   {
     "id": "MM27",
@@ -505,15 +662,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Arriving five minutes early for every shift briefing and submitting logs on schedule demonstrates which positive work ethic?",
+    "stem": "Arriving five minutes early to every shift huddle and logging reports on time shows which work ethic?",
     "options": [
-      "Groupthink suppressing honest safety hazard alerts.",
-      "Conflict of interest harming vendor selection fairness.",
-      "Procrastination and delay forcing peers to wait.",
-      "Discipline and punctuality showing respect for colleagues."
+      "Initiative on brand new tasks.",
+      "Integrity during tough dilemmas.",
+      "Punctuality and daily discipline.",
+      "Courtesy during client briefings."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Consistent early arrival and on-time logging show discipline and respect for everyone else's schedule."
   },
   {
     "id": "MM28",
@@ -524,15 +682,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "An inventory clerk reports a damaged barcode scanner immediately even though nobody saw him drop it. Which core ethic does this reflect?",
+    "stem": "An inventory clerk reports a cracked scanner right away even though nobody saw it fall. Which core ethic is this?",
     "options": [
-      "Word confusion through confusing technical terms.",
-      "Integrity and honesty through transparent truth telling.",
-      "Cultural bias through unfair peer stereotyping.",
-      "Lack of initiative through passive task neglect."
+      "Adaptability to new routines.",
+      "Teamwork during busy mornings.",
+      "Punctuality and shift planning.",
+      "Integrity and honest reporting."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Integrity means owning mistakes openly and telling the truth even when no one is watching."
   },
   {
     "id": "MM29",
@@ -543,15 +702,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Maintaining steady, high-quality output week after week so teammates never worry about sudden drops shows which positive ethic?",
+    "stem": "Keeping steady, accurate work quality week after week so peers never worry about drops shows which ethic?",
     "options": [
-      "Chronic tardiness during morning dock gate checks.",
-      "Reliability and consistency in professional task delivery.",
-      "Impulsive reaction during routine customer phone calls.",
-      "Rigid resistance against updated warehouse safety vests."
+      "Reliability and steady work.",
+      "Courtesy during team updates.",
+      "Flexibility on shift duties.",
+      "Initiative on new projects."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Reliability builds team trust because colleagues can count on the same strong standard every week."
   },
   {
     "id": "MM30",
@@ -562,15 +722,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why do some motivated employees still miss deadlines despite caring about good work ethics?",
+    "stem": "Why can motivated staff still miss deadlines even when they care deeply about good work ethics?",
     "options": [
-      "Excessive clarity in written standard operating guides.",
-      "Too much constructive mentoring from senior leaders.",
-      "Overly fair distribution of weekly shift duties.",
-      "Unclear expectations or weak task prioritization skills."
+      "Strong coaching from team leads.",
+      "Clear checklists for shift duties.",
+      "Even workloads across all desks.",
+      "Unclear goals or weak priorities."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Good intentions alone cannot fix missing priorities or unclear expectations—teams need clear direction."
   },
   {
     "id": "MM31",
@@ -581,15 +742,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When a team member habitually submits customs manifests late, how does task delay harm the wider department?",
+    "stem": "When a clerk submits customs manifests late every week, how does that habit affect the wider hub?",
     "options": [
-      "Client trust rises because dates stay flexible.",
-      "Downstream drivers finish routes two hours early.",
-      "Dependent teammates face delays and extra pressure.",
-      "Workload stress vanishes across adjacent hub desks."
+      "Drivers finish routes much sooner.",
+      "Next teams face delays and stress.",
+      "Loading docks gain extra buffers.",
+      "Client trust stays steady overall."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Late handoffs push pressure downstream, forcing drivers and dock teams to rush or miss cutoffs."
   },
   {
     "id": "MM32",
@@ -600,15 +762,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "According to Gallup and organizational behavior studies, what happens when employees show chronic disengagement and zero initiative?",
+    "stem": "What typically happens when staff show low engagement and avoid taking early initiative?",
     "options": [
-      "Client satisfaction climbs without management effort.",
-      "Turnover falls to zero across regional hubs.",
-      "Productivity drops and early-action peers carry unfair loads.",
-      "Innovation doubles across every warehouse packing lane."
+      "Quality rises across every shift.",
+      "Output drops and peers work more.",
+      "Trust grows through lighter rules.",
+      "Handovers finish with fewer checks."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Low initiative slows overall output and places an unfair workload on teammates who step up."
   },
   {
     "id": "MM33",
@@ -619,15 +782,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
+    "stem": "Under Saudi Labor Law standards, what must an employer provide before staff run heavy warehouse machines?",
     "options": [
-      "Safe working conditions and clear hazard training.",
-      "Secret verbal promises without written safety rules.",
-      "Personal deductions for normal equipment wear.",
-      "Unpaid overtime whenever trucks arrive after midnight."
+      "Shared tools with outside firms.",
+      "Extra bonuses for night shifts.",
+      "Shorter shifts for senior teams.",
+      "Safe sites and hazard training."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Employers hold a core ethical and legal duty to keep worksites safe and train staff before machine use."
   },
   {
     "id": "MM34",
@@ -638,15 +802,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
+    "stem": "How should a fair supervisor respond to repeated data-entry mistakes by a new coordinator?",
     "options": [
-      "Ignore errors for friends while firing others.",
-      "Deduct half his salary without warning today.",
-      "Apply fair, fair coaching and transparent procedures.",
-      "Mock his mistakes loudly inside the cafeteria."
+      "Skip the issue to keep calm vibes.",
+      "Pass the task to a senior worker.",
+      "Give fair coaching and clear steps.",
+      "Move the clerk to a quiet desk."
     ],
     "answer": 2,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Fair coaching and transparent procedures help the trainee improve while applying one standard to everyone."
   },
   {
     "id": "MM35",
@@ -657,15 +822,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
+    "stem": "Why do companies run regular HR audits and anonymous ethics surveys across branches?",
     "options": [
-      "To identify whistleblowers for harsh public punishment.",
-      "To spot policy gaps early and strengthen trust.",
-      "To eliminate safety training budgets next trimester.",
-      "To replace written employment contracts with rumours."
+      "Cut monthly shift meetings.",
+      "Replace guides with memos.",
+      "Pause yearly skill reviews.",
+      "Spot gaps and build trust."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Audits and anonymous surveys reveal blind spots early so leaders can fix issues and keep workplace trust."
   },
   {
     "id": "MM36",
@@ -676,15 +842,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+    "stem": "Under Saudi Labor Law ethics, what is an employee's duty regarding company devices and paid work hours?",
     "options": [
-      "Run a private side business using office printers.",
-      "Use company resources diligently for legitimate duties.",
-      "Leave shift posts early whenever supervisors travel.",
-      "Share internal security codes with former staff."
+      "Use tools for side errands daily.",
+      "Use tools mainly for work duties.",
+      "Save core tasks for slow shifts.",
+      "Pass daily safety checks to peers."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Signing a contract commits staff to use company assets and paid hours honestly for authorized tasks."
   },
   {
     "id": "MM37",
@@ -695,15 +862,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+    "stem": "Which term describes having to pick between two competing moral duties with no simple answer?",
     "options": [
-      "A physical barrier requiring quieter headset speakers.",
-      "A Gantt dependency requiring updated bar dates.",
-      "A Pomodoro sprint requiring five-minute rest.",
-      "An ethical dilemma requiring structured principled reasoning."
+      "An ethical dilemma.",
+      "A cultural barrier.",
+      "A process delay.",
+      "A feedback gap."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "An ethical dilemma happens when two real values or duties pull in opposite directions at the same time."
   },
   {
     "id": "MM38",
@@ -714,15 +882,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+    "stem": "While scoring freight bids, Noura sees her brother owns one bidding firm. What is her ethical action?",
     "options": [
-      "Delete competing bids from the shared folder.",
-      "Score her brother highest without telling anyone.",
-      "Disclose the tie immediately and step aside.",
-      "Tell her brother rival prices before Friday."
+      "Disclose the tie and step aside.",
+      "Ask peers to approve her score.",
+      "Approve the lowest bid directly.",
+      "Keep quiet and score objectively."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Disclosing a family tie and recusing yourself prevents real or perceived conflict of interest in procurement."
   },
   {
     "id": "MM39",
@@ -733,15 +902,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which idea shows a team getting better results together than working alone?",
+    "stem": "Which idea describes a team achieving better results together than members working alone?",
     "options": [
-      "Avoiding talks so small problems stay hidden.",
-      "First-number bias that shapes early choices.",
-      "Less effort when group roles stay unclear.",
-      "Strong teamwork where staff lift each other."
+      "Compromise with quick splitting.",
+      "Social loafing with less effort.",
+      "Groupthink with quiet agreement.",
+      "Team synergy with shared skills."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Synergy happens when combined skills and trust produce stronger outcomes than solo work could reach."
   },
   {
     "id": "MM40",
@@ -752,15 +922,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
+    "stem": "Which leadership trait forms the strongest base for earning real respect from a team?",
     "options": [
-      "Secrecy by hoarding schedule facts from teams.",
-      "Favoritism by rewarding close friends without merit.",
-      "Integrity by modeling fairness and core values.",
-      "Sarcasm by teasing slower learners during huddles."
+      "Delegation of daily shift work.",
+      "Integrity shown by fair actions.",
+      "Speed shown in quick decisions.",
+      "Authority backed by firm titles."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Integrity builds lasting respect because people trust leaders whose actions consistently match fair values."
   },
   {
     "id": "MM41",
@@ -771,15 +942,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which duty belongs specifically to a team leader rather than an individual team member?",
+    "stem": "Which duty belongs mainly to a team leader rather than an individual team member?",
     "options": [
-      "Working solo without sharing updates with peers.",
-      "Setting clear team objectives aligned with strategy.",
-      "Hiding personal task delays until deadlines pass.",
-      "Waiting passively for teammates to fix conflicts."
+      "Check assigned box scan counts.",
+      "Follow the shift safety guide.",
+      "Log daily personal shift times.",
+      "Align goals with hub strategy."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Leaders align team goals with wider strategy, while members focus on executing their assigned daily tasks."
   },
   {
     "id": "MM42",
@@ -790,15 +962,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which responsibility belongs directly to every effective team member during daily operations?",
+    "stem": "Which daily duty belongs directly to every effective team member?",
     "options": [
-      "Changing project scope unilaterally without leader input.",
-      "Approving annual company-wide executive bonus policies.",
-      "Ignoring peer questions outside narrow personal tasks.",
-      "Completing assigned work reliably and communicating openly."
+      "Finish tasks and share updates.",
+      "Approve new shift bonus rules.",
+      "Set yearly site budget limits.",
+      "Change client contract clauses."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Reliable task completion and open status updates keep the whole team coordinated and accountable."
   },
   {
     "id": "MM43",
@@ -809,15 +982,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "After early clashes, a Riyadh team sets shared rules and works together with trust. Which Tuckman stage is this?",
+    "stem": "After early disagreements, a Riyadh crew sets shared work rules and builds steady trust. Which Tuckman stage is this?",
     "options": [
-      "Forming: new members meet with polite care.",
-      "Storming: style clashes show up in talks.",
-      "Norming: shared rules build smooth teamwork.",
-      "Performing: teams hit goals at top speed."
+      "Forming: members meet with polite care.",
+      "Storming: role clashes rise in talks.",
+      "Performing: teams hit goals at top pace.",
+      "Norming: shared rules build smooth flow."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Norming begins once the team agrees on shared habits, clarifies roles, and collaborates with growing trust."
   },
   {
     "id": "MM44",
@@ -828,15 +1002,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
+    "stem": "A veteran Jeddah port crew hits targets smoothly with high trust, low friction, and shared ownership. Which Tuckman stage is this?",
     "options": [
-      "Storming with daily arguments over shift authority.",
-      "Forming with hesitant questions about basic duties.",
-      "Stalling with chronic disengagement and missed cutoffs.",
-      "Performing with autonomous high-trust collective excellence."
+      "Performing: smooth high-trust flow.",
+      "Storming: tense role disagreements.",
+      "Norming: shared ground rules agreed.",
+      "Forming: polite first introductions."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Performing is the peak stage where a mature team solves problems independently and hits goals consistently."
   },
   {
     "id": "MM45",
@@ -847,15 +1022,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "According to Hackman and Katz, when do team members show the highest active involvement and ownership?",
+    "stem": "According to Hackman and Katz, when do team members show the highest ownership and engagement?",
     "options": [
-      "When they see their work serving meaningful purpose.",
-      "When dominant speakers silence quieter peers daily.",
-      "When leaders punish every honest question severely.",
-      "When tasks lack clear goals or feedback loops."
+      "When members work mostly alone.",
+      "When tasks stay strictly scripted.",
+      "When work serves a clear purpose.",
+      "When leaders solve every hurdle."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "People commit more energy when they clearly see how their daily tasks contribute to a meaningful goal."
   },
   {
     "id": "MM46",
@@ -866,15 +1042,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "During meetings, one loud specialist talks over everyone else so four teammates stop sharing ideas. How should the leader respond?",
+    "stem": "In team huddles, one fast speaker dominates so four quieter peers stop offering ideas. What should the leader do?",
     "options": [
-      "Cancel team meetings for the entire trimester.",
-      "Let one dominant voice make every team choice.",
-      "Balance airtime by inviting quieter members directly.",
-      "Scold quiet staff publicly for lacking courage."
+      "Share notes after each meeting.",
+      "Invite quieter peers to speak.",
+      "Let faster speakers lead talks.",
+      "Replace huddles with long mail."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Balancing airtime brings out diverse ideas and builds psychological safety for the entire group."
   },
   {
     "id": "MM47",
@@ -885,15 +1062,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why does delayed feedback—given four months after a mistake—rarely improve employee performance?",
+    "stem": "Why does feedback delivered four months after an error rarely improve work performance?",
     "options": [
-      "Early check-ins build excessive workplace trust.",
-      "Context fades and recipients feel unfairly blindsided.",
-      "Timely dialogue makes behavior rules too clear.",
-      "Prompt coaching hurts memory and blocks reflection."
+      "Early notes remove all goal clarity.",
+      "Quick talks block careful reflection.",
+      "Short delays always calm strong moods.",
+      "Details fade and staff feel surprised."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Feedback works best close to the event while facts are fresh and the person can adjust right away."
   },
   {
     "id": "MM48",
@@ -904,15 +1082,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Besides delivering criticism privately, what makes constructive feedback genuinely two-way rather than top-down punishment?",
+    "stem": "Beyond speaking privately, what makes constructive feedback truly two-way?",
     "options": [
-      "Listing twelve unrelated faults in one minute.",
-      "Sending a no-reply warning email on Friday.",
-      "Reading a scripted lecture without allowing replies.",
-      "Inviting the recipient to share views and solutions."
+      "Asking for the staff member's views.",
+      "Reading a prepared list of errors.",
+      "Sending a short follow-up email.",
+      "Setting a strict monthly check date."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Inviting the other person's perspective and ideas turns feedback into joint problem-solving rather than a lecture."
   },
   {
     "id": "MM49",
@@ -923,15 +1102,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which pair mixes one hard number and one people measure of strong team results?",
+    "stem": "Which pair combines one hard performance number with one people measure of team health?",
     "options": [
-      "Late truck count mixed with tired night staff.",
-      "On-time task rate mixed with good team mood.",
-      "Long chat threads mixed with unpaid vendor bills.",
-      "Slow dock scans mixed with unclear shift roles."
+      "Scan errors and pending order logs.",
+      "Unit cost and fuel spend per route.",
+      "On-time rate and team morale score.",
+      "Late loads and missed gate windows."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Balanced metrics pair output numbers like on-time rate with people indicators like morale or engagement."
   },
   {
     "id": "MM50",
@@ -942,15 +1122,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "At Friday wrap-up, teammates name real ways their peers helped them win. What does this build?",
+    "stem": "At Friday wrap-up, teammates share specific ways peers helped them succeed this week. What does this habit build?",
     "options": [
-      "Word barriers, nervous stress, and unclear roles.",
-      "Team spirit, strong trust, and good work habits.",
-      "Fixed mindsets, blaming habits, and weak sharing.",
-      "Less effort, hidden errors, and cold teamwork."
+      "Team spirit, trust, and strong habits.",
+      "Clear budgets, cost cuts, and quotas.",
+      "Lower turnover, new tools, and pay.",
+      "Faster rules, tighter gates, and speed."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Specific peer recognition strengthens trust, boosts morale, and reinforces helpful daily habits."
   },
   {
     "id": "FM01",
@@ -961,15 +1142,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What is the central goal of effective workplace time management?",
+    "stem": "What is the main goal of good time management at work?",
     "options": [
-      "Prioritizing high-value work sustainably rather than rushing.",
-      "Multitasking four chat windows during safety checks.",
-      "Skipping sleep to answer low-priority midnight mail.",
-      "Cramming random tasks into every waking minute."
+      "Clearing easy routine emails first each shift.",
+      "Working longer hours to finish every message.",
+      "Giving prime hours to high-value work first.",
+      "Replying fast to every incoming team alert."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Good time management protects your best hours for the tasks that create the highest work value."
   },
   {
     "id": "FM02",
@@ -980,15 +1162,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
+    "stem": "In the Eisenhower Matrix, where does a cold-room alarm for fresh medicine belong?",
     "options": [
-      "Urgent and important, requiring immediate focused action.",
-      "Not urgent today, suitable for next month.",
-      "Neither urgent nor important, suitable for deletion.",
-      "Urgent yet unimportant, suitable for casual delay."
+      "Urgent and important: do the task right now.",
+      "Not urgent, important: plan the task later.",
+      "Urgent, not important: assign it to a peer.",
+      "Not urgent, not important: drop it quickly."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "A cooling failure threatens cargo right now and carries high impact, so it requires immediate action."
   },
   {
     "id": "FM03",
@@ -999,15 +1182,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In the 4-box task grid, watching unrelated funny clips during morning rush goes in which box?",
+    "stem": "In the Eisenhower Matrix, where does watching off-topic clips during peak dispatch belong?",
     "options": [
-      "Urgent, not important: pass it to a peer.",
-      "Urgent and important: do it right now.",
       "Not urgent, important: plan it for later.",
+      "Urgent and important: do it right today.",
+      "Urgent, not important: pass it to peers.",
       "Not urgent, not important: drop it now."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Off-topic clips add neither urgency nor work value, so they belong in the delete quadrant."
   },
   {
     "id": "FM04",
@@ -1018,15 +1202,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How should a supervisor treat tasks that feel urgent—like routine supply requests—but do not require leadership judgment?",
+    "stem": "A lead gets routine supply requests during peak hours. Which Eisenhower action fits best?",
     "options": [
-      "Work until midnight daily doing every clerk job.",
-      "Drop every strategic goal to type them personally.",
-      "Hide them inside a drawer until clients complain.",
-      "Delegate them clearly to capable team members."
+      "Schedule it alone for next month's review.",
+      "Delegate it clearly to a trained teammate.",
+      "Drop the request without a quick reply.",
+      "Do it personally before checking port risks."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Routine requests that need quick action but not leadership judgment should be delegated to capable staff."
   },
   {
     "id": "FM05",
@@ -1037,15 +1222,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In ABC prioritization, what kind of work belongs inside Category B?",
+    "stem": "In ABC task ranking, what type of logistics work belongs in Category B?",
     "options": [
-      "Cancelled projects archived from two years ago.",
-      "Trivial distractions adding zero operational value.",
-      "Important tasks without immediate today-only urgency.",
-      "Top crises threatening immediate warehouse shutdown today."
+      "Urgent crises stopping trucks at the gate today.",
+      "Minor habits adding little daily team progress.",
+      "Important tasks without a hard deadline today.",
+      "Optional favors waiting until the next quarter."
     ],
     "answer": 2,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Category B holds important work that matters to results but does not require crisis-level action today."
   },
   {
     "id": "FM06",
@@ -1056,15 +1242,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A coordinator reserves 8:30 to 10:30 AM every morning on her calendar strictly for deep customs auditing with chat muted. What method is this?",
+    "stem": "A planner reserves 8:30 to 10:30 AM daily with chat muted for customs audits. Which method is this?",
     "options": [
-      "Procrastinating until afternoon fatigue slows accuracy.",
-      "Multitasking across phone calls and corridor visits.",
-      "Time-blocking uninterrupted windows for high-focus work.",
-      "Groupthink inside unscheduled two-hour open meetings."
+      "Time-blocking fixed hours for deep work.",
+      "Task batching short alerts once daily.",
+      "Pareto ranking the main delay causes.",
+      "ABC ranking urgent jobs over old mail."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Time-blocking sets aside protected calendar windows for deep, single-task work without alerts."
   },
   {
     "id": "FM07",
@@ -1075,15 +1262,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Tracking every thirty-minute activity across three workdays to spot hidden time drains is called what?",
+    "stem": "Logging every 30-minute task for three workdays to spot hidden delays is called what?",
     "options": [
-      "Drafting an employment contract under labor law.",
-      "Conducting a personal time audit for awareness.",
-      "Building a career sponsor network on LinkedIn.",
-      "Running a Thomas-Kilmann conflict style quiz."
+      "A task batching plan for busy morning shifts.",
+      "A time audit tracking where your hours go.",
+      "A Gantt chart mapping step dates and order.",
+      "A Pareto check ranking the top few errors."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "A time audit records real activities over several days so you can see and fix hidden time drains."
   },
   {
     "id": "FM08",
@@ -1094,15 +1282,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which obstacle below is an external time-management barrier rather than an internal habit?",
+    "stem": "Which obstacle is an external time barrier rather than a personal habit?",
     "options": [
-      "Frequent unplanned meetings and unclear boss priorities.",
-      "Personal perfectionism delaying a simple first draft.",
-      "Fear of failure causing quiet task avoidance.",
-      "Habitual phone scrolling every six minutes."
+      "Delaying simple reports without clear reason.",
+      "Polishing small drafts past due deadlines.",
+      "Checking phone alerts during quiet blocks.",
+      "Unplanned meetings and unclear team goals."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Unplanned meetings and unclear priorities come from the workplace system rather than personal habits."
   },
   {
     "id": "FM09",
@@ -1113,15 +1302,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When can moderate short-term workplace stress actually help an employee perform well?",
+    "stem": "When can short, moderate stress help a logistics worker perform better?",
     "options": [
-      "It destroys memory permanently within ten minutes.",
-      "It replaces all need for nightly rest.",
-      "It guarantees chronic cardiovascular illness immediately.",
-      "It sharpens temporary focus and motivates timely action."
+      "It sharpens focus for a near deadline.",
+      "It builds calm habits across long weeks.",
+      "It lowers your need for nightly sleep.",
+      "It stops errors on stacked shift tasks."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Moderate short-term stress raises alertness and motivates timely action before an important deadline."
   },
   {
     "id": "FM10",
@@ -1132,15 +1322,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How does regular physical exercise biologically support workplace stress management?",
+    "stem": "How does regular exercise help manage ongoing workplace stress?",
     "options": [
-      "It lowers cortisol while boosting mood-lifting endorphins.",
-      "It increases stress hormones to block deep sleep.",
-      "It replaces clear delegation across busy teams.",
-      "It eliminates all deadlines from company calendars."
+      "It cuts shift load during busy weeks.",
+      "It trains the mind to multitask fast.",
+      "It lowers stress hormones and lifts mood.",
+      "It keeps shift adrenaline running high."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Regular movement reduces stress hormones like cortisol and releases endorphins that steady your mood."
   },
   {
     "id": "FM11",
@@ -1151,15 +1342,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+    "stem": "Muting non-urgent work chats after 6:00 PM to recover for tomorrow uses which strategy?",
     "options": [
-      "Grouping similar office messages into one block.",
-      "Setting clear work boundaries to prevent burnout.",
-      "Delegating urgent evening alerts to junior peers.",
-      "Pausing briefly with slow mindful breathing steps."
+      "Batching short emails into one midday block.",
+      "Setting clear boundaries around work hours.",
+      "Delegating open tickets to night-shift staff.",
+      "Pausing briefly for slow breathing exercises."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Clear after-hours boundaries protect mental recovery time so ongoing pressure does not turn into burnout."
   },
   {
     "id": "FM12",
@@ -1170,15 +1362,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+    "stem": "Why does switching quickly between calls, emails, and sheets raise daily stress?",
     "options": [
-      "Single-tasking wastes memory and slows every brain.",
-      "Focused sprints prevent tasks from ever finishing.",
-      "Fragmented attention increases errors and cognitive overload.",
-      "Clear priorities remove useful adrenaline from work."
+      "It removes rest pauses across busy shifts.",
+      "It delays feedback from team shift leads.",
+      "It turns easy tasks into rigid routines.",
+      "It splits focus and raises error rates."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Frequent task switching overloads attention, slows completion, and leads to more stressful mistakes."
   },
   {
     "id": "FM13",
@@ -1189,15 +1382,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+    "stem": "Talking through heavy workload pressure with a trusted mentor uses which coping strategy?",
     "options": [
-      "Spreading toxic gossip to undermine team leaders.",
-      "Seeking social support for perspective and advice.",
-      "Anchoring decisions on emotional rumors alone.",
-      "Avoiding personal ownership through dishonest excuses."
+      "Social support for advice and balance.",
+      "Time blocking for quiet desk recovery.",
+      "Mindful breathing to slow fast tension.",
+      "Task delegation to lower shift volume."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Seeking social support provides perspective, calm feedback, and practical ideas during tough weeks."
   },
   {
     "id": "FM14",
@@ -1208,15 +1402,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+    "stem": "Why must a team write a clear problem statement before proposing warehouse fixes?",
     "options": [
-      "Exact problem statements skip data gathering steps.",
-      "Broad vague complaints guarantee instant root fixes.",
-      "Vague problem definitions waste effort on wrong fixes.",
-      "Problem definitions replace post-launch outcome reviews."
+      "It confirms who pays for the final rollout.",
+      "It skips the need for shift data checks.",
+      "It keeps effort focused on the real issue.",
+      "It locks in one budget before team debate."
     ],
     "answer": 2,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "A clear problem statement prevents wasted effort on symptoms or the wrong operational target."
   },
   {
     "id": "FM15",
@@ -1227,15 +1422,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In the Six-Step Problem-Solving Model, what happens immediately after defining the problem clearly?",
+    "stem": "In the Six-Step Problem-Solving Model, which step comes right after defining the problem?",
     "options": [
-      "Celebrate victory and close the project file.",
-      "Punish junior staff before checking shift logs.",
-      "Spend full budget on the first guess.",
-      "Analyze the issue by gathering data and causes."
+      "Score options to pick the best fix.",
+      "Gather data to find the root cause.",
+      "Put the plan into live shift work.",
+      "Check outcomes to see what improved."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Right after defining the problem, teams gather data and analyze causes before proposing fixes."
   },
   {
     "id": "FM16",
@@ -1246,15 +1442,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Asking 'Why did the label print wrong?' five times to find a skipped sensor check uses which tool?",
+    "stem": "Asking why a pallet label printed wrong five times to find a missed check uses which tool?",
     "options": [
-      "SWOT grid checking personal strengths and gaps.",
-      "ABC sorting grouping daily work email lists.",
-      "Gantt chart planning key steps and dates.",
-      "Five Whys trace finding the real root cause."
+      "Fishbone diagram sorting broad cause types.",
+      "Pareto chart ranking top defect counts.",
+      "Decision matrix scoring options by rules.",
+      "Five Whys chain tracing the root cause."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "The Five Whys repeats a focused why-question to peel past symptoms and expose the root cause."
   },
   {
     "id": "FM17",
@@ -1265,15 +1462,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Pareto analysis helps problem-solving teams focus scarce effort by recognizing which common pattern?",
+    "stem": "Pareto analysis helps a Riyadh warehouse team set priorities by highlighting which pattern?",
     "options": [
-      "A few key causes often drive most defects.",
-      "Surface patches solve eighty percent of root issues.",
-      "Random guessing beats reviewing defect frequency logs.",
-      "Every minor glitch carries identical financial cost."
+      "A few key causes drive most delays.",
+      "Most small faults share the same cost.",
+      "Quick surface fixes end repeat errors.",
+      "All root causes show up equally often."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Pareto analysis shows that a small share of causes typically produces the largest share of defects or delays."
   },
   {
     "id": "FM18",
@@ -1284,15 +1482,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In Step 5 (Implement the Solution) of the Six-Step Model, what turns a chosen option into real execution?",
+    "stem": "In Step 5 of the Six-Step Model, what turns a chosen solution into real shift action?",
     "options": [
-      "Leaving task ownership open to volunteer chance.",
-      "Assigning clear owners, resources, and target deadlines.",
-      "Skipping timelines so nobody feels schedule pressure.",
-      "Keeping the plan secret from affected workers."
+      "Listing extra ideas if plans change.",
+      "Checking old logs for missing facts.",
+      "Setting owners, tools, and due dates.",
+      "Scoring options on price and speed."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Clear owners, resources, and deadlines convert a selected option into reliable workplace execution."
   },
   {
     "id": "FM19",
@@ -1303,15 +1502,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which part of sharp thinking breaks a big problem into smaller parts to spot clear links?",
+    "stem": "Which critical-thinking skill breaks a complex shipping delay into smaller parts to spot links?",
     "options": [
-      "Analysis of parts, links, and the true pattern.",
-      "Ignoring key numbers when the week feels busy.",
-      "Agreeing fast to keep peace in the room.",
-      "Picking options based only on your first mood."
+      "Reflection on your own past bias.",
+      "Inference from limited shift clues.",
+      "Evaluation of cost and trade-offs.",
+      "Analysis of parts and core patterns."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Analysis breaks a complex issue into manageable pieces so you can see how causes connect."
   },
   {
     "id": "FM20",
@@ -1322,15 +1522,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
+    "stem": "Forming a careful, fact-based conclusion from delay logs while noting missing data shows which skill?",
     "options": [
-      "Stereotyping aimed at night-shift driver nationalities.",
-      "Inference grounded in available facts and caution.",
-      "Procrastination delaying urgent safety repairs indefinitely.",
-      "Anchoring locked onto one casual hallway rumor."
+      "Anchoring on the first shift number.",
+      "Inference backed by facts and caution.",
+      "Confirmation bias protecting old views.",
+      "Groupthink forcing fast team harmony."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Strong inference draws logical conclusions from evidence while honestly naming any data gaps."
   },
   {
     "id": "FM21",
@@ -1341,15 +1542,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
+    "stem": "Reviewing your reasoning after a tough call to spot hidden assumptions shows which habit?",
     "options": [
-      "Multitasking to finish three reports at once.",
-      "Reflection to catch personal biases and improve.",
-      "Competing to silence colleagues who ask questions.",
-      "Perfectionism to stall every future team choice."
+      "Reflection to catch bias and improve.",
+      "Analysis to split daily shift metrics.",
+      "Evaluation to weigh cost and quality.",
+      "Ideation to list fresh plan options."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Reflection examines your own thinking after a choice so you spot assumptions and sharpen judgment."
   },
   {
     "id": "FM22",
@@ -1360,15 +1562,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
+    "stem": "How can a supervisor reduce groupthink during an important port-routing meeting?",
     "options": [
-      "Frown whenever analysts mention potential budget risks.",
-      "Rush a unanimous vote within sixty seconds.",
-      "Invite dissenting views before sharing leader preferences.",
-      "State the boss's favorite answer at minute one."
+      "Share the preferred plan at minute one.",
+      "Keep meeting times short to force votes.",
+      "Ask for doubts before giving your view.",
+      "Let senior voices speak for every team."
     ],
     "answer": 2,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Inviting doubts before stating the leader's view protects open debate and uncovers real risks."
   },
   {
     "id": "FM23",
@@ -1379,15 +1582,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+    "stem": "What is the main purpose of cost-benefit analysis in Step 4 of decision-making?",
     "options": [
-      "Ignoring long-term safety risks to save minutes.",
-      "Choosing whichever option costs zero riyals today.",
-      "Weighing expected gains fairly against full costs.",
-      "Replacing ethical rules with pure profit targets."
+      "Picking the option with the lowest fee.",
+      "Weighing full gains against full costs.",
+      "Finding the root cause of past delays.",
+      "Checking who owns the monthly budget."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Cost-benefit analysis compares expected value against total cost so teams select the strongest option."
   },
   {
     "id": "FM24",
@@ -1398,15 +1602,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
+    "stem": "Recording major work decisions, your reasons, and later outcomes in a short log is called what?",
     "options": [
-      "Decision journaling to build owning your work and judgment.",
-      "Trigger mapping to calm stage speaking nerves.",
-      "Time blocking to mute incoming phone alerts.",
-      "Cultural mapping to plan holiday shift swaps."
+      "Decision logging to build sound judgment.",
+      "Time auditing to track wasted shift hours.",
+      "Pareto ranking to sort repeat delay types.",
+      "Task batching to group short daily replies."
     ],
     "answer": 0,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Logging choices and outcomes lets you review past reasoning objectively and sharpen future judgment."
   },
   {
     "id": "FM25",
@@ -1417,15 +1622,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
+    "stem": "Why should teams check ethics alongside cost and speed before choosing a work plan?",
     "options": [
-      "Unethical shortcuts damage trust, compliance, and lasting success.",
-      "Legal rules apply only during external audits.",
-      "Fairness matters solely inside HR departments.",
-      "Ethical checks slow profits without adding value."
+      "Cost targets ensure fair shift rules.",
+      "Faster plans always pass safety audits.",
+      "Ethics matters only in legal disputes.",
+      "Unfair shortcuts harm lasting trust."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Unethical shortcuts break trust, risk compliance failures, and damage long-term business results."
   },
   {
     "id": "FM26",
@@ -1436,15 +1642,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What does Continuing Professional Development (CPD) represent across a modern logistics career?",
+    "stem": "What does Continuing Professional Development (CPD) mean in a logistics career?",
     "options": [
-      "Waiting passively for automatic seniority promotions.",
-      "One orientation lecture attended on hiring day.",
-      "Memorizing static rules without ever adapting habits.",
-      "Lifelong intentional upgrading of skills and knowledge."
+      "Finishing one safety talk on hiring day.",
+      "Waiting for seniority to open new roles.",
+      "Growing job skills across your career.",
+      "Keeping old routines with little change."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "CPD is the ongoing, planned effort to build new knowledge and skills throughout your career."
   },
   {
     "id": "FM27",
@@ -1455,15 +1662,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How does workplace personality development view traits like confidence, bounce-back skill, and organization?",
+    "stem": "How does workplace development view traits like confidence, focus, and resilience?",
     "options": [
-      "As trainable habits refined through careful practice.",
-      "As optional extras irrelevant to team leadership.",
-      "As rigid genetic labels frozen at birth.",
-      "As superficial masks hiding weak technical effort."
+      "As fixed traits set early before work.",
+      "As habits built through steady practice.",
+      "As rare gifts limited to senior bosses.",
+      "As extra polish separate from real work."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Professional development treats confidence and resilience as trainable habits improved by regular practice."
   },
   {
     "id": "FM28",
@@ -1474,15 +1682,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which experience builds Albert Bandura's self-belief fastest for a hesitant junior trainee?",
+    "stem": "Which experience builds a new trainee's self-belief fastest according to Bandura?",
     "options": [
-      "Avoiding every stretch project for two years.",
-      "Hearing vague flattery without doing real tasks.",
-      "Watching peers fail under harsh public criticism.",
-      "Achieving small mastery wins with constructive feedback."
+      "Winning small real tasks with feedback.",
+      "Reading theory notes before live drills.",
+      "Hearing general praise on easy duties.",
+      "Watching senior leads fix hard crises."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Personal mastery wins paired with clear feedback give the strongest proof that you can succeed."
   },
   {
     "id": "FM29",
@@ -1493,15 +1702,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
+    "stem": "What should you gather BEFORE filling in a personal SWOT matrix for career growth?",
     "options": [
-      "Only positive compliments while hiding skill gaps.",
-      "Idealized wishes copied from celebrity biographies.",
-      "Random guesses written without checking past work.",
-      "Appraisal notes, project metrics, and peer feedback."
+      "Only warm praise from close coworkers.",
+      "Broad goals from outside industries.",
+      "Rough guesses based on recent shifts.",
+      "Review notes, KPIs, and peer feedback."
     ],
     "answer": 3,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Objective records, metrics, and honest feedback keep a personal SWOT accurate instead of wishful."
   },
   {
     "id": "FM30",
@@ -1512,15 +1722,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
+    "stem": "In a personal SWOT, where does 'Two new Riyadh cold-chain hubs open next quarter' belong?",
     "options": [
-      "Threats as an obstacle blocking career progress.",
-      "Opportunities as a favorable external growth condition.",
-      "Strengths as an internal personal character habit.",
-      "Weaknesses as a personal technical skill deficit."
+      "Threats: an outside risk to plan around.",
+      "Opportunities: a chance outside to grow.",
+      "Strengths: an inside skill you hold now.",
+      "Weaknesses: an inside gap you can close."
     ],
     "answer": 1,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "New company hubs are favorable external conditions that open future roles, so they are Opportunities."
   },
   {
     "id": "FM31",
@@ -1531,15 +1742,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
+    "stem": "In a personal SWOT for a data clerk, where does 'Automation cuts manual entry roles' belong?",
     "options": [
-      "Strengths as a proven internal leadership asset.",
-      "Values as an unchanging moral integrity rule.",
-      "Opportunities if ignored without learning new tools.",
-      "Threats as an external shift requiring upskilling."
+      "Strengths: an inside asset you lead with.",
+      "Weaknesses: an inside gap to train next.",
+      "Threats: an outside shift raising risk.",
+      "Opportunities: an outside gain open now."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Automation reducing manual work is an external trend that pressures current roles, so it is a Threat."
   },
   {
     "id": "FM32",
@@ -1550,15 +1762,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why should each person write a SWOT draft alone before group sharing?",
+    "stem": "Why should each employee draft a personal SWOT alone before discussing it with a group?",
     "options": [
-      "Solo drafts save time by cutting team talks.",
-      "Silent writing stops staff from sharing ideas.",
-      "Group talks first bring more honest weak spots.",
-      "Solo drafts stop group bias and keep honesty."
+      "Solo drafts reduce peer bias on gaps.",
+      "Group talks skip outside port trends.",
+      "Solo drafts replace yearly boss notes.",
+      "Group talks hide clear team strengths."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Drafting alone first prevents others' views from swaying your honest list of strengths and gaps."
   },
   {
     "id": "FM33",
@@ -1569,15 +1782,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
+    "stem": "Which type of goal beats 'Do your best' in Locke and Latham's research?",
     "options": [
-      "Specific, challenging goals paired with regular feedback.",
-      "Impossible goals punished harshly whenever missed.",
-      "Secret goals never reviewed after January first.",
-      "Vague, effortless goals without any target date."
+      "Easy goals with little extra stretch.",
+      "Vague goals with open finish windows.",
+      "Rigid goals with no feedback checks.",
+      "Clear, hard goals with steady feedback."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Specific, challenging goals paired with regular feedback drive stronger focus and higher output."
   },
   {
     "id": "FM34",
@@ -1588,15 +1802,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What is a 'stretch goal' in job growth, and how should you balance it?",
+    "stem": "Which description best defines a realistic stretch goal for career development?",
     "options": [
-      "An easy daily task with no new skill.",
-      "A loose wish with no clear finish date.",
-      "A hard but fair goal that avoids stress.",
-      "A fast target with no plan for checks."
+      "A routine daily task you already master.",
+      "A hard, fair goal with clear check-ins.",
+      "An open wish with no clear finish date.",
+      "A fast target with no skill preparation."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "A good stretch goal pushes growth beyond comfort while staying fair, supported, and trackable."
   },
   {
     "id": "FM35",
@@ -1607,15 +1822,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+    "stem": "Which factor most strongly blocks creative problem-solving in a logistics team?",
     "options": [
-      "Safe-to-speak trust welcoming small pilot experiments.",
-      "Curious 'What if?' questions during team huddles.",
-      "Fear of criticism inside rigid zero-safety hierarchies.",
-      "Diverse cross-functional perspectives during ideation labs."
+      "Harsh criticism inside rigid teams.",
+      "Safe space for small pilot trials.",
+      "Mixed roles sharing fresh viewpoints.",
+      "Open questions in shift team huddles."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Fear of harsh criticism shuts down idea sharing and stops staff from testing useful improvements."
   },
   {
     "id": "FM36",
@@ -1626,15 +1842,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
+    "stem": "On a career Gantt chart, finishing basic Excel BEFORE dashboard analytics shows what?",
     "options": [
-      "A conflict of interest violating company ethics.",
-      "A task dependency governing logical learning order.",
-      "An emotional trigger disrupting calm self-regulation.",
-      "A word-meaning barrier confusing non-technical readers."
+      "A milestone marking a finished target.",
+      "A skill gap found during self-review.",
+      "A task dependency setting step order.",
+      "A stretch goal with a tight deadline."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "A task dependency shows that one skill or step must finish before the next dependent step begins."
   },
   {
     "id": "FM37",
@@ -1645,15 +1862,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How do modern career paths typically differ from traditional twentieth-century career ladders?",
+    "stem": "How do modern supply-chain careers differ from older single-ladder career paths?",
     "options": [
-      "They require zero networking or digital self-branding.",
-      "They combine flexible lateral skill moves and continuous learning.",
-      "They guarantee one identical desk job for forty years.",
-      "They forbid switching specialties across supply-chain teams."
+      "They stay inside one fixed role always.",
+      "They rely only on years spent working.",
+      "They limit moves across port sections.",
+      "They mix side moves and fresh skills."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Modern careers grow through lateral moves, cross-training, and continuous skill updates."
   },
   {
     "id": "FM38",
@@ -1664,15 +1882,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Comparing the skills required by your next target role against your current abilities is called what?",
+    "stem": "Comparing the skills needed for your next target job against your current skills is called what?",
     "options": [
-      "A Ringelmann audit shrinking oversized work groups.",
-      "A cultural map listing holiday calendar dates.",
-      "An Eisenhower drop box removing low-value mail.",
-      "A skill-gap analysis guiding targeted CPD training."
+      "A personal time audit of work hours.",
+      "A skill-gap analysis to guide study.",
+      "A Pareto chart of top team errors.",
+      "A Gantt chart of key project dates."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "A skill-gap analysis reveals exactly which abilities you need to train for your next role."
   },
   {
     "id": "FM39",
@@ -1683,15 +1902,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
+    "stem": "How do supervisor recommendations on LinkedIn strengthen your professional profile?",
     "options": [
-      "They allow exaggerating degrees you never earned.",
-      "They guarantee promotions without doing daily duties.",
-      "They replace honest work ethics inside real jobs.",
-      "They provide trusted third-party proof of competence."
+      "They replace interviews at new firms.",
+      "They list skills with no work proof.",
+      "They add outside proof of your work.",
+      "They auto-send your resume to bosses."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Written recommendations act as trusted third-party proof of your real workplace performance."
   },
   {
     "id": "FM40",
@@ -1704,13 +1924,14 @@ export const PRACTICE_150Q = [
     "inference": "L1",
     "stem": "What is the key difference between a career mentor and a career sponsor?",
     "options": [
-      "Mentors work externally while sponsors avoid meetings.",
-      "Mentors block transfers while sponsors enforce fines.",
-      "Mentors give guidance while sponsors advocate opportunities.",
-      "Mentors pay salaries while sponsors grade exams."
+      "Mentors advise; sponsors open doors.",
+      "Mentors score; sponsors run training.",
+      "Mentors hire; sponsors assign shifts.",
+      "Mentors rate; sponsors coach habits."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "A mentor guides your thinking with advice, while a sponsor actively recommends you for key roles."
   },
   {
     "id": "FM41",
@@ -1721,15 +1942,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
+    "stem": "Which action best shows workplace adaptability during a new ZATCA portal rollout?",
     "options": [
-      "Insisting paper forms beat every new system.",
-      "Complaining for weeks whenever shift software updates.",
-      "Learning a revised customs portal and adjusting workflows.",
-      "Waiting for peers to handle digital orders."
+      "Keeping old paper logs for every load.",
+      "Learning the portal and updating steps.",
+      "Delaying portal work until next month.",
+      "Passing online orders to another clerk."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Adaptability means learning new systems quickly and adjusting daily workflows to fit the change."
   },
   {
     "id": "FM42",
@@ -1740,15 +1962,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which personal factors work together to strengthen an employee's bounce-back skill during prolonged organizational change?",
+    "stem": "Which set of habits best builds employee resilience during long workplace change?",
     "options": [
-      "Cynicism, avoidance, fixed beliefs, and solo silence.",
-      "Emotional regulation, purpose, problem-solving, and support networks.",
-      "Perfectionism, blame, multitasking, and midnight worry.",
-      "Isolation, rumination, skipped sleep, and rigid habits."
+      "Rigid routines, solo work, and silence.",
+      "Fast fixes, long hours, and extra tasks.",
+      "High pressure, strict rules, and caution.",
+      "Calm focus, purpose, and peer support."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Resilience draws on steady emotional control, clear purpose, and trusted support during change."
   },
   {
     "id": "FM43",
@@ -1759,15 +1982,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why is viewing a growth mindset as merely 'trying harder with the same failed method' a common misconception?",
+    "stem": "Why is 'just try harder with the same failed method' not a true growth mindset?",
     "options": [
-      "True growth mindset guarantees instant mastery without practice.",
-      "True growth mindset avoids reflecting on past errors.",
-      "True growth mindset pairs effort with new strategies.",
-      "True growth mindset rejects mentor feedback completely."
+      "Growth pairs effort with new methods.",
+      "Growth expects fast wins on try one.",
+      "Growth avoids looking at past errors.",
+      "Growth skips advice from team leads."
     ],
-    "answer": 2,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "A real growth mindset combines steady effort with feedback and adjusted strategies when plans stall."
   },
   {
     "id": "FM44",
@@ -1778,15 +2002,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "When a manager declines her proposal, Rania thinks, 'Let me ask which two points lacked data so my next pitch wins.' Which mindset is this?",
+    "stem": "After a plan is declined, Rania asks which two data points were weak so her next pitch improves. Which mindset is this?",
     "options": [
-      "Fixed mindset taking critique as personal defeat.",
-      "Groupthink copying whatever peers pitched yesterday.",
-      "Confirmation bias rejecting every leadership concern.",
-      "Growth mindset treating critique as actionable coaching."
+      "Fixed mindset doubting her core skill.",
+      "Groupthink copying the team's first idea.",
+      "Growth mindset turning notes to action.",
+      "Confirmation bias guarding her old view."
     ],
-    "answer": 3,
-    "coaching": ""
+    "answer": 2,
+    "coaching": "",
+    "rationale": "Seeking specific gaps to improve the next pitch treats critique as fuel for growth."
   },
   {
     "id": "FM45",
@@ -1797,15 +2022,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A teammate says, 'I'm just not a tech person, so I avoid dashboard tasks.' Which mindset trap is limiting him?",
+    "stem": "Tariq says, 'I am just not a tech person,' and avoids dashboard tasks. Which mindset trap is this?",
     "options": [
-      "Fixed mindset assuming digital ability cannot grow.",
-      "Growth mindset seeking stretch dashboard practice.",
-      "High self-belief built from past tech wins.",
-      "Proactive initiative solving team reporting gaps."
+      "Growth mindset seeking fresh practice.",
+      "Fixed mindset limiting skill growth.",
+      "High self-belief from past results.",
+      "Calm resilience during system shifts."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Believing technical skill is fixed stops Tariq from practicing and building new competence."
   },
   {
     "id": "FM46",
@@ -1816,15 +2042,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How do organizations accidentally discourage growth mindsets among their workforce?",
+    "stem": "How do companies accidentally weaken a growth mindset across their teams?",
     "options": [
-      "Training managers to give specific developmental feedback.",
-      "Punishing honest learning errors and rewarding only instant wins.",
-      "Running safe pilot tests with lessons-learned reviews.",
-      "Celebrating steady skill growth alongside final metrics."
+      "Running small tests with team reviews.",
+      "Giving clear feedback on rough drafts.",
+      "Praising steady growth along the way.",
+      "Punishing honest errors during trials."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Punishing honest learning mistakes teaches staff to stay safe and avoid stretching their skills."
   },
   {
     "id": "FM47",
@@ -1835,15 +2062,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why does simply hiring employees from diverse nationalities NOT automatically produce high team performance?",
+    "stem": "Why does hiring staff from many backgrounds NOT automatically guarantee strong teamwork?",
     "options": [
-      "Varied perspectives automatically erase all communication gaps.",
-      "Multicultural hiring violates modern global trade rules.",
-      "Teams still need inclusive norms and bias awareness.",
-      "Diverse teams never share creative problem solutions."
+      "Mixed views always block fast choices.",
+      "Global teams need identical work habits.",
+      "Teams still need respect and clear norms.",
+      "New hires rarely bring helpful ideas."
     ],
     "answer": 2,
-    "coaching": ""
+    "coaching": "",
+    "rationale": "Diversity creates value only when inclusive team norms and bias awareness let everyone contribute."
   },
   {
     "id": "FM48",
@@ -1854,15 +2082,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "You assume a quiet peer from another country cannot lead, without asking. Which barrier is this?",
+    "stem": "Assuming a quiet peer from another country cannot lead, without checking, shows which barrier?",
     "options": [
-      "Deep listening to find a person's real need.",
-      "Unfair label based on group, not real facts.",
-      "Fair network building across busy work teams.",
-      "Clear SWOT check built on true work proof."
+      "Stereotyping using a broad group label.",
+      "Active listening to check real needs.",
+      "Groupthink forcing fast team agreement.",
+      "Anchoring on the first shift estimate."
     ],
-    "answer": 1,
-    "coaching": ""
+    "answer": 0,
+    "coaching": "",
+    "rationale": "Stereotyping judges an individual by a group label instead of checking their actual skills."
   },
   {
     "id": "FM49",
@@ -1873,15 +2102,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
+    "stem": "How does cultural diversity improve problem-solving when a team is led well?",
     "options": [
-      "Varied life perspectives challenge blind spots creatively.",
-      "Uniform habits spot global client needs faster.",
-      "Identical backgrounds generate wider unconventional ideas.",
-      "Cultural silos eliminate every need for dialogue."
+      "Similar views speed up final votes.",
+      "Varied views uncover hidden blind spots.",
+      "Fixed habits keep daily steps uniform.",
+      "Quiet norms cut down meeting lengths."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 1,
+    "coaching": "",
+    "rationale": "Different backgrounds bring wider perspectives that expose blind spots and spark stronger solutions."
   },
   {
     "id": "FM50",
@@ -1892,15 +2122,16 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
+    "stem": "During a cross-border port merger, which first step should a culturally aware leader model?",
     "options": [
-      "Stay calm, clarify shared norms, and welcome questions.",
-      "Favor home-office staff during every role discussion.",
-      "Hide merger updates and demand silent obedience.",
-      "Dismiss staff anxieties as weak personal complaints."
+      "Favor home-site habits in team talks.",
+      "Delay news until every role is fixed.",
+      "Keep staff quiet while rules settle.",
+      "Stay calm, set norms, and hear views."
     ],
-    "answer": 0,
-    "coaching": ""
+    "answer": 3,
+    "coaching": "",
+    "rationale": "Calm communication, shared team norms, and open questions build trust across both merging sites."
   },
   {
     "id": "MS01",
