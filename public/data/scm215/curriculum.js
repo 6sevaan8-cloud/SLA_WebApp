@@ -1849,7 +1849,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Vision 2030 Gateway Hub",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L02_Audio.wav",
       "audioMeta": null,
       "videos": [
         {
