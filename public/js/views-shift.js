@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=42';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=32';
+import { getCurriculum } from './course-loader.js?v=43';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=43';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -1193,24 +1193,73 @@ export function renderPhase1BriefingHtml(state, ses) {
     `;
   }
 
+  const showDlg = !!state.localUi['dlg_' + sc];
+  const dlgTurns = Array.isArray(ses.audioMeta?.turns) ? ses.audioMeta.turns : [];
+  const dlgHunt = Array.isArray(ses.audioMeta?.hunt) ? ses.audioMeta.hunt : [];
+  const dlgClues = Array.isArray(ses.audioMeta?.clues) ? ses.audioMeta.clues : [];
+  const dialogueCardHtml = dlgTurns.length
+    ? `<div class="card" style="background:#0F172A;color:#fff;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div>
+            <div class="kicker" style="color:#38BDF8;">💬 2-SPEAKER WORKPLACE BRIEFING &bull; ${esc(ses.corridorHub)}</div>
+            <div style="font-weight:800;font-size:1rem;margin-top:2px;">${esc(ses.audioMeta.title || ses.title)}</div>
+          </div>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+            ${
+              ses.audioFile && String(ses.audioFile).trim()
+                ? `<button type="button" class="btn ${(state.audioSpeed || 1) < 1 ? 'ok' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(0.85)">🐢 0.85x</button>
+                   <button type="button" class="btn ${(state.audioSpeed || 1) >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(1.0)">▶ 1.0x</button>`
+                : '<span class="badge badge-info" style="font-size:0.74rem;">Listen First • Read Aloud</span>'
+            }
+            <button type="button" class="btn ${showDlg ? 'warn' : 'cyan'}" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('dlg_${sc}')">${showDlg ? 'Hide Script ▲' : '💬 Read Dialogue ▼'}</button>
+          </div>
+        </div>
+        ${
+          ses.audioFile && String(ses.audioFile).trim()
+            ? `<audio id="lessonAudioPlayer" controls preload="metadata" style="width:100%;margin-top:10px;" src="${esc(ses.audioFile)}" onplay="this.playbackRate=${state.audioSpeed || 1}"></audio>`
+            : ''
+        }
+        ${
+          dlgHunt.length
+            ? `<div style="margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(56,189,248,0.13);border:1px solid rgba(56,189,248,0.35);font-size:0.84rem;color:#E0F2FE;">
+                <strong>🎯 Spot 2 Clues:</strong> 1) ${esc(dlgHunt[0])} &nbsp; 2) ${esc(dlgHunt[1] || '')}
+              </div>`
+            : ''
+        }
+        ${
+          showDlg
+            ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid #334155;font-size:0.9rem;line-height:1.55;">
+                ${dlgTurns.map((t) => `<div style="margin-bottom:5px;"><strong style="color:#38BDF8;">${esc(t.s)}:</strong> ${esc(t.t)}</div>`).join('')}
+                ${
+                  dlgClues.length
+                    ? `<div style="margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(16,185,129,0.2);border:1px solid #34D399;font-size:0.84rem;color:#ECFDF5;">
+                        <strong>✓ Clue 1:</strong> ${esc(dlgClues[0])}<br>
+                        ${dlgClues[1] ? `<strong>✓ Clue 2:</strong> ${esc(dlgClues[1])}` : ''}
+                      </div>`
+                    : ''
+                }
+              </div>`
+            : ''
+        }
+      </div>`
+    : ses.audioFile && String(ses.audioFile).trim()
+      ? `<div class="card" style="background:#0F172A;color:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+            <div>
+              <div class="kicker" style="color:#38BDF8;">🔊 LESSON AUDIO &bull; ${esc(ses.corridorHub)}</div>
+              <div style="font-weight:800;font-size:1rem;margin-top:2px;">Listen: ${esc(ses.title)}</div>
+            </div>
+            <div style="display:flex;gap:6px;align-items:center;">
+              <button type="button" class="btn ${(state.audioSpeed || 1) < 1 ? 'ok' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(0.85)">🐢 0.85x</button>
+              <button type="button" class="btn ${(state.audioSpeed || 1) >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(1.0)">▶ 1.0x</button>
+            </div>
+          </div>
+          <audio id="lessonAudioPlayer" controls preload="metadata" style="width:100%;margin-top:10px;" src="${esc(ses.audioFile)}" onplay="this.playbackRate=${state.audioSpeed || 1}"></audio>
+        </div>`
+      : '';
+
   const extraStudyHtml = `
-    ${
-      ses.audioFile && String(ses.audioFile).trim()
-        ? `<div class="card" style="background:#0F172A;color:#fff;">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-        <div>
-          <div class="kicker" style="color:#38BDF8;">🔊 LESSON AUDIO &bull; ${esc(ses.corridorHub)}</div>
-          <div style="font-weight:800;font-size:1rem;margin-top:2px;">Listen: ${esc(ses.title)}</div>
-        </div>
-        <div style="display:flex;gap:6px;align-items:center;">
-          <button type="button" class="btn ${(state.audioSpeed || 1) < 1 ? 'ok' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(0.85)">🐢 0.85x</button>
-          <button type="button" class="btn ${(state.audioSpeed || 1) >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(1.0)">▶ 1.0x</button>
-        </div>
-      </div>
-      <audio id="lessonAudioPlayer" controls preload="metadata" style="width:100%;margin-top:10px;" src="${esc(ses.audioFile)}" onplay="this.playbackRate=${state.audioSpeed || 1}"></audio>
-    </div>`
-        : ''
-    }
+    ${dialogueCardHtml}
 
     ${videosHtml}
   `;
@@ -1413,7 +1462,7 @@ export function renderPhase1BriefingHtml(state, ses) {
                 ? `<div class="ar-rtl" style="margin-top:10px;padding-top:10px;border-top:1px solid #A7F3D0;">
                     <p style="margin:0 0 6px;font-weight:700;color:#064E3B;">💡 الفكرة الرئيسية: ${esc(ar.bigIdea)}</p>
                     <ul style="margin:0;padding-right:20px;">
-                      ${(ar.points || []).map((pt) => `<li>${esc(pt)}</li>`).join('')}
+                      ${(ar.points || []).map((pt) => `<li>${typeof pt === 'string' ? esc(pt) : `${esc(pt?.ar || '')}${pt?.en ? ` (${esc(pt.en)})` : ''}`}</li>`).join('')}
                     </ul>
                   </div>`
                 : ''
@@ -1452,9 +1501,25 @@ export function renderPhase2SimulatorHtml(state, ses) {
   const simType = sim.simType || '';
   const cleanBase = String(sim.baselineLabel || '').replace(/^(Old Way:\s*)+/i, '').trim();
 
-  if (simType === 'dispatch_planner' || simType === 'robot_cell' || simType === 'boardroom_sim') {
+  if (simType === 'dispatch_planner' || simType === 'robot_cell' || simType === 'boardroom_sim' || simType === 'hse_control_room') {
     const cfg =
-      simType === 'dispatch_planner'
+      simType === 'hse_control_room'
+        ? {
+            kicker: 'STEP 2 • HSE CONTROL ROOM',
+            icon: '🛡️',
+            accent: 'accent-warn',
+            border: 'var(--warn)',
+            headerBg: 'linear-gradient(135deg,#0F172A,#B45309)',
+            btnText: '🛡️ Test Control Room Decisions',
+            btnCls: 'btn warn lg',
+            metaLabel: 'SAUDI HSE CONTROL ROOM',
+            gauges: [
+              { label: 'Worker Protection', val: res ? Math.min(100, res.slaPct + (res.rightSwitches === 3 ? 2 : -4)) : 0, color: '#10B981' },
+              { label: 'Legal & ISO Compliance', val: res ? res.slaPct : 0, color: '#0284C7' },
+              { label: 'Safety ROI & Hub Uptime', val: res ? Math.max(44, res.slaPct - 2) : 0, color: '#D97706' }
+            ]
+          }
+        : simType === 'dispatch_planner'
         ? {
             kicker: 'STEP 2 • DISPATCH DESK',
             icon: '🚢',
@@ -1521,12 +1586,23 @@ export function renderPhase2SimulatorHtml(state, ses) {
           }
         </div>
 
+        <div style="margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#F0F9FF;border-left:4px solid #0284C7;font-size:0.86rem;color:#0C4A6E;">
+          <strong>🎯 Your Goal:</strong> Pick the best decision in all ${sim.controls.length} boxes and score ${sim.controls.length}/${sim.controls.length}.
+        </div>
+
         <div class="grid-3" style="margin-top:8px;">
           ${sim.controls
             .map(
-              (ctrl, ci) => `
-            <div class="mini-card" style="background:#fff;border-top:4px solid ${cfg.border};">
-              <div style="font-weight:800;margin-bottom:8px;font-size:0.92rem;">${esc(ctrl.label)}</div>
+              (ctrl, ci) => {
+                const isRight = res ? picks[ci] === ctrl.best : null;
+                const bdr = res ? (isRight ? '#10B981' : '#EF4444') : cfg.border;
+                const bg = res ? (isRight ? '#ECFDF5' : '#FEF2F2') : '#fff';
+                return `
+            <div class="mini-card" style="background:${bg};border-top:4px solid ${bdr};">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;margin-bottom:8px;">
+                <div style="font-weight:800;font-size:0.92rem;">${esc(ctrl.label)}</div>
+                ${res ? `<span class="badge ${isRight ? 'badge-ok' : 'badge-err'}" style="white-space:nowrap;">${isRight ? '✅ Right' : '❌ Check'}</span>` : ''}
+              </div>
               ${ctrl.opts
                 .map(
                   (opt, oi) => `
@@ -1537,7 +1613,8 @@ export function renderPhase2SimulatorHtml(state, ses) {
                 )
                 .join('')}
             </div>
-          `
+          `;
+              }
             )
             .join('')}
         </div>
@@ -1684,6 +1761,7 @@ export function renderPhase2SimulatorHtml(state, ses) {
  * STEP 3: Calm Single-Column Smartphone Team Card (Dynamic Online-Only Jigsaw)
  */
 export function renderPhase3JigsawHtml(state, ses) {
+  const sc = ses.code;
   const jg = ses.liveJigsaw;
   const room = state.roomDoc;
   const isTeacher = state.isTeacher;
@@ -1940,30 +2018,44 @@ export function renderPhase3JigsawHtml(state, ses) {
     `;
   }
 
+  const showOpenKey = !!state.localUi['jg_rev_' + sc];
+  const showOpenTwist = !!state.localUi['jg_tw_' + sc];
+  const soloDecPick = state.labState['jg_sdec_' + sc];
+
   return `
     ${teacherJigsawHtml}
     ${twistBannerHtml}
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
         <div>
-          <div class="kicker">TEAM CARDS</div>
+          <div class="kicker">OPEN SIDE-BY-SIDE PAIR &amp; SOLO MISSION &bull; ${esc(getStageSlideRange(ses, 'JIGSAW'))}</div>
           <h2 style="margin:2px 0;font-size:1.18rem;">🤝 ${esc(jg.title)}</h2>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          ${jg.twist ? `<button type="button" class="btn warn" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('jg_tw_${esc(sc)}')">${showOpenTwist ? 'Hide Live Twist' : '⚡ Live Twist'}</button>` : ''}
           <button type="button" class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.resetJigsawLocal('${esc(sc)}')">↺ Reset</button>
-          <button class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('jg_rev_${ses.code}')">
-            ${state.localUi['jg_rev_' + ses.code] ? 'Hide Key' : 'Show Key'}
+          <button class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('jg_rev_${esc(sc)}')">
+            ${showOpenKey ? 'Hide Key' : 'Show Key'}
           </button>
         </div>
       </div>
       <div style="padding:8px 12px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:8px;margin-bottom:10px;font-size:0.88rem;">
-        <strong>🎯 Goal:</strong> ${esc(jg.mission)}<br>
+        <strong>🎯 Your Goal:</strong> ${esc(jg.mission)}<br>
         <strong>📝 Paper:</strong> ${esc(jg.paperGoal)}
       </div>
+      ${
+        showOpenTwist && jg.twist
+          ? `<div style="margin-bottom:10px;padding:10px 12px;border-radius:9px;background:#FFFBEB;border:1.5px solid #F59E0B;font-size:0.88rem;font-weight:700;color:#92400E;">
+              ⚡ ${esc(jg.twist)}
+            </div>`
+          : ''
+      }
       <div class="grid-2" style="gap:10px;">
         ${jg.roles
-          .map(
-            (r) => `
+          .map((r, ri) => {
+            const vk = `jg_sver_${sc}_${ri}`;
+            const vPick = state.labState[vk];
+            return `
           <div class="mini-card" style="background:#fff;border-top:4px solid ${esc(r.color)};">
             <span class="badge badge-info">${esc(r.badge)}</span>
             <h3 style="margin:5px 0 6px;font-size:0.98rem;">${esc(r.title)}</h3>
@@ -1977,18 +2069,55 @@ export function renderPhase3JigsawHtml(state, ses) {
                   </div>`
                 : ''
             }
+            ${
+              Array.isArray(r.verifyOptions) && r.verifyOptions.length
+                ? `<div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--bdr);">
+                    <div style="font-size:0.82rem;font-weight:800;margin-bottom:5px;color:var(--navy);">👆 Quick Check: ${esc(r.verifyPrompt)}</div>
+                    ${r.verifyOptions
+                      .map((vo, vi) => {
+                        let cls = 'opt-btn';
+                        if (vPick !== undefined || showOpenKey) {
+                          if (vi === r.verifyAns) cls += ' correct';
+                          else if (vi === vPick) cls += ' wrong';
+                        }
+                        return `<button type="button" class="${cls}" style="padding:6px 9px;font-size:0.81rem;" onclick="window.AIS.tapLabChoice('${vk}', ${vi})"><strong>${String.fromCharCode(65 + vi)})</strong> ${esc(vo)}</button>`;
+                      })
+                      .join('')}
+                  </div>`
+                : ''
+            }
           </div>
-        `
-          )
+        `;
+          })
           .join('')}
       </div>
       ${
-        state.localUi['jg_rev_' + ses.code]
-          ? `<div style="margin-top:12px;padding:12px 14px;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:10px;font-size:0.9rem;">
-              <strong>✓ Best Team Plan:</strong> ${esc(jg.decisions[jg.bestDecision])}
+        Array.isArray(jg.decisions) && jg.decisions.length
+          ? `<div style="margin-top:12px;padding:12px;background:#F8FAFC;border:1px solid var(--bdr);border-radius:10px;">
+              <div style="font-weight:800;font-size:0.92rem;margin-bottom:6px;color:var(--navy);">🔓 Final Decision — Pick the Strongest Safety Plan:</div>
+              ${jg.decisions
+                .map((d, di) => {
+                  let cls = 'opt-btn';
+                  if (soloDecPick !== undefined || showOpenKey) {
+                    if (di === jg.bestDecision) cls += ' correct';
+                    else if (di === soloDecPick) cls += ' wrong';
+                  }
+                  return `<button type="button" class="${cls}" onclick="window.AIS.tapLabChoice('jg_sdec_${sc}', ${di})"><strong>Plan ${di + 1}:</strong> ${esc(d)}</button>`;
+                })
+                .join('')}
+              ${
+                soloDecPick !== undefined || showOpenKey
+                  ? `<div style="margin-top:8px;font-size:0.86rem;font-weight:700;color:${soloDecPick === jg.bestDecision || showOpenKey ? '#065F46' : '#991B1B'};">
+                      ${soloDecPick === jg.bestDecision || showOpenKey ? '✅ Best Plan:' : '❌ Check Best Plan:'} ${esc(jg.decisions[jg.bestDecision])}
+                    </div>`
+                  : ''
+              }
             </div>`
           : ''
       }
+    </div>
+    <div style="text-align:right;margin-bottom:16px;">
+      <button class="btn cyan lg" onclick="window.AIS.goPhase('DELIVERABLE')">Next: Step 4 (Exit Check) →</button>
     </div>
   `;
 }
@@ -2016,17 +2145,21 @@ export function renderPhase4DeliverableHtml(state, ses) {
     .filter(Boolean);
   const showOptionalNote = !!state.localUi['opt_note_' + sc] || draft.length > 0;
 
-  const milestoneBanner = ses.projectMilestone
+  const pmObj =
+    typeof ses.projectMilestone === 'string'
+      ? { tag: `${sc} Milestone`, title: 'Practical Project Step (0T/20P)', instructions: ses.projectMilestone }
+      : ses.projectMilestone;
+  const milestoneBanner = pmObj
     ? `
       <div class="card accent-purple">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
           <div>
-            <div class="kicker" style="color:var(--purple);">🏆 20-MARK TEAM PROJECT STEP &bull; ${esc(ses.projectMilestone.tag)}</div>
-            <h2 style="margin:3px 0;font-size:1.15rem;">${esc(ses.projectMilestone.title)}</h2>
-            <p style="margin:0;font-size:0.9rem;color:var(--muted);">${esc(ses.projectMilestone.instructions)}</p>
+            <div class="kicker" style="color:var(--purple);">🏆 20-MARK PRACTICAL PROJECT (0T/20P) &bull; ${esc(pmObj.tag)}</div>
+            <h2 style="margin:3px 0;font-size:1.15rem;">${esc(pmObj.title)}</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--muted);">${esc(pmObj.instructions)}</p>
           </div>
           <button class="btn purple lg" onclick="window.AIS.switchMainTab('PROJECT')">
-            🏗️ Open Team Project →
+            🏗️ Open Project →
           </button>
         </div>
       </div>

@@ -1642,9 +1642,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "simTitle": "Riyadh Packing Line Ergo & Barrier Check",
       "simWinningSwitches": [
-        "1. Table Height Fix Pickers bend forward all shift over a low fixed packing bench.: \"Fit adjustable lift workbenches\"",
-        "2. Heavy Box Move A team carries 35 kg parcels ten meters from pallets to the belt.: \"Add gravity rollers and sack trucks\"",
-        "3. Swiss-Cheese Hole Night supervisors skip belt guard checks during peak Saudi orders.: \"Lock checks into shift start signoff\""
+        "1. Low Packing Bench — Pickers stoop all shift: \"Fit adjustable lift workbenches\"",
+        "2. Heavy 35 kg Parcels — Ten-meter manual carry: \"Add gravity rollers and sack trucks\"",
+        "3. Swiss-Cheese Gap — Skipped night guard checks: \"Lock checks into shift start signoff\""
       ],
       "simTrapDebrief": "Never rely on belts, signs, or rushing when a physical table or roller fix removes the hazard.",
       "simGoodOutcome": "Bench height, rollers, and shift signoff break the domino chain and cut back-strain claims across Zone C.",
@@ -1879,9 +1879,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Hazmat Depot",
       "simTitle": "Jubail Tank Bay & Control Desk Safety Gate",
       "simWinningSwitches": [
-        "1. Tank Gas Check A contractor needs to scrub residue inside a closed tank.: \"Log multi-gas test and vent air\"",
-        "2. PUWER Guard Repair A strapping machine door interlock trips often and slows output.: \"Fix the interlock before restart\"",
-        "3. DSE Screen Height A dispatch clerk reports neck pain after looking down all shift.: \"Raise screen top to eye level\""
+        "1. Closed Tank Scrub — Before any crew enters: \"Log multi-gas test and vent air\"",
+        "2. Tripping Door Switch — Strapping guard slows line: \"Fix the interlock before restart\"",
+        "3. Dispatcher Neck Pain — Screen sits too low: \"Raise screen top to eye level\""
       ],
       "simTrapDebrief": "Never rush a confined space hatch or bypass a guard latch to save ten minutes of downtime.",
       "simGoodOutcome": "Tank air stays safe, PUWER guards trip on opening, and dispatchers work without neck or eye strain.",
@@ -2116,9 +2116,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Hazmat Depot",
       "simTitle": "Jubail Hazmat Receiving & Storage Bay",
       "simWinningSwitches": [
-        "1. Unmarked Bottle A mechanic decants clear solvent into an empty water bottle.: \"Label with full GHS hazard info\"",
-        "2. Drum Segregation Strong acid drums arrive next to caustic soda drums on dock 3.: \"Split into separate bunded bays\"",
-        "3. SDS Quick Lookup Acid splashes on a helper's forearm while connecting a hose.: \"Check SDS Section 4 and flush\""
+        "1. Unmarked Water Bottle — Mechanic decants clear solvent: \"Label with full GHS hazard info\"",
+        "2. Dock 3 Arrival — Acid sits beside caustic soda: \"Split into separate bunded bays\"",
+        "3. Acid Forearm Splash — Urgent SDS lookup: \"Check SDS Section 4 and flush\""
       ],
       "simTrapDebrief": "Never store chemicals inside food or drink bottles or mix acid and alkali drums on one pallet.",
       "simGoodOutcome": "Containers stay clearly labeled, incompatible chemicals stay isolated, and crews act fast with SDS Section 4.",
@@ -2353,9 +2353,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Yanbu Refinery Logistics Yard",
       "simTitle": "Yanbu Drum Filling & Gas-Monitor Station",
       "simWinningSwitches": [
-        "1. Drain Protection A solvent hose drips three meters uphill from a rain drain.: \"Seal the drain with a rubber mat\"",
-        "2. Gas Meter Check The handheld 4-gas detector shows an expired bump-test sticker.: \"Bump-test the sensor before use\"",
-        "3. LEV Hood Distance Workers still smell solvent at the decanting bench despite LEV.: \"Move the capture hood near source\""
+        "1. Uphill Solvent Drip — Three meters from storm drain: \"Seal the drain with a rubber mat\"",
+        "2. Handheld 4-Gas Meter — Expired bump-test tag: \"Bump-test the sensor before use\"",
+        "3. Bench Fume Odor — LEV hood sits too far: \"Move the capture hood near source\""
       ],
       "simTrapDebrief": "Never hose a chemical spill into a storm drain or trust a gas meter with a failed bump-test.",
       "simGoodOutcome": "Drains stay protected, gas alarms fire reliably, LEV captures fumes at the bench, and 5-Whys ends repeat spills.",
@@ -2590,9 +2590,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "Jeddah Port Integrated Midterm Clinic",
       "simWinningSwitches": [
-        "1. Audit Trail Gap Night supervisors sign blank checklists before shifts begin.: \"Verify live checks with times\"",
-        "2. Heat & Hygiene Two yard spotters feel dizzy during a humid 44°C port afternoon.: \"Move to shade and cool water\"",
-        "3. RCA Follow-Up A chemical drum slips off a bent pallet onto concrete dock 7.: \"Fix pallet rules with 5-Whys\""
+        "1. Audit Trail Gap — Pre-signed blank night sheets: \"Verify live checks with times\"",
+        "2. Midday 45°C Yard — Heavy unloading at 1:00 PM: \"Move to shade and cool water\"",
+        "3. Broken Belt Guard — Urgent order waiting: \"Fix pallet rules with 5-Whys\""
       ],
       "simTrapDebrief": "Strong HSE teams never treat Units 1–5 separately; every chemical leak also tests leadership, health, and logs.",
       "simGoodOutcome": "You passed the integrated Units 1–5 clinic: legal logs, worker health, guarding, and hazmat controls all align.",
@@ -2754,12 +2754,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Sudair Distribution Center",
       "simTitle": "HSE Control Room — Sudair Maturity & Contractor Audit",
       "simWinningSwitches": [
-        "1. Gap Priority Choice Your gap analysis flags missing rack guards, outdated lobby posters, and unsigned meeting notes. Pick first action: \"Install missing rack guards\"",
-        "2. SOP Revision Control Forklift battery charging procedures changed today. How should you roll out the new SOP version?: \"Swap printed floor binders\"",
-        "3. Subcontractor Oversight Your approved vendor hires an unvetted subcontractor for high-bay lighting repair. What do you do?: \"Vet subcontractor records\""
+        "1. Unvetted Welding Vendor — Arrives with zero RAMS: \"Install missing rack guards\"",
+        "2. Outdated Wall SOP — Two conflicting sheets posted: \"Swap printed floor binders\"",
+        "3. 14-Item Gap List — Choosing your first fix: \"Vet subcontractor records\""
       ],
-      "simTrapDebrief": "Review the red switch for L11 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Sudair Distribution Center.",
+      "simTrapDebrief": "Admitting unvetted contractors or leaving obsolete SOP sheets on stations invites severe compliance and injury failures.",
+      "simGoodOutcome": "Sudair Hub advances toward Interdependent maturity with risk-ranked gap closure, version-controlled SOPs, and strict contractor vetting.",
       "jigsawTitle": "Sudair Mezzanine Expansion Gate Check",
       "jigsawRoles": [
         "1 • Partner A (HSE Coordinator): The vendor submitted a generic RAMS copied from a retail mall job. It does not mention active forklifts or overhead fire sprinklers at Sudair.",
@@ -2917,12 +2917,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Yanbu Refinery Logistics Yard",
       "simTitle": "HSE Control Room — Yanbu PTW Desk",
       "simWinningSwitches": [
-        "1. SIMOPS Board Check Contractors request welding on Rack B while spray-painting crews coat drums 5 meters away. What is your call?: \"Separate jobs by time\"",
-        "2. Permit Board Display A permit is signed in the gate office. Where must active copies sit before cutting starts?: \"At PTW board & worksite\"",
-        "3. Linked Energy Isolation Electricians seek to open a 480V conveyor panel inside a dusty bay. Which certificate attaches?: \"LOTO isolation sheet\""
+        "1. Bay 6 SIMOPS Clash — Welding beside open solvent: \"Separate jobs by time\"",
+        "2. Self-Signed Permit — Foreman tries to issue own PTW: \"At PTW board & worksite\"",
+        "3. 480V Panel Entry — Required linked certificate: \"LOTO isolation sheet\""
       ],
-      "simTrapDebrief": "Review the red switch for L12 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Yanbu Refinery Logistics Yard.",
+      "simTrapDebrief": "Allowing self-issued permits or simultaneous sparks near open solvents turns routine maintenance into catastrophic fire risk.",
+      "simGoodOutcome": "Yanbu Yard prevents ignition and shock by separating PTW authorities, staggering SIMOPS tasks, and linking LOTO certificates.",
       "jigsawTitle": "Yanbu Bay 6 SIMOPS Conflict",
       "jigsawRoles": [
         "1 • Partner A (Area Authority): At 09:00, Team 1 plans to decant flammable degreaser drums into smaller totes along the south wall of Bay 6.",
@@ -3080,12 +3080,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Construction Yard",
       "simTitle": "HSE Control Room — NEOM Shift Handover & PTW Control",
       "simWinningSwitches": [
-        "1. Copy-Paste Request A foreman submits yesterday permit PDF with only the date edited. What is your next move?: \"Reject and inspect anew\"",
-        "2. Language Barrier Check New steel fixers nod during the Arabic/English PTW brief, but look unsure about fire alarms. How do you respond?: \"Use icons & teach-back\"",
-        "3. Late Close-Out Return Welding finished 30 minutes early, so the contractor drove away without signing off the permit. What now?: \"Check zone then cancel\""
+        "1. Copy-Paste Permit — Yesterday's PDF with edited date: \"Reject and inspect anew\"",
+        "2. Unsure Multilingual Crew — Quiet nods on fire rules: \"Use icons & teach-back\"",
+        "3. Unsigned Early Departure — Vendor left before close-out: \"Check zone then cancel\""
       ],
-      "simTrapDebrief": "Review the red switch for L13 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at NEOM Construction Yard.",
+      "simTrapDebrief": "Desk-signed copy-paste permits and unverified close-outs leave live energy and unguarded machinery exposed.",
+      "simGoodOutcome": "NEOM Yard defeats tick-box habits through live site walks, teach-back checks, and verified physical permit close-out.",
       "jigsawTitle": "NEOM Night-Shift Handover Crisis",
       "jigsawRoles": [
         "1 • Partner A (Day Supervisor): The active permit expires at 17:00. Day crew already worked 11 hours straight in summer heat and wants to wrap up quickly.",
@@ -3243,12 +3243,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Airport Cargo Hub",
       "simTitle": "HSE Control Room — KKIA Cargo Leadership Coaching",
       "simWinningSwitches": [
-        "1. Toolbox Talk Style Ramp loaders stay quiet and glance at phones during morning huddles. How do you redesign the 7-minute talk?: \"Ask crew to spot risks\"",
-        "2. Reporting Follow-Through A loader logged a broken dock light four days ago and heard nothing back. What should you do today?: \"Fix light and thank him\"",
-        "3. Reckless vs Honest Error A veteran driver texts while reversing through a blind cone zone despite two prior talks. Pick the Just Culture step: \"Apply fair sanction now\""
+        "1. Quiet Morning Huddle — Loaders glance at phones: \"Ask crew to spot risks\"",
+        "2. Four-Day Broken Light — Loader heard zero follow-up: \"Fix light and thank him\"",
+        "3. Repeat Reversing Texter — Just Culture response: \"Apply fair sanction now\""
       ],
-      "simTrapDebrief": "Review the red switch for L14 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at King Khalid Airport Cargo Hub.",
+      "simTrapDebrief": "Ignoring reported hazards or treating reckless repeat violations the same as honest slips destroys frontline safety culture.",
+      "simGoodOutcome": "King Khalid Cargo Hub builds trust through interactive 7-minute talks, visible hazard fixes, and fair Just Culture boundaries.",
       "jigsawTitle": "KKIA Night-Ramp Silence Diagnosis",
       "jigsawRoles": [
         "1 • Partner A (Night Ramp Lead): Last month, one loader was shouted at in front of 20 peers after reporting a small pallet-jack oil leak right before takeoff.",
@@ -3406,12 +3406,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "simTitle": "HSE Control Room — Riyadh Hub Crisis & Change Desk",
       "simWinningSwitches": [
-        "1. First 10-Min Message Emergency crews are checking Zone D smoke. Staff await direction at Muster Point B. What goes out first?: \"Facts & next update time\"",
-        "2. Handling Change Pushback Night pickers complain new helmet chin-straps feel hot and slow work. Pick the smartest rollout move: \"Pilot two lighter models\"",
-        "3. Campaign Success Metric How do you prove your 4-week Eyes Up in Aisles phone-free campaign succeeded?: \"Track weekly spot audits\""
+        "1. First 10-Min Alert — Crews checking Zone D smoke: \"Facts & next update time\"",
+        "2. Hot Chin-Strap Pushback — Night pickers resist gear: \"Pilot two lighter models\"",
+        "3. Four-Week Aisle Campaign — Proving real behavior change: \"Track weekly spot audits\""
       ],
-      "simTrapDebrief": "Review the red switch for L15 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
+      "simTrapDebrief": "Speculating during an emergency or forcing untested gear changes without floor feedback fuels rumors and workarounds.",
+      "simGoodOutcome": "Riyadh Hub calms emergencies with one factual spokesperson and wins lasting rule adoption through crew-tested pilots.",
       "jigsawTitle": "Riyadh Zone D Smoke Rumor Response",
       "jigsawRoles": [
         "1 • Partner A (Incident Commander): Civil Defense confirmed no flames remain and zero injuries occurred, but air-quality clearance takes another 45 minutes.",
@@ -3569,12 +3569,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Cold Chain Depot",
       "simTitle": "HSE Control Room — Dammam KPI Dashboard Review",
       "simWinningSwitches": [
-        "1. TRIR Scope Check A picker stitches a hand cut at a clinic and returns on light desk duty. Does this enter TRIR?: \"Record in TRIR metrics\"",
-        "2. Trend Window Choice Cold-room slips dipped to zero in February alone. How should you brief executives?: \"Check 12-month trend\"",
-        "3. Pareto Focus Action Dashboard shows 65% of near-misses involve frost buildup at Dock 3 air curtains. What comes next?: \"Fix Dock 3 air curtain\""
+        "1. Stitched Hand Cut + Light Duty — Does it enter TRIR?: \"Record in TRIR metrics\"",
+        "2. One Quiet February — Briefing the executive board: \"Check 12-month trend\"",
+        "3. 65% Dock 3 Frost Near-Misses — Pareto priority fix: \"Fix Dock 3 air curtain\""
       ],
-      "simTrapDebrief": "Review the red switch for L16 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Dammam Cold Chain Depot.",
+      "simTrapDebrief": "Hiding restricted-work injuries or celebrating single-month dips masks recurring hazards until a major injury hits.",
+      "simGoodOutcome": "Dammam Depot tracks honest TRIR rates, rolling 12-month trends, and Pareto engineering fixes on its top hazard source.",
       "jigsawTitle": "Dammam Perfect Quarter Red Flag",
       "jigsawRoles": [
         "1 • Partner A (Clinic Nurse): First-aid log shows 14 bandage visits for minor cuts and 2 employees told to take unpaid rest days rather than official sick leave.",
@@ -3732,12 +3732,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "HSE Control Room: Port Audit Simulation",
       "simWinningSwitches": [
-        "1. Audit Sample Selection The yard boss offers five clean Monday files. How do you pick your audit sample?: \"Sample night shifts and random logs\"",
-        "2. Grading a Missing Brake Log Three quay cranes operated for a week with zero daily brake checks signed. How do you grade this?: \"Raise a Major NC with hold tag\"",
-        "3. Verifying CAPA Closure Maintenance sends an email claiming the crane brake checklist issue is solved. What closes the CAPA?: \"Inspect signed logs on Berth 4\""
+        "1. Audit Sample Choice — Boss offers five clean files: \"Sample night shifts and random logs\"",
+        "2. Week of Unsigned Crane Brakes — Grading the NC: \"Raise a Major NC with hold tag\"",
+        "3. Email Claiming Fix Done — Closing the crane CAPA: \"Inspect signed logs on Berth 4\""
       ],
-      "simTrapDebrief": "Review the red switch for L17 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Jeddah Islamic Port.",
+      "simTrapDebrief": "Accepting cherry-picked files or closing CAPAs on email promises leaves critical crane defects unfixed.",
+      "simGoodOutcome": "Jeddah Port runs credible internal audits through unbiased night sampling, accurate Major NC grading, and floor-verified CAPAs.",
       "jigsawTitle": "Berth 4 Audit Finding Dispute",
       "jigsawRoles": [
         "1 • Partner A (Lead Internal Auditor): I spotted three expired lifting slings tucked behind the Berth 4 tool rack during the night walk.",
@@ -3895,12 +3895,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "simTitle": "HSE Control Room: Evacuation Drill Lab",
       "simWinningSwitches": [
-        "1. Warden Sweep Order The siren starts in Zone D. What should the floor fire warden do before leaving?: \"Sweep restrooms and close doors\"",
-        "2. Muster Point Choice Black smoke drifts east across Car Park A. Where do you send evacuees?: \"Move everyone to upwind Gate B\"",
-        "3. Missing Visitor Action Badge roll call shows one guest courier is missing. What is the ERT lead's next move?: \"Alert Civil Defense with last zone\""
+        "1. Zone D Siren Sounds — Fire warden sweep rule: \"Sweep restrooms and close doors\"",
+        "2. Smoke Over Car Park A — Selecting muster point: \"Move everyone to upwind Gate B\"",
+        "3. Missing Guest Courier — ERT roll-call action: \"Alert Civil Defense with last zone\""
       ],
-      "simTrapDebrief": "Review the red switch for L18 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
+      "simTrapDebrief": "Routing staff downwind into smoke or sending untrained coworkers back inside endangers multiple lives.",
+      "simGoodOutcome": "Riyadh Hub evacuates cleanly via swift zone sweeps, upwind muster routing, and immediate missing-person handover to Civil Defense.",
       "jigsawTitle": "Zone D Blocked Exit & Fire Load Alert",
       "jigsawRoles": [
         "1 • Partner A (Fire Warden): Fourteen stacked cardboard bales sit one meter from the battery charging wall.",
@@ -4058,12 +4058,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Airport Cargo Hub",
       "simTitle": "HSE Control Room: Cargo Electrical Lab",
       "simWinningSwitches": [
-        "1. Two-Worker Lockout Rule Tech A and Tech B both enter Belt 3 at once. How should they lock the isolator?: \"Each adds a personal lock on hasp\"",
-        "2. Failed Trip Test Button Pressing the quarterly test button on the ramp panel fails to trip power. What next?: \"Tag circuit out and alert tech\"",
-        "3. Post-Flash Panel Restart Smoke cleared from Belt 3's control cabinet after an arc trip. When can power return?: \"Only after root-cause repair proof\""
+        "1. Two Techs in Belt 3 — Personal LOTO padlock rule: \"Each adds a personal lock on hasp\"",
+        "2. Failed Quarterly RCD Test — Ramp panel won't trip: \"Tag circuit out and alert tech\"",
+        "3. Scorched Control Cabinet — Before restoring power: \"Only after root-cause repair proof\""
       ],
-      "simTrapDebrief": "Review the red switch for L19 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at King Khalid Airport Cargo Hub.",
+      "simTrapDebrief": "Sharing one padlock, running circuits with dead RCD trips, or resetting burned breakers without fault repair invites fatal shock.",
+      "simGoodOutcome": "Airport Cargo Hub prevents shock and unexpected startup with multi-lock LOTO hasps, working RCD trips, and post-fault root fixes.",
       "jigsawTitle": "Belt 3 Midnight Jam & LOTO Conflict",
       "jigsawRoles": [
         "1 • Partner A (Lead Electrician): I have not yet run a try-start test or checked the residual capacitor bank.",
@@ -4221,12 +4221,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Hazmat Depot",
       "simTitle": "HSE Control Room: Jubail Eco-Audit Lab",
       "simWinningSwitches": [
-        "1. Waste Manifest Mismatch The hauler's manifest lists 8 oil drums, yet 10 sit on the loading scale. What do you do?: \"Hold load and fix manifest codes\"",
-        "2. Stormwater Drain Shield Rainwater runoff approaches an open chemical wash bay near the sea culvert. First move?: \"Place drain mats and pump waste out\"",
-        "3. PDCA Act Decision Three small drum leaks hit the same dock in Q3. Which ISO 14001 Act fix lasts?: \"Fit sealed pump transfer nozzles\""
+        "1. Manifest Count Mismatch — 8 listed vs 10 oil drums: \"Hold load and fix manifest codes\"",
+        "2. Storm Runoff Near Wash Bay — Protecting sea culvert: \"Place drain mats and pump waste out\"",
+        "3. Three Q3 Dock Leaks — Lasting ISO 14001 Act fix: \"Fit sealed pump transfer nozzles\""
       ],
-      "simTrapDebrief": "Review the red switch for L20 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Jubail Hazmat Depot.",
+      "simTrapDebrief": "Releasing unmanifested hazardous drums or letting chemical wash water enter storm drains triggers severe environmental liability.",
+      "simGoodOutcome": "Jubail Depot upholds ISO 14001 compliance by halting mismatched manifests, sealing storm culverts, and engineering out repeat leaks.",
       "jigsawTitle": "Leaking Corrosive Drum & Hauler Audit",
       "jigsawRoles": [
         "1 • Partner A (Environmental Coordinator): Soil near the concrete edge is bubbling and sits eight meters from an open drain.",
@@ -4384,12 +4384,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "simTitle": "HSE Control Room: Boardroom Pitch Sim",
       "simWinningSwitches": [
-        "1. ESG Leading Indicator The CFO asks for one forward-looking ESG metric for next quarter. Which fits best?: \"Monthly LED and solar kWh savings\"",
-        "2. AIE Scope After Burst A reach-truck hose bursts outdoors, spraying 40L of hydraulic oil. What defines AIE?: \"Soil, drain, and air harm created\"",
-        "3. Pitch Sequencing Choice You have five minutes with the CEO. How should you order Zones A–D in your pitch?: \"Lead with critical life-risk fixes\""
+        "1. Forward ESG Metric — Best leading indicator for CFO: \"Monthly LED and solar kWh savings\"",
+        "2. 40 L Outdoor Oil Burst — Defining full AIE scope: \"Soil, drain, and air harm created\"",
+        "3. Five-Minute CEO Pitch — Ordering Zones A–D fixes: \"Lead with critical life-risk fixes\""
       ],
-      "simTrapDebrief": "Review the red switch for R02 and re-check the core safety hierarchy.",
-      "simGoodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
+      "simTrapDebrief": "Pitching low-risk cosmetic fixes ahead of life-critical hazards or ignoring drain runoff weakens executive and regulator trust.",
+      "simGoodOutcome": "Riyadh Hub unites leading ESG metrics, thorough air-soil-water AIE reviews, and risk-prioritized 5×5 CAPA investments.",
       "jigsawTitle": "FastBox Executive Pitch Rehearsal",
       "jigsawRoles": [
         "1 • Partner A (Governance Advisor): The board wants proof that audit findings reach directors without hiding red flags.",

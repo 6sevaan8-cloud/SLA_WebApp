@@ -1,13 +1,13 @@
 /**
  * HSE215 — Health, Safety, and Environment
- * 22 Live Classroom Sessions, Bespoke HSE Labs, Arcade & Bilingual Glossary
+ * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
  */
 
 export const CURRICULUM = {
   "courseCode": "HSE215",
   "courseName": "Health, Safety, and Environment",
   "cohortTag": "C16 HSE215 • Solo & Team Ready",
-  "assessmentSplit": "Midterm 40% • Practical Project 20% (0T/20P) • Final 40% (or syllabus-aligned)",
+  "assessmentSplit": "Midterm 40% (10T/30P) • Practical Project 20% (0T/20P) • Final 40% (15T/25P)",
   "studyGuidePdf": "assets/docs/HSE215_Student_Study_Guide.pdf",
   "simTabLabel": "2. HSE Control Room",
   "projectTools": [
@@ -25,7 +25,10 @@ export const CURRICULUM = {
     "Spill Containment Kit"
   ],
   "languages": [
-    ["ar", "العربية (Arabic)"]
+    [
+      "ar",
+      "العربية (Arabic)"
+    ]
   ],
   "glossary": {
     "ISO 14001": {
@@ -385,26 +388,62 @@ export const CURRICULUM = {
     {
       "id": "ZONE_A",
       "title": "Zone A: Outdoor Inbound Yard",
+      "hub": "Riyadh Smart Fulfillment Hub",
       "summary": "Zone A: Outdoor Inbound Yard (July 46°C, 35 kg manual lifting, no shade/water, reversing trucks, no walkways)",
-      "hub": "Riyadh Smart Fulfillment Hub"
+      "painSummary": "July 46°C midday yard unloading with 35 kg manual lifting, zero shaded water stations, and reversing trucks sharing pedestrian paths.",
+      "suggestedColumns": "Hazard | Zone | L×S Score | Hierarchy Control | Action Owner | Target Date",
+      "suggestedRisk": "Enforce 12:00–15:00 sun ban + cooled tent, add TILE scissor/conveyor lifts, and bolt steel pedestrian barriers.",
+      "baseline": {
+        "minsPerCase": 38,
+        "errorPct": 18.5,
+        "weeklyCases": 85,
+        "monthlySarRisk": 68000
+      }
     },
     {
       "id": "ZONE_B",
       "title": "Zone B: High-Bay Storage",
+      "hub": "Riyadh Smart Fulfillment Hub",
       "summary": "Zone B: High-Bay Storage (blind-corner speeding forklifts, tall blocked loads, worker standing on raised forks 4m high, shrink-wrap/broken pallets)",
-      "hub": "Riyadh Smart Fulfillment Hub"
+      "painSummary": "Worker standing 4 m high on bare forklift blades, blind-aisle speeding forklifts with tall loads, and loose shrink-wrap trip hazards.",
+      "suggestedColumns": "Hazard | Zone | L×S Score | Hierarchy Control | PTW / SOP Needed | Action Owner",
+      "suggestedRisk": "Ban fork-riding immediately (Prohibition), deploy certified MEWP + Working at Height PTW, convex mirrors, and speed governors.",
+      "baseline": {
+        "minsPerCase": 34,
+        "errorPct": 21,
+        "weeklyCases": 95,
+        "monthlySarRisk": 84000
+      }
     },
     {
       "id": "ZONE_C",
       "title": "Zone C: Automated Packing Line",
+      "hub": "Riyadh Smart Fulfillment Hub",
       "summary": "Zone C: Automated Packing Line (10-hr repetitive low non-adjustable tables, missing motor guard with exposed gears)",
-      "hub": "Riyadh Smart Fulfillment Hub"
+      "painSummary": "Missing conveyor motor guard exposing rotating gears (PUWER breach) alongside 10-hour repetitive stooping at low fixed tables.",
+      "suggestedColumns": "Hazard | Zone | L×S Score | PUWER / TILE Fix | LOTO Step | Verification Proof",
+      "suggestedRisk": "Apply personal LOTO padlocks, bolt interlocked PUWER motor guard, and install height-adjustable ergonomic benches.",
+      "baseline": {
+        "minsPerCase": 30,
+        "errorPct": 16,
+        "weeklyCases": 110,
+        "monthlySarRisk": 72000
+      }
     },
     {
       "id": "ZONE_D",
       "title": "Zone D: Charging, Hazmat & Fire Exits",
+      "hub": "Riyadh Smart Fulfillment Hub",
       "summary": "Zone D: Charging, Hazmat & Fire Exits (cracked cables near water puddle, leaking corrosive drum with no SDS/eye-wash, padlocked fire exit, blocked CO2 extinguisher)",
-      "hub": "Riyadh Smart Fulfillment Hub"
+      "painSummary": "Padlocked fire exit door, blocked CO2 extinguisher, cracked charger cables beside water, and leaking corrosive drum lacking SDS, bund, or eye-wash.",
+      "suggestedColumns": "Hazard | Zone | L×S Score | Fire / COSHH / ISO 14001 Fix | MWAN / PAT Proof | Owner",
+      "suggestedRisk": "Fit alarmed panic push-bar, clear CO2 unit, quarantine PAT cable + test 30 mA RCD, and add 110% bund + SDS + eye-wash + spill kit.",
+      "baseline": {
+        "minsPerCase": 42,
+        "errorPct": 24,
+        "weeklyCases": 75,
+        "monthlySarRisk": 96000
+      }
     }
   ],
   "arcade": {
@@ -988,7 +1027,7 @@ export const CURRICULUM = {
         },
         {
           "s": "L18",
-          "incident": "Thick black smoke blocks the main east exit inside Riyadh Hub during an alarm, while two packers linger near lockers. What do fire wardens do?",
+          "incident": "Black smoke blocks Riyadh Hub's east exit while two packers linger by lockers. Fire warden move?",
           "options": [
             "Check east exit latch",
             "Wait near main dock",
@@ -1042,8 +1081,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 • CLOs 1.1, 1.2",
       "title": "Advanced HSE Management, Safety ROI & Global Standards",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 25 slides",
+      "ramadanNote": "60 min • 25 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
       "era": 1,
@@ -1082,6 +1121,18 @@ export const CURRICULUM = {
             "s": "Noura",
             "t": "Tie it to PDCA and ISO 45001 so leaders see clear targets."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "Why did the hub manager push back against buying new safety guards?",
+          "Which four hidden costs did Noura add to win budget approval?"
+        ],
+        "clues": [
+          "Manager blind spot: He counted only direct clinic bills and cheap spare parts.",
+          "Winning ROI proof: Add lost shifts, delayed Riyadh orders, overtime, and client fines."
         ]
       },
       "videos": [
@@ -1090,14 +1141,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:34",
           "title": "Astutis - A Short Guide to ISO 45001",
-          "youtubeId": "kNRdco1pFaQ"
+          "youtubeId": "kNRdco1pFaQ",
+          "prompts": [
+            "⬅️ Spot 2 concrete business gains ISO 45001 brings beyond legal compliance.",
+            "30s Check: How would ISO 45001 help Riyadh Hub win global retail contracts?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:58",
           "title": "Safety ROI: Indirect Costs",
-          "youtubeId": "1TXOBgwAcjQ"
+          "youtubeId": "1TXOBgwAcjQ",
+          "prompts": [
+            "⬅️ Count 2 uninsured indirect losses shown beneath the accident waterline.",
+            "30s Check: Give 1 SAR example where an SAR 18k guard prevents an SAR 120k loss."
+          ]
         }
       ],
       "arabicGuide": {
@@ -1112,25 +1171,25 @@ export const CURRICULUM = {
         "blueprintTitle": "L01 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Proactive vs Reactive HSE",
-            "body": "Reactive teams wait for an injury before fixing a danger. Proactive teams find hazards early, track near-misses, and stop harm before work starts."
+            "title": "Proactive vs Reactive HSE",
+            "body": "Reactive teams wait for an injury before fixing a danger. Proactive teams find hazards early, track near-misses, and stop harm before work starts. Example: Fixing a loose dock plate after a near-miss report."
           },
           {
-            "title": "2. Safety ROI & Iceberg Costs",
-            "body": "Direct costs cover medical care and damaged stock. Indirect costs are often much larger: stopped shifts, late deliveries, investigations, and lost client trust."
+            "title": "Safety ROI & Iceberg Costs",
+            "body": "Direct costs cover medical care and damaged stock. Indirect costs are often much larger: stopped shifts, late deliveries, investigations, and lost client trust. Example: One conveyor crash delays 500 Riyadh orders."
           },
           {
-            "title": "3. The PDCA Safety Cycle",
-            "body": "Plan sets HSE rules and goals. Do trains staff and runs controls. Check audits real work. Act fixes gaps and updates the plan."
+            "title": "The PDCA Safety Cycle",
+            "body": "Plan sets HSE rules and goals. Do trains staff and runs controls. Check audits real work. Act fixes gaps and updates the plan. Example: Monthly floor audits test if rack guards still hold."
           },
           {
-            "title": "4. Global & Saudi Standards",
-            "body": "ISO 45001 guides certified safety management. ILO principles protect workers worldwide. Both support Saudi Vision 2030 goals for safer logistics hubs."
+            "title": "Global & Saudi Standards",
+            "body": "ISO 45001 guides certified safety management. ILO principles protect workers worldwide. Both support Saudi Vision 2030 goals for safer logistics hubs. Example: Winning major contracts through ISO 45001 audits."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (L01)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each warehouse hazard by choosing its right Risk Band (L × S):",
           "items": [
             {
@@ -1164,7 +1223,11 @@ export const CURRICULUM = {
               "why": "Score 8 is Medium Risk because low likelihood meets serious impact if missed."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Proactive vs Reactive) and Card 2 (Iceberg Costs): how does stopping one near-miss protect hub profit?",
+          "⬅️ Trace Card 3 (PDCA) into Card 4 (ISO 45001): which step catches broken guards before an accident?"
+        ]
       },
       "aiSim": {
         "title": "L01 HSE Control Room",
@@ -1200,7 +1263,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Management approves proactive funds because full iceberg savings, PDCA tracking, and ISO 45001 alignment protect both workers and Riyadh hub delivery targets.",
-        "trapNote": "Counting only medical bills hides stopped shifts, overtime, and lost clients, leaving safety budgets rejected."
+        "trapNote": "Counting only medical bills hides stopped shifts, overtime, and lost clients, leaving safety budgets rejected.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Riyadh Smart Hub",
+          "Budget": "SAR 45,000",
+          "Target": "ISO 45001 ROI"
+        }
       },
       "liveJigsaw": {
         "title": "Safety ROI Case at Riyadh Smart Fulfillment Hub",
@@ -1346,63 +1415,67 @@ export const CURRICULUM = {
         "ccq": "Which cost is usually bigger after a major warehouse stop: direct or indirect?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 1: Inspect all 4 Riyadh hub zones and list 1 proactive goal plus 2 hidden accident costs per zone.",
+      "projectMilestone": {
+        "tag": "Week 1A • Zones A–D",
+        "title": "Milestone 1: Proactive Goal & Hidden Cost Scan",
+        "instructions": "Inspect all 4 Riyadh hub zones (A–D) and list 1 proactive goal plus 2 indirect accident costs per zone."
+      },
       "arenaItems": [
         {
           "id": "L01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #1",
-          "stem": "A Riyadh hub waits for injuries before fixing broken steps. Which HSE approach is this?",
+          "stem": "A dock conveyor stops for six hours after a crash. Which loss is direct?",
           "options": [
-            "Reactive safety approach",
-            "Proactive safety control",
-            "Preventive audit routine",
-            "Certified system planning"
+            "Damaged motor repair bill",
+            "Delayed client order fine",
+            "Overtime shift wage extra",
+            "Lower team morale rating"
           ],
           "ans": 0,
-          "rationale": "Reactive management only acts after harm happens instead of finding and controlling hazards early."
+          "rationale": "Repairing damaged equipment is an immediate direct bill, whereas delays, overtime, and morale losses are indirect."
         },
         {
           "id": "L01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #2",
-          "stem": "After a forklift hits racking, which expense is an indirect iceberg cost?",
+          "stem": "Riyadh Hub sets new annual safety targets and budgets in January. Which PDCA phase runs?",
           "options": [
-            "Emergency ambulance fee",
-            "Lost shift production time",
-            "Clinic treatment charge",
-            "Broken beam repair invoice"
+            "Check site audit scores",
+            "Do daily floor coaching",
+            "Plan goals and budgets",
+            "Act on overdue repairs"
           ],
-          "ans": 1,
-          "rationale": "Lost shift production is an indirect hidden cost, while ambulance, clinic, and repair bills are direct."
+          "ans": 2,
+          "rationale": "Setting safety objectives, policies, and budgets belongs to the Plan stage of the PDCA cycle."
         },
         {
           "id": "L01_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #3",
-          "stem": "A safety team reviews monthly audit scores and checks guard wear. Which PDCA step runs now?",
+          "stem": "A warehouse fixes oil leaks after the first near-miss report. What does this prove?",
           "options": [
-            "Plan the yearly safety policy",
-            "Do the morning worker briefing",
-            "Check site control performance",
-            "Act on new budget approvals"
+            "Reactive claims tracking",
+            "Proactive hazard control",
+            "Passive legal avoidance",
+            "Delayed budget planning"
           ],
-          "ans": 2,
-          "rationale": "The Check step measures real performance through inspections and audits against safety goals."
+          "ans": 1,
+          "rationale": "Acting on early near-miss warnings stops injuries proactively before anyone slips."
         },
         {
           "id": "L01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #4",
-          "stem": "Which global standard provides a certifiable management system for worker health and safety?",
+          "stem": "Spending SAR 20,000 on bollards prevents SAR 95,000 in rack downtime. What metric shines?",
           "options": [
-            "ISO 9001 quality framework",
-            "ISO 14001 eco framework",
-            "ISO 22000 food framework",
-            "ISO 45001 safety framework"
+            "Annual insurance deduct",
+            "Basic clinic visit rate",
+            "Minimum legal fine cap",
+            "Positive safety ROI gain"
           ],
           "ans": 3,
-          "rationale": "ISO 45001 specifically sets certifiable requirements for occupational health and safety management."
+          "rationale": "Preventing SAR 95,000 in losses with an SAR 20,000 fix demonstrates clear positive Safety ROI."
         },
         {
           "id": "L01_Q5",
@@ -1513,8 +1586,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 • CLOs 1.1, 1.2",
       "title": "HSE Roles, Competencies & The Risk Management Cycle",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 23 slides",
+      "ramadanNote": "60 min • 23 slides",
       "isRamadanDefault": false,
       "slideCount": 23,
       "era": 1,
@@ -1549,6 +1622,18 @@ export const CURRICULUM = {
             "s": "Noura",
             "t": "And every worker must follow rules, stay alert, and report dangers fast."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "What false belief did the Jeddah Port supervisor hold about safety ownership?",
+          "How did Tariq divide duties between line supervisors and the HSE officer?"
+        ],
+        "clues": [
+          "Supervisor myth: Thinking safety belongs only to the HSE officer.",
+          "Clear RACI split: Supervisors run safe daily tasks; HSE advises and audits; top leaders fund."
         ]
       },
       "videos": [
@@ -1557,14 +1642,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:29",
           "title": "Health and safety risk assessment and management",
-          "youtubeId": "xyANahuhGs0"
+          "youtubeId": "xyANahuhGs0",
+          "prompts": [
+            "⬅️ Spot the difference between a hazard and its actual workplace risk.",
+            "30s Check: Name 1 crane hazard at Jeddah Port and its matching risk."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:47",
           "title": "Job Talks - Health and Safety Manager - Ketan Explains his Management Job",
-          "youtubeId": "DQmfiDp3prk"
+          "youtubeId": "DQmfiDp3prk",
+          "prompts": [
+            "⬅️ Listen for how the HSE Manager supports frontline supervisors instead of working alone.",
+            "30s Check: Who stops an unsafe lift on the quay right now?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -1579,25 +1672,25 @@ export const CURRICULUM = {
         "blueprintTitle": "L02 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Clear HSE Roles & RACI",
-            "body": "Top leaders set policy and budget. Line supervisors run safe daily work. HSE officers advise and audit. Workers follow rules and report hazards."
+            "title": "Clear HSE Roles & RACI",
+            "body": "Top leaders set policy and budget. Line supervisors run safe daily work. HSE officers advise and audit. Workers follow rules and report hazards. Example: Quay supervisors check crane zones every shift."
           },
           {
-            "title": "2. True Worker Competence",
-            "body": "Competence means training, knowledge, real experience, and knowing your limits. A printed certificate alone does not make a new hire safe."
+            "title": "True Worker Competence",
+            "body": "Competence means training, knowledge, real experience, and knowing your limits. A printed certificate alone does not make a new hire safe. Example: New signalers shadow mentors before solo lifts."
           },
           {
-            "title": "3. Five-Step Risk Cycle",
-            "body": "Follow five clear steps: 1) Identify hazards, 2) Assess risk, 3) Choose controls, 4) Record findings, and 5) Review after changes or incidents."
+            "title": "Five-Step Risk Cycle",
+            "body": "Follow five clear steps: 1) Identify hazards, 2) Assess risk, 3) Choose controls, 4) Record findings, and 5) Review after changes or incidents. Example: Night-shift expansion triggers Step 5 risk review."
           },
           {
-            "title": "4. Hierarchy of Controls",
-            "body": "Always climb from top to bottom: Eliminate the hazard, Substitute with safer options, add Engineering barriers, use Admin rules, then PPE last."
+            "title": "Hierarchy of Controls",
+            "body": "Always climb from top to bottom: Eliminate the hazard, Substitute with safer options, add Engineering barriers, use Admin rules, then PPE last. Example: Quiet hydraulic cutters beat foam earplugs alone."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "HSE Audit & System Check (L02)",
+          "title": "HSE Audit & System Check",
           "prompt": "Pick the strongest HSE/ISO decision for each site check:",
           "items": [
             {
@@ -1651,7 +1744,11 @@ export const CURRICULUM = {
               "why": "Every worker shares the duty to stop unsafe tasks and report hazards immediately."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Point to Card 1 (HSE Roles) and Card 2 (Competence): why does a paper certificate fail without supervisor mentoring?",
+          "⬅️ Connect Card 3 (5-Step Risk Cycle) to Card 4 (Hierarchy): where do engineering barriers beat PPE?"
+        ]
       },
       "aiSim": {
         "title": "L02 HSE Control Room",
@@ -1687,7 +1784,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Jeddah Port runs with clear accountability, verified worker competence, strong higher-level controls, and a live risk register updated after every change.",
-        "trapNote": "Relying only on PPE or certificates hides skill gaps and leaves line supervisors disconnected from daily safety."
+        "trapNote": "Relying only on PPE or certificates hides skill gaps and leaves line supervisors disconnected from daily safety.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jeddah Islamic Port",
+          "Shift": "Night Quay Launch",
+          "Target": "RACI & Hierarchy"
+        }
       },
       "liveJigsaw": {
         "title": "Ownership Gap at Jeddah Islamic Port",
@@ -1833,63 +1936,67 @@ export const CURRICULUM = {
         "ccq": "Which step comes right after recording risk findings when a site changes?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 2: Add an owner role (Supervisor / HSE / Worker) and the highest feasible control for each Zone A–D hazard.",
+      "projectMilestone": {
+        "tag": "Week 1B • Zones A–D",
+        "title": "Milestone 2: RACI Owner & Top Control",
+        "instructions": "Assign 1 clear owner role (Manager / Supervisor / Worker) and 1 higher-level control (above PPE) per zone."
+      },
       "arenaItems": [
         {
           "id": "L02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #1",
-          "stem": "Who holds main authority to fund safety barriers and approve the company HSE policy?",
+          "stem": "A dock crew bolts steel guardrails between walkers and forklifts. Which control level is this?",
           "options": [
-            "Outside delivery drivers",
-            "Top company management",
-            "Night gate security crew",
-            "First-day dock trainees"
+            "Personal gear protection",
+            "Admin shift rule notice",
+            "Engineering barrier fix",
+            "Complete hazard removal"
           ],
-          "ans": 1,
-          "rationale": "Top management controls budgets, policy sign-off, and overall organizational safety leadership."
+          "ans": 2,
+          "rationale": "Physical steel guardrails separate people from moving vehicles as an engineering control."
         },
         {
           "id": "L02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #2",
-          "stem": "What combination proves a warehouse technician is truly competent for a high-risk task?",
+          "stem": "A trainee holds a forklift license card but never drove on wet port ramps. What lacks?",
           "options": [
-            "High speed and long shifts",
-            "Years in office admin work",
-            "Training, skill, and limits",
-            "A verbal promise from peers"
+            "Printed ID badge number",
+            "Signed HR payroll file",
+            "Basic safety boot size",
+            "Practical ramp skill"
           ],
-          "ans": 2,
-          "rationale": "Competence combines training, knowledge, practical experience, and knowing personal safety limits."
+          "ans": 3,
+          "rationale": "True competence requires real supervised experience on task hazards, not a card alone."
         },
         {
           "id": "L02_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #3",
-          "stem": "Which option ranks highest in the Hierarchy of Controls for a noisy packing machine?",
+          "stem": "What is the very first step of the five-step Risk Management Cycle at Jeddah Port?",
           "options": [
-            "Replacing it with quiet units",
-            "Issuing softer foam earplugs",
-            "Posting loud-zone door signs",
-            "Rotating crew every two hours"
+            "Archive past shift logs",
+            "Identify floor hazards",
+            "Purchase extra helmets",
+            "Discipline slow drivers"
           ],
-          "ans": 0,
-          "rationale": "Substitution replaces a loud hazard with quieter gear, outranking admin rules and PPE."
+          "ans": 1,
+          "rationale": "Teams must identify workplace hazards first before scoring risk or choosing controls."
         },
         {
           "id": "L02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #4",
-          "stem": "After assessing risks and applying controls, what are the last two steps of the risk cycle?",
+          "stem": "A loader spots a frayed crane sling before lifting steel coils. What is his immediate duty?",
           "options": [
-            "Audit staff and close site",
-            "Punish teams and print logs",
-            "Ignore trends and file cards",
-            "Record notes and review work"
+            "Pause and report hazard",
+            "Finish one quick lift",
+            "Wait for annual audit",
+            "Leave sling for night"
           ],
-          "ans": 3,
-          "rationale": "The 5-step risk cycle finishes by recording findings and reviewing them after changes or incidents."
+          "ans": 0,
+          "rationale": "Every worker has a legal and operational duty to stop unsafe lifts and report defects at once."
         },
         {
           "id": "L02_Q5",
@@ -2000,8 +2107,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 • CLOs 1.2, 3.1",
       "title": "Legal Compliance, Mandatory Reporting & ILO-OSH vs. ISO 45001",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 27 slides",
+      "ramadanNote": "60 min • 27 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
       "era": 1,
@@ -2040,6 +2147,18 @@ export const CURRICULUM = {
             "s": "Tariq",
             "t": "Yes, though ISO 45001 also supports formal third-party certification."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "What happened inside the Dammam cold room, and what must be reported?",
+          "What shared rule links ILO-OSH 2001 and ISO 45001, and how do they differ?"
+        ],
+        "clues": [
+          "Legal duty: A broken wrist and major ammonia pipe drop require prompt official reporting (e.g., GOSI).",
+          "Framework contrast: Both require worker consultation, while ISO 45001 adds third-party certification."
         ]
       },
       "videos": [
@@ -2048,14 +2167,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:42",
           "title": "ILO Occupational Safety and Health Conventions (C155 and C187) explainer video: Bangladesh",
-          "youtubeId": "7LFAuE7PID8"
+          "youtubeId": "7LFAuE7PID8",
+          "prompts": [
+            "⬅️ Spot 2 core worker rights protected under ILO occupational safety conventions.",
+            "30s Check: Can a Saudi depot deduct cold-room jacket costs from wages?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:36",
           "title": "Health and Safety Regulations | What You Need to Know",
-          "youtubeId": "QnP7p9iisMs"
+          "youtubeId": "QnP7p9iisMs",
+          "prompts": [
+            "⬅️ Note what happens when an employer ignores statutory safety and reporting rules.",
+            "30s Check: Name 1 authority notified after a severe Saudi warehouse injury."
+          ]
         }
       ],
       "arabicGuide": {
@@ -2070,54 +2197,58 @@ export const CURRICULUM = {
         "blueprintTitle": "L03 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Saudi Legal Duties",
-            "body": "Saudi Labor Law requires employers to keep workplaces safe, supply free PPE, and train workers. Staff must follow rules and report dangers."
+            "title": "Saudi Legal Duties",
+            "body": "Saudi Labor Law requires employers to keep workplaces safe, supply free PPE, and train workers. Staff must follow rules and report dangers. Example: Dammam Depot issues freezer coats at zero cost."
           },
           {
-            "title": "2. Mandatory Incident Reporting",
-            "body": "Fatalities, serious injuries, and major dangerous events must be reported promptly to GOSI, MoHRSD, or Civil Defense. Hiding incidents breaks the law."
+            "title": "Mandatory Incident Reporting",
+            "body": "Fatalities, serious injuries, and major dangerous events must be reported promptly to GOSI, MoHRSD, or Civil Defense. Hiding incidents breaks the law. Example: Fractured wrist reported to GOSI on the same shift."
           },
           {
-            "title": "3. ILO-OSH 2001 vs ISO 45001",
-            "body": "ILO-OSH 2001 gives free, practical guidelines focused on worker rights. ISO 45001 is a global certifiable standard aligned with other ISO systems."
+            "title": "ILO-OSH 2001 vs ISO 45001",
+            "body": "ILO-OSH 2001 gives free, practical guidelines focused on worker rights. ISO 45001 is a global certifiable standard aligned with other ISO systems. Example: Pharma clients verify third-party ISO 45001 certs."
           },
           {
-            "title": "4. Active Legal Register",
-            "body": "A Legal Register lists every law, permit, and Civil Defense rule that applies to your hub. Review it regularly so rules never go out of date."
+            "title": "Active Legal Register",
+            "body": "A Legal Register lists every law, permit, and Civil Defense rule that applies to your hub. Review it regularly so rules never go out of date. Example: Quarterly checks flag Civil Defense renewal dates."
           }
         ],
         "lab": {
           "type": "ptw_stamp",
-          "title": "Permit & Compliance Gate (L03)",
+          "title": "Permit & Compliance Gate",
           "prompt": "Inspect each job/record request and stamp APPROVE or HOLD:",
           "items": [
             {
               "doc": "Request to hide a fractured-arm cold-room fall from GOSI so the safety bonus stays intact",
               "ok": false,
-              "why": "HOLD: Hiding a serious workplace injury violates mandatory Saudi reporting laws."
+              "why": "Hiding a serious workplace injury violates mandatory Saudi reporting laws."
             },
             {
               "doc": "Updated Dammam Legal Register linking Saudi Labor Law, Civil Defense rules, and review dates",
               "ok": true,
-              "why": "APPROVE: A dated register linked to active regulations proves structured legal compliance."
+              "why": "A dated register linked to active regulations proves structured legal compliance."
             },
             {
               "doc": "Proposal to charge warehouse staff SAR 150 each for mandatory safety boots and cold jackets",
               "ok": false,
-              "why": "HOLD: Employers must supply required PPE free of charge under labor safety law."
+              "why": "Employers must supply required PPE free of charge under labor safety law."
             },
             {
               "doc": "ISO 45001 worker consultation log showing cold-store pickers reviewed new ramp rules",
               "ok": true,
-              "why": "APPROVE: ISO 45001 and ILO-OSH both require active worker participation and consultation."
+              "why": "ISO 45001 and ILO-OSH both require active worker participation and consultation."
             },
             {
               "doc": "Claim that reading ILO-OSH 2001 automatically grants an ISO 45001 certificate with no audit",
               "ok": false,
-              "why": "HOLD: ILO-OSH is guidance only; ISO 45001 certification requires a formal external audit."
+              "why": "ILO-OSH is guidance only; ISO 45001 certification requires a formal external audit."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Look at Card 1 (Saudi Legal Duties) and Card 2 (Mandatory Reporting): why can bonuses never override GOSI notice?",
+          "⬅️ Compare Card 3 (ILO vs ISO) with Card 4 (Legal Register): how do both prevent expired Civil Defense permits?"
+        ]
       },
       "aiSim": {
         "title": "L03 HSE Control Room",
@@ -2153,7 +2284,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Dammam Cold Chain Depot reports incidents legally on time, maintains an up-to-date legal register, and passes client ISO 45001 readiness checks.",
-        "trapNote": "Delaying mandatory reports or treating guidance as certification exposes the depot to fines and stop-work orders."
+        "trapNote": "Delaying mandatory reports or treating guidance as certification exposes the depot to fines and stop-work orders.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Dammam Cold Depot",
+          "Temp": "-20°C Blast Bay",
+          "Target": "GOSI & ISO 45001"
+        }
       },
       "liveJigsaw": {
         "title": "Compliance Decision at Dammam Cold Chain Depot",
@@ -2299,63 +2436,67 @@ export const CURRICULUM = {
         "ccq": "Can a company earn a formal certificate directly from ILO-OSH 2001?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 3: List 3 Saudi legal requirements (Labor Law / GOSI / Civil Defense) relevant to the Riyadh hub zones.",
+      "projectMilestone": {
+        "tag": "Week 2A • Compliance",
+        "title": "Milestone 3: Saudi Legal & Reporting Map",
+        "instructions": "Link 3 Saudi legal duties (Labor Law, GOSI reporting, Civil Defense) directly to Riyadh Hub Zones A–D."
+      },
       "arenaItems": [
         {
           "id": "L03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #1",
-          "stem": "A depot manager hides a serious worker fracture to protect a bonus. What is the risk?",
+          "stem": "Why does ISO 45001 require managers to consult cold-room pickers before changing ramp rules?",
           "options": [
-            "It improves audit scoring",
-            "It breaks reporting law",
-            "It lowers PPE expenses",
-            "It boosts shift morale"
+            "Pickers fund hub audits",
+            "Pickers spot floor ice",
+            "Pickers sign GOSI laws",
+            "Pickers waive PPE use"
           ],
           "ans": 1,
-          "rationale": "Hiding serious injuries breaches mandatory reporting law and leaves the real hazard active."
+          "rationale": "Frontline workers face daily hazards firsthand and spot practical risks managers miss."
         },
         {
           "id": "L03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #2",
-          "stem": "How does ISO 45001 mainly differ from the ILO-OSH 2001 safety guidelines?",
+          "stem": "A small Saudi carrier wants a free international blueprint to organize safety before certifying. Pick one:",
           "options": [
-            "ISO 45001 skips leadership",
-            "ISO 45001 hides audit data",
-            "ISO 45001 is certifiable",
-            "ISO 45001 bans worker voice"
+            "Civil court fine tariff",
+            "Paid client tender bond",
+            "Private insurance claim",
+            "ILO-OSH 2001 guidelines"
           ],
-          "ans": 2,
-          "rationale": "ISO 45001 is a formally certifiable international standard, whereas ILO-OSH 2001 is non-certifiable guidance."
+          "ans": 3,
+          "rationale": "ILO-OSH 2001 offers free structured guidance to build workplace safety systems without audit fees."
         },
         {
           "id": "L03_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #3",
-          "stem": "What shared rule appears inside both ILO-OSH 2001 and ISO 45001 frameworks?",
+          "stem": "Civil Defense updates warehouse sprinkler rules in June. Which hub file must update right away?",
           "options": [
-            "Active worker input",
-            "Skipping near-miss logs",
-            "Charging staff for PPE",
-            "Hiding safety incidents"
+            "Site legal register log",
+            "Driver meal break sheet",
+            "Outbound parcel invoice",
+            "Forklift tire size card"
           ],
           "ans": 0,
-          "rationale": "Both frameworks treat active worker participation and consultation as essential to safety."
+          "rationale": "The site Legal Register tracks every active national regulation and permit requirement."
         },
         {
           "id": "L03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #4",
-          "stem": "Which document lists every current law, permit, and code that applies to a Saudi depot?",
+          "stem": "An overhead freezer pipe crashes onto an empty aisle at 3 AM. How should HSE treat it?",
           "options": [
-            "Daily shift roster sheet",
-            "Forklift fuel receipt log",
-            "Inbound parcel scan list",
-            "Updated legal register"
+            "Sweep debris and forget",
+            "Wait until someone trips",
+            "Log dangerous event fast",
+            "Blame night gate guards"
           ],
-          "ans": 3,
-          "rationale": "A Legal Register maps every applicable law, permit, and Civil Defense requirement with review dates."
+          "ans": 2,
+          "rationale": "Major dangerous occurrences require immediate logging and investigation even when nobody was struck."
         },
         {
           "id": "L03_Q5",
@@ -2466,8 +2607,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 • CLOs 1.2, 3.1",
       "title": "Enforcement Inspections, Recordkeeping & Audit-Ready Trails",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 24 slides",
+      "ramadanNote": "60 min • 24 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
       "era": 1,
@@ -2506,6 +2647,18 @@ export const CURRICULUM = {
             "s": "Tariq",
             "t": "Stop that task right away until we fix and verify the hazard."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "Which two specific files did the unannounced inspector request at Yanbu Yard?",
+          "How does Yanbu Yard respond if the inspector issues a Prohibition Notice?"
+        ],
+        "clues": [
+          "Requested proof: Crane inspection tags and last month's signed training records, sorted by asset ID.",
+          "Prohibition response: Stop that dangerous task immediately until fixed and verified."
         ]
       },
       "videos": [
@@ -2514,14 +2667,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:57",
           "title": "Scafftag Tagging System | Smart Equipment Inspections Record | Workplace Safety Tools",
-          "youtubeId": "X3pN4NoQp_A"
+          "youtubeId": "X3pN4NoQp_A",
+          "prompts": [
+            "⬅️ Watch how color-coded equipment tags prove inspection status right at the point of use.",
+            "30s Check: What do you do if a Yanbu lifting sling shows an expired tag?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:57",
           "title": "What to expect during OSHA inspections",
-          "youtubeId": "vRKbMCt-i4w"
+          "youtubeId": "vRKbMCt-i4w",
+          "prompts": [
+            "⬅️ Note the 3 stages of an enforcement inspection (opening, walkaround, closing).",
+            "30s Check: What should you say if you need 10 minutes to verify a record?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -2536,25 +2697,25 @@ export const CURRICULUM = {
         "blueprintTitle": "L04 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Handling Site Inspections",
-            "body": "Greet inspectors professionally, provide guest PPE, answer honestly, and never hide areas or alter records. Escort them safely through live zones."
+            "title": "Handling Site Inspections",
+            "body": "Greet inspectors professionally, provide guest PPE, answer honestly, and never hide areas or alter records. Escort them safely through live zones. Example: Issue guest PPE and escort the Yanbu inspector."
           },
           {
-            "title": "2. Improvement vs Prohibition",
-            "body": "An Improvement Notice gives a set deadline to fix a compliance gap. A Prohibition Notice stops a dangerous activity immediately until risk is removed."
+            "title": "Improvement vs Prohibition",
+            "body": "An Improvement Notice gives a set deadline to fix a compliance gap. A Prohibition Notice stops a dangerous activity immediately until risk is removed. Example: Prohibition Notice halts unguarded crane lifts now."
           },
           {
-            "title": "3. Core Statutory Records",
-            "body": "Keep training logs, equipment inspection certs, risk assessments, medical fitness notes, incident reports, and closed action proof in one clear archive."
+            "title": "Core Statutory Records",
+            "body": "Keep training logs, equipment inspection certs, risk assessments, medical fitness notes, incident reports, and closed action proof in one clear archive. Example: Crane test certs and drill logs sit in one folder."
           },
           {
-            "title": "4. Audit-Ready Evidence Trails",
-            "body": "Strong records are signed, dated, version-controlled, and fast to find. Missing dates, pencil marks, or unsigned forms fail legal audits."
+            "title": "Audit-Ready Evidence Trails",
+            "body": "Strong records are signed, dated, version-controlled, and fast to find. Missing dates, pencil marks, or unsigned forms fail legal audits. Example: Signed, dated PDF logs pass regulator checks fast."
           }
         ],
         "lab": {
           "type": "cause_chain",
-          "title": "Root-Cause & Step Chain (L04)",
+          "title": "Root-Cause & Step Chain",
           "prompt": "Tap the 5 inspection & audit-trail steps in exact order (1 to 5):",
           "steps": [
             "1. Welcome inspector, check ID, and issue guest PPE at gate.",
@@ -2563,7 +2724,11 @@ export const CURRICULUM = {
             "4. Log every notice or finding with owner, action, and deadline.",
             "5. Verify the completed fix with photo proof and close the trail."
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Site Inspections) and Card 2 (Notices): which notice halts crane work on the spot?",
+          "⬅️ Link Card 3 (Statutory Records) to Card 4 (Evidence Trails): why does an undated pencil form fail?"
+        ]
       },
       "aiSim": {
         "title": "L04 HSE Control Room",
@@ -2599,7 +2764,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Yanbu Refinery Logistics Yard passes inspection smoothly because staff cooperate openly, stop high-risk tasks immediately on notice, and show complete dated evidence trails.",
-        "trapNote": "Missing signatures, backdated logs, or running work under a prohibition notice trigger severe legal penalties."
+        "trapNote": "Missing signatures, backdated logs, or running work under a prohibition notice trigger severe legal penalties.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Yanbu Logistics Yard",
+          "Event": "Surprise Audit",
+          "Target": "Zero Forged Logs"
+        }
       },
       "liveJigsaw": {
         "title": "Unannounced Audit at Yanbu Refinery Logistics Yard",
@@ -2745,63 +2916,67 @@ export const CURRICULUM = {
         "ccq": "Which notice stops work immediately when there is serious risk?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 4: List the 4 evidence records (certs, permits, checklists, logs) needed to prove your Riyadh hub fixes are closed.",
+      "projectMilestone": {
+        "tag": "Week 2B • Audit Trail",
+        "title": "Milestone 4: Audit-Ready Proof Checklist",
+        "instructions": "Specify 4 dated evidence records (inspection tags, training logs, permits, photos) proving Zone A–D fixes."
+      },
       "arenaItems": [
         {
           "id": "L04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #1",
-          "stem": "An inspector spots live wires near fuel drums and bans work at once. Which notice is this?",
+          "stem": "An inspector asks a question whose exact date you do not recall. What is best?",
           "options": [
-            "Prohibition stop notice",
-            "Improvement time notice",
-            "Annual budget memo note",
-            "Standard tender invite"
+            "Guess a close spring date",
+            "Blame the night clerk",
+            "Promise verified file soon",
+            "Close the office binder"
           ],
-          "ans": 0,
-          "rationale": "A Prohibition Notice stops dangerous work immediately when there is risk of serious injury."
+          "ans": 2,
+          "rationale": "Never guess to an inspector; state honestly that you will retrieve the verified record."
         },
         {
           "id": "L04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #2",
-          "stem": "What does an Improvement Notice allow a warehouse manager to do after an inspection?",
+          "stem": "Which defect most likely triggers an immediate Prohibition Notice instead of an Improvement Notice?",
           "options": [
-            "Ignore the listed hazard",
-            "Close the site forever",
-            "Fix gaps by deadline",
-            "Delete past audit logs"
+            "Live bare crane power lead",
+            "Slightly dusty archive box",
+            "Faded breakroom wall paint",
+            "Outdated canteen menu list"
           ],
-          "ans": 2,
-          "rationale": "An Improvement Notice gives a stated timeframe to correct a breach without halting safe work."
+          "ans": 0,
+          "rationale": "Exposed live electrical conductors create imminent risk of fatal injury, demanding an immediate stop."
         },
         {
           "id": "L04_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #3",
-          "stem": "A clerk wants to add last month's date to an unsigned drill sheet. What is the right action?",
+          "stem": "A mechanic repairs a faulty forklift brake but writes nothing down. How do auditors view it?",
           "options": [
-            "Use ink to hide gaps",
-            "Refuse and log truly",
-            "Shred the old binder",
-            "Add a manager alias"
+            "Fully closed compliance",
+            "Bonus-worthy fast repair",
+            "Optional verbal evidence",
+            "Unproved missing control"
           ],
-          "ans": 1,
-          "rationale": "Backdating or falsifying safety records is illegal and destroys credibility during audits."
+          "ans": 3,
+          "rationale": "Without dated, signed maintenance proof, an audit treats undocumented repairs as unverified."
         },
         {
           "id": "L04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #4",
-          "stem": "Which feature makes a digital safety inspection record truly audit-ready for regulators?",
+          "stem": "Why are pencil entries banned on official statutory crane inspection checklists at Yanbu?",
           "options": [
-            "Scanned unsigned drafts",
-            "Anonymous pencil notes",
-            "Long copied rule pages",
-            "Signed and dated PDFs"
+            "Pencil slows fast writing",
+            "Pencil fades or alters",
+            "Pencil jams PDF scanners",
+            "Pencil costs extra cash"
           ],
-          "ans": 3,
-          "rationale": "Auditors verify authenticity through signatures, accurate dates, asset IDs, and fast retrieval."
+          "ans": 1,
+          "rationale": "Pencil marks can be erased or altered, breaking legal traceability and audit integrity."
         },
         {
           "id": "L04_Q5",
@@ -2912,8 +3087,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 • CLOs 1.1, 1.2, 3.1",
       "title": "Occupational Health: Noise, Vibration, Heat Stress & PPE",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 27 slides",
+      "ramadanNote": "60 min • 27 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
       "era": 1,
@@ -2948,6 +3123,18 @@ export const CURRICULUM = {
             "s": "Noura",
             "t": "And respect the Saudi midday outdoor work ban between twelve and three."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "Which three occupational health hazards hit the NEOM jackhammer crew at once?",
+          "What Saudi summer time ban and practical controls did Tariq and Noura enforce?"
+        ],
+        "clues": [
+          "Triple exposure: Loud noise (>85 dBA), hand-arm vibration (HAVS), and extreme July desert heat.",
+          "Controls: Limit tool minutes, maintain mounts, add shaded rest/water, and obey the 12:00–15:00 sun ban."
         ]
       },
       "videos": [
@@ -2956,14 +3143,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:50",
           "title": "Hot Enough For You? - Avoid Heat Illness and Injury - Safety Training Video",
-          "youtubeId": "D5dGCuRdtSs"
+          "youtubeId": "D5dGCuRdtSs",
+          "prompts": [
+            "⬅️ Spot the warning signs separating heat exhaustion from life-threatening heat stroke.",
+            "30s Check: When skin turns hot and dry with confusion at 46°C, what do you call first?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:26",
           "title": "Hearing Safety Video. Prevent hearing damage",
-          "youtubeId": "MO30K5jz1nY"
+          "youtubeId": "MO30K5jz1nY",
+          "prompts": [
+            "⬅️ Watch how inner-ear hair cells react to repeated >85 dBA noise exposure.",
+            "30s Check: Can lost inner-ear hearing cells ever grow back?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -2978,25 +3173,25 @@ export const CURRICULUM = {
         "blueprintTitle": "L05 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Noise & Hearing Loss (dBA)",
-            "body": "Long noise exposure above 85 dBA damages inner-ear cells forever. Cut noise at the source with enclosures, then add hearing protection if needed."
+            "title": "Noise & Hearing Loss (dBA)",
+            "body": "Long noise exposure above 85 dBA damages inner-ear cells forever. Cut noise at the source with enclosures, then add hearing protection if needed. Example: Acoustic generator hoods drop bay noise below 85 dBA."
           },
           {
-            "title": "2. Vibration: HAVS & WBV",
-            "body": "Power tools cause Hand-Arm Vibration Syndrome (tingling, numb fingers). Rough-ground heavy trucks cause Whole-Body Vibration and back pain."
+            "title": "Vibration: HAVS & WBV",
+            "body": "Power tools cause Hand-Arm Vibration Syndrome (tingling, numb fingers). Rough-ground heavy trucks cause Whole-Body Vibration and back pain. Example: Tool rotation stops HAVS; smooth floors cut WBV."
           },
           {
-            "title": "3. Heat Stress in Saudi Yards",
-            "body": "High desert heat and humidity overwhelm the body. Follow the 12:00–15:00 summer work ban, cool shade, hydration, pacing, and buddy checks."
+            "title": "Heat Stress in Saudi Yards",
+            "body": "High desert heat and humidity overwhelm the body. Follow the 12:00–15:00 summer work ban, cool shade, hydration, pacing, and buddy checks. Example: Halt direct-sun yard work 12:00–15:00 in July."
           },
           {
-            "title": "4. PPE Fit & Limits",
-            "body": "PPE protects only when fitted properly, inspected before use, and compatible together. Damaged seals or loose earmuffs let exposure pass straight through."
+            "title": "PPE Fit & Limits",
+            "body": "PPE protects only when fitted properly, inspected before use, and compatible together. Damaged seals or loose earmuffs let exposure pass straight through. Example: Safety glasses with thick frames can break earmuff seals."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (L05)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each occupational health hazard by choosing its right Risk Band (L × S):",
           "items": [
             {
@@ -3030,7 +3225,11 @@ export const CURRICULUM = {
               "why": "Score 6 is Medium Risk and warrants pothole repair plus seat suspension checks."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Noise >85 dBA) and Card 2 (HAVS vs WBV): which hazard hits hands vs spines?",
+          "⬅️ Connect Card 3 (Saudi Heat Rules) to Card 4 (PPE Fit): why do loose earmuffs fail in loud yards?"
+        ]
       },
       "aiSim": {
         "title": "L05 HSE Control Room",
@@ -3066,7 +3265,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "NEOM Construction Yard cuts chronic hearing, vibration, and thermal strain by controlling energy at the source and enforcing smart work-rest schedules.",
-        "trapNote": "Relying only on cheap earplugs or pushing straight through July heat leads to permanent injury and sudden collapse."
+        "trapNote": "Relying only on cheap earplugs or pushing straight through July heat leads to permanent injury and sudden collapse.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "NEOM Logistics Yard",
+          "Weather": "July 46°C Peak",
+          "Target": "<85 dBA & Cool Rest"
+        }
       },
       "liveJigsaw": {
         "title": "Triple Health Hazard at NEOM Construction Yard",
@@ -3212,63 +3417,67 @@ export const CURRICULUM = {
         "ccq": "What happens to hearing protection when safety glasses break the earmuff seal?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 5: Add 1 noise, vibration, or summer heat control with exact timing to Riyadh Hub Zone A.",
+      "projectMilestone": {
+        "tag": "Week 3A • Zone A Yard",
+        "title": "Milestone 5: Summer Heat & Noise Controls",
+        "instructions": "Design Zone A's 46°C July heat plan (12:00–15:00 ban, shaded hydration, rotation) plus noise/vibration limits."
+      },
       "arenaItems": [
         {
           "id": "L05_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #1",
-          "stem": "At which daily average noise level should a Saudi hub enforce mandatory hearing action?",
+          "stem": "A yard worker at 46°C becomes confused with hot dry skin. What emergency is this?",
           "options": [
-            "45 dBA calm office talk",
-            "55 dBA soft fan sound",
-            "85 dBA continuous work",
-            "30 dBA empty store room"
+            "Mild muscle cramp ache",
+            "Brief morning thirst",
+            "Routine shift tiredness",
+            "Deadly heat stroke case"
           ],
-          "ans": 2,
-          "rationale": "85 dBA is the common action threshold where noise monitoring, controls, and hearing checks apply."
+          "ans": 3,
+          "rationale": "Confusion and hot, dry skin signal life-threatening Heat Stroke needing emergency cooling and ambulance care."
         },
         {
           "id": "L05_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #2",
-          "stem": "A worker gets pale, numb fingertips after years using power breakers. Which illness fits?",
+          "stem": "Which floor upgrade directly reduces Whole-Body Vibration (WBV) for reach-truck drivers?",
           "options": [
-            "Hand-arm vibration injury",
-            "Mild office eye dryness",
-            "Sudden ankle ligament tear",
-            "Acute chemical acid burn"
+            "Handing out thicker gloves",
+            "Repairing cracked concrete",
+            "Adding louder backup horns",
+            "Painting brighter rack tags"
           ],
-          "ans": 0,
-          "rationale": "Hand-Arm Vibration Syndrome (HAVS) damages blood vessels and nerves in fingers and hands."
+          "ans": 1,
+          "rationale": "Smoothing rough, cracked floor joints plus suspension seats removes the jolts driving WBV back pain."
         },
         {
           "id": "L05_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #3",
-          "stem": "Forklift drivers feel sore lower backs on cracked yard concrete. Which hazard causes this?",
+          "stem": "A bearded technician wears a tight half-mask respirator in a dusty bay. Why does it fail?",
           "options": [
-            "Thick cold-room gloves",
-            "Whole body vibration",
-            "Bright warehouse lamps",
-            "Overhead banner glare"
+            "Facial hair breaks seal",
+            "Filters block all oxygen",
+            "Straps stretch plastic",
+            "Dust dissolves rubber"
           ],
-          "ans": 1,
-          "rationale": "Whole-Body Vibration (WBV) travels through the seat and strains the spine over long shifts."
+          "ans": 0,
+          "rationale": "Facial hair along the mask edge breaks the airtight seal, letting dusty air leak straight inside."
         },
         {
           "id": "L05_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #4",
-          "stem": "Which problem destroys the effectiveness of earmuffs worn during heavy steel cutting?",
+          "stem": "Gradual acclimation over one to two weeks helps new Saudi summer yard hires handle what?",
           "options": [
-            "Wearing bright yellow boots",
-            "Using a clean steel table",
-            "Keeping water bottles full",
-            "Glasses breaking ear seal"
+            "Forklift battery swaps",
+            "Loud generator decibels",
+            "High outdoor heat load",
+            "Barcode scanner menus"
           ],
-          "ans": 3,
-          "rationale": "Thick frames or loose visors create air gaps that let intense noise leak straight into the ear."
+          "ans": 2,
+          "rationale": "Gradual heat acclimatization lets the body adapt sweat and heart-rate control safely in hot weather."
         },
         {
           "id": "L05_Q5",
@@ -3379,8 +3588,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 • CLOs 1.1, 1.2, 3.1",
       "title": "Industrial Hygiene Monitoring, Early Symptoms & Wellbeing",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 23 slides",
+      "ramadanNote": "60 min • 23 slides",
       "isRamadanDefault": false,
       "slideCount": 23,
       "era": 1,
@@ -3415,6 +3624,18 @@ export const CURRICULUM = {
             "s": "Noura",
             "t": "Also add health checks and fair shift rest so fatigue never builds up."
           }
+        ],
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "hunt": [
+          "What early symptoms hit three night pickers near Sudair's paint aisle?",
+          "Where did Noura clip the air samplers, and what benchmark did Tariq compare them against?"
+        ],
+        "clues": [
+          "Early warning signs: Three night pickers felt dizzy and started coughing near the paint aisle.",
+          "Hygiene action: Clip personal air samplers on collars (breathing zone) and compare against WEL limits."
         ]
       },
       "videos": [
@@ -3423,14 +3644,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "0:53",
           "title": "Industrial Hygiene Basics Training",
-          "youtubeId": "4aKAdcUFGbs"
+          "youtubeId": "4aKAdcUFGbs",
+          "prompts": [
+            "⬅️ Spot the 4 classic stages of industrial hygiene shown in the clip.",
+            "30s Check: Why test air at the worker's collar instead of a high wall?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:38",
           "title": "Preventing Fatigue at Work – Safety Tips",
-          "youtubeId": "xcV4SV8AOHw"
+          "youtubeId": "xcV4SV8AOHw",
+          "prompts": [
+            "⬅️ Note 2 warning signs of night-shift fatigue and 1 practical schedule fix.",
+            "30s Check: Why does driving home after a 12-hour night shift carry high risk?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -3445,25 +3674,25 @@ export const CURRICULUM = {
         "blueprintTitle": "L06 Key Ideas Blueprint",
         "pillars": [
           {
-            "title": "1. Four Hygiene Steps",
-            "body": "Industrial hygiene works in four steps: Anticipate future hazards, Recognize real exposures, Evaluate levels by testing, and Control below safe limits."
+            "title": "Four Hygiene Steps",
+            "body": "Industrial hygiene works in four steps: Anticipate future hazards, Recognize real exposures, Evaluate levels by testing, and Control below safe limits. Example: Check new adhesive fumes before opening a pack line."
           },
           {
-            "title": "2. Monitoring & Safe Limits",
-            "body": "Use sound dosimeters, dust pumps, and gas tubes inside the breathing zone. Compare actual results against Workplace Exposure Limits (WEL)."
+            "title": "Monitoring & Safe Limits",
+            "body": "Use sound dosimeters, dust pumps, and gas tubes inside the breathing zone. Compare actual results against Workplace Exposure Limits (WEL). Example: Collar pump checks dust against 8-hour WEL limits."
           },
           {
-            "title": "3. Health Surveillance",
-            "body": "Scheduled hearing, lung, and skin checks spot early symptoms like coughing, rashes, or ringing ears before permanent disease develops."
+            "title": "Health Surveillance",
+            "body": "Scheduled hearing, lung, and skin checks spot early symptoms like coughing, rashes, or ringing ears before permanent disease develops. Example: Annual audiometry catches early hearing threshold shifts."
           },
           {
-            "title": "4. Wellbeing & Shift Fatigue",
-            "body": "Wellbeing protects mental focus and physical stamina through fair rosters, hydration, micro-breaks, and supportive return-to-work plans."
+            "title": "Wellbeing & Shift Fatigue",
+            "body": "Wellbeing protects mental focus and physical stamina through fair rosters, hydration, micro-breaks, and supportive return-to-work plans. Example: Forward-rotating shifts and micro-breaks cut night errors."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "HSE Audit & System Check (L06)",
+          "title": "HSE Audit & System Check",
           "prompt": "Pick the strongest HSE/ISO decision for each site check:",
           "items": [
             {
@@ -3517,7 +3746,11 @@ export const CURRICULUM = {
               "why": "Structured return-to-work plans support safe recovery and prevent repeat injury."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Trace Card 1 (Anticipate → Recognize → Evaluate → Control) into Card 2 (WEL Monitoring).",
+          "⬅️ Connect Card 3 (Health Surveillance) to Card 4 (Fatigue): how do early checks prevent chronic harm?"
+        ]
       },
       "aiSim": {
         "title": "L06 HSE Control Room",
@@ -3553,7 +3786,13 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Sudair Distribution Center uses real exposure data, catches early symptoms fast, and keeps night teams alert and healthy across long seasons.",
-        "trapNote": "Guessing air quality or ignoring fatigue symptoms lets silent occupational illnesses build up unseen."
+        "trapNote": "Guessing air quality or ignoring fatigue symptoms lets silent occupational illnesses build up unseen.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Sudair Dist. Center",
+          "Focus": "Breathing-Zone WEL",
+          "Target": "Zero Chronic Harm"
+        }
       },
       "liveJigsaw": {
         "title": "Hygiene & Fatigue Alert at Sudair Distribution Center",
@@ -3699,63 +3938,67 @@ export const CURRICULUM = {
         "ccq": "Where should a personal air sampler be clipped during a real shift?",
         "matchers": []
       },
-      "projectMilestone": "Milestone 6: Add 1 monitoring check (temp, noise, dust, or ergonomics) plus 1 early symptom watch for Riyadh Hub.",
+      "projectMilestone": {
+        "tag": "Week 3B • Hygiene & Health",
+        "title": "Milestone 6: Exposure Monitoring & Symptom Check",
+        "instructions": "Add 1 measured hygiene test (heat, noise, dust, or posture) and 1 early-symptom check to your Riyadh plan."
+      },
       "arenaItems": [
         {
           "id": "L06_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #1",
-          "stem": "Where should an occupational hygienist clip a personal dust sampler during pallet unpacking?",
+          "stem": "Before buying a new shrink-wrap tunnel, HSE reviews possible fume risks. Which hygiene step is this?",
           "options": [
-            "Beside the worker collar",
-            "On the outside gate post",
-            "Inside the empty office",
-            "Under the parked trailer"
+            "Evaluate shift air tubes",
+            "Anticipate future hazard",
+            "Archive closed clinics",
+            "Discipline line staff"
           ],
-          "ans": 0,
-          "rationale": "Clipping near the collar captures dust inside the real breathing zone around nose and mouth."
+          "ans": 1,
+          "rationale": "Spotting potential hazards before new equipment arrives is the Anticipate stage of industrial hygiene."
         },
         {
           "id": "L06_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #2",
-          "stem": "What is the main purpose of scheduled health surveillance for exposed warehouse workers?",
+          "stem": "Breathing-zone solvent readings reach 90% of the Workplace Exposure Limit. What should management do?",
           "options": [
-            "To rank worker lifting speed",
-            "To spot early illness signs",
-            "To replace ventilation fans",
-            "To reduce water cooler use"
+            "Remove air fans today",
+            "Stop future air checks",
+            "Upgrade fume extraction",
+            "Double shift work hours"
           ],
-          "ans": 1,
-          "rationale": "Health surveillance detects early changes like hearing shifts or rashes before permanent harm sets in."
+          "ans": 2,
+          "rationale": "Readings approaching the WEL trigger proactive engineering improvements before exposures breach safe limits."
         },
         {
           "id": "L06_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #3",
-          "stem": "Which measurement tool checks a worker's total noise dose across an entire 8-hour shift?",
+          "stem": "Two epoxy packers notice red itchy wrists after shift end. What early health hazard shows?",
           "options": [
-            "Steel tape measure strip",
-            "Manual pallet weigh scale",
-            "Personal noise dosimeter",
-            "Digital dock door counter"
+            "Contact skin dermatitis",
+            "Permanent ear ringing",
+            "Whole-body spine jolt",
+            "Cold-room frostbite"
           ],
-          "ans": 2,
-          "rationale": "A personal noise dosimeter records changing sound levels across the worker's full shift."
+          "ans": 0,
+          "rationale": "Itchy red skin after handling chemicals signals early occupational dermatitis needing fast hygiene action."
         },
         {
           "id": "L06_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #4",
-          "stem": "After evaluating dust samples, what must the HSE lead compare those readings against?",
+          "stem": "Which roster rule best protects night warehouse crews against dangerous circadian fatigue?",
           "options": [
-            "Monthly electricity bills",
-            "Average parcel weight data",
-            "Daily truck fuel prices",
-            "Safe legal exposure limits"
+            "Random daily shift swaps",
+            "Skipping midnight breaks",
+            "Triple back-to-back runs",
+            "Planned rest and rotation"
           ],
           "ans": 3,
-          "rationale": "Measured concentrations must be compared with Workplace Exposure Limits (WEL) to judge risk."
+          "rationale": "Predictable shift rotation with protected recovery periods prevents severe night-shift fatigue."
         },
         {
           "id": "L06_Q5",
@@ -3875,14 +4118,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:48",
           "title": "Identifying error Swiss cheese model",
-          "youtubeId": "JRCMxfBULB4"
+          "youtubeId": "JRCMxfBULB4",
+          "prompts": [
+            "⬅️ Watch how active human errors combine with latent system holes across cheese slices.",
+            "30s Check: Name 1 latent hole in Zone C's 10-hour low packing tables."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:59",
           "title": "T.I.L.E. Manual Handling Risk Assessment #manualhandling #tile #riskassessment",
-          "youtubeId": "ho9ZnVlRmHQ"
+          "youtubeId": "ho9ZnVlRmHQ",
+          "prompts": [
+            "⬅️ Match each letter of T-I-L-E to a real warehouse lifting check.",
+            "30s Check: If a box holds shifting liquid, which TILE letter flags that danger?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -3897,25 +4148,25 @@ export const CURRICULUM = {
         "blueprintTitle": "Why Incidents Happen & Fit the Job to the Worker",
         "pillars": [
           {
-            "title": "1. Domino Theory",
-            "body": "Heinrich showed injuries sit at the end of five falling dominoes. Remove the unsafe act or unsafe condition in the middle to stop harm before it hits a worker."
+            "title": "Domino Theory",
+            "body": "Heinrich showed injuries sit at the end of five falling dominoes. Remove the unsafe act or unsafe condition in the middle to stop harm before it hits a worker. Example: Fixing wet dock oil pulls the middle domino early."
           },
           {
-            "title": "2. Swiss-Cheese Holes",
-            "body": "Reason mapped defenses as cheese slices with holes. Accidents happen only when hidden system holes like tight quotas or missing guards line up with a human slip."
+            "title": "Swiss-Cheese Holes",
+            "body": "Reason mapped defenses as cheese slices with holes. Accidents happen only when hidden system holes like tight quotas or missing guards line up with a human slip. Example: Broken guard + rush quota + tired hand = injury."
           },
           {
-            "title": "3. Worksite Ergonomics",
-            "body": "Fit the station to the worker, not the worker to the station. Low tables, awkward twisting, and ten-hour repeated grabs cause muscle strain and long-term injury."
+            "title": "Worksite Ergonomics",
+            "body": "Fit the station to the worker, not the worker to the station. Low tables, awkward twisting, and ten-hour repeated grabs cause muscle strain and long-term injury. Example: Adjustable packing benches stop 10-hour back bending."
           },
           {
-            "title": "4. Practical TILE Check",
-            "body": "Inspect four parts before moving heavy goods: Task, Individual, Load, and Environment. Replace repeated heavy carrying with pallet jacks, rollers, or scissor tables."
+            "title": "Practical TILE Check",
+            "body": "Inspect four parts before moving heavy goods: Task, Individual, Load, and Environment. Replace repeated heavy carrying with pallet jacks, rollers, or scissor tables. Example: Scissor tables replace 35 kg manual floor lifts."
           }
         ],
         "lab": {
           "type": "cause_chain",
-          "title": "Root-Cause & Step Chain (L07)",
+          "title": "Root-Cause & Step Chain",
           "prompt": "Tap the 5 investigation and ergonomics steps in exact order (1 to 5):",
           "steps": [
             "1. Stop the packing belt and give first aid to the strained worker",
@@ -3924,7 +4175,11 @@ export const CURRICULUM = {
             "4. Score the station using Task, Individual, Load, and Environment",
             "5. Close the holes with lift tables, conveyor guides, and job rotation"
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Domino Theory) and Card 2 (Swiss-Cheese): how do system holes set up a human slip?",
+          "⬅️ Link Card 3 (Ergonomics) to Card 4 (TILE): which mechanical aid fixes 35 kg floor lifting?"
+        ]
       },
       "aiSim": {
         "title": "Riyadh Packing Line Ergo & Barrier Check",
@@ -3932,7 +4187,7 @@ export const CURRICULUM = {
         "baselineLabel": "Current: 10-hr shifts, low fixed tables, 35 kg manual box moves",
         "controls": [
           {
-            "label": "1. Table Height Fix Pickers bend forward all shift over a low fixed packing bench.",
+            "label": "1. Low Packing Bench — Pickers stoop all shift:",
             "opts": [
               "Fit adjustable lift workbenches",
               "Issue elastic waist support belts",
@@ -3941,7 +4196,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Heavy Box Move A team carries 35 kg parcels ten meters from pallets to the belt.",
+            "label": "2. Heavy 35 kg Parcels — Ten-meter manual carry:",
             "opts": [
               "Split crew shifts every two hours",
               "Hand out thicker cotton work gloves",
@@ -3950,7 +4205,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. Swiss-Cheese Hole Night supervisors skip belt guard checks during peak Saudi orders.",
+            "label": "3. Swiss-Cheese Gap — Skipped night guard checks:",
             "opts": [
               "Warn pickers to watch the rollers",
               "Lock checks into shift start signoff",
@@ -3960,16 +4215,22 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Bench height, rollers, and shift signoff break the domino chain and cut back-strain claims across Zone C.",
-        "trapNote": "Never rely on belts, signs, or rushing when a physical table or roller fix removes the hazard."
+        "trapNote": "Never rely on belts, signs, or rushing when a physical table or roller fix removes the hazard.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Riyadh Smart Hub",
+          "Zone": "Line 3 & Inbound Yard",
+          "Target": "TILE & Swiss-Cheese"
+        }
       },
       "liveJigsaw": {
         "title": "Zone C Back-Strain & Guard Gap Review",
         "mission": "Combine four team clues at Riyadh Smart Fulfillment Hub to block the Swiss-Cheese holes behind a rising wave of wrist and back strains.",
         "paperGoal": "Sketch a 3-slice Swiss-Cheese barrier chart and list two TILE upgrades for Zone C.",
         "phrases": [
-          "Block the middle domino before harm lands.",
-          "Check Task, Individual, Load, Environment.",
-          "Fix the system hole, not only the person."
+          "Break one early Domino to stop the injury.",
+          "Close Swiss-Cheese holes across barriers.",
+          "Apply TILE aids before heavy manual lifts."
         ],
         "gapSummary": "Fit lift tables and check logs",
         "roles": [
@@ -3981,7 +4242,7 @@ export const CURRICULUM = {
             "facts": [
               "Three pickers reported lower-back pain this month during peak 10-hour shifts on benches fixed 20 cm below waist height."
             ],
-            "spokenStarter": "Let us check L07 point 1 before approving this work.",
+            "spokenStarter": "Low fixed benches caused three back injuries because:",
             "arHint": "المشرف يلاحظ آلام ظهر متكررة بسبب طاولات منخفضة جداً خلال نوبات طويلة.",
             "stretchTrap": "Which step breaks the middle domino in Heinrich's model?",
             "stretchAns": "Removing the unsafe act or condition stops the domino chain before injury occurs.",
@@ -4002,7 +4263,7 @@ export const CURRICULUM = {
             "facts": [
               "The Load stays above 25 kg with no handles, and the Task forces a 45-degree twist from pallet to conveyor every 20 seconds."
             ],
-            "spokenStarter": "Let us check L07 point 2 before approving this work.",
+            "spokenStarter": "Under TILE, our 25 kg twist load fails because:",
             "arHint": "أخصائية الإرجونوميكس ترصد أحمالاً ثقيلة بلا مقابض والتواء مستمر للخصر.",
             "stretchTrap": "In Swiss-Cheese theory, what does a latent failure mean?",
             "stretchAns": "Latent failures are hidden system flaws like poor budgets or weak schedules.",
@@ -4023,7 +4284,7 @@ export const CURRICULUM = {
             "facts": [
               "When the roller table jams, we lift boxes sideways across our knees because we have no scissor lift and no break rotation."
             ],
-            "spokenStarter": "Let us check L07 point 3 before approving this work.",
+            "spokenStarter": "Without scissor lifts or rotation, pickers are forced to:",
             "arHint": "العامل يشرح أنه يضطر لرفع الصناديق بشكل جانبي لعدم وجود طاولة رفع أو تدوير للمهام.",
             "stretchTrap": "Why does waist-high packing reduce musculoskeletal harm?",
             "stretchAns": "Working near waist height keeps the spine straight and cuts muscle strain.",
@@ -4044,7 +4305,7 @@ export const CURRICULUM = {
             "facts": [
               "The belt inspection sheet shows five unsigned days; nobody was scheduled to verify the side guard bolts after peak-hour jams."
             ],
-            "spokenStarter": "Let us check L07 point 4 before approving this work.",
+            "spokenStarter": "Five unsigned guard checks opened a Swiss-Cheese hole:",
             "arHint": "قائد الصيانة يكشف غياب خمسة أيام من التوقيع على فحص الحواجز الجانبية.",
             "stretchTrap": "Which TILE factor covers dim lights and narrow aisles?",
             "stretchAns": "Lighting, floor space, temperature, and slopes belong under Environment.",
@@ -4081,82 +4342,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "L07 Blank-Paper Task",
-        "prompt": "Completed 5-step cause chain and TILE redesign sheet for Riyadh Zone C.",
+        "title": "L07 Cause Chain & TILE Redesign",
+        "prompt": "Write a 3–4 sentence note linking Zone C's Swiss-Cheese holes to 2 TILE ergonomic upgrades.",
         "formatRule": "Write 3–4 short plain-English sentences on blank A4 paper.",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Name 1 latent Swiss-Cheese hole and 1 active slip",
+          "Apply at least 2 TILE factors (Task / Load / Environment)",
+          "Recommend 1 mechanical or height-adjustable fix above PPE"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Did I name at least 2 Swiss-Cheese barrier holes clearly?",
+          "Did I connect TILE factors to practical engineering aids?",
+          "Did I assign a supervisor owner and check date?"
         ],
-        "keywords": "hazard, control, owner, deadline",
-        "modelAnswer": "Identify the primary risk at Riyadh Smart Fulfillment Hub, apply a control above PPE, and assign a responsible supervisor with a clear deadline.",
-        "whyWorks": "Covers hazard, control, and accountability cleanly.",
-        "ccq": "Check your sheet: does every control name who fixes it and by when?",
+        "keywords": "Domino Theory, Swiss-Cheese, TILE, lift aid, spine load",
+        "modelAnswer": "Zone C suffered back strain because three Swiss-Cheese holes aligned: 32 kg cartons, twisted floor reaches, and rushed picking. Removing one Domino early via scissor-lift tables and waist-high rollers cuts lower-spine load under TILE. The Packing Supervisor will install both aids and audit lifting posture by Thursday.",
+        "whyWorks": "Connects Swiss-Cheese barrier alignment and Domino interruption directly to concrete TILE engineering controls.",
+        "ccq": "In TILE, does holding a 25 kg box away from your waist lower or multiply lower-back disc force?",
         "matchers": []
       },
-      "projectMilestone": "Project Draft 4A: Add Swiss-Cheese hole map and ergonomic upgrade recommendations for KSA FastBox Zones A and C.",
+      "projectMilestone": {
+        "tag": "Week 4A • Zones A & C",
+        "title": "Milestone 7: Swiss-Cheese & TILE Upgrade",
+        "instructions": "Map Swiss-Cheese holes and add TILE mechanical/ergonomic fixes for Zone A (35 kg lifts) and Zone C (low tables)."
+      },
       "arenaItems": [
         {
           "id": "L07_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "Which step breaks the middle domino in Heinrich's model?",
+          "stem": "A worker twists his spine 90 degrees every minute moving cartons to a side belt. Which TILE part fails?",
           "options": [
-            "Raise fines for worker injuries",
-            "Count lost days at month end",
-            "Fix the unsafe act or hazard",
-            "Log sick leave after recovery"
+            "Load weight stamp tag",
+            "Task twisting motion",
+            "Floor light bulb watt",
+            "Worker shoe size code"
           ],
-          "ans": 2,
-          "rationale": "Removing the unsafe act or condition stops the domino chain before injury occurs."
+          "ans": 1,
+          "rationale": "Frequent trunk twisting, stooping, and high repetition belong to the Task element of TILE."
         },
         {
           "id": "L07_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "In Swiss-Cheese theory, what does a latent failure mean?",
+          "stem": "Which warehouse upgrade sits highest in the Hierarchy of Controls for 35 kg manual bag lifting?",
           "options": [
-            "Hidden flaw in company systems",
-            "Slippery oil puddle near door",
-            "Worker dropping a hand scanner",
-            "Broken wheel on a pallet truck"
+            "Post lifting wall chart",
+            "Run ten-minute stretch",
+            "Issue cloth back belts",
+            "Automate via vacuum lift"
           ],
-          "ans": 0,
-          "rationale": "Latent failures are hidden system flaws like poor budgets or weak schedules."
+          "ans": 3,
+          "rationale": "Powered vacuum or mechanical hoists engineer out heavy manual lifting forces rather than relying on reminders."
         },
         {
           "id": "L07_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "Why does waist-high packing reduce musculoskeletal harm?",
+          "stem": "How does Reason's Swiss-Cheese Model expand beyond Heinrich's single-line Domino Theory?",
           "options": [
-            "It secures spare tools in racks",
-            "It stops repeated waist bending",
-            "It creates wider forklift lanes",
-            "It clears loose film from floors"
+            "Blames lone careless staff",
+            "Ignores management rules",
+            "Maps multi-layer defense",
+            "Removes maintenance logs"
           ],
-          "ans": 1,
-          "rationale": "Working near waist height keeps the spine straight and cuts muscle strain."
+          "ans": 2,
+          "rationale": "Swiss-Cheese shows how latent organizational and barrier gaps align across multiple defense layers."
         },
         {
           "id": "L07_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Which TILE factor covers dim lights and narrow aisles?",
+          "stem": "Why should heavy fast-moving cartons sit at knuckle-to-waist rack height instead of floor level?",
           "options": [
-            "Task repetition rate",
-            "Individual arm reach",
-            "Load surface grip",
-            "Environment layout"
+            "Cuts deep spine bending",
+            "Hides damaged box tape",
+            "Saves aisle ceiling LEDs",
+            "Blocks forklift cameras"
           ],
-          "ans": 3,
-          "rationale": "Lighting, floor space, temperature, and slopes belong under Environment."
+          "ans": 0,
+          "rationale": "Storing heavy items near waist height keeps the load close to the body's center of gravity without stooping."
         },
         {
           "id": "L07_Q5",
@@ -4259,18 +4524,55 @@ export const CURRICULUM = {
         "Shared a job rotation idea for Zone C"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 25 slides",
+      "ramadanNote": "60 min • 25 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L07 Brief",
+        "title": "Why Back Injuries Repeat on Line 3",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Faisal (HSE Coach)",
+          "Sara (Line Lead)"
         ],
-        "turns": []
+        "voices": [
+          "Iapetus",
+          "Aoede"
+        ],
+        "turns": [
+          {
+            "s": "Sara",
+            "t": "Faisal, another packer strained his lower back lifting 35-kilo crates on Line 3."
+          },
+          {
+            "s": "Faisal",
+            "t": "If we only tell him to bend his knees, the next worker gets hurt too."
+          },
+          {
+            "s": "Sara",
+            "t": "So where are the hidden Swiss-Cheese holes behind this injury?"
+          },
+          {
+            "s": "Faisal",
+            "t": "Low fixed tables, rush quotas, and zero scissor lifts all lined up today."
+          },
+          {
+            "s": "Sara",
+            "t": "Let us run a TILE check on Task, Individual, Load, and Environment right now."
+          },
+          {
+            "s": "Faisal",
+            "t": "Great move. Adding height-adjustable lift tables removes that middle domino."
+          }
+        ],
+        "hunt": [
+          "Why did Faisal warn against only telling the injured packer to 'bend his knees'?",
+          "Which three Swiss-Cheese holes lined up on Line 3, and what fix removes the middle domino?"
+        ],
+        "clues": [
+          "System Holes: Low fixed tables, rush quotas, and zero mechanical lifts all aligned on Line 3.",
+          "Ergonomic Fix: Run a TILE check and install height-adjustable scissor lift tables."
+        ]
       }
     },
     {
@@ -4290,14 +4592,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:00",
           "title": "Safety Precautions For Confined Space | Safety Animation Video | TECH EHS",
-          "youtubeId": "SJ5L0n52WqQ"
+          "youtubeId": "SJ5L0n52WqQ",
+          "prompts": [
+            "⬅️ Count 4 mandatory checks before any entrant crosses a confined-space manhole.",
+            "30s Check: If an entrant collapses inside a tank, does the attendant jump in without BA gear?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "0:55",
           "title": "Sliding Lathe Chuck Safety Guard Available with Safety Glass and Work Lighting",
-          "youtubeId": "6ABkGabzUW8"
+          "youtubeId": "6ABkGabzUW8",
+          "prompts": [
+            "⬅️ Watch how the interlocked guard stops operator hands reaching spinning chuck parts.",
+            "30s Check: How does Zone C's missing motor guard violate PUWER?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -4312,54 +4622,58 @@ export const CURRICULUM = {
         "blueprintTitle": "Entry Gates, Anti-Slip Floors, PUWER & Screen Setup",
         "pillars": [
           {
-            "title": "1. Confined Space Rules",
-            "body": "Tanks, sumps, and pits can hold low oxygen or toxic gas. Never enter alone: test air at top and bottom, run forced airflow, fit rescue lines, and keep a trained watch outside."
+            "title": "Confined Space Rules",
+            "body": "Tanks, sumps, and pits can hold low oxygen or toxic gas. Never enter alone: test air at top and bottom, run forced airflow, fit rescue lines, and keep a trained watch outside. Example: Test tank air top-to-bottom and station a rescue watch."
           },
           {
-            "title": "2. Slips & Trips Control",
-            "body": "Wet concrete, stray shrink-wrap, and trailing cables cause fast falls. Route cables overhead, fit drip trays under valves, add anti-slip grit, and clear spills immediately."
+            "title": "Slips & Trips Control",
+            "body": "Wet concrete, stray shrink-wrap, and trailing cables cause fast falls. Route cables overhead, fit drip trays under valves, add anti-slip grit, and clear spills immediately. Example: Overhead cable trays and drip pans stop wet-aisle falls."
           },
           {
-            "title": "3. PUWER Machine Safety",
-            "body": "Work equipment must be fit for purpose, maintained, and guarded. Never tape down interlock switches or remove bolted covers over gears, rollers, or strapping cutters."
+            "title": "PUWER Machine Safety",
+            "body": "Work equipment must be fit for purpose, maintained, and guarded. Never tape down interlock switches or remove bolted covers over gears, rollers, or strapping cutters. Example: Interlock guards cut power instantly if a door opens."
           },
           {
-            "title": "4. DSE Workstation Setup",
-            "body": "Dispatchers sit for hours watching screens. Place the top of the monitor at eye level, keep wrists straight on the keyboard, block screen glare, and take short eye breaks."
+            "title": "DSE Workstation Setup",
+            "body": "Dispatchers sit for hours watching screens. Place the top of the monitor at eye level, keep wrists straight on the keyboard, block screen glare, and take short eye breaks. Example: Monitor top sits at eye level an arm's length away."
           }
         ],
         "lab": {
           "type": "ptw_stamp",
-          "title": "Permit & Compliance Gate (L08)",
+          "title": "Permit & Compliance Gate",
           "prompt": "Inspect each Jubail Hazmat Depot request and stamp APPROVE or HOLD:",
           "items": [
             {
               "doc": "Tech asks to step inside an empty fuel sump alone after sniffing the hatch.",
               "ok": false,
-              "why": "HOLD: Sniff tests cannot detect low oxygen or toxic gas, and lone entry is banned."
+              "why": "Sniff tests cannot detect low oxygen or toxic gas, and lone entry is banned."
             },
             {
               "doc": "Sump entry with logged gas test, vent fan, harness line, and standby watch.",
               "ok": true,
-              "why": "APPROVE: Air testing, airflow, rescue gear, and standby watch meet entry rules."
+              "why": "Air testing, airflow, rescue gear, and standby watch meet entry rules."
             },
             {
               "doc": "Operator wants to run the pallet wrapper with its door switch taped closed.",
               "ok": false,
-              "why": "HOLD: Bypassing an interlock breaks PUWER guarding rules and risks entanglement."
+              "why": "Bypassing an interlock breaks PUWER guarding rules and risks entanglement."
             },
             {
               "doc": "Crew adds overhead cable hooks and anti-slip mats beside the wash bay door.",
               "ok": true,
-              "why": "APPROVE: Removing trailing cords and improving grip stops slip and trip injuries."
+              "why": "Removing trailing cords and improving grip stops slip and trip injuries."
             },
             {
               "doc": "Clerk requests permission to leave a laptop cable across a wet forklift aisle.",
               "ok": false,
-              "why": "HOLD: A live cable across a wet lane creates both trip and electric shock risks."
+              "why": "A live cable across a wet lane creates both trip and electric shock risks."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Point to Card 1 (Confined Space) and Card 3 (PUWER): why do both demand physical barriers/locks before start?",
+          "⬅️ Compare Card 2 (Slips/Trips) and Card 4 (DSE): spot 1 floor fix and 1 desk-screen fix for Riyadh Hub."
+        ]
       },
       "aiSim": {
         "title": "Jubail Tank Bay & Control Desk Safety Gate",
@@ -4367,7 +4681,7 @@ export const CURRICULUM = {
         "baselineLabel": "Current: Unchecked sump entry, taped guard door, low glare-heavy monitor",
         "controls": [
           {
-            "label": "1. Tank Gas Check A contractor needs to scrub residue inside a closed tank.",
+            "label": "1. Closed Tank Scrub — Before any crew enters:",
             "opts": [
               "Open the hatch for five minutes",
               "Hand the worker a dust cloth",
@@ -4376,7 +4690,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. PUWER Guard Repair A strapping machine door interlock trips often and slows output.",
+            "label": "2. Tripping Door Switch — Strapping guard slows line:",
             "opts": [
               "Fix the interlock before restart",
               "Tape the latch shut until Friday",
@@ -4385,7 +4699,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. DSE Screen Height A dispatch clerk reports neck pain after looking down all shift.",
+            "label": "3. Dispatcher Neck Pain — Screen sits too low:",
             "opts": [
               "Move the chair closer to glass",
               "Raise screen top to eye level",
@@ -4395,16 +4709,22 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Tank air stays safe, PUWER guards trip on opening, and dispatchers work without neck or eye strain.",
-        "trapNote": "Never rush a confined space hatch or bypass a guard latch to save ten minutes of downtime."
+        "trapNote": "Never rush a confined space hatch or bypass a guard latch to save ten minutes of downtime.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jubail Hazmat Depot",
+          "Risk": "Tank Sump & Unbolted Guard",
+          "Target": "Permit + PUWER"
+        }
       },
       "liveJigsaw": {
         "title": "Tank Sump Entry & Wrapper Gate Hold",
         "mission": "Align four Jubail Hazmat Depot clues to stop an unsafe tank entry and clear a blocked PUWER guarding issue.",
         "paperGoal": "Draft a 4-line Confined Space Entry Checklist and a 3-point DSE desk fix sheet.",
         "phrases": [
-          "Test the air before every entry.",
-          "Never bypass a safety interlock.",
-          "Top of monitor sits at eye level."
+          "Test sump-pit oxygen and toxic gas before entry.",
+          "PUWER requires locked guards on moving parts.",
+          "Set DSE screen tops level with operator eyes."
         ],
         "gapSummary": "Hold for gas test and guard fix",
         "roles": [
@@ -4416,7 +4736,7 @@ export const CURRICULUM = {
             "facts": [
               "The contractor wants to enter the empty sump in 10 minutes, yet the portable gas detector has no reading recorded on the permit sheet."
             ],
-            "spokenStarter": "Let us check L08 point 1 before approving this work.",
+            "spokenStarter": "We must hold sump entry because the gas sheet shows:",
             "arHint": "مسؤول التصاريح يكتشف عدم تسجيل قراءة كاشف الغاز في تصريح الدخول.",
             "stretchTrap": "What must stay outside a confined space during entry?",
             "stretchAns": "A trained standby person tracks the entrant and triggers rescue without entering blindly.",
@@ -4437,7 +4757,7 @@ export const CURRICULUM = {
             "facts": [
               "The rescue tripod is still parked in Bay 2, and no radio check has been run between the hatch and the control room."
             ],
-            "spokenStarter": "Let us check L08 point 2 before approving this work.",
+            "spokenStarter": "Rescue is unsafe until the tripod and radio check:",
             "arHint": "المراقب الاحتياطي يلاحظ أن حامل الإنقاذ ما زال بعيداً ولم يتم اختبار اللاسلكي.",
             "stretchTrap": "Which floor fix cuts slip hazards near wash bays?",
             "stretchAns": "Drainage and anti-slip mats physically remove standing water and raise grip.",
@@ -4458,7 +4778,7 @@ export const CURRICULUM = {
             "facts": [
               "Next to the sump, the shrink-wrapper guard door is jammed open with a zip-tie because the sensor kept halting the motor."
             ],
-            "spokenStarter": "Let us check L08 point 3 before approving this work.",
+            "spokenStarter": "Under PUWER, that zip-tied wrapper guard must stop:",
             "arHint": "المشغل يكشف ربط باب الحاجز بشريط بلاستيكي لإبقاء آلة التغليف تعمل.",
             "stretchTrap": "What does PUWER require for powered conveyor guards?",
             "stretchAns": "PUWER requires equipment to be safe, guarded, maintained, and used properly.",
@@ -4479,7 +4799,7 @@ export const CURRICULUM = {
             "facts": [
               "Night dispatchers stack two boxes under their wrists because the desk sits too high and ceiling glare hits every monitor."
             ],
-            "spokenStarter": "Let us check L08 point 4 before approving this work.",
+            "spokenStarter": "Under DSE rules, dispatchers need lower desks and:",
             "arHint": "مشرفة غرفة التحكم ترصد وهجاً على الشاشات ووضعية غير مريحة للمعصم.",
             "stretchTrap": "Where should the top edge of a DSE screen sit?",
             "stretchAns": "Setting the top edge at eye level keeps the neck neutral and stops fatigue.",
@@ -4516,82 +4836,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "L08 Blank-Paper Task",
-        "prompt": "Signed Permit-to-Work gate review and DSE workstation check for Jubail Depot.",
+        "title": "L08 Confined-Space, PUWER & DSE Plan",
+        "prompt": "Write 3–4 short sentences stating rules for sump-pit entry, PUWER machine guards, and DSE screens.",
         "formatRule": "Write 3–4 short plain-English sentences on blank A4 paper.",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "List gas test, ventilation, rescue winch, and outside watch",
+          "Ban bypassing PUWER interlocks or unbolting fixed guards",
+          "Set DSE monitor top at eye level with glare control"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Did I require gas testing and standby rescue before pit entry?",
+          "Did I enforce PUWER fixed or interlocked machine guards?",
+          "Did I include one clear DSE screen or chair rule?"
         ],
-        "keywords": "hazard, control, owner, deadline",
-        "modelAnswer": "Identify the primary risk at Jubail Hazmat Depot, apply a control above PPE, and assign a responsible supervisor with a clear deadline.",
-        "whyWorks": "Covers hazard, control, and accountability cleanly.",
-        "ccq": "Check your sheet: does every control name who fixes it and by when?",
+        "keywords": "Confined Space, gas test, PUWER, interlock guard, DSE",
+        "modelAnswer": "Before anyone enters the Jubail sump pit, technicians must test oxygen and toxic gas, run forced ventilation, and station a standby rescue attendant. Under PUWER, all wrapper gears stay behind interlocked guards that cut power if opened. In dispatch offices, DSE monitors sit at eye level to prevent neck strain.",
+        "whyWorks": "Covers confined-space atmospheric safety, PUWER physical guarding, and DSE ergonomics in three concise rules.",
+        "ccq": "Can an empty storage tank still hold a deadly low-oxygen atmosphere?",
         "matchers": []
       },
-      "projectMilestone": "Project Draft 4B: Document Zone C missing motor guard (PUWER) and Zone D wet-floor cable fixes for KSA FastBox.",
+      "projectMilestone": {
+        "tag": "Week 4B • Zones C & D",
+        "title": "Milestone 8: PUWER Guarding & Floor Cable Fix",
+        "instructions": "Specify PUWER interlocked/fixed guarding for Zone C's exposed gears and safe cable routing for Zone D's puddle."
+      },
       "arenaItems": [
         {
           "id": "L08_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "What must stay outside a confined space during entry?",
+          "stem": "An entrant faints inside an underground chemical pit. What must the outside attendant do first?",
           "options": [
-            "Locked spare PPE container",
-            "Trained standby rescuer",
-            "Extra welding rod trolley",
-            "Spare diesel pump canister"
+            "Jump down holding breath",
+            "Close hatch and walk off",
+            "Raise alarm, use winch",
+            "Toss water into pit"
           ],
-          "ans": 1,
-          "rationale": "A trained standby person tracks the entrant and triggers rescue without entering blindly."
+          "ans": 2,
+          "rationale": "Untrained rush entry kills would-be rescuers; attendants raise the alarm and use non-entry tripod winches."
         },
         {
           "id": "L08_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Which floor fix cuts slip hazards near wash bays?",
+          "stem": "A technician tapes down a wrapper door safety switch to clear film faster. What rule breaks?",
           "options": [
-            "Paint blue stripes on wall doors",
-            "Apply gloss sealer on concrete",
-            "Order workers to shuffle slowly",
-            "Fit drains and anti-slip mats"
+            "PUWER interlock rule",
+            "DSE monitor glare rule",
+            "GOSI wage slip rule",
+            "GHS drum color rule"
           ],
-          "ans": 3,
-          "rationale": "Drainage and anti-slip mats physically remove standing water and raise grip."
+          "ans": 0,
+          "rationale": "Defeating an electrical interlock leaves moving blades energized while open, violating core PUWER duties."
         },
         {
           "id": "L08_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "What does PUWER require for powered conveyor guards?",
+          "stem": "Which emergency button on a packing conveyor lets any worker cut drive power in one slap?",
           "options": [
-            "Safe fit and planned checks",
-            "Fresh coat of yellow lacquer",
-            "Bypass switch during night peak",
-            "Chalk marks on gear housings"
+            "Green cycle start key",
+            "Red mushroom E-stop",
+            "Digital speed dial knob",
+            "Hidden office breaker"
           ],
-          "ans": 0,
-          "rationale": "PUWER requires equipment to be safe, guarded, maintained, and used properly."
+          "ans": 1,
+          "rationale": "Red mushroom-head emergency stops latch power off immediately during entanglement emergencies."
         },
         {
           "id": "L08_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Where should the top edge of a DSE screen sit?",
+          "stem": "Bright afternoon window glare reflects off a dispatcher's DSE screen. What fixes eye strain best?",
           "options": [
-            "Far above the operator head",
-            "Low beside the flat keyboard",
-            "Level with seated eye height",
-            "Angled toward the bright door"
+            "Lower chair to floor",
+            "Turn monitor upside down",
+            "Move keyboard far back",
+            "Fit blinds, tilt screen"
           ],
-          "ans": 2,
-          "rationale": "Setting the top edge at eye level keeps the neck neutral and stops fatigue."
+          "ans": 3,
+          "rationale": "Shading windows and positioning monitors perpendicular to light sources eliminates DSE glare."
         },
         {
           "id": "L08_Q5",
@@ -4694,18 +5018,55 @@ export const CURRICULUM = {
         "Fixed a desk monitor glare problem"
       ],
       "corridorHub": "Jubail Hazmat Depot",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 24 slides",
+      "ramadanNote": "60 min • 24 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L08 Brief",
+        "title": "Stop! Do Not Enter That Sump Pit",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Omar (Area Supervisor)",
+          "Lina (HSE Specialist)"
         ],
-        "turns": []
+        "voices": [
+          "Sadaltager",
+          "Puck"
+        ],
+        "turns": [
+          {
+            "s": "Lina",
+            "t": "Omar, halt that crew! Why is a cleaner climbing into the wash-bay sump pit alone?"
+          },
+          {
+            "s": "Omar",
+            "t": "He dropped a wrench and said the pit smells fine, so it takes one minute."
+          },
+          {
+            "s": "Lina",
+            "t": "Low oxygen has zero smell—one breath inside a confined space can knock him out."
+          },
+          {
+            "s": "Omar",
+            "t": "Understood. We need a multi-gas test, forced ventilation, tripod winch, and outside watch."
+          },
+          {
+            "s": "Lina",
+            "t": "Also bolt back that conveyor motor cover on Line 2—PUWER bans exposed gears."
+          },
+          {
+            "s": "Omar",
+            "t": "Locking both jobs now until gas readings and fixed guards are verified."
+          }
+        ],
+        "hunt": [
+          "Why was the cleaner's 'sniff test' before entering the sump pit potentially fatal?",
+          "Which four confined-space controls and which PUWER fix did Lina require before work?"
+        ],
+        "clues": [
+          "Fatal sniff myth: Low oxygen has zero smell and knocks entrants unconscious in seconds.",
+          "Required controls: Multi-gas test, forced airflow, rescue winch + outside attendant, and bolted PUWER motor guard."
+        ]
       }
     },
     {
@@ -4725,14 +5086,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "1:01",
           "title": "GHS Pictograms | Hazard Pictograms for Chemical Products | Hazard Signs | Hazard Labels",
-          "youtubeId": "XzTI1AsY2iI"
+          "youtubeId": "XzTI1AsY2iI",
+          "prompts": [
+            "⬅️ Match 4 red-bordered GHS diamond symbols to their exact chemical dangers.",
+            "30s Check: How does 'Flame Over Circle' (oxidizer) differ from 'Flame' (flammable)?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:56",
           "title": "What is the purpose of a Safety Data Sheet (SDS), and why is it important in the workplace? - Safety",
-          "youtubeId": "DfITZHjK9l4"
+          "youtubeId": "DfITZHjK9l4",
+          "prompts": [
+            "⬅️ Spot the critical emergency and PPE sections inside a 16-section SDS.",
+            "30s Check: Which SDS section do you read first when acid splashes a worker's eye?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -4747,25 +5116,25 @@ export const CURRICULUM = {
         "blueprintTitle": "COSHH Checks, GHS Symbols, SDS Sections & Bunding",
         "pillars": [
           {
-            "title": "1. COSHH Exposure Review",
-            "body": "Assess task duration, physical form like mist or dust, and Workplace Exposure Limits before use. Replace harsh solvents with safer water-based cleaners first."
+            "title": "COSHH Exposure Review",
+            "body": "Assess task duration, physical form like mist or dust, and Workplace Exposure Limits before use. Replace harsh solvents with safer water-based cleaners first. Example: Swap toxic solvent cleaner for citrus water degreaser."
           },
           {
-            "title": "2. GHS Diamond Symbols",
-            "body": "Red-bordered GHS diamonds warn fast across languages: Flame means flammable, Corrosion burns skin and steel, Skull means fatal toxin, and Health Hazard flags lung or cancer risk."
+            "title": "GHS Diamond Symbols",
+            "body": "Red-bordered GHS diamonds warn fast across languages: Flame means flammable, Corrosion burns skin and steel, Skull means fatal toxin, and Health Hazard flags lung or cancer risk. Example: Corrosion diamond warns of severe skin and metal burns."
           },
           {
-            "title": "3. Key SDS Sections",
-            "body": "Keep the 16-section SDS ready in the bay. Check Section 4 for First Aid, Section 6 for Spill Cleanup, Section 7 for Safe Storage, and Section 8 for PPE and limits."
+            "title": "Key SDS Sections",
+            "body": "Keep the 16-section SDS ready in the bay. Check Section 4 for First Aid, Section 6 for Spill Cleanup, Section 7 for Safe Storage, and Section 8 for PPE and limits. Example: SDS Sec 4 = First Aid; Sec 7 = Storage; Sec 8 = PPE."
           },
           {
-            "title": "4. Segregation & Bunding",
-            "body": "Separate incompatible goods: acids away from alkalis, flammables inside fire-rated cabinets. Store drums over bunded pallets holding at least 110% of the largest drum."
+            "title": "Segregation & Bunding",
+            "body": "Separate incompatible goods: acids away from alkalis, flammables inside fire-rated cabinets. Store drums over bunded pallets holding at least 110% of the largest drum. Example: 200 L acid drum sits on a 220 L polyethylene bund."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (L09)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each chemical hazard at Jubail Hazmat Depot by picking its Risk Band (L × S):",
           "items": [
             {
@@ -4799,7 +5168,11 @@ export const CURRICULUM = {
               "why": "Score 2 is Low because the product is benign, sealed, and held in secondary containment."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (COSHH) and Card 2 (GHS Diamonds): why substitute a toxic solvent before issuing masks?",
+          "⬅️ Link Card 3 (SDS Sections 4/6/7/8) to Card 4 (110% Bunding): how do both fix Zone D's leaking drum?"
+        ]
       },
       "aiSim": {
         "title": "Jubail Hazmat Receiving & Storage Bay",
@@ -4807,7 +5180,7 @@ export const CURRICULUM = {
         "baselineLabel": "Current: Mixed drum pallets, unmarked jugs, dry eye-wash line",
         "controls": [
           {
-            "label": "1. Unmarked Bottle A mechanic decants clear solvent into an empty water bottle.",
+            "label": "1. Unmarked Water Bottle — Mechanic decants clear solvent:",
             "opts": [
               "Draw a star on the bottle lid",
               "Label with full GHS hazard info",
@@ -4816,7 +5189,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Drum Segregation Strong acid drums arrive next to caustic soda drums on dock 3.",
+            "label": "2. Dock 3 Arrival — Acid sits beside caustic soda:",
             "opts": [
               "Stack both tightly on one rack",
               "Leave drums beside the exit gate",
@@ -4825,7 +5198,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. SDS Quick Lookup Acid splashes on a helper's forearm while connecting a hose.",
+            "label": "3. Acid Forearm Splash — Urgent SDS lookup:",
             "opts": [
               "Check SDS Section 4 and flush",
               "Wait for the monthly team brief",
@@ -4835,16 +5208,22 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Containers stay clearly labeled, incompatible chemicals stay isolated, and crews act fast with SDS Section 4.",
-        "trapNote": "Never store chemicals inside food or drink bottles or mix acid and alkali drums on one pallet."
+        "trapNote": "Never store chemicals inside food or drink bottles or mix acid and alkali drums on one pallet.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jubail Hazmat Depot",
+          "Bay": "Bay 5 Chemical Cage",
+          "Target": "COSHH, GHS & SDS"
+        }
       },
       "liveJigsaw": {
         "title": "Mixed-Pallet Drum Leak at Jubail Bay 5",
         "mission": "Combine four team clues at Jubail Hazmat Depot to sort out an unlabelled leaking drum before offloading continues.",
         "paperGoal": "Match 4 GHS symbols to their storage rules and draw a 110% bunded layout.",
         "phrases": [
-          "Read the GHS diamond before moving.",
-          "Separate acids, alkalis, and flammables.",
-          "Check SDS Section 8 for exact PPE."
+          "Separate incompatible acids and alkalis in Bay 5.",
+          "Check SDS Section 8 for PPE and Section 6 for spills.",
+          "Size secondary bunds to 110% of the largest drum."
         ],
         "gapSummary": "Hold pallet and check SDS sheet",
         "roles": [
@@ -4856,7 +5235,7 @@ export const CURRICULUM = {
             "facts": [
               "Four steel drums arrived with Corrosion diamonds and Danger words, yet two drums sit upside down beside an oxidizer box."
             ],
-            "spokenStarter": "Let us check L09 point 1 before approving this work.",
+            "spokenStarter": "We must separate those corrosive drums from oxidizers:",
             "arHint": "موظف الاستلام يلاحظ وصول براميل مسببة للتآكل بجوار مادة مؤكسدة.",
             "stretchTrap": "Which GHS symbol warns of acid burns to skin and metal?",
             "stretchAns": "The Corrosion pictogram shows liquid damaging both metal and a human hand.",
@@ -4877,7 +5256,7 @@ export const CURRICULUM = {
             "facts": [
               "Bay 5 has a plastic bund pallet rated for 220 liters, holding a 200-liter drum, so it meets the 110% spill rule for one drum only."
             ],
-            "spokenStarter": "Let us check L09 point 2 before approving this work.",
+            "spokenStarter": "Our 220 L bund only holds 110% for one drum, so:",
             "arHint": "أمينة المخزن تؤكد أن حوض الاحتواء يتسع لـ 220 لتراً وهو مناسب لبرميل واحد فقط.",
             "stretchTrap": "Which SDS section lists required gloves and air limits?",
             "stretchAns": "Section 8 gives exposure controls, Workplace Exposure Limits, and exact PPE.",
@@ -4898,7 +5277,7 @@ export const CURRICULUM = {
             "facts": [
               "The emergency eye-wash bottle nearest Bay 5 expired six months ago and the SDS binder is locked inside the office."
             ],
-            "spokenStarter": "Let us check L09 point 3 before approving this work.",
+            "spokenStarter": "Before handling acid, unlock the SDS and replace:",
             "arHint": "مستشار السلامة يجد زجاجة غسل العيون منتهية الصلاحية وملف SDS مقفلاً بالمكتب.",
             "stretchTrap": "How much liquid must a chemical bund pallet hold?",
             "stretchAns": "A bund must hold 110% of the largest container or 25% of total stored volume.",
@@ -4919,7 +5298,7 @@ export const CURRICULUM = {
             "facts": [
               "One corroded drum is weeping slowly onto the wooden pallet and fumes sting my throat when I lift the forks."
             ],
-            "spokenStarter": "Let us check L09 point 4 before approving this work.",
+            "spokenStarter": "That weeping drum needs quarantine and PPE from SDS:",
             "arHint": "سائق الرافعة يشم أبخرة لاذعة ويرى تسرباً من أحد البراميل المتآكلة.",
             "stretchTrap": "Which chemical pair should never share one shelf?",
             "stretchAns": "Mixing acids with chlorine bleach releases deadly toxic gas rapidly.",
@@ -4956,82 +5335,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "L09 Blank-Paper Task",
-        "prompt": "5-item L×S chemical risk matrix and Bay 5 segregation plan for Jubail Depot.",
+        "title": "L09 COSHH, SDS & 110% Bund Note",
+        "prompt": "Write a 3–4 sentence Bay 5 chemical storage plan using GHS symbols, SDS sections, and bunding.",
         "formatRule": "Write 3–4 short plain-English sentences on blank A4 paper.",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Separate corrosive acids from alkalis and oxidizers",
+          "Cite SDS Section 4 (First Aid) and Section 8 (PPE)",
+          "Require 110% secondary containment bund capacity"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Did I separate incompatible chemicals instead of sorting A-to-Z?",
+          "Did I cite GHS labels and live SDS access at the bay?",
+          "Did I specify 110% secondary containment bund capacity?"
         ],
-        "keywords": "hazard, control, owner, deadline",
-        "modelAnswer": "Identify the primary risk at Jubail Hazmat Depot, apply a control above PPE, and assign a responsible supervisor with a clear deadline.",
-        "whyWorks": "Covers hazard, control, and accountability cleanly.",
-        "ccq": "Check your sheet: does every control name who fixes it and by when?",
+        "keywords": "COSHH, GHS, SDS, segregation, 110% bund",
+        "modelAnswer": "Bay 5 must segregate corrosive acids away from alkalis and flammables under COSHH rules and clear GHS diamond labels. Keep current 16-section SDS sheets at the rack so crews check Section 8 PPE and Section 6 spill steps fast. Place liquid drums on sealed bunds holding 110% of the largest container.",
+        "whyWorks": "Integrates chemical segregation, GHS/SDS operational sections, and exact 110% secondary containment.",
+        "ccq": "Why is alphabetical storage dangerous inside a mixed chemical warehouse?",
         "matchers": []
       },
-      "projectMilestone": "Project Draft 5A: Resolve KSA FastBox Zone D leaking corrosive drum with SDS link, bunding, and eye-wash.",
+      "projectMilestone": {
+        "tag": "Week 5A • Zone D Hazmat",
+        "title": "Milestone 9: COSHH, SDS & 110% Bund Plan",
+        "instructions": "Fix Zone D's leaking corrosive drum using GHS labeling, SDS station, plumbed eye-wash, and 110% bunding."
+      },
       "arenaItems": [
         {
           "id": "L09_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "Which GHS symbol warns of acid burns to skin and metal?",
+          "stem": "A worker pours cleaning acid into an unmarked drinking bottle. Which COSHH rule failed?",
           "options": [
-            "Gas cylinder pictogram",
-            "Flame over circle icon",
-            "Exclamation warning mark",
-            "Corrosion pouring drop"
+            "Secondary GHS labeling",
+            "Forklift speed limit",
+            "Annual noise testing",
+            "Fire drill roll call"
           ],
-          "ans": 3,
-          "rationale": "The Corrosion pictogram shows liquid damaging both metal and a human hand."
+          "ans": 0,
+          "rationale": "Decanted chemicals must carry clear GHS hazard labels and never enter food or drink containers."
         },
         {
           "id": "L09_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Which SDS section lists required gloves and air limits?",
+          "stem": "Corrosive battery liquid splashes into a technician's eye. Which SDS section guides immediate rinsing?",
           "options": [
-            "Section 12 ecological data",
-            "Section 8 PPE and limits",
-            "Section 14 transport rules",
-            "Section 2 hazard warnings"
+            "Section 14 road freight",
+            "Section 12 eco impact",
+            "Section 9 vapor point",
+            "Section 4 first-aid care"
           ],
-          "ans": 1,
-          "rationale": "Section 8 gives exposure controls, Workplace Exposure Limits, and exact PPE."
+          "ans": 3,
+          "rationale": "SDS Section 4 specifies urgent First-Aid Measures, including 15-minute continuous eye-wash flushing."
         },
         {
           "id": "L09_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "How much liquid must a chemical bund pallet hold?",
+          "stem": "Which GHS diamond shows a flame over a circle and warns that a chemical feeds fierce fires?",
           "options": [
-            "Ten percent of store stock",
-            "Half volume of small tank",
-            "110% of the largest drum",
-            "Total weight of fork lift"
+            "Compressed gas bottle",
+            "Acute skull poison",
+            "Oxidizing agent symbol",
+            "Aquatic fish hazard"
           ],
           "ans": 2,
-          "rationale": "A bund must hold 110% of the largest container or 25% of total stored volume."
+          "rationale": "Flame over circle identifies oxidizers, which release oxygen and intensify fires violently."
         },
         {
           "id": "L09_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Which chemical pair should never share one shelf?",
+          "stem": "Where should 50 liters of volatile paint thinner sit overnight inside a Riyadh warehouse?",
           "options": [
-            "Strong acids and bleaches",
-            "Mild soaps and dry paper",
-            "Empty plastic tray stacks",
-            "Sealed cartons of tape"
+            "Beside battery chargers",
+            "Ventilated flame cabinet",
+            "Under wooden stairwells",
+            "Open sunny dock ramp"
           ],
-          "ans": 0,
-          "rationale": "Mixing acids with chlorine bleach releases deadly toxic gas rapidly."
+          "ans": 1,
+          "rationale": "Flammable liquids belong inside grounded, fire-rated safety cabinets away from heat and exits."
         },
         {
           "id": "L09_Q5",
@@ -5134,18 +5517,55 @@ export const CURRICULUM = {
         "Spotted why drink bottles ban chemicals"
       ],
       "corridorHub": "Jubail Hazmat Depot",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 27 slides",
+      "ramadanNote": "60 min • 27 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L09 Brief",
+        "title": "Unlabeled Acid Drum in Bay 5",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Khaled (Hazmat Lead)",
+          "Maha (Receiving Clerk)"
         ],
-        "turns": []
+        "voices": [
+          "Charon",
+          "Zephyr"
+        ],
+        "turns": [
+          {
+            "s": "Maha",
+            "t": "Khaled, a supplier dropped two acid drums beside alkaline bleach in Jubail Bay 5."
+          },
+          {
+            "s": "Khaled",
+            "t": "Stop the forklift! Mixing acid and bleach releases deadly toxic chlorine gas."
+          },
+          {
+            "s": "Maha",
+            "t": "One drum also has a torn label and zero Safety Data Sheet attached."
+          },
+          {
+            "s": "Khaled",
+            "t": "Quarantine it on a 110-percent spill bund and request the 16-section SDS now."
+          },
+          {
+            "s": "Maha",
+            "t": "Which SDS sections tell our crew the right gloves and storage separation?"
+          },
+          {
+            "s": "Khaled",
+            "t": "Check Section 7 for safe storage segregation and Section 8 for chemical PPE."
+          }
+        ],
+        "hunt": [
+          "What deadly gas forms if leaking acid drums mix with alkaline bleach in Bay 5?",
+          "Which bund rule and which two SDS sections did Khaled use to secure the drums?"
+        ],
+        "clues": [
+          "Incompatible reaction: Acid mixing with bleach releases deadly toxic chlorine gas.",
+          "Hazmat controls: Place on a 110% bund pallet and verify SDS Section 7 (Storage) & Section 8 (PPE)."
+        ]
       }
     },
     {
@@ -5165,14 +5585,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:53",
           "title": "How to Use a Spill Kit: Spill Kit Training and Procedure",
-          "youtubeId": "7_fU8hlwhec"
+          "youtubeId": "7_fU8hlwhec",
+          "prompts": [
+            "⬅️ Watch the exact order: PPE → Ring with socks → Absorb pads → Bag as hazmat waste.",
+            "30s Check: Why lay absorbent socks around the outside edge of a spill first?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:02",
           "title": "What is 5 Why - A Root Cause Analysis Technique",
-          "youtubeId": "-_nN_YTDsuk"
+          "youtubeId": "-_nN_YTDsuk",
+          "prompts": [
+            "⬅️ Follow how 5-Whys drills past symptoms down to a fixable management process.",
+            "30s Check: Run 3 fast Whys on a leaking drum with no spill kit nearby."
+          ]
         }
       ],
       "arabicGuide": {
@@ -5187,25 +5615,25 @@ export const CURRICULUM = {
         "blueprintTitle": "Spill Control, Gas Checks, LEV Flow & 5-Whys",
         "pillars": [
           {
-            "title": "1. Four-Step Spill Control",
-            "body": "Stop and stay upwind first, then seal storm drains with rubber mats and socks. Absorb with matching pads, bag used waste in sealed drums, and report the spill."
+            "title": "Four-Step Spill Control",
+            "body": "Stop and stay upwind first, then seal storm drains with rubber mats and socks. Absorb with matching pads, bag used waste in sealed drums, and report the spill. Example: Stay upwind, cover storm drains, ring with sorbent socks."
           },
           {
-            "title": "2. Gas Detector Basics",
-            "body": "Four-gas meters track oxygen (19.5% to 23.5%), flammable LEL, carbon monoxide, and hydrogen sulfide. Run a daily bump-test and keep calibration dates valid."
+            "title": "Gas Detector Basics",
+            "body": "Four-gas meters track oxygen (19.5% to 23.5%), flammable LEL, carbon monoxide, and hydrogen sulfide. Run a daily bump-test and keep calibration dates valid. Example: Bump-test 4-gas meter daily; safe O2 is 19.5%–23.5%."
           },
           {
-            "title": "3. Keeping LEV Effective",
-            "body": "Place capture hoods close to the fume source so vapours enter before reaching faces. Check airflow gauges daily, swap clogged filters, and log formal tests."
+            "title": "Keeping LEV Effective",
+            "body": "Place capture hoods close to the fume source so vapours enter before reaching faces. Check airflow gauges daily, swap clogged filters, and log formal tests. Example: Position LEV hood within 30 cm of decanting fumes."
           },
           {
-            "title": "4. 5-Whys Root Cause",
-            "body": "Ask Why five times with real site evidence until you reach a broken process, tool, or maintenance rule. Stopping at worker error guarantees the leak returns."
+            "title": "5-Whys Root Cause",
+            "body": "Ask Why five times with real site evidence until you reach a broken process, tool, or maintenance rule. Stopping at worker error guarantees the leak returns. Example: 5th Why reveals missing PM schedule, not 'bad worker'."
           }
         ],
         "lab": {
           "type": "cause_chain",
-          "title": "Spill & 5-Whys Step Chain (L10)",
+          "title": "Spill & 5-Whys Step Chain",
           "prompt": "Tap the 5 Yanbu yard spill response and RCA steps in exact order (1 to 5):",
           "steps": [
             "1. Raise the spill alarm and move crew upwind away from fumes",
@@ -5214,7 +5642,11 @@ export const CURRICULUM = {
             "4. Absorb liquid with pads and seal waste in labeled hazmat drums",
             "5. Run 5-Whys RCA to fix the failed fill valve and inspection gap"
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Trace Card 1 (4-Step Spill Control) and Card 2 (4-Gas Detector): why seal drains and test LEL before mopping?",
+          "⬅️ Connect Card 3 (LEV Capture) to Card 4 (5-Whys): why does 'worker carelessness' fail as a 5th Why?"
+        ]
       },
       "aiSim": {
         "title": "Yanbu Drum Filling & Gas-Monitor Station",
@@ -5222,7 +5654,7 @@ export const CURRICULUM = {
         "baselineLabel": "Current: Open drain near bay, overdue gas meter, hood placed 2m away",
         "controls": [
           {
-            "label": "1. Drain Protection A solvent hose drips three meters uphill from a rain drain.",
+            "label": "1. Uphill Solvent Drip — Three meters from storm drain:",
             "opts": [
               "Seal the drain with a rubber mat",
               "Flush the drip away with a hose",
@@ -5231,7 +5663,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Gas Meter Check The handheld 4-gas detector shows an expired bump-test sticker.",
+            "label": "2. Handheld 4-Gas Meter — Expired bump-test tag:",
             "opts": [
               "Use it quietly for brief entry",
               "Bump-test the sensor before use",
@@ -5240,7 +5672,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "3. LEV Hood Distance Workers still smell solvent at the decanting bench despite LEV.",
+            "label": "3. Bench Fume Odor — LEV hood sits too far:",
             "opts": [
               "Wear sunglasses near the bench",
               "Close the loading bay shutter",
@@ -5250,16 +5682,22 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "Drains stay protected, gas alarms fire reliably, LEV captures fumes at the bench, and 5-Whys ends repeat spills.",
-        "trapNote": "Never hose a chemical spill into a storm drain or trust a gas meter with a failed bump-test."
+        "trapNote": "Never hose a chemical spill into a storm drain or trust a gas meter with a failed bump-test.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Yanbu Logistics Yard",
+          "Alert": "Solvent Drip Bay 2",
+          "Target": "Spill Kit, LEV & 5-Whys"
+        }
       },
       "liveJigsaw": {
         "title": "Repeat Solvent Overfill at Yanbu Bay 2",
         "mission": "Combine four Yanbu yard clues to contain a spill safely and pinpoint the real 5-Whys root cause.",
         "paperGoal": "Write one complete 5-Whys ladder ending in a system fix, plus a 4-item spill kit list.",
         "phrases": [
-          "Stay upwind and block the drain.",
-          "Bump-test the gas meter every shift.",
-          "Ask Why until you reach the system."
+          "Stop, isolate, block storm drains, and check the SDS.",
+          "Bump-test multi-gas detectors before trusting readings.",
+          "Ask Why five times to fix the broken system root cause."
         ],
         "gapSummary": "Fix valve and renew gas tests",
         "roles": [
@@ -5271,7 +5709,7 @@ export const CURRICULUM = {
             "facts": [
               "Solvent overflowed twice this month during drum filling because the auto-shutoff nozzle sticks open during warm afternoons."
             ],
-            "spokenStarter": "Let us check L10 point 1 before approving this work.",
+            "spokenStarter": "Our filling nozzle overflowed twice because:",
             "arHint": "مسؤول الساحة يلاحظ تكرر طفح المذيب لأن صمام الإيقاف التلقائي يعلق مفتوحاً.",
             "stretchTrap": "What is the first step when spotting a toxic spill?",
             "stretchAns": "Protecting people upwind and alerting the team comes before any cleanup.",
@@ -5292,7 +5730,7 @@ export const CURRICULUM = {
             "facts": [
               "Oxygen reads 20.9% outside the bay, yet the detector missed its weekly bump-test because the test gas cylinder ran empty."
             ],
-            "spokenStarter": "Let us check L10 point 2 before approving this work.",
+            "spokenStarter": "Never trust that gas meter until we bump-test with:",
             "arHint": "فني الغاز يكشف نفاد أسطوانة اختبار الجهاز الأسبوعي.",
             "stretchTrap": "Why run a bump-test on a portable gas monitor?",
             "stretchAns": "Exposing the sensor briefly to test gas proves the alarm still triggers.",
@@ -5313,7 +5751,7 @@ export const CURRICULUM = {
             "facts": [
               "The decanting booth magnehelic gauge sits in the red zone because the charcoal filter has not been changed in nine months."
             ],
-            "spokenStarter": "Let us check L10 point 3 before approving this work.",
+            "spokenStarter": "The red LEV gauge proves our charcoal filter needs:",
             "arHint": "فنية التهوية تكتشف انسداد الفلتر وتراجع مؤشر سحب الهواء للمنطقة الحمراء.",
             "stretchTrap": "What does a red airflow gauge on LEV tell you?",
             "stretchAns": "Low airflow means clogged filters, leaks, or fan faults weaken capture.",
@@ -5334,7 +5772,7 @@ export const CURRICULUM = {
             "facts": [
               "Preventive maintenance skipped valve servicing for six months after the planner moved valve tasks off the monthly list."
             ],
-            "spokenStarter": "Let us check L10 point 4 before approving this work.",
+            "spokenStarter": "Our 5th Why shows preventive maintenance skipped:",
             "arHint": "منسق النفايات يربط السبب الجذري بحذف صيانة الصمام من الجدول الشهري.",
             "stretchTrap": "Where should a strong 5-Whys analysis finish?",
             "stretchAns": "Stopping at a system flaw lets the site permanently eliminate repeat failures.",
@@ -5371,82 +5809,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "L10 Blank-Paper Task",
-        "prompt": "Complete 4-step spill containment log and 5-Whys RCA chart for Yanbu Bay 2.",
+        "title": "L10 Spill Containment & 5-Whys Note",
+        "prompt": "Write 3–4 short sentences outlining 4-step spill response, bump-tested gas checks, and 5-Whys RCA.",
         "formatRule": "Write 3–4 short plain-English sentences on blank A4 paper.",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Stay upwind, seal storm drains, and use matching sorbents",
+          "Verify daily 4-gas bump-test and green LEV airflow",
+          "Push 5-Whys past worker blame to a system PM fix"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Did I protect storm drains and check the SDS during spill response?",
+          "Did I require a bump test on gas detectors and source LEV capture?",
+          "Did I push 5-Whys past worker blame to a system fix?"
         ],
-        "keywords": "hazard, control, owner, deadline",
-        "modelAnswer": "Identify the primary risk at Yanbu Refinery Logistics Yard, apply a control above PPE, and assign a responsible supervisor with a clear deadline.",
-        "whyWorks": "Covers hazard, control, and accountability cleanly.",
-        "ccq": "Check your sheet: does every control name who fixes it and by when?",
+        "keywords": "Spill Kit, storm drain, bump test, LEV, 5 Whys",
+        "modelAnswer": "When solvent leaks at Yanbu, crews alert the bay, consult the SDS, seal storm drains with Spill Kit socks, and bag waste for licensed disposal. Technicians bump-test gas meters before entry and position LEV hoods right beside fume sources. Finally, a 5-Whys review fixes the skipped preventive maintenance schedule behind the leak.",
+        "whyWorks": "Unites 4-step spill containment, verified gas/LEV monitoring, and systemic 5-Whys root-cause prevention.",
+        "ccq": "What does a 30-second bump test prove before you carry a gas detector into a vapor zone?",
         "matchers": []
       },
-      "projectMilestone": "Project Draft 5B: Add spill-kit location, drain cover plan, and 5-Whys RCA template for KSA FastBox Zone D.",
+      "projectMilestone": {
+        "tag": "Week 5B • Spill & RCA",
+        "title": "Milestone 10: Zone D Spill Kit & 5-Whys RCA",
+        "instructions": "Place a chemical spill kit + drain mat in Zone D and complete a 5-Whys root-cause chain for its drum leak."
+      },
       "arenaItems": [
         {
           "id": "L10_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #1",
-          "stem": "What is the first step when spotting a toxic spill?",
+          "stem": "Why should a responder use yellow chemical pads instead of white oil-only pads on battery acid?",
           "options": [
-            "Move upwind and sound alarm",
-            "Mop puddles with cotton rags",
-            "Drive forklift across the bay",
-            "Dilute spill using tap water"
+            "White pads spark flames",
+            "Yellow pads weigh less",
+            "White pads melt drums",
+            "Oil pads repel water acid"
           ],
-          "ans": 0,
-          "rationale": "Protecting people upwind and alerting the team comes before any cleanup."
+          "ans": 3,
+          "rationale": "Hydrophobic white oil-only pads repel water-based acids, whereas hazmat chemical pads absorb corrosives safely."
         },
         {
           "id": "L10_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #2",
-          "stem": "Why run a bump-test on a portable gas monitor?",
+          "stem": "A technician moves an LEV capture hood one meter away from a glue vat. What happens?",
           "options": [
-            "Boost the LCD backlight power",
-            "Verify live gas alarm response",
-            "Clear dust from filter screen",
-            "Reset annual charge cycle count"
+            "Capture suction drops fast",
+            "Filter life triples safely",
+            "Motor power shuts down",
+            "Fumes freeze into drops"
           ],
-          "ans": 1,
-          "rationale": "Exposing the sensor briefly to test gas proves the alarm still triggers."
+          "ans": 0,
+          "rationale": "LEV capture velocity drops rapidly with distance, letting vapors escape into the worker's breathing zone."
         },
         {
           "id": "L10_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #3",
-          "stem": "What does a red airflow gauge on LEV tell you?",
+          "stem": "A 4-gas detector calibration sticker expired four months ago at Yanbu Yard. What is the rule?",
           "options": [
-            "Exhaust air stays clean inside",
-            "Fan voltage exceeds rated peak",
-            "Suction dropped from blockage",
-            "Filter media was fitted today"
+            "Trust green screen bars",
+            "Tag out and recalibrate",
+            "Rinse sensor with water",
+            "Use only on day shifts"
           ],
-          "ans": 2,
-          "rationale": "Low airflow means clogged filters, leaks, or fan faults weaken capture."
+          "ans": 1,
+          "rationale": "Uncalibrated gas sensors drift dangerously and must be tagged out and calibrated before life-safety use."
         },
         {
           "id": "L10_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #4",
-          "stem": "Where should a strong 5-Whys analysis finish?",
+          "stem": "An accident report stops at 'Worker dropped drum' and closes. Why does 5-Whys reject this?",
           "options": [
-            "On a brief verbal warning",
-            "On a worker transfer order",
-            "On fresh bay paint striping",
-            "On a broken work system"
+            "It costs extra ink pages",
+            "It blames floor lighting",
+            "It hides system failures",
+            "It delays GOSI payroll"
           ],
-          "ans": 3,
-          "rationale": "Stopping at a system flaw lets the site permanently eliminate repeat failures."
+          "ans": 2,
+          "rationale": "Stopping at human error ignores broken tools, missing training, or poor storage that cause repeat incidents."
         },
         {
           "id": "L10_Q5",
@@ -5549,18 +5991,55 @@ export const CURRICULUM = {
         "Wrote a 5-Whys chain past worker error"
       ],
       "corridorHub": "Yanbu Refinery Logistics Yard",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 23 slides",
+      "ramadanNote": "60 min • 23 slides",
       "isRamadanDefault": false,
       "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L10 Brief",
+        "title": "Tracing the Real Cause of a Solvent Spill",
         "speakers": [
           "Tariq (HSE Lead)",
           "Noura (Trainee)"
         ],
-        "turns": []
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "turns": [
+          {
+            "s": "Noura",
+            "t": "Tariq, solvent overflowed at Yanbu Bay 2! The crew stayed upwind and plugged the storm drain."
+          },
+          {
+            "s": "Tariq",
+            "t": "Smart first step. Did they check the multi-gas meter and switch on LEV extraction?"
+          },
+          {
+            "s": "Noura",
+            "t": "The gas meter passed its bump-test, but the LEV hood gauge was in the red."
+          },
+          {
+            "s": "Tariq",
+            "t": "Let us run 5-Whys so we do not just blame the operator who poured."
+          },
+          {
+            "s": "Noura",
+            "t": "Why did it overflow? Broken float valve—because preventive maintenance skipped Bay 2 since March!"
+          },
+          {
+            "s": "Tariq",
+            "t": "Bingo. Fixing the PM schedule and clogged LEV filter stops repeat spills."
+          }
+        ],
+        "hunt": [
+          "What two protective actions did the Yanbu crew take immediately when solvent overflowed?",
+          "What deeper system failure did Noura uncover using 5-Whys instead of blaming the operator?"
+        ],
+        "clues": [
+          "Immediate spill control: Stayed upwind, sealed the storm drain, and checked a bump-tested gas meter.",
+          "5-Whys system root cause: Preventive maintenance skipped Bay 2's float valve and LEV filter since March."
+        ]
       }
     },
     {
@@ -5580,14 +6059,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "1:46",
           "title": "Hierarchy of Controls Explained | Workplace Safety",
-          "youtubeId": "npWXxgKDA3c"
+          "youtubeId": "npWXxgKDA3c",
+          "prompts": [
+            "⬅️ Rank all 5 Hierarchy of Control levels from Elimination down to PPE.",
+            "30s Check: Give 1 Elimination or Engineering fix from Units 1–5."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:49",
           "title": "Risk Assessment 5 Steps | QUICKLY! 😅",
-          "youtubeId": "b9dtWEN8VTs"
+          "youtubeId": "b9dtWEN8VTs",
+          "prompts": [
+            "⬅️ Review all 5 Risk Assessment steps in under 3 minutes.",
+            "30s Check: What triggers Step 5 (Review) at a busy Saudi port?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -5602,25 +6089,25 @@ export const CURRICULUM = {
         "blueprintTitle": "Units 1–5 Connected Revision Map",
         "pillars": [
           {
-            "title": "1. Governance & Records",
-            "body": "Units 1–2 link safety ROI and clear responsibilities to ISO 45001 PDCA cycles and audit-ready legal logs that prove every check happened."
+            "title": "Governance & Records",
+            "body": "Units 1–2 link safety ROI and RACI roles to ISO 45001 PDCA and signed legal logs. Example: ISO 45001 PDCA + signed crane logs pass surprise audits."
           },
           {
-            "title": "2. Health & Monitoring",
-            "body": "Unit 3 turns invisible risks like 46°C heat, loud noise, and hand vibration into measured checks, early health screens, and rest schedules."
+            "title": "Health & Monitoring",
+            "body": "Unit 3 turns 46°C heat, loud noise, and hand vibration into measured checks and rest rules. Example: 46°C shade rest + 85 dBA hoods + collar WEL pumps."
           },
           {
-            "title": "3. Causation & Equipment",
-            "body": "Unit 4 closes Swiss-Cheese holes with TILE manual-handling aids, confined-space entry permits, anti-slip walkways, PUWER guards, and DSE posture."
+            "title": "Causation & Equipment",
+            "body": "Unit 4 closes Swiss-Cheese holes with TILE lifts, gas-tested tanks, clear aisles, PUWER guards, and DSE setup. Example: TILE lift tables + gas-tested tanks + PUWER guards."
           },
           {
-            "title": "4. Hazmat & Root Causes",
-            "body": "Unit 5 prevents chemical harm with COSHH checks, GHS symbols, SDS sections, 110% bunding, bump-tested gas meters, LEV airflow, and 5-Whys RCA."
+            "title": "Hazmat & Root Causes",
+            "body": "Unit 5 controls chemicals via COSHH, GHS labels, SDS rules, 110% bunds, gas meters, LEV, and 5-Whys. Example: GHS labels + SDS Sec 8 + 110% bunds + 5-Whys RCA."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "Midterm Units 1–5 Audit Check (R01)",
+          "title": "Midterm Units 1–5 Audit Check",
           "prompt": "Pick the strongest HSE decision for each Jeddah Islamic Port inspection check:",
           "items": [
             {
@@ -5674,7 +6161,11 @@ export const CURRICULUM = {
               "why": "Blocking the drain stops runoff fast while fresh kits restore spill readiness."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Connect Card 1 (ROI & ISO 45001) and Card 2 (Heat/Noise/WEL): how do dated logs prove health controls?",
+          "⬅️ Link Card 3 (Swiss-Cheese/TILE/PUWER) to Card 4 (COSHH/SDS/5-Whys): trace 1 multi-unit hazard chain."
+        ]
       },
       "aiSim": {
         "title": "Jeddah Port Integrated Midterm Clinic",
@@ -5682,7 +6173,7 @@ export const CURRICULUM = {
         "baselineLabel": "Current: Missing logs, loud yard, unlabelled drum near dock drain",
         "controls": [
           {
-            "label": "1. Audit Trail Gap Night supervisors sign blank checklists before shifts begin.",
+            "label": "1. Audit Trail Gap — Pre-signed blank night sheets:",
             "opts": [
               "File the blank pages in blue",
               "Verify live checks with times",
@@ -5691,7 +6182,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Heat & Hygiene Two yard spotters feel dizzy during a humid 44°C port afternoon.",
+            "label": "2. Midday 45°C Yard — Heavy unloading at 1:00 PM:",
             "opts": [
               "Move to shade and cool water",
               "Offer hot sweet tea at docks",
@@ -5700,7 +6191,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. RCA Follow-Up A chemical drum slips off a bent pallet onto concrete dock 7.",
+            "label": "3. Broken Belt Guard — Urgent order waiting:",
             "opts": [
               "Repaint the dock bay stripe",
               "Fine the driver two full days",
@@ -5710,16 +6201,22 @@ export const CURRICULUM = {
           }
         ],
         "goodOutcome": "You passed the integrated Units 1–5 clinic: legal logs, worker health, guarding, and hazmat controls all align.",
-        "trapNote": "Strong HSE teams never treat Units 1–5 separately; every chemical leak also tests leadership, health, and logs."
+        "trapNote": "Strong HSE teams never treat Units 1–5 separately; every chemical leak also tests leadership, health, and logs.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jeddah Islamic Port",
+          "Scope": "Midterm Units 1–5",
+          "Target": "Integrated Case Clinic"
+        }
       },
       "liveJigsaw": {
         "title": "Jeddah Port Container Strip Clinic",
         "mission": "Merge four team clues across Units 1–5 at Jeddah Islamic Port to approve a safe recovery plan for Berth 9.",
         "paperGoal": "Build a 5-row revision card linking one Berth 9 flaw to each unit (Units 1–5).",
         "phrases": [
-          "Connect every flaw to a unit rule.",
-          "Stop work first, then trace why.",
-          "Records prove the safety cycle works."
+          "Signed dated logs prove ISO 45001 compliance.",
+          "Protect crews from 46°C heat and 88 dB noise at source.",
+          "Combine PUWER guards with 110% bunded COSHH storage."
         ],
         "gapSummary": "Pause berth for unit safety fixes",
         "roles": [
@@ -5729,9 +6226,9 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Waleed",
             "facts": [
-              "Two temporary tally clerks have no Day-1 induction signature in the digital folder, yet ship demurrage charges grow every hour."
+              "Two temp clerks lack Day-1 induction sign-off while ship fees rise hourly."
             ],
-            "spokenStarter": "Let us check R01 point 1 before approving this work.",
+            "spokenStarter": "Despite ship fees, uninducted clerks cannot start until:",
             "arHint": "مدير الميناء يرصد غياب توقيع التدريب التأسيسي لعاملين مؤقتين رغم ضغط التأخير.",
             "stretchTrap": "Which ISO 45001 stage checks if safety controls worked?",
             "stretchAns": "The Check step uses audits and data to verify that planned controls perform.",
@@ -5750,9 +6247,9 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Laila",
             "facts": [
-              "Noise readings hit 88 dB near the diesel reefer bank, and two mechanics say they skipped earplugs because none fit under helmets."
+              "Reefer noise hits 88 dB, and mechanics lack ear muffs that fit helmets."
             ],
-            "spokenStarter": "Let us check R01 point 2 before approving this work.",
+            "spokenStarter": "At 88 dB, mechanics need helmet-compatible muffs and:",
             "arHint": "مسؤولة الامتثال تسجل ضوضاء 88 ديسيبل وعدم توافق سدادات الأذن مع الخوذ.",
             "stretchTrap": "Which early symptom flags heat exhaustion at 44°C?",
             "stretchAns": "Heavy sweating, dizziness, and nausea warn before heat stroke begins.",
@@ -5773,7 +6270,7 @@ export const CURRICULUM = {
             "facts": [
               "Inside the container, workers lift 32 kg drums off a splintered pallet while standing near an unguarded doorway drop."
             ],
-            "spokenStarter": "Let us check R01 point 3 before approving this work.",
+            "spokenStarter": "Inside the box, 32 kg lifts and doorway drops need:",
             "arHint": "الممرضة المهنية تحذر من رفع براميل 32 كجم من منصة مكسورة قرب حافة مفتوحة.",
             "stretchTrap": "Which control cuts back strain inside tight containers?",
             "stretchAns": "Rolling aids remove sustained manual carrying inside cramped spaces.",
@@ -5794,7 +6291,7 @@ export const CURRICULUM = {
             "facts": [
               "One container corner smells sharp and sweet, with a torn Health Hazard label and no spill kit staged on the Berth 9 apron."
             ],
-            "spokenStarter": "Let us check R01 point 4 before approving this work.",
+            "spokenStarter": "That torn chemical label requires SDS verification and:",
             "arHint": "قائد المواد الخطرة يشم رائحة نفاذة مع تلف ملصق الخطر وغياب حقيبة الانسكاب.",
             "stretchTrap": "Before entering a smelly sealed box, what comes first?",
             "stretchAns": "Ventilation plus a calibrated gas check confirms breathable air before entry.",
@@ -5831,82 +6328,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "R01 Blank-Paper Task",
-        "prompt": "Completed Units 1–5 Revision Audit Sheet and Berth 9 recovery plan.",
+        "title": "R01 Units 1–5 Integrated Audit Note",
+        "prompt": "Write a 3–4 sentence Berth 9 recovery plan connecting legal records, heat/noise health, PUWER, and COSHH.",
         "formatRule": "Write 3–4 short plain-English sentences on blank A4 paper.",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Verify dated induction/inspection records before start",
+          "Apply engineering fixes for heat, >85 dBA noise, or 32 kg lifts",
+          "Secure chemical labels, SDS access, and 110% spill control"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Selects an engineering or procedural control.",
-          "Assigns owner and deadline."
+          "Did I close the induction and crane logbook audit trail gap?",
+          "Did I add engineering or schedule fixes for heat, noise, or heavy lifts?",
+          "Did I enforce PUWER machine guarding and COSHH 110% bunding?"
         ],
-        "keywords": "hazard, control, owner, deadline",
-        "modelAnswer": "Identify the primary risk at Jeddah Islamic Port, apply a control above PPE, and assign a responsible supervisor with a clear deadline.",
-        "whyWorks": "Covers hazard, control, and accountability cleanly.",
-        "ccq": "Check your sheet: does every control name who fixes it and by when?",
+        "keywords": "ISO 45001, audit trail, heat stress, PUWER, COSHH, 110% bund",
+        "modelAnswer": "Berth 9 pauses uninducted temp work until signed training and crane inspection logs are verified under ISO 45001. Shaded water breaks, 88 dB helmet muffs, and powered conveyor loaders control summer heat, noise, and TILE back strain. Maintenance locks the winch guard under PUWER while unmarked drums get GHS labels, SDS sheets, and 110% bunds.",
+        "whyWorks": "Synthesizes Units 1–5 governance, occupational health, PUWER equipment safety, and COSHH hazmat controls.",
+        "ccq": "Which ISO 45001 PDCA stage verifies whether Berth 9 controls actually work on the night shift?",
         "matchers": []
       },
-      "projectMilestone": "Midterm Gate: Finalize Zones A–D draft evidence from Units 1–5 before starting Part 2 (PTW & Auditing).",
+      "projectMilestone": {
+        "tag": "Week 6A • Midterm Gate",
+        "title": "Midterm Gate: Zones A–D Hazard & Control Table",
+        "instructions": "Verify your 5 spotted hazards across Zones A–D have accurate 5×5 scores and Hierarchy fixes before Midterm."
+      },
       "arenaItems": [
         {
           "id": "R01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–5 • Midterm Review • ROUND #1",
-          "stem": "Which ISO 45001 stage checks if safety controls worked?",
+          "stem": "A port crane strikes racking, halting 600 containers and losing a client. Which cost dominates?",
           "options": [
-            "Plan target setting stage",
-            "Check audit review stage",
-            "Do routine task execution",
-            "Act policy update review"
+            "Clinic bandage invoice",
+            "Paint touch-up tin fee",
+            "Indirect downtime loss",
+            "Single bolt part price"
           ],
-          "ans": 1,
-          "rationale": "The Check step uses audits and data to verify that planned controls perform."
+          "ans": 2,
+          "rationale": "Halted cargo flow and lost client contracts represent massive indirect iceberg losses."
         },
         {
           "id": "R01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–5 • Midterm Review • ROUND #2",
-          "stem": "Which early symptom flags heat exhaustion at 44°C?",
+          "stem": "An inspector orders unguarded saw work halted at once due to amputation danger. Which notice applies?",
           "options": [
-            "Dizziness and heavy sweat",
-            "Chilled stiff finger joints",
-            "Sharp ringing in both ears",
-            "Mild rash on upper elbows"
+            "Annual guidance leaflet",
+            "Prohibition stop notice",
+            "Thirty-day paint memo",
+            "Voluntary ILO summary"
           ],
-          "ans": 0,
-          "rationale": "Heavy sweating, dizziness, and nausea warn before heat stroke begins."
+          "ans": 1,
+          "rationale": "Imminent risk of severe injury triggers an immediate Prohibition Notice stopping the equipment."
         },
         {
           "id": "R01_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–5 • Midterm Review • ROUND #3",
-          "stem": "Which control cuts back strain inside tight containers?",
+          "stem": "Four drums hold 200 L, 100 L, 100 L, and 50 L on one spill pallet. Minimum 110% bund capacity?",
           "options": [
-            "Shorter bonus shift deadlines",
-            "Wider painted yellow bay lines",
-            "Heavy canvas lifting aprons",
-            "Roller pallet transfer aid"
+            "220 liters minimum hold",
+            "55 liters minimum hold",
+            "110 liters minimum hold",
+            "90 liters minimum hold"
           ],
-          "ans": 3,
-          "rationale": "Rolling aids remove sustained manual carrying inside cramped spaces."
+          "ans": 0,
+          "rationale": "Secondary containment must hold at least 110% of the largest single container (110% × 200 L = 220 L)."
         },
         {
           "id": "R01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–5 • Midterm Review • ROUND #4",
-          "stem": "Before entering a smelly sealed box, what comes first?",
+          "stem": "Noise in a generator bay hits 92 dBA while staff wear only loose cotton caps. Best hierarchy fix?",
           "options": [
-            "Step inside and scan drums",
-            "Prop doors with wood chock",
-            "Vent and check gas readings",
-            "Begin unloading with lifts"
+            "Post quiet zone sticker",
+            "Shorten lunch by ten min",
+            "Log illness next winter",
+            "Fit acoustic hood + muffs"
           ],
-          "ans": 2,
-          "rationale": "Ventilation plus a calibrated gas check confirms breathable air before entry."
+          "ans": 3,
+          "rationale": "Combining engineering source enclosures with rated hearing protection controls >85 dBA noise properly."
         },
         {
           "id": "R01_Q5",
@@ -6009,18 +6510,55 @@ export const CURRICULUM = {
         "Shared one study tip for the Midterm"
       ],
       "corridorHub": "Jeddah Islamic Port",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "60 min • 21 slides",
       "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "isRamadanDefault": true,
       "slideCount": 21,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "R01 Brief",
+        "title": "Midterm Clinic: Five Hazards in One Container Bay",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Faisal (Lead Auditor)",
+          "Sara (Junior Consultant)"
         ],
-        "turns": []
+        "voices": [
+          "Iapetus",
+          "Aoede"
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, let us run our Midterm Units 1 to 5 audit walk at Jeddah Container Bay."
+          },
+          {
+            "s": "Sara",
+            "t": "First, two agency loaders are lifting 35-kilo boxes in 44-degree heat with no shade."
+          },
+          {
+            "s": "Faisal",
+            "t": "That links Unit 3 heat stress with Unit 4 TILE ergonomics. What is your top control?"
+          },
+          {
+            "s": "Sara",
+            "t": "Halt midday sun work, add shaded water stations, and bring a powered conveyor loader."
+          },
+          {
+            "s": "Faisal",
+            "t": "Look beside the ramp—an unlabeled corrosive drum sits near an open drain with an unguarded winch."
+          },
+          {
+            "s": "Sara",
+            "t": "Prohibition stop on the winch under PUWER, 110-percent bund + SDS for the drum, and dated CAPA proof!"
+          }
+        ],
+        "hunt": [
+          "How did Sara combine Unit 3 and Unit 4 controls for the two loaders working in 44°C heat?",
+          "Which three controls fixed the unlabeled drum and unguarded winch beside the ramp?"
+        ],
+        "clues": [
+          "Heat + Ergonomics fix: Halt midday sun work, add shaded water rest, and deploy a powered conveyor loader.",
+          "Hazmat + PUWER fix: Stop the unguarded winch, place the drum on a 110% bund with SDS, and log dated proof."
+        ]
       }
     },
     {
@@ -6040,14 +6578,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "1:17",
           "title": "Safety Culture Maturity Model",
-          "youtubeId": "g75B8E-Tg6g"
+          "youtubeId": "g75B8E-Tg6g",
+          "prompts": [
+            "⬅️ Contrast Dependent ('follow rules when watched') vs Interdependent ('coach each other daily').",
+            "30s Check: Give 1 Interdependent habit on a busy Riyadh loading dock."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "0:54",
           "title": "Contractor Safety - Managing Risk, Responsibility & Control",
-          "youtubeId": "pBZ50y4_myY"
+          "youtubeId": "pBZ50y4_myY",
+          "prompts": [
+            "⬅️ Spot the host employer's legal duty when outside contractors work on site.",
+            "30s Check: Can a host warehouse outsource its safety duty to a vendor?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -6064,54 +6610,58 @@ export const CURRICULUM = {
         "goal": "Inspect 5 contractor and SOP approval requests and stamp APPROVE or HOLD.",
         "pillars": [
           {
-            "title": "1. Four Maturity Stages",
-            "body": "Safety grows from Reactive (fix after harm), to Dependent (follow supervisor rules), to Independent (self-check habits), to Interdependent (teams protect each other every shift)."
+            "title": "Four Maturity Stages",
+            "body": "Safety grows from Reactive (fix after harm), to Dependent (follow supervisor rules), to Independent (self-check habits), to Interdependent (teams protect each other every shift). Example: Interdependent pickers stop a peer before an unsafe lift."
           },
           {
-            "title": "2. Risk-First Gap Analysis",
-            "body": "Compare current site evidence against ISO 45001 clauses. List every missing control, assign an owner and due date, and close the highest-risk operational gaps first."
+            "title": "Risk-First Gap Analysis",
+            "body": "Compare current site evidence against ISO 45001 clauses. List every missing control, assign an owner and due date, and close the highest-risk operational gaps first. Example: Close high-risk Zone C unguarded gears before minor paint."
           },
           {
-            "title": "3. Controlled SOPs",
-            "body": "Good SOPs use short action steps, clear photos, version numbers, owner signatures, and review dates. Remove old printed sheets from picking stations immediately."
+            "title": "Controlled SOPs",
+            "body": "Good SOPs use short action steps, clear photos, version numbers, owner signatures, and review dates. Remove old printed sheets from picking stations immediately. Example: SOP v2.4 signed by Ops Lead replaces torn wall sheets."
           },
           {
-            "title": "4. Contractor Gatekeeping",
-            "body": "Follow five contractor steps: pre-qualify safety records, approve RAMS, deliver site induction, monitor live work quality, and score safety performance at close-out."
+            "title": "Contractor Gatekeeping",
+            "body": "Follow five contractor steps: pre-qualify safety records, approve RAMS, deliver site induction, monitor live work quality, and score safety performance at close-out. Example: Verify contractor RAMS and induction before gate pass."
           }
         ],
         "lab": {
           "type": "ptw_stamp",
-          "title": "Permit & Compliance Gate (L11)",
+          "title": "Permit & Compliance Gate",
           "prompt": "Inspect each SOP or contractor request at Sudair Distribution Center and stamp APPROVE or HOLD:",
           "items": [
             {
               "doc": "Roof HVAC contractor arrives with expired insurance, no RAMS file, and asks to start cabling at 08:00.",
               "ok": false,
-              "why": "Hold entry because contractors need valid insurance and an approved RAMS before starting roof work."
+              "why": "Entry blocked: contractors need valid insurance and an approved RAMS before starting roof work."
             },
             {
               "doc": "Updated Dock-Door SOP v3.2 shows approval signature, review date, clear steps, and replaces v3.1 on clipboards.",
               "ok": true,
-              "why": "Approve because version control, sign-off, and removal of obsolete copies prevent procedural errors."
+              "why": "Verified safe: version control, sign-off, and removal of obsolete copies prevent procedural errors."
             },
             {
               "doc": "Temp agency crew skips safety induction because morning truck trailers are waiting outside Gate 2.",
               "ok": false,
-              "why": "Hold work because schedule pressure never waives mandatory site induction for new workers."
+              "why": "Entry blocked: schedule pressure never waives mandatory site induction for new workers."
             },
             {
               "doc": "Cold-room service vendor passed pre-qualification, submitted signed RAMS, and completed escort briefing.",
               "ok": true,
-              "why": "Approve because pre-qualification, risk controls, and induction steps are all properly completed."
+              "why": "Verified safe: pre-qualification, risk controls, and induction steps are all properly completed."
             },
             {
               "doc": "Pallet-wrap operator uses an undated photocopy SOP taped inside a forklift cab showing removed bypass steps.",
               "ok": false,
-              "why": "Hold use because an uncontrolled, outdated SOP can instruct unsafe work on powered equipment."
+              "why": "Use blocked: an uncontrolled, outdated SOP can instruct unsafe work on powered equipment."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Climb Card 1 (Reactive → Dependent → Independent → Interdependent): where does KSA FastBox sit today?",
+          "⬅️ Link Card 2 (Gap Analysis) and Card 3 (Controlled SOPs) to Card 4 (5-Step Contractor Gatekeeping)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — Sudair Maturity & Contractor Audit",
@@ -6120,7 +6670,7 @@ export const CURRICULUM = {
         "metricLabel": "Program Readiness Score",
         "controls": [
           {
-            "label": "1. Gap Priority Choice Your gap analysis flags missing rack guards, outdated lobby posters, and unsigned meeting notes. Pick first action:",
+            "label": "1. Unvetted Welding Vendor — Arrives with zero RAMS:",
             "opts": [
               "Install missing rack guards",
               "Reprint fresh lobby posters",
@@ -6129,7 +6679,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. SOP Revision Control Forklift battery charging procedures changed today. How should you roll out the new SOP version?",
+            "label": "2. Outdated Wall SOP — Two conflicting sheets posted:",
             "opts": [
               "Email PDF to managers only",
               "Swap printed floor binders",
@@ -6138,7 +6688,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "3. Subcontractor Oversight Your approved vendor hires an unvetted subcontractor for high-bay lighting repair. What do you do?",
+            "label": "3. 14-Item Gap List — Choosing your first fix:",
             "opts": [
               "Skip second-tier screening",
               "Apply extra invoice fines",
@@ -6148,8 +6698,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Sudair Distribution Center.",
-        "trapNote": "Review the red switch for L11 and re-check the core safety hierarchy."
+        "goodOutcome": "Sudair Hub advances toward Interdependent maturity with risk-ranked gap closure, version-controlled SOPs, and strict contractor vetting.",
+        "trapNote": "Admitting unvetted contractors or leaving obsolete SOP sheets on stations invites severe compliance and injury failures.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Sudair Dist. Center",
+          "Gate": "Mezzanine Vendor Hold",
+          "Target": "Maturity & SOP Control"
+        }
       },
       "liveJigsaw": {
         "title": "Sudair Mezzanine Expansion Gate Check",
@@ -6164,7 +6720,7 @@ export const CURRICULUM = {
             "facts": [
               "The vendor submitted a generic RAMS copied from a retail mall job. It does not mention active forklifts or overhead fire sprinklers at Sudair."
             ],
-            "spokenStarter": "Let us check L11 point 1 before approving this work.",
+            "spokenStarter": "We must reject this mall RAMS until it covers:",
             "arHint": "وثيقة RAMS منسوخة من موقع آخر ولا تذكر الرافعات الشوكية أو الرشاشات.",
             "stretchTrap": "At Sudair Hub, a team checks current SOPs against ISO 45001 clauses. What is this review called?",
             "stretchAns": "A gap analysis compares current safety practices directly against a target standard to list missing items.",
@@ -6185,7 +6741,7 @@ export const CURRICULUM = {
             "facts": [
               "Operations faces a tight client launch next week. Each delayed shift adds demurrage fees, so leadership asked for quick mobilization."
             ],
-            "spokenStarter": "Let us check L11 point 2 before approving this work.",
+            "spokenStarter": "Fast launch matters, yet unvetted work risks:",
             "arHint": "هناك ضغط زمني وغرامات تأخير تجعل الإدارة تطلب بدء العمل بسرعة.",
             "stretchTrap": "Which maturity stage describes workers who look out for teammates without waiting for orders?",
             "stretchAns": "In an interdependent stage, teams share ownership and protect each other proactively across every shift.",
@@ -6206,7 +6762,7 @@ export const CURRICULUM = {
             "facts": [
               "Bay 4 still displays SOP v1.4 from 2023 on the wallboard, while the digital portal lists SOP v2.1 with updated rack load limits."
             ],
-            "spokenStarter": "Let us check L11 point 3 before approving this work.",
+            "spokenStarter": "Remove outdated 2023 SOP v1.4 so crews follow:",
             "arHint": "لا تزال نسخة SOP قديمة معلقة في الموقع بينما النسخة المحدثة في النظام فقط.",
             "stretchTrap": "A rack-repair vendor submits a bid for Sudair Hub. What step must happen before site award?",
             "stretchAns": "Contractor pre-qualification screens past safety records, licenses, and insurance before granting work.",
@@ -6227,7 +6783,7 @@ export const CURRICULUM = {
             "facts": [
               "Six contractor technicians arrived wearing vests, but only two appear on the inducted worker badge list signed after yesterday briefing."
             ],
-            "spokenStarter": "Let us check L11 point 4 before approving this work.",
+            "spokenStarter": "Hold the four uninducted technicians at Gate 2 until:",
             "arHint": "عاملان فقط من أصل ستة أتموا تعريف السلامة الميداني.",
             "stretchTrap": "Why should printed SOP binders show a version number and review date on every page?",
             "stretchAns": "Document control ensures crews follow only the latest approved method rather than obsolete drafts.",
@@ -6250,12 +6806,12 @@ export const CURRICULUM = {
         "bestDecision": 1,
         "gapSummary": "Hold work until gaps close",
         "why": "Work must wait until the vendor supplies a site-specific RAMS, Bay 4 displays SOP v2.1, and all six workers complete induction.",
-        "mission": "An outside steel-racking contractor wants to start welding and bolt assembly tonight at Sudair Distribution Center. Review all 4 clues together and pick the best management decision.",
+        "mission": "An outside steel contractor wants to weld tonight at Sudair Hub. Pick the safest gate decision.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Move teams from Reactive habits to Interdependent care.",
+          "Close high-risk ISO 45001 gaps before cosmetic items.",
+          "Verify contractor RAMS and induction before gate entry."
         ]
       },
       "cases": [
@@ -6283,77 +6839,80 @@ export const CURRICULUM = {
           "Add 2 SOP document-control checks (version and date)"
         ],
         "selfChecks": [
-          "State current vs. target maturity stage with one reason",
-          "Rank at least 3 gaps by risk level (High/Med/Low)",
-          "Assign one named owner and due date per gap",
-          "Add 2 SOP document-control checks (version and date)"
+          "Did I prioritize high-risk operational gaps with owners and dates?",
+          "Did I replace uncontrolled photocopies with signed versioned SOPs?",
+          "Did I require pre-qualification, RAMS approval, and induction for contractors?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L11 rule clearly to Sudair Distribution Center with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Maturity, Gap Analysis, SOP, version control, RAMS, induction",
+        "modelAnswer": "Sudair moves beyond Reactive maturity by running an ISO 45001 Gap Analysis that fixes unguarded Zone C conveyors first with a named owner and Friday deadline. Outdated cab photocopies are replaced by signed SOP v3.2 sheets. Outside HVAC contractors remain at Gate 1 until valid insurance, approved RAMS, and site induction are signed.",
+        "whyWorks": "Links safety maturity, risk-ranked gap closure, controlled SOPs, and strict contractor gatekeeping.",
+        "ccq": "Why must obsolete printed SOPs be removed as soon as a new SOP version is approved?",
         "matchers": []
       },
-      "projectMilestone": "Zone A–D (Full Riyadh Smart Fulfillment Hub) — Milestone 6: Maturity Baseline & Contractor Rules: Score KSA FastBox Logistics current maturity stage across all 4 zones and write 4 contractor gate rules for upcoming hub repairs.",
+      "projectMilestone": {
+        "tag": "Week 6B • Full Hub",
+        "title": "Milestone 11: Maturity Score & Contractor Gate",
+        "instructions": "Rate KSA FastBox's current maturity stage and write 4 contractor gatekeeping rules for hub repairs."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L11-Q1",
+          "id": "L11_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "At Sudair Hub, a team checks current SOPs against ISO 45001 clauses. What is this review called?",
+          "stem": "Workers follow safety rules only while their supervisor stands watching. Which maturity stage fits?",
           "options": [
-            "A gap analysis review",
-            "A shift handover walk",
-            "A near-miss tally log",
-            "A noise contour check"
-          ],
-          "ans": 0,
-          "rationale": "A gap analysis compares current safety practices directly against a target standard to list missing items."
-        },
-        {
-          "id": "HSE215-L11-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Which maturity stage describes workers who look out for teammates without waiting for orders?",
-          "options": [
-            "Reactive firefighting",
-            "Dependent supervision",
-            "Interdependent habits",
-            "Compliance-only stage"
-          ],
-          "ans": 2,
-          "rationale": "In an interdependent stage, teams share ownership and protect each other proactively across every shift."
-        },
-        {
-          "id": "HSE215-L11-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "A rack-repair vendor submits a bid for Sudair Hub. What step must happen before site award?",
-          "options": [
-            "Issue site entry badges",
-            "Check safety records",
-            "Sign final pay invoice",
-            "Assign dock bay parking"
+            "Reactive panic stage",
+            "Dependent rule stage",
+            "Independent habit stage",
+            "Interdependent team care"
           ],
           "ans": 1,
-          "rationale": "Contractor pre-qualification screens past safety records, licenses, and insurance before granting work."
+          "rationale": "Dependent maturity relies on supervisor policing rather than internal habit or peer care."
         },
         {
-          "id": "HSE215-L11-Q4",
+          "id": "L11_Q2",
           "kind": "CASE_BLITZ",
-          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Why should printed SOP binders show a version number and review date on every page?",
+          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #2",
+          "stem": "Two versions of a pallet-wrapper SOP hang on Line 2, confusing night staff. What control failed?",
           "options": [
-            "To log printing budgets",
-            "To track staff reading",
-            "To verify audit counts",
-            "To block old revisions"
+            "Forklift horn check",
+            "Visitor badge color",
+            "Gate guard uniform",
+            "Document version removal"
           ],
           "ans": 3,
-          "rationale": "Document control ensures crews follow only the latest approved method rather than obsolete drafts."
+          "rationale": "Document control requires removing obsolete printed SOPs whenever a new version goes live."
         },
         {
-          "id": "HSE215-L11-Q5",
+          "id": "L11_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #3",
+          "stem": "After an electrical contractor finishes dock repairs, what is the fifth contractor management step?",
+          "options": [
+            "Skip final tool count",
+            "Delete gate entry logs",
+            "Score safety performance",
+            "Return expired badges"
+          ],
+          "ans": 2,
+          "rationale": "Post-job safety evaluation records contractor compliance to guide future pre-qualification bids."
+        },
+        {
+          "id": "L11_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #4",
+          "stem": "Why should a site SOP use numbered action verbs and photos instead of five dense text pages?",
+          "options": [
+            "Crews follow clear steps",
+            "Auditors dislike photos",
+            "Printers block long files",
+            "Laws ban detailed text"
+          ],
+          "ans": 0,
+          "rationale": "Short, visual action steps cut reading errors under time pressure and across multilingual teams."
+        },
+        {
+          "id": "L11_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #5",
           "stem": "Which action moves a warehouse safety program from reactive to dependent maturity?",
@@ -6367,7 +6926,7 @@ export const CURRICULUM = {
           "rationale": "Dependent safety begins when leadership sets written rules, training, and active supervision standards."
         },
         {
-          "id": "HSE215-L11-Q6",
+          "id": "L11_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #6",
           "stem": "A gap list shows 14 missing controls. Which gap should the Sudair manager fix first?",
@@ -6381,7 +6940,7 @@ export const CURRICULUM = {
           "rationale": "Prioritizing by risk severity prevents serious harm before spending effort on minor administrative items."
         },
         {
-          "id": "HSE215-L11-Q7",
+          "id": "L11_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #7",
           "stem": "Which document must a contractor deliver before bringing a scissor lift into Sudair Hub?",
@@ -6395,7 +6954,7 @@ export const CURRICULUM = {
           "rationale": "A task-specific risk assessment and method statement (RAMS) defines hazards and controls before mobilization."
         },
         {
-          "id": "HSE215-L11-Q8",
+          "id": "L11_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #8",
           "stem": "What is the main benefit of testing a new SOP draft with frontline dock loaders first?",
@@ -6453,18 +7012,55 @@ export const CURRICULUM = {
         "Can explain why high-risk gaps come before low-cost fixes"
       ],
       "corridorHub": "Sudair Distribution Center",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 25 slides",
+      "ramadanNote": "60 min • 25 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L11 Brief",
+        "title": "Gatekeeping a Rushed Mezzanine Contractor",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Omar (HSE Coordinator)",
+          "Lina (Project Engineer)"
         ],
-        "turns": []
+        "voices": [
+          "Sadaltager",
+          "Puck"
+        ],
+        "turns": [
+          {
+            "s": "Lina",
+            "t": "Omar, the steel-racking contractor arrived at Sudair Gate 2 to start welding tonight."
+          },
+          {
+            "s": "Omar",
+            "t": "Hold them at the gate—their pre-qualification file has zero welding RAMS or induction sign-off."
+          },
+          {
+            "s": "Lina",
+            "t": "They brought an unnumbered two-year-old SOP sheet from another warehouse."
+          },
+          {
+            "s": "Omar",
+            "t": "Outdated SOPs cause crashes. Every controlled SOP needs a version number, owner, and review date."
+          },
+          {
+            "s": "Lina",
+            "t": "Where does stopping unvetted contractors put Sudair on the Safety Maturity Ladder?"
+          },
+          {
+            "s": "Omar",
+            "t": "Moving toward Interdependent—where every team member protects site standards together."
+          }
+        ],
+        "hunt": [
+          "Why did Omar hold the steel-racking contractor at Sudair Gate 2?",
+          "What three controls make an SOP valid, and which maturity stage protects everyone together?"
+        ],
+        "clues": [
+          "Contractor hold: Missing pre-qualification RAMS, missing site induction, and an outdated unnumbered SOP.",
+          "Controlled SOP + Maturity: Version number, owner, and review date build Interdependent maturity."
+        ]
       }
     },
     {
@@ -6484,14 +7080,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:30",
           "title": "What is Permit to Work System | 8 Types of PTW you Must Know",
-          "youtubeId": "Ws_MJ1n2jSo"
+          "youtubeId": "Ws_MJ1n2jSo",
+          "prompts": [
+            "⬅️ Count at least 5 high-risk maintenance jobs requiring a formal written PTW.",
+            "30s Check: Does routine floor sweeping need a PTW, or a standard SOP?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "0:46",
           "title": "Safe Systems Of Work",
-          "youtubeId": "XmylzS7nFRY"
+          "youtubeId": "XmylzS7nFRY",
+          "prompts": [
+            "⬅️ Spot the core elements of a Safe System of Work (people, gear, materials, environment).",
+            "30s Check: How does an SSoW support a Permit-to-Work?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -6508,54 +7112,58 @@ export const CURRICULUM = {
         "goal": "Inspect 5 permit requests and stamp APPROVE or HOLD based on PTW rules.",
         "pillars": [
           {
-            "title": "1. Tasks Requiring PTW",
-            "body": "Routine low-risk jobs use standard SOPs. High-risk non-routine tasks—Hot Work, Confined Space, Live Electrical, Deep Excavation, and High Work—always require a formal PTW."
+            "title": "Tasks Requiring PTW",
+            "body": "Routine low-risk jobs use standard SOPs. High-risk non-routine tasks—Hot Work, Confined Space, Live Electrical, Deep Excavation, and High Work—always require a formal PTW. Example: Roof repair at 6 m and pipe welding require live PTWs."
           },
           {
-            "title": "2. Separate PTW Roles",
-            "body": "Keep Requestor, Issuing Authority, Area Authority, and Performing Authority distinct. Independent checking stops shortcuts and keeps every signature accountable."
+            "title": "Separate PTW Roles",
+            "body": "Keep Requestor, Issuing Authority, Area Authority, and Performing Authority distinct. Independent checking stops shortcuts and keeps every signature accountable. Example: Welder cannot sign as Issuing Authority on his own job."
           },
           {
-            "title": "3. Mandatory Certificates",
-            "body": "Link supporting certificates to the main permit: isolation/LOTO tags, calibrated gas-test logs, rescue plans, and Fire Watch assignments."
+            "title": "Mandatory Certificates",
+            "body": "Link supporting certificates to the main permit: isolation/LOTO tags, calibrated gas-test logs, rescue plans, and Fire Watch assignments. Example: Hot Work PTW links LOTO tag #14 + gas test + Fire Watch."
           },
           {
-            "title": "4. SIMOPS Control",
-            "body": "Check the site PTW board before signing. Never approve spark-producing Hot Work beside active chemical decanting, painting, or fuel transfer operations."
+            "title": "SIMOPS Control",
+            "body": "Check the site PTW board before signing. Never approve spark-producing Hot Work beside active chemical decanting, painting, or fuel transfer operations. Example: Block grinding permits beside active fuel unloading."
           }
         ],
         "lab": {
           "type": "ptw_stamp",
-          "title": "Permit & Compliance Gate (L12)",
+          "title": "Permit & Compliance Gate",
           "prompt": "Inspect each Yanbu yard PTW request and stamp APPROVE or HOLD:",
           "items": [
             {
               "doc": "Hot Work permit for pipe welding signed by the welder himself as Issuing Authority to save supervisor travel.",
               "ok": false,
-              "why": "Hold because the Issuing Authority must be independent and cannot self-approve their own high-risk task."
+              "why": "Permit blocked: the Issuing Authority must be independent and cannot self-approve their own high-risk task."
             },
             {
               "doc": "Excavation permit includes underground utility scan map, shoring plan, barricade sketch, and valid 07:00–16:00 window.",
               "ok": true,
-              "why": "Approve because utility clearance, physical controls, and exact validity times are fully verified."
+              "why": "Verified safe: utility clearance, physical controls, and exact validity times are fully verified."
             },
             {
               "doc": "Permit lists scope as general maintenance around Tank Yard with no expiry time and blank Fire Watch box.",
               "ok": false,
-              "why": "Hold because vague scopes, missing expiry times, and blank safety duties violate PTW standards."
+              "why": "Permit blocked: vague scopes, missing expiry times, and blank safety duties violate PTW standards."
             },
             {
               "doc": "Confined-space valve entry carries calibrated gas test log, rescue tripod crew, blower, and Area Authority sign-off.",
               "ok": true,
-              "why": "Approve because atmosphere checks, rescue readiness, ventilation, and independent signatures are present."
+              "why": "Verified safe: atmosphere checks, rescue readiness, ventilation, and independent signatures are present."
             },
             {
               "doc": "Grinding permit approved for Bay 3 directly downwind while a tanker vents solvent vapors 6 meters away.",
               "ok": false,
-              "why": "Hold due to unsafe SIMOPS clash between hot sparks and nearby flammable vapor release."
+              "why": "Permit blocked: unsafe SIMOPS clash between hot sparks and nearby flammable vapor release."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (5 PTW Tasks) and Card 2 (4 Separate PTW Roles): why ban self-issued permits?",
+          "⬅️ Link Card 3 (Linked Certificates: LOTO/Gas/Fire Watch) to Card 4 (SIMOPS Board Clash)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — Yanbu PTW Desk",
@@ -6564,7 +7172,7 @@ export const CURRICULUM = {
         "metricLabel": "Permit Integrity Index",
         "controls": [
           {
-            "label": "1. SIMOPS Board Check Contractors request welding on Rack B while spray-painting crews coat drums 5 meters away. What is your call?",
+            "label": "1. Bay 6 SIMOPS Clash — Welding beside open solvent:",
             "opts": [
               "Allow both using cones",
               "Separate jobs by time",
@@ -6573,7 +7181,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Permit Board Display A permit is signed in the gate office. Where must active copies sit before cutting starts?",
+            "label": "2. Self-Signed Permit — Foreman tries to issue own PTW:",
             "opts": [
               "In supervisor email box",
               "Inside truck door pocket",
@@ -6582,7 +7190,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. Linked Energy Isolation Electricians seek to open a 480V conveyor panel inside a dusty bay. Which certificate attaches?",
+            "label": "3. 480V Panel Entry — Required linked certificate:",
             "opts": [
               "LOTO isolation sheet",
               "Forklift fuel log sheet",
@@ -6592,8 +7200,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Yanbu Refinery Logistics Yard.",
-        "trapNote": "Review the red switch for L12 and re-check the core safety hierarchy."
+        "goodOutcome": "Yanbu Yard prevents ignition and shock by separating PTW authorities, staggering SIMOPS tasks, and linking LOTO certificates.",
+        "trapNote": "Allowing self-issued permits or simultaneous sparks near open solvents turns routine maintenance into catastrophic fire risk.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Yanbu Logistics Yard",
+          "Bay": "Bay 6 SIMOPS Board",
+          "Target": "Separate PTW Roles"
+        }
       },
       "liveJigsaw": {
         "title": "Yanbu Bay 6 SIMOPS Conflict",
@@ -6608,7 +7222,7 @@ export const CURRICULUM = {
             "facts": [
               "At 09:00, Team 1 plans to decant flammable degreaser drums into smaller totes along the south wall of Bay 6."
             ],
-            "spokenStarter": "Let us check L12 point 1 before approving this work.",
+            "spokenStarter": "At 09:00 in Bay 6, flammable degreaser vapors mean:",
             "arHint": "الفريق الأول سيقوم بتفريغ مذيبات قابلة للاشتعال الساعة 9 صباحاً.",
             "stretchTrap": "Which logistics yard task at Yanbu strictly needs a Hot Work Permit before starting?",
             "stretchAns": "Grinding creates hot sparks that can ignite vapors or packaging, requiring formal Hot Work PTW controls.",
@@ -6629,7 +7243,7 @@ export const CURRICULUM = {
             "facts": [
               "Team 2 needs to weld a cracked dock bumper on the north wall of Bay 6 from 09:00 to 11:00 and says wind blows west."
             ],
-            "spokenStarter": "Let us check L12 point 2 before approving this work.",
+            "spokenStarter": "Welding sparks on the north wall clash with:",
             "arHint": "الفريق الثاني يريد اللحام في نفس الوقت داخل الحظيرة رقم 6.",
             "stretchTrap": "Why must the Issuing Authority be separate from the worker doing the permitted task?",
             "stretchAns": "Independent authorization removes conflict of interest so safety conditions are verified before sign-off.",
@@ -6650,7 +7264,7 @@ export const CURRICULUM = {
             "facts": [
               "Team 2 draft permit leaves the Issuing Authority line blank because their lead welder offered to sign it himself."
             ],
-            "spokenStarter": "Let us check L12 point 3 before approving this work.",
+            "spokenStarter": "A lead welder can never sign as Issuing Authority:",
             "arHint": "توقيع مسؤول الإصدار فارغ واقترح اللحام التوقيع لنفسه.",
             "stretchTrap": "What essential detail belongs in the validity section of every written PTW form?",
             "stretchAns": "Clear start and expiry times keep permits tied strictly to reviewed shift conditions without open-ended risk.",
@@ -6671,7 +7285,7 @@ export const CURRICULUM = {
             "facts": [
               "The assigned Fire Watch technician is also driving the yard shuttle bus between 09:30 and 10:30."
             ],
-            "spokenStarter": "Let us check L12 point 4 before approving this work.",
+            "spokenStarter": "Hot work cannot start while Fire Watch drives:",
             "arHint": "مراقب الحريق مكلف أيضاً بقيادة الحافلة خلال وقت اللحام.",
             "stretchTrap": "What is the main duty of a trained Fire Watch during approved hot work operations?",
             "stretchAns": "A dedicated Fire Watch scans for stray sparks, guards extinguishers, and stays after work for smoldering risks.",
@@ -6694,12 +7308,12 @@ export const CURRICULUM = {
         "bestDecision": 2,
         "gapSummary": "Schedule jobs apart safely",
         "why": "Flammable decanting and welding cannot share Bay 6; sequence them separately, assign an independent issuer, and appoint a dedicated Fire Watch.",
-        "mission": "Two maintenance teams booked Bay 6 on the same morning at Yanbu Refinery Logistics Yard. Combine all 4 clues and pick the safest permit decision.",
+        "mission": "Two crews booked Yanbu Bay 6 at 09:00 for welding and solvent transfer. Pick the safest permit call.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "High-risk non-routine work requires a formal live PTW.",
+          "Keep the Permit Issuer independent from the worker.",
+          "Check the SIMOPS board to ban sparks near fuel or vapors."
         ]
       },
       "cases": [
@@ -6727,77 +7341,80 @@ export const CURRICULUM = {
           "Add 2 mandatory supporting certificates"
         ],
         "selfChecks": [
-          "Define one key duty for each of the 4 roles",
-          "State why Issuer and Performer cannot be the same person",
-          "List 3 incompatible task pairs (e.g. welding + fuel transfer)",
-          "Add 2 mandatory supporting certificates"
+          "Did I separate Requestor, Issuing, Area, and Performing roles?",
+          "Did I attach gas-test, LOTO, and Fire Watch certificates?",
+          "Did I block incompatible SIMOPS like welding beside solvent transfer?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L12 rule clearly to Yanbu Refinery Logistics Yard with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "PTW, Issuing Authority, Hot Work, LOTO, gas test, SIMOPS",
+        "modelAnswer": "At Yanbu Bay 6, an independent Issuing Authority verifies gas tests, LOTO isolation tags, and a dedicated Fire Watch before signing any Hot Work PTW. A welder can never self-approve his own permit. Checking the master SIMOPS board staggers welding away from solvent decanting and fuel unloading.",
+        "whyWorks": "Separates the four PTW authorities clearly and prevents catastrophic spark-plus-vapor SIMOPS clashes.",
+        "ccq": "Why must the Issuing Authority never be the same person performing the permitted hot work?",
         "matchers": []
       },
-      "projectMilestone": "Zone B (High-Bay) & Zone D (Charging/Hazmat) — Milestone 7A: Hub PTW Trigger Map: Identify 4 maintenance tasks inside KSA FastBox Logistics that strictly require a PTW and match each to its required supporting certificate.",
+      "projectMilestone": {
+        "tag": "Week 7A • Zones B & D",
+        "title": "Milestone 12: PTW Trigger & Certificate Map",
+        "instructions": "Match 4 high-risk KSA FastBox repair jobs (4m lift, motor repair, drum bay, roof) to exact PTW types."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L12-Q1",
+          "id": "L12_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "Which logistics yard task at Yanbu strictly needs a Hot Work Permit before starting?",
+          "stem": "Painters open solvent tins ten meters from an approved welding bay. Which hazard emerges?",
           "options": [
-            "Labeling export cartons",
-            "Grinding dock bay steel",
-            "Sweeping dry dock lanes",
-            "Scanning box barcodes"
-          ],
-          "ans": 1,
-          "rationale": "Grinding creates hot sparks that can ignite vapors or packaging, requiring formal Hot Work PTW controls."
-        },
-        {
-          "id": "HSE215-L12-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "Why must the Issuing Authority be separate from the worker doing the permitted task?",
-          "options": [
-            "To add extra desk work",
-            "To delay weekend crew",
-            "To duplicate ID cards",
-            "To keep checks honest"
-          ],
-          "ans": 3,
-          "rationale": "Independent authorization removes conflict of interest so safety conditions are verified before sign-off."
-        },
-        {
-          "id": "HSE215-L12-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "What essential detail belongs in the validity section of every written PTW form?",
-          "options": [
-            "Start and expiry times",
-            "Hourly crane rent cost",
-            "Yearly zone loss rate",
-            "Vendor bank swift code"
-          ],
-          "ans": 0,
-          "rationale": "Clear start and expiry times keep permits tied strictly to reviewed shift conditions without open-ended risk."
-        },
-        {
-          "id": "HSE215-L12-Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "What is the main duty of a trained Fire Watch during approved hot work operations?",
-          "options": [
-            "Approve payroll hours",
-            "Drive backup forklifts",
-            "Watch sparks and fire",
-            "Order spare steel rods"
+            "Routine SOP paperwork",
+            " Ergonomic wrist fatigue",
+            "Dangerous SIMOPS clash",
+            "Expired PAT plug tag"
           ],
           "ans": 2,
-          "rationale": "A dedicated Fire Watch scans for stray sparks, guards extinguishers, and stays after work for smoldering risks."
+          "rationale": "Simultaneous Operations (SIMOPS) let sparks from one permitted job ignite vapors from a neighboring crew."
         },
         {
-          "id": "HSE215-L12-Q5",
+          "id": "L12_Q2",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #2",
+          "stem": "How long after hot welding stops must a Fire Watch typically monitor the bay for hidden smoldering?",
+          "options": [
+            "Thirty to sixty minutes",
+            "Zero minutes after weld",
+            "Only once next Thursday",
+            "Ten seconds before noon"
+          ],
+          "ans": 0,
+          "rationale": "Hidden sparks inside cracks can smolder silently, requiring 30–60 minutes of post-work Fire Watch."
+        },
+        {
+          "id": "L12_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #3",
+          "stem": "Which role inspects local bay hazards and clears neighboring stock before a permit goes live?",
+          "options": [
+            "External parcel driver",
+            "Remote payroll officer",
+            "Gate visitor security",
+            "Responsible Area Authority"
+          ],
+          "ans": 3,
+          "rationale": "The Area Authority owns the physical zone and verifies local isolations and housekeeping before work."
+        },
+        {
+          "id": "L12_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #4",
+          "stem": "Replacing a 5-meter ceiling lamp above High-Bay Zone B requires which specialized permit?",
+          "options": [
+            "Trench excavation PTW",
+            "Working at Height PTW",
+            "Radiation source PTW",
+            "Marine diving check"
+          ],
+          "ans": 1,
+          "rationale": "Non-routine overhead work at 5 meters carries severe fall risk and requires a Working at Height PTW."
+        },
+        {
+          "id": "L12_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "Before issuing a PTW inside a fuel-yard sump pit, which certificate must link to it?",
@@ -6811,7 +7428,7 @@ export const CURRICULUM = {
           "rationale": "Confined spaces need documented oxygen, flammable, and toxic gas readings before any person enters."
         },
         {
-          "id": "HSE215-L12-Q6",
+          "id": "L12_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "How does a Safe System of Work (SSoW) differ from a formal Permit-to-Work (PTW)?",
@@ -6825,7 +7442,7 @@ export const CURRICULUM = {
           "rationale": "An SSoW defines the step-by-step safe method, while a PTW is the formal written authorization for high-risk jobs."
         },
         {
-          "id": "HSE215-L12-Q7",
+          "id": "L12_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #7",
           "stem": "Where should the active Performing Authority keep the signed PTW copy during a job?",
@@ -6839,7 +7456,7 @@ export const CURRICULUM = {
           "rationale": "Displaying the active permit at the point of work lets anyone audit scope, expiry, and safety controls fast."
         },
         {
-          "id": "HSE215-L12-Q8",
+          "id": "L12_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #8",
           "stem": "A technician asks to add pipe cutting to a Cold Work Permit. What must happen first?",
@@ -6897,18 +7514,55 @@ export const CURRICULUM = {
         "Has checked a live work board or safety permit"
       ],
       "corridorHub": "Yanbu Refinery Logistics Yard",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 28 slides",
+      "ramadanNote": "60 min • 28 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L12 Brief",
+        "title": "SIMOPS Clash in Yanbu Bay 6",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Khaled (Area Authority)",
+          "Maha (Permit Issuer)"
         ],
-        "turns": []
+        "voices": [
+          "Charon",
+          "Zephyr"
+        ],
+        "turns": [
+          {
+            "s": "Maha",
+            "t": "Khaled, two crews just requested permits for Yanbu Bay 6 at nine o'clock."
+          },
+          {
+            "s": "Khaled",
+            "t": "Hold on! Crew A wants Hot Work welding while Crew B decants flammable solvent."
+          },
+          {
+            "s": "Maha",
+            "t": "That is a classic SIMOPS clash—one welding spark could ignite solvent vapors."
+          },
+          {
+            "s": "Khaled",
+            "t": "Never approve both together. Stagger solvent transfer first, then gas-test before Hot Work."
+          },
+          {
+            "s": "Maha",
+            "t": "Can the welding supervisor sign his own Hot Work Permit to save ten minutes?"
+          },
+          {
+            "s": "Khaled",
+            "t": "Never. Keep Issuing Authority and Performing Authority separate, and post a trained Fire Watch."
+          }
+        ],
+        "hunt": [
+          "What dangerous SIMOPS conflict appeared on Yanbu Bay 6's 09:00 permit board?",
+          "Why could the welding lead NOT sign his own permit, and what sequence solved the clash?"
+        ],
+        "clues": [
+          "SIMOPS clash: Spark-producing Hot Work scheduled right beside flammable solvent decanting.",
+          "PTW rule: Stagger tasks, gas-test first, keep Issuer separate from Performer, and station a Fire Watch."
+        ]
       }
     },
     {
@@ -6928,14 +7582,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:27",
           "title": "Human Factors and Safety At Work | Health and Safety Authority",
-          "youtubeId": "RdQ_bFEAaC0"
+          "youtubeId": "RdQ_bFEAaC0",
+          "prompts": [
+            "⬅️ Spot how job design, fatigue, and rush pressure trigger human errors.",
+            "30s Check: How does 'normalized deviance' sneak into daily permit signing?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:34",
           "title": "Hot Work Permit Training",
-          "youtubeId": "EAOhN8O9mp0"
+          "youtubeId": "EAOhN8O9mp0",
+          "prompts": [
+            "⬅️ Watch what happens when conditions change mid-job on an active Hot Work permit.",
+            "30s Check: Name 2 site events that immediately revoke an active PTW."
+          ]
         }
       ],
       "arabicGuide": {
@@ -6952,25 +7614,25 @@ export const CURRICULUM = {
         "goal": "Put the 5 PTW lifecycle steps in exact order from request to safe close-out.",
         "pillars": [
           {
-            "title": "1. Beat Tick-Box Habits",
-            "body": "Walk the exact job site every day before signing. Ban copy-paste permit templates and verify live isolations, housekeeping, and weather conditions with your own eyes."
+            "title": "Beat Tick-Box Habits",
+            "body": "Walk the exact job site every day before signing. Ban copy-paste permit templates and verify live isolations, housekeeping, and weather conditions with your own eyes. Example: Walk Bay 4 in person instead of copying yesterday's PTW."
           },
           {
-            "title": "2. Spot Human Traps",
-            "body": "Watch for four silent traps: deadline rush, shift fatigue, language gaps, and normalized deviance. Use visual briefings and teach-back checks with every contractor crew."
+            "title": "Spot Human Traps",
+            "body": "Watch for four silent traps: deadline rush, shift fatigue, language gaps, and normalized deviance. Use visual briefings and teach-back checks with every contractor crew. Example: Ask contractors to demonstrate LOTO steps ('teach-back')."
           },
           {
-            "title": "3. Renewal & Revocation",
-            "body": "Revoke permits immediately if alarms sound, winds spike, gas rises, or scope shifts. At shift change, re-inspect the zone and sign a fresh handover before work resumes."
+            "title": "Renewal & Revocation",
+            "body": "Revoke permits immediately if alarms sound, winds spike, gas rises, or scope shifts. At shift change, re-inspect the zone and sign a fresh handover before work resumes. Example: 55 km/h wind or gas alarm revokes the permit instantly."
           },
           {
-            "title": "4. Disciplined Close-Out",
-            "body": "Before canceling any permit, confirm workers and tools left the zone, machine guards returned, barricades cleared, and signed records entered the archive log."
+            "title": "Disciplined Close-Out",
+            "body": "Before canceling any permit, confirm workers and tools left the zone, machine guards returned, barricades cleared, and signed records entered the archive log. Example: Confirm guards bolted and LOTO locks off before close-out."
           }
         ],
         "lab": {
           "type": "cause_chain",
-          "title": "Root-Cause & Step Chain (L13)",
+          "title": "Root-Cause & Step Chain",
           "prompt": "Tap the 5 PTW lifecycle and handover steps at NEOM Construction Yard in exact order (1 to 5):",
           "steps": [
             "1. Walk the job site to check live hazards and SIMOPS clashes",
@@ -6979,7 +7641,11 @@ export const CURRICULUM = {
             "4. Suspend or re-verify and renew if weather, scope, or shifts change",
             "5. Inspect clean close-out, remove locks, restore guards, and archive"
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Beat Tick-Box Habits) and Card 2 (4 Human Traps): how does 'teach-back' beat language gaps?",
+          "⬅️ Trace Card 3 (Renewal & Revocation) into Card 4 (Close-Out): list 3 checks before canceling a PTW."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — NEOM Shift Handover & PTW Control",
@@ -6988,7 +7654,7 @@ export const CURRICULUM = {
         "metricLabel": "Human-Factor Reliability",
         "controls": [
           {
-            "label": "1. Copy-Paste Request A foreman submits yesterday permit PDF with only the date edited. What is your next move?",
+            "label": "1. Copy-Paste Permit — Yesterday's PDF with edited date:",
             "opts": [
               "Stamp fast to keep pace",
               "Sign before lunch walk",
@@ -6997,7 +7663,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. Language Barrier Check New steel fixers nod during the Arabic/English PTW brief, but look unsure about fire alarms. How do you respond?",
+            "label": "2. Unsure Multilingual Crew — Quiet nods on fire rules:",
             "opts": [
               "Use icons & teach-back",
               "Jump straight to signs",
@@ -7006,7 +7672,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Late Close-Out Return Welding finished 30 minutes early, so the contractor drove away without signing off the permit. What now?",
+            "label": "3. Unsigned Early Departure — Vendor left before close-out:",
             "opts": [
               "Close card from office",
               "Check zone then cancel",
@@ -7016,8 +7682,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at NEOM Construction Yard.",
-        "trapNote": "Review the red switch for L13 and re-check the core safety hierarchy."
+        "goodOutcome": "NEOM Yard defeats tick-box habits through live site walks, teach-back checks, and verified physical permit close-out.",
+        "trapNote": "Desk-signed copy-paste permits and unverified close-outs leave live energy and unguarded machinery exposed.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "NEOM Logistics Yard",
+          "Event": "Shift End + 55 km/h Wind",
+          "Target": "Revoke & Re-Verify"
+        }
       },
       "liveJigsaw": {
         "title": "NEOM Night-Shift Handover Crisis",
@@ -7032,7 +7704,7 @@ export const CURRICULUM = {
             "facts": [
               "The active permit expires at 17:00. Day crew already worked 11 hours straight in summer heat and wants to wrap up quickly."
             ],
-            "spokenStarter": "Let us check L13 point 1 before approving this work.",
+            "spokenStarter": "Daytime permits expire at shift end, so night crew must:",
             "arHint": "التصريح ينتهي الساعة 5 مساءً والفريق النهاري مرهق بعد 11 ساعة عمل.",
             "stretchTrap": "Copying yesterday signed permit details without walking the site today is which risk?",
             "stretchAns": "Copy-paste permits miss fresh hazards like overnight leaks, new stacks, or changed wind conditions.",
@@ -7053,7 +7725,7 @@ export const CURRICULUM = {
             "facts": [
               "Four fresh technicians arrived without hearing the morning briefing. They ask to keep using the daytime laminated permit sheet."
             ],
-            "spokenStarter": "Let us check L13 point 2 before approving this work.",
+            "spokenStarter": "High winds and blowing dust require us to:",
             "arHint": "وصل فريق ليلي جديد ولم يحضر إحاطة الصباح ويريد استخدام نفس الورقة.",
             "stretchTrap": "A desert dust storm cuts visibility to 20 m during a NEOM crane lift. What must happen?",
             "stretchAns": "Sudden severe weather changes site conditions and requires immediate permit suspension and secure shutdown.",
@@ -7074,7 +7746,7 @@ export const CURRICULUM = {
             "facts": [
               "Regional alert warns of 55 km/h sand gusts reaching the yard in 20 minutes, threatening crane rigging stability."
             ],
-            "spokenStarter": "Let us check L13 point 3 before approving this work.",
+            "spokenStarter": "Before multilingual crews start, run a teach-back on:",
             "arHint": "هناك تحذير من رياح رملية قوية بسرعة 55 كم/ساعة خلال 20 دقيقة.",
             "stretchTrap": "An approved task runs past shift end. What must happen before night crew continues?",
             "stretchAns": "Shift renewal requires a fresh site walk, updated gas/isolation checks, and new handover signatures.",
@@ -7095,7 +7767,7 @@ export const CURRICULUM = {
             "facts": [
               "Two extra pallets of solvent drums were moved near the work bay at 15:30 and were not present during the morning inspection."
             ],
-            "spokenStarter": "Let us check L13 point 4 before approving this work.",
+            "spokenStarter": "Never close the permit until tools, guards, and locks:",
             "arHint": "تم نقل براميل مذيبات إضافية قرب الموقع بعد فحص الصباح.",
             "stretchTrap": "Which human factor most often drives contractors to skip mandatory PTW stop checks?",
             "stretchAns": "Unrealistic deadlines tempt crews to treat permits as red tape instead of life-saving controls.",
@@ -7118,12 +7790,12 @@ export const CURRICULUM = {
         "bestDecision": 0,
         "gapSummary": "Revoke, secure, and re-issue",
         "why": "Expiring time, unbriefed night crew, incoming gusts, and newly staged solvents all require revoking, securing the zone, and re-authorizing fresh once safe.",
-        "mission": "A daytime pipe-repair job ran late at NEOM Construction Yard. Read all 4 clues from the shift handover before deciding what happens to the permit.",
+        "mission": "A daytime pipe repair ran into night shift at NEOM Yard as winds rose. Decide the permit action.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Fatigue and rush pressure drive permit shortcuts.",
+          "Changed wind, alarms, or scope cancel a PTW at once.",
+          "Use practical teach-back instead of nodding yes."
         ]
       },
       "cases": [
@@ -7151,77 +7823,80 @@ export const CURRICULUM = {
           "List 3 close-out items before cancelling locks"
         ],
         "selfChecks": [
-          "Include weather, alarm, scope change, gas spike, and expired time",
-          "State who can stop the job (every worker)",
-          "Write 3 simple open teach-back questions",
-          "List 3 close-out items before cancelling locks"
+          "Did I list clear emergency triggers that revoke an active PTW?",
+          "Did I require live site re-inspection at shift handover?",
+          "Did I verify multilingual crew understanding via teach-back?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L13 rule clearly to NEOM Construction Yard with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Human Factors, revocation, shift handover, gas re-test, teach-back",
+        "modelAnswer": "Any gas alarm, rising wind pushing sparks toward wrap, unapproved scope change, or site evacuation revokes the NEOM Hot Work PTW immediately. Permits never roll across shifts without a fresh area inspection, gas re-test, and signed handover. Supervisors ask multilingual crews to demonstrate escape and isolation steps via teach-back.",
+        "whyWorks": "Addresses human-factor shortcuts, hard permit revocation rules, and verified multilingual comprehension.",
+        "ccq": "If a fire alarm sounds briefly and resets, can crews resume hot work on the old permit without re-testing?",
         "matchers": []
       },
-      "projectMilestone": "Zone B (High-Bay) & Zone D (Charging/Hazmat) — Milestone 7B: PTW Human-Factor Guardrails: Add 3 shift-handover and revocation rules plus 2 multilingual visual checks to prevent tick-box permits at KSA FastBox Logistics.",
+      "projectMilestone": {
+        "tag": "Week 7B • PTW Lifecycle",
+        "title": "Milestone 13: Anti-Shortcut & Handover Rules",
+        "instructions": "Write 3 permit revocation/handover triggers and 2 multilingual visual checks for KSA FastBox repairs."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L13-Q1",
+          "id": "L13_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "Copying yesterday signed permit details without walking the site today is which risk?",
+          "stem": "A fire alarm rings across the hub while welders work under a valid PTW. What happens to the permit?",
           "options": [
-            "Planned asset upgrade",
-            "Normal seasonal shift",
-            "Tick-box complacency",
-            "Formal audit sampling"
-          ],
-          "ans": 2,
-          "rationale": "Copy-paste permits miss fresh hazards like overnight leaks, new stacks, or changed wind conditions."
-        },
-        {
-          "id": "HSE215-L13-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "A desert dust storm cuts visibility to 20 m during a NEOM crane lift. What must happen?",
-          "options": [
-            "Revoke active PTW now",
-            "Add fast hand signals",
-            "Ignore wind till noon",
-            "Finish the last beam"
-          ],
-          "ans": 0,
-          "rationale": "Sudden severe weather changes site conditions and requires immediate permit suspension and secure shutdown."
-        },
-        {
-          "id": "HSE215-L13-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "An approved task runs past shift end. What must happen before night crew continues?",
-          "options": [
-            "Log start time only",
-            "Send chat OK notice",
-            "Keep prior day copy",
-            "Inspect and re-sign"
+            "Stays valid until noon",
+            "Extends by two hours",
+            "Moves to another bay",
+            "Suspends at once"
           ],
           "ans": 3,
-          "rationale": "Shift renewal requires a fresh site walk, updated gas/isolation checks, and new handover signatures."
+          "rationale": "Site emergency alarms automatically suspend or revoke all active permits until re-inspected."
         },
         {
-          "id": "HSE215-L13-Q4",
+          "id": "L13_Q2",
           "kind": "CASE_BLITZ",
-          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "Which human factor most often drives contractors to skip mandatory PTW stop checks?",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #2",
+          "stem": "An issuer signs five morning permits from his air-conditioned desk without visiting the bays. Name this flaw:",
           "options": [
-            "Extra rest rotation",
-            "Tight schedule rush",
-            "Simple visual signs",
-            "Clear radio signals"
+            "Proactive audit walk",
+            "Tick-box complacency",
+            "Interdependent care",
+            "Verified LOTO test"
           ],
           "ans": 1,
-          "rationale": "Unrealistic deadlines tempt crews to treat permits as red tape instead of life-saving controls."
+          "rationale": "Signing permits remotely without live physical verification is dangerous tick-box complacency."
         },
         {
-          "id": "HSE215-L13-Q5",
+          "id": "L13_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #3",
+          "stem": "Maintenance finishes fixing a conveyor motor, leaves tools inside, and asks for PTW close-out. Your call?",
+          "options": [
+            "Refuse until bay clears",
+            "Sign and start belt",
+            "File permit next week",
+            "Remove guard bolts"
+          ],
+          "ans": 0,
+          "rationale": "Close-out requires removing all tools and personnel and refitting guards before re-energizing."
+        },
+        {
+          "id": "L13_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #4",
+          "stem": "Fatigued technicians on hour 13 of overtime misread a valve number on a PTW. Which factor struck?",
+          "options": [
+            "Chemical corrosion",
+            "Solar radiation glare",
+            "Human fatigue error",
+            "Forklift tire wear"
+          ],
+          "ans": 2,
+          "rationale": "Extended overtime degrades attention and working memory, driving human-factor identification slips."
+        },
+        {
+          "id": "L13_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "What is the very last step before closing a signed PTW and returning gear to service?",
@@ -7235,7 +7910,7 @@ export const CURRICULUM = {
           "rationale": "Close-out checks confirm tools, debris, and people are clear and machine guards are restored safely."
         },
         {
-          "id": "HSE215-L13-Q6",
+          "id": "L13_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "A multilingual contractor crew nods quietly during PTW briefing. How do you verify understanding?",
@@ -7249,7 +7924,7 @@ export const CURRICULUM = {
           "rationale": "Having workers explain hazards and stop-triggers in their own words exposes language gaps early."
         },
         {
-          "id": "HSE215-L13-Q7",
+          "id": "L13_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #7",
           "stem": "Repeating a small shortcut for months with no accident creates which dangerous mindset?",
@@ -7263,7 +7938,7 @@ export const CURRICULUM = {
           "rationale": "Normalized deviance makes unsafe shortcuts feel standard simply because no injury occurred yet."
         },
         {
-          "id": "HSE215-L13-Q8",
+          "id": "L13_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #8",
           "stem": "Who holds the authority to revoke an active PTW upon spotting an unguarded hazard?",
@@ -7321,18 +7996,55 @@ export const CURRICULUM = {
         "Knows why teach-back beats long printed scripts"
       ],
       "corridorHub": "NEOM Construction Yard",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 24 slides",
+      "ramadanNote": "60 min • 24 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L13 Brief",
+        "title": "Midnight Shift Change & Sudden Desert Wind",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Tariq (Day Issuer)",
+          "Noura (Night Supervisor)"
         ],
-        "turns": []
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, our outdoor pipe repair at NEOM Yard ran past six PM into your night shift."
+          },
+          {
+            "s": "Noura",
+            "t": "Can the night crew just keep working on your daytime permit signature?"
+          },
+          {
+            "s": "Tariq",
+            "t": "Never—that is a tick-box trap. Walk the trench live, re-check lighting, and sign handover."
+          },
+          {
+            "s": "Noura",
+            "t": "Wait—wind speed just spiked to 55 kilometers per hour with blowing sand!"
+          },
+          {
+            "s": "Tariq",
+            "t": "Revoke the crane and scaffold permit immediately! Changed weather invalidates old controls."
+          },
+          {
+            "s": "Noura",
+            "t": "Revoking now, securing tools, and running a teach-back check with the contractor crew."
+          }
+        ],
+        "hunt": [
+          "Why could the night crew NOT continue pipe work using Tariq's daytime permit signature?",
+          "What sudden weather change hit NEOM Yard, and what immediate permit action followed?"
+        ],
+        "clues": [
+          "Shift handover rule: Walk the live site, verify night lighting/isolations, and sign formal permit renewal.",
+          "Immediate revocation: 55 km/h sandstorm winds invalidate controls—revoke the crane/scaffold PTW now."
+        ]
       }
     },
     {
@@ -7352,14 +8064,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:12",
           "title": "How to Conduct a Toolbox Talk",
-          "youtubeId": "CYa8Xi3s7GE"
+          "youtubeId": "CYa8Xi3s7GE",
+          "prompts": [
+            "⬅️ Spot 3 ingredients that keep a pre-shift Toolbox Talk sharp, interactive, and under 7 minutes.",
+            "30s Check: Why bring 1 real damaged sling or photo instead of reading 4 pages?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:18",
           "title": "The Role of Leadership in Creating a Safety Culture",
-          "youtubeId": "nhw3XDhlNP8"
+          "youtubeId": "nhw3XDhlNP8",
+          "prompts": [
+            "⬅️ Watch how frontline workers copy what leaders actually do on the floor.",
+            "30s Check: What message does a director send if he walks Zone B without safety boots?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -7376,25 +8096,25 @@ export const CURRICULUM = {
         "goal": "Pick the strongest HSE leadership or coaching choice in each of the 5 checks.",
         "pillars": [
           {
-            "title": "1. Visible Felt Leadership",
-            "body": "Spend real time on the cargo floor every week. Wear full PPE, ask what gets in the way of safe work, and turn quick promises into visible fixes."
+            "title": "Visible Felt Leadership",
+            "body": "Spend real time on the cargo floor every week. Wear full PPE, ask what gets in the way of safe work, and turn quick promises into visible fixes. Example: Director walks night ramp in boots and fixes broken lights."
           },
           {
-            "title": "2. Just Culture Balance",
-            "body": "Never punish honest slips—coach and redesign the task. Save fair discipline strictly for repeated, deliberate reckless acts that ignore clear rules."
+            "title": "Just Culture Balance",
+            "body": "Never punish honest slips—coach and redesign the task. Save fair discipline strictly for repeated, deliberate reckless acts that ignore clear rules. Example: Thank near-miss reporters; discipline deliberate texting."
           },
           {
-            "title": "3. 7-Minute Toolbox Talks",
-            "body": "Pick one timely topic, show one real photo or prop, ask two open questions, keep wording simple, and capture brief attendance so missed staff catch up."
+            "title": "7-Minute Toolbox Talks",
+            "body": "Pick one timely topic, show one real photo or prop, ask two open questions, keep wording simple, and capture brief attendance so missed staff catch up. Example: 7-min huddle uses 1 cracked chock prop + 2 open questions."
           },
           {
-            "title": "4. Respectful Coaching",
-            "body": "Correct unsafe habits privately with the reason behind the rule. Catch workers doing safe steps right and thank them immediately in front of peers."
+            "title": "Respectful Coaching",
+            "body": "Correct unsafe habits privately with the reason behind the rule. Catch workers doing safe steps right and thank them immediately in front of peers. Example: Coach bad lifting privately; praise safe lockouts publicly."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "HSE Audit & System Check (L14)",
+          "title": "HSE Audit & System Check",
           "prompt": "Pick the strongest leadership, coaching, or toolbox talk decision for each cargo-hub check:",
           "items": [
             {
@@ -7448,7 +8168,11 @@ export const CURRICULUM = {
               "why": "Timely positive recognition reinforces safe habits far better than silence or criticism alone."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Connect Card 1 (Visible Felt Leadership) and Card 2 (Just Culture): how do leaders rebuild reporting trust?",
+          "⬅️ Link Card 3 (7-Min Toolbox Talk) to Card 4 (Private Coaching, Public Praise)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — KKIA Cargo Leadership Coaching",
@@ -7457,7 +8181,7 @@ export const CURRICULUM = {
         "metricLabel": "Safety Culture Pulse",
         "controls": [
           {
-            "label": "1. Toolbox Talk Style Ramp loaders stay quiet and glance at phones during morning huddles. How do you redesign the 7-minute talk?",
+            "label": "1. Quiet Morning Huddle — Loaders glance at phones:",
             "opts": [
               "Ask crew to spot risks",
               "Read fast from binders",
@@ -7466,7 +8190,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Reporting Follow-Through A loader logged a broken dock light four days ago and heard nothing back. What should you do today?",
+            "label": "2. Four-Day Broken Light — Loader heard zero follow-up:",
             "opts": [
               "Wait for next townhall",
               "File note in sheet log",
@@ -7475,7 +8199,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. Reckless vs Honest Error A veteran driver texts while reversing through a blind cone zone despite two prior talks. Pick the Just Culture step:",
+            "label": "3. Repeat Reversing Texter — Just Culture response:",
             "opts": [
               "Give free meal voucher",
               "Apply fair sanction now",
@@ -7485,8 +8209,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at King Khalid Airport Cargo Hub.",
-        "trapNote": "Review the red switch for L14 and re-check the core safety hierarchy."
+        "goodOutcome": "King Khalid Cargo Hub builds trust through interactive 7-minute talks, visible hazard fixes, and fair Just Culture boundaries.",
+        "trapNote": "Ignoring reported hazards or treating reckless repeat violations the same as honest slips destroys frontline safety culture.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "KKIA Airport Cargo",
+          "Shift": "Night Ramp Crew",
+          "Target": "Just Culture & Coaching"
+        }
       },
       "liveJigsaw": {
         "title": "KKIA Night-Ramp Silence Diagnosis",
@@ -7501,7 +8231,7 @@ export const CURRICULUM = {
             "facts": [
               "Last month, one loader was shouted at in front of 20 peers after reporting a small pallet-jack oil leak right before takeoff."
             ],
-            "spokenStarter": "Let us check L14 point 1 before approving this work.",
+            "spokenStarter": "Shouting at a reporter killed night-ramp trust, so:",
             "arHint": "تم الصراخ أمام الفريق على عامل أبلغ عن تسرب زيت صغير الشهر الماضي.",
             "stretchTrap": "A cargo director walks the apron wearing boots, listens, and thanks safe loaders. What is this?",
             "stretchAns": "Visible felt leadership proves safety matters daily through leaders physical presence, questions, and follow-through.",
@@ -7522,7 +8252,7 @@ export const CURRICULUM = {
             "facts": [
               "The director visits the ramp only twice a year for VIP tours and rarely wears hi-vis unless auditors are present."
             ],
-            "spokenStarter": "Let us check L14 point 2 before approving this work.",
+            "spokenStarter": "Visible Felt Leadership means wearing full PPE and:",
             "arHint": "المدير ينزل للساحة مرتين فقط سنوياً ولا يلتزم بالسترة العاكسة دائماً.",
             "stretchTrap": "In a Just Culture, how should a leader respond to an honest reporting mistake?",
             "stretchAns": "Just Culture distinguishes honest human slips from reckless choices so workers keep reporting risks openly.",
@@ -7543,7 +8273,7 @@ export const CURRICULUM = {
             "facts": [
               "Morning toolbox talks take 25 minutes reading English rules word-for-word, and no action comes from worker suggestions."
             ],
-            "spokenStarter": "Let us check L14 point 3 before approving this work.",
+            "spokenStarter": "Cut 25-minute readings down to a 7-minute talk with:",
             "arHint": "محادثات السلامة طويلة ومقروءة بالإنجليزية فقط ولا تُنفذ المقترحات.",
             "stretchTrap": "Which design makes a morning cargo-ramp toolbox talk most effective for loaders?",
             "stretchAns": "A focused 5–10 minute chat using one real ramp hazard and open questions holds attention and drives action.",
@@ -7564,7 +8294,7 @@ export const CURRICULUM = {
             "facts": [
               "Three reported broken bumper guards stayed unrepaired for six weeks because parts requests waited for quarterly sign-off."
             ],
-            "spokenStarter": "Let us check L14 point 4 before approving this work.",
+            "spokenStarter": "Fast repair of reported broken guards proves leaders:",
             "arHint": "ثلاثة أعطال أُبلغ عنها بقيت بدون إصلاح لستة أسابيع.",
             "stretchTrap": "You spot a worker lifting incorrectly on Dock 2. What is the best coaching move?",
             "stretchAns": "Private, respectful coaching shows the safer technique without causing embarrassment or hiding future errors.",
@@ -7590,9 +8320,9 @@ export const CURRICULUM = {
         "mission": "Ramp near-miss reports dropped to zero this month even though broken pallets piled up. Review all 4 clues and choose the strongest culture fix.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Visible leaders walk the floor and welcome bad news.",
+          "Keep toolbox talks focused on one hazard in 7 minutes.",
+          "Just Culture coaches honest errors and stops reckless acts."
         ]
       },
       "cases": [
@@ -7620,77 +8350,80 @@ export const CURRICULUM = {
           "Add attendance and follow-up action box"
         ],
         "selfChecks": [
-          "Focus on ONE hazard with a simple visual cue",
-          "Keep speaking time under 7 minutes total",
-          "Include 2 open non-blame questions",
-          "Add attendance and follow-up action box"
+          "Did I focus the 7-minute toolbox talk on one real shift hazard?",
+          "Did I include 2 open questions that invite frontline voices?",
+          "Did I apply Just Culture to protect honest near-miss reporting?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L14 rule clearly to King Khalid Airport Cargo Hub with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Safety Culture, Toolbox Talk, Just Culture, open questions, near-miss",
+        "modelAnswer": "At King Khalid Cargo Hub, our 7-minute pre-shift Toolbox Talk focuses on wet ramp braking distances and asks loaders two open questions about blind spots. Supervisors thank crews for honest near-miss reports under Just Culture instead of blaming individuals, while fixing broken ramp drains the same shift.",
+        "whyWorks": "Combines concise interactive toolbox leadership with psychological safety and fast hazard action.",
+        "ccq": "What happens to near-miss reporting when supervisors punish honest slip-ups?",
         "matchers": []
       },
-      "projectMilestone": "Zone A (Yard) & Zone C (Packing Line) — Milestone 8A: Leadership Walk & Talk Plan: Write a weekly 15-minute Visible Felt Leadership walk checklist and one 7-minute Toolbox Talk tailored to Riyadh heat/ergonomics.",
+      "projectMilestone": {
+        "tag": "Week 8A • Zones A & C",
+        "title": "Milestone 14: Leadership Walk & 7-Min Toolbox Talk",
+        "instructions": "Draft a weekly 15-min leadership walk checklist and a 7-min Toolbox Talk for Riyadh heat or packing."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L14-Q1",
+          "id": "L14_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #1",
-          "stem": "A cargo director walks the apron wearing boots, listens, and thanks safe loaders. What is this?",
+          "stem": "A plant manager walks through a mandatory helmet bay bareheaded while rushing to a meeting. Impact?",
           "options": [
-            "Remote policy notice",
-            "Hidden camera review",
-            "Annual budget check",
-            "Visible felt leading"
-          ],
-          "ans": 3,
-          "rationale": "Visible felt leadership proves safety matters daily through leaders physical presence, questions, and follow-through."
-        },
-        {
-          "id": "HSE215-L14-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #2",
-          "stem": "In a Just Culture, how should a leader respond to an honest reporting mistake?",
-          "options": [
-            "Fire worker quickly",
-            "Coach and fix system",
-            "Fine the full shift",
-            "Cancel team huddles"
-          ],
-          "ans": 1,
-          "rationale": "Just Culture distinguishes honest human slips from reckless choices so workers keep reporting risks openly."
-        },
-        {
-          "id": "HSE215-L14-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #3",
-          "stem": "Which design makes a morning cargo-ramp toolbox talk most effective for loaders?",
-          "options": [
-            "Hour-long legal read",
-            "Tiny text slide pack",
-            "Short hazard chat",
-            "Silent email handout"
-          ],
-          "ans": 2,
-          "rationale": "A focused 5–10 minute chat using one real ramp hazard and open questions holds attention and drives action."
-        },
-        {
-          "id": "HSE215-L14-Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #4",
-          "stem": "You spot a worker lifting incorrectly on Dock 2. What is the best coaching move?",
-          "options": [
-            "Coach form privately",
-            "Shout across the bay",
-            "Ignore until injury",
-            "Post name on wall"
+            "Erodes floor rule trust",
+            "Saves PPE budget cash",
+            "Proves executive rank",
+            "Speeds audit closure"
           ],
           "ans": 0,
-          "rationale": "Private, respectful coaching shows the safer technique without causing embarrassment or hiding future errors."
+          "rationale": "When leaders ignore PPE rules, crews quickly conclude safety standards are optional during busy hours."
         },
         {
-          "id": "HSE215-L14-Q5",
+          "id": "L14_Q2",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #2",
+          "stem": "A new picker misreads two look-alike bay labels and stacks boxes wrong. Just Culture response?",
+          "options": [
+            "Dismiss staff right away",
+            "Deduct two weeks salary",
+            "Fix look-alike bay tags",
+            "Hide mistake from logs"
+          ],
+          "ans": 2,
+          "rationale": "Look-alike labels set an error trap; Just Culture fixes the system design and coaches the newcomer."
+        },
+        {
+          "id": "L14_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #3",
+          "stem": "How long should a sharp pre-shift warehouse Toolbox Talk last to hold full crew focus?",
+          "options": [
+            "Ninety seated hall mins",
+            "Five to ten sharp mins",
+            "Three full shift hours",
+            "Forty dense slide pages"
+          ],
+          "ans": 1,
+          "rationale": "Short 5–10 minute stand-up huddles on one live hazard keep attention high before work starts."
+        },
+        {
+          "id": "L14_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #4",
+          "stem": "Where should a supervisor correct an experienced loader spotted skipping a step-stool?",
+          "options": [
+            "On public WhatsApp chat",
+            "Over loud PA speakers",
+            "On breakroom wall board",
+            "Aside in private respect"
+          ],
+          "ans": 3,
+          "rationale": "Respectful one-on-one coaching preserves dignity and wins cooperation far better than public shaming."
+        },
+        {
+          "id": "L14_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "Which question helps a supervisor learn real floor hazards during a safety walk?",
@@ -7704,7 +8437,7 @@ export const CURRICULUM = {
           "rationale": "Open, non-blaming questions uncover practical obstacles that push workers toward unsafe shortcuts."
         },
         {
-          "id": "HSE215-L14-Q6",
+          "id": "L14_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "A worker willingly bypasses a gate interlock twice after warnings. How does Just Culture act?",
@@ -7718,7 +8451,7 @@ export const CURRICULUM = {
           "rationale": "Just Culture holds individuals accountable for deliberate reckless violations while staying fair on honest slips."
         },
         {
-          "id": "HSE215-L14-Q7",
+          "id": "L14_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "What builds strongest trust immediately after a loader reports a loose wheel chock?",
@@ -7732,7 +8465,7 @@ export const CURRICULUM = {
           "rationale": "Fast visible fixes paired with closing the feedback loop convince teams that speaking up creates action."
         },
         {
-          "id": "HSE215-L14-Q8",
+          "id": "L14_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "Why should a toolbox talk end with a simple attendance and topic log?",
@@ -7790,18 +8523,55 @@ export const CURRICULUM = {
         "Has seen a leader model full PPE on a site walk"
       ],
       "corridorHub": "King Khalid Airport Cargo Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 27 slides",
+      "ramadanNote": "60 min • 27 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L14 Brief",
+        "title": "Why Night-Ramp Loaders Stopped Reporting",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Faisal (Cargo Director)",
+          "Sara (Night Ramp Lead)"
         ],
-        "turns": []
+        "voices": [
+          "Iapetus",
+          "Aoede"
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, night-ramp near-miss reports at King Khalid Cargo Hub dropped to zero last month."
+          },
+          {
+            "s": "Sara",
+            "t": "Honestly, a former supervisor yelled at a loader who reported a scraped dolly."
+          },
+          {
+            "s": "Faisal",
+            "t": "Punishing honest reports kills safety culture! Under Just Culture, we thank reporters and fix traps."
+          },
+          {
+            "s": "Sara",
+            "t": "What if a veteran driver keeps texting while reversing through cones after two warnings?"
+          },
+          {
+            "s": "Faisal",
+            "t": "Deliberate reckless violations earn firm discipline—honest slips get coaching and task redesign."
+          },
+          {
+            "s": "Sara",
+            "t": "Let us run a 7-minute ramp Toolbox Talk tonight and walk the floor together in full PPE."
+          }
+        ],
+        "hunt": [
+          "Why had near-miss reports dropped to zero on the King Khalid Airport night ramp?",
+          "How did Faisal separate an honest slip from deliberate texting while reversing under Just Culture?"
+        ],
+        "clues": [
+          "Root of silence: A former supervisor shouted at a loader for reporting a scraped cargo dolly.",
+          "Just Culture split: Coach and fix systems for honest slips; apply fair discipline for deliberate reckless acts."
+        ]
       }
     },
     {
@@ -7821,14 +8591,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:22",
           "title": "I Choose Safety (NWSH Campaign 2026)",
-          "youtubeId": "vX_z1sHClL8"
+          "youtubeId": "vX_z1sHClL8",
+          "prompts": [
+            "⬅️ Spot how personal choice and clear visual cues turn a safety campaign into daily habit.",
+            "30s Check: Why do wall posters alone fail within two weeks?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:14",
           "title": "The Truth About CHANGE | Simon Sinek",
-          "youtubeId": "vR1af-Q7Z7U"
+          "youtubeId": "vR1af-Q7Z7U",
+          "prompts": [
+            "⬅️ Listen for why people resist sudden top-down change—and what builds buy-in.",
+            "30s Check: How does a 1-aisle pilot with veteran pickers turn critics into allies?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -7844,25 +8622,25 @@ export const CURRICULUM = {
         "goal": "Score each crisis-communication or change risk by choosing its right 5x5 Risk Band (L × S).",
         "pillars": [
           {
-            "title": "1. One Calm Crisis Voice",
-            "body": "Assign one spokesperson before emergencies hit. Share confirmed facts, exact worker actions, and the time of the next update—never guess root causes live."
+            "title": "One Calm Crisis Voice",
+            "body": "Assign one spokesperson before emergencies hit. Share confirmed facts, exact worker actions, and the time of the next update—never guess root causes live. Example: Named spokesperson gives confirmed headcount + next update time."
           },
           {
-            "title": "2. Stop Rumor Spread",
-            "body": "Silence breeds fear and viral speculation. Send a short holding statement quickly to staff, families, and clients while response teams secure the zone."
+            "title": "Stop Rumor Spread",
+            "body": "Silence breeds fear and viral speculation. Send a short holding statement quickly to staff, families, and clients while response teams secure the zone. Example: 10-minute SMS holding note stops false WhatsApp explosion rumors."
           },
           {
-            "title": "3. Win Over Resistance",
-            "body": "Workers resist changes that seem forced or slow. Explain the risk behind the rule, listen to floor feedback, pilot in one aisle first, and adjust before full launch."
+            "title": "Win Over Resistance",
+            "body": "Workers resist changes that seem forced or slow. Explain the risk behind the rule, listen to floor feedback, pilot in one aisle first, and adjust before full launch. Example: Two-week Aisle 1 pilot lets drivers tune new scanner mounts."
           },
           {
-            "title": "4. Measurable Campaigns",
-            "body": "Replace poster-only launches with one clear theme, multilingual visuals, visible leader kickoff, weekly spot checks, and celebrating early safe habits."
+            "title": "Measurable Campaigns",
+            "body": "Replace poster-only launches with one clear theme, multilingual visuals, visible leader kickoff, weekly spot checks, and celebrating early safe habits. Example: Track weekly clear-exit scores instead of hanging slogans."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (L15)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each crisis-communication or change-resistance risk at Riyadh Smart Fulfillment Hub (Low 1–4, Medium 5–9, High 12–16, Critical 20–25):",
           "items": [
             {
@@ -7896,7 +8674,11 @@ export const CURRICULUM = {
               "why": "Score 8 is Medium because some workers miss reminders unless visual icons reinforce Arabic/English text."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Link Card 1 (One Calm Spokesperson) to Card 2 (Fast Holding Statement): why never guess root causes live?",
+          "⬅️ Connect Card 3 (Pilot With Crew to Win Buy-In) to Card 4 (Measurable Safety Campaigns)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — Riyadh Hub Crisis & Change Desk",
@@ -7905,7 +8687,7 @@ export const CURRICULUM = {
         "metricLabel": "Trust & Clarity Score",
         "controls": [
           {
-            "label": "1. First 10-Min Message Emergency crews are checking Zone D smoke. Staff await direction at Muster Point B. What goes out first?",
+            "label": "1. First 10-Min Alert — Crews checking Zone D smoke:",
             "opts": [
               "Blame report first draft",
               "Facts & next update time",
@@ -7914,7 +8696,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Handling Change Pushback Night pickers complain new helmet chin-straps feel hot and slow work. Pick the smartest rollout move:",
+            "label": "2. Hot Chin-Strap Pushback — Night pickers resist gear:",
             "opts": [
               "Pilot two lighter models",
               "Issue fines on shift one",
@@ -7923,7 +8705,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Campaign Success Metric How do you prove your 4-week Eyes Up in Aisles phone-free campaign succeeded?",
+            "label": "3. Four-Week Aisle Campaign — Proving real behavior change:",
             "opts": [
               "Count new posters printed",
               "Check launch photo likes",
@@ -7933,8 +8715,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
-        "trapNote": "Review the red switch for L15 and re-check the core safety hierarchy."
+        "goodOutcome": "Riyadh Hub calms emergencies with one factual spokesperson and wins lasting rule adoption through crew-tested pilots.",
+        "trapNote": "Speculating during an emergency or forcing untested gear changes without floor feedback fuels rumors and workarounds.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Riyadh Smart Hub",
+          "Alert": "Zone D Charger Smoke",
+          "Target": "Calm Facts & Crew Buy-In"
+        }
       },
       "liveJigsaw": {
         "title": "Riyadh Zone D Smoke Rumor Response",
@@ -7949,7 +8737,7 @@ export const CURRICULUM = {
             "facts": [
               "Civil Defense confirmed no flames remain and zero injuries occurred, but air-quality clearance takes another 45 minutes."
             ],
-            "spokenStarter": "Let us check L15 point 1 before approving this work.",
+            "spokenStarter": "Our verified holding statement confirms zero injuries and:",
             "arHint": "الدفاع المدني أكد عدم وجود إصابات لكن فحص جودة الهواء يحتاج 45 دقيقة.",
             "stretchTrap": "A fire alarm triggers evacuation at Riyadh Hub. Who should speak officially to media?",
             "stretchAns": "One designated spokesperson prevents rumors and keeps every public update accurate, calm, and consistent.",
@@ -7970,7 +8758,7 @@ export const CURRICULUM = {
             "facts": [
               "Ten workers families are calling the reception desk after seeing a shaky 12-second clip posted on a local group chat."
             ],
-            "spokenStarter": "Let us check L15 point 2 before approving this work.",
+            "spokenStarter": "To calm worried families fast, share confirmed facts by:",
             "arHint": "عائلات الموظفين تتصل بالاستقبال بعد انتشار مقطع فيديو قصير.",
             "stretchTrap": "What should an initial crisis alert to warehouse staff contain within the first 10 minutes?",
             "stretchAns": "Early crisis messages must stick to confirmed facts, safe muster instructions, and when the next update arrives.",
@@ -7991,7 +8779,7 @@ export const CURRICULUM = {
             "facts": [
               "A major retail client asked whether same-day Riyadh deliveries will resume by 18:00 or shift to Sudair Hub."
             ],
-            "spokenStarter": "Let us check L15 point 3 before approving this work.",
+            "spokenStarter": "Update our retail client with honest recovery timing:",
             "arHint": "عميل رئيسي يسأل عن حالة الشحنات وتوقيت الاستئناف.",
             "stretchTrap": "Pickers resist a new barcode-scanner safety interlock. What is the best change step?",
             "stretchAns": "Explaining the safety reason, listening to concerns, and running a small pilot builds buy-in before rollout.",
@@ -8012,7 +8800,7 @@ export const CURRICULUM = {
             "facts": [
               "One supervisor suggested sending a quick voice note blaming the charging contractor to reassure angry staff immediately."
             ],
-            "spokenStarter": "Let us check L15 point 4 before approving this work.",
+            "spokenStarter": "Never send unverified blame notes—route updates via:",
             "arHint": "أحد المشرفين اقترح إرسال رسالة صوتية تلوم المقاول لتهدئة الفريق.",
             "stretchTrap": "Which flaw causes an internal summer safety campaign at Riyadh Hub to fade fast?",
             "stretchAns": "Without a clear goal and follow-up metric, campaigns lose momentum once the launch posters go up.",
@@ -8035,12 +8823,12 @@ export const CURRICULUM = {
         "bestDecision": 2,
         "gapSummary": "Post facts and timed update",
         "why": "One verified holding statement confirms zero injuries, active air checks, no speculation or blame, and commits to a clear 45-minute follow-up.",
-        "mission": "A small overheated charger cable triggered heavy smoke in Zone D. Everyone evacuated, yet panic messages are spreading fast. Combine all 4 clues and pick the best response.",
+        "mission": "Overheated charger smoke evacuated Zone D and sparked false blast rumors. Pick the best crisis response.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Share verified crisis facts fast and never speculate.",
+          "Involve resistant crews in testing comfortable gear.",
+          "Track one active behavior KPI across a 30-day campaign."
         ]
       },
       "cases": [
@@ -8068,77 +8856,80 @@ export const CURRICULUM = {
           "Include a 10-day pilot check before hub-wide launch"
         ],
         "selfChecks": [
-          "Holding statement names facts, safety, action, and next update time",
-          "Ban guessing, naming staff, or blaming vendors",
-          "Campaign names 1 theme, 2 languages/visuals, and 1 floor KPI",
-          "Include a 10-day pilot check before hub-wide launch"
+          "Did I state verified facts, protective actions, and next update time?",
+          "Did I overcome change resistance through worker gear trials?",
+          "Did I pair visual multilingual cues with a measurable behavior KPI?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L15 rule clearly to Riyadh Smart Fulfillment Hub with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Crisis Comms, verified facts, empathy, pilot trial, leading KPI",
+        "modelAnswer": "Within 15 minutes of a Riyadh battery-bay smoke event, our holding statement confirms all staff evacuated safely, Civil Defense is on site, no cause is guessed yet, and the next update arrives at 11:00. To cut resistance to new heat-safe gloves, pickers test three breathable models first while our 30-day visual campaign tracks safe-grip compliance up to 95%.",
+        "whyWorks": "Delivers calm zero-speculation crisis comms alongside participatory change management and measurable KPIs.",
+        "ccq": "Why must an initial crisis holding statement never guess the technical root cause before investigation?",
         "matchers": []
       },
-      "projectMilestone": "Zone D (Charging/Hazmat) & Full Hub — Milestone 8B: Crisis Comms & Rollout Strategy: Create a 4-line holding statement for a Zone D spill/fire alarm and a 3-step rollout plan to win crew buy-in for new KSA FastBox safety rules.",
+      "projectMilestone": {
+        "tag": "Week 8B • Zone D & Full Hub",
+        "title": "Milestone 15: Holding Statement & Rollout Plan",
+        "instructions": "Write a 4-line Zone D emergency holding statement and a 3-step pilot plan to win worker buy-in."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L15-Q1",
+          "id": "L15_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #1",
-          "stem": "A fire alarm triggers evacuation at Riyadh Hub. Who should speak officially to media?",
+          "stem": "Ten minutes after a minor dock fire, reporters ask what failed electrically. Best spokesperson reply?",
           "options": [
-            "One trained voice",
-            "Any worker online",
-            "Night gate guards",
-            "Parcel van driver"
-          ],
-          "ans": 0,
-          "rationale": "One designated spokesperson prevents rumors and keeps every public update accurate, calm, and consistent."
-        },
-        {
-          "id": "HSE215-L15-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #2",
-          "stem": "What should an initial crisis alert to warehouse staff contain within the first 10 minutes?",
-          "options": [
-            "Blame names listed",
-            "Long legal clauses",
-            "Annual cost charts",
-            "Facts & safe steps"
-          ],
-          "ans": 3,
-          "rationale": "Early crisis messages must stick to confirmed facts, safe muster instructions, and when the next update arrives."
-        },
-        {
-          "id": "HSE215-L15-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #3",
-          "stem": "Pickers resist a new barcode-scanner safety interlock. What is the best change step?",
-          "options": [
-            "Hide staff worries",
-            "Explain why & pilot",
-            "Lock out questions",
-            "Threaten job loss"
-          ],
-          "ans": 1,
-          "rationale": "Explaining the safety reason, listening to concerns, and running a small pilot builds buy-in before rollout."
-        },
-        {
-          "id": "HSE215-L15-Q4",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #4",
-          "stem": "Which flaw causes an internal summer safety campaign at Riyadh Hub to fade fast?",
-          "options": [
-            "Weekly site walks",
-            "Clear icon signage",
-            "No clear KPI goal",
-            "Early win rewards"
+            "Blame cheap cable supplier",
+            "Accuse night shift loader",
+            "Share facts, promise update",
+            "Deny any smoke occurred"
           ],
           "ans": 2,
-          "rationale": "Without a clear goal and follow-up metric, campaigns lose momentum once the launch posters go up."
+          "rationale": "Crisis statements share only verified safety facts and next update times without speculating on root causes."
         },
         {
-          "id": "HSE215-L15-Q5",
+          "id": "L15_Q2",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #2",
+          "stem": "Three managers give conflicting injury numbers to anxious staff outside Muster Point B. What broke?",
+          "options": [
+            "Fire extinguisher pin",
+            "Single crisis voice rule",
+            "Forklift battery latch",
+            "Annual leave calendar"
+          ],
+          "ans": 1,
+          "rationale": "Multiple uncoordinated speakers create confusion and panic; crisis plans route updates through one voice."
+        },
+        {
+          "id": "L15_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #3",
+          "stem": "Forklift drivers complain new speed-limiting tags stall trucks on steep yard ramps. Smart change fix?",
+          "options": [
+            "Threaten crew with fines",
+            "Cancel every speed limit",
+            "Dismiss all crew reports",
+            "Pilot and tune settings"
+          ],
+          "ans": 3,
+          "rationale": "Testing with operators and tuning torque settings solves real operational pain while keeping speed safe."
+        },
+        {
+          "id": "L15_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #4",
+          "stem": "A hub launches a multilingual hydration drive with cooled tents and weekly hydration checks. Why does it stick?",
+          "options": [
+            "Pairs tools with tracking",
+            "Uses tiny English print",
+            "Skips leader involvement",
+            "Ends after day one"
+          ],
+          "ans": 0,
+          "rationale": "Effective safety campaigns combine practical physical support, clear visuals, and measured weekly follow-up."
+        },
+        {
+          "id": "L15_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "A viral clip of smoke spreads online before facts are checked. What do leaders do?",
@@ -8152,7 +8943,7 @@ export const CURRICULUM = {
           "rationale": "Fast, verified, calm updates replace speculation with trustworthy guidance on worker safety and response."
         },
         {
-          "id": "HSE215-L15-Q6",
+          "id": "L15_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Why do workers often push back against a brand-new warehouse traffic one-way rule?",
@@ -8166,7 +8957,7 @@ export const CURRICULUM = {
           "rationale": "Resistance usually comes from perceived extra effort or unclear purpose rather than wanting unsafe work."
         },
         {
-          "id": "HSE215-L15-Q7",
+          "id": "L15_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "During an active hazmat spill update, how often should command send status notices?",
@@ -8180,7 +8971,7 @@ export const CURRICULUM = {
           "rationale": "Predictable update intervals calm staff and families even when the message confirms response is still ongoing."
         },
         {
-          "id": "HSE215-L15-Q8",
+          "id": "L15_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "What proves a month-long Keep Aisles Clear campaign actually changed floor behavior?",
@@ -8238,18 +9029,55 @@ export const CURRICULUM = {
         "Can name a real behavior metric for a safety campaign"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 23 slides",
+      "ramadanNote": "60 min • 23 slides",
       "isRamadanDefault": false,
       "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L15 Brief",
+        "title": "Stopping a Viral Smoke Rumor in Zone D",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Omar (Incident Commander)",
+          "Lina (Comms & HSE Lead)"
         ],
-        "turns": []
+        "voices": [
+          "Sadaltager",
+          "Puck"
+        ],
+        "turns": [
+          {
+            "s": "Lina",
+            "t": "Omar, an overheated charger smoked in Zone D! Everyone evacuated, but panic texts claim a chemical blast."
+          },
+          {
+            "s": "Omar",
+            "t": "Issue our verified holding statement now through one single spokesperson—zero guessing on causes."
+          },
+          {
+            "s": "Lina",
+            "t": "Draft ready: All 42 staff safe at Muster Point A, power isolated, Civil Defense checking, next update 10:30."
+          },
+          {
+            "s": "Omar",
+            "t": "Clear, calm, and factual. Once cleared, we must roll out the new smart charger interlocks."
+          },
+          {
+            "s": "Lina",
+            "t": "Last month drivers resisted new dock locks because nobody explained why or tested them first."
+          },
+          {
+            "s": "Omar",
+            "t": "This time we explain the fire risk, run a 1-week Zone D pilot with drivers, and adjust together."
+          }
+        ],
+        "hunt": [
+          "What four verified facts did Lina put into the holding statement to stop viral panic?",
+          "How did Omar plan to overcome driver resistance to the new smart charger interlocks?"
+        ],
+        "clues": [
+          "Holding statement: All 42 staff safe, Zone D power isolated, Civil Defense checking, next update at 10:30.",
+          "Beating resistance: Explain the fire risk clearly, run a 1-week pilot with drivers, and adjust from feedback."
+        ]
       }
     },
     {
@@ -8269,14 +9097,22 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "1:25",
           "title": "Understanding TRIR: Your Guide to Tracking Workplace Safety 📈🚧",
-          "youtubeId": "e3xw1f0dw0A"
+          "youtubeId": "e3xw1f0dw0A",
+          "prompts": [
+            "⬅️ Write down the standard TRIR formula: (Recordable Cases × 200,000) ÷ Total Hours Worked.",
+            "30s Check: Compute TRIR for 3 recordable cases across 200,000 hours."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:05",
           "title": "Near Miss Reporting: Why It’s More Important Than Accidents",
-          "youtubeId": "82BHC169JbY"
+          "youtubeId": "82BHC169JbY",
+          "prompts": [
+            "⬅️ Spot why near-misses sit right below serious injuries on the safety pyramid.",
+            "30s Check: Is a sudden jump in QR near-miss reports after training good news or bad news?"
+          ]
         }
       ],
       "arabicGuide": {
@@ -8293,25 +9129,25 @@ export const CURRICULUM = {
         "goal": "Pick the strongest KPI, formula, or dashboard decision across 5 depot checks.",
         "pillars": [
           {
-            "title": "1. Leading vs. Lagging",
-            "body": "Lagging metrics (LTIR, TRIR, severity) tell you what already hurt someone. Leading metrics (inspections done, training rate, CAPA closure speed) predict tomorrow protection."
+            "title": "Leading vs. Lagging",
+            "body": "Lagging metrics (LTIR, TRIR, severity) tell you what already hurt someone. Leading metrics (inspections done, training rate, CAPA closure speed) predict tomorrow protection. Example: 98% pre-shift checks = Leading; LTIR = Lagging."
           },
           {
-            "title": "2. Fair Rate Formulas",
-            "body": "Raw counts mislead when crew size shifts. Use Rate = (Cases × 200,000) / Total Hours Worked (or 1,000,000 factor consistently) for fair comparisons across hubs."
+            "title": "Fair Rate Formulas",
+            "body": "Raw counts mislead when crew size shifts. Use Rate = (Cases × 200,000) / Total Hours Worked (or 1,000,000 factor consistently) for fair comparisons across hubs. Example: 2 LTIs × 200,000 ÷ 400,000 hrs = LTIR 1.0."
           },
           {
-            "title": "3. Read Near-Miss Spikes",
-            "body": "When QR reporting launches, rising near-miss reports usually reflect psychological safety—not danger rising. Zero near-misses is a red warning flag of silence."
+            "title": "Read Near-Miss Spikes",
+            "body": "When QR reporting launches, rising near-miss reports usually reflect psychological safety—not danger rising. Zero near-misses is a red warning flag of silence. Example: Zero near-misses in 90 days warns of hidden fear."
           },
           {
-            "title": "4. Stop KPI Gaming",
-            "body": "Never tie cash bonuses solely to zero injuries. Track rolling 12-month trendlines, Pareto top hazards, and overdue high-risk action aging to stay brutally honest."
+            "title": "Stop KPI Gaming",
+            "body": "Never tie cash bonuses solely to zero injuries. Track rolling 12-month trendlines, Pareto top hazards, and overdue high-risk action aging to stay brutally honest. Example: Reward 48-hr hazard closure, never 'zero reports'."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "HSE Audit & System Check (L16)",
+          "title": "HSE Audit & System Check",
           "prompt": "Pick the strongest KPI or dashboard-review decision for each Dammam Cold Chain Depot check:",
           "items": [
             {
@@ -8365,7 +9201,11 @@ export const CURRICULUM = {
               "why": "No single metric tells the whole story; pair TRIR trends with leading closure and reporting rates."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (Leading vs Lagging) and Card 2 (Rate Formulas × 200,000 / Hours): why normalize by hours?",
+          "⬅️ Link Card 3 (Near-Miss Spike = Healthy Trust) to Card 4 (Stop KPI Bonus Gaming)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room — Dammam KPI Dashboard Review",
@@ -8374,7 +9214,7 @@ export const CURRICULUM = {
         "metricLabel": "Data Integrity Rating",
         "controls": [
           {
-            "label": "1. TRIR Scope Check A picker stitches a hand cut at a clinic and returns on light desk duty. Does this enter TRIR?",
+            "label": "1. Stitched Hand Cut + Light Duty — Does it enter TRIR?:",
             "opts": [
               "Skip without lost days",
               "Drop after simple wrap",
@@ -8383,7 +9223,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. Trend Window Choice Cold-room slips dipped to zero in February alone. How should you brief executives?",
+            "label": "2. One Quiet February — Briefing the executive board:",
             "opts": [
               "Check 12-month trend",
               "Call risk fully gone",
@@ -8392,7 +9232,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Pareto Focus Action Dashboard shows 65% of near-misses involve frost buildup at Dock 3 air curtains. What comes next?",
+            "label": "3. 65% Dock 3 Frost Near-Misses — Pareto priority fix:",
             "opts": [
               "Add twenty chart bars",
               "Fix Dock 3 air curtain",
@@ -8402,8 +9242,14 @@ export const CURRICULUM = {
           }
         ],
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Dammam Cold Chain Depot.",
-        "trapNote": "Review the red switch for L16 and re-check the core safety hierarchy."
+        "goodOutcome": "Dammam Depot tracks honest TRIR rates, rolling 12-month trends, and Pareto engineering fixes on its top hazard source.",
+        "trapNote": "Hiding restricted-work injuries or celebrating single-month dips masks recurring hazards until a major injury hits.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Dammam Cold Depot",
+          "Hours": "400,000 Work Hrs",
+          "Target": "Honest LTIR, TRIR & Leading KPIs"
+        }
       },
       "liveJigsaw": {
         "title": "Dammam Perfect Quarter Red Flag",
@@ -8418,7 +9264,7 @@ export const CURRICULUM = {
             "facts": [
               "First-aid log shows 14 bandage visits for minor cuts and 2 employees told to take unpaid rest days rather than official sick leave."
             ],
-            "spokenStarter": "Let us check L16 point 1 before approving this work.",
+            "spokenStarter": "Fourteen hidden clinic cuts prove zero LTIR masks:",
             "arHint": "سجل العيادة يحتوي 14 زيارة وعاملَين طُلب منهما إجازة غير مدفوعة بدل إجازة إصابة.",
             "stretchTrap": "Which metric is a leading safety indicator for a cold-chain warehouse in Dammam?",
             "stretchAns": "Leading indicators track proactive prevention actions completed before an injury occurs.",
@@ -8439,7 +9285,7 @@ export const CURRICULUM = {
             "facts": [
               "Operations tied 25% of supervisor quarterly bonuses directly to reporting zero recordable injuries on the KPI sheet."
             ],
-            "spokenStarter": "Let us check L16 point 2 before approving this work.",
+            "spokenStarter": "Tying bonuses to zero injuries silenced reporting, so:",
             "arHint": "25% من مكافأة المشرفين مرتبطة مباشرة بتسجيل صفر إصابات.",
             "stretchTrap": "Dammam Depot logs 2 lost-time injuries in 400,000 work hours. Using 200,000 factor, LTIR?",
             "stretchAns": "Formula: (2 × 200,000) / 400,000 = 1.00 lost-time injury per 200,000 hours worked.",
@@ -8460,7 +9306,7 @@ export const CURRICULUM = {
             "facts": [
               "Overtime hours climbed 35% during Ramadan peaks, yet near-miss logs fell from 16/month down to 0/month right after bonus announcement."
             ],
-            "spokenStarter": "Let us check L16 point 3 before approving this work.",
+            "spokenStarter": "Zero near-misses during 35% overtime is a red flag:",
             "arHint": "ارتفعت ساعات العمل 35% بينما هبطت تقارير الحوادث الوشيكة من 16 إلى صفر.",
             "stretchTrap": "Why should management normalize injury rates per hours worked instead of raw counts?",
             "stretchAns": "Rates adjust for workforce size and overtime, letting large and small depots compare risk fairly.",
@@ -8481,7 +9327,7 @@ export const CURRICULUM = {
             "facts": [
               "Monthly leading-indicator audits show only 42% of scheduled cold-room defrost checks were finished on time."
             ],
-            "spokenStarter": "Let us check L16 point 4 before approving this work.",
+            "spokenStarter": "Track leading KPIs so overdue defrost checks climb from:",
             "arHint": "تم إنجاز 42% فقط من فحوصات إذابة الجليد المجدولة في وقتها.",
             "stretchTrap": "Near-miss reports jumped 60% after launching QR cards. What does this usually signal?",
             "stretchAns": "Early spikes after making reporting easy reflect improved trust and hazard visibility—not worse safety.",
@@ -8504,12 +9350,12 @@ export const CURRICULUM = {
         "bestDecision": 1,
         "gapSummary": "Probe drop & track leading",
         "why": "Zero near-misses during 35% overtime paired with bonus penalties and 42% audit completion signals suppressed reporting, not safety success.",
-        "mission": "Management wants to celebrate a Zero Injury, Zero Near-Miss Quarter at Dammam Cold Chain Depot. Check all 4 data clues before you sign off the board slide.",
+        "mission": "Dammam Depot claims zero injuries and zero near-misses this quarter. Audit the data before signing off.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Pair lagging injury rates with active leading checks.",
+          "Normalize LTIR and TRIR per hours worked fairly.",
+          "Never tie cash bonuses to hiding minor injuries."
         ]
       },
       "cases": [
@@ -8537,77 +9383,80 @@ export const CURRICULUM = {
           "Include 1 rule protecting honest near-miss reporting"
         ],
         "selfChecks": [
-          "Label 3 Leading indicators (prevention) and 3 Lagging (outcomes)",
-          "Write exact LTIR and TRIR formulas using 200,000 hours factor",
-          "Add a 12-month trend note rather than single-month snapshot",
-          "Include 1 rule protecting honest near-miss reporting"
+          "Did I balance 3 Leading KPIs with 3 Lagging KPIs?",
+          "Did I distinguish LTIR lost-day cases from broader TRIR recordables?",
+          "Did I remove zero-injury cash bonuses that cause under-reporting?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L16 rule clearly to Dammam Cold Chain Depot with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "LTIR, TRIR, Near-Miss Rate, Leading KPI, Lagging KPI, under-reporting",
+        "modelAnswer": "Dammam Depot pairs lagging LTIR, TRIR, and lost-workday severity rates with leading KPIs: 95% on-time pre-shift inspections, near-miss closure within 48 hours, and monthly toolbox coaching. Standardizing rates per 200,000 hours worked allows fair hub comparisons. Replacing zero-injury bonuses with hazard-fix recognition stops hidden injuries.",
+        "whyWorks": "Balances normalized lagging injury formulas with proactive leading metrics and anti-gaming incentives.",
+        "ccq": "Why can a falling near-miss count paired with rising first-aid cases signal dangerous under-reporting?",
         "matchers": []
       },
-      "projectMilestone": "Zone A–D (Full Riyadh Smart Fulfillment Hub) — Milestone 9A: Hub KPI Scorecard: Select 3 Leading and 3 Lagging KPIs for KSA FastBox Logistics so executives can monitor improvement after your hub fixes go live.",
+      "projectMilestone": {
+        "tag": "Week 9A • Hub Scorecard",
+        "title": "Milestone 16: 3 Leading + 3 Lagging KPIs",
+        "instructions": "Build an executive KPI dashboard (3 Leading + 3 Lagging metrics with formulas) for KSA FastBox."
+      },
       "arenaItems": [
         {
-          "id": "HSE215-L16-Q1",
+          "id": "L16_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "Which metric is a leading safety indicator for a cold-chain warehouse in Dammam?",
+          "stem": "Riyadh Hub logs 4 total recordable injuries across 200,000 hours worked. Using the 200,000 factor, TRIR?",
           "options": [
-            "Yearly lost work days",
-            "Total court claim bill",
-            "Weekly audits finished",
-            "Monthly injury totals"
-          ],
-          "ans": 2,
-          "rationale": "Leading indicators track proactive prevention actions completed before an injury occurs."
-        },
-        {
-          "id": "HSE215-L16-Q2",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "Dammam Depot logs 2 lost-time injuries in 400,000 work hours. Using 200,000 factor, LTIR?",
-          "options": [
-            "LTIR equals 4.00 rate",
-            "LTIR equals 1.00 rate",
-            "LTIR equals 0.50 rate",
-            "LTIR equals 2.00 rate"
-          ],
-          "ans": 1,
-          "rationale": "Formula: (2 × 200,000) / 400,000 = 1.00 lost-time injury per 200,000 hours worked."
-        },
-        {
-          "id": "HSE215-L16-Q3",
-          "kind": "CASE_BLITZ",
-          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "Why should management normalize injury rates per hours worked instead of raw counts?",
-          "options": [
-            "Gives fair comparison",
-            "Drops lagging rates",
-            "Skips audit sampling",
-            "Ignores overtime load"
+            "TRIR equals 4.0 rate",
+            "TRIR equals 0.5 rate",
+            "TRIR equals 8.0 rate",
+            "TRIR equals 20.0 rate"
           ],
           "ans": 0,
-          "rationale": "Rates adjust for workforce size and overtime, letting large and small depots compare risk fairly."
+          "rationale": "TRIR = (4 × 200,000) ÷ 200,000 = 4.0 recordable injuries per 200,000 hours worked."
         },
         {
-          "id": "HSE215-L16-Q4",
+          "id": "L16_Q2",
           "kind": "CASE_BLITZ",
-          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "Near-miss reports jumped 60% after launching QR cards. What does this usually signal?",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #2",
+          "stem": "A busy 300-worker terminal logs zero near-misses for six straight months. What should HSE suspect first?",
           "options": [
-            "Weak toolbox briefs",
-            "Worse truck braking",
-            "Damaged dock doors",
-            "Stronger site trust"
+            "Risk vanished forever",
+            "Forklifts never moved",
+            "Audits are unnecessary",
+            "Under-reporting silence"
           ],
           "ans": 3,
-          "rationale": "Early spikes after making reporting easy reflect improved trust and hazard visibility—not worse safety."
+          "rationale": "Active logistics hubs always generate close calls; zero reports indicates fear, friction, or apathy."
         },
         {
-          "id": "HSE215-L16-Q5",
+          "id": "L16_Q3",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #3",
+          "stem": "Which metric below is a lagging indicator measured only after harm has already happened?",
+          "options": [
+            "Weekly toolbox completion",
+            "Lost-Time Injury Rate",
+            "Percent crane tags valid",
+            "Safety walk closure pct"
+          ],
+          "ans": 1,
+          "rationale": "LTIR counts past injuries that caused missed shifts, making it a lagging outcome metric."
+        },
+        {
+          "id": "L16_Q4",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #4",
+          "stem": "Which bonus target builds genuine proactive safety without tempting supervisors to hide minor cuts?",
+          "options": [
+            "Zero clinic bandage use",
+            "Zero GOSI claims filed",
+            "On-time high-risk CAPAs",
+            "Fewest near-miss cards"
+          ],
+          "ans": 2,
+          "rationale": "Rewarding verified, on-time hazard fixes drives active risk reduction without punishing honest reporting."
+        },
+        {
+          "id": "L16_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "What is the danger of paying bonuses strictly for zero reported injuries all year?",
@@ -8621,7 +9470,7 @@ export const CURRICULUM = {
           "rationale": "Zero-injury cash targets pressure teams to hide minor injuries or discourage honest reporting."
         },
         {
-          "id": "HSE215-L16-Q6",
+          "id": "L16_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "Which dashboard chart best shows whether Dammam TRIR trend is improving over 12 months?",
@@ -8635,7 +9484,7 @@ export const CURRICULUM = {
           "rationale": "A rolling 12-month line chart smooths seasonal noise and clearly reveals upward or downward risk trends."
         },
         {
-          "id": "HSE215-L16-Q7",
+          "id": "L16_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #7",
           "stem": "Which injuries count inside TRIR but NOT inside LTIR on a standard HSE dashboard?",
@@ -8649,7 +9498,7 @@ export const CURRICULUM = {
           "rationale": "TRIR includes medical treatment and restricted-duty cases in addition to lost-time injuries."
         },
         {
-          "id": "HSE215-L16-Q8",
+          "id": "L16_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #8",
           "stem": "If a site open high-risk CAPA actions grow older every month, what should leaders do?",
@@ -8707,18 +9556,55 @@ export const CURRICULUM = {
         "Can spot one risk of a zero-injury bonus scheme"
       ],
       "corridorHub": "Dammam Cold Chain Depot",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 25 slides",
+      "ramadanNote": "60 min • 25 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L16 Brief",
+        "title": "Red Flag Behind a 'Zero-Incident' Quarter",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Khaled (VP Operations)",
+          "Maha (HSE Data Analyst)"
         ],
-        "turns": []
+        "voices": [
+          "Charon",
+          "Zephyr"
+        ],
+        "turns": [
+          {
+            "s": "Khaled",
+            "t": "Maha, Dammam Depot reported zero lost-time injuries and zero near-misses all quarter! Ready to celebrate?"
+          },
+          {
+            "s": "Maha",
+            "t": "Hold the trophy, Khaled. Clinic logs show fourteen bandaged cuts, and zero near-misses signals silence."
+          },
+          {
+            "s": "Khaled",
+            "t": "Wait—so our LTIR stayed zero, while actual medical treatment cases pushed TRIR up?"
+          },
+          {
+            "s": "Maha",
+            "t": "Exactly. LTIR counts only missed-day injuries, whereas TRIR captures medical and restricted work too."
+          },
+          {
+            "s": "Khaled",
+            "t": "Why did supervisors stop logging near-misses on the monthly dashboard?"
+          },
+          {
+            "s": "Maha",
+            "t": "Their bonus punished any reported incident! Let us reward leading KPIs like fast CAPA closure instead."
+          }
+        ],
+        "hunt": [
+          "Why did Maha stop Khaled from celebrating Dammam's 'Zero Injury, Zero Near-Miss' slide?",
+          "How does TRIR differ from LTIR, and how did bonus rules distort reporting?"
+        ],
+        "clues": [
+          "Silence red flag: 14 clinic cuts were hidden, and zero near-misses in an active depot signals fear of reporting.",
+          "KPI fix: TRIR includes medical/restricted cases beyond LTIR; tie bonuses to leading KPIs like CAPA closure."
+        ]
       }
     },
     {
@@ -8738,39 +9624,30 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:08",
           "title": "ISO 9001 Clause 9.2.1 Explained: General Internal Audit Requirements",
-          "youtubeId": "JHiGZWPQmO8"
+          "youtubeId": "JHiGZWPQmO8",
+          "prompts": [
+            "⬅️ Spot how internal audits verify both ISO compliance and real floor effectiveness.",
+            "30s Check: Why are auditors banned from auditing their own department?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:06",
           "title": "CAPA Corrective Action and Preventative Action - Medical Devices",
-          "youtubeId": "cy83EuTWvoY"
+          "youtubeId": "cy83EuTWvoY",
+          "prompts": [
+            "⬅️ Contrast immediate Correction ('mop the oil') vs Corrective Action ('fix leaking seal + PM').",
+            "30s Check: What step proves a CAPA actually worked 30 days later?"
+          ]
         }
       ],
       "arabicGuide": {
         "bigIdea": "يتناول هذا الدرس خطوات التدقيق الداخلي في ميناء جدة الإسلامي: تحديد النطاق، اختيار العينات العشوائية، جمع الأدلة الموضوعية، تصنيف حالات عدم المطابقة، وإغلاق الإجراءات التصحيحية والوقائية بعد التحقق الميداني.",
         "points": [
-          {
-            "en": "Sampling Plan",
-            "ar": "خطة اختيار العينات"
-          },
-          {
-            "en": "Non-Conformity (NC)",
-            "ar": "حالة عدم مطابقة"
-          },
-          {
-            "en": "CAPA",
-            "ar": "إجراء تصحيحي ووقائي"
-          },
-          {
-            "en": "Objective Evidence",
-            "ar": "دليل موضوعي قابل للتحقق"
-          },
-          {
-            "en": "Closing Meeting",
-            "ar": "الاجتماع الختامي للتدقيق"
-          }
+          "العينات غير المتحيزة تشمل الورديات الليلية والمناطق البعيدة والمقاولين لكشف الواقع الحقيقي.",
+          "تثليث الأدلة يجمع بين فحص السجلات والملاحظة الميدانية ومقابلة العمال في موقع العمل.",
+          "عدم المطابقة الجسيمة (Major NC) تتطلب احتواءً فورياً وإغلاق CAPA بعد التحقق من زوال السبب الجذري."
         ]
       },
       "stage1": {
@@ -8778,25 +9655,25 @@ export const CURRICULUM = {
         "hook": "A manager hands you ten neat day-shift binders, but nobody checked the night crane yard.",
         "pillars": [
           {
-            "title": "1. Scope & Evidence",
-            "body": "Define audit boundaries first and verify claims with logs, photos, and live checks."
+            "title": "Scope & Evidence",
+            "body": "Define audit boundaries first and verify claims with logs, photos, and live checks. Example: Triangulate crane logs, bay photos, and driver interviews."
           },
           {
-            "title": "2. Unbiased Sampling",
-            "body": "Pick night shifts, contractors, and high-risk bays instead of only pre-selected files."
+            "title": "Unbiased Sampling",
+            "body": "Pick night shifts, contractors, and high-risk bays instead of only pre-selected files. Example: Sample 2 AM contractor permits, not cherry-picked files."
           },
           {
-            "title": "3. Grading Gaps",
-            "body": "Separate Major NCs, Minor NCs, and Observations by risk level and repeat pattern."
+            "title": "Grading Gaps",
+            "body": "Separate Major NCs, Minor NCs, and Observations by risk level and repeat pattern. Example: Systematic missing LOTO locks = Major Non-Conformity."
           },
           {
-            "title": "4. CAPA Close-Out",
-            "body": "Assign one owner, fix the root cause, set a deadline, and check the floor again."
+            "title": "CAPA Close-Out",
+            "body": "Assign one owner, fix the root cause, set a deadline, and check the floor again. Example: CAPA logs owner, root fix, due date, and 30-day re-check."
           }
         ],
         "lab": {
           "type": "cause_chain",
-          "title": "Root-Cause & Step Chain (L17)",
+          "title": "Root-Cause & Step Chain",
           "prompt": "Tap the 5 investigation / safety steps in exact order (1 to 5):",
           "steps": [
             "1. Set audit scope, checklist criteria, and sampling plan before site arrival.",
@@ -8805,7 +9682,11 @@ export const CURRICULUM = {
             "4. Assign one CAPA owner, root-cause fix, and firm completion deadline.",
             "5. Check the live floor fix before closing the CAPA ticket permanently."
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Connect Card 1 (Scope & Objective Evidence) to Card 2 (Unbiased Night/Contractor Sampling).",
+          "⬅️ Trace Card 3 (Major NC vs Minor NC vs Observation) into Card 4 (Verified CAPA Close-Out)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room: Port Audit Simulation",
@@ -8813,7 +9694,7 @@ export const CURRICULUM = {
         "scenario": "You are leading a 2-hour internal audit of container Berth 4 at Jeddah Islamic Port. Shift pressure is high and several crane logs look incomplete.",
         "controls": [
           {
-            "label": "1. Audit Sample Selection The yard boss offers five clean Monday files. How do you pick your audit sample?",
+            "label": "1. Audit Sample Choice — Boss offers five clean files:",
             "opts": [
               "Sample night shifts and random logs",
               "Accept the five clean Monday folders",
@@ -8822,7 +9703,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Grading a Missing Brake Log Three quay cranes operated for a week with zero daily brake checks signed. How do you grade this?",
+            "label": "2. Week of Unsigned Crane Brakes — Grading the NC:",
             "opts": [
               "Log as a minor site observation",
               "Raise a Major NC with hold tag",
@@ -8831,7 +9712,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "3. Verifying CAPA Closure Maintenance sends an email claiming the crane brake checklist issue is solved. What closes the CAPA?",
+            "label": "3. Email Claiming Fix Done — Closing the crane CAPA:",
             "opts": [
               "Trust the email and archive it",
               "Delete the gap from the tracker",
@@ -8842,8 +9723,14 @@ export const CURRICULUM = {
         ],
         "brief": "Pick 1 best HSE action in each box:",
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Jeddah Islamic Port.",
-        "trapNote": "Review the red switch for L17 and re-check the core safety hierarchy."
+        "goodOutcome": "Jeddah Port runs credible internal audits through unbiased night sampling, accurate Major NC grading, and floor-verified CAPAs.",
+        "trapNote": "Accepting cherry-picked files or closing CAPAs on email promises leaves critical crane defects unfixed.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jeddah Islamic Port",
+          "Berth": "Berth 4 Night Sample",
+          "Target": "Triangulate & Close CAPA"
+        }
       },
       "liveJigsaw": {
         "title": "Berth 4 Audit Finding Dispute",
@@ -8858,7 +9745,7 @@ export const CURRICULUM = {
             "facts": [
               "I spotted three expired lifting slings tucked behind the Berth 4 tool rack during the night walk."
             ],
-            "spokenStarter": "Let us check L17 point 1 before approving this work.",
+            "spokenStarter": "Three hidden expired slings on the night walk show:",
             "arHint": "المراجع الداخلي: ركّز على اختيار عينات محايدة من جميع الورديات.",
             "stretchTrap": "Why should an internal auditor sample night-shift logs alongside day-shift files?",
             "stretchAns": "Night shifts often carry tighter schedules and less supervision, revealing real control gaps.",
@@ -8879,7 +9766,7 @@ export const CURRICULUM = {
             "facts": [
               "Our day crew tagged the good slings, but the night crew rushed three vessel turns in a row."
             ],
-            "spokenStarter": "Let us check L17 point 2 before approving this work.",
+            "spokenStarter": "Rushed vessel turns never excuse skipping sling tags:",
             "arHint": "مشرف الرافعات: صنّف الخلل حسب الخطورة وتكرار الحدوث.",
             "stretchTrap": "Which gap qualifies as a Major Non-Conformity during a port equipment audit?",
             "stretchAns": "Systemic failure of a critical lifting check directly exposes workers to severe harm.",
@@ -8900,7 +9787,7 @@ export const CURRICULUM = {
             "facts": [
               "The Excel sheet shows passed status, yet the paper logbook inside Cabin 2 has four blank days."
             ],
-            "spokenStarter": "Let us check L17 point 3 before approving this work.",
+            "spokenStarter": "Four blank cabin log days contradict the Excel sheet:",
             "arHint": "مخطط الصيانة: لا تعتمد على الرأي بل على الدليل الفعلي.",
             "stretchTrap": "Which example gives objective audit proof rather than personal opinion?",
             "stretchAns": "Auditors rely on dated, checkable records and observed facts instead of casual claims.",
@@ -8921,7 +9808,7 @@ export const CURRICULUM = {
             "facts": [
               "We must lock a realistic owner and re-check date without blaming individual crane drivers."
             ],
-            "spokenStarter": "Let us check L17 point 4 before approving this work.",
+            "spokenStarter": "Assign one CAPA owner, root fix, and 30-day check:",
             "arHint": "مدير السلامة: وضّح الهدف من الاجتماع الافتتاحي والختامي.",
             "stretchTrap": "What is the main goal of an audit opening meeting with site supervisors?",
             "stretchAns": "The opening meeting aligns scope, timings, safety escorts, and criteria before sampling starts.",
@@ -8945,9 +9832,9 @@ export const CURRICULUM = {
         "mission": "During the closing meeting at Jeddah Islamic Port, two supervisors disagree over an expired sling tag and incomplete crane inspection sheet.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Triangulate documents, physical floor conditions, and worker interviews.",
+          "Sample night shifts and remote bays to defeat staging.",
+          "Close Major NCs only after root-cause CAPA verification."
         ]
       },
       "cases": [
@@ -8965,82 +9852,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "Mini Audit & CAPA Tracker (L17)",
-        "prompt": "Build a 3-row CAPA table with NC grade, root cause, owner, due date, and verification proof.",
+        "title": "L17 Audit Sampling & CAPA Note",
+        "prompt": "Write 3–4 short sentences explaining unbiased night-shift sampling, NC grading, and verified CAPA closure.",
         "formatRule": "3-row table",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Sample night shifts and contractors using triangulated proof",
+          "Distinguish a Major Non-Conformity from a Minor gap",
+          "Assign CAPA owner, root-cause fix, due date, and floor re-check"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Did I audit night shifts and physical controls instead of binders alone?",
+          "Did I grade Major vs Minor Non-Conformities accurately?",
+          "Did I require physical re-inspection before closing CAPA?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L17 rule clearly to Jeddah Islamic Port with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Triangulation, night-shift sampling, Major NC, CAPA, verification",
+        "modelAnswer": "At Jeddah Port, internal auditors sample 02:00 night-shift bays unannounced and triangulate permit binders against live crane interlocks and private operator interviews. Bypassed limit switches trigger a Major Non-Conformity with immediate containment. CAPA closes only after 5-Whys root-cause repair and a 30-day effectiveness re-check.",
+        "whyWorks": "Shows unbiased audit sampling, three-source evidence triangulation, NC grading, and verified CAPA closure.",
+        "ccq": "Why is an audit finding never truly closed on the day a new rule email is sent?",
         "matchers": []
       },
-      "projectMilestone": "Zones A–D — Internal Audit & CAPA Register: Draft 1 audit sampling check per zone (A–D) and map top Zone A–D gaps into a dated CAPA register.",
+      "projectMilestone": {
+        "tag": "Week 9B • Zones A–D CAPA",
+        "title": "Milestone 17: Sampling Plan & Dated CAPA Log",
+        "instructions": "Write 1 audit sampling check per zone (A–D) and build a CAPA table (Owner, Deadline, Verification)."
+      },
       "arenaItems": [
         {
           "id": "L17_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "Why should an internal auditor sample night-shift logs alongside day-shift files?",
+          "stem": "How does an internal auditor triangulate evidence that a weekly eyewash check truly happens?",
           "options": [
-            "To uncover hidden risks during rush",
-            "To shorten the written final report",
-            "To avoid speaking with site managers",
-            "To fill spare audit binder folders"
+            "Trust manager nod only",
+            "Check tag, test, ask crew",
+            "Read policy cover page",
+            "Email vendor sales rep"
           ],
-          "ans": 0,
-          "rationale": "Night shifts often carry tighter schedules and less supervision, revealing real control gaps."
+          "ans": 1,
+          "rationale": "Audit triangulation cross-checks signed tags, physical water flow, and frontline worker interviews."
         },
         {
           "id": "L17_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "Which gap qualifies as a Major Non-Conformity during a port equipment audit?",
+          "stem": "One fire-drill attendance sheet missed a single date stamp while all drills ran safely. Grade this finding:",
           "options": [
-            "Single faded office safety sign",
-            "One unsigned visitor pass stub",
-            "Repeatedly missed crane checks",
-            "Slightly torn training log cover"
+            "Criminal court felony",
+            "Site shutdown order",
+            "Praiseworthy best habit",
+            "Isolated Minor NC gap"
           ],
-          "ans": 2,
-          "rationale": "Systemic failure of a critical lifting check directly exposes workers to severe harm."
+          "ans": 3,
+          "rationale": "A single isolated documentation lapse without systemic breakdown is graded as a Minor Non-Conformity."
         },
         {
           "id": "L17_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "Which example gives objective audit proof rather than personal opinion?",
+          "stem": "Which worker interview prompt gathers open, unbiased safety facts during a floor audit?",
           "options": [
-            "Foreman claiming crews seem careful",
-            "Signed test tags dated this quarter",
-            "Unverified talk during dock breaks",
-            "Rough guess on training attendance"
+            "Show me your startup steps",
+            "You never skip tags, right",
+            "Sign here saying all works",
+            "Who broke the bay lock"
           ],
-          "ans": 1,
-          "rationale": "Auditors rely on dated, checkable records and observed facts instead of casual claims."
+          "ans": 0,
+          "rationale": "Asking workers to demonstrate normal startup steps reveals real practice without leading or blaming."
         },
         {
           "id": "L17_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "What is the main goal of an audit opening meeting with site supervisors?",
+          "stem": "An owner marks a CAPA 'Closed' the moment he emails a reminder memo. What step is missing?",
           "options": [
-            "Set audit scope and floor access",
-            "Issue penalties for past incidents",
-            "Assign fault before walking bays",
-            "Share final ratings with managers"
+            "Deleting audit finding",
+            "Paying auditor bonus",
+            "Floor effectiveness check",
+            "Archiving blank forms"
           ],
-          "ans": 3,
-          "rationale": "The opening meeting aligns scope, timings, safety escorts, and criteria before sampling starts."
+          "ans": 2,
+          "rationale": "CAPA remains open until follow-up floor verification proves the root cause no longer recurs."
         },
         {
           "id": "L17_Q5",
@@ -9143,18 +10034,55 @@ export const CURRICULUM = {
         "Can explain how to verify CAPA effectiveness"
       ],
       "corridorHub": "Jeddah Islamic Port",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 28 slides",
+      "ramadanNote": "60 min • 28 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L17 Brief",
+        "title": "Berth 4 Internal Audit & Open CAPA Loop",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Tariq (Lead Internal Auditor)",
+          "Noura (Berth 4 Supervisor)"
         ],
-        "turns": []
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, for today's internal audit at Jeddah Berth 4, I sampled night-shift crane logs and contractor PTWs."
+          },
+          {
+            "s": "Noura",
+            "t": "Why sample night-shift and contractor records instead of the clean day-shift binder I prepared?"
+          },
+          {
+            "s": "Tariq",
+            "t": "Unbiased sampling checks high-risk blind spots—and three night hot-work permits lacked gas-test signatures."
+          },
+          {
+            "s": "Noura",
+            "t": "Since three permits skipped mandatory gas checks, is that an Observation or a Major Non-Conformity?"
+          },
+          {
+            "s": "Tariq",
+            "t": "Repeated failure of a life-critical control is a Major Non-Conformity needing fast CAPA."
+          },
+          {
+            "s": "Noura",
+            "t": "I will take Action Owner, lock permit issue behind gas-meter uploads by Thursday, and re-verify next week."
+          }
+        ],
+        "hunt": [
+          "Why did Tariq sample night-shift and contractor permits instead of Noura's prepared day binder?",
+          "Why was missing three gas-test signatures graded a Major NC, and how will CAPA close it?"
+        ],
+        "clues": [
+          "Unbiased sampling: Night shifts and contractors expose real blind spots hidden by pre-selected folders.",
+          "Major NC + CAPA: Repeated breach of life-critical gas testing demands a root-cause fix, owner, due date, and re-check."
+        ]
       }
     },
     {
@@ -9174,39 +10102,30 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "0:42",
           "title": "The Fire Triangle and Fire Safety",
-          "youtubeId": "0_T9Y2Cn3mY"
+          "youtubeId": "0_T9Y2Cn3mY",
+          "prompts": [
+            "⬅️ Name all 3 sides of the Fire Triangle and 1 warehouse way to break it.",
+            "30s Check: Which extinguisher type safely fights live electrical panel fires (CO2 or water)?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:05",
           "title": "How to Conduct a Fire Drill and Save Lives",
-          "youtubeId": "MFmEYVtaqGY"
+          "youtubeId": "MFmEYVtaqGY",
+          "prompts": [
+            "⬅️ Spot the 4 steps of a timed warehouse fire drill from alarm to roll-call debrief.",
+            "30s Check: Why never re-enter a building before Civil Defense / Incident Command gives all-clear?"
+          ]
         }
       ],
       "arabicGuide": {
         "bigIdea": "يركز هذا الدرس على تقليل حمل الحريق داخل مركز الرياض الذكي، إبقاء مخارج الطوارئ مفتوحة ومضاءة، تنفيذ الإخلاء نحو نقطة تجمع عكس اتجاه الريح، وتنسيق أدوار مشرفي الإخلاء مع الدفاع المدني.",
         "points": [
-          {
-            "en": "Fire Load",
-            "ar": "حمل الحريق (المواد القابلة للاشتعال)"
-          },
-          {
-            "en": "Muster Point",
-            "ar": "نقطة التجمع الآمنة"
-          },
-          {
-            "en": "Emergency Response Team",
-            "ar": "فريق الاستجابة للطوارئ"
-          },
-          {
-            "en": "Push-Bar Exit",
-            "ar": "مخرج طوارئ بمزلاج دفع فوري"
-          },
-          {
-            "en": "Headcount Roll Call",
-            "ar": "حصر الأعداد عند الإخلاء"
-          }
+          "تقليل الحمل الحراري القابل للاشتعال (Fire Load) عبر تنظيم الطبالي والكرتون وإبقاء مسافة آمنة تحت الرشاشات.",
+          "يُمنع إقفال مخارج الطوارئ بالسلاسل نهائياً، وتُجهز بمزاليج دفع فورية الإخلاء.",
+          "يتوجه الجميع إلى نقطة التجمع عكس اتجاه الريح (Upwind) مع حصر الأعداد وعدم العودة قبل إعلان الأمان."
         ]
       },
       "stage1": {
@@ -9214,25 +10133,25 @@ export const CURRICULUM = {
         "hook": "At 2:10 AM a smoke sensor trips beside stacked cardboard, and the rear door has a padlock.",
         "pillars": [
           {
-            "title": "1. Fire Load Control",
-            "body": "Cut stacked cartons, shrink-wrap, and open fuel cans near panels, heaters, or docks."
+            "title": "Fire Load Control",
+            "body": "Cut stacked cartons, shrink-wrap, and open fuel cans near panels, heaters, or docks. Example: Remove shrink-wrap mountains away from hot battery bays."
           },
           {
-            "title": "2. Clear Escape Paths",
-            "body": "Keep push-bars unlocked, aisles unobstructed, and emergency exit lights powered."
+            "title": "Clear Escape Paths",
+            "body": "Keep push-bars unlocked, aisles unobstructed, and emergency exit lights powered. Example: Alarmed push-bars keep exits thief-safe yet 1-push open."
           },
           {
-            "title": "3. Muster & Roll Call",
-            "body": "Place assembly points upwind and verify workers, contractors, and guests by badge."
+            "title": "Muster & Roll Call",
+            "body": "Place assembly points upwind and verify workers, contractors, and guests by badge. Example: Tablet badge roll call accounts for visitors upwind."
           },
           {
-            "title": "4. ERT & Drills",
-            "body": "Run timed drills, assign zone sweepers, and brief Saudi Civil Defense on arrival."
+            "title": "ERT & Drills",
+            "body": "Run timed drills, assign zone sweepers, and brief Saudi Civil Defense on arrival. Example: ERT hands hazmat SDS map to Saudi Civil Defense at gate."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (L18)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each warehouse hazard by choosing its right Risk Band (L × S):",
           "items": [
             {
@@ -9266,7 +10185,11 @@ export const CURRICULUM = {
               "why": "Score 15 is High because delayed first-response access lets an electrical blaze spread fast."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Link Card 1 (Fire Load) and Card 2 (Panic Push-Bars & Clear Routes) directly to KSA FastBox Zone D.",
+          "⬅️ Trace Card 3 (Upwind Muster Roll Call) into Card 4 (ERT Sweep & Civil Defense Handover)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room: Evacuation Drill Lab",
@@ -9274,7 +10197,7 @@ export const CURRICULUM = {
         "scenario": "A lithium battery charger starts smoking near Zone D packing benches while 85 staff and 6 visitors are inside the hub.",
         "controls": [
           {
-            "label": "1. Warden Sweep Order The siren starts in Zone D. What should the floor fire warden do before leaving?",
+            "label": "1. Zone D Siren Sounds — Fire warden sweep rule:",
             "opts": [
               "Stop to shut down packing PCs",
               "Load loose cartons onto trolleys",
@@ -9283,7 +10206,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. Muster Point Choice Black smoke drifts east across Car Park A. Where do you send evacuees?",
+            "label": "2. Smoke Over Car Park A — Selecting muster point:",
             "opts": [
               "Move everyone to upwind Gate B",
               "Line up beside the diesel tank",
@@ -9292,7 +10215,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Missing Visitor Action Badge roll call shows one guest courier is missing. What is the ERT lead's next move?",
+            "label": "3. Missing Guest Courier — ERT roll-call action:",
             "opts": [
               "Walk back inside to search alone",
               "Alert Civil Defense with last zone",
@@ -9303,8 +10226,14 @@ export const CURRICULUM = {
         ],
         "brief": "Pick 1 best HSE action in each box:",
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
-        "trapNote": "Review the red switch for L18 and re-check the core safety hierarchy."
+        "goodOutcome": "Riyadh Hub evacuates cleanly via swift zone sweeps, upwind muster routing, and immediate missing-person handover to Civil Defense.",
+        "trapNote": "Routing staff downwind into smoke or sending untrained coworkers back inside endangers multiple lives.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Riyadh Smart Hub",
+          "Zone": "Zone D Exit & Chargers",
+          "Target": "Zero Blocked Exits"
+        }
       },
       "liveJigsaw": {
         "title": "Zone D Blocked Exit & Fire Load Alert",
@@ -9319,7 +10248,7 @@ export const CURRICULUM = {
             "facts": [
               "Fourteen stacked cardboard bales sit one meter from the battery charging wall."
             ],
-            "spokenStarter": "Let us check L18 point 1 before approving this work.",
+            "spokenStarter": "Fourteen cardboard bales beside chargers spike Fire Load:",
             "arHint": "مشرف الإخلاء: تقليل حمل الحريق يمنع سرعة انتشار النار.",
             "stretchTrap": "Which step cuts fire load fastest inside a busy parcel fulfillment hub?",
             "stretchAns": "Removing unnecessary combustible waste directly lowers the fuel feeding any potential blaze.",
@@ -9340,7 +10269,7 @@ export const CURRICULUM = {
             "facts": [
               "Six delivery contractors signed no paper log at the security desk this morning."
             ],
-            "spokenStarter": "Let us check L18 point 2 before approving this work.",
+            "spokenStarter": "Unlogged delivery contractors break muster roll call:",
             "arHint": "أمن البوابة: اختر نقطة تجمع عكس اتجاه الريح وبعيدة عن الدخان.",
             "stretchTrap": "Where should the hub team locate its primary outdoor emergency muster point?",
             "stretchAns": "An open upwind area shields evacuees from smoke and leaves fire lanes clear.",
@@ -9361,7 +10290,7 @@ export const CURRICULUM = {
             "facts": [
               "The backup radio in Zone D is uncharged, leaving no link to Gate B muster point."
             ],
-            "spokenStarter": "Let us check L18 point 3 before approving this work.",
+            "spokenStarter": "Charge Zone D's backup ERT radio before shift start:",
             "arHint": "قائد الطوارئ: مشرف الإخلاء يتفقد الغرف المغلقة ويغادر بأمان.",
             "stretchTrap": "What is a fire warden's core duty when the evacuation alarm rings?",
             "stretchAns": "Wardens sweep closed areas quickly and direct occupants safely to the nearest clear exit.",
@@ -9382,7 +10311,7 @@ export const CURRICULUM = {
             "facts": [
               "The dispatch team locked the rear escape bar overnight to prevent parcel theft."
             ],
-            "spokenStarter": "Let us check L18 point 4 before approving this work.",
+            "spokenStarter": "Replace the locked rear bar with an alarmed push-bar:",
             "arHint": "مدير المركز: أبواب الطوارئ يجب أن تفتح بضغطة واحدة دون مفتاح.",
             "stretchTrap": "Which exit door hardware keeps a warehouse secure outside yet instant to escape?",
             "stretchAns": "Alarmed push-bars deter theft while allowing immediate one-push escape without any key.",
@@ -9406,9 +10335,9 @@ export const CURRICULUM = {
         "mission": "Ten minutes before peak shift, your team finds pallets blocking the Zone D exit, empty visitor badges, and a full waste cage beside chargers.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Cut Fire Load by clearing excess wrap and dry pallets.",
+          "Keep emergency exits unlocked with push-bars at all times.",
+          "Muster upwind and verify headcount without re-entering smoke."
         ]
       },
       "cases": [
@@ -9426,82 +10355,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "Evacuation & Muster Action Card (L18)",
-        "prompt": "Sketch Zone D escape arrows, mark one upwind muster point, and list 3 ERT duties.",
+        "title": "L18 Zone D Fire Load & Escape Plan",
+        "prompt": "Write 3–4 short sentences fixing Zone D's padlocked exit, high Fire Load, upwind muster, and ERT sweep.",
         "formatRule": "1-page visual map",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Remove shrink-wrap/cardboard Fire Load near hot chargers",
+          "Fit alarmed panic push-bars and keep CO2 units clear",
+          "Route staff upwind for 100% badge roll call and Civil Defense brief"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Did I replace padlocked exits with alarmed push-bars immediately?",
+          "Did I lower Zone D Fire Load and clear 1-meter sprinkler gaps?",
+          "Did I route crews to an upwind muster point with ERT sweep?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L18 rule clearly to Riyadh Smart Fulfillment Hub with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "Fire Load, push-bar exit, upwind assembly, ERT, roll-call",
+        "modelAnswer": "Zone D removes every exit padlock today, installing Civil Defense push-bars with local alarms and clearing pallet stacks to cut Fire Load below sprinkler heads. Trained ERT wardens sweep washrooms and guide crews to the upwind North Gate assembly point if lithium smoke drifts south. No worker re-enters until Civil Defense declares All Clear.",
+        "whyWorks": "Eliminates fatal exit locks, lowers combustible fire load, and enforces upwind ERT evacuation discipline.",
+        "ccq": "Why must every warehouse designate a secondary upwind assembly point?",
         "matchers": []
       },
-      "projectMilestone": "Zone D — Fire Load & Emergency Plan: Address the padlocked fire exit and blocked CO2 extinguisher in Zone D with a clear escape and ERT plan.",
+      "projectMilestone": {
+        "tag": "Week 10A • Zone D Fire",
+        "title": "Milestone 18: Zone D Escape, Push-Bar & ERT Plan",
+        "instructions": "Fix Zone D's padlocked fire exit, blocked CO2 extinguisher, and high shrink-wrap Fire Load."
+      },
       "arenaItems": [
         {
           "id": "L18_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Which step cuts fire load fastest inside a busy parcel fulfillment hub?",
+          "stem": "Which fire extinguisher is safe and effective on an energized Zone D electrical charger panel?",
           "options": [
-            "Stack scrap pallets near warm lights",
-            "Remove loose cartons from work bays",
-            "Store paint cans beside packing PCs",
-            "Lock waste cages during night shifts"
+            "Solid red water jet",
+            "Wet chemical kitchen",
+            "Black-band CO2 gas",
+            "Open sand bucket toss"
           ],
-          "ans": 1,
-          "rationale": "Removing unnecessary combustible waste directly lowers the fuel feeding any potential blaze."
+          "ans": 2,
+          "rationale": "Carbon dioxide (CO2) displaces oxygen without conducting electricity or ruining live circuits."
         },
         {
           "id": "L18_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Where should the hub team locate its primary outdoor emergency muster point?",
+          "stem": "Three hundred empty wooden pallets and loose wrap pile up beside Dock 3 heaters. What rises sharply?",
           "options": [
-            "Beside the backup fuel generator",
-            "Inside active truck entry lanes",
-            "Between tall cardboard waste bins",
-            "Upwind clearing near north gate"
+            "Bay combustible fire load",
+            "Sprinkler water pressure",
+            "Muster roll-call speed",
+            "Exit sign battery life"
           ],
-          "ans": 3,
-          "rationale": "An open upwind area shields evacuees from smoke and leaves fire lanes clear."
+          "ans": 0,
+          "rationale": "Dense dry wood and plastic wrap store massive heat energy, multiplying Fire Load near an ignition source."
         },
         {
           "id": "L18_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "What is a fire warden's core duty when the evacuation alarm rings?",
+          "stem": "At the upwind muster point, one visiting truck driver is missing from headcount. What must staff do?",
           "options": [
-            "Sweep closed rooms and guide exits",
-            "Move parked trailers off the dock",
-            "Shut down active packing terminals",
-            "Fight heavy ceiling flames inside"
+            "Send two pickers inside",
+            "Assume he drove home",
+            "Wait thirty quiet min",
+            "Alert ERT command now"
           ],
-          "ans": 0,
-          "rationale": "Wardens sweep closed areas quickly and direct occupants safely to the nearest clear exit."
+          "ans": 3,
+          "rationale": "Never re-enter a burning building; report the missing person and last known zone to ERT/Civil Defense immediately."
         },
         {
           "id": "L18_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "Which exit door hardware keeps a warehouse secure outside yet instant to escape?",
+          "stem": "Main grid power fails during a night fire at Riyadh Hub. What keeps escape corridors visible?",
           "options": [
-            "Heavy chain with a manager padlock",
-            "Keyed deadbolt inside a glass box",
-            "Alarmed panic push-bar latch only",
-            "Wooden wedge jammed under the leaf"
+            "Forklift reverse lamps",
+            "Battery emergency lights",
+            "Phone camera flashes",
+            "Standard office tubes"
           ],
-          "ans": 2,
-          "rationale": "Alarmed push-bars deter theft while allowing immediate one-push escape without any key."
+          "ans": 1,
+          "rationale": "Self-contained battery-backed emergency luminaires light exit paths automatically when grid power drops."
         },
         {
           "id": "L18_Q5",
@@ -9604,18 +10537,55 @@ export const CURRICULUM = {
         "Can list 2 facts to give Civil Defense"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 24 slides",
+      "ramadanNote": "60 min • 24 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L18 Brief",
+        "title": "Padlocked Fire Exit in Zone D!",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Faisal (Fire Warden)",
+          "Sara (Packing Manager)"
         ],
-        "turns": []
+        "voices": [
+          "Iapetus",
+          "Aoede"
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, emergency stop in Zone D! Someone put a padlock and chain on Emergency Exit Door 4."
+          },
+          {
+            "s": "Sara",
+            "t": "Security chained it last night to stop pilferage, and pallets of shrink-wrap sit beside the charger."
+          },
+          {
+            "s": "Faisal",
+            "t": "Cut that chain immediately and fit an alarmed panic push-bar—exits must open in one push!"
+          },
+          {
+            "s": "Sara",
+            "t": "And those stacked cartons and shrink-wrap next to hot chargers create a huge Fire Load."
+          },
+          {
+            "s": "Faisal",
+            "t": "Clear them 100 percent, un-block the CO2 extinguisher, and run an unannounced evacuation drill."
+          },
+          {
+            "s": "Sara",
+            "t": "Agreed. ERT sweepers will clear zones and check every worker, contractor, and visitor upwind."
+          }
+        ],
+        "hunt": [
+          "Which two Zone D fire violations did Faisal stop immediately?",
+          "How do ERT sweepers and upwind roll calls protect staff?"
+        ],
+        "clues": [
+          "Zone D fixes: Replace the illegal padlock with an alarmed panic push-bar, cut Fire Load, and clear the CO2 unit.",
+          "Evacuation control: ERT sweepers clear washrooms/aisles and verify 100% badge roll call at the upwind muster point."
+        ]
       }
     },
     {
@@ -9635,39 +10605,30 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "0:40",
           "title": "Lockout Tagout Machinery Example (Safe and Unsafe) | Safety Animation",
-          "youtubeId": "MFee525FOtU"
+          "youtubeId": "MFee525FOtU",
+          "prompts": [
+            "⬅️ Contrast the unsafe un-locked repair vs proper personal padlock LOTO.",
+            "30s Check: If 3 technicians repair 1 conveyor together, how many padlocks go on the hasp?"
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:30",
           "title": "Electrical Earthing Explained ⚡ | Working Principle, Types, Earthing vs Neutral & Safety",
-          "youtubeId": "xgAokiMOEBQ"
+          "youtubeId": "xgAokiMOEBQ",
+          "prompts": [
+            "⬅️ Watch how earthing and fast-trip RCD breakers prevent lethal shock from a live metal case.",
+            "30s Check: Why test Zone D's RCD trip button when water sits near chargers?"
+          ]
         }
       ],
       "arabicGuide": {
         "bigIdea": "يشرح هذا الدرس فحص الأجهزة المحمولة (PAT)، خطوات العزل والأقفال (LOTO)، أهمية التأريض وقواطع الحماية من التسرب الأرضي، ومراجعة ما بعد الحريق الكهربائي في مركز شحن مطار الملك خالد.",
         "points": [
-          {
-            "en": "LOTO (Lockout / Tagout)",
-            "ar": "العزل والأقفال والوسم التحذيري"
-          },
-          {
-            "en": "PAT Testing",
-            "ar": "فحص سلامة الأجهزة الكهربائية المحمولة"
-          },
-          {
-            "en": "Earthing",
-            "ar": "التأريض لتصريف التيار الخاطئ"
-          },
-          {
-            "en": "Try-Start Check",
-            "ar": "اختبار عدم وجود طاقة قبل العمل"
-          },
-          {
-            "en": "Post-Fire Review",
-            "ar": "مراجعة سبب الحريق بعد إخماده"
-          }
+          "فحص PAT يجمع بين المعاينة البصرية والاختبار الكهربائي مع عزل أي سلك تالف فوراً.",
+          "إجراء LOTO يلزم كل فني بوضع قفله الشخصي وبطاقته ثم اختبار عدم التشغيل (Try-Start) لتأكيد صفر طاقة.",
+          "التأريض السليم وقاطع RCD بحساسية 30 ملي أمبير يفصلان التيار خلال أجزاء من الثانية لمنع الصعق."
         ]
       },
       "stage1": {
@@ -9675,25 +10636,25 @@ export const CURRICULUM = {
         "hook": "A technician tapes a paper note on a 400V breaker and reaches inside the cargo conveyor.",
         "pillars": [
           {
-            "title": "1. PAT Check Tags",
-            "body": "Keep portable tools tagged with pass date, tester ID, and clean undamaged leads."
+            "title": "PAT Check Tags",
+            "body": "Keep portable tools tagged with pass date, tester ID, and clean undamaged leads. Example: Cracked charger cord fails PAT visual check and is Quarantined."
           },
           {
-            "title": "2. LOTO Zero Energy",
-            "body": "Shut off, attach your personal padlock, hang a tag, and test dead before touching."
+            "title": "LOTO Zero Energy",
+            "body": "Shut off, attach your personal padlock, hang a tag, and test dead before touching. Example: 2 fitters clip 2 personal padlocks onto a multi-lock hasp."
           },
           {
-            "title": "3. Earthing & Trip Tests",
-            "body": "Bond metal frames to ground and press test buttons quarterly on trip units."
+            "title": "Earthing & Trip Tests",
+            "body": "Bond metal frames to ground and press test buttons quarterly on trip units. Example: 30 mA RCD cuts fault current in milliseconds before heart stop."
           },
           {
-            "title": "4. Post-Fire Review",
-            "body": "Lock out burned panels, preserve arc evidence, fix root faults, then re-energize."
+            "title": "Post-Fire Review",
+            "body": "Lock out burned panels, preserve arc evidence, fix root faults, then re-energize. Example: Keep burned breaker locked out for arc-fault root-cause inspection."
           }
         ],
         "lab": {
           "type": "ptw_stamp",
-          "title": "Permit & Compliance Gate (L19)",
+          "title": "Permit & Compliance Gate",
           "prompt": "Inspect each job/record request and stamp APPROVE or HOLD:",
           "items": [
             {
@@ -9722,7 +10683,11 @@ export const CURRICULUM = {
               "why": "Re-energizing a faulted panel risks arc blast and secondary fire; inspect first."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (PAT Inspection Tags) and Card 2 (LOTO Personal Padlocks + Try-Start Dead Test).",
+          "⬅️ Link Card 3 (Earthing & 30 mA RCD Trip) to Card 4 (Post-Fire Evidence Preservation)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room: Cargo Electrical Lab",
@@ -9730,7 +10695,7 @@ export const CURRICULUM = {
         "scenario": "Two technicians need to clear a jammed roller motor on Air Cargo Belt 3 during the midnight rush.",
         "controls": [
           {
-            "label": "1. Two-Worker Lockout Rule Tech A and Tech B both enter Belt 3 at once. How should they lock the isolator?",
+            "label": "1. Two Techs in Belt 3 — Personal LOTO padlock rule:",
             "opts": [
               "Share one padlock and keep key out",
               "Each adds a personal lock on hasp",
@@ -9739,7 +10704,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Failed Trip Test Button Pressing the quarterly test button on the ramp panel fails to trip power. What next?",
+            "label": "2. Failed Quarterly RCD Test — Ramp panel won't trip:",
             "opts": [
               "Ignore until next scheduled audit",
               "Post caution sign on panel door",
@@ -9748,7 +10713,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. Post-Flash Panel Restart Smoke cleared from Belt 3's control cabinet after an arc trip. When can power return?",
+            "label": "3. Scorched Control Cabinet — Before restoring power:",
             "opts": [
               "Only after root-cause repair proof",
               "Right after opening cabinet doors",
@@ -9759,8 +10724,14 @@ export const CURRICULUM = {
         ],
         "brief": "Pick 1 best HSE action in each box:",
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at King Khalid Airport Cargo Hub.",
-        "trapNote": "Review the red switch for L19 and re-check the core safety hierarchy."
+        "goodOutcome": "Airport Cargo Hub prevents shock and unexpected startup with multi-lock LOTO hasps, working RCD trips, and post-fault root fixes.",
+        "trapNote": "Sharing one padlock, running circuits with dead RCD trips, or resetting burned breakers without fault repair invites fatal shock.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "KKIA Airport Cargo",
+          "Belt": "Belt 3 Midnight Jam",
+          "Target": "LOTO, PAT & 30 mA RCD"
+        }
       },
       "liveJigsaw": {
         "title": "Belt 3 Midnight Jam & LOTO Conflict",
@@ -9775,7 +10746,7 @@ export const CURRICULUM = {
             "facts": [
               "I have not yet run a try-start test or checked the residual capacitor bank."
             ],
-            "spokenStarter": "Let us check L19 point 1 before approving this work.",
+            "spokenStarter": "Hold entry until I bleed capacitors and test dead:",
             "arHint": "الكهربائي: خطوة تجربة التشغيل تؤكد انقطاع الطاقة تماماً.",
             "stretchTrap": "Why do technicians perform a try-start test right after locking an isolator switch?",
             "stretchAns": "Pressing start after locking proves you isolated the correct circuit and zero power remains.",
@@ -9796,7 +10767,7 @@ export const CURRICULUM = {
             "facts": [
               "My coworker already locked the panel, so I planned to reach in without my own padlock."
             ],
-            "spokenStarter": "Let us check L19 point 2 before approving this work.",
+            "spokenStarter": "One coworker's lock is not enough—clip my personal lock:",
             "arHint": "فني الميكانيك: كل عامل يضع قفله الشخصي على مشبك القفل.",
             "stretchTrap": "Two fitters enter one conveyor pit together. What LOTO padlock rule applies?",
             "stretchAns": "A multi-lock hasp keeps energy isolated until the very last worker removes their own lock.",
@@ -9817,7 +10788,7 @@ export const CURRICULUM = {
             "facts": [
               "Our backup portable work lamp on Belt 3 has no PAT test sticker at all."
             ],
-            "spokenStarter": "Let us check L19 point 3 before approving this work.",
+            "spokenStarter": "Quarantine that unstamped Belt 3 lamp under PAT rules:",
             "arHint": "ضابط الشحن: أوقف الجهاز إذا غاب ملصق الفحص الدوري PAT.",
             "stretchTrap": "You find a portable battery charger with no PAT sticker on the dock. What now?",
             "stretchAns": "Untested portable gear may hide internal faults and stays tagged out until checked.",
@@ -9838,7 +10809,7 @@ export const CURRICULUM = {
             "facts": [
               "The bonding strap between Belt 3's steel frame and the floor bar is snapped loose."
             ],
-            "spokenStarter": "Let us check L19 point 4 before approving this work.",
+            "spokenStarter": "Reconnect the snapped earth bonding strap and test RCD:",
             "arHint": "مفتش السلامة: التأريض يصرف تيار العطل بأمان نحو الأرض.",
             "stretchTrap": "How does earthing protect staff if a live wire touches a metal conveyor frame?",
             "stretchAns": "A low-resistance earth path diverts dangerous current safely and trips the breaker quickly.",
@@ -9862,9 +10833,9 @@ export const CURRICULUM = {
         "mission": "Air Cargo Belt 3 stops mid-flight with a burnt smell near its drive box. Dispatch demands an instant reset in five minutes.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Every technician places a personal LOTO lock and tag.",
+          "Test for dead energy (Try-Start) after locking out.",
+          "Combine scheduled PAT tags with 30 mA RCD trip protection."
         ]
       },
       "cases": [
@@ -9882,82 +10853,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "LOTO & PAT Field Checklist (L19)",
-        "prompt": "Write a 6-step LOTO sequence card plus 3 visual red flags for portable power leads.",
+        "title": "L19 Personal LOTO & PAT/RCD Plan",
+        "prompt": "Write 3–4 short sentences detailing Belt 3 multi-worker LOTO plus Zone D PAT and 30 mA RCD protection.",
         "formatRule": "Pocket checklist",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Isolate, attach personal padlock + tag per worker, and test dead",
+          "Quarantine damaged portable cables failing PAT visual checks",
+          "Verify earth bonding and quarterly 30 mA RCD trip-button tests"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Did I require personal multi-lock hasps plus a Try-Start zero-energy test?",
+          "Did I Quarantine frayed cords via PAT visual and electrical checks?",
+          "Did I protect portable dock tools with earthing and 30 mA RCDs?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L19 rule clearly to King Khalid Airport Cargo Hub with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "LOTO, hasp, Try-Start, PAT, 30 mA RCD, earthing",
+        "modelAnswer": "Before Belt 3 maintenance at King Khalid Cargo Hub, both technicians attach personal padlocks to a multi-lock hasp, bleed stored air, and run a Try-Start check to verify zero energy. Across Zone D charging bays, damaged cables fail PAT inspection and are quarantined at once. Every portable tool runs through earthed sockets protected by 30 mA RCDs.",
+        "whyWorks": "Covers multi-person LOTO + Try-Start verification alongside PAT quarantine, earthing, and 30 mA RCD shock defense.",
+        "ccq": "Can a supervisor ever remove another technician’s personal LOTO lock just because a break started?",
         "matchers": []
       },
-      "projectMilestone": "Zones C & D — LOTO & Electrical Control Plan: Add LOTO steps for Zone C exposed motor guard repairs and PAT/trip checks for Zone D puddle cables.",
+      "projectMilestone": {
+        "tag": "Week 10B • Zones C & D",
+        "title": "Milestone 19: LOTO Sequence & PAT/RCD Protection",
+        "instructions": "Write the LOTO procedure for Zone C motor repairs and PAT + RCD + cable routing controls for Zone D."
+      },
       "arenaItems": [
         {
           "id": "L19_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #1",
-          "stem": "Why do technicians perform a try-start test right after locking an isolator switch?",
+          "stem": "Which device detects tiny earth-leakage current and trips power in milliseconds to stop fatal shock?",
           "options": [
-            "To confirm zero energy stays live",
-            "To warm up the conveyor motor oil",
-            "To drain dust from ceiling louvers",
-            "To log daily cargo tonnages fast"
+            "Standard steel cable tray",
+            "Heavy copper ground rod",
+            "Plastic warning sign tag",
+            "30 mA RCD trip breaker"
           ],
-          "ans": 0,
-          "rationale": "Pressing start after locking proves you isolated the correct circuit and zero power remains."
+          "ans": 3,
+          "rationale": "A 30 mA Residual Current Device (RCD) senses current imbalance and disconnects power before cardiac arrest."
         },
         {
           "id": "L19_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #2",
-          "stem": "Two fitters enter one conveyor pit together. What LOTO padlock rule applies?",
+          "stem": "Shift A ends before motor repairs finish. How do Shift A and Shift B swap LOTO padlocks safely?",
           "options": [
-            "Senior fitter locks out the panel",
-            "Both fitters hang personal locks",
-            "Shared shift tag covers the squad",
-            "Control room keeps both padlocks"
+            "Leave switch open briefly",
+            "Lock new before unlocking",
+            "Send master key off-site",
+            "Bolt-cut prior shift lock"
           ],
           "ans": 1,
-          "rationale": "A multi-lock hasp keeps energy isolated until the very last worker removes their own lock."
+          "rationale": "Incoming technicians attach their personal locks before outgoing staff remove theirs, keeping zero-energy unbroken."
         },
         {
           "id": "L19_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #3",
-          "stem": "You find a portable battery charger with no PAT sticker on the dock. What now?",
+          "stem": "During a pre-use PAT visual check on a hand drill, you spot copper wires showing at the plug. Action?",
           "options": [
-            "Keep active on dry daytime shifts",
-            "Insulate the casing with duct tape",
-            "Tag faulty until formally checked",
-            "Mark bench with yellow floor cones"
+            "Tag faulty and quarantine",
+            "Wrap paper tape and drill",
+            "Plug into wet floor lead",
+            "Wait for next year test"
           ],
-          "ans": 2,
-          "rationale": "Untested portable gear may hide internal faults and stays tagged out until checked."
+          "ans": 0,
+          "rationale": "Exposed inner conductors risk lethal shock; defective portable tools must be quarantined immediately."
         },
         {
           "id": "L19_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #4",
-          "stem": "How does earthing protect staff if a live wire touches a metal conveyor frame?",
+          "stem": "Who is normally authorized to unlock and remove a personal LOTO padlock after conveyor repairs finish?",
           "options": [
-            "It cools motor bearings in summer",
-            "It blocks radio waves from radars",
-            "It cuts belt speed down by half",
-            "It sends fault current to ground"
+            "Any passing dock driver",
+            "Night floor cleaning crew",
+            "Worker who applied lock",
+            "Outside client sales rep"
           ],
-          "ans": 3,
-          "rationale": "A low-resistance earth path diverts dangerous current safely and trips the breaker quickly."
+          "ans": 2,
+          "rationale": "Strict one-person, one-lock, one-key ownership ensures nobody re-energizes gear while that worker remains inside."
         },
         {
           "id": "L19_Q5",
@@ -10060,18 +11035,55 @@ export const CURRICULUM = {
         "Can name 1 stored-energy hazard"
       ],
       "corridorHub": "King Khalid Airport Cargo Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 27 slides",
+      "ramadanNote": "60 min • 27 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L19 Brief",
+        "title": "Midnight Belt Jam & Missing Personal Padlock",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Omar (Lead Electrician)",
+          "Lina (Shift Supervisor)"
         ],
-        "turns": []
+        "voices": [
+          "Sadaltager",
+          "Puck"
+        ],
+        "turns": [
+          {
+            "s": "Lina",
+            "t": "Omar, Belt 3 jammed at midnight! A helper taped over the wall switch and climbed inside."
+          },
+          {
+            "s": "Omar",
+            "t": "Pull him out now! Tape is NOT Lockout-Tagout—anyone could flip that breaker on."
+          },
+          {
+            "s": "Lina",
+            "t": "Walk me through exact LOTO before we clear the jam and bolt the guard."
+          },
+          {
+            "s": "Omar",
+            "t": "Isolate breaker power, snap on each worker's personal padlock and tag, bleed stored tension, and test dead."
+          },
+          {
+            "s": "Lina",
+            "t": "What about that cracked charger lead sitting beside the Zone D water puddle?"
+          },
+          {
+            "s": "Omar",
+            "t": "Quarantine it under PAT rules, route dry overhead leads, and verify the 30 mA RCD trip button works."
+          }
+        ],
+        "hunt": [
+          "Why did taping over Belt 3's switch fail LOTO rules?",
+          "What LOTO, PAT, and RCD checks did Omar enforce?"
+        ],
+        "clues": [
+          "LOTO Zero Energy: Isolate breaker, fit personal padlock + tag (1 per worker), bleed stored energy, and test dead.",
+          "Charger + shock defense: Fail/quarantine cracked cable via PAT, route overhead away from water, and test 30 mA RCD."
+        ]
       }
     },
     {
@@ -10091,39 +11103,30 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "2:13",
           "title": "What is ISO 14001 Environment Management Systems EMS training",
-          "youtubeId": "XDaNmdBPwqM"
+          "youtubeId": "XDaNmdBPwqM",
+          "prompts": [
+            "⬅️ Spot how ISO 14001 applies Plan-Do-Check-Act to cut waste, energy, and spill risks.",
+            "30s Check: Name 1 environmental Aspect and its matching Impact at Riyadh Hub."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "1:10",
           "title": "Hazardous Material Handling in the Workplace",
-          "youtubeId": "MZMO-G8tkYs"
+          "youtubeId": "MZMO-G8tkYs",
+          "prompts": [
+            "⬅️ Watch how hazardous waste drums are segregated, labeled, bunded, and manifested.",
+            "30s Check: Why can oily rags never go into general municipal cardboard skips?"
+          ]
         }
       ],
       "arabicGuide": {
         "bigIdea": "يتناول الدرس دورة التخطيط والتنفيذ والتحقق والتحسين (PDCA) وفق ISO 14001، والتمييز بين الجانب البيئي والأثر البيئي، وفرز النفايات الخطرة وتتبع بوليصة النقل حتى التخلص المرخص في مستودع الجبيل.",
         "points": [
-          {
-            "en": "ISO 14001 PDCA",
-            "ar": "دورة التحسين البيئي المستمر"
-          },
-          {
-            "en": "Environmental Aspect",
-            "ar": "الجانب البيئي (السبب)"
-          },
-          {
-            "en": "Environmental Impact",
-            "ar": "الأثر البيئي (النتيجة)"
-          },
-          {
-            "en": "Secondary Containment",
-            "ar": "حاجز الاحتواء الثانوي (110%)"
-          },
-          {
-            "en": "Waste Manifest",
-            "ar": "بيان تتبع النفايات الخطرة"
-          }
+          "الجانب البيئي (Aspect) هو نشاط المنشأة مثل غسيل المعدات، والأثر البيئي (Impact) هو النتيجة مثل تلوث المياه.",
+          "النفايات الخطرة تُفصل في حاويات موسومة فوق احتواء ثانوي بسعة 110% بعيداً عن مصارف الأمطار.",
+          "لا تغادر النفايات الخطرة الموقع إلا عبر ناقل مرخص من المركز الوطني لإدارة النفايات (MWAN) وببوليصة تتبع موقعة."
         ]
       },
       "stage1": {
@@ -10131,25 +11134,25 @@ export const CURRICULUM = {
         "hook": "An unmarked scrap truck pulls up to haul away twenty leaking lead-acid batteries for cash.",
         "pillars": [
           {
-            "title": "1. ISO 14001 PDCA",
-            "body": "Plan aspects and rules, Do site controls, Check audit data, Act to improve targets."
+            "title": "ISO 14001 PDCA",
+            "body": "Plan aspects and rules, Do site controls, Check audit data, Act to improve targets. Example: ISO 14001 PDCA cuts diesel idling and chemical waste."
           },
           {
-            "title": "2. Aspect vs Impact",
-            "body": "Aspect is what your site interacts with; impact is the change caused to air, soil, or water."
+            "title": "Aspect vs Impact",
+            "body": "Aspect is what your site interacts with; impact is the change caused to air, soil, or water. Example: Diesel leak = Aspect; polluted wadi groundwater = Impact."
           },
           {
-            "title": "3. Safe Segregation",
-            "body": "Keep waste oil, acids, batteries, and cardboard apart inside bunded, labeled zones."
+            "title": "Safe Segregation",
+            "body": "Keep waste oil, acids, batteries, and cardboard apart inside bunded, labeled zones. Example: Keep spent lead batteries, oil, and acids on separate bunds."
           },
           {
-            "title": "4. Waste Manifests",
-            "body": "Use MWAN-licensed haulers and archive signed disposal certificates for full traceability."
+            "title": "Waste Manifests",
+            "body": "Use MWAN-licensed haulers and archive signed disposal certificates for full traceability. Example: Archive MWAN hauler license + signed disposal manifest."
           }
         ],
         "lab": {
           "type": "eco_audit",
-          "title": "HSE Audit & System Check (L20)",
+          "title": "HSE Audit & System Check",
           "prompt": "Pick the strongest HSE/ISO decision for each site check:",
           "items": [
             {
@@ -10203,7 +11206,11 @@ export const CURRICULUM = {
               "why": "ISO 14001 uses the Act stage to turn audit trends into lasting root-cause improvements."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Compare Card 1 (ISO 14001 PDCA) and Card 2 (Aspect = Cause vs Impact = Change to Air/Soil/Water).",
+          "⬅️ Link Card 3 (Bunded Waste Segregation) to Card 4 (MWAN-Licensed Hauler & Signed Manifests)."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room: Jubail Eco-Audit Lab",
@@ -10211,7 +11218,7 @@ export const CURRICULUM = {
         "scenario": "Heavy coastal rain is forecast in two hours at Jubail Hazmat Depot, where waste manifests and wash-bay drains need review.",
         "controls": [
           {
-            "label": "1. Waste Manifest Mismatch The hauler's manifest lists 8 oil drums, yet 10 sit on the loading scale. What do you do?",
+            "label": "1. Manifest Count Mismatch — 8 listed vs 10 oil drums:",
             "opts": [
               "Hold load and fix manifest codes",
               "Ship ten drums and edit next week",
@@ -10220,7 +11227,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Stormwater Drain Shield Rainwater runoff approaches an open chemical wash bay near the sea culvert. First move?",
+            "label": "2. Storm Runoff Near Wash Bay — Protecting sea culvert:",
             "opts": [
               "Flush soap foam down the open pipe",
               "Place drain mats and pump waste out",
@@ -10229,7 +11236,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "3. PDCA Act Decision Three small drum leaks hit the same dock in Q3. Which ISO 14001 Act fix lasts?",
+            "label": "3. Three Q3 Dock Leaks — Lasting ISO 14001 Act fix:",
             "opts": [
               "Post stricter fine notices on bays",
               "Remove minor leaks from KPI charts",
@@ -10240,8 +11247,14 @@ export const CURRICULUM = {
         ],
         "brief": "Pick 1 best HSE action in each box:",
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Jubail Hazmat Depot.",
-        "trapNote": "Review the red switch for L20 and re-check the core safety hierarchy."
+        "goodOutcome": "Jubail Depot upholds ISO 14001 compliance by halting mismatched manifests, sealing storm culverts, and engineering out repeat leaks.",
+        "trapNote": "Releasing unmanifested hazardous drums or letting chemical wash water enter storm drains triggers severe environmental liability.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Jubail Hazmat Depot",
+          "Gate": "Gate 3 Waste Transfer",
+          "Target": "ISO 14001 & MWAN Manifest"
+        }
       },
       "liveJigsaw": {
         "title": "Leaking Corrosive Drum & Hauler Audit",
@@ -10256,7 +11269,7 @@ export const CURRICULUM = {
             "facts": [
               "Soil near the concrete edge is bubbling and sits eight meters from an open drain."
             ],
-            "spokenStarter": "Let us check L20 point 1 before approving this work.",
+            "spokenStarter": "Seal that open drain eight meters from bubbling soil:",
             "arHint": "منسق البيئة: الجانب البيئي هو النشاط والأثر هو الضرر الناتج عنه.",
             "stretchTrap": "Which statement correctly links an environmental aspect to its resulting impact?",
             "stretchAns": "Exhaust release is the operational aspect, while dirtier air is its environmental impact.",
@@ -10277,7 +11290,7 @@ export const CURRICULUM = {
             "facts": [
               "The hauler truck carries no MWAN license card, spill tray, or waste manifest pack."
             ],
-            "spokenStarter": "Let us check L20 point 2 before approving this work.",
+            "spokenStarter": "Refuse any waste truck lacking an MWAN license and:",
             "arHint": "مشرف النفايات: مرحلة التخطيط تحدد الجوانب والأهداف والقوانين.",
             "stretchTrap": "Which task belongs inside the Plan phase of an ISO 14001 management system?",
             "stretchAns": "Planning maps legal rules, significant aspects, and measurable environmental objectives first.",
@@ -10298,7 +11311,7 @@ export const CURRICULUM = {
             "facts": [
               "I spotted two empty overpack drums and one nitrile acid spill kit inside Bay 2."
             ],
-            "spokenStarter": "Let us check L20 point 3 before approving this work.",
+            "spokenStarter": "Deploy Bay 2's nitrile acid kit and overpack drums:",
             "arHint": "أمين المواد الخطرة: مرحلة التحسين تعالج أسباب تكرار التسربات.",
             "stretchTrap": "What action sits squarely in the Act stage of the ISO 14001 PDCA cycle?",
             "stretchAns": "Act closes performance gaps by improving processes based on Check-stage audit findings.",
@@ -10319,7 +11332,7 @@ export const CURRICULUM = {
             "facts": [
               "Any shipment leaving Jubail without signed manifests triggers an ISO 14001 Major NC."
             ],
-            "spokenStarter": "Let us check L20 point 4 before approving this work.",
+            "spokenStarter": "Shipping unmanifested waste triggers an ISO 14001:",
             "arHint": "مسؤول الامتثال: وثيقة التتبع تثبت التخلص القانوني السليم.",
             "stretchTrap": "Why must every hazardous waste shipment carry a completed waste manifest?",
             "stretchAns": "Signed manifests document cradle-to-grave custody from the depot to licensed treatment.",
@@ -10343,9 +11356,9 @@ export const CURRICULUM = {
         "mission": "A cracked corrosive drum leaks inside an unbunded yard corner while a contractor tries to load it onto an unlicensed pickup.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Separate environmental Aspects (causes) from Impacts (harm).",
+          "Store hazardous waste on 110% bunds for MWAN carriers.",
+          "Run ISO 14001 PDCA across routine and spill conditions."
         ]
       },
       "cases": [
@@ -10363,82 +11376,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "ISO 14001 PDCA Waste Plan (L20)",
-        "prompt": "Map 1 hazardous waste stream across Plan, Do, Check, and Act with its manifest rule.",
+        "title": "L20 ISO 14001 & MWAN Waste Plan",
+        "prompt": "Write 3–4 short sentences separating Aspect vs Impact and controlling hazardous waste from bund to manifest.",
         "formatRule": "4-box PDCA chart",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Contrast 1 environmental Aspect (cause) with its Impact (harm)",
+          "Segregate incompatible wastes inside covered 110% bunds",
+          "Release drums only to MWAN-licensed haulers with signed manifests"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Did I distinguish the operational Aspect from the environmental Impact?",
+          "Did I segregate hazardous waste on 110% secondary containment?",
+          "Did I track licensed MWAN carrier manifests from cradle to grave?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the L20 rule clearly to Jubail Hazmat Depot with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "ISO 14001, Aspect, Impact, Secondary Containment, MWAN, manifest",
+        "modelAnswer": "Under ISO 14001 at Jubail Depot, wash-bay oil runoff is the environmental Aspect while groundwater contamination is the Impact. Crews segregate spent oil, acid batteries, and solvent rags inside labeled drums on 110% secondary containment away from drains. Every hazardous drum leaves only with an MWAN-licensed carrier and signed chain-of-custody manifest.",
+        "whyWorks": "Clarifies ISO 14001 Aspect-vs-Impact logic and enforces cradle-to-grave Saudi MWAN hazardous waste control.",
+        "ccq": "In ISO 14001, is diesel exhaust emitted by yard trucks an environmental Aspect or an Impact?",
         "matchers": []
       },
-      "projectMilestone": "Zone D — Hazmat Drum & ISO 14001 Control: Design secondary containment, waste labeling, SDS/eye-wash checks, and manifest tracking for Zone D's leaking drum.",
+      "projectMilestone": {
+        "tag": "Week 11A • Zone D Eco",
+        "title": "Milestone 20: ISO 14001 & MWAN Waste Chain",
+        "instructions": "Complete Zone D's environmental control plan: 110% bund, drain seal, segregation, and MWAN manifest trail."
+      },
       "arenaItems": [
         {
           "id": "L20_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #1",
-          "stem": "Which statement correctly links an environmental aspect to its resulting impact?",
+          "stem": "An unlicensed driver dumps a depot's oily sludge into a dry desert wadi. Who shares legal liability?",
           "options": [
-            "Diesel smoke lowers urban air grade",
-            "Dirty urban air creates diesel fuel",
-            "Clean rainwater causes oily puddles",
-            "Paper manifests halt drum corrosion"
+            "Nearby retail shoppers",
+            "Weather forecast desk",
+            "The waste-generating hub",
+            "Tire manufacturer firm"
           ],
-          "ans": 0,
-          "rationale": "Exhaust release is the operational aspect, while dirtier air is its environmental impact."
+          "ans": 2,
+          "rationale": "Under cradle-to-grave duty of care, the waste generator remains liable when using unlicensed haulers."
         },
         {
           "id": "L20_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #2",
-          "stem": "Which task belongs inside the Plan phase of an ISO 14001 management system?",
+          "stem": "Delivery trucks idling engines for two hours at loading bays represent which ISO 14001 term?",
           "options": [
-            "Review weekly dock housekeeping logs",
-            "Map waste aspects and set targets",
-            "Contain an active battery acid leak",
-            "Verify monthly waste haul invoices"
+            "Environmental aspect",
+            "Worker medical claim",
+            "Machine interlock guard",
+            "Financial audit balance"
           ],
-          "ans": 1,
-          "rationale": "Planning maps legal rules, significant aspects, and measurable environmental objectives first."
+          "ans": 0,
+          "rationale": "Idling truck exhaust is an operational activity interacting with air—an environmental Aspect."
         },
         {
           "id": "L20_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #3",
-          "stem": "What action sits squarely in the Act stage of the ISO 14001 PDCA cycle?",
+          "stem": "Follow the Waste Hierarchy from greenest to last resort for clean wooden shipping pallets:",
           "options": [
-            "Print new policy bay gate signs",
-            "Run unscheduled tank rinse cycles",
-            "Improve controls after trend audits",
-            "Count empty pallets in Storage Bay"
+            "Burn open in yard pit",
+            "Bury mixed in landfill",
+            "Crush into hazmat drum",
+            "Reuse pallets on routes"
           ],
-          "ans": 2,
-          "rationale": "Act closes performance gaps by improving processes based on Check-stage audit findings."
+          "ans": 3,
+          "rationale": "Direct reuse sits near the top of the Waste Hierarchy above recycling, energy recovery, and disposal."
         },
         {
           "id": "L20_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #4",
-          "stem": "Why must every hazardous waste shipment carry a completed waste manifest?",
+          "stem": "Why must outdoor chemical bunds have roofs or rain covers in coastal ports?",
           "options": [
-            "To reduce fuel tax on cargo trucks",
-            "To clear highway toll gates faster",
-            "To waive quarterly drum leak checks",
-            "To track legal disposal end to end"
+            "Hides rust from drones",
+            "Stops rain filling bund",
+            "Warms drums above 50C",
+            "Blocks GHS label view"
           ],
-          "ans": 3,
-          "rationale": "Signed manifests document cradle-to-grave custody from the depot to licensed treatment."
+          "ans": 1,
+          "rationale": "Rainwater filling an uncovered bund steals its 110% containment capacity and creates contaminated runoff."
         },
         {
           "id": "L20_Q5",
@@ -10541,18 +11558,55 @@ export const CURRICULUM = {
         "Knows why manifests protect the site"
       ],
       "corridorHub": "Jubail Hazmat Depot",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 23 slides",
+      "ramadanNote": "60 min • 23 slides",
       "isRamadanDefault": false,
       "slideCount": 23,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "L20 Brief",
+        "title": "Rejecting an Unlicensed Waste Hauler in Jubail",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Khaled (Env. Coordinator)",
+          "Maha (Yard Supervisor)"
         ],
-        "turns": []
+        "voices": [
+          "Charon",
+          "Zephyr"
+        ],
+        "turns": [
+          {
+            "s": "Maha",
+            "t": "Khaled, a cheap scrap truck arrived at Jubail Gate 3 offering to haul our spent acid and oil drums."
+          },
+          {
+            "s": "Khaled",
+            "t": "Check his license first—does he hold an active MWAN hazardous-waste permit and manifest?"
+          },
+          {
+            "s": "Maha",
+            "t": "No permit and zero manifest! He said once he leaves our gate, it is not our problem."
+          },
+          {
+            "s": "Khaled",
+            "t": "Dead wrong. Under Saudi environmental law and ISO 14001, cradle-to-grave duty stays with our depot."
+          },
+          {
+            "s": "Maha",
+            "t": "In ISO 14001 language, what is our drum storage leak versus soil contamination?"
+          },
+          {
+            "s": "Khaled",
+            "t": "Leaking storage is the environmental Aspect; polluted soil or groundwater is the Impact. Refuse that truck!"
+          }
+        ],
+        "hunt": [
+          "Why did Khaled refuse the cheap scrap hauler at Jubail Gate 3?",
+          "How did Khaled distinguish an ISO 14001 environmental Aspect from its Impact?"
+        ],
+        "clues": [
+          "Cradle-to-grave rule: Hazardous waste leaves only with MWAN-licensed haulers and signed disposal manifests.",
+          "Aspect vs Impact: Leaking chemical storage = Aspect (cause); polluted soil or groundwater = Impact (harm)."
+        ]
       }
     },
     {
@@ -10572,39 +11626,30 @@ export const CURRICULUM = {
           "slide": 7,
           "duration": "1:40",
           "title": "Environmental aspects and impacts | ISO 14001:2026",
-          "youtubeId": "lMXeibaDrts"
+          "youtubeId": "lMXeibaDrts",
+          "prompts": [
+            "⬅️ Review how ISO 14001 evaluates normal, abnormal, and emergency environmental impacts.",
+            "30s Check: Give 1 emergency AIE impact if a battery fire hits Zone D."
+          ]
         },
         {
           "slot": 2,
           "slide": 11,
           "duration": "2:55",
           "title": "Why Supply Chain and ESG Compliance are critical in 2024",
-          "youtubeId": "REvDJyU55Ho"
+          "youtubeId": "REvDJyU55Ho",
+          "prompts": [
+            "⬅️ Spot why global supply-chain clients audit ESG metrics before signing multi-year contracts.",
+            "30s Check: Match 1 KSA FastBox upgrade each to E, S, and G."
+          ]
         }
       ],
       "arabicGuide": {
         "bigIdea": "تربط جلسة المراجعة النهائية وحدات 6 إلى 11 في عرض استشاري عملي لمستودع الرياض الذكي: معايير الحوكمة والبيئة والمجتمع (ESG)، تقييم الأثر البيئي للحوادث (AIE)، وترتيب أولويات الإصلاح للعرض أمام الإدارة.",
         "points": [
-          {
-            "en": "ESG",
-            "ar": "المعايير البيئية والاجتماعية والحوكمة"
-          },
-          {
-            "en": "AIE",
-            "ar": "الأثر البيئي للحادث"
-          },
-          {
-            "en": "Executive Pitch",
-            "ar": "عرض تنفيذي مختصر لصناع القرار"
-          },
-          {
-            "en": "Integrated System",
-            "ar": "نظام متكامل للسلامة والبيئة"
-          },
-          {
-            "en": "Vision 2030",
-            "ar": "رؤية المملكة 2030 للاستدامة"
-          }
+          "يبدأ العرض التنفيذي بمعالجة المخاطر الحرجة (15–25) التي تهدد الأرواح بحلول هندسية تتجاوز الاكتفاء بـ PPE.",
+          "تقييم الأثر البيئي للحوادث (AIE) يفحص مسارات تلوث الهواء والتربة ومصارف المياه فور وقوع أي تسرب.",
+          "تقارير ESG تربط الأداء البيئي ورعاية العمال والحوكمة الشفافة بمتطلبات مناقصات رؤية السعودية 2030."
         ]
       },
       "stage1": {
@@ -10612,25 +11657,25 @@ export const CURRICULUM = {
         "hook": "The CEO of KSA FastBox gives you 5 minutes to defend your safety budget for Zones A through D.",
         "pillars": [
           {
-            "title": "1. ESG in Logistics",
-            "body": "Pair clean energy (E), worker welfare (S), and honest audit governance (G)."
+            "title": "ESG in Logistics",
+            "body": "Pair clean energy (E), worker welfare (S), and honest audit governance (G). Example: Solar LEDs (E), 46°C heat care (S), honest TRIR audits (G)."
           },
           {
-            "title": "2. AIE Checks",
-            "body": "After every crash or leak, measure harm to air, soil, water, and nearby wildlife."
+            "title": "AIE Checks",
+            "body": "After every crash or leak, measure harm to air, soil, water, and nearby wildlife. Example: Battery fire AIE checks toxic smoke and wash-water runoff."
           },
           {
-            "title": "3. Winning Pitch Flow",
-            "body": "Lead with risk data, show quick wins, state costed fixes, and lock owners plus dates."
+            "title": "Winning Pitch Flow",
+            "body": "Lead with risk data, show quick wins, state costed fixes, and lock owners plus dates. Example: 5 slides: Risks → 5×5 Scores → Controls → CAPA Owners → ROI/ESG."
           },
           {
-            "title": "4. Units 6–11 Link",
-            "body": "Connect PTW, culture, KPIs, audits, fire/LOTO, and ISO 14001 into one live system."
+            "title": "Units 6–11 Link",
+            "body": "Connect PTW, culture, KPIs, audits, fire/LOTO, and ISO 14001 into one live system. Example: PTW + Just Culture + TRIR/CAPA + LOTO + ISO 14001 unite."
           }
         ],
         "lab": {
           "type": "hazard_matrix",
-          "title": "5x5 Risk Priority Triage (R02)",
+          "title": "5x5 Risk Priority Triage",
           "prompt": "Score each warehouse hazard by choosing its right Risk Band (L × S):",
           "items": [
             {
@@ -10664,7 +11709,11 @@ export const CURRICULUM = {
               "why": "Score 16 is High because sparks near vapor and brush can ignite a toxic outdoor fire."
             }
           ]
-        }
+        },
+        "visualPrompts": [
+          "⬅️ Connect Card 1 (E-S-G Pillars) and Card 2 (AIE Air/Soil/Water Review) to Saudi Vision 2030 tenders.",
+          "⬅️ Trace Card 3 (5-Slide CEO Pitch Flow) and Card 4 (Units 6–11 System Link) for your 20-mark defense."
+        ]
       },
       "aiSim": {
         "title": "HSE Control Room: Boardroom Pitch Sim",
@@ -10672,7 +11721,7 @@ export const CURRICULUM = {
         "scenario": "KSA FastBox's board reviews your 4-zone Riyadh Smart Fulfillment Hub report and asks how safety links to ESG targets.",
         "controls": [
           {
-            "label": "1. ESG Leading Indicator The CFO asks for one forward-looking ESG metric for next quarter. Which fits best?",
+            "label": "1. Forward ESG Metric — Best leading indicator for CFO:",
             "opts": [
               "Total fines paid three years ago",
               "Final lawsuit counts from last May",
@@ -10681,7 +11730,7 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. AIE Scope After Burst A reach-truck hose bursts outdoors, spraying 40L of hydraulic oil. What defines AIE?",
+            "label": "2. 40 L Outdoor Oil Burst — Defining full AIE scope:",
             "opts": [
               "Soil, drain, and air harm created",
               "Cost of repairing rubber hose ends",
@@ -10690,7 +11739,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Pitch Sequencing Choice You have five minutes with the CEO. How should you order Zones A–D in your pitch?",
+            "label": "3. Five-Minute CEO Pitch — Ordering Zones A–D fixes:",
             "opts": [
               "Read raw policy clauses verbatim",
               "Lead with critical life-risk fixes",
@@ -10701,8 +11750,14 @@ export const CURRICULUM = {
         ],
         "brief": "Pick 1 best HSE action in each box:",
         "baselineLabel": "Reactive fixes & compliance gaps",
-        "goodOutcome": "3/3 right! Solid HSE control decisions at Riyadh Smart Fulfillment Hub.",
-        "trapNote": "Review the red switch for R02 and re-check the core safety hierarchy."
+        "goodOutcome": "Riyadh Hub unites leading ESG metrics, thorough air-soil-water AIE reviews, and risk-prioritized 5×5 CAPA investments.",
+        "trapNote": "Pitching low-risk cosmetic fixes ahead of life-critical hazards or ignoring drain runoff weakens executive and regulator trust.",
+        "simType": "hse_control_room",
+        "briefMeta": {
+          "Hub": "Riyadh Smart Hub",
+          "Format": "20-Mark CEO Pitch (0T/20P)",
+          "Target": "ESG, AIE & Units 6–11"
+        }
       },
       "liveJigsaw": {
         "title": "FastBox Executive Pitch Rehearsal",
@@ -10717,7 +11772,7 @@ export const CURRICULUM = {
             "facts": [
               "The board wants proof that audit findings reach directors without hiding red flags."
             ],
-            "spokenStarter": "Let us check R02 point 1 before approving this work.",
+            "spokenStarter": "Strong ESG Governance requires transparent board reporting:",
             "arHint": "مستشار الحوكمة: الشفافية والتدقيق المستقل يمثلان حرف G في ESG.",
             "stretchTrap": "Which workplace practice fits squarely under the Governance pillar of ESG?",
             "stretchAns": "Transparent reporting and independent oversight demonstrate strong corporate governance.",
@@ -10738,7 +11793,7 @@ export const CURRICULUM = {
             "facts": [
               "Zone D's leaking drum and outdoor diesel bays need rapid AIE drain checks."
             ],
-            "spokenStarter": "Let us check R02 point 2 before approving this work.",
+            "spokenStarter": "Run immediate AIE air-soil-drain checks on Zone D:",
             "arHint": "أخصائي البيئة: افحص الهواء والتربة والصرف فور وقوع أي تسرب.",
             "stretchTrap": "Which check leads an Accident Environmental Impact review after a fuel burst?",
             "stretchAns": "AIE assesses how an incident spreads pollutants into soil, water, air, and local habitats.",
@@ -10759,7 +11814,7 @@ export const CURRICULUM = {
             "facts": [
               "Our TRIR fell slightly, yet zero night-shift safety walks happened all quarter."
             ],
-            "spokenStarter": "Let us check R02 point 3 before approving this work.",
+            "spokenStarter": "Pair lagging TRIR with active night-shift safety walks:",
             "arHint": "محلل المؤشرات: اربط المعدلات المتأخرة بفحوصات وقائية نشطة.",
             "stretchTrap": "A hub tracks TRIR only. Which active partner metric improves risk insight?",
             "stretchAns": "Pairing lagging injury rates with active checks reveals hazards before harm occurs.",
@@ -10780,7 +11835,7 @@ export const CURRICULUM = {
             "facts": [
               "During yesterday's Zone B hot-work check, wind blew sparks toward open wrap rolls."
             ],
-            "spokenStarter": "Let us check R02 point 4 before approving this work.",
+            "spokenStarter": "Revoke Zone B hot work whenever wind blows sparks near:",
             "arHint": "مسؤول التصاريح والحريق: الغِ تصريح العمل الساخن فوراً عند ظهور خطر جديد.",
             "stretchTrap": "What event demands immediate revocation of an active hot-work permit in Zone B?",
             "stretchAns": "Changed site conditions such as drifting sparks break permit controls and require work stoppage.",
@@ -10804,9 +11859,9 @@ export const CURRICULUM = {
         "mission": "Your final consulting team prepares the 20-mark practical presentation for KSA FastBox covering Zones A–D, ESG, and AIE.",
         "paperGoal": "Write 3 short HSE sentences on blank A4 paper.",
         "phrases": [
-          "Stop and check the hazard before we start.",
-          "Let us pick a control above PPE first.",
-          "Who owns the action and what is the deadline?"
+          "Rank High-Risk 15–25 life threats first with owners and SAR costs.",
+          "Run AIE checks across air, soil, and storm drains after leaks.",
+          "Report honest E, S, and G metrics aligned with Vision 2030."
         ]
       },
       "cases": [
@@ -10824,82 +11879,86 @@ export const CURRICULUM = {
         }
       ],
       "deliverable": {
-        "title": "Final Consultant Pitch Deck (R02)",
-        "prompt": "Finalize a 5-slide executive summary covering Zones A–D, AIE, ESG KPIs, and owners.",
+        "title": "R02 Executive ESG, AIE & Turnaround Pitch",
+        "prompt": "Write a 3–4 sentence CEO pitch summary uniting top 5×5 fixes, AIE drain protection, and E-S-G metrics.",
         "formatRule": "5-slide pitch + Q&A",
         "checkpoints": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Prioritize life-critical High-Risk hazards above PPE fixes",
+          "Include Accident Environmental Impact (air, soil, drain) controls",
+          "Link 1 Environmental, 1 Social, and 1 Governance KPI to owners"
         ],
         "selfChecks": [
-          "Names the main HSE hazard clearly.",
-          "Applies the exact lesson rule.",
-          "Includes owner and deadline."
+          "Did I fix critical Zone B/D life hazards above PPE first?",
+          "Did I cover Accident Environmental Impact across air, soil, and drains?",
+          "Did I assign owners to 1 Environmental, 1 Social, and 1 Governance KPI?"
         ],
-        "keywords": "hazard, control, audit, owner",
-        "modelAnswer": "Apply the R02 rule clearly to Riyadh Smart Fulfillment Hub with an owner and due date.",
-        "whyWorks": "Meets all practical safety checkpoints clearly.",
-        "ccq": "Check your answer against all 3 checkpoints before wrapping up.",
+        "keywords": "AIE, ESG, 5x5 Risk Matrix, LOTO, Fire Exit, MWAN, TRIR, CAPA",
+        "modelAnswer": "Phase 1 immediately eliminates KSA FastBox critical 5×5 risks: installing Zone D push-bar fire exits, personal LOTO + 30 mA RCDs, and certified man-cages in Zone B. After Zone D’s oil leak, our Accident Environmental Impact plan seals storm drains, excavates contaminated soil, and logs MWAN manifests. Monthly board reporting tracks E (solar/waste diversion), S (heat-rest compliance & TRIR), and G (unannounced night audits & 100% CAPA verification) for Vision 2030 tenders.",
+        "whyWorks": "Brings together risk-ranked life safety, multi-pathway AIE response, and transparent E-S-G governance.",
+        "ccq": "Which ESG pillar covers publishing unedited night-shift safety audit findings to the board?",
         "matchers": []
       },
-      "projectMilestone": "All Zones (A–D) — Capstone Defense Submission: Deliver the Junior HSE Consultant Challenge pitch for KSA FastBox Logistics (100% Practical, 20 marks).",
+      "projectMilestone": {
+        "tag": "Week 11B • 20-Mark Defense",
+        "title": "Capstone Defense: Junior HSE Consultant Pitch (0T/20P)",
+        "instructions": "Present your 5-slide Riyadh Hub turnaround (5 Hazards, 5×5 Matrix, Hierarchy Controls, CAPA & ESG) and defend Q&A."
+      },
       "arenaItems": [
         {
           "id": "R02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 6–11 • Final Review & Pitch • ROUND #1",
-          "stem": "Which workplace practice fits squarely under the Governance pillar of ESG?",
+          "stem": "Shaded summer rest tents, fair overtime caps, and zero-harm training strengthen which ESG pillar?",
           "options": [
-            "Publishing honest audit gap reports",
-            "Installing LED lamps in high bays",
-            "Replacing diesel vans with EV units",
-            "Adding cooling fans at dock gates"
+            "Raw carbon tax offset",
+            "Social worker welfare",
+            "Board share dividend",
+            "Customs tariff code"
           ],
-          "ans": 0,
-          "rationale": "Transparent reporting and independent oversight demonstrate strong corporate governance."
+          "ans": 1,
+          "rationale": "Worker health, heat protection, and fair labor conditions sit at the heart of the Social pillar of ESG."
         },
         {
           "id": "R02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 6–11 • Final Review & Pitch • ROUND #2",
-          "stem": "Which check leads an Accident Environmental Impact review after a fuel burst?",
+          "stem": "Firefighters spray foam on a burning chemical pallet near storm drains. Which AIE threat needs fast blocking?",
           "options": [
-            "Reviewing past shift overtime logs",
-            "Checking air, soil, and drain paths",
-            "Counting late parcel delivery fees",
-            "Testing forklift brake pad wear"
+            "Office printer toner",
+            "Forklift seat fabric",
+            "Muster badge lanyard",
+            "Toxic firewater runoff"
           ],
-          "ans": 1,
-          "rationale": "AIE assesses how an incident spreads pollutants into soil, water, air, and local habitats."
+          "ans": 3,
+          "rationale": "Contaminated firefighting runoff carries dissolved toxins straight into storm drains and groundwater unless dammed."
         },
         {
           "id": "R02_Q3",
           "kind": "CASE_BLITZ",
           "tag": "Units 6–11 • Final Review & Pitch • ROUND #3",
-          "stem": "A hub tracks TRIR only. Which active partner metric improves risk insight?",
+          "stem": "A contractor asks to weld overhead racks while battery charging and acid cleanup run below. Right PTW call?",
           "options": [
-            "Annual worker uniform expense rates",
-            "Quarterly lost-time injury averages",
-            "Percent of completed safety walks",
-            "Total workers' comp payout amounts"
+            "Hold due SIMOPS clash",
+            "Approve verbal start",
+            "Waive fire watch guy",
+            "Skip LOTO isolation"
           ],
-          "ans": 2,
-          "rationale": "Pairing lagging injury rates with active checks reveals hazards before harm occurs."
+          "ans": 0,
+          "rationale": "Welding sparks above charging hydrogen/acid bays create an extreme SIMOPS explosion risk requiring a hard hold."
         },
         {
           "id": "R02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 6–11 • Final Review & Pitch • ROUND #4",
-          "stem": "What event demands immediate revocation of an active hot-work permit in Zone B?",
+          "stem": "Publishing inflated recycling numbers on a logistics website without waste manifests is which ESG failure?",
           "options": [
-            "Clear calm weather at loading dock",
-            "Radio handover between shift leads",
-            "Welder wearing a dark visor shield",
-            "Sparks drifting toward pallet wrap"
+            "Verified ISO assurance",
+            "Just Culture coaching",
+            "Deceptive greenwashing",
+            "Proactive CAPA audit"
           ],
-          "ans": 3,
-          "rationale": "Changed site conditions such as drifting sparks break permit controls and require work stoppage."
+          "ans": 2,
+          "rationale": "Claiming sustainability gains without auditable manifest data is greenwashing that destroys Governance trust."
         },
         {
           "id": "R02_Q5",
@@ -11002,18 +12061,55 @@ export const CURRICULUM = {
         "Can connect ISO 45001 and ISO 14001"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "90 min • 25 slides",
+      "ramadanNote": "60 min • 25 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
       "recommendedArena": "BLITZ",
       "audioMeta": {
-        "title": "R02 Brief",
+        "title": "CEO Pitch Rehearsal: Riyadh Hub Turnaround",
         "speakers": [
-          "Tariq (HSE Lead)",
-          "Noura (Trainee)"
+          "Tariq (CEO Panelist)",
+          "Noura (Junior HSE Consultant)"
         ],
-        "turns": []
+        "voices": [
+          "Orus",
+          "Kore"
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, you have five minutes to pitch your KSA FastBox turnaround across Zones A to D. Go!"
+          },
+          {
+            "s": "Noura",
+            "t": "We scored our top five hazards on the 5-by-5 matrix—starting with Zone B's 4-meter fork lift and Zone D's padlocked exit."
+          },
+          {
+            "s": "Tariq",
+            "t": "How do your fixes move beyond cheap PPE and protect us from environmental damage?"
+          },
+          {
+            "s": "Noura",
+            "t": "We use MEWP platforms, LOTO + PUWER guards, shaded Zone A cooling, panic push-bars, and 110-percent bunds."
+          },
+          {
+            "s": "Tariq",
+            "t": "Our Vision 2030 investors also review ESG and Accident Environmental Impact—how do we prove progress?"
+          },
+          {
+            "s": "Noura",
+            "t": "We run AIE drain-and-air checks, rooftop solar + MWAN manifests for E, heat welfare for S, and audited TRIR for G!"
+          }
+        ],
+        "hunt": [
+          "Which two critical High-Risk hazards did Noura prioritize first in her 5-minute CEO pitch?",
+          "How did Noura connect E, S, and G plus Accident Environmental Impact (AIE) to Vision 2030?"
+        ],
+        "clues": [
+          "Top priorities: Zone B worker standing 4 m high on forks + Zone D padlocked fire exit & unguarded/corrosive hazards.",
+          "ESG + AIE proof: AIE checks air/soil/drains; Solar + MWAN manifests (E), heat welfare (S), and audited TRIR/CAPA (G)."
+        ]
       }
     }
   ]

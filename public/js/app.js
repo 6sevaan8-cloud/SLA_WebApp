@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=35';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=43';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=42';
+} from './course-loader.js?v=43';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=32';
+} from './views-home.js?v=43';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=32';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=32';
-import { renderAdminPanelHtml } from './views-admin.js?v=32';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=32';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=32';
+} from './views-roster.js?v=43';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=43';
+import { renderAdminPanelHtml } from './views-admin.js?v=43';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=43';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=43';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=32';
+} from './mixer-engine.js?v=43';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=32';
+} from './firebase-config.js?v=43';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=42';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=35';
+} from './views-shift.js?v=43';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=43';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=32';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=42';
+} from './views-extra-time.js?v=43';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=43';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=42';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=42';
+} from './collab-engine.js?v=43';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=43';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -3733,6 +3733,12 @@ window.AIS = {
         delete state.localUi[k];
       }
     });
+    Object.keys(state.labState || {}).forEach((k) => {
+      if (k.startsWith(`jg_`) && k.includes(sc)) {
+        delete state.labState[k];
+      }
+    });
+    persistLocal();
     playTone('ok');
     render();
   },
@@ -4474,10 +4480,11 @@ window.AIS = {
 
   async submitTeacherProjectGrade() {
     if (!state.isTeacher || !state.activeProject) return;
+    const isHse = String(state.activeCourse || '').toUpperCase() === 'HSE215';
     const p1 = Math.max(0, Math.min(5, Number(document.getElementById('gr_p1')?.value || 0)));
-    const p2 = Math.max(0, Math.min(6, Number(document.getElementById('gr_p2')?.value || 0)));
+    const p2 = Math.max(0, Math.min(isHse ? 5 : 6, Number(document.getElementById('gr_p2')?.value || 0)));
     const p3 = Math.max(0, Math.min(5, Number(document.getElementById('gr_p3')?.value || 0)));
-    const p4 = Math.max(0, Math.min(4, Number(document.getElementById('gr_p4')?.value || 0)));
+    const p4 = Math.max(0, Math.min(isHse ? 5 : 4, Number(document.getElementById('gr_p4')?.value || 0)));
     const feedback = (document.getElementById('gr_fb')?.value || '').slice(0, 600);
     await updateDoc(doc(db, 'projects', state.activeProject.squadId), {
       rubricGrade: { p1, p2, p3, p4, total: p1 + p2 + p3 + p4, feedback },

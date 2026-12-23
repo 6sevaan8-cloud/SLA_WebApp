@@ -6,7 +6,7 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=32';
+} from './course-loader.js?v=43';
 
 function esc(s) {
   return String(s ?? '')
@@ -35,9 +35,16 @@ export function getActiveCourseTools() {
 export function computeProjectRoi(projectDoc) {
   const cur = getCurriculum();
   const scen =
-    cur.projectScenarios.find((s) => s.id === projectDoc?.scenarioId) ||
-    cur.projectScenarios[0];
-  const base = scen.baseline;
+    (cur?.projectScenarios || []).find((s) => s.id === projectDoc?.scenarioId) ||
+    (cur?.projectScenarios || [])[0] || {
+      id: 'ZONE_A',
+      title: 'Site Case',
+      hub: 'Saudi Logistics Hub',
+      painSummary: '',
+      suggestedColumns: 'Item | Score | Control | Owner',
+      suggestedRisk: ''
+    };
+  const base = scen.baseline || { minsPerCase: 32, errorPct: 18.0, weeklyCases: 85, monthlySarRisk: 70000 };
 
   const p1 = projectDoc?.part1 || {};
   const p2 = projectDoc?.part2 || {};
@@ -1205,23 +1212,24 @@ export function renderProjectStudioHtml(state) {
   const CURRICULUM = getCurriculum();
   const COURSE_TOOLS = getProjectTools();
   const courseCode = CURRICULUM?.courseCode || 'AIS215';
+  const isHse = courseCode === 'HSE215';
   if (!proj) {
     return `
       <div class="card hero" style="padding:18px 20px;">
-        <h1 style="margin:0 0 4px;font-size:1.4rem;">🏗️ ${esc(courseCode)} Team Project</h1>
+        <h1 style="margin:0 0 4px;font-size:1.4rem;">🏗️ ${esc(courseCode)} ${isHse ? 'Practical Project (Solo &amp; Team Ready)' : 'Team Project'}</h1>
         <p style="margin:0;color:#CBD5E1;font-size:0.9rem;">
-          20 Marks (100% Practical) &bull; Pick 1 case, build 4 parts, talk for 5 minutes.
+          20 Marks (100% Practical: 0T / 20P) &bull; ${isHse ? 'Audit Riyadh Hub Zones A–D, score 5×5 risks, build 5 slides, and defend to the CEO.' : 'Pick 1 case, build 4 parts, talk for 5 minutes.'}
         </p>
       </div>
       ${renderProjectGuideCardHtml(state, courseCode)}
       ${teacherOverviewHtml}
       <div class="grid-2">
         <div class="card accent-cyan">
-          <div class="kicker">START A NEW PROJECT TEAM</div>
-          <h2 style="margin:4px 0 8px;">Create Your Team Space</h2>
-          <label class="field-label">Team Name</label>
-          <input id="newSquadName" class="input" type="text" placeholder="e.g., Jeddah Cold-Route Team">
-          <label class="field-label" style="margin-top:10px;">Choose 1 Saudi Logistics Problem</label>
+          <div class="kicker">${isHse ? 'START SOLO OR TEAM WORKSPACE' : 'START A NEW PROJECT TEAM'}</div>
+          <h2 style="margin:4px 0 8px;">${isHse ? 'Create Your HSE Consultant Space' : 'Create Your Team Space'}</h2>
+          <label class="field-label">${isHse ? 'Consultant / Team Name' : 'Team Name'}</label>
+          <input id="newSquadName" class="input" type="text" placeholder="${isHse ? 'e.g., Riyadh Zone A–D HSE Consultants' : 'e.g., Jeddah Cold-Route Team'}">
+          <label class="field-label" style="margin-top:10px;">${isHse ? 'Choose Primary Focus Zone (A–D)' : 'Choose 1 Saudi Logistics Problem'}</label>
           <select id="newSquadScenario" class="select">
             ${CURRICULUM.projectScenarios
               .map((s) => `<option value="${esc(s.id)}">${esc(s.hub)} — ${esc(s.title)}</option>`)
@@ -1337,54 +1345,54 @@ export function renderProjectStudioHtml(state) {
           .join('')}
       </div>
       <div style="margin-top:10px;padding:10px 12px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:8px;font-size:0.88rem;">
-        <strong>The Problem:</strong> ${esc(roi.scen.painSummary)}
+        <strong>${isHse ? 'Zone Hazards to Audit:' : 'The Problem:'}</strong> ${esc(roi.scen.painSummary || roi.scen.summary || '')}
       </div>
     </div>
 
-    <!-- PART 1 (5 MARKS • WEEK 4 / L08) -->
+    <!-- PART 1 -->
     <div class="card accent-cyan">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker">PART 1 OF 4 &bull; 5 MARKS (WEEK 4 / L08)</div>
-          <h2 style="margin:2px 0 6px;">1. Slow Old Job, Table Columns &amp; Safety Risk</h2>
+          <div class="kicker">PART 1 OF 4 &bull; 5 MARKS</div>
+          <h2 style="margin:2px 0 6px;">${isHse ? '1. Spot 5 Hazards Across Riyadh Hub Zones (A–D)' : '1. Slow Old Job, Table Columns &amp; Safety Risk'}</h2>
         </div>
         ${p1.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p1.lastEditedBy)}</span>` : ''}
       </div>
       <div class="grid-2">
         <div>
-          <label class="field-label">What Slow Job Happens Today? (2–3 short sentences)</label>
-          <textarea id="p1_slowTask" class="textarea" placeholder="Write what workers do by hand today and why it is slow...">${esc(p1.slowTask || '')}</textarea>
-          <label class="field-label" style="margin-top:10px;">Clean Table Columns You Need</label>
-          <input id="p1_columns" class="input" type="text" value="${esc(p1.dataColumns || roi.scen.suggestedColumns)}">
-          <label class="field-label" style="margin-top:10px;">1 Safety or Privacy Risk + Fix</label>
-          <input id="p1_risk" class="input" type="text" placeholder="e.g., Hide customer IDs and never share private bank numbers" value="${esc(p1.privacyRisk || '')}">
+          <label class="field-label">${isHse ? 'Site Audit Summary &amp; Top Hazards (across >= 3 HSE topics)' : 'What Slow Job Happens Today? (2–3 short sentences)'}</label>
+          <textarea id="p1_slowTask" class="textarea" placeholder="${isHse ? 'Summarize the 5 distinct hazards spotted across Zones A–D and who faces harm...' : 'Write what workers do by hand today and why it is slow...'}">${esc(p1.slowTask || '')}</textarea>
+          <label class="field-label" style="margin-top:10px;">${isHse ? 'Risk Register Columns' : 'Clean Table Columns You Need'}</label>
+          <input id="p1_columns" class="input" type="text" value="${esc(p1.dataColumns || roi.scen.suggestedColumns || '')}">
+          <label class="field-label" style="margin-top:10px;">${isHse ? 'Immediate Stop-Work / Prohibition Hazard + Fix' : '1 Safety or Privacy Risk + Fix'}</label>
+          <input id="p1_risk" class="input" type="text" placeholder="${isHse ? 'e.g., Halt 4 m fork-riding in Zone B &amp; remove padlocked exit chain in Zone D' : 'e.g., Hide customer IDs and never share private bank numbers'}" value="${esc(p1.privacyRisk || '')}">
         </div>
         <div>
-          <label class="field-label">4 "Before" Steps (How Staff Do It Slowly Today)</label>
+          <label class="field-label">${isHse ? '4 Key Zone Hazards &amp; Exact Locations (Zones A–D)' : '4 "Before" Steps (How Staff Do It Slowly Today)'}</label>
           ${[0, 1, 2, 3]
             .map(
               (idx) => `
-            <input id="p1_bstep_${idx}" class="input" style="margin-bottom:8px;" type="text" placeholder="Old Step ${idx + 1}..." value="${esc((p1.beforeSteps || [])[idx] || '')}">
+            <input id="p1_bstep_${idx}" class="input" style="margin-bottom:8px;" type="text" placeholder="${isHse ? `Hazard ${idx + 1} + Zone (A/B/C/D)...` : `Old Step ${idx + 1}...`}" value="${esc((p1.beforeSteps || [])[idx] || '')}">
           `
             )
             .join('')}
-          <div style="font-size:0.82rem;color:var(--muted);">💡 Safety hint: <em>${esc(roi.scen.suggestedRisk)}</em></div>
+          <div style="font-size:0.82rem;color:var(--muted);">💡 ${isHse ? 'Priority HSE clue' : 'Safety hint'}: <em>${esc(roi.scen.suggestedRisk || '')}</em></div>
         </div>
       </div>
       <button class="btn cyan" style="margin-top:10px;" onclick="window.AIS.saveProjectPart1()">💾 Save Part 1</button>
     </div>
 
-    <!-- PART 2 (6 MARKS • WEEK 9 / L13) -->
+    <!-- PART 2 -->
     <div class="card accent-ok">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker" style="color:var(--ok);">PART 2 OF 4 &bull; 6 MARKS (WEEK 9 / L13)</div>
-          <h2 style="margin:2px 0 6px;">2. New 4-Step "After" Workflow (No Coding)</h2>
+          <div class="kicker" style="color:var(--ok);">PART 2 OF 4 &bull; ${isHse ? '5 MARKS' : '6 MARKS'}</div>
+          <h2 style="margin:2px 0 6px;">${isHse ? '2. 5×5 Risk Matrix Scores &amp; Hierarchy of Control Fixes' : '2. New 4-Step "After" Workflow (No Coding)'}</h2>
         </div>
         ${p2.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p2.lastEditedBy)}</span>` : ''}
       </div>
       <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
-        Pick 1 smart tool for each of your 4 new "After" steps:
+        ${isHse ? 'Match 4 higher-level HSE controls (Elimination / Substitution / Engineering / PTW — above PPE) with L×S risk scores:' : 'Pick 1 smart tool for each of your 4 new "After" steps:'}
       </p>
       <div class="grid-2">
         ${[0, 1, 2, 3]
@@ -1392,13 +1400,13 @@ export function renderProjectStudioHtml(state) {
             const st = (p2.steps || [])[idx] || { tool: COURSE_TOOLS[Math.min(idx, COURSE_TOOLS.length - 1)] || '', action: '' };
             return `
             <div class="mini-card" style="background:#fff;">
-              <div style="font-weight:800;color:var(--ok);margin-bottom:6px;">⚡ New Step ${idx + 1}</div>
-              <label class="field-label">Pick 1 ${esc(courseCode)} Tool</label>
+              <div style="font-weight:800;color:var(--ok);margin-bottom:6px;">⚡ ${isHse ? `Control Fix ${idx + 1}` : `New Step ${idx + 1}`}</div>
+              <label class="field-label">Pick 1 ${esc(courseCode)} ${isHse ? 'Control / Tool' : 'Tool'}</label>
               <select id="p2_tool_${idx}" class="select" style="margin-bottom:8px;">
                 ${COURSE_TOOLS.map((t) => `<option value="${esc(t)}" ${st.tool === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}
               </select>
-              <label class="field-label">What Happens Here? (Short sentence)</label>
-              <input id="p2_act_${idx}" class="input" type="text" placeholder="e.g., Sensor sees >4°C and sends an alert to the manager..." value="${esc(st.action || '')}">
+              <label class="field-label">${isHse ? 'L×S Score → Exact Control Action' : 'What Happens Here? (Short sentence)'}</label>
+              <input id="p2_act_${idx}" class="input" type="text" placeholder="${isHse ? 'e.g., L4×S5=20 (High) → Bolt interlocked PUWER guard + personal LOTO...' : 'e.g., Sensor sees >4°C and sends an alert to the manager...'}" value="${esc(st.action || '')}">
             </div>
           `;
           })
@@ -1407,37 +1415,37 @@ export function renderProjectStudioHtml(state) {
       <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
         <button class="btn ok" onclick="window.AIS.saveProjectPart2()">💾 Save Part 2 &amp; Check Savings</button>
         <span style="font-size:0.88rem;font-weight:700;color:var(--navy-2);">
-          Saved: <strong>${roi.hrsSavedMonth} hours / month</strong> &bull; <strong>${roi.sarProtectedMonth.toLocaleString()} SAR / month</strong>
+          ${isHse ? 'Downtime Avoided' : 'Saved'}: <strong>${roi.hrsSavedMonth} hours / month</strong> &bull; <strong>${roi.sarProtectedMonth.toLocaleString()} SAR / month</strong>
         </span>
       </div>
     </div>
 
-    <!-- PART 3 (5 MARKS • WEEK 9 / L13–L15) -->
+    <!-- PART 3 -->
     <div class="card accent-warn">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
-          <div class="kicker" style="color:var(--warn);">PART 3 OF 4 &bull; 5 MARKS (WEEK 9 / L13–L15)</div>
-          <h2 style="margin:2px 0 6px;">3. Clear AI Prompt &amp; Human Manager Safety Rule</h2>
+          <div class="kicker" style="color:var(--warn);">PART 3 OF 4 &bull; 5 MARKS</div>
+          <h2 style="margin:2px 0 6px;">${isHse ? '3. 5-Slide Pitch Plan, CAPA Owner &amp; ISO 14001 / ESG Impact' : '3. Clear AI Prompt &amp; Human Manager Safety Rule'}</h2>
         </div>
         ${p3.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p3.lastEditedBy)}</span>` : ''}
       </div>
       <div class="grid-2">
         <div>
-          <label class="field-label">AI Job Role (Who the AI acts as)</label>
-          <input id="p3_role" class="input" type="text" placeholder="e.g., Act as a Riyadh Dry Port shipping helper" value="${esc(p3.role || '')}">
-          <label class="field-label" style="margin-top:8px;">Safe Details (No private IDs or passwords!)</label>
-          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="e.g., Truck #JED-204 warmed to 6.2°C near Taif. Driver turned on backup cooling...">${esc(p3.context || '')}</textarea>
-          <label class="field-label" style="margin-top:8px;">Output Format (Short and clear)</label>
-          <input id="p3_format" class="input" type="text" placeholder="e.g., Write 3 short bullet points under 40 words" value="${esc(p3.format || '')}">
+          <label class="field-label">${isHse ? 'CAPA Action Owner &amp; Target Deadline' : 'AI Job Role (Who the AI acts as)'}</label>
+          <input id="p3_role" class="input" type="text" placeholder="${isHse ? 'e.g., Facilities Lead &amp; HSE Coordinator — Close High Risks within 7 days' : 'e.g., Act as a Riyadh Dry Port shipping helper'}" value="${esc(p3.role || '')}">
+          <label class="field-label" style="margin-top:8px;">${isHse ? 'ISO 14001 Environmental, AIE &amp; ESG Impact Summary' : 'Safe Details (No private IDs or passwords!)'}</label>
+          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="${isHse ? 'e.g., 110% bund + drain seal prevents corrosive soil/water AIE; MWAN waste manifest &amp; 46°C heat care strengthen ESG...' : 'e.g., Truck #JED-204 warmed to 6.2°C near Taif. Driver turned on backup cooling...'}">${esc(p3.context || '')}</textarea>
+          <label class="field-label" style="margin-top:8px;">${isHse ? '5-Slide Executive Deck Outline' : 'Output Format (Short and clear)'}</label>
+          <input id="p3_format" class="input" type="text" placeholder="${isHse ? 'e.g., S1 Audit Scope → S2 5 Hazards → S3 5×5 Matrix → S4 Hierarchy CAPA → S5 ROI &amp; ESG' : 'e.g., Write 3 short bullet points under 40 words'}" value="${esc(p3.format || '')}">
         </div>
         <div>
-          <label class="field-label">🛡️ Human Manager Safety Rule (When a person must check)</label>
-          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="e.g., IF cost is over 25,000 SAR OR truck stays above 6°C for 20 min → Stop and ask the manager.">${esc(p3.hitlRule || '')}</textarea>
+          <label class="field-label">🛡️ ${isHse ? 'Stop-Work &amp; PTW Revocation Rule' : 'Human Manager Safety Rule (When a person must check)'}</label>
+          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="${isHse ? 'e.g., IF L×S >= 15, gas alarm sounds, LOTO padlock is missing, or exit is blocked → Issue immediate Stop-Work &amp; revoke PTW.' : 'e.g., IF cost is over 25,000 SAR OR truck stays above 6°C for 20 min → Stop and ask the manager.'}">${esc(p3.hitlRule || '')}</textarea>
           <div class="mini-card" style="margin-top:10px;background:#FFFBEB;border-color:#FDE68A;">
             <div style="font-size:0.8rem;font-weight:800;color:#92400E;">QUICK CHECK</div>
             <div style="font-size:0.85rem;margin-top:4px;">
-              ${roi.hasPrompt ? '✅ Job Role + Details + Format are ready!' : '⚠️ Fill Job Role, Details, and Format.'}<br>
-              ${roi.hasHitl ? '✅ Human Manager Safety Rule is ready!' : '⚠️ Write WHEN a human manager must check.'}
+              ${roi.hasPrompt ? (isHse ? '✅ Owner + ESG Impact + 5-Slide Outline are ready!' : '✅ Job Role + Details + Format are ready!') : (isHse ? '⚠️ Fill Owner, ESG Impact, and 5-Slide Outline.' : '⚠️ Fill Job Role, Details, and Format.')}<br>
+              ${roi.hasHitl ? (isHse ? '✅ Stop-Work &amp; PTW Rule is ready!' : '✅ Human Manager Safety Rule is ready!') : (isHse ? '⚠️ Write your clear Stop-Work / PTW rule.' : '⚠️ Write WHEN a human manager must check.')}
             </div>
           </div>
         </div>
@@ -1445,33 +1453,33 @@ export function renderProjectStudioHtml(state) {
       <button class="btn warn" style="margin-top:10px;" onclick="window.AIS.saveProjectPart3()">💾 Save Part 3</button>
     </div>
 
-    <!-- PART 4 (4 MARKS • WEEK 12 SHOWCASE) -->
+    <!-- PART 4 -->
     <div class="card accent-purple">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
-          <div class="kicker" style="color:var(--purple);">PART 4 OF 4 &bull; 4 MARKS (WEEK 12 TALK)</div>
-          <h2 style="margin:2px 0 4px;">4. 5-Minute Team Talk &amp; Questions</h2>
+          <div class="kicker" style="color:var(--purple);">PART 4 OF 4 &bull; ${isHse ? '5 MARKS (CEO DEFENSE)' : '4 MARKS (WEEK 12 TALK)'}</div>
+          <h2 style="margin:2px 0 4px;">4. ${isHse ? '5–10 Min CEO Pitch &amp; Defense Q&amp;A' : '5-Minute Team Talk &amp; Questions'}</h2>
         </div>
         <button class="btn purple" onclick="window.AIS.startShowcaseTimer(${memberList.length})">
-          🎙️ Start 5-Minute Team Timer (${perSpeakerSec}s each)
+          🎙️ Start 5-Minute Pitch Timer (${perSpeakerSec}s each)
         </button>
       </div>
       <div id="showcaseTimerBanner" style="display:none;margin:10px 0;padding:14px;border-radius:12px;background:#0F172A;color:#fff;font-weight:800;text-align:center;font-size:1.15rem;"></div>
-      <label class="field-label">Who Speaks for Each Part + Question Notes</label>
-      <textarea id="p4_notes" class="textarea" placeholder="Write who talks about Part 1, Part 2, Part 3, and Savings (about 75s each) + what you do if Wi-Fi goes down...">${esc(p4.qaReadyNote || '')}</textarea>
+      <label class="field-label">${isHse ? 'Speaker Flow (Solo or Team) + Tough CEO Question Defense' : 'Who Speaks for Each Part + Question Notes'}</label>
+      <textarea id="p4_notes" class="textarea" placeholder="${isHse ? 'Write your 5-minute CEO pitch order + how you defend Safety ROI if the CFO cuts your budget by 50%...' : 'Write who talks about Part 1, Part 2, Part 3, and Savings (about 75s each) + what you do if Wi-Fi goes down...'}">${esc(p4.qaReadyNote || '')}</textarea>
       <button class="btn purple" style="margin-top:8px;" onclick="window.AIS.saveProjectPart4()">💾 Save Part 4</button>
     </div>
 
     ${
       grade
         ? `<div class="card accent-ok">
-            <div class="kicker" style="color:var(--ok);">YOUR TEAM GRADE</div>
+            <div class="kicker" style="color:var(--ok);">YOUR PRACTICAL PROJECT GRADE (0T / 20P)</div>
             <h2 style="margin:4px 0;">🏆 Score: ${grade.total} / 20 Practical Marks</h2>
             <p style="margin:4px 0;font-size:0.92rem;">
-              Part 1 (Old Job): <strong>${grade.p1}/5</strong> &bull;
-              Part 2 (New Flow): <strong>${grade.p2}/6</strong> &bull;
-              Part 3 (AI &amp; Safety): <strong>${grade.p3}/5</strong> &bull;
-              Part 4 (Team Talk): <strong>${grade.p4}/4</strong>
+              Part 1 (${isHse ? '5 Hazards' : 'Old Job'}): <strong>${grade.p1}/5</strong> &bull;
+              Part 2 (${isHse ? '5×5 &amp; Controls' : 'New Flow'}): <strong>${grade.p2}/${isHse ? 5 : 6}</strong> &bull;
+              Part 3 (${isHse ? '5-Slide Pitch &amp; ESG' : 'AI &amp; Safety'}): <strong>${grade.p3}/5</strong> &bull;
+              Part 4 (${isHse ? 'Defense &amp; Q&amp;A' : 'Team Talk'}): <strong>${grade.p4}/${isHse ? 5 : 4}</strong>
             </p>
             ${grade.feedback ? `<p style="margin:6px 0 0;"><strong>Teacher Comment:</strong> ${esc(grade.feedback)}</p>` : ''}
           </div>`
@@ -1481,16 +1489,16 @@ export function renderProjectStudioHtml(state) {
     ${
       isTeacher
         ? `<div class="card accent-purple no-print">
-            <div class="kicker" style="color:var(--purple);">TEACHER GRADING (20 PRACTICAL MARKS)</div>
+            <div class="kicker" style="color:var(--purple);">TEACHER GRADING (20 PRACTICAL MARKS • 0T / 20P)</div>
             <h3 style="margin:4px 0 10px;">Grade ${esc(proj.squadName)} (/20 Marks)</h3>
             <div class="grid-4">
-              <div><label class="field-label">1. Old Job &amp; Risk (0–5)</label><input id="gr_p1" class="input" type="number" min="0" max="5" value="${grade?.p1 ?? 5}"></div>
-              <div><label class="field-label">2. New 4-Step Flow (0–6)</label><input id="gr_p2" class="input" type="number" min="0" max="6" value="${grade?.p2 ?? 6}"></div>
-              <div><label class="field-label">3. AI Prompt &amp; Safety (0–5)</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
-              <div><label class="field-label">4. Team Talk &amp; Q&amp;A (0–4)</label><input id="gr_p4" class="input" type="number" min="0" max="4" value="${grade?.p4 ?? 4}"></div>
+              <div><label class="field-label">1. ${isHse ? '5 Hazards (0–5)' : 'Old Job &amp; Risk (0–5)'}</label><input id="gr_p1" class="input" type="number" min="0" max="5" value="${grade?.p1 ?? 5}"></div>
+              <div><label class="field-label">2. ${isHse ? '5×5 &amp; Controls (0–5)' : 'New 4-Step Flow (0–6)'}</label><input id="gr_p2" class="input" type="number" min="0" max="${isHse ? 5 : 6}" value="${grade?.p2 ?? (isHse ? 5 : 6)}"></div>
+              <div><label class="field-label">3. ${isHse ? '5-Slide Pitch (0–5)' : 'AI Prompt &amp; Safety (0–5)'}</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
+              <div><label class="field-label">4. ${isHse ? 'Defense &amp; Q&amp;A (0–5)' : 'Team Talk &amp; Q&amp;A (0–4)'}</label><input id="gr_p4" class="input" type="number" min="0" max="${isHse ? 5 : 4}" value="${grade?.p4 ?? (isHse ? 5 : 4)}"></div>
             </div>
             <label class="field-label" style="margin-top:8px;">Teacher Comment</label>
-            <input id="gr_fb" class="input" type="text" placeholder="Good tools and a clear manager check rule!" value="${esc(grade?.feedback || '')}">
+            <input id="gr_fb" class="input" type="text" placeholder="${isHse ? 'Sharp 5×5 scoring, strong engineering controls above PPE, and confident CEO defense!' : 'Good tools and a clear manager check rule!'}" value="${esc(grade?.feedback || '')}">
             <button class="btn ok" style="margin-top:10px;" onclick="window.AIS.submitTeacherProjectGrade()">✅ Save Grade (/20)</button>
           </div>`
         : ''

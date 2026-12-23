@@ -86,8 +86,10 @@ export function buildSpeedPairsMixer({ onlineStudents = [], ses = {}, round = 1,
 
   bestGroups.forEach((group, gIdx) => {
     const pObj = prompts[(gIdx + round - 1) % prompts.length] || prompts[0];
-    const promptQ = pObj.q || pObj.question || '';
-    const promptClue = pObj.clue || pObj.followUp || 'Answer in 2 clear English sentences.';
+    const promptQ = typeof pObj === 'string' ? pObj : (pObj?.q || pObj?.question || '');
+    const promptClue = typeof pObj === 'string'
+      ? 'Answer in 2 clear sentences and give 1 Saudi workplace example.'
+      : (pObj?.clue || pObj?.followUp || 'Answer in 2 clear English sentences.');
     for (let a = 0; a < group.length; a += 1) {
       for (let b = a + 1; b < group.length; b += 1) {
         nextHistory.add(pairKey(group[a].uid, group[b].uid));
@@ -144,7 +146,7 @@ function fallbackHalfSentences(ses) {
   const pillars = ses?.stage1?.pillars || [];
   const pairs = pillars.slice(0, 4).map((p) => {
     const title = String(p.title || 'Key Rule').trim();
-    const desc = String(p.desc || 'check the workplace rule.').split('—')[0].trim();
+    const desc = String(p.body || p.desc || 'check the workplace rule.').split(/—|Example:/i)[0].trim();
     return [`In ${ses?.code || 'class'}, ${title} means...`, `...${desc.slice(0, 68)}`];
   });
   while (pairs.length < 4) {
@@ -403,13 +405,16 @@ const FOCUS_STOPWORDS = new Set([
 const SPECIAL_DOMAIN_PATTERNS = [
   'v-ing', 'verb-ing', 'v3', 'am/is/are', 'have/has/had', 'do/does/did', 'for/since',
   '5x5', 'ppe', 'hrsd', 'pdca', 'rpa', 'iot', 'rfid', 'esim', 'gps', 'sku', '7 c',
-  'hitl', 'kpi', 'swot', 'smart', 'gantt', 'agv', 'api', 'etl', 'pdf', 'csv', 'b2b'
+  'hitl', 'kpi', 'swot', 'smart', 'gantt', 'agv', 'api', 'etl', 'pdf', 'csv', 'b2b',
+  'ltir', 'trir', 'ptw', 'ssow', 'loto', 'pat', 'rcd', 'puwer', 'coshh', 'ghs', 'sds',
+  'lev', 'tile', 'dse', 'havs', 'wbv', 'aie', 'esg', 'capa', 'ert', 'roi', 'mwan', 'gosi',
+  'iso 14001', 'iso 45001', 'ilo-osh'
 ];
 
 export function splitPillarRuleAndExample(body) {
   const clean = String(body || '').replace(/\s+/g, ' ').trim();
   if (!clean) return { rule: '', example: '' };
-  const m = clean.match(/^(.*?)\s*(?:[—–\-]\s*e\.g\.|e\.g\.)\s*:?\s*(.+)$/i);
+  const m = clean.match(/^(.*?)\s*(?:[—–\-]\s*(?:e\.g\.|example)|(?:e\.g\.|\bexample\s*:))\s*:?\s*(.+)$/i);
   if (m && m[1].trim().length >= 8 && m[2].trim().length >= 4) {
     const example = m[2].trim().replace(/^["']|["']$/g, '').trim();
     return { rule: m[1].trim(), example };

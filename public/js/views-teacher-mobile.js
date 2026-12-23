@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=42';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=43';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=32';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=42';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=42';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=43';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=43';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=43';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -661,7 +661,16 @@ export function renderMobileRemoteHtml(state, ses) {
     bodyHtml = `
       <div class="card accent-cyan" style="padding:14px;">
         <div class="kicker">🔊 AUDIO BRIEFING &amp; TIMELINE (${esc(ses.code)})</div>
-        <audio controls preload="metadata" style="width:100%;margin:8px 0;" src="${esc(ses.audioFile)}"></audio>
+        ${
+          ses.audioFile && String(ses.audioFile).trim()
+            ? `<audio controls preload="metadata" style="width:100%;margin:8px 0;" src="${esc(ses.audioFile)}"></audio>`
+            : Array.isArray(ses.audioMeta?.turns) && ses.audioMeta.turns.length
+              ? `<div style="margin:8px 0;padding:9px 11px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;font-size:0.82rem;line-height:1.5;">
+                  <div style="font-weight:800;color:#0369A1;margin-bottom:4px;">💬 Live 2-Speaker Script — ${esc(ses.audioMeta.title || ses.code)}:</div>
+                  ${ses.audioMeta.turns.map((t) => `<div><strong>${esc(t.s)}:</strong> ${esc(t.t)}</div>`).join('')}
+                </div>`
+              : ''
+        }
         <div style="font-size:0.84rem;color:var(--muted);"><strong>Shift Flow:</strong> ${esc(pocket.timeline || '')}</div>
       </div>
 
@@ -874,9 +883,15 @@ export function renderProjectorViewHtml(state, ses) {
     } else {
       stageBody = `
         <div class="card" style="background:#0F172A;color:#fff;padding:22px;">
-          <div class="kicker" style="color:#38BDF8;">STEP 1 &bull; LESSON AUDIO &amp; KEY POINTS</div>
+          <div class="kicker" style="color:#38BDF8;">STEP 1 &bull; LESSON BRIEFING &amp; KEY POINTS</div>
           <h2 style="margin:6px 0 10px;font-size:1.6rem;">🔊 ${esc(ses.title)}</h2>
-          <audio controls preload="none" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
+          ${
+            ses.audioFile && String(ses.audioFile).trim()
+              ? `<audio controls preload="metadata" style="width:100%;" src="${esc(ses.audioFile)}"></audio>`
+              : Array.isArray(ses.audioMeta?.hunt) && ses.audioMeta.hunt.length
+                ? `<div style="font-size:1.05rem;color:#E0F2FE;"><strong>🎯 Listen &amp; Spot:</strong> 1) ${esc(ses.audioMeta.hunt[0])} &nbsp;&bull;&nbsp; 2) ${esc(ses.audioMeta.hunt[1] || '')}</div>`
+                : ''
+          }
         </div>
         <div class="grid-4">
           ${pillars
