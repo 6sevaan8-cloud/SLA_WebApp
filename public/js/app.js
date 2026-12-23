@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=29';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=30';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,24 +7,24 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=29';
+} from './course-loader.js?v=30';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=29';
+} from './views-home.js?v=30';
 import {
   makeCohortId,
   parseBulkRosterText,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=29';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=29';
-import { renderAdminPanelHtml } from './views-admin.js?v=29';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=29';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=29';
+} from './views-roster.js?v=30';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=30';
+import { renderAdminPanelHtml } from './views-admin.js?v=30';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=30';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=30';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -33,7 +33,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=29';
+} from './mixer-engine.js?v=30';
 import {
   auth,
   db,
@@ -65,7 +65,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=29';
+} from './firebase-config.js?v=30';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -81,17 +81,72 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=29';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=29';
+} from './views-shift.js?v=30';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=30';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=29';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=29';
+} from './views-extra-time.js?v=30';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=30';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
+let autoUnlockTickTimer = null;
+
+function formatRiyadhClock(isoOrMs) {
+  const ms = typeof isoOrMs === 'number' ? isoOrMs : Date.parse(isoOrMs);
+  if (!Number.isFinite(ms)) return '';
+  const d = new Date(ms + 3 * 3600 * 1000);
+  const hh = String(d.getUTCHours()).padStart(2, '0');
+  const mm = String(d.getUTCMinutes()).padStart(2, '0');
+  return `${hh}:${mm}`;
+}
+
+function computeAutoUnlock(ramadanMode = false, nowMs = Date.now()) {
+  const r = new Date(nowMs + 3 * 3600 * 1000);
+  const day = r.getUTCDay(); // 0=Sun..4=Thu in Saudi Arabia
+  const mins = r.getUTCHours() * 60 + r.getUTCMinutes();
+  let unlockMs;
+  let slotNote = '';
+
+  if (!ramadanMode && day >= 0 && day <= 4 && mins < 870) {
+    // SLA Jeddah Campus Sun-Thu official slots: 08:30-10:00, 10:30-12:00, 13:00-14:30 (+5 min buffer)
+    let targetMins = 875; // 14:35
+    slotNote = 'Period 3 end';
+    if (mins < 600) {
+      targetMins = 605; // 10:05
+      slotNote = 'Period 1 end';
+    } else if (mins < 720) {
+      targetMins = 725; // 12:05
+      slotNote = 'Period 2 end';
+    }
+    const baseUtcMidnight = Date.UTC(r.getUTCFullYear(), r.getUTCMonth(), r.getUTCDate()) - 3 * 3600 * 1000;
+    unlockMs = baseUtcMidnight + targetMins * 60 * 1000;
+    // If very close to end (< 15 min left), grant at least +30 min
+    if (unlockMs - nowMs < 15 * 60 * 1000) {
+      unlockMs = nowMs + 30 * 60 * 1000;
+      slotNote = '30 min grace';
+    }
+  } else {
+    const durMins = ramadanMode ? 65 : 95;
+    unlockMs = nowMs + durMins * 60 * 1000;
+    slotNote = `${durMins} min timer`;
+  }
+
+  const clock = formatRiyadhClock(unlockMs);
+  return {
+    autoUnlockAt: new Date(unlockMs).toISOString(),
+    autoUnlockClock: clock,
+    autoUnlockLabel: `Auto-unlocks ${clock} (${slotNote})`
+  };
+}
+
+function isRoomAutoUnlocked(roomDoc) {
+  if (!roomDoc || !roomDoc.autoUnlockAt) return false;
+  const t = Date.parse(roomDoc.autoUnlockAt);
+  return Number.isFinite(t) && Date.now() >= t;
+}
 
 function getCur() {
   return getCurriculum() || { courseCode: state.activeCourse || 'AIS215', sessions: [], glossary: {}, languages: [['ar', 'العربية (Arabic)']], projectScenarios: [], arcade: { beltRush: [], mythBlitz: [], hubRescue: [] } };
@@ -126,8 +181,8 @@ function getMaxUnlockedSessionIdx() {
 
 function getMaxUnlockedPhaseNum() {
   if (state.isTeacher) return 5;
-  if (!state.roomDoc) {
-    // Outside a live room: allow reviewing Phases 1-4 + solo Arena of already-taught lessons
+  if (!state.roomDoc || isRoomAutoUnlocked(state.roomDoc)) {
+    // Outside a live room (or after timetable auto-unlock): allow reviewing Phases 1-5
     return 5;
   }
   if (state.roomDoc.strictLock === false) return 5;
@@ -137,7 +192,7 @@ function getMaxUnlockedPhaseNum() {
 }
 
 function isStudentLockedToLiveRoomSession() {
-  return !state.isTeacher && !!state.roomDoc && state.roomDoc.strictLock !== false;
+  return !state.isTeacher && !!state.roomDoc && state.roomDoc.strictLock !== false && !isRoomAutoUnlocked(state.roomDoc);
 }
 
 const LOCAL_CACHE_KEY = 'ais215_jan27_local_v1';
@@ -430,6 +485,10 @@ function clearRoomListeners() {
     clearInterval(heartbeatTimer);
     heartbeatTimer = null;
   }
+  if (autoUnlockTickTimer) {
+    clearInterval(autoUnlockTickTimer);
+    autoUnlockTickTimer = null;
+  }
 }
 
 function computeOnlineStudents(presenceArr) {
@@ -490,10 +549,33 @@ function connectToRoom(rawCode) {
   let lastTwistId = null;
   let lastQKey = null;
 
+  // Enforce automatic timetable unlock even on already-open tabs with zero extra Firestore reads
+  autoUnlockTickTimer = setInterval(() => {
+    if (state.roomDoc && isRoomAutoUnlocked(state.roomDoc)) {
+      if (!state.isTeacher) {
+        if (state.privateWorkBackup) {
+          state.labState = state.privateWorkBackup.labState;
+          state.simChoices = state.privateWorkBackup.simChoices;
+          state.simResults = state.privateWorkBackup.simResults;
+          state.ticketDrafts = state.privateWorkBackup.ticketDrafts;
+          state.ticketRulePick = state.privateWorkBackup.ticketRulePick;
+          state.ticketSubmitted = state.privateWorkBackup.ticketSubmitted;
+          state.privateWorkBackup = null;
+          state.liveRunId = '';
+        }
+        state.roomDoc = null;
+        clearRoomListeners();
+        render();
+      } else {
+        render();
+      }
+    }
+  }, 20000);
+
   unsubRoom = onSnapshot(
     roomRef,
     (snap) => {
-      if (!snap.exists() || snap.data().isOpen === false) {
+      if (!snap.exists() || snap.data().isOpen === false || (!state.isTeacher && isRoomAutoUnlocked(snap.data()))) {
         state.roomDoc = null;
         // Restore student's private study working state when live class ends
         if (!state.isTeacher && state.privateWorkBackup) {
@@ -963,7 +1045,11 @@ async function verifyActiveCourseRoster(courseCode) {
     const enrolled = await checkCourseRosterEnrollment(code, email);
     state.rosterEnrollment = enrolled;
     // Automatically follow the teacher's live cohort pacing room (no room code needed!)
-    if (enrolled?.cohortId) {
+    // Preserve explicit ?room=XXXX temporary classroom links when present.
+    const urlRoom = (new URLSearchParams(window.location.search).get('room') || '').trim();
+    if (urlRoom) {
+      connectToRoom(urlRoom);
+    } else if (enrolled?.cohortId) {
       connectToRoom(enrolled.cohortId);
     }
   } finally {
@@ -2630,31 +2716,40 @@ window.AIS = {
   },
 
   // Teacher Smartboard Room Actions
-  async createLiveRoom() {
+  async createLiveRoom(forceTemp = false) {
     if (!state.isTeacher || !state.user) return;
-    const activeCohortObj = state.cohortsList.find((c) => c.cohortId === state.activeCohortId) || null;
+    const activeCohortObj = !forceTemp
+      ? state.cohortsList.find((c) => c.cohortId === state.activeCohortId) || null
+      : null;
     const custom = (document.getElementById('customRoomInput')?.value || '')
       .trim()
       .toUpperCase()
       .replace(/[^A-Z0-9]/g, '');
     const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     const autoCode = Array.from({ length: 4 }, () => alphabet[Math.floor(Math.random() * alphabet.length)]).join('');
-    // Use deterministic cohort ID when a cohort is selected so students sync automatically with zero room codes!
-    const roomCode = activeCohortObj ? activeCohortObj.cohortId : (custom.length >= 3 ? custom : autoCode);
+    // Cohort rooms use deterministic cohortId (zero room code, isolated per cohort).
+    // Temp classrooms use a unique 4-letter code so simultaneous teachers never collide!
+    const isTempRoom = !activeCohortObj || !!forceTemp;
+    const roomCode = isTempRoom ? (custom.length >= 3 && !forceTemp ? custom : autoCode) : activeCohortObj.cohortId;
     const ses = getCur().sessions[state.sessionIdx];
+    const ramadanMode = !!ses.isRamadanDefault;
+    const unlock = computeAutoUnlock(ramadanMode);
 
     await setDoc(doc(db, 'rooms', roomCode), {
       roomCode,
+      isTempRoom,
       courseCode: state.activeCourse || 'AIS215',
-      cohortId: activeCohortObj?.cohortId || '',
-      cohortName: activeCohortObj?.cohortName || '',
+      cohortId: isTempRoom ? '' : activeCohortObj.cohortId,
+      cohortName: isTempRoom ? `Temp Class ${roomCode}` : activeCohortObj.cohortName,
       hostEmail: state.user.email || '',
-      activeTab: state.mainTab === 'COHORTS' || state.mainTab === 'PAPER' ? 'SHIFT' : state.mainTab,
+      activeTab: state.mainTab === 'COHORTS' || state.mainTab === 'PAPER' || state.mainTab === 'EXTRA_TIME' ? 'SHIFT' : state.mainTab,
       liveRunId: String(Date.now()),
       teacherUid: state.user.uid,
       sessionCode: ses.code,
       isOpen: true,
-      ramadanMode: !!ses.isRamadanDefault,
+      ramadanMode,
+      autoUnlockAt: unlock.autoUnlockAt,
+      autoUnlockLabel: unlock.autoUnlockLabel,
       phase: state.activePhase || 'BRIEFING',
       maxUnlockedPhase: PHASE_ORDER[state.activePhase] || 1,
       strictLock: true,
@@ -2664,7 +2759,7 @@ window.AIS = {
         mode: ses.recommendedArena || 'BLITZ',
         status: 'LOBBY',
         qIndex: 0,
-        totalQ: ses.isRamadanDefault ? 5 : 8,
+        totalQ: ramadanMode ? 8 : 10,
         roundOpen: false,
         raidSla: 78
       },
@@ -2677,6 +2772,23 @@ window.AIS = {
     }
     connectToRoom(roomCode);
     playTone('ok');
+  },
+
+  async extendLiveRoomAutoUnlock(extraMins = 15) {
+    if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    const curMs = Date.parse(state.roomDoc.autoUnlockAt || '');
+    const baseMs = Number.isFinite(curMs) && curMs > Date.now() ? curMs : Date.now();
+    const nextMs = baseMs + extraMins * 60 * 1000;
+    const clock = formatRiyadhClock(nextMs);
+    const patch = {
+      autoUnlockAt: new Date(nextMs).toISOString(),
+      autoUnlockLabel: `Auto-unlocks ${clock} (extended)`,
+      updatedAt: new Date().toISOString()
+    };
+    state.roomDoc = { ...state.roomDoc, ...patch };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), patch);
+    playTone('ok');
+    render();
   },
 
   async closeLiveRoom() {
@@ -2693,8 +2805,12 @@ window.AIS = {
 
   async toggleRoomRamadan() {
     if (!state.isTeacher || !state.roomDoc) return;
+    const nextRamadan = !state.roomDoc.ramadanMode;
+    const unlock = computeAutoUnlock(nextRamadan);
     await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-      ramadanMode: !state.roomDoc.ramadanMode,
+      ramadanMode: nextRamadan,
+      autoUnlockAt: unlock.autoUnlockAt,
+      autoUnlockLabel: unlock.autoUnlockLabel,
       updatedAt: new Date().toISOString()
     });
   },
@@ -2805,13 +2921,23 @@ window.AIS = {
     try {
       const qRooms = query(collection(db, 'rooms'), where('isOpen', '==', true));
       const snap = await getDocs(qRooms);
+      const curCourse = String(state.activeCourse || '').toUpperCase();
       const list = [];
-      snap.forEach((d) => list.push(d.data()));
+      snap.forEach((d) => {
+        const data = d.data();
+        if (isRoomAutoUnlocked(data)) return;
+        if (curCourse && String(data.courseCode || '').toUpperCase() !== curCourse) return;
+        list.push(data);
+      });
       state.openTeacherRooms = list;
-      if (!state.activeRoomCode && list.length === 1) {
-        // Auto-connect Smartphone Remote or Projector to the single live open room!
-        connectToRoom(list[0].roomCode);
-        return;
+      // NEVER hijack another teacher's simultaneous cohort room!
+      // Only auto-connect when our explicitly selected cohort matches an open room.
+      if (!state.activeRoomCode && state.activeCohortId) {
+        const exact = list.find((r) => r.cohortId === state.activeCohortId);
+        if (exact) {
+          connectToRoom(exact.roomCode);
+          return;
+        }
       }
       render();
     } catch (_) {}
@@ -2829,7 +2955,11 @@ window.AIS = {
         updatedAt: new Date().toISOString()
       };
       if (phaseId !== 'BRIEFING') patch.focusPointIdx = null;
+      // Optimistically update local roomDoc so the Remote step cockpit switches immediately!
+      state.roomDoc = { ...state.roomDoc, ...patch };
+      render();
       await updateDoc(doc(db, 'rooms', state.activeRoomCode), patch);
+      return;
     }
     render();
   },

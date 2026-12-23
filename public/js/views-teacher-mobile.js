@@ -1,7 +1,7 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=29';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=30';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=29';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=29';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=30';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=30';
 
 /**
  * SMARTPHONE TEACHER REMOTE & WHOLE-LESSON POCKET COCKPIT
@@ -68,22 +68,244 @@ export function renderMobileRemoteHtml(state, ses) {
   `;
 
   const activeCohortObj = (state.cohortsList || []).find((c) => c.cohortId === state.activeCohortId) || null;
+  const unlockClock = room?.autoUnlockAt
+    ? (() => {
+        const ms = Date.parse(room.autoUnlockAt);
+        if (!Number.isFinite(ms)) return '';
+        const d = new Date(ms + 3 * 3600 * 1000);
+        return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+      })()
+    : '';
+  const isTempRoom = !!(room && (room.isTempRoom || !room.cohortId));
+  const origin = typeof window !== 'undefined' && window.location?.origin ? window.location.origin : 'https://slaksa.web.app';
+  const tempJoinUrl = isTempRoom ? `${origin}/?room=${encodeURIComponent(room.roomCode)}` : `${origin}/`;
+
   const roomConnectCard = !room
     ? `
-      <div class="card accent-cyan" style="margin-bottom:12px;">
-        <div class="kicker">${activeCohortObj ? `LIVE PACING • ${esc(activeCohortObj.cohortName)}` : 'START LIVE CLASS PACING'}</div>
-        <button class="btn ok lg" style="width:100%;margin-top:8px;" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing${activeCohortObj ? ` (${esc(activeCohortObj.cohortName)})` : ''}</button>
+      <div class="card accent-cyan" style="margin-bottom:12px;padding:14px;">
+        <div class="kicker">START LIVE CLASS (AUTO-UNLOCKS ON TIMETABLE)</div>
+        ${
+          (state.cohortsList || []).length
+            ? `<div style="margin-top:8px;">
+                <select class="select" style="width:100%;padding:8px 10px;font-size:0.86rem;font-weight:700;" onchange="window.AIS.selectTeacherCohort(this.value)">
+                  <option value="">-- Choose a cohort (or use Temp Classroom) --</option>
+                  ${(state.cohortsList || [])
+                    .map(
+                      (c) => `<option value="${esc(c.cohortId)}" ${c.cohortId === state.activeCohortId ? 'selected' : ''}>${esc(c.cohortName)} (${c.studentCount || 0} students)</option>`
+                    )
+                    .join('')}
+                </select>
+              </div>`
+            : ''
+        }
+        <div style="display:grid;grid-template-columns:${activeCohortObj ? '1fr 1fr' : '1fr'};gap:8px;margin-top:8px;">
+          ${
+            activeCohortObj
+              ? `<button class="btn ok" style="padding:11px 10px;" onclick="window.AIS.createLiveRoom(false)">▶ Lock ${esc(activeCohortObj.cohortName)}</button>`
+              : ''
+          }
+          <button class="btn cyan" style="padding:11px 10px;" onclick="window.AIS.createLiveRoom(true)">🌐 Temp Class (Any Student)</button>
+        </div>
+        <div style="margin-top:7px;font-size:0.78rem;color:var(--muted);">
+          Timetable auto-unlock: <strong>10:05</strong> (P1) &bull; <strong>12:05</strong> (P2) &bull; <strong>14:35</strong> (P3) Riyadh time.
+        </div>
       </div>
     `
     : '';
 
   let bodyHtml = '';
 
-  // TAB 1: REMOTE CONTROL
+  // TAB 1: DYNAMIC STEP-AWARE REMOTE CONTROL
   if (tab === 'REMOTE') {
+    const curPhase = room?.phase || 'BRIEFING';
+    const lk = pocket.liveKey || {};
     const arena = room?.arena || null;
     const selectedMode = arena?.mode || ses.recommendedArena || 'BLITZ';
     const modeMeta = ARENA_MODES[selectedMode] || ARENA_MODES.BLITZ;
+    const mixerOpen = !!room?.liveMixer?.active || !!state.localUi?.remoteMixerOpen;
+
+    // Step-specific live control panel that genuinely changes whenever the teacher taps Step 1..5!
+    let activeStepPanelHtml = '';
+    if (room) {
+      if (curPhase === 'BRIEFING') {
+        activeStepPanelHtml = `
+          <div class="card accent-cyan" style="padding:14px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="kicker" style="color:#0369A1;">STEP 1 LIVE &bull; WARM-UP &amp; KEY POINTS (${esc(getStageSlideRange(ses, 'BRIEFING'))})</span>
+              <button class="btn ${room.focusPointIdx == null ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.setRoomFocusPoint(null)">All Points</button>
+            </div>
+            ${
+              (ses.stage1?.pillars || []).length
+                ? `<div style="font-size:0.8rem;color:var(--muted);margin-bottom:6px;font-weight:700;">🎯 Tap a point to focus all student phones on just 1 idea:</div>
+                   <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;">
+                     ${ses.stage1.pillars
+                       .map((p, idx) => {
+                         const active = room.focusPointIdx === idx;
+                         const pt = String(p.title || '');
+                         const shortPt = pt.length > 26 ? `${pt.slice(0, 25)}…` : pt;
+                         return `<button class="btn ${active ? 'cyan' : 'ghost'}" style="padding:9px 8px;font-size:0.78rem;text-align:left;justify-content:flex-start;" onclick="window.AIS.setRoomFocusPoint(${idx})">${idx + 1}. ${esc(shortPt)}</button>`;
+                       })
+                       .join('')}
+                   </div>`
+                : ''
+            }
+            ${
+              ses.audioFile && String(ses.audioFile).trim()
+                ? `<div style="margin-bottom:8px;">
+                     <div style="font-size:0.76rem;font-weight:800;color:var(--navy);margin-bottom:4px;">🔊 Lesson Audio:</div>
+                     <audio controls preload="none" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
+                   </div>`
+                : ''
+            }
+            ${
+              pocket.trapFix
+                ? `<div style="padding:8px 10px;background:#FEF2F2;border-left:4px solid #DC2626;border-radius:6px;font-size:0.82rem;color:#7F1D1D;">
+                     <strong>⚠️ #1 Trap to Watch:</strong> ${esc(pocket.trapFix)}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      } else if (curPhase === 'SIMULATOR') {
+        const simPct = totalOn > 0 ? Math.round((simDone / totalOn) * 100) : 0;
+        activeStepPanelHtml = `
+          <div class="card accent-cyan" style="padding:14px;">
+            <div class="kicker" style="color:var(--cyan);">STEP 2 LIVE &bull; ${esc(String(CURRICULUM.simTabLabel || 'LAB').replace(/^\d+\.\s*/, '').toUpperCase())} (${esc(getStageSlideRange(ses, 'SIMULATOR'))})</div>
+            <div style="font-weight:800;font-size:0.98rem;margin:4px 0 8px;">${esc(ses.aiSim?.title || '')}</div>
+            <div style="display:flex;justify-content:space-between;font-size:0.84rem;font-weight:800;margin-bottom:4px;">
+              <span>Students Finished</span>
+              <span style="color:var(--ok);">${simDone}/${totalOn} (${simPct}%)</span>
+            </div>
+            <div class="sim-track" style="height:12px;margin-bottom:10px;">
+              <div class="sim-fill" style="width:${Math.max(6, simPct)}%;"></div>
+            </div>
+            <div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.84rem;">
+              <strong>🔒 Private Winning Switches:</strong><br>
+              ${(lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>') || 'Check Lesson tab for full key.'}
+            </div>
+            ${
+              lk.simTrapDebrief
+                ? `<div style="margin-top:8px;padding:7px 10px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:6px;font-size:0.82rem;color:#78350F;">
+                     <strong>Trap Debrief:</strong> ${esc(lk.simTrapDebrief)}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      } else if (curPhase === 'JIGSAW') {
+        const solvedPods = pods.filter((p) => p.solved).length;
+        activeStepPanelHtml = `
+          <div class="card accent-purple" style="padding:14px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="kicker" style="color:var(--purple);">STEP 3 LIVE &bull; TEAM CARDS (${esc(getStageSlideRange(ses, 'JIGSAW'))})</span>
+              <span class="badge badge-purple">${solvedPods}/${pods.length} Solved</span>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+              <button class="btn purple" style="padding:12px 10px;" onclick="window.AIS.generateLiveJigsawPods()">
+                ⚡ Deal Pods (${totalOn} Live)
+              </button>
+              <button class="btn cyan" style="padding:12px 10px;" onclick="window.AIS.slotUnassignedStudents()">
+                + Slot Late Joiners
+              </button>
+              <button class="btn ${room.eyesUpLocked ? 'ok' : 'ghost'}" style="padding:12px 10px;" onclick="window.AIS.toggleEyesUpLock()">
+                ${room.eyesUpLocked ? '🔓 Unlock Screens' : '👀 Eyes-Up Lock'}
+              </button>
+              <button class="btn ${room.activeTwist ? 'err' : 'warn'}" style="padding:12px 10px;" onclick="window.AIS.broadcastWorkplaceTwist()">
+                ${room.activeTwist ? '🔕 Clear Twist' : '⚡ Fire Live Twist'}
+              </button>
+            </div>
+            ${
+              room.activeTwist
+                ? `<div style="margin-top:8px;padding:8px 10px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:6px;font-size:0.82rem;color:#78350F;">
+                    <strong>Active Twist:</strong> ${esc(room.activeTwist.text)}
+                  </div>`
+                : ''
+            }
+            ${
+              lk.jigsawWinningPlan
+                ? `<div class="mini-card" style="margin-top:8px;background:#ECFDF5;border-left:4px solid #10B981;font-size:0.83rem;">
+                     <strong>🔒 Private Winning Team Plan:</strong> ${esc(lk.jigsawWinningPlan)}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      } else if (curPhase === 'DELIVERABLE') {
+        const tktPct = totalOn > 0 ? Math.round((tktDone / totalOn) * 100) : 0;
+        activeStepPanelHtml = `
+          <div class="card accent-ok" style="padding:14px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="kicker" style="color:var(--ok);">STEP 4 LIVE &bull; EXIT CHECK (${esc(getStageSlideRange(ses, 'DELIVERABLE'))})</span>
+              <span class="badge badge-ok">${tktDone}/${totalOn} Done (${tktPct}%)</span>
+            </div>
+            <div style="font-size:0.86rem;font-weight:700;margin-bottom:8px;">
+              📝 Paper Task: ${esc(ses.deliverable?.prompt || '')}
+            </div>
+            ${
+              delivs.length
+                ? `<div style="margin-bottom:8px;">
+                     <div style="font-size:0.74rem;font-weight:800;color:var(--muted);margin-bottom:4px;">LATEST SUBMITTED (${delivs.length}):</div>
+                     ${delivs.slice(0, 3).map((d) => `<div style="font-size:0.82rem;padding:5px 8px;background:#F8FAFC;border-radius:6px;margin-bottom:4px;"><strong>${esc(d.displayName)}:</strong> ${esc((d.ticketText || d.selectedOption || 'Submitted').slice(0, 80))}</div>`).join('')}
+                   </div>`
+                : `<div style="font-size:0.82rem;color:var(--muted);margin-bottom:8px;">Waiting for students to submit their Exit Check…</div>`
+            }
+            ${
+              ses.deliverable?.modelAnswer
+                ? `<div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.82rem;">
+                     <strong>🔒 Private Example Answer:</strong> ${esc(ses.deliverable.modelAnswer)}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      } else {
+        activeStepPanelHtml = `
+          <div class="card accent-warn" style="padding:14px;">
+            <div class="kicker" style="color:var(--warn);margin-bottom:8px;">STEP 5 LIVE &bull; ${room.ramadanMode ? '8' : '10'}-ROUND GAME REMOTE (${esc(getStageSlideRange(ses, 'ARENA'))})</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+              ${Object.values(ARENA_MODES)
+                .map(
+                  (m) => `
+                <button class="btn ${selectedMode === m.id ? 'purple' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;flex:1;" onclick="window.AIS.selectArenaMode('${m.id}')">
+                  ${m.icon} ${esc(m.id === 'ROGUE_AI' ? 'Spot Mistake' : m.id === 'RAID' ? 'Route Rescue' : 'Speed Quiz')}
+                </button>
+              `
+                )
+                .join('')}
+            </div>
+
+            ${
+              !arena || arena.status === 'LOBBY' || arena.status === 'PODIUM'
+                ? `<button class="btn ok lg" style="width:100%;" onclick="window.AIS.startArenaShowdown('${selectedMode}')">
+                    🚀 Start ${esc(modeMeta.title)} (${room.ramadanMode ? '8' : '10'} Rounds)
+                  </button>`
+                : ''
+            }
+            ${
+              arena?.status === 'QUESTION'
+                ? `<div style="padding:10px;background:#0F172A;color:#fff;border-radius:10px;margin-bottom:8px;font-size:0.86rem;">
+                    <div style="color:#38BDF8;font-weight:800;">ROUND ${(arena.qIndex || 0) + 1} OF ${arena.totalQ} LIVE • ${state.currentRoundAnswerCount || 0}/${totalOn} LOCKED IN</div>
+                    <div style="margin-top:4px;">${esc(arena.questionPrompt?.stem || '')}</div>
+                  </div>
+                  <button class="btn warn lg" style="width:100%;" onclick="window.AIS.revealArenaRound()">
+                    📊 Close Timer &amp; Reveal Answer (${state.currentRoundAnswerCount || 0} In)
+                  </button>`
+                : ''
+            }
+            ${
+              arena?.status === 'REVEAL'
+                ? `<div style="padding:10px;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:10px;margin-bottom:8px;font-size:0.84rem;color:#065F46;">
+                    <strong>Revealed!</strong> ${arena.revealAnswer?.correctCount || 0}/${arena.revealAnswer?.totalAns || 0} correct &bull; ${esc(arena.revealAnswer?.rationale || '')}
+                  </div>
+                  <button class="btn cyan lg" style="width:100%;" onclick="window.AIS.nextArenaRound()">
+                    ${arena.qIndex + 1 >= arena.totalQ ? '🏆 Show Final Podium on Smartboard!' : `▶ Launch Round ${arena.qIndex + 2} of ${arena.totalQ} →`}
+                  </button>`
+                : ''
+            }
+          </div>
+        `;
+      }
+    }
 
     bodyHtml = `
       ${roomConnectCard}
@@ -93,8 +315,8 @@ export function renderMobileRemoteHtml(state, ses) {
           ? `
         <div class="card" style="padding:14px;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-            <span class="kicker">1. BROADCAST LESSON STEP (SMARTBOARD SYNC)</span>
-            <div style="display:flex;gap:5px;">
+            <span class="kicker">TAP A STEP TO BROADCAST &amp; SWITCH CONTROLS</span>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
               <button class="btn ${room.strictLock !== false ? 'ok' : 'ghost'}" style="padding:4px 8px;font-size:0.74rem;" onclick="window.AIS.toggleRoomStrictLock()">
                 ${room.strictLock !== false ? '🔒 Lock ON' : '🔓 Free Pace'}
               </button>
@@ -106,10 +328,35 @@ export function renderMobileRemoteHtml(state, ses) {
               </button>
             </div>
           </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;padding:6px 9px;background:#F8FAFC;border:1px solid var(--bdr);border-radius:8px;font-size:0.78rem;">
+            <div>
+              ${
+                isTempRoom
+                  ? `<strong style="color:#0369A1;">🌐 TEMP CODE: ${esc(room.roomCode)}</strong>`
+                  : `<strong style="color:#065F46;">👥 Cohort: ${esc(room.cohortName || room.cohortId)}</strong>`
+              }
+              ${unlockClock ? ` &bull; <span style="color:var(--muted);font-weight:700;">🔓 Auto-unlocks ${esc(unlockClock)}</span>` : ''}
+            </div>
+            <div style="display:flex;gap:4px;">
+              ${isTempRoom ? `<button class="btn ghost" style="padding:3px 7px;font-size:0.72rem;" onclick="window.AIS.toggleUiFlag('remoteTempQr')">QR</button>` : ''}
+              <button class="btn ghost" style="padding:3px 7px;font-size:0.72rem;" onclick="window.AIS.extendLiveRoomAutoUnlock(15)">+15m</button>
+            </div>
+          </div>
+
+          ${
+            isTempRoom && state.localUi?.remoteTempQr
+              ? `<div style="text-align:center;margin-bottom:8px;padding:10px;background:#fff;border:1.5px solid #BAE6FD;border-radius:10px;">
+                   <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(tempJoinUrl)}" alt="Temp room QR" width="120" height="120" style="border-radius:8px;">
+                   <div style="font-size:0.8rem;font-weight:800;margin-top:4px;">Temp Room: ${esc(room.roomCode)}</div>
+                 </div>`
+              : ''
+          }
+
           <div class="remote-phase-grid">
             ${SHIFT_PHASES.map(
               (ph) => `
-              <button class="remote-tile ${room.phase === ph.id ? 'active' : ''}" onclick="window.AIS.setRoomPhase('${ph.id}')">
+              <button class="remote-tile ${curPhase === ph.id ? 'active' : ''}" onclick="window.AIS.setRoomPhase('${ph.id}')">
                 <span style="font-size:0.72rem;opacity:0.85;">STEP ${ph.num} &middot; ${esc(getStageSlideRange(ses, ph.id))}</span>
                 <strong>${esc(ph.label.replace(/^\d+\.\s*/, ''))}</strong>
               </button>
@@ -118,112 +365,31 @@ export function renderMobileRemoteHtml(state, ses) {
           </div>
         </div>
 
-        ${
-          (ses.stage1?.pillars || []).length
-            ? `<div class="card" style="padding:14px;">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-                  <span class="kicker" style="color:#0369A1;">🎯 FOCUS CLASS ON 1 POINT (STEP 1)</span>
-                  <button class="btn ${room.phase === 'BRIEFING' && room.focusPointIdx == null ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.setRoomFocusPoint(null)">All Points</button>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
-                  ${ses.stage1.pillars
-                    .map((p, idx) => {
-                      const active = room.phase === 'BRIEFING' && room.focusPointIdx === idx;
-                      const pt = String(p.title || '');
-                      const shortPt = pt.length > 26 ? `${pt.slice(0, 25)}…` : pt;
-                      return `<button class="btn ${active ? 'cyan' : 'ghost'}" style="padding:9px 8px;font-size:0.78rem;text-align:left;justify-content:flex-start;" onclick="window.AIS.setRoomFocusPoint(${idx})">${idx + 1}. ${esc(shortPt)}</button>`;
-                    })
-                    .join('')}
-                </div>
-              </div>`
-            : ''
-        }
+        ${activeStepPanelHtml}
 
-        <div class="card accent-ok" style="padding:14px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
-            <span class="kicker" style="color:var(--ok);">🎲 LIVE CLASS MIXER (RANDOM INTERACTION)</span>
-            ${room.liveMixer?.active ? `<button class="btn err" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.stopLiveMixer()">⏹ Stop</button>` : ''}
+        <div class="card accent-ok" style="padding:12px 14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="kicker" style="color:var(--ok);">🎲 QUICK CLASS MIXER (ANYTIME)</span>
+            <div style="display:flex;gap:5px;">
+              ${room.liveMixer?.active ? `<button class="btn err" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.stopLiveMixer()">⏹ Stop</button>` : ''}
+              <button class="btn ghost" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.toggleUiFlag('remoteMixerOpen')">${mixerOpen ? 'Hide ▲' : 'Open ▼'}</button>
+            </div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-            <button class="btn ok" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('SPEED_PAIRS')">🔀 Random Pairs</button>
-            <button class="btn cyan" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('HALF_MATCH')">🧩 Half-Match</button>
-            <button class="btn purple" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('BINGO')">🕵️ Find Someone</button>
-            <button class="btn warn" style="padding:11px 8px;font-size:0.84rem;" onclick="window.AIS.startLiveMixer('WORD_BOMB')">🔥 Word Bomb</button>
-          </div>
+          ${
+            mixerOpen
+              ? `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;">
+                   <button class="btn ok" style="padding:10px 8px;font-size:0.82rem;" onclick="window.AIS.startLiveMixer('SPEED_PAIRS')">🔀 Random Pairs</button>
+                   <button class="btn cyan" style="padding:10px 8px;font-size:0.82rem;" onclick="window.AIS.startLiveMixer('HALF_MATCH')">🧩 Half-Match</button>
+                   <button class="btn purple" style="padding:10px 8px;font-size:0.82rem;" onclick="window.AIS.startLiveMixer('BINGO')">🕵️ Find Someone</button>
+                   <button class="btn warn" style="padding:10px 8px;font-size:0.82rem;" onclick="window.AIS.startLiveMixer('WORD_BOMB')">🔥 Word Bomb</button>
+                 </div>`
+              : ''
+          }
           ${
             room.liveMixer?.active
               ? `<div style="margin-top:8px;padding:7px 10px;background:#ECFDF5;border-left:4px solid #10B981;border-radius:6px;font-size:0.82rem;color:#065F46;font-weight:700;">
                   Active: ${esc(room.liveMixer.mode)} (Round ${room.liveMixer.round || 1})
                 </div>`
-              : ''
-          }
-        </div>
-
-        <div class="card accent-purple" style="padding:14px;">
-          <div class="kicker" style="color:var(--purple);margin-bottom:8px;">2. DYNAMIC JIGSAW &amp; CLASSROOM SUPERPOWERS</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-            <button class="btn purple" style="padding:12px 10px;" onclick="window.AIS.generateLiveJigsawPods()">
-              ⚡ Deal Pods (${totalOn} Live)
-            </button>
-            <button class="btn cyan" style="padding:12px 10px;" onclick="window.AIS.slotUnassignedStudents()">
-              + Slot Late Joiners
-            </button>
-            <button class="btn ${room.eyesUpLocked ? 'ok' : 'ghost'}" style="padding:12px 10px;" onclick="window.AIS.toggleEyesUpLock()">
-              ${room.eyesUpLocked ? '🔓 Unlock Screens' : '👀 Eyes-Up Lock'}
-            </button>
-            <button class="btn ${room.activeTwist ? 'err' : 'warn'}" style="padding:12px 10px;" onclick="window.AIS.broadcastWorkplaceTwist()">
-              ${room.activeTwist ? '🔕 Clear Twist' : '⚡ Fire Live Twist'}
-            </button>
-          </div>
-          ${
-            room.activeTwist
-              ? `<div style="margin-top:8px;padding:8px 10px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:6px;font-size:0.82rem;color:#78350F;">
-                  <strong>Active Twist:</strong> ${esc(room.activeTwist.text)}
-                </div>`
-              : ''
-          }
-        </div>
-
-        <div class="card accent-warn" style="padding:14px;">
-          <div class="kicker" style="color:var(--warn);margin-bottom:8px;">3. LIVE 10-ROUND GAME REMOTE</div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
-            ${Object.values(ARENA_MODES)
-              .map(
-                (m) => `
-              <button class="btn ${selectedMode === m.id ? 'purple' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;flex:1;" onclick="window.AIS.selectArenaMode('${m.id}')">
-                ${m.icon} ${esc(m.id === 'ROGUE_AI' ? 'Spot Mistake' : m.id === 'RAID' ? 'Route Rescue' : 'Speed Quiz')}
-              </button>
-            `
-              )
-              .join('')}
-          </div>
-
-          ${
-            !arena || arena.status === 'LOBBY' || arena.status === 'PODIUM'
-              ? `<button class="btn ok lg" style="width:100%;" onclick="window.AIS.startArenaShowdown('${selectedMode}')">
-                  🚀 Start ${esc(modeMeta.title)} (${room.ramadanMode ? '8' : '10'} Rounds)
-                </button>`
-              : ''
-          }
-          ${
-            arena?.status === 'QUESTION'
-              ? `<div style="padding:10px;background:#0F172A;color:#fff;border-radius:10px;margin-bottom:8px;font-size:0.86rem;">
-                  <div style="color:#38BDF8;font-weight:800;">ROUND ${(arena.qIndex || 0) + 1} OF ${arena.totalQ} LIVE • ${state.currentRoundAnswerCount || 0}/${totalOn} LOCKED IN</div>
-                  <div style="margin-top:4px;">${esc(arena.questionPrompt?.stem || '')}</div>
-                </div>
-                <button class="btn warn lg" style="width:100%;" onclick="window.AIS.revealArenaRound()">
-                  📊 Close Timer &amp; Reveal Answer (${state.currentRoundAnswerCount || 0} In)
-                </button>`
-              : ''
-          }
-          ${
-            arena?.status === 'REVEAL'
-              ? `<div style="padding:10px;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:10px;margin-bottom:8px;font-size:0.84rem;color:#065F46;">
-                  <strong>Revealed!</strong> ${arena.revealAnswer?.correctCount || 0}/${arena.revealAnswer?.totalAns || 0} correct &bull; ${esc(arena.revealAnswer?.rationale || '')}
-                </div>
-                <button class="btn cyan lg" style="width:100%;" onclick="window.AIS.nextArenaRound()">
-                  ${arena.qIndex + 1 >= arena.totalQ ? '🏆 Show Final Podium on Smartboard!' : `▶ Launch Round ${arena.qIndex + 2} of ${arena.totalQ} →`}
-                </button>`
               : ''
           }
         </div>
@@ -235,7 +401,7 @@ export function renderMobileRemoteHtml(state, ses) {
       `
           : `
         <div class="card" style="text-align:center;color:var(--muted);">
-          Open a Live Shift Room above (or sync to your Smartboard room) to broadcast phases, deal dynamic pods, and control live games from your phone!
+          Pick a cohort above to lock only that group (auto-unlocks on timetable), or start a <strong>Temp Class</strong> for mixed students.
         </div>
       `
       }
@@ -537,8 +703,17 @@ export function renderProjectorViewHtml(state, ses) {
 
   const origin = typeof window !== 'undefined' && window.location?.origin ? window.location.origin : 'https://slaksa.web.app';
   const host = typeof window !== 'undefined' && window.location?.host ? window.location.host : 'slaksa.web.app';
-  const joinUrl = `${origin}/`;
+  const isTempProj = !!(room.isTempRoom || !room.cohortId);
+  const joinUrl = isTempProj ? `${origin}/?room=${encodeURIComponent(room.roomCode)}` : `${origin}/`;
   const qrSrc = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(joinUrl)}`;
+  const projUnlockClock = room.autoUnlockAt
+    ? (() => {
+        const ms = Date.parse(room.autoUnlockAt);
+        if (!Number.isFinite(ms)) return '';
+        const d = new Date(ms + 3 * 3600 * 1000);
+        return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+      })()
+    : '';
   const isAis = String(CURRICULUM.courseCode || state.activeCourse || 'AIS215').toUpperCase() === 'AIS215';
   const step2Title = isAis ? '100-Truck Test' : String(CURRICULUM.simTabLabel || 'Scenario Lab').replace(/^\d+\.\s*/, '');
   const simDone = onlineList.filter((p) => p.stage1Done).length;
@@ -735,8 +910,9 @@ export function renderProjectorViewHtml(state, ses) {
           <div class="kicker">SCAN QR TO SIGN IN &bull; ${esc(CURRICULUM.courseCode || state.activeCourse || '')} &bull; ${esc(room.sessionCode || ses.code)}</div>
           <div style="font-size:1.55rem;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <span>${esc(host)}</span>
-            <span class="badge badge-info" style="font-size:0.9rem;padding:4px 10px;">${esc(room.cohortName || CURRICULUM.courseCode || 'Live Class')}</span>
+            <span class="badge badge-info" style="font-size:0.9rem;padding:4px 10px;">${isTempProj ? `TEMP ROOM: ${esc(room.roomCode)}` : esc(room.cohortName || CURRICULUM.courseCode || 'Live Class')}</span>
             <span class="badge badge-ok" style="font-size:0.9rem;padding:4px 10px;">● ${onlineList.length} Online</span>
+            ${projUnlockClock ? `<span class="badge badge-warn" style="font-size:0.86rem;padding:4px 10px;">🔓 Unlocks ${esc(projUnlockClock)}</span>` : ''}
           </div>
         </div>
       </div>

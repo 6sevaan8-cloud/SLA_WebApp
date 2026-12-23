@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=29';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=29';
+import { getCurriculum } from './course-loader.js?v=30';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=30';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -161,14 +161,24 @@ export function renderTeacherCommandPanelHtml(state, ses) {
 
   const origin = typeof window !== 'undefined' && window.location?.origin ? window.location.origin : 'https://slaksa.web.app';
   const host = typeof window !== 'undefined' && window.location?.host ? window.location.host : 'slaksa.web.app';
+  const isTempRoom = !!(room && (room.isTempRoom || !room.cohortId));
+  const qrTargetUrl = isTempRoom ? `${origin}/?room=${encodeURIComponent(room.roomCode)}` : `${origin}/`;
   const showLoginQr = !!state.localUi?.showLoginQr;
+  const unlockClock = room?.autoUnlockAt
+    ? (() => {
+        const ms = Date.parse(room.autoUnlockAt);
+        if (!Number.isFinite(ms)) return '';
+        const d = new Date(ms + 3 * 3600 * 1000);
+        return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+      })()
+    : '';
   const loginQrStripHtml = showLoginQr
     ? `<div style="margin-top:10px;padding:12px 14px;border-radius:10px;background:#FFFFFF;border:1.5px solid #BAE6FD;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(origin + '/')}" alt="QR code for ${esc(host)}" width="112" height="112" style="border-radius:8px;border:1.5px solid var(--bdr);padding:3px;background:#fff;">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(qrTargetUrl)}" alt="QR code for ${esc(qrTargetUrl)}" width="112" height="112" style="border-radius:8px;border:1.5px solid var(--bdr);padding:3px;background:#fff;">
         <div style="flex:1;min-width:180px;">
-          <div class="kicker" style="color:#0369A1;">DIRECT LOGIN QR</div>
-          <div style="font-weight:900;font-size:1.08rem;color:#0F172A;margin-top:2px;">Scan to open ${esc(host)} and sign in</div>
-          <div style="font-size:0.84rem;color:var(--muted);margin-top:3px;">No room code needed — students sign straight in and sync automatically.</div>
+          <div class="kicker" style="color:#0369A1;">${isTempRoom ? `TEMP CLASSROOM QR • CODE ${esc(room.roomCode)}` : 'DIRECT LOGIN QR'}</div>
+          <div style="font-weight:900;font-size:1.08rem;color:#0F172A;margin-top:2px;">${isTempRoom ? `Scan to join Temp Room ${esc(room.roomCode)}` : `Scan to open ${esc(host)} and sign in`}</div>
+          <div style="font-size:0.84rem;color:var(--muted);margin-top:3px;">${isTempRoom ? 'Works for any student without touching other cohorts.' : 'No room code needed — students sign straight in and sync automatically.'}</div>
         </div>
         <button class="btn ghost" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('showLoginQr')">Hide</button>
       </div>`
@@ -181,13 +191,14 @@ export function renderTeacherCommandPanelHtml(state, ses) {
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
           <div>
             <div class="kicker">${activeCohort ? `COHORT: ${esc(activeCohort.cohortName)}` : 'LIVE PACING'} &bull; ${esc(ses.code)}</div>
-            <strong style="font-size:1.02rem;">${activeCohort ? 'Students are in Free Study Mode' : 'Pick a cohort in the top bar or start live pacing'}</strong>
+            <strong style="font-size:1.02rem;">${activeCohort ? 'Students are in Free Study Mode' : 'Pick a cohort or open a Temp Classroom (auto-unlocks on timetable)'}</strong>
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
             <button class="btn ghost" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.resetLessonActivities('${esc(ses.code)}')" title="Reset your Step 1–4 practice for this lesson">↺ Reset Lesson</button>
             <button class="btn ghost" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>
             <button class="btn ${showLoginQr ? 'cyan' : 'ghost'}" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.toggleUiFlag('showLoginQr')">📱 Login QR</button>
-            <button class="btn ok" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing${activeCohort ? ` (${esc(activeCohort.cohortName)})` : ''}</button>
+            ${activeCohort ? `<button class="btn ok" onclick="window.AIS.createLiveRoom(false)">▶ Lock ${esc(activeCohort.cohortName)}</button>` : ''}
+            <button class="btn cyan" onclick="window.AIS.createLiveRoom(true)">🌐 Temp Class</button>
           </div>
         </div>
         ${loginQrStripHtml}
@@ -207,8 +218,9 @@ export function renderTeacherCommandPanelHtml(state, ses) {
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span class="badge badge-ok">● LIVE &bull; ${esc(liveLabel)}</span>
+            <span class="badge badge-ok">● LIVE &bull; ${isTempRoom ? `TEMP: ${esc(room.roomCode)}` : esc(liveLabel)}</span>
             <span class="badge badge-info">${onlineList.length} Online</span>
+            ${unlockClock ? `<span class="badge badge-warn">🔓 ${esc(unlockClock)}</span>` : ''}
             <span style="font-size:0.82rem;color:var(--muted);font-weight:700;">
               ${esc(ses.code)} &bull; ${esc(step2Short)}: ${simDoneCnt}/${onlineList.length} &bull; Team: ${jigDoneCnt}/${onlineList.length} &bull; Exit: ${delivDoneCnt}/${onlineList.length}
             </span>
@@ -230,6 +242,9 @@ export function renderTeacherCommandPanelHtml(state, ses) {
           </button>
           <button class="btn ${room.ramadanMode ? 'warn' : 'ghost'}" style="padding:6px 10px;font-size:0.8rem;" title="Toggle 60 min (pairs + 8 rounds) vs 90 min (teams + 10 rounds)" onclick="window.AIS.toggleRoomRamadan()">
             ${room.ramadanMode ? '⏱️ 60 min' : '⏱️ 90 min'}
+          </button>
+          <button class="btn ghost" style="padding:6px 10px;font-size:0.8rem;" title="Extend auto-unlock by 15 minutes" onclick="window.AIS.extendLiveRoomAutoUnlock(15)">
+            +15m
           </button>
           <button class="btn ${showLoginQr ? 'cyan' : 'ghost'}" style="padding:6px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('showLoginQr')">
             📱 Login QR
