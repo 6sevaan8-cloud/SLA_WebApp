@@ -1491,12 +1491,23 @@ export function renderPhase2SimulatorHtml(state, ses) {
         ${isAis && cleanBase ? `<span class="badge badge-warn">Old Way: ${esc(cleanBase)}</span>` : ''}
       </div>
 
+      <div style="margin-top:10px;padding:8px 12px;border-radius:10px;background:#F0F9FF;border-left:4px solid #0284C7;font-size:0.86rem;color:#0C4A6E;">
+        <strong>🎯 Your Goal:</strong> ${isAis ? 'Pick the 3 right switches and run the 100-Truck Test to save time and cost.' : `Pick the best answer in each of the ${sim.controls.length} boxes and score ${sim.controls.length}/${sim.controls.length}.`}
+      </div>
+
       <div class="grid-3" style="margin-top:12px;">
         ${sim.controls
           .map(
-            (ctrl, ci) => `
-          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
-            <div style="font-weight:800;margin-bottom:8px;font-size:0.94rem;">${esc(ctrl.label)}</div>
+            (ctrl, ci) => {
+              const isRight = res ? picks[ci] === ctrl.best : null;
+              const borderColor = res ? (isRight ? '#10B981' : '#EF4444') : 'var(--cyan)';
+              const bg = res ? (isRight ? '#ECFDF5' : '#FEF2F2') : '#fff';
+              return `
+          <div class="mini-card" style="background:${bg};border-top:4px solid ${borderColor};">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;margin-bottom:8px;">
+              <div style="font-weight:800;font-size:0.94rem;">${esc(ctrl.label)}</div>
+              ${res ? `<span class="badge ${isRight ? 'badge-ok' : 'badge-err'}" style="white-space:nowrap;">${isRight ? '✅ Right' : '❌ Check'}</span>` : ''}
+            </div>
             ${ctrl.opts
               .map(
                 (opt, oi) => `
@@ -1507,7 +1518,8 @@ export function renderPhase2SimulatorHtml(state, ses) {
               )
               .join('')}
           </div>
-        `
+        `;
+            }
           )
           .join('')}
       </div>
@@ -1928,7 +1940,7 @@ export function renderPhase4DeliverableHtml(state, ses) {
       </div>
 
       <div style="padding:11px 13px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:10px;font-size:0.92rem;margin:8px 0 14px;">
-        <strong>📝 On Blank A4 Paper First:</strong> ${decorateVocab(bp.prompt)}
+        <strong>🎯 Your Goal (On Blank A4 Paper First):</strong> ${decorateVocab(bp.prompt)}
       </div>
 
       <div style="font-weight:800;font-size:0.93rem;margin-bottom:8px;">

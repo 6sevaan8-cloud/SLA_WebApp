@@ -82,7 +82,7 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=32';
+} from './views-shift.js?v=34';
 import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=33';
 import {
   renderExtraTimePanelHtml,
@@ -90,7 +90,7 @@ import {
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
 } from './views-extra-time.js?v=32';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=32';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=34';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;

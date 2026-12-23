@@ -1,7 +1,36 @@
 import { getCurriculum, getTeacherPocket } from './course-loader.js?v=32';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
 import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=32';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=32';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=34';
+
+function truncateAtWord(str, maxLen) {
+  const s = String(str || '').trim();
+  if (s.length <= maxLen) return s;
+  const cut = s.lastIndexOf(' ', maxLen - 1);
+  if (cut > maxLen * 0.45) return `${s.slice(0, cut).replace(/[,;&–—\-]+$/, '').trim()}…`;
+  return `${s.slice(0, maxLen - 1).trim()}…`;
+}
+
+function renderStudentScreenPreviewBox({ badge, objective, bodyHtml }) {
+  return `
+    <div style="border:3px solid #0F172A;border-radius:16px;background:#FFFFFF;overflow:hidden;margin:10px 0 12px;box-shadow:0 4px 12px rgba(15,23,42,0.12);">
+      <div style="background:#0F172A;color:#FFFFFF;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span style="font-size:0.74rem;font-weight:900;letter-spacing:0.05em;">📱 STUDENT SCREEN RIGHT NOW</span>
+        ${badge ? `<span style="font-size:0.68rem;font-weight:800;padding:2px 8px;border-radius:999px;background:#38BDF8;color:#0F172A;">${esc(badge)}</span>` : ''}
+      </div>
+      ${
+        objective
+          ? `<div style="padding:8px 12px;background:#F0F9FF;border-bottom:1.5px solid #BAE6FD;font-size:0.82rem;color:#0C4A6E;">
+               <strong>🎯 Student Goal:</strong> ${esc(objective)}
+             </div>`
+          : ''
+      }
+      <div style="padding:11px 12px;font-size:0.83rem;color:#0F172A;">
+        ${bodyHtml}
+      </div>
+    </div>
+  `;
+}
 
 /**
  * SMARTPHONE TEACHER REMOTE & WHOLE-LESSON POCKET COCKPIT
@@ -9,6 +38,7 @@ import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=32';
  */
 export function renderMobileRemoteHtml(state, ses) {
   const CURRICULUM = getCurriculum();
+  const isAis = (CURRICULUM?.courseCode || 'AIS215') === 'AIS215';
   const TEACHER_POCKET = getTeacherPocket();
   const SHIFT_PHASES = getShiftPhases();
   const room = state.roomDoc;
@@ -49,7 +79,7 @@ export function renderMobileRemoteHtml(state, ses) {
           ${CURRICULUM.sessions
             .map(
               (s, idx) =>
-                `<option value="${idx}" ${idx === state.sessionIdx ? 'selected' : ''}>${esc(s.code)} • ${esc(s.weekShort)} — ${esc(s.title.slice(0, 34))}</option>`
+                `<option value="${idx}" ${idx === state.sessionIdx ? 'selected' : ''}>${esc(s.code)} • ${esc(s.weekShort)} — ${esc(truncateAtWord(s.title, 34))}</option>`
             )
             .join('')}
         </select>
@@ -128,39 +158,62 @@ export function renderMobileRemoteHtml(state, ses) {
     let activeStepPanelHtml = '';
     if (room) {
       if (curPhase === 'BRIEFING') {
+        const pillars = ses.stage1?.pillars || [];
+        const focusedPoint = room.focusPointIdx != null ? pillars[room.focusPointIdx] : null;
+        const previewBody = focusedPoint
+          ? `
+            <div style="font-weight:900;font-size:0.9rem;color:#0369A1;margin-bottom:4px;">${esc(focusedPoint.title)}</div>
+            <div style="font-size:0.82rem;color:#334155;margin-bottom:6px;">${esc(truncateAtWord(focusedPoint.body || '', 160))}</div>
+            <div style="font-size:0.78rem;color:#065F46;font-weight:700;">✓ 4-question practice drill on this 1 point only.</div>
+          `
+          : `
+            <div style="font-weight:800;font-size:0.82rem;margin-bottom:4px;">All ${pillars.length} Key Points + Warm-Up Lab:</div>
+            <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
+              ${pillars.map((p, i) => `<span style="padding:2px 8px;border-radius:999px;background:#F1F5F9;border:1px solid #CBD5E1;font-size:0.75rem;font-weight:700;">${i + 1}. ${esc(truncateAtWord(p.title, 28))}</span>`).join('')}
+            </div>
+            ${ses.stage1?.lab?.title ? `<div style="font-size:0.79rem;color:#334155;"><strong>Warm-Up Activity:</strong> ${esc(ses.stage1.lab.title)} — ${esc(truncateAtWord(ses.stage1.lab.prompt || '', 110))}</div>` : ''}
+          `;
         activeStepPanelHtml = `
           <div class="card accent-cyan" style="padding:14px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-              <span class="kicker" style="color:#0369A1;">STEP 1 LIVE &bull; WARM-UP &amp; KEY POINTS (${esc(getStageSlideRange(ses, 'BRIEFING'))})</span>
+              <span class="kicker" style="color:#0369A1;">STEP 1 CONTROLS (${esc(getStageSlideRange(ses, 'BRIEFING'))})</span>
               <button class="btn ${room.focusPointIdx == null ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.setRoomFocusPoint(null)">All Points</button>
             </div>
             ${
-              (ses.stage1?.pillars || []).length
-                ? `<div style="font-size:0.8rem;color:var(--muted);margin-bottom:6px;font-weight:700;">🎯 Tap a point to focus all student phones on just 1 idea:</div>
-                   <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;">
-                     ${ses.stage1.pillars
+              pillars.length
+                ? `<div style="font-size:0.8rem;color:var(--muted);margin-bottom:6px;font-weight:700;">🎯 Push 1 single point to all student phones:</div>
+                   <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+                     ${pillars
                        .map((p, idx) => {
                          const active = room.focusPointIdx === idx;
-                         const pt = String(p.title || '');
-                         const shortPt = pt.length > 26 ? `${pt.slice(0, 25)}…` : pt;
+                         const shortPt = truncateAtWord(p.title, 26);
                          return `<button class="btn ${active ? 'cyan' : 'ghost'}" style="padding:9px 8px;font-size:0.78rem;text-align:left;justify-content:flex-start;" onclick="window.AIS.setRoomFocusPoint(${idx})">${idx + 1}. ${esc(shortPt)}</button>`;
                        })
                        .join('')}
                    </div>`
                 : ''
             }
+
+            ${renderStudentScreenPreviewBox({
+              badge: focusedPoint ? `Focus Point ${room.focusPointIdx + 1}` : 'All Points',
+              objective: focusedPoint
+                ? `Learn "${focusedPoint.title}" and pass its 4-question check.`
+                : `Read the ${pillars.length} lesson ideas and finish the Step 1 warm-up activity.`,
+              bodyHtml: previewBody
+            })}
+
             ${
               ses.audioFile && String(ses.audioFile).trim()
                 ? `<div style="margin-bottom:8px;">
-                     <div style="font-size:0.76rem;font-weight:800;color:var(--navy);margin-bottom:4px;">🔊 Lesson Audio:</div>
-                     <audio controls preload="none" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
+                     <div style="font-size:0.76rem;font-weight:800;color:var(--navy);margin-bottom:4px;">🔊 Lesson Audio (Teacher Play):</div>
+                     <audio controls preload="metadata" style="width:100%;" src="${esc(ses.audioFile)}"></audio>
                    </div>`
                 : ''
             }
             ${
               pocket.trapFix
                 ? `<div style="padding:8px 10px;background:#FEF2F2;border-left:4px solid #DC2626;border-radius:6px;font-size:0.82rem;color:#7F1D1D;">
-                     <strong>⚠️ #1 Trap to Watch:</strong> ${esc(pocket.trapFix)}
+                     <strong>🔒 Teacher Note — #1 Trap:</strong> ${esc(pocket.trapFix)}
                    </div>`
                 : ''
             }
@@ -168,25 +221,48 @@ export function renderMobileRemoteHtml(state, ses) {
         `;
       } else if (curPhase === 'SIMULATOR') {
         const simPct = totalOn > 0 ? Math.round((simDone / totalOn) * 100) : 0;
+        const simControls = ses.aiSim?.controls || [];
+        const step2Title = String(CURRICULUM.simTabLabel || 'LAB').replace(/^\d+\.\s*/, '').toUpperCase();
+        const studentQList = simControls
+          .map((ctrl, idx) => `<div style="padding:5px 8px;background:#F8FAFC;border-radius:6px;margin-bottom:4px;font-size:0.8rem;"><strong>${idx + 1}.</strong> ${esc(String(ctrl.label || '').replace(/^\d+\.\s*/, ''))}</div>`)
+          .join('');
+        const fullKeyList = simControls.length
+          ? simControls.map((ctrl, idx) => {
+              const stem = String(ctrl.label || `Q${idx + 1}`).replace(/^\d+\.\s*/, '');
+              const win = ctrl.opts?.[ctrl.best] || '';
+              return `<div style="margin-bottom:4px;"><strong>${idx + 1}.</strong> ${esc(stem)}<br><span style="color:#065F46;font-weight:800;">→ ✅ ${esc(win)}</span></div>`;
+            }).join('')
+          : (lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>') || 'Check Lesson tab for full key.';
+
         activeStepPanelHtml = `
           <div class="card accent-cyan" style="padding:14px;">
-            <div class="kicker" style="color:var(--cyan);">STEP 2 LIVE &bull; ${esc(String(CURRICULUM.simTabLabel || 'LAB').replace(/^\d+\.\s*/, '').toUpperCase())} (${esc(getStageSlideRange(ses, 'SIMULATOR'))})</div>
-            <div style="font-weight:800;font-size:0.98rem;margin:4px 0 8px;">${esc(ses.aiSim?.title || '')}</div>
-            <div style="display:flex;justify-content:space-between;font-size:0.84rem;font-weight:800;margin-bottom:4px;">
-              <span>Students Finished</span>
-              <span style="color:var(--ok);">${simDone}/${totalOn} (${simPct}%)</span>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="kicker" style="color:var(--cyan);">STEP 2 CONTROLS &bull; ${esc(step2Title)} (${esc(getStageSlideRange(ses, 'SIMULATOR'))})</span>
+              <span style="font-size:0.82rem;font-weight:900;color:var(--ok);">${simDone}/${totalOn} Done (${simPct}%)</span>
             </div>
-            <div class="sim-track" style="height:12px;margin-bottom:10px;">
+            <div class="sim-track" style="height:10px;margin-bottom:8px;">
               <div class="sim-fill" style="width:${Math.max(6, simPct)}%;"></div>
             </div>
-            <div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.84rem;">
-              <strong>🔒 Private Winning Switches:</strong><br>
-              ${(lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>') || 'Check Lesson tab for full key.'}
+
+            ${renderStudentScreenPreviewBox({
+              badge: `${simControls.length || 3} Choices`,
+              objective: isAis
+                ? 'Choose the 3 right switches and run the 100-Truck Test to save time and cost.'
+                : `Pick the best answer for all ${simControls.length || 3} checks and score 3/3.`,
+              bodyHtml: `
+                <div style="font-weight:800;font-size:0.88rem;margin-bottom:6px;">${esc(ses.aiSim?.title || '')}</div>
+                ${studentQList || `<div>${esc(ses.aiSim?.brief || 'Pick 1 best answer in each box.')}</div>`}
+              `
+            })}
+
+            <div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.82rem;">
+              <strong>🔒 Teacher Answer Key (Hidden from Students):</strong>
+              <div style="margin-top:5px;">${fullKeyList}</div>
             </div>
             ${
               lk.simTrapDebrief
                 ? `<div style="margin-top:8px;padding:7px 10px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:6px;font-size:0.82rem;color:#78350F;">
-                     <strong>Trap Debrief:</strong> ${esc(lk.simTrapDebrief)}
+                     <strong>🔒 Coaching Tip:</strong> ${esc(lk.simTrapDebrief)}
                    </div>`
                 : ''
             }
@@ -194,37 +270,50 @@ export function renderMobileRemoteHtml(state, ses) {
         `;
       } else if (curPhase === 'JIGSAW') {
         const solvedPods = pods.filter((p) => p.solved).length;
+        const jgRoles = ses.liveJigsaw?.roles || [];
+        const studentPreviewBody = room.eyesUpLocked
+          ? `<div style="text-align:center;padding:8px 6px;background:#FEF3C7;border-radius:10px;border:1.5px solid #F59E0B;">
+               <div style="font-weight:900;font-size:0.95rem;color:#92400E;">👀 EYES UP ON THE SMARTBOARD</div>
+               <div style="font-size:0.8rem;color:#78350F;margin-top:3px;">Students only see their talking starter &amp; group mission.</div>
+             </div>`
+          : `
+             <div style="font-weight:800;font-size:0.86rem;margin-bottom:5px;">${esc(ses.liveJigsaw?.title || 'Team Card Activity')}</div>
+             <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
+               ${jgRoles.map((r) => `<span style="padding:2px 8px;border-radius:999px;background:#F5F3FF;border:1px solid #DDD6FE;color:#5B21B6;font-size:0.74rem;font-weight:700;">${esc(r.badge || '')} ${esc(truncateAtWord(r.title || '', 26))}</span>`).join('')}
+             </div>
+             ${room.activeTwist ? `<div style="padding:5px 8px;border-radius:6px;background:#FEF3C7;border:1px solid #FCD34D;color:#92400E;font-size:0.78rem;font-weight:700;">⚡ Live Twist Shown: ${esc(room.activeTwist.text)}</div>` : `<div style="font-size:0.78rem;color:#475569;">Each student sees ONLY their private role facts + "Say:" starter.</div>`}
+           `;
         activeStepPanelHtml = `
           <div class="card accent-purple" style="padding:14px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-              <span class="kicker" style="color:var(--purple);">STEP 3 LIVE &bull; TEAM CARDS (${esc(getStageSlideRange(ses, 'JIGSAW'))})</span>
+              <span class="kicker" style="color:var(--purple);">STEP 3 CONTROLS &bull; TEAM CARDS (${esc(getStageSlideRange(ses, 'JIGSAW'))})</span>
               <span class="badge badge-purple">${solvedPods}/${pods.length} Solved</span>
             </div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-              <button class="btn purple" style="padding:12px 10px;" onclick="window.AIS.generateLiveJigsawPods()">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px;">
+              <button class="btn purple" style="padding:11px 10px;" onclick="window.AIS.generateLiveJigsawPods()">
                 ⚡ Deal Pods (${totalOn} Live)
               </button>
-              <button class="btn cyan" style="padding:12px 10px;" onclick="window.AIS.slotUnassignedStudents()">
+              <button class="btn cyan" style="padding:11px 10px;" onclick="window.AIS.slotUnassignedStudents()">
                 + Slot Late Joiners
               </button>
-              <button class="btn ${room.eyesUpLocked ? 'ok' : 'ghost'}" style="padding:12px 10px;" onclick="window.AIS.toggleEyesUpLock()">
+              <button class="btn ${room.eyesUpLocked ? 'ok' : 'ghost'}" style="padding:11px 10px;" onclick="window.AIS.toggleEyesUpLock()">
                 ${room.eyesUpLocked ? '🔓 Unlock Screens' : '👀 Eyes-Up Lock'}
               </button>
-              <button class="btn ${room.activeTwist ? 'err' : 'warn'}" style="padding:12px 10px;" onclick="window.AIS.broadcastWorkplaceTwist()">
+              <button class="btn ${room.activeTwist ? 'err' : 'warn'}" style="padding:11px 10px;" onclick="window.AIS.broadcastWorkplaceTwist()">
                 ${room.activeTwist ? '🔕 Clear Twist' : '⚡ Fire Live Twist'}
               </button>
             </div>
-            ${
-              room.activeTwist
-                ? `<div style="margin-top:8px;padding:8px 10px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:6px;font-size:0.82rem;color:#78350F;">
-                    <strong>Active Twist:</strong> ${esc(room.activeTwist.text)}
-                  </div>`
-                : ''
-            }
+
+            ${renderStudentScreenPreviewBox({
+              badge: room.eyesUpLocked ? 'Locked' : `${pods.length} Pods`,
+              objective: 'Share your private role facts aloud, listen to your team, and agree on 1 plan.',
+              bodyHtml: studentPreviewBody
+            })}
+
             ${
               lk.jigsawWinningPlan
-                ? `<div class="mini-card" style="margin-top:8px;background:#ECFDF5;border-left:4px solid #10B981;font-size:0.83rem;">
-                     <strong>🔒 Private Winning Team Plan:</strong> ${esc(lk.jigsawWinningPlan)}
+                ? `<div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.82rem;">
+                     <strong>🔒 Teacher Winning Plan (Hidden from Students):</strong> ${esc(lk.jigsawWinningPlan)}
                    </div>`
                 : ''
             }
@@ -232,37 +321,59 @@ export function renderMobileRemoteHtml(state, ses) {
         `;
       } else if (curPhase === 'DELIVERABLE') {
         const tktPct = totalOn > 0 ? Math.round((tktDone / totalOn) * 100) : 0;
+        const kws = String(ses.deliverable?.keywords || '').split(',').map((k) => k.trim()).filter(Boolean);
         activeStepPanelHtml = `
           <div class="card accent-ok" style="padding:14px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
-              <span class="kicker" style="color:var(--ok);">STEP 4 LIVE &bull; EXIT CHECK (${esc(getStageSlideRange(ses, 'DELIVERABLE'))})</span>
+              <span class="kicker" style="color:var(--ok);">STEP 4 CONTROLS &bull; EXIT CHECK (${esc(getStageSlideRange(ses, 'DELIVERABLE'))})</span>
               <span class="badge badge-ok">${tktDone}/${totalOn} Done (${tktPct}%)</span>
             </div>
-            <div style="font-size:0.86rem;font-weight:700;margin-bottom:8px;">
-              📝 Paper Task: ${esc(ses.deliverable?.prompt || '')}
-            </div>
+
+            ${renderStudentScreenPreviewBox({
+              badge: '30–40 Words',
+              objective: 'Write a short 30–40 word answer on blank paper, then tick all 3 self-checks.',
+              bodyHtml: `
+                <div style="font-weight:800;font-size:0.84rem;margin-bottom:4px;">${esc(ses.deliverable?.title || 'Exit Check')}</div>
+                <div style="font-size:0.81rem;color:#334155;margin-bottom:6px;">${esc(ses.deliverable?.prompt || '')}</div>
+                ${kws.length ? `<div style="display:flex;gap:4px;flex-wrap:wrap;">${kws.map((kw) => `<span style="padding:2px 7px;border-radius:999px;background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46;font-size:0.72rem;font-weight:700;">${esc(kw)}</span>`).join('')}</div>` : ''}
+              `
+            })}
+
             ${
               delivs.length
                 ? `<div style="margin-bottom:8px;">
                      <div style="font-size:0.74rem;font-weight:800;color:var(--muted);margin-bottom:4px;">LATEST SUBMITTED (${delivs.length}):</div>
-                     ${delivs.slice(0, 3).map((d) => `<div style="font-size:0.82rem;padding:5px 8px;background:#F8FAFC;border-radius:6px;margin-bottom:4px;"><strong>${esc(d.displayName)}:</strong> ${esc((d.ticketText || d.selectedOption || 'Submitted').slice(0, 80))}</div>`).join('')}
+                     ${delivs.slice(0, 3).map((d) => `<div style="font-size:0.82rem;padding:5px 8px;background:#F8FAFC;border-radius:6px;margin-bottom:4px;"><strong>${esc(d.displayName)}:</strong> ${esc(truncateAtWord(d.ticketText || d.selectedOption || 'Submitted', 85))}</div>`).join('')}
                    </div>`
                 : `<div style="font-size:0.82rem;color:var(--muted);margin-bottom:8px;">Waiting for students to submit their Exit Check…</div>`
             }
             ${
               ses.deliverable?.modelAnswer
                 ? `<div class="mini-card" style="background:#ECFDF5;border-left:4px solid #10B981;font-size:0.82rem;">
-                     <strong>🔒 Private Example Answer:</strong> ${esc(ses.deliverable.modelAnswer)}
+                     <strong>🔒 Teacher Model Answer (Hidden from Students):</strong> ${esc(ses.deliverable.modelAnswer)}
                    </div>`
                 : ''
             }
           </div>
         `;
       } else {
+        const arenaPreviewBody = !arena || arena.status === 'LOBBY' || arena.status === 'PODIUM'
+          ? `<div style="text-align:center;padding:8px;font-size:0.84rem;color:#334155;">
+               <strong>${arena?.status === 'PODIUM' ? '🏆 Podium / Final Scores Shown!' : `🎮 Waiting Lobby — ${esc(modeMeta.title)}`}</strong><br>
+               <span style="font-size:0.78rem;color:#64748B;">Students see a "Get Ready!" screen until you tap Start.</span>
+             </div>`
+          : arena.status === 'QUESTION'
+          ? `<div style="font-weight:800;font-size:0.84rem;margin-bottom:6px;">R${(arena.qIndex || 0) + 1}/${arena.totalQ}: ${esc(arena.questionPrompt?.stem || '')}</div>
+             <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+               ${(arena.questionPrompt?.options || []).map((o, i) => `<div style="padding:5px 7px;border-radius:6px;background:#F1F5F9;border:1px solid #CBD5E1;font-size:0.76rem;font-weight:700;">${String.fromCharCode(65 + i)}) ${esc(truncateAtWord(o, 40))}</div>`).join('')}
+             </div>`
+          : `<div style="padding:6px 8px;border-radius:8px;background:#ECFDF5;border:1px solid #6EE7B7;color:#065F46;font-size:0.82rem;font-weight:800;">
+               ✅ Answer Revealed: ${arena.revealAnswer?.correctCount || 0}/${arena.revealAnswer?.totalAns || 0} right &bull; ${esc(arena.revealAnswer?.rationale || '')}
+             </div>`;
         activeStepPanelHtml = `
           <div class="card accent-warn" style="padding:14px;">
-            <div class="kicker" style="color:var(--warn);margin-bottom:8px;">STEP 5 LIVE &bull; ${room.ramadanMode ? '8' : '10'}-ROUND GAME REMOTE (${esc(getStageSlideRange(ses, 'ARENA'))})</div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+            <div class="kicker" style="color:var(--warn);margin-bottom:8px;">STEP 5 CONTROLS &bull; ${room.ramadanMode ? '8' : '10'}-ROUND GAME (${esc(getStageSlideRange(ses, 'ARENA'))})</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
               ${Object.values(ARENA_MODES)
                 .map(
                   (m) => `
@@ -274,6 +385,12 @@ export function renderMobileRemoteHtml(state, ses) {
                 .join('')}
             </div>
 
+            ${renderStudentScreenPreviewBox({
+              badge: arena?.status || 'LOBBY',
+              objective: 'Read each short question fast and tap the best answer (A–D) before time runs out.',
+              bodyHtml: arenaPreviewBody
+            })}
+
             ${
               !arena || arena.status === 'LOBBY' || arena.status === 'PODIUM'
                 ? `<button class="btn ok lg" style="width:100%;" onclick="window.AIS.startArenaShowdown('${selectedMode}')">
@@ -283,21 +400,14 @@ export function renderMobileRemoteHtml(state, ses) {
             }
             ${
               arena?.status === 'QUESTION'
-                ? `<div style="padding:10px;background:#0F172A;color:#fff;border-radius:10px;margin-bottom:8px;font-size:0.86rem;">
-                    <div style="color:#38BDF8;font-weight:800;">ROUND ${(arena.qIndex || 0) + 1} OF ${arena.totalQ} LIVE • ${state.currentRoundAnswerCount || 0}/${totalOn} LOCKED IN</div>
-                    <div style="margin-top:4px;">${esc(arena.questionPrompt?.stem || '')}</div>
-                  </div>
-                  <button class="btn warn lg" style="width:100%;" onclick="window.AIS.revealArenaRound()">
-                    📊 Close Timer &amp; Reveal Answer (${state.currentRoundAnswerCount || 0} In)
+                ? `<button class="btn warn lg" style="width:100%;" onclick="window.AIS.revealArenaRound()">
+                    📊 Close Timer &amp; Reveal Answer (${state.currentRoundAnswerCount || 0}/${totalOn} In)
                   </button>`
                 : ''
             }
             ${
               arena?.status === 'REVEAL'
-                ? `<div style="padding:10px;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:10px;margin-bottom:8px;font-size:0.84rem;color:#065F46;">
-                    <strong>Revealed!</strong> ${arena.revealAnswer?.correctCount || 0}/${arena.revealAnswer?.totalAns || 0} correct &bull; ${esc(arena.revealAnswer?.rationale || '')}
-                  </div>
-                  <button class="btn cyan lg" style="width:100%;" onclick="window.AIS.nextArenaRound()">
+                ? `<button class="btn cyan lg" style="width:100%;" onclick="window.AIS.nextArenaRound()">
                     ${arena.qIndex + 1 >= arena.totalQ ? '🏆 Show Final Podium on Smartboard!' : `▶ Launch Round ${arena.qIndex + 2} of ${arena.totalQ} →`}
                   </button>`
                 : ''
@@ -387,9 +497,17 @@ export function renderMobileRemoteHtml(state, ses) {
           }
           ${
             room.liveMixer?.active
-              ? `<div style="margin-top:8px;padding:7px 10px;background:#ECFDF5;border-left:4px solid #10B981;border-radius:6px;font-size:0.82rem;color:#065F46;font-weight:700;">
-                  Active: ${esc(room.liveMixer.mode)} (Round ${room.liveMixer.round || 1})
-                </div>`
+              ? renderStudentScreenPreviewBox({
+                  badge: `Mixer Round ${room.liveMixer.round || 1}`,
+                  objective: room.liveMixer.mode === 'SPEED_PAIRS'
+                    ? 'Find your matched partner in the room and talk for 60 seconds.'
+                    : room.liveMixer.mode === 'HALF_MATCH'
+                    ? 'Walk around to find the classmate with your matching half.'
+                    : room.liveMixer.mode === 'BINGO'
+                    ? 'Ask classmates questions to tick all 4 boxes on your 2×2 card.'
+                    : 'Say a word from today’s lesson fast before the timer buzzes!',
+                  bodyHtml: `<div style="font-weight:800;color:#065F46;">Active Mixer: ${esc(room.liveMixer.mode)}</div>`
+                })
               : ''
           }
         </div>
@@ -425,7 +543,7 @@ export function renderMobileRemoteHtml(state, ses) {
         <div class="kicker">LIVE CLASSROOM PULSE (${totalOn} ONLINE RIGHT NOW)</div>
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px;">
           <div class="mini-card" style="padding:9px;text-align:center;">
-            <div style="font-size:0.72rem;color:var(--muted);font-weight:700;">100-SHIP SIM</div>
+            <div style="font-size:0.72rem;color:var(--muted);font-weight:700;">${isAis ? '100-SHIP SIM' : 'STEP 2 CHECK'}</div>
             <div style="font-size:1.15rem;font-weight:900;color:var(--cyan);">${simDone}/${totalOn}</div>
             <div style="font-size:0.72rem;color:var(--ok);font-weight:700;">${pct(simDone)}%</div>
           </div>
@@ -540,12 +658,12 @@ export function renderMobileRemoteHtml(state, ses) {
     bodyHtml = `
       <div class="card accent-cyan" style="padding:14px;">
         <div class="kicker">🔊 AUDIO BRIEFING &amp; TIMELINE (${esc(ses.code)})</div>
-        <audio controls preload="none" style="width:100%;margin:8px 0;" src="${esc(ses.audioFile)}"></audio>
+        <audio controls preload="metadata" style="width:100%;margin:8px 0;" src="${esc(ses.audioFile)}"></audio>
         <div style="font-size:0.84rem;color:var(--muted);"><strong>Shift Flow:</strong> ${esc(pocket.timeline || '')}</div>
       </div>
 
       <div class="card" style="padding:14px;">
-        <div class="kicker">1. EXECUTIVE STORY &amp; 2027–2032 AI TRAJECTORY</div>
+        <div class="kicker">${isAis ? '1. EXECUTIVE STORY &amp; 2027–2032 AI TRAJECTORY' : '1. LESSON OVERVIEW &amp; BIG IDEA'}</div>
         <p style="font-size:0.9rem;margin:6px 0;">${esc(pocket.briefing || '')}</p>
         <div style="padding:9px 11px;background:#ECFDF5;border-left:4px solid var(--ok);border-radius:6px;font-size:0.86rem;color:#065F46;font-weight:600;">
           ${esc(pocket.futureLens || '')}
@@ -557,11 +675,11 @@ export function renderMobileRemoteHtml(state, ses) {
       </div>
 
       <div class="card accent-purple" style="padding:14px;">
-        <div class="kicker" style="color:var(--purple);">2. LIVE PLATFORM ANSWER KEYS (SIM + JIGSAW + ROGUE AI)</div>
+        <div class="kicker" style="color:var(--purple);">${isAis ? '2. LIVE PLATFORM ANSWER KEYS (SIM + JIGSAW + ROGUE AI)' : '2. LIVE ANSWER KEYS (STEP 2 + TEAM CARDS + GAME)'}</div>
         <div style="font-size:0.86rem;margin-top:6px;">
-          <strong>🚀 100-Ship Sim Winning Switches:</strong><br>
+          <strong>${isAis ? '🚀 100-Ship Sim Winning Switches:' : '✅ Step 2 Answer Key:'}</strong><br>
           ${(lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>')}
-          <div style="color:var(--err);margin-top:4px;"><strong>Naive AI Trap:</strong> ${esc(lk.simTrapDebrief || '')}</div>
+          <div style="color:var(--err);margin-top:4px;"><strong>${isAis ? 'Naive AI Trap:' : 'Common Trap:'}</strong> ${esc(lk.simTrapDebrief || '')}</div>
         </div>
         <hr style="border:none;border-top:1px dashed var(--bdr);margin:10px 0;">
         <div style="font-size:0.86rem;">
@@ -572,7 +690,7 @@ export function renderMobileRemoteHtml(state, ses) {
         </div>
         <hr style="border:none;border-top:1px dashed var(--bdr);margin:10px 0;">
         <div style="font-size:0.86rem;">
-          <strong>🚨 Rogue AI Verdicts (${esc(lk.recommendedArenaMode || 'BLITZ')}):</strong><br>
+          <strong>${isAis ? '🚨 Rogue AI Verdicts' : '🎮 Game Answer Keys'} (${esc(lk.recommendedArenaMode || 'BLITZ')}):</strong><br>
           ${(lk.rogueAiChecks || [])
             .map((rc, i) => `• <strong>#${i + 1}:</strong> ${esc(rc.winningTap)} — <em>${esc(rc.why)}</em>`)
             .join('<br>')}
