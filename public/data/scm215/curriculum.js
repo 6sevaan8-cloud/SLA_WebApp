@@ -895,243 +895,243 @@ export const CURRICULUM = {
           "s": "L09",
           "scene": "Trucks sit idle 3 hours waiting for unbooked warehouse dock doors.",
           "options": [
-            "Waiting waste",
-            "Overproduction",
-            "Defects"
+            "Defect rework",
+            "Surplus stock",
+            "Waiting delay"
           ],
-          "best": 0,
-          "why": "Idle crews and trucks waiting for approvals/docks = Waiting."
+          "best": 2,
+          "why": "Idle crews and trucks stuck waiting for unbooked docks create classic waiting waste."
         },
         {
           "s": "L09",
           "scene": "Factory produces 5,000 extra parts nobody ordered yet — clogging aisles.",
           "options": [
-            "Overproduction (worst waste!)",
-            "Motion",
-            "Under-used skills"
+            "Overproduction",
+            "Excess movement",
+            "Underused skill"
           ],
           "best": 0,
-          "why": "Overproduction hides and triggers Inventory, Motion, and Waiting!"
+          "why": "Making parts before real demand clogs aisles and triggers extra stock and waiting waste."
         },
         {
           "s": "L10",
           "scene": "Pickers walk back and forth 4 km hunting unlabeled tools.",
           "options": [
-            "Unnecessary Motion",
-            "Waiting",
-            "Defects"
+            "Truck waiting",
+            "Excess motion",
+            "Order defects"
           ],
-          "best": 0,
-          "why": "Wasted human steps/searching = Motion (fix with 5S!)."
+          "best": 1,
+          "why": "Walking long distances to search for unlabeled tools is wasted motion fixed by 5S."
         },
         {
           "s": "L10",
           "scene": "Pallets drive 300m back and forth twice across warehouse needlessly.",
           "options": [
-            "Excess Transport waste",
-            "Skills waste",
-            "Overprocessing"
+            "Unused capacity",
+            "Extra approvals",
+            "Extra transport"
           ],
-          "best": 0,
-          "why": "Unnecessary internal/external movement = Transport."
+          "best": 2,
+          "why": "Moving pallets needlessly back and forth inside a hub adds fuel and handling waste."
         },
         {
           "s": "L11",
           "scene": "Warehouse holds 12 months of slow cash-draining stock collecting dust.",
           "options": [
-            "Excess Inventory waste",
-            "Motion",
-            "Waiting"
+            "Excess inventory",
+            "Operator walking",
+            "Schedule waiting"
           ],
           "best": 0,
-          "why": "Too much stock locks cash, space, and obsolescence risk."
+          "why": "Holding a full year of slow stock locks up cash, floor space, and write-off risk."
         },
         {
           "s": "L11",
           "scene": "5% of shipped cartons arrive wrong SKU requiring costly return.",
           "options": [
-            "Defects waste",
-            "Transport",
-            "Overproduction"
+            "Early production",
+            "Shipping defects",
+            "Pallet transport"
           ],
-          "best": 0,
-          "why": "Rework, scrap, and returns = Defects."
+          "best": 1,
+          "why": "Sending the wrong SKU triggers rework, reverse freight, and unhappy retail buyers."
         },
         {
           "s": "L12",
           "scene": "Staff stamp the exact same invoice 4 times across 3 managers for no reason.",
           "options": [
-            "Overprocessing waste",
-            "Defects",
-            "Inventory"
+            "Overprocessing",
+            "Quality defect",
+            "Surplus pallet"
           ],
           "best": 0,
-          "why": "Extra steps customers never value = Overprocessing."
+          "why": "Repeatedly stamping one invoice adds extra work steps that customers never value."
         },
         {
           "s": "L12",
           "scene": "Frontline workers know the daily jam fix, yet managers never ask them.",
           "options": [
-            "Non-utilized Talent/Skills",
-            "Waiting",
-            "Motion"
+            "Queue waiting",
+            "Stock holding",
+            "Unused talent"
           ],
-          "best": 0,
-          "why": "Ignoring frontline ideas wastes Kaizen gold!"
+          "best": 2,
+          "why": "Ignoring frontline operator fix ideas wastes practical Kaizen knowledge every day."
         },
         {
           "s": "L13",
           "scene": "Which QC tool uses an 80/20 bar chart to pick the #1 defect to fix first?",
           "options": [
-            "Pareto Chart",
-            "Kanban Card",
-            "5S Broom"
+            "Kanban board",
+            "Pareto chart",
+            "Gantt matrix"
           ],
-          "best": 0,
-          "why": "Pareto ranks the vital few causes driving ~80% of pain."
+          "best": 1,
+          "why": "A Pareto chart sorts defect counts so teams tackle the vital few causes first."
         },
         {
           "s": "L14",
           "scene": "Which diagram groups root causes into People, Machine, Method, Material?",
           "options": [
-            "Fishbone (Ishikawa)",
-            "Invoice",
-            "Bar code"
+            "Histogram summary",
+            "Fishbone diagram",
+            "Process flowchart"
           ],
-          "best": 0,
-          "why": "Fishbone maps structured brainstorming categories."
+          "best": 1,
+          "why": "A Fishbone diagram groups brainstormed root causes across standard 6M categories."
         },
         {
           "s": "L15",
           "scene": "Time chart with UCL/LCL lines flagging a sudden temperature spike:",
           "options": [
-            "Control Chart",
-            "Org Chart",
-            "Menu"
+            "Control chart",
+            "Scatter graph",
+            "Pareto ranking"
           ],
           "best": 0,
-          "why": "Control charts catch abnormal variation early."
+          "why": "A control chart plots time-based limits so sudden cold-chain spikes stand out fast."
         },
         {
           "s": "L16",
           "scene": "Simple 5-step workplace cleanup habit (Sort → Set → Shine → Standardize → Sustain):",
           "options": [
-            "5S",
-            "SCOR",
-            "ERP"
+            "ERP suite",
+            "SCOR map",
+            "5S method"
           ],
-          "best": 0,
-          "why": "5S makes tools visible and wastes obvious immediately."
+          "best": 2,
+          "why": "The five 5S steps standardize tidy work zones so missing tools show up instantly."
         },
         {
           "s": "L17",
           "scene": "Visual card/bin signaling \"refill ONLY when this bin hits empty\":",
           "options": [
-            "Kanban Pull Signal",
-            "Push Forecast",
-            "Quota"
+            "Kanban pull",
+            "Push batch",
+            "Static quota"
           ],
           "best": 0,
-          "why": "Kanban replaces over-guessing with real pull demand."
+          "why": "A Kanban signal triggers refill only when real use empties the active bin."
         },
         {
           "s": "L18",
           "scene": "Structured 5-phase Six Sigma project cycle:",
           "options": [
-            "DMAIC",
-            "LIFO",
-            "OTIF"
+            "OTIF metric",
+            "DMAIC cycle",
+            "FIFO method"
           ],
-          "best": 0,
-          "why": "Define → Measure → Analyze → Improve → Control."
+          "best": 1,
+          "why": "DMAIC structures Six Sigma work across Define, Measure, Analyze, Improve, and Control."
         },
         {
           "s": "R01",
           "scene": "Six Sigma long-term target defect level per million opportunities:",
           "options": [
-            "3.4 defects/million",
-            "500/million",
-            "10% defects"
+            "340 per million",
+            "3400 per million",
+            "3.4 per million"
           ],
-          "best": 0,
-          "why": "Near-zero variation drives consistent quality."
+          "best": 2,
+          "why": "Six Sigma aims for 3.4 defects per million opportunities to keep quality stable."
         },
         {
           "s": "R02",
           "scene": "Small daily frontline improvement habit (not waiting for giant projects):",
           "options": [
-            "Kaizen",
-            "Crisis reaction",
-            "Overstocking"
+            "Kaizen habit",
+            "Safety stock",
+            "Crisis patch"
           ],
           "best": 0,
-          "why": "Continuous tiny wins compound into huge gains."
+          "why": "Kaizen builds small daily operator improvements that add up to major savings."
         },
         {
           "s": "L09",
           "scene": "Unneeded extra protective foil wrapped around tough steel bars:",
           "options": [
+            "Waiting losses",
             "Overprocessing",
-            "Waiting",
-            "Skills"
+            "Worker walking"
           ],
-          "best": 0,
-          "why": "Adding steps above customer spec wastes material."
+          "best": 1,
+          "why": "Adding extra foil beyond what steel bars need wastes both packing film and labor."
         },
         {
           "s": "L10",
           "scene": "Wrong address label stops parcel at customs 6 days:",
           "options": [
-            "Defects",
-            "Motion",
-            "Skills"
+            "Data defect",
+            "Extra haul",
+            "Idle motion"
           ],
           "best": 0,
-          "why": "Data mistakes count as costly Defects."
+          "why": "An incorrect label stops customs clearance and creates costly delay and rework."
         },
         {
           "s": "L11",
           "scene": "Empty bin forces whole bottling line to stop 20 min:",
           "options": [
-            "Waiting",
-            "Overproduction",
-            "Talent"
+            "Batch surplus",
+            "Idle skill",
+            "Line waiting"
           ],
-          "best": 0,
-          "why": "Stopped lines drain labor and capacity."
+          "best": 2,
+          "why": "An empty parts bin halts the entire bottling line and wastes active machine hours."
         },
         {
           "s": "L12",
           "scene": "Driver makes 4 trips carrying 3 boxes each instead of 1 consolidated truck:",
           "options": [
-            "Transport",
-            "Defects",
-            "Skills"
+            "Unused ability",
+            "Transport waste",
+            "Defective goods"
           ],
-          "best": 0,
-          "why": "Unnecessary extra moves waste fuel."
+          "best": 1,
+          "why": "Sending four tiny loads instead of one full truck wastes fuel and driver hours."
         },
         {
           "s": "L13",
           "scene": "Building 10,000 Ramadan cups AFTER Ramadan ends:",
           "options": [
             "Overproduction",
-            "Motion",
-            "Waiting"
+            "Excess walking",
+            "Dock waiting"
           ],
           "best": 0,
-          "why": "Classic push error creating dead inventory."
+          "why": "Making seasonal cups after the holiday ends leaves unsold dead stock on racks."
         },
         {
           "s": "L14",
           "scene": "Never rotating out-of-spec machine blade despite Control Chart red dots:",
           "options": [
-            "Variation / Defects",
-            "Talent",
-            "Pull"
+            "Over-scheduling",
+            "Untapped talent",
+            "Process defects"
           ],
-          "best": 0,
-          "why": "Ignoring limits lets bad parts reach buyers."
+          "best": 2,
+          "why": "Ignoring out-of-limit red dots lets worn blades produce bad units for customers."
         }
       ],
       "esgPitch": [
@@ -1139,243 +1139,243 @@ export const CURRICULUM = {
           "s": "L17",
           "pitch": "Balancing Profit, Planet, and People inside one Saudi depot strategy:",
           "options": [
-            "Shift long haul to rail + EV city vans + fair safe crew shifts",
-            "Cut safety gear to boost short-term cash",
-            "Ignore carbon & burn empty trucks"
+            "All diesel trucks with faster shift quotas",
+            "Rail haul, EV vans, and safe crew shifts",
+            "Low-wage couriers hired for fast air express"
           ],
-          "best": 0,
-          "why": "Triple Bottom Line hits all 3 pillars together!"
+          "best": 1,
+          "why": "Combining lower-carbon freight with safe shifts advances Profit, Planet, and People together."
         },
         {
           "s": "L17",
           "pitch": "Supporting Circular Economy in Riyadh e-commerce packaging:",
           "options": [
-            "Returnable tote loop & recycled kraft mailers",
-            "Triple plastic bubble wrap tossed daily",
-            "No recycling ever"
+            "Returnable totes and recycled kraft mailers",
+            "Thicker virgin plastic bags for waterproofing",
+            "Heavy single-use corrugated export cartons"
           ],
           "best": 0,
-          "why": "Circular loops eliminate single-use landfill waste."
+          "why": "Closed-loop totes and recycled mailers cut landfill waste while protecting e-commerce orders."
         },
         {
           "s": "L18",
           "pitch": "Matching Supply Chain design to basic stable staple goods (rice/salt):",
           "options": [
-            "Efficient (Lean) low-cost predictable chain",
-            "Ultra-pricey air-express agile chain",
-            "Zero planning"
+            "Responsive air express delivery supply chain",
+            "Local small-batch quick boutique hub chain",
+            "Efficient low-cost sea and rail chain"
           ],
-          "best": 0,
-          "why": "Predictable functional goods demand Efficient chains!"
+          "best": 2,
+          "why": "Predictable staple goods compete on low cost, so an Efficient chain fits best."
         },
         {
           "s": "L18",
           "pitch": "Matching Supply Chain design to fast-trend Eid fashion launches:",
           "options": [
-            "Responsive (Agile) fast-reacting chain",
-            "Slowest 9-month batch push chain",
-            "Ignore customer trends"
+            "Fixed yearly ocean orders locking unit cost",
+            "Responsive agile chain, quick local restock",
+            "Efficient 9-month overseas bulk batch push"
           ],
-          "best": 0,
-          "why": "Unpredictable trendy items require Responsive speed!"
+          "best": 1,
+          "why": "Fast-moving seasonal fashion faces volatile demand that requires rapid agile restocking."
         },
         {
           "s": "L15",
           "pitch": "Protecting vital Saudi pharma against global port shutdown:",
           "options": [
-            "Dual/Multi-sourcing + local safety stock",
-            "100% single foreign factory only",
-            "Zero risk plan"
+            "Single overseas source with lower unit price",
+            "Spot market buying only after stock runs out",
+            "Dual sourcing plus local safety stock buffer"
           ],
-          "best": 0,
-          "why": "Multi-sourcing removes Single Points of Failure."
+          "best": 2,
+          "why": "Backup regional suppliers and targeted buffers prevent port delays from halting vital medicine."
         },
         {
           "s": "L16",
           "pitch": "Strong ESG Governance (\"G\") example inside procurement:",
           "options": [
-            "Transparent ethical supplier audits & anti-corruption",
-            "Secret side deals",
-            "Fake invoices"
+            "Open supplier audits and ethics rules",
+            "Single-bid awards without vendor checks",
+            "Private buyer rebates kept off reports"
           ],
           "best": 0,
-          "why": "Good governance builds investor and partner trust."
+          "why": "Transparent procurement audits verify fair dealing and protect governance credibility."
         },
         {
           "s": "L16",
           "pitch": "Measuring environmental impact of shipping freight honestly:",
           "options": [
-            "Track CO2 Carbon Footprint per ton-km",
-            "Guess \"looks clean\"",
-            "Hide fuel bills"
+            "CO2 emissions tracked per ton-kilometer",
+            "Total freight spend tracked per quarter",
+            "Average truck speed tracked per highway"
           ],
           "best": 0,
-          "why": "You can only reduce what you measure!"
+          "why": "Measuring carbon intensity per ton-kilometer gives honest data to guide emissions cuts."
         },
         {
           "s": "L17",
           "pitch": "Saudi Vision 2030 logistics pillar aligns BEST with:",
           "options": [
-            "Global hub efficiency + green energy + local talent",
-            "Paper ledgers + single supplier",
-            "Cutting staff training"
+            "Rapid fleet growth with leased overseas crews",
+            "Lowest freight tariffs using one foreign hub",
+            "Port efficiency, clean energy, Saudi talent"
           ],
-          "best": 0,
-          "why": "Economic growth, sustainability, and talent drive 2030."
+          "best": 2,
+          "why": "Vision 2030 pairs global hub performance with green energy and skilled local workers."
         },
         {
           "s": "L14",
           "pitch": "KPI board showing Cost-to-Serve, Cycle Time, AND Fill Rate:",
           "options": [
-            "Balanced performance tracking",
-            "Speed-only blind chase",
-            "No dashboards"
+            "Revenue-only board ignoring return freight",
+            "Balanced cost, speed, and service tracking",
+            "Fill-rate board ignoring overtime costs"
           ],
-          "best": 0,
-          "why": "Balanced KPIs prevent winning one goal by breaking another."
+          "best": 1,
+          "why": "Balanced KPIs stop teams from hitting one metric by quietly hurting cost or service."
         },
         {
           "s": "L15",
           "pitch": "COVID-19 lesson for global supply chains:",
           "options": [
-            "Visibility + buffer resilience > ultra-thin zero-stock",
-            "Single source 100% globally",
-            "Never map Tier-2 suppliers"
+            "Tier visibility plus key stock buffers",
+            "Extra bulk stock with zero mapping",
+            "Single-source JIT with zero safety stock"
           ],
           "best": 0,
-          "why": "Pure just-in-time breaks under global shocks."
+          "why": "Pandemic shocks showed firms need Tier-2 visibility and selective buffers to stay resilient."
         },
         {
           "s": "L13",
           "pitch": "Blockchain shines BEST when trading:",
           "options": [
-            "Multi-party food/pharma needing tamper-proof origin trail",
-            "1 private office note",
-            "Basic broom closet"
+            "Central ERP database for one office team",
+            "Weekly spreadsheet log emailed to brokers",
+            "Shared tamper-proof food and pharma trail"
           ],
-          "best": 0,
-          "why": "Shared trusted ledgers speed origin verification."
+          "best": 2,
+          "why": "Blockchain adds real value when multiple firms need a trusted, uneditable origin record."
         },
         {
           "s": "L14",
           "pitch": "Benchmarking against top global ports helps SLA grads:",
           "options": [
-            "Spot realistic KPI gaps & adopt proven best practices",
-            "Copy blindly with no local fit",
-            "Ignore data"
+            "Compare only against past internal targets",
+            "Find KPI gaps and adopt proven practices",
+            "Copy global port rules without local fit"
           ],
-          "best": 0,
-          "why": "Shows where to focus improvement energy."
+          "best": 1,
+          "why": "External port benchmarking highlights realistic gaps and proven operational upgrades."
         },
         {
           "s": "L17",
           "pitch": "Social (\"S\") ESG improvement inside a busy Jeddah hub:",
           "options": [
-            "Fair shifts, AC shade breaks, & career upskilling",
-            "Skip rest breaks",
-            "Cut helmets"
+            "Higher piece-rate pay for faster noon loads",
+            "Extended double shifts during peak Eid weeks",
+            "Fair shifts, cool shade breaks, and training"
           ],
-          "best": 0,
-          "why": "People pillar focuses on health, safety, and fairness."
+          "best": 2,
+          "why": "The Social pillar protects worker health, fair scheduling, and long-term skill growth."
         },
         {
           "s": "L18",
           "pitch": "Strategic Fit breaks completely when:",
           "options": [
-            "A discount grocery uses costly air-charter delivery",
-            "Functional food uses low-cost sea/rail",
-            "Urgent meds use express air"
+            "Discount grocer using costly air charters",
+            "Urgent medical parts using express air",
+            "Staple rice chain using slow sea freight"
           ],
           "best": 0,
-          "why": "Chain capability MUST match customer Value Proposition!"
+          "why": "Strategic fit breaks when high-cost express delivery serves a price-sensitive staple buyer."
         },
         {
           "s": "L15",
           "pitch": "Resilient recovery means returning after a shock:",
           "options": [
-            "Fast — and stronger with upgraded backups",
-            "Slower and weaker",
-            "Closed forever"
+            "Return slowly to the same single vendor",
+            "Recover fast with upgraded backup plans",
+            "Freeze all shipments until costs stabilize"
           ],
-          "best": 0,
-          "why": "True resilience turns crises into long-term readiness."
+          "best": 1,
+          "why": "True resilience uses crisis lessons to bounce back faster with stronger supply backups."
         },
         {
           "s": "L16",
           "pitch": "Economic (\"Profit\") pillar inside TBL means:",
           "options": [
-            "Sustainable profitable growth (not reckless cuts)",
-            "Pollution with max cash",
-            "Bankrupt charity"
+            "Steady profitable growth with fair margins",
+            "Zero-margin sales funded by debt rounds",
+            "Peak short-term margin via safety cuts"
           ],
           "best": 0,
-          "why": "Firms must stay financially healthy to sustain planet & people."
+          "why": "Long-term profitability keeps a company able to fund both green upgrades and fair jobs."
         },
         {
           "s": "L17",
           "pitch": "Reducing empty return trucks across KSA hits:",
           "options": [
-            "Both Profit (fuel saved) AND Planet (CO2 cut)",
-            "Zero pillars",
-            "Only People"
+            "Lower hub labor but higher diesel spend",
+            "Faster buyer drops using half-full vans",
+            "Both Profit saved and CO2 emissions cut"
           ],
-          "best": 0,
-          "why": "Shared wins fund sustainability naturally."
+          "best": 2,
+          "why": "Filling empty backhaul trucks saves fuel costs and lowers carbon emissions at once."
         },
         {
           "s": "L18",
           "pitch": "Value Proposition of luxury same-day electronics store:",
           "options": [
-            "Speed & exact Fill Rate (Responsive chain)",
-            "30-day cheapest sea wait",
-            "No returns"
+            "Fast speed and exact fill rate promise",
+            "Strict no-return policy on tech orders",
+            "Lowest unit price via 30-day sea freight"
           ],
           "best": 0,
-          "why": "Customer promise dictates supply chain design."
+          "why": "Same-day electronics buyers pay for speed and availability, demanding a responsive chain."
         },
         {
           "s": "R03",
           "pitch": "Combining ERP + WMS + TMS eliminates:",
           "options": [
-            "Disconnected data silos across finance, depot & fleet",
-            "Need for safety",
-            "Real customers"
+            "Routine truck maintenance checks at depots",
+            "Data silos between finance, hub, and fleet",
+            "All vendor qualification rules in sourcing"
           ],
-          "best": 0,
-          "why": "Integrated digital backbone gives real-time truth."
+          "best": 1,
+          "why": "Integrating ERP, WMS, and TMS shares one live data record across every team."
         },
         {
           "s": "R04",
           "pitch": "True capstone success balances:",
           "options": [
-            "Resilience, KPI performance & Vision 2030 TBL",
-            "Speed only ignoring cost & CO2",
-            "Paper guesses"
+            "Fastest shipping ignoring profit and safety",
+            "Lowest unit cost ignoring delays and carbon",
+            "Resilience, KPI health, and Vision 2030 TBL"
           ],
-          "best": 0,
-          "why": "Modern supply leaders balance all three dimensions."
+          "best": 2,
+          "why": "Strong supply leaders balance shock readiness, core KPIs, and Triple Bottom Line goals."
         },
         {
           "s": "L16",
           "pitch": "Buying local Saudi cartons instead of distant air imports:",
           "options": [
-            "Cuts lead time, risk & carbon footprint",
-            "Raises border delays",
-            "Hurts local jobs"
+            "Shorter lead time, lower risk, less CO2",
+            "Longer customs clearance at sea borders",
+            "Higher air freight spend per pallet"
           ],
           "best": 0,
-          "why": "Smart localization builds resilience + ESG."
+          "why": "Local carton sourcing cuts import lead times, border risk, and transport emissions."
         },
         {
           "s": "L18",
           "pitch": "A hybrid supply chain puts push efficiency upstream and:",
           "options": [
-            "Agile responsive pull near final customers",
-            "Blind chaos everywhere",
-            "Zero forecasting"
+            "Fixed yearly quotas for store managers",
+            "Responsive agile pull near final buyers",
+            "Slow batch push across retail shelves"
           ],
-          "best": 0,
-          "why": "Decoupling point marries Lean cost with Agile speed."
+          "best": 1,
+          "why": "A hybrid chain pairs low-cost upstream push with fast downstream pull near customers."
         }
       ]
     }
@@ -1397,7 +1397,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Saudi National Chain Hub",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L01_Audio.wav",
       "audioMeta": null,
       "videos": [
         {
@@ -1492,29 +1492,29 @@ export const CURRICULUM = {
           {
             "label": "1. Missing Flow Stopping Orders",
             "opts": [
-              "Share live order data between ERP and WMS",
-              "Send daily summary sheets by email only",
-              "Track cash payments only after delivery"
+              "Email daily summary sheets to the team",
+              "Share live orders across ERP and WMS",
+              "Track cash payments only after each drop"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Return / Expired Food Loop",
             "opts": [
+              "Hold spoiled pallets in receiving bays",
               "Write off damaged food at month end",
-              "Run a clear SCOR Return reverse flow",
-              "Hold spoiled pallets in receiving bays"
+              "Run a clear SCOR Return reverse flow"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "3. Competitive SCM Role",
             "opts": [
-              "Manage SCM only to cut unit price",
               "Use SCM to create real buyer value",
+              "Manage SCM only to cut unit price",
               "Keep SCM separate from sales plans"
             ],
-            "best": 1
+            "best": 0
           }
         ],
         "goodOutcome": "Aligned SCOR flows cut stockouts and unlocked faster, cheaper Saudi expansion!",
@@ -1564,11 +1564,11 @@ export const CURRICULUM = {
             "spokenStarter": "Single supplier stalled raw materials.",
             "verifyPrompt": "Which SCOR step?",
             "verifyOptions": [
-              "SOURCE",
+              "PLAN",
               "DELIVER",
-              "PLAN"
+              "SOURCE"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "تأخر المورد في مرحلة الاستقطاب SOURCE.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -1585,11 +1585,11 @@ export const CURRICULUM = {
             "spokenStarter": "Production worked cleanly when inputs arrived.",
             "verifyPrompt": "Did Make fail?",
             "verifyOptions": [
-              "NO — ready",
-              "YES — broken",
-              "Unknown"
+              "Yes, line is down",
+              "No, line is ready",
+              "Needs extra checks"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "التصنيع كان جاهزاً ولم يتعطل.",
             "stretchTrap": "Why do experts say modern companies compete \"Supply Chain vs. Supply Chain\"?",
             "stretchAns": "Even a great product fails if suppliers, plants, or delivery cannot reach customers faster/cheaper than rivals."
@@ -1606,11 +1606,11 @@ export const CURRICULUM = {
             "spokenStarter": "Missing Return process hurt customer trust.",
             "verifyPrompt": "SCOR fix?",
             "verifyOptions": [
+              "Skip Plan check",
               "Add Return flow",
-              "Ignore buyers",
-              "Hide reviews"
+              "Cut Source step"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "إضافة مسار الإرجاع RETURN يحمي ثقة العملاء.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -1618,11 +1618,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: CEO realizes cash stayed stuck 60 days — Information flow synced invoicing too!",
         "decisions": [
-          "Track outbound trucks only and leave Plan, Source, and Return separate.",
-          "Link full SCOR stages across Goods, Cash, and two-way Info flows.",
-          "Build monthly forecasts inside sales without sharing plans with docks."
+          "Link SCOR stages with goods, cash, and live info flows.",
+          "Track outbound trucks and keep Plan and Return separate.",
+          "Build sales forecasts alone without sharing plans with docks."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -1696,12 +1696,12 @@ export const CURRICULUM = {
           "stem": "Why is SCM called a \"business enabler\"?",
           "options": [
             "Focuses mainly on setting retail prices",
-            "Manages only hiring and payroll tasks",
-            "Handles only brand ads and media",
-            "Cuts costs, speeds stock & builds loyalty"
+            "Manages staff hiring and monthly payroll",
+            "Plans store ads and brand campaigns",
+            "Cuts cost, speeds stock, grows loyalty"
           ],
           "ans": 3,
-          "rationale": "Competitive advantage depends on chain execution."
+          "rationale": "Strong supply chain execution drives lower costs, faster stock, and buyer loyalty."
         },
         {
           "id": "L01_Q5",
@@ -1735,57 +1735,57 @@ export const CURRICULUM = {
           "id": "L01_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 12–17) • CLOs 1.1, 3.1 • ROUND #7",
-          "stem": "(L01) Which key lesson point covers: \"Strong supply chains cut cost, raise shelf availability, and protect profit — competing chain-vs-chain.\"?",
+          "stem": "A Jeddah dairy wins loyal shoppers because chilled milk reaches stores fresh every morning. What does this prove?",
           "options": [
-            "Five Core SCOR Processes",
-            "Three Supply Chain Flows",
-            "SCM as a Business Enabler",
-            "Vision 2030 Trade Impact"
+            "Retail ads replace reliable stock",
+            "High prices offset late trucks",
+            "Chains compete on execution",
+            "One factory beats all networks"
           ],
           "ans": 2,
-          "rationale": "Strong supply chains cut cost, raise shelf availability, and protect profit — competing chain-vs-chain. Example: Fast reliable Saudi dairy delivery wins loyal shoppers."
+          "rationale": "Modern companies compete chain-vs-chain on freshness, speed, and reliable shelves."
         },
         {
           "id": "L01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 12–17) • CLOs 1.1, 3.1 • ROUND #8",
-          "stem": "(L01) Which key lesson point covers: \"Plan (forecast/balance), Source (buy/vet suppliers), Make (produce/pack), Deliver (warehouse/ship), Return (reverse/warranty).\"?",
+          "stem": "A Riyadh depot loads cartons onto outbound vans for final delivery to retail stores. Which SCOR step is this?",
           "options": [
-            "SCM as a Business Enabler",
-            "Three Supply Chain Flows",
-            "Vision 2030 Trade Impact",
-            "Five Core SCOR Processes"
+            "Plan demand targets",
+            "Source vendor contracts",
+            "Make bottled juice",
+            "Deliver buyer orders"
           ],
           "ans": 3,
-          "rationale": "Plan (forecast/balance), Source (buy/vet suppliers), Make (produce/pack), Deliver (warehouse/ship), Return (reverse/warranty). Example: Every business maps onto these 5."
+          "rationale": "Deliver covers warehousing, order picking, loading, and shipping to buyers."
         },
         {
           "id": "L01_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 12–17) • CLOs 1.1, 3.1 • ROUND #9",
-          "stem": "(L01) Which key lesson point covers: \"Every supply chain moves 3 flows together: Physical goods forward, Cash backward, and Information BOTH ways.\"?",
+          "stem": "When a Dammam shopper clicks \"Pay Now\", money moves upstream to the seller. What type of flow is that?",
           "options": [
-            "Three Supply Chain Flows",
-            "SCM as a Business Enabler",
-            "Five Core SCOR Processes",
-            "Vision 2030 Trade Impact"
+            "Backward cash flow",
+            "Forward goods flow",
+            "Reverse return flow",
+            "Internal stock flow"
           ],
           "ans": 0,
-          "rationale": "Every supply chain moves 3 flows together: Physical goods forward, Cash backward, and Information BOTH ways. Example: Order click triggers stock, truck, and payment."
+          "rationale": "Physical goods travel forward to buyers while payments flow backward upstream."
         },
         {
           "id": "L01_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 12–17) • CLOs 1.1, 3.1 • ROUND #10",
-          "stem": "(L01) Which key lesson point covers: \"Saudi investments in ports, rail, and customs turn geography into global competitive advantage connecting 3 continents.\"?",
+          "stem": "How do Saudi port, rail, and customs upgrades under Vision 2030 help supply chains?",
           "options": [
-            "SCM as a Business Enabler",
-            "Vision 2030 Trade Impact",
-            "Five Core SCOR Processes",
-            "Three Supply Chain Flows"
+            "Stop imports from Gulf peers",
+            "Link three global trade hubs",
+            "Raise container dwell times",
+            "Limit freight to desert roads"
           ],
           "ans": 1,
-          "rationale": "Saudi investments in ports, rail, and customs turn geography into global competitive advantage connecting 3 continents. Example: Jeddah/Riyadh/Dammam corridor."
+          "rationale": "Modern corridors connect Asia, Europe, and Africa faster through Saudi ports."
         }
       ],
       "slideRanges": {
@@ -1950,29 +1950,29 @@ export const CURRICULUM = {
           {
             "label": "1. Core Value Promise Choice",
             "opts": [
-              "Offer lowest price and fastest speed together",
-              "Pick clear cost or speed goal and align",
-              "Change the promise for each new buyer"
+              "Change the promise for each new buyer",
+              "Offer lowest cost and top speed together",
+              "Pick clear cost or speed goal and align"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Geographic Hub Leverage",
             "opts": [
-              "Use inland trucks only from one city",
               "Link plant straight to Jeddah Port rail",
+              "Use inland trucks only from one city",
               "Ship only through small local couriers"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "3. Talent & Diversification Goal",
             "opts": [
+              "Keep old manual forms for daily tracking",
               "Train Saudi staff for digital port hubs",
-              "Hire outside firms for every hub task",
-              "Keep old manual forms for daily tracking"
+              "Hire outside firms for every hub task"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "Clear positioning + port connectivity unlocked profitable Vision 2030 export growth!",
@@ -2001,9 +2001,9 @@ export const CURRICULUM = {
             "spokenStarter": "Bulk plastics compete strictly on low cost.",
             "verifyPrompt": "Right strategy?",
             "verifyOptions": [
-              "Low-cost Efficient",
-              "Express air",
-              "Gold wrap"
+              "Low-cost efficient",
+              "Fast air freight",
+              "Custom agile build"
             ],
             "verifyAns": 0,
             "arHint": "المنتجات السائبة تنافس بالتكلفة المنخفضة.",
@@ -2022,11 +2022,11 @@ export const CURRICULUM = {
             "spokenStarter": "Geography gives Saudi exporters major speed edge.",
             "verifyPrompt": "KSA edge?",
             "verifyOptions": [
-              "Central port links",
-              "High ocean costs",
-              "Limited rail space"
+              "Limited rail lines",
+              "High ocean tariffs",
+              "Central port links"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الموقع الجغرافي بين 3 قارات ميزة استراتيجية.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -2043,11 +2043,11 @@ export const CURRICULUM = {
             "spokenStarter": "Match marketing promises to real chain capability.",
             "verifyPrompt": "Smart promise?",
             "verifyOptions": [
-              "Reliable low cost",
-              "Free jet shipping",
-              "Random ETA"
+              "Same-day air drop",
+              "Open-ended timing",
+              "Reliable low cost"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "طابق وعود التسويق مع قدرات سلسلة التوريد.",
             "stretchTrap": "Name 2 reasons Vision 2030 invests heavily in logistics & ports.",
             "stretchAns": "Non-oil economic diversification and turning KSA’s 3-continent location into a global trade hub."
@@ -2064,11 +2064,11 @@ export const CURRICULUM = {
             "spokenStarter": "Skilled Saudi talent powers hub competitiveness.",
             "verifyPrompt": "Talent win?",
             "verifyOptions": [
-              "Digital & ops skills",
-              "Paper typing",
-              "Zero training"
+              "Single fixed duties",
+              "Digital ops skills",
+              "Manual paper records"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "تأهيل الكفاءات السعودية يدعم رؤية 2030.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -2076,11 +2076,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: New rail link cuts Dammam → Riyadh freight cost 22% and transit reliability rises!",
         "decisions": [
-          "Use fast 2-hour air cargo for low-cost heavy bulk resin loads.",
-          "Ship bulk resin via low-cost sea and rail using Saudi ports.",
-          "Limit sales to local buyers and skip export port rail links."
+          "Limit sales to local buyers and skip export port rail links.",
+          "Use fast air cargo flights for heavy bulk resin export loads.",
+          "Ship bulk resin via low-cost sea and rail using Saudi ports."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -2127,11 +2127,11 @@ export const CURRICULUM = {
           "options": [
             "Limits imports to a single local port",
             "Replaces all sea lanes with rail",
-            "Connects Asia, Europe & Africa sea lanes",
+            "Links Asia, Europe & Africa seas",
             "Focuses mainly on inland air freight"
           ],
           "ans": 2,
-          "rationale": "Key global sea crossroads!"
+          "rationale": "Saudi Arabia links Asia, Europe, and Africa across two vital global sea routes."
         },
         {
           "id": "L02_Q3",
@@ -2153,13 +2153,13 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1 • ROUND #4",
           "stem": "Promising \"lowest price in town + instant air delivery\" usually:",
           "options": [
-            "Breaks strategic fit and hurts margin",
+            "Breaks fit and drains margins",
             "Cuts unit freight cost by half",
             "Removes need for any safety stock",
             "Improves truck load fill at docks"
           ],
           "ans": 0,
-          "rationale": "Promises must match chain cost structure."
+          "rationale": "Low-cost pricing and instant air delivery fight each other and destroy margin."
         },
         {
           "id": "L02_Q5",
@@ -2168,12 +2168,12 @@ export const CURRICULUM = {
           "stem": "Strong logistics hubs diversify an economy by growing:",
           "options": [
             "Single-commodity oil exports only",
-            "Non-oil trade, jobs & export firms",
+            "Non-oil trade and export jobs",
             "Long-term warehouse holding costs",
             "Manual border paper inspections"
           ],
           "ans": 1,
-          "rationale": "Key pillar of Vision 2030 GDP growth."
+          "rationale": "Logistics corridors expand non-oil GDP and create skilled Saudi export jobs."
         },
         {
           "id": "L02_Q6",
@@ -2183,67 +2183,67 @@ export const CURRICULUM = {
           "options": [
             "Express air freight & small drops",
             "Daily store refills from local vans",
-            "Low-cost efficiency & full truckloads",
+            "Low cost with full truckloads",
             "Custom packaging & rush orders"
           ],
           "ans": 2,
-          "rationale": "Functional staples win on low cost."
+          "rationale": "Stable low-margin staples compete best on low cost and full-load efficiency."
         },
         {
           "id": "L02_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1 • ROUND #7",
-          "stem": "(L02) Which key lesson point covers: \"Chains win customers either through Cost Leadership (lowest price) or Differentiation (fastest speed, cold care, reliability).\"?",
+          "stem": "A Riyadh grocery app promises 20-minute drops and charges a small fee. Which competitive path is it using?",
           "options": [
-            "Saudi Geographic Power",
-            "Economic Diversification",
-            "Smart Strategic Balance",
-            "Competitive Advantage via SCM"
+            "Bulk-sea cost leadership",
+            "Annual contract lock-in",
+            "Seasonal push warehousing",
+            "Fast-drop differentiation"
           ],
           "ans": 3,
-          "rationale": "Chains win customers either through Cost Leadership (lowest price) or Differentiation (fastest speed, cold care, reliability). Example: Discount grocer vs. 30-min express app."
+          "rationale": "Chains win either on lowest total cost or on standout speed and service."
         },
         {
           "id": "L02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1 • ROUND #8",
-          "stem": "(L02) Which key lesson point covers: \"Sitting between 3 continents on the Red Sea and Arabian Gulf makes KSA a natural global transshipment hub.\"?",
+          "stem": "Why do global shipping lines use Jeddah Islamic Port and Dammam Port for transshipment?",
           "options": [
-            "Saudi Geographic Power",
-            "Competitive Advantage via SCM",
-            "Economic Diversification",
-            "Smart Strategic Balance"
+            "Both sit on key global seas",
+            "Both avoid all vessel fees",
+            "Both ship goods by air only",
+            "Both close during summer heat"
           ],
           "ans": 0,
-          "rationale": "Sitting between 3 continents on the Red Sea and Arabian Gulf makes KSA a natural global transshipment hub. Example: Jeddah Islamic Port + King Abdulaziz Port."
+          "rationale": "Red Sea and Arabian Gulf coasts place Saudi Arabia along major sea lanes."
         },
         {
           "id": "L02_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1 • ROUND #9",
-          "stem": "(L02) Which key lesson point covers: \"Strong non-oil logistics, manufacturing, and export hubs grow GDP and skilled Saudi jobs under Vision 2030.\"?",
+          "stem": "Which outcome shows strong logistics hubs are diversifying the Saudi economy?",
           "options": [
-            "Competitive Advantage via SCM",
-            "Economic Diversification",
-            "Saudi Geographic Power",
-            "Smart Strategic Balance"
+            "Higher crude oil imports yearly",
+            "More non-oil factories and jobs",
+            "Longer customs queues at borders",
+            "Fewer regional export companies"
           ],
           "ans": 1,
-          "rationale": "Strong non-oil logistics, manufacturing, and export hubs grow GDP and skilled Saudi jobs under Vision 2030. Example: National Industrial Development & Logistics Program."
+          "rationale": "Efficient logistics builds non-oil trade, industrial output, and skilled jobs."
         },
         {
           "id": "L02_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1 • ROUND #10",
-          "stem": "(L02) Which key lesson point covers: \"Every strategic promise forces a trade-off — pick inventory, speed, and supplier design that truly supports your business goal.\"?",
+          "stem": "An e-commerce brand promises same-day delivery across three Saudi regions. What design supports that goal?",
           "options": [
-            "Competitive Advantage via SCM",
-            "Saudi Geographic Power",
-            "Smart Strategic Balance",
-            "Economic Diversification"
+            "Monthly ship calls from abroad",
+            "Zero safety stock at all sites",
+            "Local stock staged near cities",
+            "Single factory far from buyers"
           ],
           "ans": 2,
-          "rationale": "Every strategic promise forces a trade-off — pick inventory, speed, and supplier design that truly supports your business goal. Example: Same-day needs local stock."
+          "rationale": "Fast customer promises require forward inventory placed close to urban buyers."
         }
       ],
       "slideRanges": {
@@ -2401,29 +2401,29 @@ export const CURRICULUM = {
           {
             "label": "1. Handling Strategic Chip Supplier",
             "opts": [
-              "Hide forecasts & bully price −15%",
               "Share 12-week rolling forecast (SRM)",
-              "Switch vendors every week"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. Handling Key Retail Buyer Delay",
-            "opts": [
-              "Call early with clear ETA and Plan B",
-              "Wait until the truck arrives to inform",
-              "Send a short invoice note next week"
+              "Push 15% price cuts without forecasts",
+              "Switch chip vendors every single week"
             ],
             "best": 0
           },
           {
-            "label": "3. Office Paperclips vs. Core Engine Vendor",
+            "label": "2. Handling Key Retail Buyer Delay",
             "opts": [
-              "Hold deep weekly reviews for both items",
-              "Use simple buys for clips, SRM for engines",
-              "Switch both items to spot buying daily"
+              "Send a short invoice note next week",
+              "Call early with clear ETA and Plan B",
+              "Wait until the truck arrives to inform"
             ],
             "best": 1
+          },
+          {
+            "label": "3. Office Paperclips vs. Core Engine Vendor",
+            "opts": [
+              "Deep weekly reviews for both items",
+              "Spot buying daily for both items",
+              "Simple buys on clips, SRM on engines"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Vendor on-time rose to 98% and key buyer renewed a 3-year contract!",
@@ -2452,7 +2452,7 @@ export const CURRICULUM = {
             "spokenStarter": "Hiding forecasts caused the late deliveries!",
             "verifyPrompt": "SRM fix?",
             "verifyOptions": [
-              "Share rolling forecasts",
+              "Share rolling plans",
               "Switch to spot buying",
               "Cut review meetings"
             ],
@@ -2474,8 +2474,8 @@ export const CURRICULUM = {
             "verifyPrompt": "CRM fix?",
             "verifyOptions": [
               "Early honest updates",
-              "Late arrival notice",
-              "Blaming the carrier"
+              "Blaming the carrier",
+              "Late arrival notices"
             ],
             "verifyAns": 0,
             "arHint": "التحديث الصادق المبكر يحافظ على ولاء العميل.",
@@ -2494,11 +2494,11 @@ export const CURRICULUM = {
             "spokenStarter": "Segment partners so time hits highest value.",
             "verifyPrompt": "Strategic tier?",
             "verifyOptions": [
-              "Key unique engine vendors",
-              "Office supply clip shops",
+              "Basic office supplies",
+              "Core engine vendors",
               "One-time spot sellers"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "ركّز شراكات SRM على الموردين الاستراتيجيين فقط.",
             "stretchTrap": "Who gets priority allocation during a global shortage: bullies or trusted SRM partners?",
             "stretchAns": "Trusted SRM partners who pay fairly, share forecasts, and treat suppliers with respect!"
@@ -2515,11 +2515,11 @@ export const CURRICULUM = {
             "spokenStarter": "Shared KPIs build teamwork instead of blame.",
             "verifyPrompt": "Best habit?",
             "verifyOptions": [
-              "Joint quarterly review",
+              "Email-only late alerts",
               "Yearly price-only bid",
-              "Email-only late alerts"
+              "Joint quarterly review"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "مراجعة المؤشرات المشتركة تعزز التعاون.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -2527,9 +2527,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Global shortage hits! Strategic SRM partner gives YOU priority stock over transactional rivals!",
         "decisions": [
-          "Use strict price bidding on key vendors and delay buyer updates.",
-          "Group SRM/CRM tiers, share rolling forecasts, and update buyers early.",
-          "Keep sales forecasts private and send orders on short notice."
+          "Use price bids on key vendors and delay buyer updates.",
+          "Group SRM/CRM tiers, share forecasts, and call buyers early.",
+          "Keep sales forecasts private and send rush orders each week."
         ],
         "bestDecision": 1
       },
@@ -2564,11 +2564,11 @@ export const CURRICULUM = {
           "options": [
             "Downstream retail chain buyers",
             "Local media and trade press",
-            "Upstream strategic key suppliers",
+            "Upstream key vendor partners",
             "Internal payroll and HR teams"
           ],
           "ans": 2,
-          "rationale": "Supplier Relationship Management aligns critical vendors."
+          "rationale": "Supplier Relationship Management aligns critical upstream vendors for long-term value."
         },
         {
           "id": "L03_Q2",
@@ -2590,13 +2590,13 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #3",
           "stem": "Which supplier deserves deep weekly SRM collaboration?",
           "options": [
-            "Unique critical chip packaging partner",
+            "Critical chip packaging supplier",
             "Standard office paper box vendor",
             "Seasonal spot-market pallet seller",
             "Local facility window cleaning crew"
           ],
           "ans": 0,
-          "rationale": "Tier energy toward high-risk high-value items."
+          "rationale": "Focus deep weekly SRM effort on high-risk, high-value strategic suppliers."
         },
         {
           "id": "L03_Q4",
@@ -2604,13 +2604,13 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #4",
           "stem": "Sharing honest rolling forecasts with a supplier helps prevent:",
           "options": [
-            "Lower unit cost on bulk orders",
-            "Rush orders and material shortages",
-            "Steady quarterly capacity planning",
-            "Stronger supplier delivery scores"
+            "Lower bulk-order unit prices",
+            "Rush orders and part shortages",
+            "Steady quarterly capacity plans",
+            "Stronger vendor delivery scores"
           ],
           "ans": 1,
-          "rationale": "Visibility beats last-minute surprises."
+          "rationale": "Rolling forecast visibility lets suppliers plan capacity before shortages hit."
         },
         {
           "id": "L03_Q5",
@@ -2618,13 +2618,13 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #5",
           "stem": "During a sudden global shortage, vendors usually prioritize:",
           "options": [
-            "Spot buyers placing one-off bids",
-            "Late-paying high-discount accounts",
+            "One-time spot bidders seeking cuts",
+            "Buyers who delay invoice payments",
             "Trusted fair-paying SRM partners",
-            "Buyers sending last-minute orders"
+            "New accounts sending rush orders"
           ],
           "ans": 2,
-          "rationale": "Trust pays off massively in crisis weeks!"
+          "rationale": "Long-term trust and fair payment earn priority allocation during tight supply."
         },
         {
           "id": "L03_Q6",
@@ -2644,57 +2644,57 @@ export const CURRICULUM = {
           "id": "L03_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #7",
-          "stem": "(L03) Which key lesson point covers: \"Supplier Relationship Management builds long-term trust, joint cost cuts, and reliable delivery with key vendors — beyond beating price down.\"?",
+          "stem": "A food plant shares 12-week carton schedules with its box maker to cut rush costs. What does this build?",
           "options": [
-            "SRM (Upstream Suppliers)",
-            "CRM (Downstream Customers)",
-            "Transactional vs. Strategic Partners",
-            "Information Sharing Kills Surprises"
+            "Stronger upstream SRM trust",
+            "Short-term spot bidding wars",
+            "Higher unit packaging prices",
+            "Downstream retail ad loyalty"
           ],
           "ans": 0,
-          "rationale": "Supplier Relationship Management builds long-term trust, joint cost cuts, and reliable delivery with key vendors — beyond beating price down. Example: Sharing 12-week forecasts with carton vendor."
+          "rationale": "SRM builds lasting vendor trust and joint savings beyond cutting unit price."
         },
         {
           "id": "L03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #8",
-          "stem": "(L03) Which key lesson point covers: \"Customer Relationship Management tracks buying habits, complaints, and SLAs to keep loyal repeat clients.\"?",
+          "stem": "A Riyadh courier logs complaints and SLA scores to keep hospital clients renewing yearly. Which tool is this?",
           "options": [
-            "SRM (Upstream Suppliers)",
-            "CRM (Downstream Customers)",
-            "Transactional vs. Strategic Partners",
-            "Information Sharing Kills Surprises"
+            "Vendor bid tender scoring",
+            "Buyer SLA loyalty tracking",
+            "Port tariff classification",
+            "Warehouse pallet slotting"
           ],
           "ans": 1,
-          "rationale": "Customer Relationship Management tracks buying habits, complaints, and SLAs to keep loyal repeat clients. Example: Proactive late-ETA updates before buyers ask."
+          "rationale": "CRM tracks buyer habits, service levels, and issues to protect repeat business."
         },
         {
           "id": "L03_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #9",
-          "stem": "(L03) Which key lesson point covers: \"Spot-buy office pens cheaply (transactional); build deep multi-year trust with critical pharma/packaging vendors (strategic).\"?",
+          "stem": "Which purchase fits a simple transactional bid rather than a multi-year strategic partnership?",
           "options": [
-            "SRM (Upstream Suppliers)",
-            "CRM (Downstream Customers)",
-            "Transactional vs. Strategic Partners",
-            "Information Sharing Kills Surprises"
+            "Custom sterile vaccine vials",
+            "Unique aircraft brake sensors",
+            "Standard office printer paper",
+            "Dedicated cold-chain reefer fleet"
           ],
           "ans": 2,
-          "rationale": "Spot-buy office pens cheaply (transactional); build deep multi-year trust with critical pharma/packaging vendors (strategic). Example: Not every vendor needs weekly meetings!"
+          "rationale": "Low-risk standard items suit quick price bids, saving team time for key vendors."
         },
         {
           "id": "L03_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1 • ROUND #10",
-          "stem": "(L03) Which key lesson point covers: \"Trust + shared ERP/forecast visibility prevent panic orders and stockouts on BOTH sides.\"?",
+          "stem": "Why does linking ERP sales data with a key vendor prevent panic ordering?",
           "options": [
-            "SRM (Upstream Suppliers)",
-            "CRM (Downstream Customers)",
-            "Transactional vs. Strategic Partners",
-            "Information Sharing Kills Surprises"
+            "Hides real store stock levels",
+            "Stops buyers placing any orders",
+            "Forces weekly manual phone calls",
+            "Shows true demand on both sides"
           ],
           "ans": 3,
-          "rationale": "Trust + shared ERP/forecast visibility prevent panic orders and stockouts on BOTH sides. Example: Joint vendor-managed inventory (VMI)."
+          "rationale": "Shared live visibility stops sudden bullwhip swings and surprise stockouts."
         }
       ],
       "slideRanges": {
@@ -2859,11 +2859,11 @@ export const CURRICULUM = {
           {
             "label": "1. Major Key Buyer (High P / High I)",
             "opts": [
+              "Keep them informed through general memos",
               "Meet often and plan key steps together",
-              "Send one monthly summary email only",
-              "Keep them informed through general memos"
+              "Send one monthly summary email only"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Message Format for Busy CEO",
@@ -2877,11 +2877,11 @@ export const CURRICULUM = {
           {
             "label": "3. When to Engage Floor Crew",
             "opts": [
-              "Before launch to gather floor ideas",
+              "Only during the yearly audit check",
               "One week after the new rule starts",
-              "Only during the yearly audit check"
+              "Before launch to gather floor ideas"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Zero surprise vetoes — regulators, buyers, board, and crew backed launch smoothly!",
@@ -2910,11 +2910,11 @@ export const CURRICULUM = {
             "spokenStarter": "City agency holds permit power and high interest.",
             "verifyPrompt": "Quadrant?",
             "verifyOptions": [
-              "Manage Closely",
-              "Monitor only",
-              "Ignore"
+              "Keep Satisfied",
+              "Keep Informed",
+              "Manage Closely"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "البلدية ذات قوة واهتمام عالٍ: أدرها عن قرب.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -2932,8 +2932,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quadrant?",
             "verifyOptions": [
               "Keep Satisfied",
-              "Hourly call",
-              "No contact"
+              "Keep Informed",
+              "Manage Closely"
             ],
             "verifyAns": 0,
             "arHint": "الممول ذو قوة عالية واهتمام يومي منخفض: أبقه راضياً.",
@@ -2952,11 +2952,11 @@ export const CURRICULUM = {
             "spokenStarter": "Neighbors care deeply about night noise.",
             "verifyPrompt": "Quadrant?",
             "verifyOptions": [
+              "Manage Closely",
               "Keep Informed",
-              "Ignore totally",
-              "Send CSV"
+              "Monitor Only"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الجيران ذوو اهتمام عالٍ: أبقهم على علم.",
             "stretchTrap": "Why do High Power / Low Interest stakeholders hate hourly email updates?",
             "stretchAns": "Information overload wastes executive time — concise monthly highlights keep them satisfied."
@@ -2973,11 +2973,11 @@ export const CURRICULUM = {
             "spokenStarter": "Tailor every update to what that group actually needs.",
             "verifyPrompt": "Best habit?",
             "verifyOptions": [
+              "Share raw CSV files",
               "Tailor per quadrant",
-              "1 giant email blast",
-              "Secret launch"
+              "Send one mass email"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "خصّص الرسالة والقناة لكل فئة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -2985,11 +2985,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Switching city night vans to quiet electric drops wins BOTH neighbors AND municipality!",
         "decisions": [
-          "Start night trucks first and collect city feedback next quarter.",
-          "Map Power/Interest groups, tailor short updates, and involve regulators early.",
-          "Send the same 30-page operations report to every group daily."
+          "Map Power and Interest, tailor updates, and engage early.",
+          "Send one detailed report to every city group daily.",
+          "Start night trucks first and ask city halls later."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -3064,11 +3064,11 @@ export const CURRICULUM = {
           "options": [
             "It raises annual ERP license fees",
             "It prevents buyers placing orders",
-            "Each group needs different details",
+            "Each group needs custom details",
             "It removes all port customs holds"
           ],
           "ans": 2,
-          "rationale": "Tailor depth, tone, and channel to audience."
+          "rationale": "Each stakeholder audience needs tailored depth, tone, and communication channel."
         },
         {
           "id": "L04_Q5",
@@ -3076,13 +3076,13 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1 • ROUND #5",
           "stem": "BEST time to talk to stakeholders about a major warehouse shift change:",
           "options": [
-            "After new shifts run for a month",
-            "Only once staff complaints rise",
-            "On the morning shifts take effect",
-            "Early before launch to get input"
+            "After new shifts run one month",
+            "Only after crew complaints build up",
+            "On the morning new shifts begin",
+            "Early before launch for input"
           ],
           "ans": 3,
-          "rationale": "Early dialogue prevents late vetoes and rumors."
+          "rationale": "Early stakeholder dialogue catches risks and stops rumors before launch day."
         },
         {
           "id": "L04_Q6",
@@ -3102,57 +3102,57 @@ export const CURRICULUM = {
           "id": "L04_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1 • ROUND #7",
-          "stem": "(L04) Which key lesson point covers: \"Any person or group affecting or affected by your chain: CEO, Customs (ZATCA), Carriers, Floor Staff, Buyers, and Local Community.\"?",
+          "stem": "Night trucks near a Dammam suburb trigger noise complaints that halt permits. Who was overlooked?",
           "options": [
-            "Power × Interest Matrix",
-            "Who Is a Stakeholder?",
-            "Tailor the Message",
-            "Early Alignment Beats Resistance"
+            "Overseas vessel charter agents",
+            "Nearby resident stakeholders",
+            "Central finance audit officers",
+            "Warehouse software programmers"
           ],
           "ans": 1,
-          "rationale": "Any person or group affecting or affected by your chain: CEO, Customs (ZATCA), Carriers, Floor Staff, Buyers, and Local Community. Example: Ignoring neighbors halts night truck permits."
+          "rationale": "Nearby communities feel daily traffic impact and can delay operating permits."
         },
         {
           "id": "L04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1 • ROUND #8",
-          "stem": "(L04) Which key lesson point covers: \"4 quadrants: Manage Closely (High P / High I), Keep Satisfied (High P / Low I), Keep Informed (Low P / High I), Monitor (Low P / Low I).\"?",
+          "stem": "Where on the Power × Interest grid does a small stationery vendor with zero impact belong?",
           "options": [
-            "Who Is a Stakeholder?",
-            "Tailor the Message",
-            "Power × Interest Matrix",
-            "Early Alignment Beats Resistance"
+            "Manage closely every morning",
+            "Keep satisfied with board KPIs",
+            "Monitor with light check-ins",
+            "Keep informed with daily calls"
           ],
           "ans": 2,
-          "rationale": "4 quadrants: Manage Closely (High P / High I), Keep Satisfied (High P / Low I), Keep Informed (Low P / High I), Monitor (Low P / Low I)."
+          "rationale": "Low-power, low-interest groups need only brief periodic monitoring to stay aligned."
         },
         {
           "id": "L04_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1 • ROUND #9",
-          "stem": "(L04) Which key lesson point covers: \"CEO wants KPI cost/risk in 3 lines; ZATCA wants exact HS Codes; Drivers want clear gate door & time.\"?",
+          "stem": "A port delay affects three groups. Which update format best fits truck drivers waiting outside?",
           "options": [
-            "Who Is a Stakeholder?",
-            "Power × Interest Matrix",
-            "Early Alignment Beats Resistance",
-            "Tailor the Message"
+            "Forty-page annual audit PDF",
+            "Quarterly cash-flow slide deck",
+            "Full HS-code tariff spreadsheet",
+            "Brief gate-door slot alerts"
           ],
           "ans": 3,
-          "rationale": "CEO wants KPI cost/risk in 3 lines; ZATCA wants exact HS Codes; Drivers want clear gate door & time. Example: One giant 40-page email fails everyone!"
+          "rationale": "Tailoring tone and detail gives each stakeholder only the facts needed to act."
         },
         {
           "id": "L04_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1 • ROUND #10",
-          "stem": "(L04) Which key lesson point covers: \"Talking to stakeholders BEFORE a big change stops sudden vetoes and rumors.\"?",
+          "stem": "Before changing shift hours, a Jeddah supervisor briefs dock crews and hears concerns. What does this prevent?",
           "options": [
-            "Early Alignment Beats Resistance",
-            "Who Is a Stakeholder?",
-            "Power × Interest Matrix",
-            "Tailor the Message"
+            "Late resistance and rumors",
+            "Routine dock maintenance checks",
+            "Scheduled inbound sea arrivals",
+            "Standard pallet barcode scans"
           ],
           "ans": 0,
-          "rationale": "Talking to stakeholders BEFORE a big change stops sudden vetoes and rumors. Example: Briefing dock crews before changing shifts."
+          "rationale": "Early two-way alignment builds crew buy-in and prevents sudden rollout delays."
         }
       ],
       "slideRanges": {
@@ -3312,28 +3312,28 @@ export const CURRICULUM = {
             "label": "1. Understanding Single-Region Risk",
             "opts": [
               "Buy 100% from one low-cost port",
-              "Map Tier-1 and Tier-2 supplier links",
-              "Track only local warehouse stock levels"
+              "Track only local warehouse stock levels",
+              "Map Tier-1 and Tier-2 supplier links"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Short-Term Bridge for Top 5% Urgent Parts",
             "opts": [
               "Fly only urgent critical parts by air",
-              "Fly all heavy low-cost pallets by air",
-              "Wait for the next slow sea sailing"
+              "Wait for the next slow sea sailing",
+              "Fly all heavy low-cost pallets by air"
             ],
             "best": 0
           },
           {
             "label": "3. Long-Term Localization Move",
             "opts": [
-              "Approve a second Saudi regional supplier",
               "Keep one distant plant with zero backup",
+              "Approve a second local backup supplier",
               "Raise order size from the same vendor"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "Critical lines stayed running while regional dual-sourcing lowered future global exposure!",
@@ -3362,11 +3362,11 @@ export const CURRICULUM = {
             "spokenStarter": "Upstream mineral delays ripple forward slowly.",
             "verifyPrompt": "Global link?",
             "verifyOptions": [
-              "Shared trade links",
               "5S floor sorting",
-              "Kaizen team huddle"
+              "Kaizen team huddle",
+              "Shared trade links"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الترابط الاقتصادي ينقل التأخير بين الدول.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -3384,8 +3384,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Global risk?",
             "verifyOptions": [
               "Longer lead times",
-              "Higher local output",
-              "Faster customs steps"
+              "Faster customs flow",
+              "Higher local sales"
             ],
             "verifyAns": 0,
             "arHint": "إغلاق الممرات يرفع الزمن وتكلفة الشحن.",
@@ -3404,9 +3404,9 @@ export const CURRICULUM = {
             "spokenStarter": "Thin local stock cannot absorb a 12-day sea detour.",
             "verifyPrompt": "Gap?",
             "verifyOptions": [
-              "Stock < Detour days",
-              "Too much stock",
-              "Zero demand"
+              "Stock below detour",
+              "Surplus extra stock",
+              "Flat local demand"
             ],
             "verifyAns": 0,
             "arHint": "المخزون المحلي لا يكفي لتغطية تأخير 12 يوماً.",
@@ -3425,11 +3425,11 @@ export const CURRICULUM = {
             "spokenStarter": "Blend global price with regional backup resilience.",
             "verifyPrompt": "Smart fix?",
             "verifyOptions": [
-              "Dual region + buffer",
-              "1 distant factory",
-              "Zero stock"
+              "Zero safety stock",
+              "One overseas factory",
+              "Dual source + buffer"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "التنويع الإقليمي ومخزون الأمان يحميان السلسلة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -3437,9 +3437,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: KSA industrial incentive lowers land cost for local assembly — boosting resilience!",
         "decisions": [
-          "Buy 100% from one distant country to hold lower unit prices.",
-          "Map global links, fly urgent parts, and add local backup plants.",
-          "Stop overseas buying and rely only on small local stock."
+          "Buy 100% from one distant plant to hold low unit prices.",
+          "Map global links, fly urgent parts, and add local backups.",
+          "Stop overseas buying and rely only on small local stocks."
         ],
         "bestDecision": 1
       },
@@ -3472,13 +3472,13 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 36–41) • CLO 1.1 • ROUND #1",
           "stem": "When 1 distant factory halt stops assembly lines across 5 countries:",
           "options": [
-            "Global economic interdependence",
+            "Global trade interdependence",
             "Internal dock cross-docking",
             "Local warehouse 5S cleanup",
             "Dedicated fixed lane leasing"
           ],
           "ans": 0,
-          "rationale": "Global chains link specialized countries tightly."
+          "rationale": "Global chains link specialized countries tightly so one plant halt ripples abroad."
         },
         {
           "id": "L05_Q2",
@@ -3488,11 +3488,11 @@ export const CURRICULUM = {
           "options": [
             "They only serve local city vans",
             "Blocking one lane delays big cargo",
-            "They cut sea transit fees by half",
+            "They cut ocean transit fees sharply",
             "They replace regional port hubs"
           ],
           "ans": 1,
-          "rationale": "High concentration of sea vessels creates ripple risk."
+          "rationale": "Narrow sea gates carry heavy traffic, so one blockage ripples across regions."
         },
         {
           "id": "L05_Q3",
@@ -3502,11 +3502,11 @@ export const CURRICULUM = {
           "options": [
             "Heavy timber and pulp exports",
             "Tropical cocoa and raw rubber",
-            "Petrochemicals, energy & dates",
+            "Petrochemicals, oil and dates",
             "Cold-climate dairy and grains"
           ],
           "ans": 2,
-          "rationale": "Trade flows reflect natural & industrial strengths."
+          "rationale": "Saudi exports reflect strong industrial energy capacity and natural resources."
         },
         {
           "id": "L05_Q4",
@@ -3554,57 +3554,57 @@ export const CURRICULUM = {
           "id": "L05_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 36–41) • CLO 1.1 • ROUND #7",
-          "stem": "(L05) Which key lesson point covers: \"Countries specialize where they hold natural resources, tech, or cost edge — Saudi exports petrochemicals/dates and imports cars/electronics.\"?",
+          "stem": "Saudi Arabia exports petrochemicals and dates while importing cars and phones. What drives this exchange?",
           "options": [
-            "Global Chokepoints",
-            "Economic Interdependence",
-            "Why Global Trade Exists",
-            "Nearshoring & Regional Shifts"
+            "Zero ocean freight charges",
+            "Identical local labor skills",
+            "Each country’s resource edge",
+            "Global bans on regional trade"
           ],
           "ans": 2,
-          "rationale": "Countries specialize where they hold natural resources, tech, or cost edge — Saudi exports petrochemicals/dates and imports cars/electronics."
+          "rationale": "Nations specialize where resources, tech, or cost give them a trade advantage."
         },
         {
           "id": "L05_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 36–41) • CLO 1.1 • ROUND #8",
-          "stem": "(L05) Which key lesson point covers: \"Major sea trade narrows through vital gates (Suez Canal, Bab al-Mandab, Strait of Malacca, Hormuz).\"?",
+          "stem": "Which sea passage carries Europe–Asia ships past Yemen into the Red Sea near Jeddah?",
           "options": [
-            "Why Global Trade Exists",
-            "Economic Interdependence",
-            "Nearshoring & Regional Shifts",
-            "Global Chokepoints"
+            "Panama Canal lock route",
+            "English Channel ferry lane",
+            "Strait of Gibraltar crossing",
+            "Bab al-Mandab strait gate"
           ],
           "ans": 3,
-          "rationale": "Major sea trade narrows through vital gates (Suez Canal, Bab al-Mandab, Strait of Malacca, Hormuz). One blockage ripples worldwide!"
+          "rationale": "Bab al-Mandab is a vital maritime chokepoint connecting the Gulf of Aden and Red Sea."
         },
         {
           "id": "L05_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 36–41) • CLO 1.1 • ROUND #9",
-          "stem": "(L05) Which key lesson point covers: \"One smartphone uses chips from Taiwan, screens from Korea, minerals from Africa, and assembly in Asia before landing in Jeddah.\"?",
+          "stem": "A smartphone combines Korean screens, Taiwan chips, and Asian assembly before reaching Jeddah. This shows:",
           "options": [
-            "Economic Interdependence",
-            "Why Global Trade Exists",
-            "Global Chokepoints",
-            "Nearshoring & Regional Shifts"
+            "Tight cross-border linkages",
+            "Purely domestic sourcing",
+            "Zero inbound customs work",
+            "Independent factory islands"
           ],
           "ans": 0,
-          "rationale": "One smartphone uses chips from Taiwan, screens from Korea, minerals from Africa, and assembly in Asia before landing in Jeddah."
+          "rationale": "Modern goods depend on linked factories across many specialized countries."
         },
         {
           "id": "L05_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 36–41) • CLO 1.1 • ROUND #10",
-          "stem": "(L05) Which key lesson point covers: \"Recent global shocks push firms to diversify beyond 1 distant region — adding local Gulf/regional backup sources.\"?",
+          "stem": "After Red Sea shipping delays, a Riyadh firm adds a Gulf backup factory. What trend is this?",
           "options": [
-            "Why Global Trade Exists",
-            "Nearshoring & Regional Shifts",
-            "Global Chokepoints",
-            "Economic Interdependence"
+            "Full distant offshoring",
+            "Regional nearshoring move",
+            "Single-port consolidation",
+            "Zero-buffer JIT buying"
           ],
           "ans": 1,
-          "rationale": "Recent global shocks push firms to diversify beyond 1 distant region — adding local Gulf/regional backup sources. Example: Saudi localization drive."
+          "rationale": "Adding regional Gulf capacity trims sea exposure and speeds disruption recovery."
         }
       ],
       "slideRanges": {
@@ -3769,29 +3769,29 @@ export const CURRICULUM = {
           {
             "label": "1. True Cheaper Winner (Landed Cost)",
             "opts": [
-              "Factory A at 100 SAR unit price",
               "Factory B local at 132 SAR total",
-              "Factory A at 145 SAR landed cost"
+              "Factory A at 145 SAR landed cost",
+              "Factory A at 100 SAR unit price"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Risk & Lead-Time Check",
             "opts": [
-              "Local B takes 3 days versus 35",
               "Overseas A ships with fixed port fees",
-              "Both routes carry equal border delay"
+              "Both routes carry equal border delay",
+              "Local B takes 3 days versus 35"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Smartest Volume Split",
             "opts": [
+              "100% Overseas A at lowest unit price",
               "70% Local B plus 30% Backup A",
-              "100% Local B with no backup vendor",
-              "100% Overseas A at lowest unit price"
+              "100% Local B with no backup vendor"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "Total Landed Cost saved 13 SAR/unit AND slashed lead time from 35 days to 3 days!",
@@ -3820,11 +3820,11 @@ export const CURRICULUM = {
             "spokenStarter": "Asia looks 28 SAR cheaper on sticker price!",
             "verifyPrompt": "Unit price winner?",
             "verifyOptions": [
-              "Asia 80 SAR unit",
               "Local 108 SAR unit",
+              "Asia 80 SAR unit",
               "Asia 118 SAR total"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "يبدو السعر الأساسي في آسيا أرخص بـ 28 ريال.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -3841,11 +3841,11 @@ export const CURRICULUM = {
             "spokenStarter": "Freight and insurance eat 20 SAR immediately.",
             "verifyPrompt": "Running total?",
             "verifyOptions": [
+              "60 SAR",
               "100 SAR",
-              "80 SAR",
-              "60 SAR"
+              "80 SAR"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الشحن والتأمين يضيفان 20 ريال للوحدة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -3864,7 +3864,7 @@ export const CURRICULUM = {
             "verifyOptions": [
               "Local 108 SAR total",
               "Asia 118 SAR total",
-              "Asia 80 SAR unit"
+              "Asia 80 SAR per unit"
             ],
             "verifyAns": 0,
             "arHint": "التكلفة الحقيقية عند الوصول تصبح 118 ريال (أغلى من المحلي!).",
@@ -3883,11 +3883,11 @@ export const CURRICULUM = {
             "spokenStarter": "Total Landed Cost flips bad deals into smart wins.",
             "verifyPrompt": "Best rule?",
             "verifyOptions": [
-              "Check landed cost",
+              "Check truck count",
               "Check unit price",
-              "Check truck count"
+              "Check landed cost"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "قارن دائماً التكلفة الكلية عند الوصول.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -3895,11 +3895,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Currency drops 5% making foreign orders slightly pricier — local option wins even wider!",
         "decisions": [
-          "Award every contract using the lowest overseas factory unit price.",
-          "Count full landed cost with duties, delays, and dual-source share.",
-          "Count freight fees only and review customs duties at year end."
+          "Count freight bills only and check customs fees each year.",
+          "Award every contract using the lowest foreign unit price.",
+          "Count full landed cost with duties, delays, and backups."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -3930,13 +3930,13 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #1",
           "stem": "What MUST Total Landed Cost include beyond factory price?",
           "options": [
-            "Local retail ad spend and promos",
-            "Freight, insurance, duties & fees",
+            "Local retail ad spending",
+            "Freight, duty, insurance fees",
             "Customer call center staff pay",
             "Store rent and shelf lighting"
           ],
           "ans": 1,
-          "rationale": "True comparison catches hidden border charges."
+          "rationale": "True landed cost catches freight, insurance, duties, and hidden border charges."
         },
         {
           "id": "L06_Q2",
@@ -3972,13 +3972,13 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #4",
           "stem": "A sudden 10% currency rise in a supplier’s country makes imports:",
           "options": [
-            "Cost more when paid in SAR",
-            "Clear customs much faster",
-            "Exempt from local import duties",
-            "Ship cheaper by ocean freight"
+            "Cost more in Saudi riyals",
+            "Clear port customs much faster",
+            "Avoid local import duty charges",
+            "Ship cheaper on ocean vessels"
           ],
           "ans": 0,
-          "rationale": "Exchange rate shifts alter landed cost overnight."
+          "rationale": "A stronger supplier currency raises landed SAR cost immediately on new orders."
         },
         {
           "id": "L06_Q5",
@@ -4002,67 +4002,67 @@ export const CURRICULUM = {
           "options": [
             "Faster ZATCA border clearance",
             "Lower total inbound sea risk",
-            "Hidden border costs hurting margin",
-            "Stronger dual-source coverage"
+            "Hidden fees eroding margin",
+            "Stronger backup vendor coverage"
           ],
           "ans": 2,
-          "rationale": "Hidden logistics bills flip cheap quotes expensive."
+          "rationale": "Freight, duties, and delay bills often turn cheap quotes into costly imports."
         },
         {
           "id": "L06_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #7",
-          "stem": "(L06) Which key lesson point covers: \"Never compare factory sticker price alone! Landed Cost = Product + Freight + Insurance + Duties + Delay/Risk Cost.\"?",
+          "stem": "A Dammam buyer picks a foreign motor solely for its low factory price, ignoring tariffs. What metric was skipped?",
           "options": [
-            "FX & Geopolitical Shifts",
-            "JIT vs. Buffer Trade-Off",
-            "China+1 Hybrid Sourcing",
-            "True Total Landed Cost"
+            "Local shelf display fee",
+            "Annual staff bonus pool",
+            "Retail store rent ratio",
+            "Total landed unit cost"
           ],
           "ans": 3,
-          "rationale": "Never compare factory sticker price alone! Landed Cost = Product + Freight + Insurance + Duties + Delay/Risk Cost. Example: Cheap overseas part can cost MORE after tariffs."
+          "rationale": "Landed cost adds freight, insurance, duties, and delay fees to factory price."
         },
         {
           "id": "L06_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #8",
-          "stem": "(L06) Which key lesson point covers: \"Currency swings, sanctions, and trade wars instantly shift which country is cheapest to source from.\"?",
+          "stem": "A new trade tariff jumps overnight on one exporter’s steel pipes. What risk hit the buyer?",
           "options": [
-            "FX & Geopolitical Shifts",
-            "True Total Landed Cost",
-            "JIT vs. Buffer Trade-Off",
-            "China+1 Hybrid Sourcing"
+            "Geopolitical policy shift",
+            "Internal dock layout flaw",
+            "Forklift battery shortage",
+            "Local pallet wrap defect"
           ],
           "ans": 0,
-          "rationale": "Currency swings, sanctions, and trade wars instantly shift which country is cheapest to source from. Example: Sudden tariff flips margin overnight."
+          "rationale": "Tariffs, sanctions, and currency moves reshape cheapest sourcing countries fast."
         },
         {
           "id": "L06_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #9",
-          "stem": "(L06) Which key lesson point covers: \"Just-in-Time global chains maximize calm-year cash, while \"Just-in-Case\" regional buffers survive shocks.\"?",
+          "stem": "In calm years, lean zero-buffer stock frees cash, yet shocks stop lines. What balance protects Saudi hubs?",
           "options": [
-            "True Total Landed Cost",
-            "JIT vs. Buffer Trade-Off",
-            "FX & Geopolitical Shifts",
-            "China+1 Hybrid Sourcing"
+            "Eliminate every warehouse rack",
+            "Mix lean flow with buffers",
+            "Stop ordering before peak weeks",
+            "Store five-year dead stock"
           ],
           "ans": 1,
-          "rationale": "Just-in-Time global chains maximize calm-year cash, while \"Just-in-Case\" regional buffers survive shocks. Example: Blend both smartly!"
+          "rationale": "Blending JIT efficiency with targeted Just-in-Case stock keeps cash and uptime safe."
         },
         {
           "id": "L06_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3 (pp. 41–47) • CLO 1.1 • ROUND #10",
-          "stem": "(L06) Which key lesson point covers: \"Keep low-cost global volume on predictable base items while qualifying a second regional supplier for peak or shock protection.\"?",
+          "stem": "A Saudi appliance brand keeps 75% volume in Asia and qualifies a Turkish backup plant. What strategy is this?",
           "options": [
-            "True Total Landed Cost",
-            "FX & Geopolitical Shifts",
-            "China+1 Hybrid Sourcing",
-            "JIT vs. Buffer Trade-Off"
+            "Single-source price lock",
+            "Spot-market emergency buy",
+            "China+1 dual sourcing",
+            "Full domestic shutdown"
           ],
           "ans": 2,
-          "rationale": "Keep low-cost global volume on predictable base items while qualifying a second regional supplier for peak or shock protection."
+          "rationale": "Qualifying a second region protects base flow when one country faces disruption."
         }
       ],
       "slideRanges": {
@@ -4228,7 +4228,7 @@ export const CURRICULUM = {
             "label": "1. Warehouse Footprint Choice",
             "opts": [
               "Run one central hub for all cities",
-              "Add Jeddah West and Dammam East hubs",
+              "Add Jeddah and Dammam regional hubs",
               "Open small depots in every district"
             ],
             "best": 1
@@ -4236,18 +4236,18 @@ export const CURRICULUM = {
           {
             "label": "2. Peak Season Overflow Strategy",
             "opts": [
-              "Book flexible 3PL space for peak months",
+              "Limit peak orders to normal dock output",
               "Build extra owned space kept mostly empty",
-              "Limit peak orders to normal dock output"
+              "Book flexible 3PL space for peak months"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Site Selection Factor Priority",
             "opts": [
               "Highway and port links near key buyers",
               "Lowest land price far outside the city",
-              "Large empty lot near office parking"
+              "Lowest tax rate inside a remote zone"
             ],
             "best": 0
           }
@@ -4278,11 +4278,11 @@ export const CURRICULUM = {
             "spokenStarter": "Adding hubs raises fixed rent and staff bills.",
             "verifyPrompt": "Rent effect?",
             "verifyOptions": [
-              "Higher with 3 hubs",
               "Lower with 3 hubs",
-              "Zero rent"
+              "No change at 3 hubs",
+              "Higher with 3 hubs"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "تعدد المستودعات يرفع تكلفة الإيجار.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -4299,11 +4299,11 @@ export const CURRICULUM = {
             "spokenStarter": "Regional hubs slash outbound transport by 3.5M SAR!",
             "verifyPrompt": "Transport save?",
             "verifyOptions": [
+              "1.0M SAR lost",
               "3.5M SAR saved",
-              "3.5M SAR added",
-              "1.0M SAR lost"
+              "3.5M SAR added"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "المستودعات الإقليمية تخفض تكلفة النقل للمستفيد.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -4320,7 +4320,7 @@ export const CURRICULUM = {
             "spokenStarter": "Splitting hubs raises safety stock cost.",
             "verifyPrompt": "Total math?",
             "verifyOptions": [
-              "3 hubs save net cost",
+              "3 hubs save total",
               "1 hub stays lowest",
               "20 sheds save most"
             ],
@@ -4342,8 +4342,8 @@ export const CURRICULUM = {
             "verifyPrompt": "SLA winner?",
             "verifyOptions": [
               "3 regional hubs",
-              "1 distant hub",
-              "Zero hubs"
+              "20 small sheds",
+              "1 central depot"
             ],
             "verifyAns": 0,
             "arHint": "3 مستودعات تحقق التسليم اليومي بنسبة 97%.",
@@ -4353,11 +4353,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Peak Ramadan volume jumps +35% — add temporary 3PL overflow instead of building permanent concrete!",
         "decisions": [
-          "Keep one distant central hub and absorb late next-day misses.",
-          "Use three balanced regional hubs plus flexible 3PL peak space.",
-          "Build twenty owned local sheds to stay close to every buyer."
+          "Keep one distant central hub and accept late next-day drops.",
+          "Build twenty owned local sheds to sit beside every buyer.",
+          "Use three balanced regional hubs plus flexible 3PL space."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -4431,12 +4431,12 @@ export const CURRICULUM = {
           "stem": "Top priority when selecting a new warehouse site:",
           "options": [
             "Lowest raw land price alone",
-            "Highways, ports, buyers & staff",
+            "Roads, ports, buyers, staff",
             "Distance from rival warehouses",
             "Largest empty roof area alone"
           ],
           "ans": 1,
-          "rationale": "Freight savings outweigh tiny rent gaps."
+          "rationale": "Freight and service savings outweigh small differences in raw warehouse land rent."
         },
         {
           "id": "L07_Q5",
@@ -4458,69 +4458,69 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Too LITTLE warehouse capacity during peak causes:",
           "options": [
-            "Lower warehouse rent per pallet",
+            "Lower rent cost per pallet",
             "Shorter worker overtime shifts",
             "Faster inbound truck unloading",
-            "Full docks, slow picks & gaps"
+            "Crowded docks and late picks"
           ],
           "ans": 3,
-          "rationale": "Balance base capacity with peak flexibility."
+          "rationale": "Undersized hubs choke dock flow during peaks and push outbound orders late."
         },
         {
           "id": "L07_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1 • ROUND #7",
-          "stem": "(L07) Which key lesson point covers: \"1 Central hub (Riyadh) saves rent & safety stock; 3 Regional hubs (Jeddah, Riyadh, Dammam) slash delivery time to customers.\"?",
+          "stem": "A firm switches from three hubs (Jeddah, Riyadh, Dammam) to one Riyadh hub. What trade-off appears?",
           "options": [
-            "Centralized vs. Decentralized",
-            "Facility Allocation Factors",
-            "Capacity Planning Balance",
-            "Supply Chain Footprint"
+            "Less rent, slower drops",
+            "More rent, faster drops",
+            "Higher stock, zero freight",
+            "Extra docks, slower turns"
           ],
           "ans": 0,
-          "rationale": "1 Central hub (Riyadh) saves rent & safety stock; 3 Regional hubs (Jeddah, Riyadh, Dammam) slash delivery time to customers. Example: Trade rent vs. transport speed."
+          "rationale": "Centralizing cuts rent and pools safety stock, yet stretches final delivery miles."
         },
         {
           "id": "L07_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1 • ROUND #8",
-          "stem": "(L07) Which key lesson point covers: \"Pick sites using customer proximity, port/rail access, labor supply, land rent, and power/utility reliability.\"?",
+          "stem": "A food distributor compares two industrial plots near Jeddah. Which factor matters most for daily trucks?",
           "options": [
-            "Centralized vs. Decentralized",
-            "Facility Allocation Factors",
-            "Capacity Planning Balance",
-            "Supply Chain Footprint"
+            "Tallest front office sign",
+            "Roads, ports, power, labor",
+            "Distance from nearby cafes",
+            "Color of outer fence walls"
           ],
           "ans": 1,
-          "rationale": "Pick sites using customer proximity, port/rail access, labor supply, land rent, and power/utility reliability. Example: Industrial cities near highways."
+          "rationale": "Highway links, port access, utilities, and labor drive reliable warehouse costs."
         },
         {
           "id": "L07_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1 • ROUND #9",
-          "stem": "(L07) Which key lesson point covers: \"Too little capacity causes peak stockouts/queues; too much drains rent paying for empty concrete.\"?",
+          "stem": "Paying full rent on half-empty racks for ten months after Eid signals what planning mistake?",
           "options": [
-            "Centralized vs. Decentralized",
-            "Facility Allocation Factors",
-            "Capacity Planning Balance",
-            "Supply Chain Footprint"
+            "Missing barcode label scans",
+            "Too little peak dock labor",
+            "Excess fixed warehouse space",
+            "Slow customs HS-code entry"
           ],
           "ans": 2,
-          "rationale": "Too little capacity causes peak stockouts/queues; too much drains rent paying for empty concrete. Example: Flexible 3PL overflow during Ramadan."
+          "rationale": "Overbuilding permanent space drains cash during quiet months; pair base hubs with 3PL."
         },
         {
           "id": "L07_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1 • ROUND #10",
-          "stem": "(L07) Which key lesson point covers: \"Your full map of plants, hubs, cross-docks, and lanes must stay reviewed yearly as cities and demand shift.\"?",
+          "stem": "A retailer adds a Tabuk depot after demand grows near NEOM. What is the team updating?",
           "options": [
-            "Centralized vs. Decentralized",
-            "Facility Allocation Factors",
-            "Capacity Planning Balance",
-            "Supply Chain Footprint"
+            "Quarterly employee payroll",
+            "Monthly vendor scorecards",
+            "Daily truck tire schedules",
+            "Annual chain footprint map"
           ],
           "ans": 3,
-          "rationale": "Your full map of plants, hubs, cross-docks, and lanes must stay reviewed yearly as cities and demand shift. Example: Expanding north toward NEOM/Tabuk."
+          "rationale": "Reviewing plants, hubs, and lanes each year keeps networks aligned with new growth."
         }
       ],
       "slideRanges": {
@@ -4678,29 +4678,29 @@ export const CURRICULUM = {
           {
             "label": "1. Startup Testing Riyadh Market (6 months)",
             "opts": [
-              "Build a 50M SAR private owned hub",
               "Rent public space and pay per pallet",
-              "Sign a 10-year fixed contract warehouse"
+              "Sign a 10-year fixed contract warehouse",
+              "Build a 50M SAR private owned hub"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Fashion Brand Focusing on Design (No Ops Staff)",
             "opts": [
-              "Hire a skilled 3PL warehouse partner",
               "Run owned racks with new office staff",
+              "Hire a skilled 3PL warehouse partner",
               "Store cartons in retail shop backrooms"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Giant Steady 20-yr National Dairy Leader",
             "opts": [
-              "Run a private dedicated cold warehouse",
+              "Switch cold stock to monthly spot sites",
               "Use short-term shared public shed space",
-              "Switch cold stock to monthly spot sites"
+              "Run a private dedicated cold warehouse"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Every company matched control, CapEx, and flexibility accurately!",
@@ -4729,11 +4729,11 @@ export const CURRICULUM = {
             "spokenStarter": "Private shines only on big steady predictable volume.",
             "verifyPrompt": "Private risk?",
             "verifyOptions": [
-              "High fixed building cost",
               "No control over staff",
+              "High fixed building cost",
               "Shared space with rivals"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "المستودع الخاص تكلفته ثابتة عالية إذا تراجع الطلب.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -4750,11 +4750,11 @@ export const CURRICULUM = {
             "spokenStarter": "Public fits short seasonal peaks or new-city tests.",
             "verifyPrompt": "Public win?",
             "verifyOptions": [
-              "Flexible short-term space",
-              "Owned custom robots",
-              "Full brand building"
+              "Long-term fixed leases",
+              "Owned custom conveyors",
+              "Short-term flex space"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "العام يمنح مرونة عالية دون رأس مال كبير.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -4771,11 +4771,11 @@ export const CURRICULUM = {
             "spokenStarter": "3PL combines expertise with scalable growth.",
             "verifyPrompt": "3PL win?",
             "verifyOptions": [
-              "Ready tech and skills",
               "Lowest fixed land cost",
+              "Ready tech and skills",
               "Full private ownership"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "3PL يوفر خبرة وتقنية جاهزة بسرعة.",
             "stretchTrap": "What is the risk of outsourcing 100% to a 3PL without clear KPI SLAs?",
             "stretchAns": "You lose direct visibility and quality control if the 3PL misses accuracy or on-time targets."
@@ -4792,11 +4792,11 @@ export const CURRICULUM = {
             "spokenStarter": "Smart hub flow lowers total highway freight cost.",
             "verifyPrompt": "Merge small to full?",
             "verifyOptions": [
-              "Combined load",
+              "Cross-dock",
               "Break-bulk",
-              "Cross-dock"
+              "Combined load"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الدمج يجمع الشحنات الصغيرة في شاحنة كاملة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -4804,11 +4804,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Demand in Jeddah fluctuates 3× between Ramadan and summer — avoid fixed private overbuild!",
         "decisions": [
-          "Build a large private owned warehouse even for new test lines.",
-          "Match Private to steady volume, Public to tests, 3PL to skills.",
-          "Keep seasonal stock in fixed 10-year leases all year long."
+          "Match Private to steady lines, Public to tests, 3PL to skills.",
+          "Keep seasonal stock inside fixed 10-year leases all year long.",
+          "Build a large private owned warehouse even for new test lines."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -4839,13 +4839,13 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Which warehouse option suits a 6-month new-city market test best?",
           "options": [
-            "Build a 30M SAR owned hub",
-            "Sign a 15-year private lease",
+            "Build a private owned facility",
+            "Sign a 15-year warehouse lease",
             "Fund a dedicated rail siding",
-            "Use public pay-per-pallet space"
+            "Public monthly pallet storage"
           ],
           "ans": 3,
-          "rationale": "Zero CapEx protects cash while testing demand."
+          "rationale": "Public warehousing avoids heavy capital cost while demand stays uncertain."
         },
         {
           "id": "L08_Q2",
@@ -4853,13 +4853,13 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "Main advantage of hiring a specialized 3PL partner:",
           "options": [
-            "Ready expertise, WMS & flexible scale",
+            "Ready WMS and flexible scale",
             "Full control over every dock rule",
             "Lowest cost for steady giant volume",
             "Ownership of land assets over time"
           ],
           "ans": 0,
-          "rationale": "Lets core brands focus on product & customers."
+          "rationale": "Specialized 3PL partners bring ready systems and scale while brands focus on sales."
         },
         {
           "id": "L08_Q3",
@@ -4909,69 +4909,69 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Before signing a 3PL contract, always lock clear:",
           "options": [
-            "SLA KPIs for OTIF and accuracy",
+            "OTIF and accuracy SLA targets",
             "Minimum ad budgets per quarter",
             "Customer retail price ceilings",
             "Long-term raw material hedging"
           ],
           "ans": 0,
-          "rationale": "Clear metrics keep outsourced quality high."
+          "rationale": "Clear OTIF and accuracy SLAs protect service levels after outsourcing storage."
         },
         {
           "id": "L08_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #7",
-          "stem": "(L08) Which key lesson point covers: \"Maximum control over systems, staff, and brand — high fixed CapEx and less flexible if volume drops.\"?",
+          "stem": "A huge dairy running steady volumes wants full control over cold rooms and WMS. Which storage fits?",
           "options": [
-            "Public (Pay-per-Pallet) Warehouse",
-            "Private (Owned/Leased) Warehouse",
-            "3PL / Contract Warehousing",
-            "Consolidation & Break-Bulk Hubs"
+            "Public short-term overflow bay",
+            "Private company-owned facility",
+            "Pop-up weekend rental tent",
+            "Brokered spot truck parking"
           ],
           "ans": 1,
-          "rationale": "Maximum control over systems, staff, and brand — high fixed CapEx and less flexible if volume drops. Example: Giant steady-volume manufacturer."
+          "rationale": "Owned sites maximize control and lower unit cost when volume stays high and steady."
         },
         {
           "id": "L08_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #8",
-          "stem": "(L08) Which key lesson point covers: \"Short-term flexible monthly space with zero CapEx — lower customization and shared floors.\"?",
+          "stem": "A new importer needs 80 pallet spots in Riyadh for just two months with no CapEx. Best pick?",
           "options": [
-            "Private (Owned/Leased) Warehouse",
-            "3PL / Contract Warehousing",
-            "Public (Pay-per-Pallet) Warehouse",
-            "Consolidation & Break-Bulk Hubs"
+            "Owned refrigerated mega-hub",
+            "Ten-year custom build lease",
+            "Public pay-per-pallet space",
+            "Private bonded rail depot"
           ],
           "ans": 2,
-          "rationale": "Short-term flexible monthly space with zero CapEx — lower customization and shared floors. Example: Seasonal overflow or market test."
+          "rationale": "Public storage offers flexible monthly space without tying up capital early."
         },
         {
           "id": "L08_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #9",
-          "stem": "(L08) Which key lesson point covers: \"Outsourced logistics expert runs warehouse, WMS, fleet, and compliance for you under SLA.\"?",
+          "stem": "A growing apparel brand lets a contract partner run WMS, pick-pack, and fleets under SLA. Who is that?",
           "options": [
-            "Private (Owned/Leased) Warehouse",
-            "Public (Pay-per-Pallet) Warehouse",
-            "Consolidation & Break-Bulk Hubs",
-            "3PL / Contract Warehousing"
+            "Raw cotton export broker",
+            "City zoning safety auditor",
+            "Retail mall leasing agent",
+            "Contract 3PL warehouse hub"
           ],
           "ans": 3,
-          "rationale": "Outsourced logistics expert runs warehouse, WMS, fleet, and compliance for you under SLA. Example: Fast-growing brands focusing on sales & product."
+          "rationale": "3PL providers deliver specialist logistics systems and labor under agreed SLAs."
         },
         {
           "id": "L08_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4 (pp. 54–61) • CLOs 2.2, 3.1 • ROUND #10",
-          "stem": "(L08) Which key lesson point covers: \"Consolidation merges small inbound loads into full outbound trucks; Break-Bulk splits giant loads into local deliveries.\"?",
+          "stem": "A Dammam cross-dock combines six small factory loads into one full Riyadh trailer. Why do this?",
           "options": [
-            "Consolidation & Break-Bulk Hubs",
-            "Private (Owned/Leased) Warehouse",
-            "Public (Pay-per-Pallet) Warehouse",
-            "3PL / Contract Warehousing"
+            "Slash per-unit freight bills",
+            "Increase dock dwell hours",
+            "Double pallet handling cost",
+            "Hold extra dead inventory"
           ],
           "ans": 0,
-          "rationale": "Consolidation merges small inbound loads into full outbound trucks; Break-Bulk splits giant loads into local deliveries. Example: Cutting total freight bills."
+          "rationale": "Consolidating small LTL drops into full trailers cuts line-haul cost per carton."
         }
       ],
       "slideRanges": {
@@ -5136,29 +5136,29 @@ export const CURRICULUM = {
           {
             "label": "1. Target Service Level",
             "opts": [
-              "99.99% using daily charter cargo jets",
               "97% using planned hubs and reefers",
+              "99.99% using daily charter cargo jets",
               "85% using weekly slow road trips"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Summer Warehouse Shift Rule",
             "opts": [
+              "Run same noon schedule with short pauses",
               "Load heavy trailers during peak noon heat",
-              "Shift heavy loading to cool night hours",
-              "Run same noon schedule with short pauses"
+              "Shift heavy loading to cool night hours"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "3. Pre-Hajj / Ramadan Stock Move",
             "opts": [
-              "Move extra stock three weeks early",
               "Wait for rush orders in week one",
-              "Keep normal monthly reorder sizes"
+              "Move extra stock three weeks early",
+              "Hold normal monthly reorder lot sizes"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "97% SLA achieved cleanly inside budget with safe crews and unbroken 4°C cold chain!",
@@ -5187,9 +5187,9 @@ export const CURRICULUM = {
             "spokenStarter": "The last 2.9% service cost twice as much!",
             "verifyPrompt": "Smart SLA?",
             "verifyOptions": [
-              "97% sweet spot",
-              "99.99% blind",
-              "60% lazy"
+              "97% balanced SLA",
+              "99.99% full stock",
+              "70% lean target"
             ],
             "verifyAns": 0,
             "arHint": "النسبة المثلى 97% تحقق رضا العميل دون مضاعفة التكلفة.",
@@ -5208,11 +5208,11 @@ export const CURRICULUM = {
             "spokenStarter": "Loading at night/dawn cuts heat loss and fuel.",
             "verifyPrompt": "Best window?",
             "verifyOptions": [
-              "Night or early dawn",
+              "Late afternoon peak",
               "Peak noon heat slot",
-              "Late afternoon peak"
+              "Night or early dawn"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "التحميل الليلي يحمي المبرد والعمال من الحرارة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -5250,11 +5250,11 @@ export const CURRICULUM = {
             "spokenStarter": "Early staging protects price AND availability.",
             "verifyPrompt": "Peak secret?",
             "verifyOptions": [
-              "Stage 3 wks early",
-              "Panic last day",
-              "Ignore peak"
+              "Wait for late orders",
+              "Stage 3 weeks early",
+              "Rush on the last day"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "التجهيز قبل الذروة بـ 3 أسابيع يوفر التكلفة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -5263,7 +5263,7 @@ export const CURRICULUM = {
         "twist": "⚡ LIVE UPDATE: Retail client confirms 97% OTIF is gold-tier — saves 180k SAR/month in rush flights!",
         "decisions": [
           "Target 99.99% speed using noon loading and daily urgent vans.",
-          "Target 97% balance, load at cool dawn, and stage peak stock.",
+          "Target 97% balance, load at dawn, and stage peak stock.",
           "Lower target service to 85% using weekly slow road runs."
         ],
         "bestDecision": 1
@@ -5297,13 +5297,13 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #1",
           "stem": "Pushing service from 97% to 99.99% usually causes:",
           "options": [
-            "Much higher stock & freight cost",
+            "Steeper stock and freight bills",
             "Lower total safety stock spend",
             "Fewer emergency air shipments",
             "Simpler monthly demand forecasts"
           ],
           "ans": 0,
-          "rationale": "Extreme tail reliability costs exponentially more."
+          "rationale": "Extreme reliability near 100% requires sharply larger buffers and rush freight."
         },
         {
           "id": "L09_Q2",
@@ -5311,13 +5311,13 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #2",
           "stem": "Best summer loading schedule for KSA cold-chain hubs:",
           "options": [
-            "Midday peak heat at open docks",
-            "Night or dawn at shaded docks",
+            "Midday heat at open docks",
+            "Night shifts at shaded docks",
             "All-day open-door staging bays",
-            "Late afternoon yard cross-docking"
+            "Afternoon heat yard transfers"
           ],
           "ans": 1,
-          "rationale": "Saves compressor strain, diesel, and worker health."
+          "rationale": "Night loading protects workers, cuts diesel burn, and reduces chiller strain."
         },
         {
           "id": "L09_Q3",
@@ -5337,15 +5337,15 @@ export const CURRICULUM = {
           "id": "L09_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #4",
-          "stem": "Goal of Cost vs. Service trade-off management:",
+          "stem": "A Riyadh retailer weighs 99% stock availability against rising truck bills. What is the real goal?",
           "options": [
-            "Hit 100% fill on every SKU",
-            "Cut freight spend to the floor",
-            "Hold maximum buffer at all hubs",
-            "Hit valued SLA at fair profit"
+            "Reach 100% fill on every item",
+            "Slash transport spend below market",
+            "Stack peak buffers at all sites",
+            "Match buyer SLA at fair profit"
           ],
           "ans": 3,
-          "rationale": "Smart balance wins loyal profit."
+          "rationale": "Profitable chains target the service level customers value and pay for."
         },
         {
           "id": "L09_Q5",
@@ -5353,13 +5353,13 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #5",
           "stem": "Handling vast 1,000+ km Saudi distances safely requires:",
           "options": [
-            "Regional hubs & driver rest bays",
+            "Regional hubs and driver rest bays",
             "Single nonstop 20-hour haul runs",
-            "One hub in Jeddah for all towns",
+            "One Jeddah hub serving all regions",
             "Daily small vans from each plant"
           ],
           "ans": 0,
-          "rationale": "Safety + reliability across long corridors."
+          "rationale": "Relay rest bays and regional hubs keep long Saudi corridors safe and punctual."
         },
         {
           "id": "L09_Q6",
@@ -5379,57 +5379,57 @@ export const CURRICULUM = {
           "id": "L09_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #7",
-          "stem": "(L09) Which key lesson point covers: \"Moving from 95% to 99.\"?",
+          "stem": "Raising stock fill from 95% to 99.9% doubles holding bills while buyers accept 97%. What should managers do?",
           "options": [
-            "Extreme Heat & Cold-Chain Strain",
-            "Vast Intercity Distances",
-            "Cost vs. Service Sweet Spot",
-            "GCC Peak & Border Dynamics"
+            "Chase 100% on slow items",
+            "Close two regional depots",
+            "Target the 97% sweet spot",
+            "Drop service down to 80%"
           ],
           "ans": 2,
-          "rationale": "Moving from 95% to 99.9% service often doubles inventory & freight cost! Find the exact level customers actually pay for."
+          "rationale": "Set service targets where extra customer value still beats added buffer cost."
         },
         {
           "id": "L09_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #8",
-          "stem": "(L09) Which key lesson point covers: \"Saudi 45–50°C summer heat stresses truck reefers, batteries, tires, and worker shifts.\"?",
+          "stem": "During 49°C July days in Riyadh, which asset faces the heaviest cold-chain strain on highway runs?",
           "options": [
-            "Cost vs. Service Sweet Spot",
-            "Vast Intercity Distances",
-            "GCC Peak & Border Dynamics",
-            "Extreme Heat & Cold-Chain Strain"
+            "Printed paper packing lists",
+            "Plastic dock door curtains",
+            "Wooden warehouse pallet tags",
+            "Reefer chillers and batteries"
           ],
           "ans": 3,
-          "rationale": "Saudi 45–50°C summer heat stresses truck reefers, batteries, tires, and worker shifts. Example: Shift heavy dock loading to cooler night windows."
+          "rationale": "Extreme Gulf heat pushes truck reefers, batteries, tires, and dock crews hard."
         },
         {
           "id": "L09_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #9",
-          "stem": "(L09) Which key lesson point covers: \"Jeddah → Riyadh (950 km) and Jeddah → Dammam (1,350 km) demand strong line-haul relays, rest bays, and regional buffers.\"?",
+          "stem": "A trailer hauls parts 1,350 km from Jeddah to Dammam. What keeps that long corridor punctual?",
           "options": [
-            "Vast Intercity Distances",
-            "Cost vs. Service Sweet Spot",
-            "Extreme Heat & Cold-Chain Strain",
-            "GCC Peak & Border Dynamics"
+            "Relay stops and rest buffers",
+            "One driver running nonstop",
+            "Skipping pre-trip tire checks",
+            "Cutting spare fuel reserves"
           ],
           "ans": 0,
-          "rationale": "Jeddah → Riyadh (950 km) and Jeddah → Dammam (1,350 km) demand strong line-haul relays, rest bays, and regional buffers."
+          "rationale": "Long Saudi highways demand driver rest relays, vehicle checks, and regional stock."
         },
         {
           "id": "L09_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 62–68) • CLO 2.2 • ROUND #10",
-          "stem": "(L09) Which key lesson point covers: \"Ramadan, Hajj, Eid, and GCC border wait times require pre-positioned stock weeks ahead.\"?",
+          "stem": "When should a Saudi grocer pre-position juice and dates near Jeddah ahead of Ramadan peaks?",
           "options": [
-            "Cost vs. Service Sweet Spot",
-            "GCC Peak & Border Dynamics",
-            "Extreme Heat & Cold-Chain Strain",
-            "Vast Intercity Distances"
+            "Two days after Eid ends",
+            "Three weeks before Ramadan",
+            "On the first peak evening",
+            "After trucks turn scarce"
           ],
           "ans": 1,
-          "rationale": "Ramadan, Hajj, Eid, and GCC border wait times require pre-positioned stock weeks ahead. Example: Buffer Jeddah hubs before peak season."
+          "rationale": "Staging stock weeks early beats border queues, driver shortages, and rate spikes."
         }
       ],
       "slideRanges": {
@@ -5595,11 +5595,11 @@ export const CURRICULUM = {
           {
             "label": "1. Classifying the 4,000 SKUs",
             "opts": [
+              "Sort SKUs by supplier name order",
               "Give equal focus to bolts and motors",
-              "Group SKUs by ABC value (80/20 rule)",
-              "Sort SKUs by supplier name order"
+              "Group SKUs by ABC value (80/20 rule)"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Counting Method",
@@ -5613,11 +5613,11 @@ export const CURRICULUM = {
           {
             "label": "3. Variance Found (WMS 30 vs Shelf 25)",
             "opts": [
-              "Change WMS to 25 without checking",
               "Find why 5 missed and fix scans",
-              "Leave WMS at 30 until year end"
+              "Leave WMS at 30 until year end",
+              "Change WMS to 25 without checking"
             ],
-            "best": 1
+            "best": 0
           }
         ],
         "goodOutcome": "Accuracy hit 99.4%, docks never closed, and Class A stayed 100% protected!",
@@ -5647,8 +5647,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Class A count?",
             "verifyOptions": [
               "Weekly or monthly",
-              "Once every six months",
-              "Once every full year"
+              "Every six months",
+              "Once per full year"
             ],
             "verifyAns": 0,
             "arHint": "الأصناف A عالية القيمة تُجرد أسبوعياً أو شهرياً.",
@@ -5667,11 +5667,11 @@ export const CURRICULUM = {
             "spokenStarter": "Use simple Min/Max bins and annual checks for C.",
             "verifyPrompt": "Class C count?",
             "verifyOptions": [
-              "Yearly simple check",
-              "Daily laser count",
-              "CEO signoff"
+              "Weekly full audits",
+              "Daily cycle counts",
+              "Annual light check"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الأصناف C منخفضة القيمة تكفيها مراجعة سنوية بسيطة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -5688,11 +5688,11 @@ export const CURRICULUM = {
             "spokenStarter": "Cycle counting catches errors early without closing.",
             "verifyPrompt": "Cycle win?",
             "verifyOptions": [
-              "Never shut docks",
-              "Double shutdown",
-              "No accuracy"
+              "Close for counts",
+              "Keep docks open",
+              "Skip stock checks"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الجرد الدوري المستمر يبقي المستودع مفتوحاً.",
             "stretchTrap": "Why does Cycle Counting find theft or scan bugs faster than annual counts?",
             "stretchAns": "Because Class A items are checked monthly/weekly instead of waiting 12 months!"
@@ -5709,11 +5709,11 @@ export const CURRICULUM = {
             "spokenStarter": "Editing numbers hides theft and process errors.",
             "verifyPrompt": "Fix rule?",
             "verifyOptions": [
+              "Hide stock gaps",
               "Fix root scan gap",
-              "Edit blind",
-              "Delete SKU"
+              "Overwrite book qty"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "عالج سبب الفارق ولا تكتفِ بتعديل الرقم.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -5721,11 +5721,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One Class A medical sensor disappeared twice — add locked cage + double scan!",
         "decisions": [
-          "Close the hub three days yearly counting bolts and motors alike.",
-          "Use ABC groups, rotate cycle counts open, and fix scan gaps.",
-          "Overwrite WMS gaps right away without checking missing shelf scans."
+          "Use ABC groups, rotate cycle counts open, and fix scans.",
+          "Overwrite WMS gaps right away without checking shelf scans.",
+          "Close the hub three days yearly counting all items alike."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -5758,11 +5758,11 @@ export const CURRICULUM = {
           "options": [
             "Most SKUs with low yearly spend",
             "Few SKUs (~20%), high value (~80%)",
-            "Half of SKUs, half of spend",
-            "Slow-moving dead stock items"
+            "Half of SKUs, half total value",
+            "Old slow-moving dead stock items"
           ],
           "ans": 1,
-          "rationale": "Based on the Pareto 80/20 principle."
+          "rationale": "ABC analysis uses the 80/20 rule to focus tight controls on Class A stock."
         },
         {
           "id": "L10_Q2",
@@ -5838,57 +5838,57 @@ export const CURRICULUM = {
           "id": "L10_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 68–73) • CLO 2.2 • ROUND #7",
-          "stem": "(L10) Which key lesson point covers: \"A-Items (~20% of SKUs, ~80% of value) get tightest control & frequent checks; B-Items moderate; C-Items (~50% SKUs, ~5% value) get simple light checks.\"?",
+          "stem": "Which SKU group typically makes up ~50% of warehouse items yet only ~5% of annual SAR value?",
           "options": [
-            "Cycle Count vs. Annual Shutdown",
-            "Matching Count Frequency",
-            "Fixing Root Variance",
-            "ABC Classification (80/20 Rule)"
+            "Class A surgical implants",
+            "Class B mid-tier cartons",
+            "High margin flagship phones",
+            "Class C hardware bolts"
           ],
           "ans": 3,
-          "rationale": "A-Items (~20% of SKUs, ~80% of value) get tightest control & frequent checks; B-Items moderate; C-Items (~50% SKUs, ~5% value) get simple light checks."
+          "rationale": "Class C items are high in SKU count but low in spend, so light checks suffice."
         },
         {
           "id": "L10_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–73) • CLO 2.2 • ROUND #8",
-          "stem": "(L10) Which key lesson point covers: \"Cycle counting checks small groups of SKUs every day/week while business stays OPEN — zero stressful 3-day yearly shutdowns!.\"?",
+          "stem": "Why do modern Saudi depots prefer daily cycle counting over one giant yearly shutdown?",
           "options": [
-            "Cycle Count vs. Annual Shutdown",
-            "ABC Classification (80/20 Rule)",
-            "Matching Count Frequency",
-            "Fixing Root Variance"
+            "Operations stay open daily",
+            "All racks stay empty yearly",
+            "WMS barcodes stop working",
+            "Buyers cancel rush orders"
           ],
           "ans": 0,
-          "rationale": "Cycle counting checks small groups of SKUs every day/week while business stays OPEN — zero stressful 3-day yearly shutdowns!"
+          "rationale": "Small daily counts catch gaps early without freezing sales for three whole days."
         },
         {
           "id": "L10_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–73) • CLO 2.2 • ROUND #9",
-          "stem": "(L10) Which key lesson point covers: \"Count Class A monthly/weekly, Class B quarterly, Class C semi-annually/annually.\"?",
+          "stem": "A Yanbu plant uses high-value titanium valves (Class A) and steel nuts (Class C). Best count plan?",
           "options": [
-            "ABC Classification (80/20 Rule)",
-            "Matching Count Frequency",
-            "Cycle Count vs. Annual Shutdown",
-            "Fixing Root Variance"
+            "Count nuts daily, valves yearly",
+            "Count valves weekly, nuts yearly",
+            "Skip counting both item types",
+            "Close the plant each Friday"
           ],
           "ans": 1,
-          "rationale": "Count Class A monthly/weekly, Class B quarterly, Class C semi-annually/annually. Example: Count gold sensors weekly; count bolts once a year."
+          "rationale": "Match audit effort to item value: frequent checks on A, quarterly B, annual C."
         },
         {
           "id": "L10_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 68–73) • CLO 2.2 • ROUND #10",
-          "stem": "(L10) Which key lesson point covers: \"When counts miss WMS numbers, fix the CAUSE (bad label, skipped scan, theft) — do not just overwrite the number blindly!.\"?",
+          "stem": "A cycle count finds 12 missing scanners in a Riyadh hub. What stops the same gap next month?",
           "options": [
-            "ABC Classification (80/20 Rule)",
-            "Cycle Count vs. Annual Shutdown",
-            "Fixing Root Variance",
-            "Matching Count Frequency"
+            "Delete the item from WMS",
+            "Ignore counts below 20 units",
+            "Trace bad scans or loss",
+            "Order twice the missing qty"
           ],
           "ans": 2,
-          "rationale": "When counts miss WMS numbers, fix the CAUSE (bad label, skipped scan, theft) — do not just overwrite the number blindly!"
+          "rationale": "Overwriting WMS hides root causes like skipped scans, bad labels, or theft."
         }
       ],
       "slideRanges": {
@@ -6056,29 +6056,29 @@ export const CURRICULUM = {
           {
             "label": "1. Worst Waste Creating Chain Reaction",
             "opts": [
-              "Making too much stock before orders",
-              "Waiting at docks for late trucks",
-              "Extra walking to fetch pack tape"
+              "Waiting at docks for delayed trucks",
+              "Making extra stock ahead of orders",
+              "Extra walking to fetch packing tape"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Fixing 3-Hr Dock Wait Queues",
             "opts": [
               "Book gate slots and link ASN data",
-              "Add extra unloading staff at noon",
-              "Stack arriving pallets outside bay doors"
+              "Stack arriving pallets outside bay doors",
+              "Add extra unloading staff at noon"
             ],
             "best": 0
           },
           {
             "label": "3. Listening to Floor Operators",
             "opts": [
-              "Hold weekly Kaizen team idea talks",
               "Send top-down rules once each quarter",
-              "Collect idea forms once every year"
+              "Collect idea forms once every year",
+              "Hold weekly Kaizen team idea talks"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Pull flow + booked docks + frontline ideas removed 34% wasted motion & wait time!",
@@ -6108,8 +6108,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Worst waste?",
             "verifyOptions": [
               "Overproduction",
-              "5S cleaning",
-              "Kanban"
+              "Standard work",
+              "Visual kanban"
             ],
             "verifyAns": 0,
             "arHint": "الإنتاج الزائد أسوأ أنواع الهدر لأنه يولّد البقية.",
@@ -6128,11 +6128,11 @@ export const CURRICULUM = {
             "spokenStarter": "Approval queues waste massive truck hours.",
             "verifyPrompt": "Waste type?",
             "verifyOptions": [
-              "Waiting",
+              "Motion",
               "Skills",
-              "Motion"
+              "Waiting"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "توقف الشاحنات بانتظار التوقيع هدر انتظار.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -6149,11 +6149,11 @@ export const CURRICULUM = {
             "spokenStarter": "Searching wastes motion every single hour.",
             "verifyPrompt": "Waste type?",
             "verifyOptions": [
-              "Motion",
               "Transport",
-              "Defects"
+              "Defects",
+              "Motion"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "البحث عن الأدوات هدر حركة.",
             "stretchTrap": "Why do Lean experts call Overproduction the \"Mother of All Wastes\"?",
             "stretchAns": "Making too much too early forces extra Inventory, Transport, Motion, Storage Space, and obsolete Defects."
@@ -6170,11 +6170,11 @@ export const CURRICULUM = {
             "spokenStarter": "Ignoring frontline staff wastes huge free Kaizen wins.",
             "verifyPrompt": "Waste type?",
             "verifyOptions": [
+              "Excess extra stock",
               "Unused staff ideas",
-              "Long dock waiting",
-              "Excess extra stock"
+              "Long dock waiting"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "تجاهل أفكار الموظفين هدر للمهارات.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -6182,11 +6182,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Switching Hall B from Push forecasting to Kanban Pull immediately cut excess stock 40%!",
         "decisions": [
-          "Make extra stock ahead of orders to keep lines running busy.",
-          "Cut overproduction with Pull, book dock slots, and hear staff ideas.",
-          "Add extra dock helpers to unload unscheduled trucks on arrival."
+          "Make extra stock early to keep production lines running busy.",
+          "Add extra dock helpers to unload unscheduled trucks daily.",
+          "Cut overproduction via Pull, book slots, and hear staff."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -6299,57 +6299,57 @@ export const CURRICULUM = {
           "id": "L11_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 74–79) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "(L11) Which key lesson point covers: \"Value = any step the customer happily pays for; Waste (Muda) = anything else! Example: Customers pay for fresh juice, NOT double-moving pallets.\"?",
+          "stem": "Workers move the same date pallet three times between yard bays. How does Lean classify that step?",
           "options": [
-            "Core Lean Rule: Value vs. Waste",
-            "TIMWOODS — First 4 Wastes",
-            "TIMWOODS — Last 4 Wastes",
-            "Push vs. Pull Mindset"
+            "Non-value waste to remove",
+            "Premium value-added task",
+            "Required safety inspection",
+            "Core customer order stage"
           ],
           "ans": 0,
-          "rationale": "Value = any step the customer happily pays for; Waste (Muda) = anything else! Example: Customers pay for fresh juice, NOT double-moving pallets."
+          "rationale": "Customers pay for fresh goods, never for double-handling pallets inside a depot."
         },
         {
           "id": "L11_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–79) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "(L11) Which key lesson point covers: \"Transport (extra trips), Inventory (excess stock), Motion (walking/searching), Waiting (idle queues/approvals).\"?",
+          "stem": "Storing 90 extra days of slow plastic crates inside a crowded Dammam hub is which waste?",
           "options": [
-            "Core Lean Rule: Value vs. Waste",
-            "TIMWOODS — First 4 Wastes",
-            "TIMWOODS — Last 4 Wastes",
-            "Push vs. Pull Mindset"
+            "Unused worker skills",
+            "Excess inventory buildup",
+            "Broken label defects",
+            "Too many approval stamps"
           ],
           "ans": 1,
-          "rationale": "Transport (extra trips), Inventory (excess stock), Motion (walking/searching), Waiting (idle queues/approvals). Example: 2-hr dock gate wait = Waiting."
+          "rationale": "Holding more stock than needed ties up cash, space, and handling time."
         },
         {
           "id": "L11_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–79) • CLOs 2.1, 2.2 • ROUND #9",
-          "stem": "(L11) Which key lesson point covers: \"Overproduction (making too early — WORST!), Overprocessing (extra unneeded stamps), Defects (wrong picks/scrap), Skills (ignoring staff ideas).\"?",
+          "stem": "A dock clerk must collect four separate paper signatures for one routine pallet release. Which waste is this?",
           "options": [
-            "Core Lean Rule: Value vs. Waste",
-            "TIMWOODS — First 4 Wastes",
-            "TIMWOODS — Last 4 Wastes",
-            "Push vs. Pull Mindset"
+            "Unneeded walking motion",
+            "Extra truck waiting",
+            "Overprocessing extra steps",
+            "Defective damaged cartons"
           ],
           "ans": 2,
-          "rationale": "Overproduction (making too early — WORST!), Overprocessing (extra unneeded stamps), Defects (wrong picks/scrap), Skills (ignoring staff ideas)."
+          "rationale": "Extra stamps and duplicate forms add work without adding value for the buyer."
         },
         {
           "id": "L11_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 74–79) • CLOs 2.1, 2.2 • ROUND #10",
-          "stem": "(L11) Which key lesson point covers: \"Push builds extra stock guessing forecasts; Pull replaces ONLY what real customer demand just took — slashing excess inventory waste.\"?",
+          "stem": "A Jeddah bakery bakes fresh trays only when store POS logs sales. Which flow model is this?",
           "options": [
-            "Core Lean Rule: Value vs. Waste",
-            "TIMWOODS — First 4 Wastes",
-            "TIMWOODS — Last 4 Wastes",
-            "Push vs. Pull Mindset"
+            "Yearly push batching",
+            "Blind forecast stocking",
+            "Overnight static quotas",
+            "Real-demand pull flow"
           ],
           "ans": 3,
-          "rationale": "Push builds extra stock guessing forecasts; Pull replaces ONLY what real customer demand just took — slashing excess inventory waste."
+          "rationale": "Pull systems replace only what real buyers consume, slashing excess waste."
         }
       ],
       "slideRanges": {
@@ -6515,29 +6515,29 @@ export const CURRICULUM = {
           {
             "label": "1. Clearing Junk & Fixing Tool Homes",
             "opts": [
-              "Move unused tools to back racks",
-              "Use 5S Sort and labeled tool board",
-              "Order extra tools for each shift"
+              "Use 5S Sort and shadow tool board",
+              "Order spare tools for every shift",
+              "Move unused tools to back racks"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Preventing Sudden Carton Stockouts",
             "opts": [
-              "Mark a visual Kanban refill line",
               "Order extra cartons every Friday night",
-              "Keep reserve cartons at another hub"
+              "Keep reserve cartons at another hub",
+              "Mark a visual Kanban refill line"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Keeping Improvements Alive Next Month",
             "opts": [
+              "Do one deep clean every quarter",
               "Run quick daily 5S Sustain checks",
-              "Clean work zones before big visits",
-              "Do one deep clean every quarter"
+              "Clean work zones before big visits"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "Search time dropped 85%, carton stockouts hit zero, and daily Kaizen cut 12 min/shift!",
@@ -6587,9 +6587,9 @@ export const CURRICULUM = {
             "spokenStarter": "Shine is cleaning WITH safety inspection.",
             "verifyPrompt": "Hidden Shine win?",
             "verifyOptions": [
-              "Spots leaks/defects",
-              "Looks pretty only",
-              "Slows shift"
+              "Spots early leaks",
+              "Delays shift work",
+              "Adds clean polish"
             ],
             "verifyAns": 0,
             "arHint": "التنظيف يكشف الأعطال والتسريبات مبكراً.",
@@ -6608,11 +6608,11 @@ export const CURRICULUM = {
             "spokenStarter": "Red line Kanban signals replenishment automatically.",
             "verifyPrompt": "Kanban rule?",
             "verifyOptions": [
-              "Refill at visual mark",
               "Fill racks to ceiling",
+              "Refill at visual mark",
               "Reorder once per month"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "خط كانبان الأحمر يطلب التعبئة قبل النفاد.",
             "stretchTrap": "What makes a Two-Bin Kanban system so reliable without expensive computers?",
             "stretchAns": "The physical empty first bin IS the visual order signal — zero guessing, zero stockouts!"
@@ -6629,11 +6629,11 @@ export const CURRICULUM = {
             "spokenStarter": "Small daily ideas beat rare huge projects.",
             "verifyPrompt": "Kaizen spirit?",
             "verifyOptions": [
-              "Small daily team wins",
+              "Top-down fixed rules",
               "Big yearly redesigns",
-              "Manager-only rule sets"
+              "Small daily wins"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "كايزن تحسينات صغيرة يومية من الجميع.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -6641,9 +6641,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: A temp worker joins tomorrow — 5S labels let them pack accurately in 10 minutes!",
         "decisions": [
-          "Hold one big clean-up day right before major visitor tours.",
-          "Run 5S daily Sustain checks, Kanban lines, and weekly Kaizen boards.",
-          "Keep spare tools inside central cabinets with one shift key."
+          "Lock spare tools in central rooms with one shift key.",
+          "Run daily 5S Sustain, Kanban lines, and Kaizen boards.",
+          "Hold one big clean-up day right before major site tours."
         ],
         "bestDecision": 1
       },
@@ -6734,11 +6734,11 @@ export const CURRICULUM = {
           "options": [
             "Sets fixed bin labels on racks",
             "Removes broken pallets from bays",
-            "Standardizes daily shift checklists",
-            "Spots leaks, frayed wires & faults"
+            "Locks same shift rules across bays",
+            "Spots leaks, wear and loose wires"
           ],
           "ans": 3,
-          "rationale": "Cleaning doubles as daily preventive inspection."
+          "rationale": "Regular cleaning doubles as a quick visual inspection that catches faults early."
         },
         {
           "id": "L12_Q6",
@@ -6749,66 +6749,66 @@ export const CURRICULUM = {
             "Bin 1 empties during lead time",
             "Both bins drop to zero stock",
             "Monthly finance books close out",
-            "Annual warehouse audit begins"
+            "The yearly warehouse audit begins"
           ],
           "ans": 0,
-          "rationale": "Built-in buffer matches exact refill time."
+          "rationale": "An empty first bin triggers refill while the second bin covers lead-time demand."
         },
         {
           "id": "L12_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "(L12) Which key lesson point covers: \"1) Sort (remove junk), 2) Set in order (shadow boards/labels), 3) Shine (clean & inspect), 4) Standardize (same rule every bay), 5) Sustain (daily habit audit).\"?",
+          "stem": "A Riyadh supervisor posts identical bin-label rules across all six packing bays. Which 5S step is this?",
           "options": [
-            "Kanban Visual Pull Signal",
-            "The 5S Workplace Method",
-            "Kaizen (Continuous Small Wins)",
-            "Why \"Sustain\" Is Hardest"
+            "Sort away broken tools",
+            "Standardize bay procedures",
+            "Shine dusty floor fans",
+            "Set one tool location"
           ],
           "ans": 1,
-          "rationale": "1) Sort (remove junk), 2) Set in order (shadow boards/labels), 3) Shine (clean & inspect), 4) Standardize (same rule every bay), 5) Sustain (daily habit audit)."
+          "rationale": "Standardize locks the same visual rule across every shift and work zone."
         },
         {
           "id": "L12_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "(L12) Which key lesson point covers: \"Simple card, colored tape line, or empty bin telling upstream: \"Make/bring 1 replacement NOW.\"?",
+          "stem": "Red tape on a packing bench shows \"refill cartons when stack drops below tape\". What tool is that?",
           "options": [
-            "The 5S Workplace Method",
-            "Kaizen (Continuous Small Wins)",
-            "Kanban Visual Pull Signal",
-            "Why \"Sustain\" Is Hardest"
+            "Annual audit checklist",
+            "Supplier risk matrix",
+            "Visual Kanban signal",
+            "Customs tariff sheet"
           ],
           "ans": 2,
-          "rationale": "Simple card, colored tape line, or empty bin telling upstream: \"Make/bring 1 replacement NOW.\" Example: Two-bin bolt system stops empty shelves!"
+          "rationale": "A tape mark or card signals upstream teams exactly when to replenish one batch."
         },
         {
           "id": "L12_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2 • ROUND #9",
-          "stem": "(L12) Which key lesson point covers: \"Everyone improves 1% every day instead of waiting for one giant yearly overhaul.\"?",
+          "stem": "A picker moves a barcode printer 50 cm closer and saves 4 hours weekly. What mindset does this show?",
           "options": [
-            "The 5S Workplace Method",
-            "Kanban Visual Pull Signal",
-            "Why \"Sustain\" Is Hardest",
-            "Kaizen (Continuous Small Wins)"
+            "Full annual hub rebuild",
+            "Push-based safety stock",
+            "Single-source price bid",
+            "Small daily Kaizen win"
           ],
           "ans": 3,
-          "rationale": "Everyone improves 1% every day instead of waiting for one giant yearly overhaul. Example: Moving label printer 50 cm closer saves 4 hrs/week."
+          "rationale": "Kaizen stacks tiny frontline improvements daily instead of waiting for big overhauls."
         },
         {
           "id": "L12_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2 • ROUND #10",
-          "stem": "(L12) Which key lesson point covers: \"Any crew cleans up on Day 1 for a visitor; winning teams keep 5S alive on Month 12 via 2-min shift-end checks and visible pride.\"?",
+          "stem": "How do winning warehouse teams keep 5S alive twelve months after the first big cleanup?",
           "options": [
-            "Why \"Sustain\" Is Hardest",
-            "The 5S Workplace Method",
-            "Kanban Visual Pull Signal",
-            "Kaizen (Continuous Small Wins)"
+            "Quick daily shift-end audits",
+            "One yearly boss walkthrough",
+            "Hiring extra cleaning crews",
+            "Locking tools inside offices"
           ],
           "ans": 0,
-          "rationale": "Any crew cleans up on Day 1 for a visitor; winning teams keep 5S alive on Month 12 via 2-min shift-end checks and visible pride."
+          "rationale": "Short daily habit audits and team pride keep 5S gains from sliding backward."
         }
       ],
       "slideRanges": {
@@ -6967,29 +6967,29 @@ export const CURRICULUM = {
           {
             "label": "1. High Power / Low Interest Executive Update",
             "opts": [
+              "Hourly raw warehouse logs",
               "Monthly crisp KPI summary",
-              "Hourly raw CSV spam",
-              "Silent zero info"
+              "Daily dock shift updates"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Overseas 85 (+35 Trip/Duty) vs Local 110 SAR",
             "opts": [
               "Local 110 SAR lower landed cost",
-              "Overseas 85 SAR lower unit price",
-              "Split both orders equally by weight"
+              "Split both orders equally by weight",
+              "Overseas 85 SAR lower unit price"
             ],
             "best": 0
           },
           {
             "label": "3. Strategic SRM Shortage Protection",
             "opts": [
-              "Shared forecasts and clear trust",
               "Short-term bidding for lowest price",
-              "Late order notices each Friday"
+              "Late order notices each Friday",
+              "Shared forecasts and clear trust"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Strong Units 1–3 seminar mastery! Ready for Network, Ops & Lean review.",
@@ -7018,11 +7018,11 @@ export const CURRICULUM = {
             "spokenStarter": "Link all 3 flows clearly.",
             "verifyPrompt": "Reverse step?",
             "verifyOptions": [
-              "Return",
               "Source",
-              "Make"
+              "Make",
+              "Return"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "العودة والضمان في Return.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7040,8 +7040,8 @@ export const CURRICULUM = {
             "verifyPrompt": "CRM focus?",
             "verifyOptions": [
               "Retail buyers",
-              "Raw suppliers",
-              "Port carriers"
+              "Port carriers",
+              "Raw suppliers"
             ],
             "verifyAns": 0,
             "arHint": "CRM للعملاء والولاء.",
@@ -7060,11 +7060,11 @@ export const CURRICULUM = {
             "spokenStarter": "Match length and channel.",
             "verifyPrompt": "CEO update?",
             "verifyOptions": [
+              "Raw scan report",
               "Short KPI brief",
-              "Raw scan CSV",
-              "Silence"
+              "Full email thread"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "ملخص مختصر للإدارة العليا.",
             "stretchTrap": "Difference between Information flow and Goods flow?",
             "stretchAns": "Goods flow forward to buyers; Information flows BOTH ways (orders back, ETAs forward)."
@@ -7081,11 +7081,11 @@ export const CURRICULUM = {
             "spokenStarter": "Sticker price lies!",
             "verifyPrompt": "True winner?",
             "verifyOptions": [
+              "Lowest freight bill",
               "Lowest landed cost",
-              "Lowest unit price",
-              "Lowest freight bill"
+              "Lowest unit price"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "التكلفة الكلية عند الوصول هي المقياس الصادق.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7093,11 +7093,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Quick drill — name 1 Saudi port benefiting from Vision 2030!",
         "decisions": [
-          "Check unit price only and send one notice to all groups.",
-          "Use full SCOR, group SRM/CRM, tailor updates, check landed cost.",
-          "Run spot bids with key vendors and keep forecasts internal."
+          "Use full SCOR, group SRM/CRM, tailor updates, check cost.",
+          "Check unit price only and send one memo to everyone.",
+          "Run spot bids with key vendors and keep plans internal."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -7126,141 +7126,141 @@ export const CURRICULUM = {
           "id": "R01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #1",
-          "stem": "Which flow runs BOTH ways in SCOR?",
+          "stem": "Which SCOR supply chain flow moves in BOTH directions?",
           "options": [
-            "Information flow",
-            "Physical goods flow",
-            "Supplier cash flow",
-            "Return scrap flow"
+            "Two-way info flow",
+            "Finished pallet flow",
+            "Outbound cargo flow",
+            "Physical goods flow"
           ],
           "ans": 0,
-          "rationale": "Two-way sync prevents surprises."
+          "rationale": "Two-way information connects buyers and suppliers early to prevent stock surprises."
         },
         {
           "id": "R01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #2",
-          "stem": "Strategic SRM partnerships prioritize:",
+          "stem": "Which vendor group should get deep strategic SRM partnerships?",
           "options": [
-            "Low-cost common office supplies",
-            "Critical high-risk key vendors",
-            "One-off seasonal spot brokers",
-            "Standard disposable tape lots"
+            "Standard office paper sellers",
+            "Critical high-risk suppliers",
+            "Common low-cost tape buyers",
+            "One-off seasonal spot brokers"
           ],
           "ans": 1,
-          "rationale": "Focus deep time on top value."
+          "rationale": "Deep SRM time protects your most vital and hard-to-replace supply partners."
         },
         {
           "id": "R01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #3",
-          "stem": "High Power / Low Interest quadrant rule:",
+          "stem": "How should you manage a High Power, Low Interest stakeholder?",
           "options": [
-            "Monitor with light yearly checks",
-            "Manage closely with daily syncs",
-            "Keep satisfied via brief KPIs",
-            "Keep informed via regular notes"
+            "Manage closely with daily calls",
+            "Monitor with light annual notes",
+            "Keep satisfied with brief KPIs",
+            "Update weekly on small tasks"
           ],
           "ans": 2,
-          "rationale": "Respects executive time."
+          "rationale": "Brief KPI summaries respect executive time while keeping strong support intact."
         },
         {
           "id": "R01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #4",
-          "stem": "Foreign 100 + Freight 25 + Duty 15 =",
+          "stem": "A foreign item costs 100 SAR, freight 25, and duty 15. What is landed cost?",
           "options": [
-            "100 SAR unit price",
-            "125 SAR CIF freight",
-            "115 SAR duty price",
+            "125 SAR sea freight cost",
+            "115 SAR duty-paid cost",
+            "100 SAR base item cost",
             "140 SAR landed cost"
           ],
           "ans": 3,
-          "rationale": "Sum all delivery charges."
+          "rationale": "Total landed cost adds unit price, freight, and duty together: 100 + 25 + 15 = 140 SAR."
         },
         {
           "id": "R01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #5",
-          "stem": "Moving production closer to markets to cut canal risk:",
+          "stem": "Which move brings factories closer to Saudi buyers to cut canal risk?",
           "options": [
-            "Nearshoring",
-            "Overproduction",
-            "Defects",
-            "Motion"
+            "Long-lead ocean pushing",
+            "Distant offshore sourcing",
+            "Regional nearshoring move",
+            "Single-plant bulk buying"
           ],
-          "ans": 0,
-          "rationale": "Shortens lead time & risk."
+          "ans": 2,
+          "rationale": "Nearshoring shortens shipping distance and protects deliveries from major chokepoint delays."
         },
         {
           "id": "R01_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #6",
-          "stem": "Promise of \"cheapest + instant air speed\" violates:",
+          "stem": "A firm promises \"lowest price plus same-day air delivery.\" What does that break?",
           "options": [
-            "5S Shine",
-            "Strategic Fit",
-            "Kanban",
-            "SCOR Return"
+            "Visual Kanban pull rules",
+            "Standard 5S Shine checks",
+            "SCOR Return step design",
+            "Strategic Fit alignment"
           ],
-          "ans": 1,
-          "rationale": "Capabilities must match promise."
+          "ans": 3,
+          "rationale": "Operations cannot deliver rock-bottom price and instant air speed at the same time."
         },
         {
           "id": "R01_Q7",
           "kind": "ROGUE_AI",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #7",
-          "stem": "(R01) Which key lesson point covers: \"Plan/Source/Make/Deliver/Return + Goods/Cash/2-way Info + Saudi 3-continent Vision 2030 edge.\"?",
+          "stem": "Which sequence names all five end-to-end SCOR stages correctly?",
           "options": [
-            "Unit 2 SRM/CRM Check",
-            "Unit 3 Global Check",
-            "Unit 1 SCOR Check",
-            "Seminar Exam Mindset"
+            "Plan, Source, Make, Deliver, Return",
+            "Pick, Scan, Load, Drive, Collect",
+            "Design, Sell, Ship, Audit, Scrap",
+            "Buy, Store, Pack, Bill, Archive"
           ],
-          "ans": 2,
-          "rationale": "Plan/Source/Make/Deliver/Return + Goods/Cash/2-way Info + Saudi 3-continent Vision 2030 edge."
+          "ans": 0,
+          "rationale": "SCOR maps every supply chain across Plan, Source, Make, Deliver, and Return steps."
         },
         {
           "id": "R01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #8",
-          "stem": "(R01) Which key lesson point covers: \"SRM (upstream trusted vendors), CRM (downstream loyal buyers), Power × Interest stakeholder tailoring.\"?",
+          "stem": "Which customer focus area sits downstream of a company in SCM?",
           "options": [
-            "Unit 1 SCOR Check",
-            "Unit 3 Global Check",
-            "Seminar Exam Mindset",
-            "Unit 2 SRM/CRM Check"
+            "Port crane slot booking",
+            "CRM for loyal buyers",
+            "SRM for upstream vendors",
+            "Inbound raw steel buying"
           ],
-          "ans": 3,
-          "rationale": "SRM (upstream trusted vendors), CRM (downstream loyal buyers), Power × Interest stakeholder tailoring."
+          "ans": 1,
+          "rationale": "Customer Relationship Management builds loyalty and clear service with downstream buyers."
         },
         {
           "id": "R01_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #9",
-          "stem": "(R01) Which key lesson point covers: \"Chokepoints, Interdependence, Nearshoring, and Total Landed Cost (Product + Freight + Duty + Ins + Risk).\"?",
+          "stem": "Why does Saudi Arabia hold a strong logistics edge under Vision 2030?",
           "options": [
-            "Unit 3 Global Check",
-            "Unit 1 SCOR Check",
-            "Unit 2 SRM/CRM Check",
-            "Seminar Exam Mindset"
+            "It replaces sea freight with air",
+            "It removes all customs rules",
+            "It blocks foreign port carriers",
+            "It links three global continents"
           ],
-          "ans": 0,
-          "rationale": "Chokepoints, Interdependence, Nearshoring, and Total Landed Cost (Product + Freight + Duty + Ins + Risk)."
+          "ans": 3,
+          "rationale": "Saudi Arabia connects Asia, Europe, and Africa across key Red Sea and Gulf routes."
         },
         {
           "id": "R01_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #10",
-          "stem": "(R01) Which key lesson point covers: \"Explain WHY a trade-off fits the exact Saudi business promise!.\"?",
+          "stem": "Which cost belongs inside Total Landed Cost besides item price and freight?",
           "options": [
-            "Unit 1 SCOR Check",
-            "Seminar Exam Mindset",
-            "Unit 2 SRM/CRM Check",
-            "Unit 3 Global Check"
+            "Annual logo design fees",
+            "Customs duty and risk",
+            "Local showroom paint cost",
+            "Office staff break snacks"
           ],
           "ans": 1,
-          "rationale": "Explain WHY a trade-off fits the exact Saudi business promise!"
+          "rationale": "True landed cost includes duty, cargo insurance, and delay risk alongside unit price."
         }
       ],
       "slideRanges": {
@@ -7426,29 +7426,29 @@ export const CURRICULUM = {
           {
             "label": "1. Startup Entering New City (6-mo Test)",
             "opts": [
-              "Public pay-per-pallet storage space",
-              "Owned 40M SAR private mega hub",
-              "Long-term dedicated contract facility"
+              "Use shared public pay-per-pallet space",
+              "Sign long-term fixed contract lease",
+              "Build private owned regional hub"
             ],
             "best": 0
           },
           {
             "label": "2. Counting Method Keeping Docks Open",
             "opts": [
-              "Rotating ABC cycle counting checks",
               "Three-day yearly full shutdown count",
+              "Rotating ABC cycle counting checks",
               "Random shelf checks after complaints"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Worst Lean Waste Spawning Others",
             "opts": [
-              "Making too much stock",
+              "Long truck waiting time",
               "Extra worker walking",
-              "Long truck waiting time"
+              "Making too much stock"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "All Midterm Units 1–6 locked cleanly! Ready for Week 7 Midterm Exam.",
@@ -7477,11 +7477,11 @@ export const CURRICULUM = {
             "spokenStarter": "Balance rent vs. transport.",
             "verifyPrompt": "Peak overflow?",
             "verifyOptions": [
-              "3PL flexible space",
               "New owned facility",
-              "Fixed 10-year lease"
+              "Fixed 10-year lease",
+              "3PL flexible space"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "3PL المرن لمواسم الذروة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7499,8 +7499,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Stay open?",
             "verifyOptions": [
               "Cycle counting",
-              "Annual shutdown",
-              "Spot checking"
+              "Random spot check",
+              "Annual shutdown"
             ],
             "verifyAns": 0,
             "arHint": "الجرد الدوري يبقي المستودع مفتوحاً.",
@@ -7540,11 +7540,11 @@ export const CURRICULUM = {
             "spokenStarter": "Small daily Kaizen beats waiting.",
             "verifyPrompt": "Hardest S?",
             "verifyOptions": [
-              "Sustain",
+              "Shine",
               "Sort",
-              "Shine"
+              "Sustain"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الاستدامة أصعب خطوة في 5S.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7552,11 +7552,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm (Units 1–6 only)!",
         "decisions": [
-          "Count low-value bolts weekly and build extra permanent peak space.",
-          "Use 3PL peak space, ABC counts, Kanban Pull, and 5S Sustain.",
-          "Fix shelf count gaps quickly without asking frontline floor teams."
+          "Fix shelf gaps fast without asking floor team staff.",
+          "Count cheap bolts weekly and build permanent peak space.",
+          "Use 3PL peak space, ABC counts, Kanban Pull, and 5S."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -7585,141 +7585,141 @@ export const CURRICULUM = {
           "id": "R02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #1",
-          "stem": "Merging small inbound loads into 1 full truck =",
+          "stem": "What do you call combining small inbound loads into one full truck?",
           "options": [
-            "Break-bulk",
-            "Consolidation",
-            "Motion",
-            "Defects"
+            "Manual batch picking",
+            "Split break-bulk work",
+            "Load consolidation",
+            "Cross-dock unpacking"
           ],
-          "ans": 1,
-          "rationale": "Cuts per-unit freight bill."
+          "ans": 2,
+          "rationale": "Consolidating small shipments fills truck space and cuts freight cost per unit."
         },
         {
           "id": "R02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #2",
-          "stem": "Best strategy for 2-month Ramadan peak space:",
+          "stem": "Which option best handles a 2-month Ramadan storage spike in Jeddah?",
           "options": [
-            "Build a new owned hub",
-            "Sign a 10-year lease",
             "Flexible 3PL overflow",
-            "Cap customer orders"
+            "Ten-year fixed lease",
+            "Reject excess orders",
+            "New owned warehouse"
           ],
-          "ans": 2,
-          "rationale": "Avoids fixed idle rent."
+          "ans": 0,
+          "rationale": "Short-term 3PL space absorbs seasonal peaks without locking you into idle rent."
         },
         {
           "id": "R02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #3",
-          "stem": "Class A holds ~80% value so gets:",
+          "stem": "Class A items hold about 80% of stock value. How should teams count them?",
           "options": [
-            "Annual physical count",
-            "Visual two-bin check",
-            "Random spot audit",
+            "Random seasonal checks",
+            "Yearly full wall counts",
+            "Simple visual bin checks",
             "Frequent cycle counts"
           ],
           "ans": 3,
-          "rationale": "High-value focus saves cash."
+          "rationale": "Regular cycle counts protect high-value Class A stock without halting daily work."
         },
         {
           "id": "R02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #4",
-          "stem": "Excess human searching & walking =",
+          "stem": "Which Lean waste happens when workers walk far to search for tools?",
           "options": [
-            "Motion waste",
-            "Transport waste",
-            "Overproduction",
-            "Defects"
+            "Extra motion waste",
+            "Long wait queue time",
+            "Road transport waste",
+            "Hidden rework defects"
           ],
           "ans": 0,
-          "rationale": "Fix with 5S Set in order."
+          "rationale": "Motion waste tracks wasted human movement and improves quickly with 5S Set in Order."
         },
         {
           "id": "R02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #5",
-          "stem": "Visual card signaling refill ONLY when used =",
+          "stem": "What visual card tells a team to refill stock only after use?",
           "options": [
-            "Push guess",
-            "Kanban pull",
-            "Pareto",
-            "SCOR"
+            "Pareto ranking chart",
+            "Kanban pull signal",
+            "Fixed reorder batch",
+            "Annual push forecast"
           ],
           "ans": 1,
-          "rationale": "Eliminates overstocking."
+          "rationale": "Kanban pulls replacement stock based on real use, stopping excess inventory buildup."
         },
         {
           "id": "R02_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #6",
-          "stem": "5th S keeping workplace tidy permanently:",
+          "stem": "Which final 5S step keeps a tidy warehouse habit going every day?",
           "options": [
-            "Sort",
-            "Shine",
-            "Sustain",
-            "Set"
+            "Standardize lane tape",
+            "Sort old scrap items",
+            "Sustain daily habit",
+            "Shine floors and bins"
           ],
           "ans": 2,
-          "rationale": "Daily 2-min habit audit."
+          "rationale": "Sustain locks all earlier 5S gains through quick daily audits and team habits."
         },
         {
           "id": "R02_Q7",
           "kind": "ROGUE_AI",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #7",
-          "stem": "(R02) Which key lesson point covers: \"1 Central (pooling) vs.\"?",
+          "stem": "When does one central warehouse beat three regional hubs in Saudi Arabia?",
           "options": [
-            "Unit 5 Ops & ABC Check",
-            "Unit 6 Lean Check",
-            "Ready for Week 7 Midterm",
-            "Unit 4 Network Check"
+            "When risk pooling cuts stock",
+            "When items are very heavy bulk",
+            "When buyers need 1-hour drops",
+            "When customs split each city"
           ],
-          "ans": 3,
-          "rationale": "1 Central (pooling) vs. 3 Regional (JED/RYD/DMM speed); Private vs. Public vs. 3PL; Consolidation vs. Break-Bulk."
+          "ans": 0,
+          "rationale": "One central hub pools demand across cities so total safety stock stays lower."
         },
         {
           "id": "R02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #8",
-          "stem": "(R02) Which key lesson point covers: \"97% sweet spot > blind 99.\"?",
+          "stem": "Why do smart planners target a 97% service level instead of 99.99%?",
           "options": [
-            "Unit 5 Ops & ABC Check",
-            "Unit 4 Network Check",
-            "Unit 6 Lean Check",
-            "Ready for Week 7 Midterm"
+            "WMS blocks extra bin entries",
+            "Trucks refuse higher fill rates",
+            "Safety stock costs spike sharply",
+            "Buyers reject faster delivery"
           ],
-          "ans": 0,
-          "rationale": "97% sweet spot > blind 99.99%; KSA heat/night loading; ABC 80/20 value; Cycle count stays open."
+          "ans": 2,
+          "rationale": "Chasing the final 3% requires huge buffer stock that ties up warehouse cash."
         },
         {
           "id": "R02_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #9",
-          "stem": "(R02) Which key lesson point covers: \"TIMWOODS (Overproduction worst; Transport = cargo, Motion = human); 5S (Sustain hardest); Kanban pull; Kaizen small wins.\"?",
+          "stem": "How does cycle counting beat a full annual physical shutdown?",
           "options": [
-            "Unit 4 Network Check",
-            "Unit 6 Lean Check",
-            "Unit 5 Ops & ABC Check",
-            "Ready for Week 7 Midterm"
+            "Audits run once a decade",
+            "Daily operations stay open",
+            "All bins stay fully empty",
+            "Staff skip barcode scans"
           ],
           "ans": 1,
-          "rationale": "TIMWOODS (Overproduction worst; Transport = cargo, Motion = human); 5S (Sustain hardest); Kanban pull; Kaizen small wins."
+          "rationale": "Cycle counts check small item groups continuously while the hub keeps shipping."
         },
         {
           "id": "R02_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Midterm Revision 2 — Units 4–6 (pp. 48–87) • ROUND #10",
-          "stem": "(R02) Which key lesson point covers: \"Combine real Saudi cases with crisp trade-off explanations on every essay/SAQ!.\"?",
+          "stem": "Which Lean practice uses small daily team ideas to cut waste steadily?",
           "options": [
-            "Unit 4 Network Check",
-            "Unit 5 Ops & ABC Check",
-            "Ready for Week 7 Midterm",
-            "Unit 6 Lean Check"
+            "Pure push batch buying",
+            "Large annual IT overhaul",
+            "Fixed safety buffer boost",
+            "Kaizen steady improvement"
           ],
-          "ans": 2,
-          "rationale": "Combine real Saudi cases with crisp trade-off explanations on every essay/SAQ!"
+          "ans": 3,
+          "rationale": "Kaizen builds lasting gains through frequent, low-cost improvements by frontline teams."
         }
       ],
       "slideRanges": {
@@ -7885,20 +7885,20 @@ export const CURRICULUM = {
           {
             "label": "1. First Move Before Changing Printers",
             "opts": [
-              "Define problem and measure defect data",
               "Replace twenty label printers right away",
-              "Add extra checks at packing tables"
+              "Add extra checks at packing tables",
+              "Define problem and measure defect data"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "2. Proving True Root Cause",
             "opts": [
+              "Test a new label roll on Monday",
               "Check defect data by shift and unit",
-              "Follow the most senior staff opinion",
-              "Test a new label roll on Monday"
+              "Follow the most senior staff opinion"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Keeping Fixes Alive After Project Ends",
@@ -7936,11 +7936,11 @@ export const CURRICULUM = {
             "spokenStarter": "Customers hate unpredictable 1–7 day variation.",
             "verifyPrompt": "Key problem?",
             "verifyOptions": [
-              "Wide 1-7 day swings",
-              "High average speed",
-              "Short order volume"
+              "High average speeds",
+              "1-7 day lead swings",
+              "Low order volumes"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "التباين الكبير (1–7 أيام) يزعج العملاء.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7957,11 +7957,11 @@ export const CURRICULUM = {
             "spokenStarter": "Measured clean baseline BEFORE touching process.",
             "verifyPrompt": "Baseline rule?",
             "verifyOptions": [
+              "Estimate from last year",
               "Measure before fixing",
-              "Improve before counting",
-              "Estimate from last year"
+              "Improve before counting"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "قس البيانات الأساسية قبل اقتراح الحلول.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -7978,7 +7978,7 @@ export const CURRICULUM = {
             "spokenStarter": "Analyze stops blaming innocent drivers.",
             "verifyPrompt": "Root cause?",
             "verifyOptions": [
-              "Unstaffed port gate",
+              "Empty port gate",
               "Slow highway speed",
               "New pallet labels"
             ],
@@ -7999,11 +7999,11 @@ export const CURRICULUM = {
             "spokenStarter": "Control prevents slipping back to old mess.",
             "verifyPrompt": "Why Control?",
             "verifyOptions": [
-              "Keeps gains locked",
-              "Stops sales",
-              "Hides charts"
+              "Logs shift hours",
+              "Tracks sales quota",
+              "Keeps gains steady"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "مرحلة الضبط Control تحافظ على النتيجة للأبد.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8011,9 +8011,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One new manager wants to drop the Control chart after 2 good weeks — keep Control live!",
         "decisions": [
-          "Test quick dock fixes first before recording baseline trip times.",
-          "Follow full DMAIC order using trip data and Control phase checks.",
-          "Track monthly average speed only and skip late outlier trips."
+          "Test quick dock fixes first before recording base times.",
+          "Follow DMAIC order using trip data and Control checks.",
+          "Track monthly average speed only and skip late outliers."
         ],
         "bestDecision": 1
       },
@@ -8044,141 +8044,141 @@ export const CURRICULUM = {
           "id": "L13_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #1",
-          "stem": "Six Sigma’s target defect level per million opportunities:",
+          "stem": "What defect target defines a true Six Sigma process quality level?",
           "options": [
-            "340 defects per million",
-            "34 defects per million",
             "3.4 defects per million",
-            "500 defects per million"
+            "34.5 defects per million",
+            "500 defects per million",
+            "340 defects per million"
           ],
-          "ans": 2,
-          "rationale": "Represents extreme process consistency."
+          "ans": 0,
+          "rationale": "Six Sigma targets 3.4 defects per million opportunities, or 99.9997% accuracy."
         },
         {
           "id": "L13_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #2",
-          "stem": "Why can a \"3-day average\" hide an angry customer problem?",
+          "stem": "Why can a \"3-day average\" delivery still upset many customers?",
           "options": [
-            "Averages exclude weekend log times",
-            "Averages ignore air freight rates",
             "Averages track Class A SKUs only",
-            "Wide 1–7 day swings hurt trust"
+            "Wide 1–7 day swings hurt trust",
+            "Averages skip Friday log entries",
+            "Averages hide sea fuel charges"
           ],
-          "ans": 3,
-          "rationale": "Variation is the true enemy of quality."
+          "ans": 1,
+          "rationale": "Customers feel the unpredictable late spikes that a simple mean completely hides."
         },
         {
           "id": "L13_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #3",
-          "stem": "DMAIC phase collecting exact baseline timestamps & defect rates:",
+          "stem": "Which DMAIC phase gathers clean baseline times and defect counts?",
           "options": [
-            "Measure",
-            "Improve",
-            "Control",
-            "Define"
+            "Control daily progress",
+            "Improve pilot solution",
+            "Measure baseline data",
+            "Define project charter"
           ],
-          "ans": 0,
-          "rationale": "Never fix blind without baseline data."
+          "ans": 2,
+          "rationale": "Measure collects honest starting numbers before anyone proposes a process fix."
         },
         {
           "id": "L13_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #4",
-          "stem": "DMAIC phase proving the TRUE root cause using data:",
+          "stem": "Which DMAIC phase uses data to prove the true root cause?",
           "options": [
-            "Control",
-            "Analyze",
-            "Define",
-            "Improve"
+            "Define customer scope",
+            "Improve tool settings",
+            "Control audit tracking",
+            "Analyze cause patterns"
           ],
-          "ans": 1,
-          "rationale": "Separates real causes from loud opinions."
+          "ans": 3,
+          "rationale": "Analyze tests evidence so teams separate real root causes from loud guesses."
         },
         {
           "id": "L13_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #5",
-          "stem": "DMAIC phase ensuring fixes do NOT slip back months later:",
+          "stem": "Which DMAIC phase stops fixed problems from returning months later?",
           "options": [
-            "Measure",
-            "Define",
-            "Control",
-            "Analyze"
+            "Analyze scatter charts",
+            "Measure cycle baseline",
+            "Control locked habits",
+            "Define problem outline"
           ],
           "ans": 2,
-          "rationale": "SOPs + KPI charts lock improvements permanently."
+          "rationale": "Control uses updated SOPs and live charts to hold improvements steady over time."
         },
         {
           "id": "L13_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #6",
-          "stem": "Jumping straight to \"Improve\" without Measure/Analyze risks:",
+          "stem": "What main risk hits teams that jump straight to \"Improve\" in DMAIC?",
           "options": [
-            "Over-documenting the project charter",
-            "Delaying root-cause team kickoff",
-            "Adding extra manual check sheets",
-            "Spending cash on the wrong fix"
+            "Adding extra tally sheets",
+            "Writing a long project goal",
+            "Checking too much data",
+            "Spending cash on wrong fix"
           ],
           "ans": 3,
-          "rationale": "Facts before action!"
+          "rationale": "Skipping Measure and Analyze leads teams to buy solutions that miss the real cause."
         },
         {
           "id": "L13_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #7",
-          "stem": "(L13) Which key lesson point covers: \"If deliveries average 3 days — arriving anywhere from 1 to 7 days — customers are STILL angry! Lower variation delivers predictable 3±0.\"?",
+          "stem": "Which Saudi sector most needs near-zero Six Sigma defect accuracy?",
           "options": [
-            "Averages Hide Variation",
-            "Six Sigma Defect Target",
-            "Five Key DMAIC Phases",
-            "Avoid Rushing to Improve"
+            "Cold-chain pharma hubs",
+            "Bulk sand transport fleets",
+            "Empty pallet repair sheds",
+            "Low-cost gravel yard depots"
           ],
           "ans": 0,
-          "rationale": "If deliveries average 3 days — arriving anywhere from 1 to 7 days — customers are STILL angry! Lower variation delivers predictable 3±0.2 days."
+          "rationale": "Life-critical medicine cannot tolerate temperature swings or mislabeled deliveries."
         },
         {
           "id": "L13_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #8",
-          "stem": "(L13) Which key lesson point covers: \"Data-driven quality aiming near zero defects: just 3.\"?",
+          "stem": "What does a team deliver during the very first DMAIC step, Define?",
           "options": [
-            "Averages Hide Variation",
-            "Six Sigma Defect Target",
-            "Five Key DMAIC Phases",
-            "Avoid Rushing to Improve"
+            "Full statistical root proof",
+            "Clear problem and target goal",
+            "Final worker audit scorecards",
+            "Updated daily SOP wall signs"
           ],
           "ans": 1,
-          "rationale": "Data-driven quality aiming near zero defects: just 3.4 defects per million opportunities (99.9997% perfect). Example: Vital pharma & airline ops."
+          "rationale": "Define sets project scope, customer pain, and measurable success targets up front."
         },
         {
           "id": "L13_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #9",
-          "stem": "(L13) Which key lesson point covers: \"Define (problem/goal) → Measure (baseline data) → Analyze (root cause) → Improve (test fix) → Control (lock habit & monitor).\"?",
+          "stem": "A depot cuts delivery swing from 1–7 days down to 2.8–3.2 days. What dropped?",
           "options": [
-            "Averages Hide Variation",
-            "Six Sigma Defect Target",
-            "Five Key DMAIC Phases",
-            "Avoid Rushing to Improve"
+            "Total warehouse floor space",
+            "Average shipping transit days",
+            "Annual truck insurance rates",
+            "Delivery process variation"
           ],
-          "ans": 2,
-          "rationale": "Define (problem/goal) → Measure (baseline data) → Analyze (root cause) → Improve (test fix) → Control (lock habit & monitor)."
+          "ans": 3,
+          "rationale": "Narrowing the delivery window lowers variation and makes arrivals reliable."
         },
         {
           "id": "L13_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1 • ROUND #10",
-          "stem": "(L13) Which key lesson point covers: \"Teams that guess solutions before Measuring and Analyzing fix the WRONG problem and waste cash.\"?",
+          "stem": "Which sequence lists all five DMAIC quality phases in the right order?",
           "options": [
-            "Averages Hide Variation",
-            "Six Sigma Defect Target",
-            "Five Key DMAIC Phases",
-            "Avoid Rushing to Improve"
+            "Measure, Define, Improve, Analyze, Control",
+            "Define, Measure, Analyze, Improve, Control",
+            "Analyze, Define, Measure, Improve, Control",
+            "Define, Analyze, Measure, Control, Improve"
           ],
-          "ans": 3,
-          "rationale": "Teams that guess solutions before Measuring and Analyzing fix the WRONG problem and waste cash."
+          "ans": 1,
+          "rationale": "DMAIC runs strictly from problem scope to baseline, cause proof, test fix, and lock-in."
         }
       ],
       "slideRanges": {
@@ -8344,27 +8344,27 @@ export const CURRICULUM = {
           {
             "label": "1. Pick Top 2 Defect Causes (80/20)",
             "opts": [
-              "Pareto Chart tallest bars first",
-              "Pie chart of monthly sales mix",
-              "ABC list of highest value SKUs"
+              "ABC list of highest value SKUs",
+              "Pareto chart ranking top bars",
+              "Pie chart of monthly sales mix"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Brainstorm Root Causes of #1 Bar",
             "opts": [
-              "Fishbone diagram with 6M groups",
               "Control chart with limit lines",
-              "Pareto chart sorted by value"
+              "Pareto chart sorted by value",
+              "Fishbone with 6M cause groups"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Watch Fix Stay Stable Weekly",
             "opts": [
-              "Control Chart with upper/lower limits",
-              "Fishbone diagram of staff ideas",
-              "Check sheet summary sent monthly"
+              "Control chart with limit lines",
+              "Check sheet summary sent monthly",
+              "Fishbone diagram of staff ideas"
             ],
             "best": 0
           }
@@ -8395,11 +8395,11 @@ export const CURRICULUM = {
             "spokenStarter": "85% comes from just 2 causes — ignore tiny 5% for now.",
             "verifyPrompt": "First fix?",
             "verifyOptions": [
-              "Crushed box 65%",
               "Wrong label 15%",
-              "Minor scuff 5%"
+              "Minor scuff 5%",
+              "Crushed box 65%"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "ابدأ بالسبب الأكبر الذي يمثل 65% من الشكاوى.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8416,11 +8416,11 @@ export const CURRICULUM = {
             "spokenStarter": "Fishbone stops jumping to blame just 1 person.",
             "verifyPrompt": "Fishbone groups?",
             "verifyOptions": [
-              "People, machine, method",
-              "Cost, price, revenue",
-              "North, south, east"
+              "Sales, margin, profit",
+              "People, tools, method",
+              "Cost, price, revenue"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "صنف الأسباب عبر الأشخاص والآلات والطرق والمواد.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8437,8 +8437,8 @@ export const CURRICULUM = {
             "spokenStarter": "Points outside UCL/LCL mean stop and investigate NOW.",
             "verifyPrompt": "Above UCL?",
             "verifyOptions": [
-              "Spike — check cause",
-              "Normal daily change",
+              "Spike, check cause",
+              "Normal daily shift",
               "Target goal reached"
             ],
             "verifyAns": 0,
@@ -8459,8 +8459,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Tool order?",
             "verifyOptions": [
               "Pareto, Fishbone, Control",
-              "Control, Pareto, Fishbone",
-              "Fishbone, Control, Pareto"
+              "Fishbone, Control, Pareto",
+              "Control, Pareto, Fishbone"
             ],
             "verifyAns": 0,
             "arHint": "الترتيب: باريتو ثم عظم السمكة ثم خريطة الضبط.",
@@ -8470,11 +8470,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Week 10 shows a single red point above UCL — traced to wet monsoon cardboard batch!",
         "decisions": [
-          "Work on all seven defect types equally during the first week.",
-          "Rank with Pareto, map causes with Fishbone, track with Control.",
-          "Skip check sheets and discuss defects from weekly supervisor memory."
+          "Rank with Pareto, map causes with Fishbone, track limits.",
+          "Skip check sheets and use weekly supervisor memory notes.",
+          "Fix all seven defect types equally during the first week."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -8503,141 +8503,141 @@ export const CURRICULUM = {
           "id": "L14_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #1",
-          "stem": "Which tool ranks defects tallest-to-shortest to find the vital 80/20 causes?",
+          "stem": "Which tool ranks defect bars tallest-to-shortest to show the top 80% causes?",
           "options": [
-            "Fishbone Diagram",
-            "Control Chart",
-            "Check Sheet",
-            "Pareto Chart"
+            "Simple check sheet",
+            "Fishbone cause map",
+            "Pareto bar chart",
+            "Control limit line"
           ],
-          "ans": 3,
-          "rationale": "Helps focus limited budget on biggest wins."
+          "ans": 2,
+          "rationale": "Pareto highlights the vital few defects so teams fix the biggest losses first."
         },
         {
           "id": "L14_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #2",
-          "stem": "Which diagram organizes brainstormed causes into People, Machine, Method, Material?",
+          "stem": "Which visual tree organizes brainstormed 6M causes during root-cause teamwork?",
           "options": [
-            "Fishbone Diagram",
-            "Pareto Chart",
-            "Control Chart",
-            "SCOR Matrix"
+            "Fishbone diagram",
+            "Control chart run",
+            "Pareto chart view",
+            "SCOR process grid"
           ],
           "ans": 0,
-          "rationale": "Structures root-cause teamwork cleanly."
+          "rationale": "The Fishbone (Ishikawa) diagram organizes group brainstorming into clear cause branches."
         },
         {
           "id": "L14_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #3",
-          "stem": "A temperature dot jumps ABOVE the Upper Control Limit (UCL) on a:",
+          "stem": "A cold-room reading jumps above the Upper Control Limit. Which tool flags it?",
           "options": [
-            "Pareto Chart",
-            "Control Chart",
-            "ABC table",
-            "Bill of Lading"
+            "ABC inventory table",
+            "Bill of Lading form",
+            "Pareto defect chart",
+            "Control limit chart"
           ],
-          "ans": 1,
-          "rationale": "Signals abnormal special-cause trouble needing fast check."
+          "ans": 3,
+          "rationale": "Control charts track stability over time and spotlight abnormal special-cause spikes."
         },
         {
           "id": "L14_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #4",
-          "stem": "Which tool feeds clean raw defect counts INTO a Pareto chart?",
+          "stem": "Which basic floor sheet feeds honest defect counts into a Pareto chart?",
           "options": [
-            "Annual KPI scorecard",
-            "Fishbone cause chart",
-            "Simple check sheet tally",
-            "Upper control limit chart"
+            "Simple tally check sheet",
+            "Upper control band chart",
+            "Annual KPI summary slide",
+            "Fishbone root-cause tree"
           ],
-          "ans": 2,
-          "rationale": "Fast frontline marks build honest charts."
+          "ans": 0,
+          "rationale": "Frontline tally sheets record fast, reliable counts that power Pareto analysis."
         },
         {
           "id": "L14_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #5",
-          "stem": "Winning sequence using the 3 QC tools together:",
+          "stem": "Which order uses the three core quality tools together effectively?",
           "options": [
-            "Control → Pareto → Fishbone",
             "Fishbone → Control → Pareto",
-            "Control → Fishbone → Pareto",
-            "Pareto → Fishbone → Control"
+            "Pareto → Fishbone → Control",
+            "Control → Pareto → Fishbone",
+            "Control → Fishbone → Pareto"
           ],
-          "ans": 3,
-          "rationale": "Moves smartly from priority → cause → sustain."
+          "ans": 1,
+          "rationale": "First pick what matters (Pareto), map why (Fishbone), then watch stability (Control)."
         },
         {
           "id": "L14_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #6",
-          "stem": "Why NOT try fixing all 10 tiny complaint types at once?",
+          "stem": "Why should teams avoid fixing all 10 tiny complaint types at the same time?",
           "options": [
-            "Focus budget on the top 80% first",
-            "Small issues always need new ERP",
-            "Pareto charts only list two items",
-            "Control charts block quick edits"
+            "Pareto blocks extra bars",
+            "Charts forbid joint fixes",
+            "Top causes drive most loss",
+            "Small bugs need huge ERPs"
           ],
-          "ans": 0,
-          "rationale": "Focused fixes produce fastest real impact."
+          "ans": 2,
+          "rationale": "Focusing limited cash on the top 20% of causes removes about 80% of defects faster."
         },
         {
           "id": "L14_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #7",
-          "stem": "(L14) Which key lesson point covers: \"Bars ranked tallest-to-shortest + cumulative % line pinpoint the \"vital few\" causes driving ~80% of defects.\"?",
+          "stem": "On a Fishbone diagram, where do you write the main problem statement?",
           "options": [
-            "Fishbone (Ishikawa) Diagram",
-            "Pareto Chart (80/20 Priorities)",
-            "Control Chart (UCL / LCL)",
-            "Using the 3 Tools Together"
+            "At the right-side head box",
+            "Across the upper axis band",
+            "Below the bottom left line",
+            "Inside the chart title bar"
           ],
-          "ans": 1,
-          "rationale": "Bars ranked tallest-to-shortest + cumulative % line pinpoint the \"vital few\" causes driving ~80% of defects. Example: Fix #1 cause first for maximum impact!"
+          "ans": 0,
+          "rationale": "All cause branches feed into the problem effect placed at the fish head."
         },
         {
           "id": "L14_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #8",
-          "stem": "(L14) Which key lesson point covers: \"Team brainstorming map branching off the problem head into categories: People, Process/Method, Machine, Material, Environment, Measurement.\"?",
+          "stem": "What does the cumulative percentage line on a Pareto chart help teams spot?",
           "options": [
-            "Pareto Chart (80/20 Priorities)",
-            "Control Chart (UCL / LCL)",
-            "Fishbone (Ishikawa) Diagram",
-            "Using the 3 Tools Together"
+            "Exact staff break shift lengths",
+            "Daily truck fuel burn totals",
+            "Vital few issues hitting 80%",
+            "Average rack height per aisle"
           ],
           "ans": 2,
-          "rationale": "Team brainstorming map branching off the problem head into categories: People, Process/Method, Machine, Material, Environment, Measurement."
+          "rationale": "The cumulative line shows how fast the biggest few causes add up to 80% of errors."
         },
         {
           "id": "L14_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #9",
-          "stem": "(L14) Which key lesson point covers: \"Time-series line tracking output against Upper and Lower Control Limits.\"?",
+          "stem": "What does a data point outside UCL or LCL on a Control Chart mean?",
           "options": [
-            "Pareto Chart (80/20 Priorities)",
-            "Fishbone (Ishikawa) Diagram",
-            "Using the 3 Tools Together",
-            "Control Chart (UCL / LCL)"
+            "Perfect zero-defect record",
+            "Abnormal special cause hit",
+            "Full warehouse space usage",
+            "Normal random daily noise"
           ],
-          "ans": 3,
-          "rationale": "Time-series line tracking output against Upper and Lower Control Limits. Any point outside limits signals an abnormal \"special cause\" to fix NOW."
+          "ans": 1,
+          "rationale": "Points past control limits signal an unusual shift that needs fast checking now."
         },
         {
           "id": "L14_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1 • ROUND #10",
-          "stem": "(L14) Which key lesson point covers: \"Pareto picks WHAT problem to fix → Fishbone maps WHY it happens → Control Chart watches it stay fixed over time!.\"?",
+          "stem": "After a Fishbone spots poor label glue, which QC tool proves it stays fixed?",
           "options": [
-            "Using the 3 Tools Together",
-            "Pareto Chart (80/20 Priorities)",
-            "Fishbone (Ishikawa) Diagram",
-            "Control Chart (UCL / LCL)"
+            "One-time budget summary",
+            "Blank tally check sheet",
+            "Static SWOT matrix grid",
+            "Control chart checks"
           ],
-          "ans": 0,
-          "rationale": "Pareto picks WHAT problem to fix → Fishbone maps WHY it happens → Control Chart watches it stay fixed over time!"
+          "ans": 3,
+          "rationale": "Ongoing Control Chart tracking confirms defect rates stay inside safe limits."
         }
       ],
       "slideRanges": {
@@ -8805,20 +8805,20 @@ export const CURRICULUM = {
           {
             "label": "2. Outside-Road Carrier Routing & Freight Bill",
             "opts": [
-              "TMS software",
-              "PowerPoint slide",
-              "Whiteboard"
+              "ERP ledger module",
+              "TMS routing suite",
+              "WMS pick platform"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Tamper-Proof Multi-Party Pharma Origin Trail",
             "opts": [
-              "Blockchain shared trust ledger",
-              "Cloud Excel sheet sent weekly",
-              "Internal ERP stock database"
+              "Weekly shared Excel file",
+              "Internal ERP stock table",
+              "Blockchain origin ledger"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Live API bridge eliminated data silos — finance, depot, fleet, and buyers share 1 source of truth!",
@@ -8847,11 +8847,11 @@ export const CURRICULUM = {
             "spokenStarter": "ERP is the central single truth across the firm.",
             "verifyPrompt": "ERP role?",
             "verifyOptions": [
-              "Links core business data",
               "Plans highway truck trips",
+              "Links core business data",
               "Directs bin picking steps"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "نظام ERP يوحّد بيانات الشركة كلها.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8868,11 +8868,11 @@ export const CURRICULUM = {
             "spokenStarter": "WMS owns everything inside the warehouse walls.",
             "verifyPrompt": "WMS scope?",
             "verifyOptions": [
-              "Inside warehouse",
-              "Highway tolls",
-              "Ship engine"
+              "Ocean freight bids",
+              "Highway toll fees",
+              "Inside warehouse"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "WMS يدير كل العمليات داخل المستودع.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8889,11 +8889,11 @@ export const CURRICULUM = {
             "spokenStarter": "TMS owns movement outside the warehouse gate.",
             "verifyPrompt": "TMS scope?",
             "verifyOptions": [
+              "Aisle bin picking",
               "Outside transport",
-              "Aisle racking",
-              "Office payroll"
+              "Office HR payroll"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "TMS يدير النقل والمسارات خارج المستودع.",
             "stretchTrap": "When is Blockchain NOT worth the cost over a normal database?",
             "stretchAns": "Inside one single company that already trusts its own central ERP — Blockchain shines across MULTIPLE external parties."
@@ -8910,11 +8910,11 @@ export const CURRICULUM = {
             "spokenStarter": "Right tool for the exact trust or prediction need.",
             "verifyPrompt": "Blockchain fit?",
             "verifyOptions": [
-              "Shared origin proof",
-              "Internal rack map",
-              "Daily driver route"
+              "Daily driver routing",
+              "Internal rack layout",
+              "Shared origin proof"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "البلوكتشين لمشاركة السجلات الموثوقة بين عدة أطراف.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -8922,11 +8922,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Sales forgets to sync ERP with WMS — 200 items double-sold! Turn ON live API bridge!",
         "decisions": [
-          "Share fourteen separate spreadsheets across teams every Friday morning.",
-          "Link ERP, WMS, and TMS live, add AI, use Blockchain proof.",
-          "Store private office tasks on a shared Blockchain origin ledger."
+          "Share fourteen separate sheets across all teams each Friday.",
+          "Store private office tasks on a shared Blockchain ledger.",
+          "Link ERP, WMS, and TMS live, add AI, use Blockchain."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -8955,141 +8955,141 @@ export const CURRICULUM = {
           "id": "L15_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #1",
-          "stem": "Which software manages receiving, bin slotting & picking INSIDE the warehouse?",
+          "stem": "Which software runs receiving, bin slotting, and picking inside a warehouse?",
           "options": [
-            "WMS",
-            "TMS",
-            "ERP",
-            "CRM"
+            "WMS floor system",
+            "ERP finance core",
+            "TMS road planner",
+            "CRM buyer portal"
           ],
           "ans": 0,
-          "rationale": "Warehouse Management System owns the 4 walls."
+          "rationale": "A Warehouse Management System controls every move inside the four warehouse walls."
         },
         {
           "id": "L15_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #2",
-          "stem": "Which software plans routes, carriers & freight bills OUTSIDE?",
+          "stem": "Which software plans road routes, carriers, and freight bills outside the hub?",
           "options": [
-            "WMS",
-            "TMS",
-            "ERP",
-            "CRM"
+            "ERP payroll core",
+            "TMS route system",
+            "EDI invoice tool",
+            "WMS dock manager"
           ],
           "ans": 1,
-          "rationale": "Transportation Management System owns moves on the road."
+          "rationale": "A Transportation Management System handles shipping moves on roads, rail, and ports."
         },
         {
           "id": "L15_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #3",
-          "stem": "Which platform unites finance, sales, HR & procurement in one database?",
+          "stem": "A Saudi firm wants one shared system for sales, HR, buying, and accounts. Which tool fits?",
           "options": [
-            "WMS",
-            "TMS",
-            "ERP",
-            "EDI"
+            "EDI file bridge",
+            "WMS bin scanner",
+            "ERP core suite",
+            "TMS load router"
           ],
           "ans": 2,
-          "rationale": "Single source of truth stops department silos."
+          "rationale": "ERP gives every department one shared truth, ending messy disconnected spreadsheets."
         },
         {
           "id": "L15_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #4",
-          "stem": "Where does Blockchain add REAL extra value?",
+          "stem": "Where does Blockchain create real value across supply chain partners?",
           "options": [
-            "Single-site payroll shift entry",
-            "Internal warehouse bin slotting",
-            "Basic local truck route maps",
-            "Shared food/pharma origin tracking"
+            "Local rack bin slotting",
+            "Single-hub payroll log",
+            "Daily city van stops",
+            "Multi-party origin tracking"
           ],
           "ans": 3,
-          "rationale": "Tamper-proof ledger across independent partners."
+          "rationale": "Blockchain builds a shared tamper-resistant trail among independent firms and customs."
         },
         {
           "id": "L15_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #5",
-          "stem": "Biggest problem caused by 14 disconnected Excel sheets:",
+          "stem": "What major risk grows when 14 teams track stock in separate Excel files?",
           "options": [
-            "Data silos, typos & double-selling",
-            "Higher software license renewal fees",
-            "Longer staff training on new tools",
-            "Too many automated API alerts"
+            "Extra robot charger power use",
+            "Fast barcode printer wear out",
+            "Data silos and double-selling",
+            "High cloud API alert volume"
           ],
-          "ans": 0,
-          "rationale": "Manual re-typing breeds constant errors."
+          "ans": 2,
+          "rationale": "Manual copy-paste across disconnected files causes typos, delays, and stock mismatches."
         },
         {
           "id": "L15_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #6",
-          "stem": "How do AI tools supercharge an ERP/WMS stack?",
+          "stem": "How do AI analytics strengthen an existing ERP, WMS, and TMS stack?",
           "options": [
-            "Replace physical dock forklifts",
-            "Predict demand spikes & delays",
-            "Remove need for cycle counts",
-            "Handle customs duty payments"
+            "Pay port customs duties",
+            "Drive physical pallet jacks",
+            "Skip yearly physical audits",
+            "Predict demand and delays"
           ],
-          "ans": 1,
-          "rationale": "Moves teams from reactive to predictive."
+          "ans": 3,
+          "rationale": "AI flags likely shortages and port delays early so planners act before stockouts hit."
         },
         {
           "id": "L15_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #7",
-          "stem": "(L15) Which key lesson point covers: \"Enterprise Resource Planning links finance, sales, procurement, HR, and inventory inside ONE single shared database.\"?",
+          "stem": "What connects an ERP, WMS, and TMS so live order data updates instantly?",
           "options": [
-            "WMS & TMS (Execution Arms)",
-            "AI (Forecast & Optimize)",
-            "ERP (The Company Brain)",
-            "Blockchain (Shared Trusted Ledger)"
+            "Automated live API links",
+            "Printed fax dock sheets",
+            "Weekly USB file handoffs",
+            "Manual email status logs"
           ],
-          "ans": 2,
-          "rationale": "Enterprise Resource Planning links finance, sales, procurement, HR, and inventory inside ONE single shared database. Example: Zero manual re-typing between sales & warehouse."
+          "ans": 0,
+          "rationale": "APIs exchange real-time order and inventory updates with zero re-typing delays."
         },
         {
           "id": "L15_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #8",
-          "stem": "(L15) Which key lesson point covers: \"WMS runs inside the 4 walls (receiving, slotting, picking, packing); TMS runs outside on roads/ports (routing, carriers, freight bills).\"?",
+          "stem": "Which cargo type gains most from Blockchain cold-history tracking?",
           "options": [
-            "ERP (The Company Brain)",
-            "AI (Forecast & Optimize)",
-            "Blockchain (Shared Trusted Ledger)",
-            "WMS & TMS (Execution Arms)"
+            "Standard cardboard box rolls",
+            "Halal food and vaccine lots",
+            "Reusable steel pallet stacks",
+            "Bulk desert gravel shipments"
           ],
-          "ans": 3,
-          "rationale": "WMS runs inside the 4 walls (receiving, slotting, picking, packing); TMS runs outside on roads/ports (routing, carriers, freight bills). Example: API links ERP↔WMS↔TMS live!"
+          "ans": 1,
+          "rationale": "Shared proof of origin and temperature protects sensitive food and medicine trust."
         },
         {
           "id": "L15_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #9",
-          "stem": "(L15) Which key lesson point covers: \"AI spots hidden demand spikes, predicts port delays, and automates exception alerts before shortages hit.\"?",
+          "stem": "Why does a single shared ERP database cut errors between sales and warehouse?",
           "options": [
-            "AI (Forecast & Optimize)",
-            "ERP (The Company Brain)",
-            "WMS & TMS (Execution Arms)",
-            "Blockchain (Shared Trusted Ledger)"
+            "Hub staff run bank payroll",
+            "Both skip order approvals",
+            "Sales sets truck lane speeds",
+            "Both teams see live stock"
           ],
-          "ans": 0,
-          "rationale": "AI spots hidden demand spikes, predicts port delays, and automates exception alerts before shortages hit. Example: Aramco/Noon predictive inventory."
+          "ans": 3,
+          "rationale": "When sales and warehouse read one database, nobody sells stock already promised."
         },
         {
           "id": "L15_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2 • ROUND #10",
-          "stem": "(L15) Which key lesson point covers: \"Tamper-resistant multi-party record proving exact origin & cold history across farms, shippers, customs, and buyers.\"?",
+          "stem": "Which AI alert helps a Saudi retail hub prepare before a weekend surge?",
           "options": [
-            "ERP (The Company Brain)",
-            "Blockchain (Shared Trusted Ledger)",
-            "WMS & TMS (Execution Arms)",
-            "AI (Forecast & Optimize)"
+            "Static pallet wrap checklist",
+            "Early spike forecast warning",
+            "Past month invoice archive",
+            "Manual door lock logbook"
           ],
           "ans": 1,
-          "rationale": "Tamper-resistant multi-party record proving exact origin & cold history across farms, shippers, customs, and buyers. Example: Halals/pharma authenticity trail."
+          "rationale": "Predictive AI alerts let teams adjust stock and shifts before the rush hits."
         }
       ],
       "slideRanges": {
@@ -9254,11 +9254,11 @@ export const CURRICULUM = {
           {
             "label": "1. Checking If Client X Is Profitable",
             "opts": [
-              "Count cost-to-serve including rush fees",
-              "Look at total yearly sales volume",
-              "Track average order size only"
+              "Check average monthly order size",
+              "Review total yearly sales volume",
+              "Track cost-to-serve with rush fees"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "2. Computing Fill Rate (910 of 1,000 units)",
@@ -9272,11 +9272,11 @@ export const CURRICULUM = {
           {
             "label": "3. How to Pick Next-Year Targets",
             "opts": [
+              "Copy internal sales growth goals",
               "Compare with top GCC peers",
-              "Repeat last year actual score",
-              "Copy internal sales growth goals"
+              "Repeat last year actual score"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "Cost-to-Serve uncovered tiny rush orders — setting min order size restored profit AND raised Fill Rate to 97%!",
@@ -9326,11 +9326,11 @@ export const CURRICULUM = {
             "spokenStarter": "Cutting internal wait slashes Order Cycle Time.",
             "verifyPrompt": "Benchmark gap?",
             "verifyOptions": [
-              "24 hours slower",
+              "Same peer speed",
               "12 hours faster",
-              "Same peer speed"
+              "24 hours slower"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "المقارنة المرجعية كشفت تأخرنا 24 ساعة عن المنافس.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -9368,11 +9368,11 @@ export const CURRICULUM = {
             "spokenStarter": "Simple visual dashboards drive fast decisions.",
             "verifyPrompt": "Good dashboard?",
             "verifyOptions": [
+              "Yearly PDF summary",
               "5 KPIs with owners",
-              "40 raw data tables",
-              "Yearly PDF summary"
+              "40 raw data tables"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "5 مؤشرات واضحة مع مسؤول لكل مؤشر أحمر.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -9380,11 +9380,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Client X agrees to 2 consolidated weekly drops — saving 45,000 SAR/month instantly!",
         "decisions": [
-          "Report total sales revenue only across sixty detailed data tables.",
-          "Show five clear KPIs: cost-to-serve, cycle time, fill rate, peers.",
-          "Group all clients into one average without checking return costs."
+          "Show five KPIs: cost-to-serve, cycle time, fill, peers.",
+          "Group all clients into one average without return costs.",
+          "Report total sales revenue only across sixty data tables."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -9413,141 +9413,141 @@ export const CURRICULUM = {
           "id": "L16_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #1",
-          "stem": "Total true cost to pick, pack, deliver & service one customer order:",
+          "stem": "Which metric tracks the full cost to pick, pack, ship, and service one buyer?",
           "options": [
-            "Sticker price",
+            "Delivery Lead",
+            "Kaizen Target",
             "Cost-to-Serve",
-            "Lead time",
-            "Kaizen"
+            "Sticker Price"
           ],
-          "ans": 1,
-          "rationale": "Reveals whether big-revenue buyers actually earn profit."
+          "ans": 2,
+          "rationale": "Cost-to-Serve uncovers whether high-sales buyers earn profit after rush fees."
         },
         {
           "id": "L16_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #2",
-          "stem": "Total elapsed time from order received to final customer delivery:",
+          "stem": "Which KPI measures total time from order click to customer door delivery?",
           "options": [
-            "Order Fill Rate",
-            "Cost-to-Serve",
             "Order Cycle Time",
-            "Safety Stock Days"
+            "Safety Stock Days",
+            "Order Fill Rate",
+            "Net Profit Margin"
           ],
-          "ans": 2,
-          "rationale": "Shorter cycle times improve loyalty & working capital."
+          "ans": 0,
+          "rationale": "Shorter, reliable Order Cycle Time boosts buyer loyalty and lowers safety stock."
         },
         {
           "id": "L16_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #3",
-          "stem": "Ordered 500 units, shipped 450 right away from stock. Fill Rate =",
+          "stem": "A depot received orders for 500 units and shipped 450 right away. Fill Rate?",
           "options": [
-            "10%",
-            "100%",
-            "50%",
-            "90%"
+            "50% fill rate",
+            "10% fill rate",
+            "80% fill rate",
+            "90% fill rate"
           ],
           "ans": 3,
-          "rationale": "450 ÷ 500 = 0.90 = 90%."
+          "rationale": "Dividing immediate shipped units by ordered units gives 450 ÷ 500 = 90%."
         },
         {
           "id": "L16_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #4",
-          "stem": "Comparing your KPIs against top industry leaders is:",
+          "stem": "What do you call comparing your KPI scores against top industry leaders?",
           "options": [
-            "Benchmarking",
-            "Overproduction",
-            "Return flow",
-            "5S Shine"
+            "KPI Benchmarking",
+            "Reverse Handling",
+            "Cycle Counting",
+            "Batch Scheduling"
           ],
           "ans": 0,
-          "rationale": "Identifies realistic performance gaps."
+          "rationale": "Benchmarking exposes realistic performance gaps against proven sector standards."
         },
         {
           "id": "L16_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #5",
-          "stem": "A great executive KPI dashboard should be:",
+          "stem": "How should a strong executive KPI dashboard display live warehouse data?",
           "options": [
-            "Dense raw tables per SKU",
-            "Clear visual exception alerts",
-            "Delivery speed metrics alone",
-            "Printed annual summary book"
+            "Printed yearly paper book",
+            "Clear visual red-flag alerts",
+            "Dense raw SKU spreadsheet",
+            "Speed metrics without cost"
           ],
           "ans": 1,
-          "rationale": "Clarity triggers rapid action."
+          "rationale": "Simple visual dashboards spotlight red exceptions so leaders act fast on gaps."
         },
         {
           "id": "L16_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #6",
-          "stem": "Why can a \"VIP\" buyer placing 30 tiny rush orders lose you money?",
+          "stem": "Why can a big-name buyer placing 30 tiny rush orders lose your firm money?",
           "options": [
-            "Fill rate stays at zero percent",
-            "Bulk discounts raise unit price",
-            "High cost-to-serve eats margin",
-            "Cycle time beats target SLA"
+            "Bulk price rebates rise fast",
+            "Fill rate stays near zero",
+            "High cost-to-serve cuts profit",
+            "Cycle time beats service SLA"
           ],
           "ans": 2,
-          "rationale": "Consolidating orders restores profitability."
+          "rationale": "Repeated small rush drops multiply pick, pack, and van fees past order profit."
         },
         {
           "id": "L16_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #7",
-          "stem": "(L16) Which key lesson point covers: \"Total true cost to pick, pack, ship, handle returns, and service ONE customer or channel.\"?",
+          "stem": "Which fix best restores profit on a buyer causing high Cost-to-Serve?",
           "options": [
-            "Order Cycle Time KPI",
-            "Inventory Fill Rate %",
-            "Dashboards & Benchmarks",
-            "True Cost-to-Serve"
+            "Batch orders into set days",
+            "Drop all unit list prices",
+            "Skip barcode scan checks",
+            "Add extra daily air drops"
           ],
-          "ans": 3,
-          "rationale": "Total true cost to pick, pack, ship, handle returns, and service ONE customer or channel. Example: A \"big\" client demanding tiny rush drops may actually lose money!"
+          "ans": 0,
+          "rationale": "Consolidating tiny rush drops into scheduled full deliveries slashes service cost."
         },
         {
           "id": "L16_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #8",
-          "stem": "(L16) Which key lesson point covers: \"Total time from order click to customer door delivery.\"?",
+          "stem": "What happens to needed safety stock when Order Cycle Time shrinks reliably?",
           "options": [
-            "Order Cycle Time KPI",
-            "True Cost-to-Serve",
-            "Inventory Fill Rate %",
-            "Dashboards & Benchmarks"
+            "Backorders jump sharply",
+            "Buffer stock must double",
+            "Safety stock drops lower",
+            "Pallet wrap cost triples"
           ],
-          "ans": 0,
-          "rationale": "Total time from order click to customer door delivery. Shorter, tighter cycle times boost loyalty and cut needed safety stock."
+          "ans": 2,
+          "rationale": "Faster, steady replenishment lets you hold less cash inside backup inventory."
         },
         {
           "id": "L16_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #9",
-          "stem": "(L16) Which key lesson point covers: \"% of ordered units shipped immediately from stock without backorders: (Units Shipped ÷ Units Ordered) × 100.\"?",
+          "stem": "A client orders 1,000 cases and 40 go on backorder. What is the Fill Rate?",
           "options": [
-            "True Cost-to-Serve",
-            "Inventory Fill Rate %",
-            "Order Cycle Time KPI",
-            "Dashboards & Benchmarks"
+            "94% shipped now",
+            "96% shipped now",
+            "92% shipped now",
+            "98% shipped now"
           ],
           "ans": 1,
-          "rationale": "% of ordered units shipped immediately from stock without backorders: (Units Shipped ÷ Units Ordered) × 100. Example: 960/1,000 = 96% Fill Rate."
+          "rationale": "Shipping 960 out of 1,000 ordered cases immediately equals a 96% Fill Rate."
         },
         {
           "id": "L16_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #10",
-          "stem": "(L16) Which key lesson point covers: \"Clean visual dashboards highlight ONLY red targets needing fast action; Benchmarking compares your KPIs fairly against industry leaders to find real gaps.\"?",
+          "stem": "Why do smart ops managers track about 5 balanced KPIs instead of 40 metrics?",
           "options": [
-            "True Cost-to-Serve",
-            "Order Cycle Time KPI",
-            "Dashboards & Benchmarks",
-            "Inventory Fill Rate %"
+            "Buyers hide late drop times",
+            "Dashboards show text only",
+            "Software deletes extra rows",
+            "Teams focus on true drivers"
           ],
-          "ans": 2,
-          "rationale": "Clean visual dashboards highlight ONLY red targets needing fast action; Benchmarking compares your KPIs fairly against industry leaders to find real gaps."
+          "ans": 3,
+          "rationale": "A tight balanced set keeps cost, speed, quality, and stock visible without clutter."
         }
       ],
       "slideRanges": {
@@ -9712,20 +9712,20 @@ export const CURRICULUM = {
           {
             "label": "1. Immediate Crisis Visibility",
             "opts": [
-              "Map Tier-1 and Tier-2 slow points",
               "Track finished goods inside Riyadh only",
+              "Map Tier-1 and Tier-2 slow points",
               "Wait for weekly supplier status emails"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Stopping Single-Source Shutdown",
             "opts": [
-              "Activate approved local backup supplier",
-              "Double order size from main vendor",
-              "Delay deliveries until plant restarts"
+              "Delay drops until plant opens",
+              "Double orders with main vendor",
+              "Activate local backup supplier"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Long-Term Resilience Upgrade",
@@ -9763,9 +9763,9 @@ export const CURRICULUM = {
             "spokenStarter": "Map Tier-2 suppliers to spot hidden single points.",
             "verifyPrompt": "Blind spot?",
             "verifyOptions": [
-              "Hidden Tier-2 vendor",
-              "Truck color",
-              "Office font"
+              "Tier-2 vendor",
+              "Direct Tier-1 buyer",
+              "Local retail store"
             ],
             "verifyAns": 0,
             "arHint": "توقف مورد الدرجة الثانية عطّل الإنتاج فجأة.",
@@ -9784,11 +9784,11 @@ export const CURRICULUM = {
             "spokenStarter": "Demand shocks hit just as hard as supply stops.",
             "verifyPrompt": "Buffer rule?",
             "verifyOptions": [
-              "Buffer on key A-items",
+              "Extra buffer on C-items",
               "Zero stock on all items",
-              "Extra buffer on C-items"
+              "Buffer on key A-items"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "مخزون الأمان المستهدف يحمي الأصناف الحرجة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -9805,11 +9805,11 @@ export const CURRICULUM = {
             "spokenStarter": "Active dual-sourcing scales far faster than cold search.",
             "verifyPrompt": "Best split?",
             "verifyOptions": [
-              "70% global, 30% local",
-              "100% single country",
-              "100% spot buying"
+              "100% single region",
+              "70/30 global-local",
+              "100% spot purchases"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "تقسيم التوريد يتيح التوسع السريع وقت الأزمة.",
             "stretchTrap": "What is a \"Tier-2 supplier\" and why did COVID-19 make firms map them?",
             "stretchAns": "Your supplier’s supplier! Even if Tier-1 looks fine, one halted Tier-2 raw-part plant stops everything."
@@ -9826,11 +9826,11 @@ export const CURRICULUM = {
             "spokenStarter": "Turn crisis lessons into permanent strength.",
             "verifyPrompt": "True resilience?",
             "verifyOptions": [
-              "Recover fast after shocks",
-              "Cut all safety buffers",
-              "Keep one cheap vendor"
+              "Keep one cheap vendor",
+              "Fast shock recovery",
+              "Cut all safety buffers"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "المرونة الحقيقية تعني تعافياً أسرع وأقوى.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -9838,9 +9838,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Air cargo fees jump 5× — local Riyadh backup saves 1.2M SAR in emergency flights!",
         "decisions": [
-          "Return to one low-cost vendor with zero stock to save 2%.",
-          "Map Tier-1/2 links, split 70/30 sources, hold key safety stock.",
-          "Keep full extra stock on every item without adding second sources."
+          "Use one cheap vendor with zero stock to save 2%.",
+          "Map Tier-1/2 links, split 70/30, hold key safety stock.",
+          "Keep extra stock on every item without backup suppliers."
         ],
         "bestDecision": 1
       },
@@ -9871,141 +9871,141 @@ export const CURRICULUM = {
           "id": "L17_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
-          "stem": "Ability to absorb disruption and recover quickly/stronger:",
+          "stem": "What term describes absorbing a shock and recovering quickly and stronger?",
           "options": [
-            "Overproduction",
-            "Defects",
-            "Resilience",
-            "Static push"
+            "Supply chain resilience",
+            "Low-cost offshore push",
+            "Static inventory buffer",
+            "Bulk batch scheduling"
           ],
-          "ans": 2,
-          "rationale": "Core goal of modern SCRM."
+          "ans": 0,
+          "rationale": "Resilience keeps goods flowing despite sudden port, vendor, or demand shocks."
         },
         {
           "id": "L17_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
-          "stem": "Buying critical parts from 2+ qualified vendors is:",
+          "stem": "What strategy buys critical parts from two or more vetted suppliers?",
           "options": [
-            "Single-sourcing",
-            "Consolidation",
-            "Overprocessing",
-            "Multi-sourcing"
+            "One-plant bulk buy",
+            "Multi-sourcing plan",
+            "Single-vendor lock",
+            "Spot market panic"
           ],
-          "ans": 3,
-          "rationale": "Eliminates single points of failure."
+          "ans": 1,
+          "rationale": "Multi-sourcing prevents one vendor shutdown from stopping your whole line."
         },
         {
           "id": "L17_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
-          "stem": "Your direct supplier’s own raw-material supplier is called:",
+          "stem": "What is the correct name for your direct supplier’s own raw-material vendor?",
           "options": [
+            "End retail buyer",
+            "Local 3PL fleet",
             "Tier-2 supplier",
-            "Tier-1 vendor",
-            "Direct buyer",
-            "3PL carrier"
+            "Tier-1 supplier"
           ],
-          "ans": 0,
-          "rationale": "Hidden Tier-2 halts stop Tier-1 plants silently."
+          "ans": 2,
+          "rationale": "Hidden Tier-2 shortages silently stall Tier-1 factories if you never map them."
         },
         {
           "id": "L17_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
-          "stem": "Core global lesson taught by COVID-19 supply shocks:",
+          "stem": "What core lesson did COVID-19 teach global supply chain leaders?",
           "options": [
-            "Hold large buffers on every SKU",
-            "Zero-buffer JIT breaks under shocks",
-            "Source all parts from one plant",
-            "Keep Tier-2 suppliers off maps"
+            "Hide Tier-2 vendor risk maps",
+            "Huge stock on every SKU",
+            "One cheap supplier for parts",
+            "Lean JIT breaks in crises"
           ],
-          "ans": 1,
-          "rationale": "Balance Lean cost with targeted resilience."
+          "ans": 3,
+          "rationale": "Pure zero-buffer JIT fails in crises; smart firms pair Lean with targeted buffers."
         },
         {
           "id": "L17_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
-          "stem": "Relying 100% on ONE factory for a vital heart valve creates:",
+          "stem": "What risk appears when 100% of a vital medical valve comes from one plant?",
           "options": [
-            "Strong Strategic Fit",
             "Continuous Kaizen Gain",
+            "Strong Strategic Fit",
             "Single Point of Failure",
-            "Circular Loop Design"
+            "Circular Recovery Loop"
           ],
           "ans": 2,
-          "rationale": "One fire or border block kills 100% supply."
+          "rationale": "If that single factory closes, total supply stops instantly with zero fallback."
         },
         {
           "id": "L17_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
-          "stem": "Active 70/30 dual-sourcing beats cold emergency vendor hunting because:",
+          "stem": "Why does active 70/30 dual-sourcing beat hunting for a backup during a crisis?",
           "options": [
-            "Unit price drops below zero",
-            "No quality audits are needed",
-            "Lead time falls to one hour",
-            "Backup is vetted & contracted"
+            "Quality audits end completely",
+            "Transit takes just one hour",
+            "Unit cost drops near zero",
+            "Backup is vetted and ready"
           ],
           "ans": 3,
-          "rationale": "Zero scrambling during crises!"
+          "rationale": "An active second vendor already holds contracts, quality checks, and capacity."
         },
         {
           "id": "L17_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #7",
-          "stem": "(L17) Which key lesson point covers: \"Supply (vendor halt), Demand (panic surge), Operational (fire/IT outage), and External/Macro (pandemic, war, canal block, flood).\"?",
+          "stem": "A Red Sea canal closure delays inbound ships. Which SCRM risk type is that?",
           "options": [
-            "4 SCRM Risk Categories",
-            "Single Point of Failure",
-            "3 Resilience Pillars",
-            "Core COVID-19 Lesson"
+            "External macro risk",
+            "Rack layout risk",
+            "Internal shift risk",
+            "Demand surge risk"
           ],
           "ans": 0,
-          "rationale": "Supply (vendor halt), Demand (panic surge), Operational (fire/IT outage), and External/Macro (pandemic, war, canal block, flood)."
+          "rationale": "Geopolitical shocks, pandemics, floods, and canal blocks are external macro risks."
         },
         {
           "id": "L17_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #8",
-          "stem": "(L17) Which key lesson point covers: \"Any ONE supplier, port, chip, or factory whose failure stops your whole business.\"?",
+          "stem": "Which three pillars build strong supply chain resilience before a crisis?",
           "options": [
-            "4 SCRM Risk Categories",
-            "Single Point of Failure",
-            "3 Resilience Pillars",
-            "Core COVID-19 Lesson"
+            "Bulk, static, single-plant",
+            "Visibility, redundancy, agility",
+            "Speed, secrecy, single-sourcing",
+            "Manual, slow, disconnected"
           ],
           "ans": 1,
-          "rationale": "Any ONE supplier, port, chip, or factory whose failure stops your whole business. Example: Sole overseas valve supplier closing 6 weeks."
+          "rationale": "Mapping Tier-2 risks, keeping backups, and pivoting fast form resilient chains."
         },
         {
           "id": "L17_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #9",
-          "stem": "(L17) Which key lesson point covers: \"1) Visibility (see Tier-1 & Tier-2 risks early), 2) Redundancy/Multi-Sourcing (backup vendors + smart buffer), 3) Agility (pivot fast).\"?",
+          "stem": "A panic buying wave empties retail shelves overnight. Which risk type hit?",
           "options": [
-            "4 SCRM Risk Categories",
-            "Single Point of Failure",
-            "3 Resilience Pillars",
-            "Core COVID-19 Lesson"
+            "Tier-2 resin halt",
+            "Customs rule shift",
+            "Plant fire hazard",
+            "Sudden demand risk"
           ],
-          "ans": 2,
-          "rationale": "1) Visibility (see Tier-1 & Tier-2 risks early), 2) Redundancy/Multi-Sourcing (backup vendors + smart buffer), 3) Agility (pivot fast)."
+          "ans": 3,
+          "rationale": "Demand risk arises when buyer orders jump or drop far beyond planned forecasts."
         },
         {
           "id": "L17_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1 • ROUND #10",
-          "stem": "(L17) Which key lesson point covers: \"Ultra-thin pure Just-in-Time broke worldwide during lockdowns; smart firms now balance Lean efficiency with targeted resilience buffers.\"?",
+          "stem": "Which action boosts Tier-2 visibility so disruptions never surprise your hub?",
           "options": [
-            "4 SCRM Risk Categories",
-            "Single Point of Failure",
-            "3 Resilience Pillars",
-            "Core COVID-19 Lesson"
+            "Hide lead times from sales",
+            "Map sub-tier supplier links",
+            "Cut Tier-1 quality audits",
+            "Switch to yearly sea orders"
           ],
-          "ans": 3,
-          "rationale": "Ultra-thin pure Just-in-Time broke worldwide during lockdowns; smart firms now balance Lean efficiency with targeted resilience buffers."
+          "ans": 1,
+          "rationale": "Knowing where Tier-1 buys its raw inputs reveals hidden bottlenecks early."
         }
       ],
       "slideRanges": {
@@ -10184,11 +10184,11 @@ export const CURRICULUM = {
           {
             "label": "1. Circular Packaging Upgrade",
             "opts": [
-              "Reusable crate loop and recycled mailers",
+              "Thick single-use export carton boxes",
               "Thicker one-way plastic stretch wrap",
-              "Double-wall single-use export boxes"
+              "Reusable crates and recycled mailers"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "2. Social & Governance (\"S\" + \"G\")",
@@ -10202,11 +10202,11 @@ export const CURRICULUM = {
           {
             "label": "3. Profit + Planet Shared Win",
             "opts": [
+              "One-way diesel trucks running half full",
               "Rail shift, full backhauls, solar roof",
-              "Fast air freight for heavy pallets",
-              "One-way diesel trucks running half full"
+              "Fast air freight for heavy pallets"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "goodOutcome": "All 3 TBL pillars aligned cleanly — resilient, profitable, green, and Vision 2030 ready!",
@@ -10256,11 +10256,11 @@ export const CURRICULUM = {
             "spokenStarter": "Circular Economy replaces throwaway trash.",
             "verifyPrompt": "Circular move?",
             "verifyOptions": [
-              "Reusable crate loop",
+              "Extra shrink wrap",
               "One-way export box",
-              "Extra shrink wrap"
+              "Reusable crates"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الاقتصاد الدائري يعتمد إعادة الاستخدام والتدوير.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -10277,11 +10277,11 @@ export const CURRICULUM = {
             "spokenStarter": "Safe skilled staff drive loyalty and quality.",
             "verifyPrompt": "Social win?",
             "verifyOptions": [
-              "Safety and job skills",
               "Longer noon shifts",
-              "Lower unit wages"
+              "Lower hourly wages",
+              "Safety and skills"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "سلامة الموظفين وتدريبهم محور أساسي في ESG.",
             "stretchTrap": "What is \"Greenwashing\" and why does honest ESG Governance prevent it?",
             "stretchAns": "Making fake green claims without real measured CO2/waste data — honest audits destroy greenwashing!"
@@ -10298,11 +10298,11 @@ export const CURRICULUM = {
             "spokenStarter": "Governance builds investor & public trust.",
             "verifyPrompt": "G pillar?",
             "verifyOptions": [
+              "Lower unit pricing",
               "Open honest audits",
-              "Fast fuel savings",
-              "Low unit prices"
+              "Faster fuel savings"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الحوكمة الشفافة والأخلاقية تبني ثقة المستثمرين.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -10310,11 +10310,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Major global customer demands verified ESG report to sign 5-year export deal!",
         "decisions": [
-          "Focus on short-term profit margins and review green goals next year.",
-          "Balance Profit, Planet, and People with open honest ESG audits.",
-          "Publish general green goals without adding verified emissions numbers."
+          "Publish broad green goals without any verified carbon data.",
+          "Focus on short-term profit; review green goals next year.",
+          "Balance Profit, Planet, and People with honest ESG audits."
         ],
-        "bestDecision": 1
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -10343,141 +10343,141 @@ export const CURRICULUM = {
           "id": "L18_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #1",
-          "stem": "The 3 pillars of Triple Bottom Line (TBL) are:",
+          "stem": "Which three pillars make up the Triple Bottom Line (TBL) framework?",
           "options": [
-            "Plan, Source, and Make",
-            "Cost, Speed, and Quality",
-            "Lean, Agile, and Hybrid",
-            "Profit, Planet, & People"
+            "Cost, Speed, and Capacity",
+            "Plan, Source, and Deliver",
+            "Profit, Planet, and People",
+            "Lean, Agile, and Hybrid"
           ],
-          "ans": 3,
-          "rationale": "Balanced economic, environmental, and social success."
+          "ans": 2,
+          "rationale": "TBL measures economic profit alongside low environmental impact and fair worker care."
         },
         {
           "id": "L18_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #2",
-          "stem": "In ESG, the letter \"G\" stands for:",
+          "stem": "In ESG reporting, what does the letter \"G\" stand for in logistics?",
           "options": [
-            "Governance & audit ethics",
-            "Global green shipping",
-            "Growth in unit margin",
-            "Grid energy efficiency"
+            "Governance and ethics",
+            "Gross margin growth",
+            "Grid solar charging",
+            "Green freight routing"
           ],
           "ans": 0,
-          "rationale": "Builds honest investor and regulator trust."
+          "rationale": "Governance covers honest audits, ethics, transparency, and anti-corruption rules."
         },
         {
           "id": "L18_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #3",
-          "stem": "Replacing single-use throwaway cartons with returnable crate loops =",
+          "stem": "Replacing one-way cartons with returnable crate loops builds which model?",
           "options": [
-            "Linear Take-Make-Trash",
-            "Circular Economy Loop",
-            "Push Batch Production",
-            "Traditional Bulk Buy"
+            "Spot single-use buy",
+            "Linear take-make-dump",
+            "Bulk push scheduling",
+            "Circular Economy loop"
           ],
-          "ans": 1,
-          "rationale": "Eliminates waste continuously."
+          "ans": 3,
+          "rationale": "Circular loops reuse, repair, and recycle packaging instead of sending it to landfill."
         },
         {
           "id": "L18_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #4",
-          "stem": "Example of the Social (\"S\") pillar inside ESG:",
+          "stem": "Which action best represents the Social (\"S\") pillar inside ESG?",
           "options": [
-            "Lower fuel CO2 per ton-km",
-            "Clean supplier audit books",
-            "Safe shifts & staff training",
-            "Reusable plastic crate loops"
+            "Safe shifts and staff training",
+            "Transparent tax audit ledgers",
+            "Lower truck CO2 per ton-km",
+            "Returnable plastic crate loops"
           ],
-          "ans": 2,
-          "rationale": "Protects & develops people."
+          "ans": 0,
+          "rationale": "The Social pillar protects worker safety, fairness, and practical skill growth."
         },
         {
           "id": "L18_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #5",
-          "stem": "Making fake \"eco-friendly\" claims without real measured data =",
+          "stem": "What term describes fake \"green\" claims unsupported by real measured data?",
           "options": [
-            "Benchmarking",
-            "Risk pooling",
-            "Kanban",
-            "Greenwashing"
+            "Risk pooling setup",
+            "Greenwashing claim",
+            "Carbon offset plan",
+            "Benchmarking study"
           ],
-          "ans": 3,
-          "rationale": "Honest measured CO2 KPIs defeat greenwashing."
+          "ans": 1,
+          "rationale": "Measured carbon and waste KPIs protect customers and expose empty greenwashing."
         },
         {
           "id": "L18_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #6",
-          "stem": "Best double-win hitting BOTH Profit AND Planet:",
+          "stem": "Which move wins both Profit and Planet at the same time in freight?",
           "options": [
+            "Foam wraps for short trips",
+            "Air express for bulk sand",
             "Backhauls cut fuel and CO2",
-            "Express air for bulk cargo",
-            "Half-full daily van trips",
-            "Single-use foam crate packs"
+            "Half-empty daily van runs"
           ],
-          "ans": 0,
-          "rationale": "Efficiency funds sustainability!"
+          "ans": 2,
+          "rationale": "Filling empty return trucks cuts diesel cost and lowers emissions together."
         },
         {
           "id": "L18_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #7",
-          "stem": "(L18) Which key lesson point covers: \"Success = Profit (Economic health) + Planet (low CO2 & waste) + People (safe, fair, skilled workforce).\"?",
+          "stem": "Which logistics practice fits the Environmental (\"E\") pillar of ESG?",
           "options": [
-            "ESG Standards Explained",
-            "Triple Bottom Line (3 Ps)",
-            "Circular Economy vs. Take-Make-Trash",
-            "Saudi Capstone Focus (Unit 11)"
+            "Cutting hub water and CO2",
+            "Running board ethic votes",
+            "Adding worker bonus pay",
+            "Signing fair vendor terms"
           ],
-          "ans": 1,
-          "rationale": "Success = Profit (Economic health) + Planet (low CO2 & waste) + People (safe, fair, skilled workforce). Example: EV vans + backhauls win Profit & Planet!"
+          "ans": 0,
+          "rationale": "Environmental metrics track carbon emissions, energy, water use, and packaging waste."
         },
         {
           "id": "L18_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #8",
-          "stem": "(L18) Which key lesson point covers: \"E = Environmental (carbon/water/waste), S = Social (worker safety/training/fairness), G = Governance (honest ethics, transparent audits, zero corruption).\"?",
+          "stem": "Why does a linear \"take-make-trash\" chain raise long-term supply costs?",
           "options": [
-            "Triple Bottom Line (3 Ps)",
-            "Circular Economy vs. Take-Make-Trash",
-            "ESG Standards Explained",
-            "Saudi Capstone Focus (Unit 11)"
+            "It cuts landfill disposal bills",
+            "It boosts pallet reuse rates",
+            "It wastes material and fees",
+            "It speeds crate return loops"
           ],
           "ans": 2,
-          "rationale": "E = Environmental (carbon/water/waste), S = Social (worker safety/training/fairness), G = Governance (honest ethics, transparent audits, zero corruption)."
+          "rationale": "Buying new single-use cartons constantly increases material spend and disposal costs."
         },
         {
           "id": "L18_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #9",
-          "stem": "(L18) Which key lesson point covers: \"Replace single-use throwaway cartons with repairable pallets, returnable crates, and recycled packaging loops.\"?",
+          "stem": "Which Vision 2030 city delivery move supports lower urban emissions?",
           "options": [
-            "Triple Bottom Line (3 Ps)",
-            "ESG Standards Explained",
-            "Saudi Capstone Focus (Unit 11)",
-            "Circular Economy vs. Take-Make-Trash"
+            "Half-full oversized box trucks",
+            "Electric vans on city loops",
+            "Old diesel trucks left idling",
+            "Extra solo rush van deliveries"
           ],
-          "ans": 3,
-          "rationale": "Replace single-use throwaway cartons with repairable pallets, returnable crates, and recycled packaging loops. Example: Closed-loop farm crates."
+          "ans": 1,
+          "rationale": "Electric vans cut tailpipe emissions and fuel expense across dense city routes."
         },
         {
           "id": "L18_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11 (pp. 136–149) • CLO 3.1 • ROUND #10",
-          "stem": "(L18) Which key lesson point covers: \"Design a resilient AND sustainable supply chain for 1 real Saudi firm balancing KPIs, multi-sourcing, and Vision 2030 Green goals.\"?",
+          "stem": "What proves a green packaging switch is genuine and not greenwashing?",
           "options": [
-            "Saudi Capstone Focus (Unit 11)",
-            "Triple Bottom Line (3 Ps)",
-            "ESG Standards Explained",
-            "Circular Economy vs. Take-Make-Trash"
+            "Vague eco slogan on bills",
+            "Bright green box logo tape",
+            "Short social media banner",
+            "Audited waste and CO2 data"
           ],
-          "ans": 0,
-          "rationale": "Design a resilient AND sustainable supply chain for 1 real Saudi firm balancing KPIs, multi-sourcing, and Vision 2030 Green goals."
+          "ans": 3,
+          "rationale": "Third-party verified metrics confirm real reductions rather than marketing claims."
         }
       ],
       "slideRanges": {
@@ -10652,20 +10652,20 @@ export const CURRICULUM = {
           {
             "label": "2. Multi-Party Tamper-Proof Food Origin",
             "opts": [
-              "Blockchain shared origin ledger",
-              "Editable team CSV file weekly",
-              "Internal warehouse WMS notes"
+              "Internal warehouse WMS records",
+              "Blockchain origin audit ledger",
+              "Weekly shared CSV spreadsheet"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. 460 Shipped / 500 Ordered Fill Rate",
             "opts": [
-              "92% Fill Rate",
               "100% Fill Rate",
-              "8% Fill Rate"
+              "8% Fill Rate",
+              "92% Fill Rate"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "Units 7–9 locked tightly! Ready for Strategy, Risk & TBL revision.",
@@ -10696,7 +10696,7 @@ export const CURRICULUM = {
             "verifyOptions": [
               "D-M-A-I-C",
               "I-M-A-D-C",
-              "Guess"
+              "D-A-M-C-I"
             ],
             "verifyAns": 0,
             "arHint": "التزم بترتيب DMAIC الصحيح.",
@@ -10716,8 +10716,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Time chart?",
             "verifyOptions": [
               "Control Chart",
-              "Pareto Chart",
-              "ABC Grouping"
+              "ABC Grouping",
+              "Pareto Chart"
             ],
             "verifyAns": 0,
             "arHint": "خريطة الضبط تتبع الأداء عبر الزمن.",
@@ -10736,11 +10736,11 @@ export const CURRICULUM = {
             "spokenStarter": "No silos via live APIs.",
             "verifyPrompt": "Outside road?",
             "verifyOptions": [
-              "TMS",
               "WMS",
-              "ERP HR"
+              "TMS",
+              "ERP"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "TMS يدير النقل خارج المستودع.",
             "stretchTrap": "Difference between Cost-to-Serve and Order Cycle Time?",
             "stretchAns": "Cost-to-Serve measures money per order/client; Cycle Time measures total speed from order to door."
@@ -10757,11 +10757,11 @@ export const CURRICULUM = {
             "spokenStarter": "5 crisp KPIs beat 80 charts.",
             "verifyPrompt": "Hidden loss?",
             "verifyOptions": [
-              "High Cost-to-Serve",
-              "High sales",
-              "Low returns"
+              "Low return rates",
+              "High gross sales",
+              "High Cost-to-Serve"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "تكلفة الخدمة العالية تأكل هامش الربح.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -10769,9 +10769,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready to finish Unit 12 Strategic Fit & Final review!",
         "decisions": [
-          "Start fixes before measuring, swap WMS/TMS, track sales totals only.",
-          "Use DMAIC, link ERP/WMS/TMS, track cost-to-serve and fill rate.",
-          "Put internal meeting notes inside a shared Blockchain ledger."
+          "Fix before measuring, swap WMS/TMS, track sales totals.",
+          "Use DMAIC, link ERP/WMS/TMS, track cost and fill rate.",
+          "Put internal shift notes inside a shared Blockchain log."
         ],
         "bestDecision": 1
       },
@@ -10802,141 +10802,141 @@ export const CURRICULUM = {
           "id": "R03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #1",
-          "stem": "Which DMAIC step locks improvements permanently?",
+          "stem": "Which DMAIC phase locks tested improvements into standard daily work?",
           "options": [
-            "Control",
-            "Define",
-            "Measure",
-            "Analyze"
+            "Control step",
+            "Measure step",
+            "Analyze step",
+            "Improve step"
           ],
           "ans": 0,
-          "rationale": "SOPs + charts keep gains alive."
+          "rationale": "Control keeps gains permanent using clear SOPs and live tracking charts."
         },
         {
           "id": "R03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #2",
-          "stem": "Best tool to brainstorm 6M root causes:",
+          "stem": "Which tool best groups team root-cause ideas into 6M categories?",
           "options": [
-            "Pareto",
-            "Fishbone",
-            "TMS",
-            "ERP"
+            "WMS floor grid",
+            "Fishbone chart",
+            "Pareto ranking",
+            "ERP dashboard"
           ],
           "ans": 1,
-          "rationale": "Visual cause-and-effect map."
+          "rationale": "Fishbone maps group causes clearly under People, Method, Machine, and Material."
         },
         {
           "id": "R03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #3",
-          "stem": "System guiding picking inside warehouse:",
+          "stem": "Which IT tool guides staff bin storage and order picking inside the four walls?",
           "options": [
-            "TMS",
-            "CRM",
-            "WMS",
-            "EDI"
+            "EDI box app",
+            "CRM log app",
+            "WMS hub app",
+            "HR desk app"
           ],
           "ans": 2,
-          "rationale": "Four walls ownership."
+          "rationale": "The Warehouse Management System owns daily operations inside the four hub walls."
         },
         {
           "id": "R03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #4",
-          "stem": "950 of 1,000 units shipped immediately → Fill Rate =",
+          "stem": "A depot ships 950 of 1,000 ordered units right away. What is Fill Rate?",
           "options": [
-            "5%",
-            "100%",
-            "50%",
-            "95%"
+            "50% fill rate",
+            "90% fill rate",
+            "5% fill rate",
+            "95% fill rate"
           ],
           "ans": 3,
-          "rationale": "950 ÷ 1,000 = 95%."
+          "rationale": "Immediate Fill Rate equals 950 shipped divided by 1,000 ordered, which is 95%."
         },
         {
           "id": "R03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #5",
-          "stem": "High-revenue buyer with tiny rush drops hits profit via:",
+          "stem": "A high-sales buyer demands tiny rush drops that shrink profit. Which KPI explains why?",
           "options": [
-            "High Cost-to-Serve",
-            "High Fill Rate",
-            "Low Cycle Time",
-            "Daily Kaizen Gain"
+            "Steady stock turn rate",
+            "Strong fill rate score",
+            "High cost-to-serve ratio",
+            "Short cycle time speed"
           ],
-          "ans": 0,
-          "rationale": "Always check client-level cost."
+          "ans": 2,
+          "rationale": "Client-level Cost-to-Serve catches hidden rush expenses that erase sales profit."
         },
         {
           "id": "R03_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #6",
-          "stem": "Best fit for Blockchain:",
+          "stem": "Which use case truly justifies adopting a shared Blockchain network?",
           "options": [
-            "Private single-firm log",
-            "Shared origin trail",
-            "Local bin slot code",
-            "Daily truck route map"
+            "Internal bin slot tag",
+            "Local single-hub log",
+            "Fixed shift time card",
+            "Shared origin trail"
           ],
-          "ans": 1,
-          "rationale": "Trust across independent partners."
+          "ans": 3,
+          "rationale": "Blockchain adds trust when multiple outside firms verify origin and cold history."
         },
         {
           "id": "R03_Q7",
           "kind": "ROGUE_AI",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #7",
-          "stem": "(R03) Which key lesson point covers: \"Shrink variation (3.\"?",
+          "stem": "Which Unit 7 quality target equals 99.9997% defect-free output?",
           "options": [
-            "Unit 8 Digital Check",
-            "Unit 9 KPI Check",
-            "Unit 7 Quality Check",
-            "Non-Cumulative Focus"
+            "3.4 defects per million",
+            "850 defects per million",
+            "240 defects per million",
+            "150 defects per million"
           ],
-          "ans": 2,
-          "rationale": "Shrink variation (3.4/M target); DMAIC order; Pareto (80/20), Fishbone (6M), Control Chart (UCL/LCL)."
+          "ans": 0,
+          "rationale": "Six Sigma sets 3.4 defects per million opportunities as its near-zero benchmark."
         },
         {
           "id": "R03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #8",
-          "stem": "(R03) Which key lesson point covers: \"ERP (brain), WMS (inside 4 walls), TMS (outside road), AI (predict), Blockchain (multi-party origin).\"?",
+          "stem": "Which Unit 8 tool owns route choice, carrier bids, and freight bill audits?",
           "options": [
-            "Unit 7 Quality Check",
-            "Unit 9 KPI Check",
-            "Non-Cumulative Focus",
-            "Unit 8 Digital Check"
+            "ERP payroll module",
+            "TMS carrier system",
+            "WMS picking module",
+            "CRM service ledger"
           ],
-          "ans": 3,
-          "rationale": "ERP (brain), WMS (inside 4 walls), TMS (outside road), AI (predict), Blockchain (multi-party origin)."
+          "ans": 1,
+          "rationale": "Transportation Management Systems optimize outbound moves and carrier costs."
         },
         {
           "id": "R03_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #9",
-          "stem": "(R03) Which key lesson point covers: \"Cost-to-Serve (hidden rush loss), Order Cycle Time (speed), Fill Rate (stock %), Benchmarks & clean 5-KPI boards.\"?",
+          "stem": "Why should Unit 9 executive boards highlight red KPI exceptions first?",
           "options": [
-            "Unit 9 KPI Check",
-            "Unit 7 Quality Check",
-            "Unit 8 Digital Check",
-            "Non-Cumulative Focus"
+            "Staff skip daily bin counts",
+            "Audits stop yearly reports",
+            "Teams hide green numbers",
+            "Managers act fast on gaps"
           ],
-          "ans": 0,
-          "rationale": "Cost-to-Serve (hidden rush loss), Order Cycle Time (speed), Fill Rate (stock %), Benchmarks & clean 5-KPI boards."
+          "ans": 3,
+          "rationale": "Visual exception alerts direct attention straight to targets missing their goal."
         },
         {
           "id": "R03_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Final Revision 1 — Units 7–9 (pp. 88–123) • ROUND #10",
-          "stem": "(R03) Which key lesson point covers: \"Units 7–12 ONLY on Final Exam! Check every tool distinction sharply.\"?",
+          "stem": "Which textbook unit range appears on the SCM215 Final Exam?",
           "options": [
-            "Unit 7 Quality Check",
-            "Non-Cumulative Focus",
-            "Unit 8 Digital Check",
-            "Unit 9 KPI Check"
+            "Units 4–6 topics only",
+            "Units 7–12 topics only",
+            "Units 1–6 topics only",
+            "Units 1–3 topics only"
           ],
           "ans": 1,
-          "rationale": "Units 7–12 ONLY on Final Exam! Check every tool distinction sharply."
+          "rationale": "The Final Exam focuses strictly on post-midterm Units 7 through 12 content."
         }
       ],
       "slideRanges": {
@@ -11115,27 +11115,27 @@ export const CURRICULUM = {
           {
             "label": "1. Basic Staple Rice / Cement Chain",
             "opts": [
+              "Small daily van drops from hubs",
               "Efficient low-cost sea and rail",
-              "Responsive fast air cargo routes",
-              "Small daily van drops from hubs"
+              "Responsive fast air cargo routes"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Trendy Eid Fashion Launch Chain",
             "opts": [
-              "Responsive fast local city hubs",
               "Slow 10-month ocean bulk orders",
-              "Fixed yearly overseas bulk runs"
+              "Fixed yearly overseas bulk runs",
+              "Responsive fast local city hubs"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Resilient Sustainable Capstone Rule",
             "opts": [
               "Multi-sourcing plus honest ESG data",
-              "Zero safety stock plus green slogans",
-              "One cheap vendor plus fast flights"
+              "One cheap vendor plus fast flights",
+              "Zero safety stock plus green slogans"
             ],
             "best": 0
           }
@@ -11166,11 +11166,11 @@ export const CURRICULUM = {
             "spokenStarter": "Match predictable staples to Efficient Lean chains.",
             "verifyPrompt": "Staple fit?",
             "verifyOptions": [
-              "Efficient / Lean",
+              "Agile express",
               "Air charter",
-              "Zero planning"
+              "Efficient lean"
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "السلع المستقرة تناسب السلسلة الكفؤة منخفضة التكلفة.",
             "stretchTrap": "",
             "stretchAns": ""
@@ -11187,9 +11187,9 @@ export const CURRICULUM = {
             "spokenStarter": "Match unpredictable trends to Responsive Agile chains.",
             "verifyPrompt": "Trend fit?",
             "verifyOptions": [
-              "Responsive / Agile",
-              "Slowest 10-mo sea",
-              "No buffer"
+              "Responsive agile",
+              "Lean zero-buffer",
+              "Fixed ocean bulk"
             ],
             "verifyAns": 0,
             "arHint": "السلع المتقلبة تناسب السلسلة المرنة سريعة الاستجابة.",
@@ -11208,11 +11208,11 @@ export const CURRICULUM = {
             "spokenStarter": "Protect Strategic Fit against real-world shocks.",
             "verifyPrompt": "Crisis shield?",
             "verifyOptions": [
-              "Multi-source plus buffer",
               "Single overseas plant",
-              "Zero-stock JIT only"
+              "Dual source + buffer",
+              "Zero-stock JIT model"
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "تعدد المصادر ومخزون الأمان يحميان الاستراتيجية.",
             "stretchTrap": "What is a \"Hybrid\" (Leagile) supply chain?",
             "stretchAns": "Using Efficient Lean bulk upstream for cheap base parts, then Agile Responsive speed downstream near customers!"
@@ -11230,8 +11230,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Capstone win?",
             "verifyOptions": [
               "TBL, fit, and backup",
-              "Low cost only goal",
-              "Fast air only plan"
+              "Fast air only plan",
+              "Low cost only goal"
             ],
             "verifyAns": 0,
             "arHint": "النجاح الكامل يجمع المواءمة والمرونة والاستدامة.",
@@ -11241,11 +11241,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Hybrid decoupling — Efficient bulk up to Riyadh hub, Responsive agile last mile to customers!",
         "decisions": [
-          "Fly low-cost bulk staples and ship fast Eid trends by ocean.",
-          "Match Efficient staples and Responsive trends with backup and TBL.",
-          "Use one slow overseas supply plan for both staple and trend lines."
+          "Match Efficient staples and Responsive trends with TBL.",
+          "Use one slow overseas plan for staples and trends.",
+          "Fly bulk staples; ship trendy Eid lines by ocean."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [],
       "deliverable": {
@@ -11274,141 +11274,141 @@ export const CURRICULUM = {
           "id": "R04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #1",
-          "stem": "Predictable functional staples (rice, salt, cement) fit:",
+          "stem": "Which supply chain model best fits predictable staples like rice and salt?",
           "options": [
-            "Responsive agile supply chain",
-            "Efficient lean supply chain",
             "Express air-bridge network",
+            "Responsive agile hub model",
+            "Efficient lean supply chain",
             "Spot-market rush ordering"
           ],
-          "ans": 1,
-          "rationale": "Lowest cost + steady utilization win."
+          "ans": 2,
+          "rationale": "Predictable staples win with lowest unit cost, full loads, and steady utilization."
         },
         {
           "id": "R04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #2",
-          "stem": "Unpredictable trendy Eid fashion fits:",
+          "stem": "Which supply chain design fits unpredictable, trendy Eid fashion drops?",
           "options": [
-            "Slow 10-month batch push",
-            "Bulk ocean-only sourcing",
             "Responsive agile chain",
-            "Fixed low-flex capacity"
+            "Bulk ocean-only import",
+            "Fixed rigid capacity",
+            "Slow 10-month batch run"
           ],
-          "ans": 2,
-          "rationale": "Speed & adaptability prevent dead stock."
+          "ans": 0,
+          "rationale": "Fast, flexible agile chains prevent both stockouts and leftover seasonal goods."
         },
         {
           "id": "R04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #3",
-          "stem": "Aligning supply chain design to customer Value Proposition =",
+          "stem": "What term describes matching supply chain design to your customer promise?",
           "options": [
-            "Overproduction",
-            "Defects",
-            "Pareto",
+            "Circular Loop",
+            "Safety Buffer",
+            "Pareto Chart",
             "Strategic Fit"
           ],
           "ans": 3,
-          "rationale": "Core Unit 12 rule!"
+          "rationale": "Strategic Fit aligns stock, hubs, and transport directly to customer value goals."
         },
         {
           "id": "R04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #4",
-          "stem": "Using Lean bulk upstream + Agile fast response downstream =",
+          "stem": "Running Lean bulk upstream and Agile fast response downstream is called:",
           "options": [
             "Hybrid Leagile chain",
-            "Single Point Failure",
             "Pure Push Strategy",
+            "Single Point Failure",
             "Linear Trash Model"
           ],
           "ans": 0,
-          "rationale": "Captures low cost AND fast customer reaction."
+          "rationale": "Leagile combines low upstream production cost with rapid downstream customization."
         },
         {
           "id": "R04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #5",
-          "stem": "Broken Strategic Fit example:",
+          "stem": "Which shipping choice clearly breaks Strategic Fit for a low-cost item?",
           "options": [
-            "Rail hauls for bulk iron ore",
-            "Air express for bulk gravel",
             "Local hubs for urgent meds",
-            "EV vans for short city drops"
+            "Air express for bulk gravel",
+            "EV vans for short city drops",
+            "Rail hauls for bulk iron ore"
           ],
           "ans": 1,
-          "rationale": "Air cost destroys staple margins."
+          "rationale": "Expensive air freight wipes out profit margins on heavy, low-margin bulk goods."
         },
         {
           "id": "R04_Q6",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #6",
-          "stem": "Final Capstone unites Resilience, KPI performance &:",
+          "stem": "Alongside resilience and KPIs, which third pillar anchors the Capstone?",
           "options": [
+            "Zero-buffer JIT rule",
             "Manual ledger tracking",
-            "Pure single sourcing",
             "Triple Bottom Line ESG",
-            "Zero-buffer JIT policy"
+            "Pure single sourcing"
           ],
           "ans": 2,
-          "rationale": "Modern Saudi logistics leadership!"
+          "rationale": "Modern Saudi leaders balance risk readiness, KPI strength, and sustainable ESG."
         },
         {
           "id": "R04_Q7",
           "kind": "ROGUE_AI",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #7",
-          "stem": "(R04) Which key lesson point covers: \"Unit 12 rule: First define your unique customer promise (low price vs.\"?",
+          "stem": "What is the very first step when designing a Unit 12 supply chain strategy?",
           "options": [
-            "Efficient (Lean) Supply Chain",
-            "Responsive (Agile) Supply Chain",
-            "Final Units 10–12 Integration",
-            "Value Proposition vs. Design"
+            "Define customer value promise",
+            "Pick one cheap vendor",
+            "Buy biggest depot site",
+            "Book air freight everywhere"
           ],
-          "ans": 3,
-          "rationale": "Unit 12 rule: First define your unique customer promise (low price vs. fast trend/care), THEN design inventory, hubs, and transport to match!"
+          "ans": 0,
+          "rationale": "You must clarify whether buyers prize low price or fast choice before building ops."
         },
         {
           "id": "R04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #8",
-          "stem": "(R04) Which key lesson point covers: \"Best for predictable functional staples (rice, salt, cement, basic water).\"?",
+          "stem": "Why do high-demand basics like bottled water run best on a Lean model?",
           "options": [
-            "Efficient (Lean) Supply Chain",
-            "Value Proposition vs. Design",
-            "Responsive (Agile) Supply Chain",
-            "Final Units 10–12 Integration"
+            "Margins fund air rush fees",
+            "Buyers wait zero seconds",
+            "Stable sales fit low cost",
+            "Trends swing weekly wild"
           ],
-          "ans": 0,
-          "rationale": "Best for predictable functional staples (rice, salt, cement, basic water). Focus: lowest cost, full loads, steady high utilization."
+          "ans": 2,
+          "rationale": "Steady, forecastable demand lets Lean run full trucks and slim inventory costs."
         },
         {
           "id": "R04_Q9",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #9",
-          "stem": "(R04) Which key lesson point covers: \"Best for unpredictable innovative products (Eid fashion, new smartphones, seasonal spikes).\"?",
+          "stem": "Which decoupling point separates Lean push from Agile pull in Leagile?",
           "options": [
-            "Value Proposition vs. Design",
-            "Responsive (Agile) Supply Chain",
-            "Efficient (Lean) Supply Chain",
-            "Final Units 10–12 Integration"
+            "Final truck scrapyard bay",
+            "Customer order entry point",
+            "Overseas mine blast zone",
+            "Annual tax filing deadline"
           ],
           "ans": 1,
-          "rationale": "Best for unpredictable innovative products (Eid fashion, new smartphones, seasonal spikes). Focus: speed, flexibility, buffers, rapid reaction."
+          "rationale": "Upstream builds generic parts cheaply; real customer orders trigger Agile finishing."
         },
         {
           "id": "R04_Q10",
           "kind": "CASE_BLITZ",
           "tag": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161) • ROUND #10",
-          "stem": "(R04) Which key lesson point covers: \"Combine Resilience (multi-source + Tier-2 map) + TBL/ESG (Profit/Planet/People) + Strategic Fit for full executive mastery!.\"?",
+          "stem": "Which capstone combo best defends a Saudi firm from global shocks and CO2?",
           "options": [
-            "Value Proposition vs. Design",
-            "Efficient (Lean) Supply Chain",
-            "Final Units 10–12 Integration",
-            "Responsive (Agile) Supply Chain"
+            "Manual logs, rush, and foam",
+            "Single-source, air, and push",
+            "Zero stock, debt, and silos",
+            "Dual-source, KPIs, and ESG"
           ],
-          "ans": 2,
-          "rationale": "Combine Resilience (multi-source + Tier-2 map) + TBL/ESG (Profit/Planet/People) + Strategic Fit for full executive mastery!"
+          "ans": 3,
+          "rationale": "Combining vetted backups, clear KPIs, and green logistics builds lasting advantage."
         }
       ],
       "slideRanges": {

@@ -1,6 +1,202 @@
-// Auto-generated live SCM215 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"Introduction & Strategic Role of SCM","keyTerms":["SCOR Model","Value Proposition","Strategic Fit","Trade-Off","SRM","CRM"],"summary":"Covers SCM as business enabler, SCOR 5 processes, and strategic impact in Saudi Arabia."},{"unit":"Unit 2","exam":"Midterm","sessions":"L03–R01","title":"Supplier & Stakeholder Collaboration","keyTerms":["SRM","CRM","Stakeholder","SCOR Model"],"summary":"Covers SRM, CRM, trust/integration, and stakeholder mapping & communication."},{"unit":"Unit 3","exam":"Midterm","sessions":"L05–R01","title":"Supply Chains in the Global Economy","keyTerms":["Global Trade Flow","Interdependence","Safety Stock","Trade-Off","SCOR Model","SRM"],"summary":"Covers global trade flows, economic interdependence, and cross-border risks."},{"unit":"Unit 4","exam":"Midterm","sessions":"L07–R02","title":"Network Design & Infrastructure","keyTerms":["Network Design","Facility Allocation","Capacity Planning","Supply Chain Footprint","ABC Analysis","TIMWOODS"],"summary":"Covers facility allocation, capacity planning, supply chain footprint, and warehousing strategies."},{"unit":"Unit 5","exam":"Midterm","sessions":"L09–R02","title":"Logistics Operations & KSA Challenges","keyTerms":["Trade-Off","Safety Stock","ABC Analysis","Cycle Count","Network Design","TIMWOODS"],"summary":"Covers Cost vs. Service trade-offs, GCC/KSA constraints, ABC inventory, and cycle counting."},{"unit":"Unit 6","exam":"Midterm","sessions":"L11–R02","title":"Lean Management & Waste Elimination","keyTerms":["Lean Thinking","TIMWOODS","Pull System","5S","Kanban","Kaizen"],"summary":"Covers Lean thinking, TIMWOODS 8 wastes, 5S, Kanban, and Kaizen."},{"unit":"Unit 7","exam":"Final","sessions":"L13–R03","title":"Quality Management & Six Sigma","keyTerms":["Six Sigma","DMAIC","Variation","Defect","Pareto Chart","Fishbone Diagram"],"summary":"Covers Six Sigma DMAIC, reducing variation, Pareto, Fishbone, and Control Charts."},{"unit":"Unit 8","exam":"Final","sessions":"L15–R03","title":"Digital Tools in the Supply Chain","keyTerms":["ERP","WMS","TMS","Blockchain","DMAIC","Pareto Chart"],"summary":"Covers ERP, WMS, TMS, AI, Blockchain, and Saudi firm case studies."},{"unit":"Unit 9","exam":"Final","sessions":"L16–R03","title":"Supply Chain Metrics & KPIs","keyTerms":["KPI","Cost-to-Serve","Order Cycle Time","Fill Rate","Dashboard","Benchmarking"],"summary":"Covers Cost-to-Serve, Order Cycle Time, Fill Rate, dashboards, and benchmarking."},{"unit":"Unit 10","exam":"Final","sessions":"L17–R04","title":"Risk, Resilience & Disruption Management","keyTerms":["SCRM","Risk Mitigation","Resilience","Multi-Sourcing","Single Point of Failure","Supply Chain Strategy"],"summary":"Covers risk categories, mitigation, resilience planning, multi-sourcing, and COVID-19 workshop."},{"unit":"Unit 11","exam":"Final","sessions":"L18–R04","title":"Triple Bottom Line, ESG & Vision 2030 Capstone","keyTerms":["Triple Bottom Line","ESG","Green Logistics","Circular Economy","Carbon Footprint","Supply Chain Strategy"],"summary":"Covers Profit/Planet/People, ESG, green logistics, and Saudi company sustainability capstone."},{"unit":"Unit 12","exam":"Final","sessions":"R04","title":"Supply Chain Strategy & Strategic Fit","keyTerms":["Supply Chain Strategy","Strategic Fit","Efficient Supply Chain","Responsive Supply Chain"],"summary":"Covers Value Proposition vs. Supply Chain Design, Efficient (Lean) vs. Responsive (Agile)."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1: دور إدارة سلسلة التوريد ونموذج SCOR وتأثيرها الاستراتيجي في السعودية.","Unit 2":"الوحدة 2: إدارة علاقات الموردين SRM والعملاء CRM وخريطة أصحاب المصلحة.","Unit 3":"الوحدة 3: سلاسل التوريد العالمية وتدفقات التجارة والترابط الاقتصادي.","Unit 4":"الوحدة 4: تصميم الشبكة اللوجستية وتخطيط السعة واستراتيجيات المستودعات.","Unit 5":"الوحدة 5: المقايضة بين التكلفة والخدمة وتحديات المملكة وتصنيف المخزون ABC.","Unit 6":"الوحدة 6: التفكير الرشيق Lean والتخلص من الهدر وأدوات 5S وكانبان وكايزن.","Unit 7":"الوحدة 7: إدارة الجودة وستة سيجما DMAIC وأدوات باريتو وعظم السمكة وخرائط الضبط.","Unit 8":"الوحدة 8: الأدوات الرقمية ERP وWMS وTMS والذكاء الاصطناعي والبلوكتشين.","Unit 9":"الوحدة 9: مؤشرات الأداء وتكلفة الخدمة وزمن الطلب ومعدل التلبية ولوحات المتابعة.","Unit 10":"الوحدة 10: إدارة المخاطر والمرونة والتعدد في المصادر ودراسة حالة كوفيد-19.","Unit 11":"الوحدة 11: الاستدامة الثلاثية TBL ومبادئ ESG ورؤية السعودية 2030 والمشروع الختامي.","Unit 12":"الوحدة 12: استراتيجية سلسلة التوريد والمواءمة بين الكفاءة والمرونة."};
+/**
+ * SCM215 — Offline 150-Question Exam Study Hub
+ * 12 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
+ */
+
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01–R01",
+    "title": "Introduction & Strategic Role of SCM",
+    "keyTerms": [
+      "SCOR Model",
+      "Value Proposition",
+      "Strategic Fit",
+      "Trade-Off",
+      "SRM",
+      "CRM"
+    ],
+    "summary": "Covers SCM as business enabler, SCOR 5 processes, and strategic impact in Saudi Arabia."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L03–R01",
+    "title": "Supplier & Stakeholder Collaboration",
+    "keyTerms": [
+      "SRM",
+      "CRM",
+      "Stakeholder",
+      "SCOR Model"
+    ],
+    "summary": "Covers SRM, CRM, trust/integration, and stakeholder mapping & communication."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L05–R01",
+    "title": "Supply Chains in the Global Economy",
+    "keyTerms": [
+      "Global Trade Flow",
+      "Interdependence",
+      "Safety Stock",
+      "Trade-Off",
+      "SCOR Model",
+      "SRM"
+    ],
+    "summary": "Covers global trade flows, economic interdependence, and cross-border risks."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Midterm",
+    "sessions": "L07–R02",
+    "title": "Network Design & Infrastructure",
+    "keyTerms": [
+      "Network Design",
+      "Facility Allocation",
+      "Capacity Planning",
+      "Supply Chain Footprint",
+      "ABC Analysis",
+      "TIMWOODS"
+    ],
+    "summary": "Covers facility allocation, capacity planning, supply chain footprint, and warehousing strategies."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Midterm",
+    "sessions": "L09–R02",
+    "title": "Logistics Operations & KSA Challenges",
+    "keyTerms": [
+      "Trade-Off",
+      "Safety Stock",
+      "ABC Analysis",
+      "Cycle Count",
+      "Network Design",
+      "TIMWOODS"
+    ],
+    "summary": "Covers Cost vs. Service trade-offs, GCC/KSA constraints, ABC inventory, and cycle counting."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Midterm",
+    "sessions": "L11–R02",
+    "title": "Lean Management & Waste Elimination",
+    "keyTerms": [
+      "Lean Thinking",
+      "TIMWOODS",
+      "Pull System",
+      "5S",
+      "Kanban",
+      "Kaizen"
+    ],
+    "summary": "Covers Lean thinking, TIMWOODS 8 wastes, 5S, Kanban, and Kaizen."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Final",
+    "sessions": "L13–R03",
+    "title": "Quality Management & Six Sigma",
+    "keyTerms": [
+      "Six Sigma",
+      "DMAIC",
+      "Variation",
+      "Defect",
+      "Pareto Chart",
+      "Fishbone Diagram"
+    ],
+    "summary": "Covers Six Sigma DMAIC, reducing variation, Pareto, Fishbone, and Control Charts."
+  },
+  {
+    "unit": "Unit 8",
+    "exam": "Final",
+    "sessions": "L15–R03",
+    "title": "Digital Tools in the Supply Chain",
+    "keyTerms": [
+      "ERP",
+      "WMS",
+      "TMS",
+      "Blockchain",
+      "DMAIC",
+      "Pareto Chart"
+    ],
+    "summary": "Covers ERP, WMS, TMS, AI, Blockchain, and Saudi firm case studies."
+  },
+  {
+    "unit": "Unit 9",
+    "exam": "Final",
+    "sessions": "L16–R03",
+    "title": "Supply Chain Metrics & KPIs",
+    "keyTerms": [
+      "KPI",
+      "Cost-to-Serve",
+      "Order Cycle Time",
+      "Fill Rate",
+      "Dashboard",
+      "Benchmarking"
+    ],
+    "summary": "Covers Cost-to-Serve, Order Cycle Time, Fill Rate, dashboards, and benchmarking."
+  },
+  {
+    "unit": "Unit 10",
+    "exam": "Final",
+    "sessions": "L17–R04",
+    "title": "Risk, Resilience & Disruption Management",
+    "keyTerms": [
+      "SCRM",
+      "Risk Mitigation",
+      "Resilience",
+      "Multi-Sourcing",
+      "Single Point of Failure",
+      "Supply Chain Strategy"
+    ],
+    "summary": "Covers risk categories, mitigation, resilience planning, multi-sourcing, and COVID-19 workshop."
+  },
+  {
+    "unit": "Unit 11",
+    "exam": "Final",
+    "sessions": "L18–R04",
+    "title": "Triple Bottom Line, ESG & Vision 2030 Capstone",
+    "keyTerms": [
+      "Triple Bottom Line",
+      "ESG",
+      "Green Logistics",
+      "Circular Economy",
+      "Carbon Footprint",
+      "Supply Chain Strategy"
+    ],
+    "summary": "Covers Profit/Planet/People, ESG, green logistics, and Saudi company sustainability capstone."
+  },
+  {
+    "unit": "Unit 12",
+    "exam": "Final",
+    "sessions": "R04",
+    "title": "Supply Chain Strategy & Strategic Fit",
+    "keyTerms": [
+      "Supply Chain Strategy",
+      "Strategic Fit",
+      "Efficient Supply Chain",
+      "Responsive Supply Chain"
+    ],
+    "summary": "Covers Value Proposition vs. Supply Chain Design, Efficient (Lean) vs. Responsive (Agile)."
+  }
+];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "الوحدة 1: دور إدارة سلسلة التوريد ونموذج SCOR وتأثيرها الاستراتيجي في السعودية.",
+  "Unit 2": "الوحدة 2: إدارة علاقات الموردين SRM والعملاء CRM وخريطة أصحاب المصلحة.",
+  "Unit 3": "الوحدة 3: سلاسل التوريد العالمية وتدفقات التجارة والترابط الاقتصادي.",
+  "Unit 4": "الوحدة 4: تصميم الشبكة اللوجستية وتخطيط السعة واستراتيجيات المستودعات.",
+  "Unit 5": "الوحدة 5: المقايضة بين التكلفة والخدمة وتحديات المملكة وتصنيف المخزون ABC.",
+  "Unit 6": "الوحدة 6: التفكير الرشيق Lean والتخلص من الهدر وأدوات 5S وكانبان وكايزن.",
+  "Unit 7": "الوحدة 7: إدارة الجودة وستة سيجما DMAIC وأدوات باريتو وعظم السمكة وخرائط الضبط.",
+  "Unit 8": "الوحدة 8: الأدوات الرقمية ERP وWMS وTMS والذكاء الاصطناعي والبلوكتشين.",
+  "Unit 9": "الوحدة 9: مؤشرات الأداء وتكلفة الخدمة وزمن الطلب ومعدل التلبية ولوحات المتابعة.",
+  "Unit 10": "الوحدة 10: إدارة المخاطر والمرونة والتعدد في المصادر ودراسة حالة كوفيد-19.",
+  "Unit 11": "الوحدة 11: الاستدامة الثلاثية TBL ومبادئ ESG ورؤية السعودية 2030 والمشروع الختامي.",
+  "Unit 12": "الوحدة 12: استراتيجية سلسلة التوريد والمواءمة بين الكفاءة والمرونة."
+};
+
 export const PRACTICE_150Q = [
   {
     "id": "SCM215-M-MCQ-001",
@@ -11,15 +207,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Which SCOR stage handles demand forecasting & safety stock targets?",
+    "stem": "Which SCOR stage sets demand forecasts and safety stock targets for a quarter?",
     "options": [
-      "Plan",
       "Source",
-      "Make",
+      "Plan",
+      "Deliver",
       "Return"
     ],
-    "answer": 0,
-    "coaching": "Plan balances overall resources and demand."
+    "answer": 1,
+    "coaching": "The Plan stage aligns demand forecasts, inventory targets, and network resources before execution."
   },
   {
     "id": "SCM215-M-MCQ-002",
@@ -30,15 +226,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Two classic ways supply chains build competitive advantage:",
+    "stem": "Which two core outcomes help a supply chain beat competing firms in the market?",
     "options": [
-      "Wider stockouts or longer waits",
-      "Lower cost or faster service",
-      "More SKUs or higher prices",
-      "Single sourcing or full push"
+      "More SKUs or wider discounts",
+      "Extra depots or longer waits",
+      "Single vendors or push plans",
+      "Lower cost or faster service"
     ],
-    "answer": 1,
-    "coaching": "Clear trade-offs beat trying everything blindly."
+    "answer": 3,
+    "coaching": "Strong supply chains win by picking clear cost-efficiency or speed-responsiveness goals."
   },
   {
     "id": "SCM215-M-MCQ-003",
@@ -49,15 +245,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "SRM focuses on building strong long-term value with:",
+    "stem": "Supplier Relationship Management (SRM) builds long-term value with which group?",
     "options": [
+      "Upstream key vendor partners",
       "Downstream retail chain buyers",
-      "Local media and trade press",
-      "Upstream strategic key suppliers",
-      "Internal payroll and HR teams"
+      "Local customs clearance agents",
+      "Internal warehouse shift teams"
     ],
-    "answer": 2,
-    "coaching": "Supplier Relationship Management aligns critical vendors."
+    "answer": 0,
+    "coaching": "SRM aligns strategic upstream suppliers on quality, lead times, and shared forecasts."
   },
   {
     "id": "SCM215-M-MCQ-004",
@@ -68,15 +264,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Stakeholders with HIGH Power & HIGH Interest belong in:",
+    "stem": "How should a logistics manager engage stakeholders with high power and high interest?",
     "options": [
-      "Monitor with light quarterly checks",
-      "Keep informed with monthly digests",
-      "Keep satisfied with brief memos",
-      "Manage closely with frequent syncs"
+      "Monitor lightly with annual notes",
+      "Keep informed with short digests",
+      "Manage closely with regular syncs",
+      "Keep satisfied with brief memos"
     ],
-    "answer": 3,
-    "coaching": "Top priority requiring tight two-way engagement."
+    "answer": 2,
+    "coaching": "High-power, high-interest stakeholders can shape project success and need active two-way updates."
   },
   {
     "id": "SCM215-M-MCQ-005",
@@ -87,15 +283,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "When 1 distant factory halt stops assembly lines across 5 countries:",
+    "stem": "One overseas plant closes, stopping assembly lines in five countries. What does this show?",
     "options": [
-      "Global economic interdependence",
-      "Internal dock cross-docking",
-      "Local warehouse 5S cleanup",
-      "Dedicated fixed lane leasing"
+      "Regional port cross-docking",
+      "Global trade interdependence",
+      "Internal warehouse 5S sorting",
+      "Dedicated lane fleet leasing"
     ],
-    "answer": 0,
-    "coaching": "Global chains link specialized countries tightly."
+    "answer": 1,
+    "coaching": "Specialized global supply chains link countries closely, so one halt ripples across borders."
   },
   {
     "id": "SCM215-M-MCQ-006",
@@ -106,15 +302,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What MUST Total Landed Cost include beyond factory price?",
+    "stem": "Which extra expenses must Total Landed Cost add to an overseas factory price?",
     "options": [
-      "Local retail ad spend and promos",
-      "Freight, insurance, duties & fees",
-      "Customer call center staff pay",
-      "Store rent and shelf lighting"
+      "Freight, insurance, duties, fees",
+      "Retail promos, ads, coupon spend",
+      "Local store rent, utility bills",
+      "Branch payroll, staff training"
     ],
-    "answer": 1,
-    "coaching": "True comparison catches hidden border charges."
+    "answer": 0,
+    "coaching": "Total Landed Cost captures every border, transport, and insurance charge to compare suppliers fairly."
   },
   {
     "id": "SCM215-M-MCQ-007",
@@ -125,15 +321,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Adding regional hubs near customers usually causes:",
+    "stem": "What usually happens when a distributor opens more regional hubs near customers?",
     "options": [
-      "Lower rent and slower delivery",
-      "Less stock and higher freight",
-      "Faster drops but higher rent",
-      "Single dock and lower labor"
+      "Slower drops with higher rent",
+      "Less stock with slower drops",
+      "Fewer docks with lower labor",
+      "Faster drops with higher rent"
     ],
-    "answer": 2,
-    "coaching": "Classic network design trade-off!"
+    "answer": 3,
+    "coaching": "More local warehouses cut last-mile delivery time but raise fixed rent and inventory costs."
   },
   {
     "id": "SCM215-M-MCQ-008",
@@ -144,15 +340,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which warehouse option suits a 6-month new-city market test best?",
+    "stem": "A firm tests demand in Abha for six months. Which storage choice fits best?",
     "options": [
-      "Build a 30M SAR owned hub",
-      "Sign a 15-year private lease",
-      "Fund a dedicated rail siding",
-      "Use public pay-per-pallet space"
+      "Owned regional mega-hub",
+      "Ten-year private lease",
+      "Public pay-per-pallet space",
+      "Dedicated rail siding"
     ],
-    "answer": 3,
-    "coaching": "Zero CapEx protects cash while testing demand."
+    "answer": 2,
+    "coaching": "Public warehousing keeps fixed capital low while a company tests uncertain new-city demand."
   },
   {
     "id": "SCM215-M-MCQ-009",
@@ -163,15 +359,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Pushing service from 97% to 99.99% usually causes:",
+    "stem": "What happens when a firm pushes order fill rate from 97% up to 99.99%?",
     "options": [
-      "Much higher stock & freight cost",
-      "Lower total safety stock spend",
-      "Fewer emergency air shipments",
-      "Simpler monthly demand forecasts"
+      "Steep stock and freight cost",
+      "Lower safety buffer spending",
+      "Fewer urgent air cargo runs",
+      "Simpler monthly stock plans"
     ],
     "answer": 0,
-    "coaching": "Extreme tail reliability costs exponentially more."
+    "coaching": "Reaching near-perfect service requires sharply higher safety stock and rush shipping expenses."
   },
   {
     "id": "SCM215-M-MCQ-010",
@@ -182,15 +378,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Under ABC classification, Class A items represent roughly:",
+    "stem": "In ABC inventory analysis, how do Class A items behave in a typical depot?",
     "options": [
-      "Most SKUs with low yearly spend",
-      "Few SKUs (~20%), high value (~80%)",
-      "Half of SKUs, half of spend",
-      "Slow-moving dead stock items"
+      "Most SKUs with lowest spend",
+      "Few SKUs with highest spend",
+      "Half of SKUs and half spend",
+      "Dead SKUs with zero demand"
     ],
     "answer": 1,
-    "coaching": "Based on the Pareto 80/20 principle."
+    "coaching": "Class A follows the 80/20 rule, holding a small share of SKUs that drive most annual value."
   },
   {
     "id": "SCM215-M-MCQ-011",
@@ -201,15 +397,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "In Lean, \"Value\" means ANY step that:",
+    "stem": "In Lean operations, which warehouse step counts as true value for a supply chain?",
     "options": [
-      "Adds extra buffer stock",
-      "Uses more dock labor",
-      "The buyer pays to get",
-      "Fills spare floor space"
+      "A step adding buffer pallets",
+      "A step filling spare racking",
+      "A step buyers pay to receive",
+      "A step adding extra signoffs"
     ],
     "answer": 2,
-    "coaching": "Everything else is waste to simplify or remove."
+    "coaching": "Lean defines value strictly from the buyer view; other steps are waste to reduce or remove."
   },
   {
     "id": "SCM215-M-MCQ-012",
@@ -220,15 +416,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which S of 5S gives every tool a labeled fixed spot?",
+    "stem": "Which 5S step gives every tool and pallet lane a clear, labeled home?",
     "options": [
-      "Sort items",
-      "Shine area",
-      "Sustain rules",
-      "Set in order"
+      "Set in order",
+      "Sort stock",
+      "Shine floor",
+      "Sustain rules"
     ],
-    "answer": 3,
-    "coaching": "Visual outlines let anyone find tools in seconds."
+    "answer": 0,
+    "coaching": "Set in order uses labels and floor markings so crews find tools and cartons in seconds."
   },
   {
     "id": "SCM215-M-MCQ-013",
@@ -239,15 +435,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "The 3 core flows uniting every supply chain are:",
+    "stem": "Which three core flows link suppliers, warehouses, and buyers in every chain?",
     "options": [
-      "Goods, Cash, and Info",
-      "Road, Rail, and Air",
-      "Plan, Make, and Ship",
-      "Buy, Store, and Sell"
+      "Road, rail, and ships",
+      "Plan, make, and packs",
+      "Bins, docks, and vans",
+      "Goods, cash, and info"
     ],
-    "answer": 0,
-    "coaching": "All 3 flows must sync smoothly."
+    "answer": 3,
+    "coaching": "Supply chains only stay reliable when physical goods, payments, and data move in sync."
   },
   {
     "id": "SCM215-M-MCQ-014",
@@ -258,15 +454,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Why is Saudi Arabia’s location strategically powerful for trade?",
+    "stem": "Why does Saudi Arabia's geography support strong global freight and trade growth?",
     "options": [
-      "Limits imports to a single local port",
-      "Connects Asia, Europe & Africa sea lanes",
-      "Replaces all sea lanes with rail",
-      "Focuses mainly on inland air freight"
+      "It uses one main sea harbor",
+      "It links Asia, Europe, Africa",
+      "It replaces sea with rail only",
+      "It ships only inland air cargo"
     ],
     "answer": 1,
-    "coaching": "Key global sea crossroads!"
+    "coaching": "Sitting on the Red Sea and Arabian Gulf puts Saudi ports along major tri-continent sea routes."
   },
   {
     "id": "SCM215-M-MCQ-015",
@@ -277,15 +473,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "CRM focuses on building loyalty and service with:",
+    "stem": "Customer Relationship Management (CRM) mainly tracks needs and loyalty for which group?",
     "options": [
-      "Upstream raw material mines",
-      "Contract freight linehaul carriers",
-      "Downstream buyers and customers",
-      "Customs brokers and port hubs"
+      "Upstream raw material vendors",
+      "Long-haul contract truckers",
+      "Port customs clearance staff",
+      "Downstream buyers and clients"
     ],
-    "answer": 2,
-    "coaching": "Customer Relationship Management tracks needs & SLAs."
+    "answer": 3,
+    "coaching": "CRM captures buyer orders, feedback, and service promises to protect repeat revenue."
   },
   {
     "id": "SCM215-M-MCQ-016",
@@ -296,15 +492,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Best way to update HIGH Power / LOW Interest executives:",
+    "stem": "How should a planner update a senior executive with high power and low interest?",
     "options": [
-      "Send hourly raw scan spreadsheets",
-      "Hold daily dock floor meetings",
-      "Share full 60-page shift logs",
-      "Keep satisfied with brief KPIs"
+      "Hourly raw scan spreadsheets",
+      "Daily dock floor check-ins",
+      "Brief monthly KPI summaries",
+      "Full 60-page daily shift logs"
     ],
-    "answer": 3,
-    "coaching": "Respects executive time while preventing surprises."
+    "answer": 2,
+    "coaching": "High-power, low-interest leaders want concise results and alerts without daily noise."
   },
   {
     "id": "SCM215-M-MCQ-017",
@@ -315,15 +511,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Why do global trade chokepoints (like Suez / Malacca) matter?",
+    "stem": "Why do maritime chokepoints like Suez and Malacca create supply chain risk?",
     "options": [
-      "Blocking one lane delays big cargo",
-      "They only serve local city vans",
-      "They cut sea transit fees by half",
-      "They replace regional port hubs"
+      "They serve small local vans",
+      "One blockage delays wide cargo",
+      "They cut ocean rates in half",
+      "They replace land port hubs"
     ],
-    "answer": 0,
-    "coaching": "High concentration of sea vessels creates ripple risk."
+    "answer": 1,
+    "coaching": "Heavy vessel traffic passes through narrow lanes, so one incident disrupts global schedules."
   },
   {
     "id": "SCM215-M-MCQ-018",
@@ -334,15 +530,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Factory 100 + Freight 20 + Duty 10 = Total Landed Cost:",
+    "stem": "An item costs 100 SAR at the plant, 20 SAR freight, and 10 SAR duty. What is landed cost?",
     "options": [
-      "100 SAR",
       "130 SAR",
-      "80 SAR",
-      "120 SAR"
+      "100 SAR",
+      "120 SAR",
+      "110 SAR"
     ],
-    "answer": 1,
-    "coaching": "Sum every cost required to land at buyer door."
+    "answer": 0,
+    "coaching": "Total Landed Cost sums factory price, freight, and border duty: 100 + 20 + 10 = 130 SAR."
   },
   {
     "id": "SCM215-M-MCQ-019",
@@ -353,15 +549,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best way to handle a 2-month Ramadan peak without wasting 10 months of rent:",
+    "stem": "Sales double only during Ramadan and Eid. How should a firm add temporary space?",
     "options": [
-      "Build a permanent mega-hub",
-      "Sign a 10-year private lease",
-      "Rent flexible 3PL overflow",
-      "Cut peak orders from buyers"
+      "Build one owned mega-depot",
+      "Sign a ten-year fixed lease",
+      "Book short-term 3PL space",
+      "Reject peak buyer orders"
     ],
     "answer": 2,
-    "coaching": "Avoids paying year-round for empty concrete."
+    "coaching": "Flexible 3PL overflow covers seasonal peaks without paying rent for empty space all year."
   },
   {
     "id": "SCM215-M-MCQ-020",
@@ -372,15 +568,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Main advantage of hiring a specialized 3PL partner:",
+    "stem": "What is the main benefit of outsourcing storage to a skilled 3PL provider?",
     "options": [
-      "Full control over every dock rule",
-      "Lowest cost for steady giant volume",
-      "Ownership of land assets over time",
-      "Ready expertise, WMS & flexible scale"
+      "Full control of shift labor",
+      "Lowest steady high-flow cost",
+      "Owned depot land over time",
+      "Ready WMS and flexible space"
     ],
     "answer": 3,
-    "coaching": "Lets core brands focus on product & customers."
+    "coaching": "A specialized 3PL supplies ready systems, trained crews, and scalable space from day one."
   },
   {
     "id": "SCM215-M-MCQ-021",
@@ -391,15 +587,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Best summer loading schedule for KSA cold-chain hubs:",
+    "stem": "Which loading schedule protects cold-chain cargo and staff during Saudi summers?",
     "options": [
-      "Night or dawn at shaded docks",
-      "Midday peak heat at open docks",
-      "All-day open-door staging bays",
-      "Late afternoon yard cross-docking"
+      "Night runs at shaded docks",
+      "Midday runs at open yards",
+      "Open door afternoon loading",
+      "Noon drops at sunny ramps"
     ],
     "answer": 0,
-    "coaching": "Saves compressor strain, diesel, and worker health."
+    "coaching": "Night or dawn loading reduces heat strain on reefers, diesel burn, and dock worker safety."
   },
   {
     "id": "SCM215-M-MCQ-022",
@@ -410,15 +606,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Biggest advantage of Cycle Counting over annual physical counts:",
+    "stem": "Why do warehouses often prefer cycle counting over one yearly full shutdown count?",
     "options": [
-      "Stops all shipping once a year",
-      "Stays open & finds gaps early",
-      "Counts Class C items every day",
-      "Removes need for WMS records"
+      "Stops shipping once per year",
+      "Counts cheap bolts every day",
+      "Finds stock gaps while open",
+      "Replaces WMS inventory logs"
     ],
-    "answer": 1,
-    "coaching": "Spreads tiny counts across the full year."
+    "answer": 2,
+    "coaching": "Cycle counting checks rotating bins year-round, catching errors early without halting dispatch."
   },
   {
     "id": "SCM215-M-MCQ-023",
@@ -429,15 +625,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which TIMWOODS waste is called the \"worst\" because it causes others?",
+    "stem": "Which TIMWOODS waste triggers extra inventory, crowding, and expiry faster than others?",
     "options": [
-      "Waiting waste",
-      "Motion waste",
+      "Waiting delays",
       "Overproduction",
-      "Defect waste"
+      "Excess motions",
+      "Defect reworks"
     ],
-    "answer": 2,
-    "coaching": "Triggers extra inventory, motion, space & expiry."
+    "answer": 1,
+    "coaching": "Making more than real demand causes storage piles, wasted handling, and hidden defect costs."
   },
   {
     "id": "SCM215-M-MCQ-024",
@@ -448,15 +644,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which S is usually HARDEST to keep alive after Month 1?",
+    "stem": "Which 5S step is usually hardest for teams to keep alive after the first month?",
     "options": [
       "Sort",
       "Shine",
-      "Set",
+      "Standardize",
       "Sustain"
     ],
     "answer": 3,
-    "coaching": "Requires steady daily habit audits & leadership pride."
+    "coaching": "Sustain relies on daily discipline, audits, and habits rather than one cleanup event."
   },
   {
     "id": "SCM215-M-MCQ-025",
@@ -467,7 +663,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Which SCOR stage handles defective warranty repairs?",
+    "stem": "A buyer ships back faulty heaters under warranty. Which SCOR stage handles them?",
     "options": [
       "Return",
       "Source",
@@ -475,7 +671,7 @@ export const PRACTICE_150Q = [
       "Plan"
     ],
     "answer": 0,
-    "coaching": "Reverse logistics protects customer trust and value."
+    "coaching": "The Return stage manages reverse flows, warranty inspections, repairs, and recycling."
   },
   {
     "id": "SCM215-M-MCQ-026",
@@ -486,15 +682,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "What national plan drives non-oil logistics growth in KSA?",
+    "stem": "Which national program drives Saudi port, rail, and non-oil logistics expansion?",
     "options": [
       "GCC Rail Pact 2020",
-      "Saudi Vision 2030",
       "Gulf Oil Export Act",
+      "Saudi Vision 2030",
       "Red Sea Tariff Code"
     ],
-    "answer": 1,
-    "coaching": "Builds world-class ports, rail, air, and talent."
+    "answer": 2,
+    "coaching": "Saudi Vision 2030 invests in multimodal hubs to make the Kingdom a global logistics center."
   },
   {
     "id": "SCM215-M-MCQ-027",
@@ -505,15 +701,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Which supplier deserves deep weekly SRM collaboration?",
+    "stem": "Which supplier deserves close weekly SRM reviews instead of spot buying?",
     "options": [
-      "Standard office paper box vendor",
-      "Seasonal spot-market pallet seller",
-      "Unique critical chip packaging partner",
-      "Local facility window cleaning crew"
+      "Standard tape roll seller",
+      "Spot wooden pallet broker",
+      "Basic carton box supplier",
+      "Sole critical valve maker"
     ],
-    "answer": 2,
-    "coaching": "Tier energy toward high-risk high-value items."
+    "answer": 3,
+    "coaching": "Teams focus deep SRM effort on high-risk, high-value vendors whose failure stops production."
   },
   {
     "id": "SCM215-M-MCQ-028",
@@ -524,15 +720,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Low Power / High Interest groups (e.g., neighbors/local crew) need:",
+    "stem": "Local yard neighbors have low power but high interest in truck noise. What do they need?",
     "options": [
-      "Full budget approval veto rights",
-      "Quarterly board KPI scorecards",
-      "One brief annual policy email",
-      "Clear regular updates to inform"
+      "Full budget signoff authority",
+      "Regular updates on key plans",
+      "Board-level KPI review packs",
+      "One annual contract summary"
     ],
-    "answer": 3,
-    "coaching": "Honest info builds goodwill and catches issues early."
+    "answer": 1,
+    "coaching": "Keeping low-power, high-interest groups informed prevents rumors and builds community trust."
   },
   {
     "id": "SCM215-M-MCQ-029",
@@ -543,15 +739,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Classic example of Saudi Arabia’s strong export specialization:",
+    "stem": "Which export mix reflects Saudi Arabia's classic industrial trade strengths?",
     "options": [
-      "Petrochemicals, energy & dates",
-      "Heavy timber and pulp exports",
-      "Tropical cocoa and raw rubber",
-      "Cold-climate dairy and grains"
+      "Hardwood timber, pulp, logs",
+      "Tropical cocoa, coffee, tea",
+      "Petrochemicals, fuel, dates",
+      "Cold-region oats, soy, flax"
     ],
-    "answer": 0,
-    "coaching": "Trade flows reflect natural & industrial strengths."
+    "answer": 2,
+    "coaching": "Global specialization follows each country's natural resources and production strengths."
   },
   {
     "id": "SCM215-M-MCQ-030",
@@ -562,15 +758,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which buffer approach helps survive sudden port closures?",
+    "stem": "Which sourcing plan best protects a distributor during sudden Red Sea port delays?",
     "options": [
-      "Pure zero-buffer JIT deliveries",
-      "Safety stock plus dual sourcing",
-      "Single low-cost offshore factory",
-      "Longer quarterly order cycles"
+      "Safety stock and dual vendors",
+      "Zero-buffer daily JIT drops",
+      "One low-cost offshore plant",
+      "Long quarterly order batches"
     ],
-    "answer": 1,
-    "coaching": "Just-in-Case blends smoothly with lean control."
+    "answer": 0,
+    "coaching": "Holding targeted buffers plus backup vendors keeps shelves stocked when main lanes stall."
   },
   {
     "id": "SCM215-M-MCQ-031",
@@ -581,15 +777,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Pooling demand inside 1 central warehouse helps lower:",
+    "stem": "Pooling stock for four cities inside one central depot mainly lowers what?",
     "options": [
-      "Last-mile truck distance",
+      "Last-mile van road miles",
       "Same-day city drop speed",
-      "Total needed safety stock",
-      "Direct regional store access"
+      "Direct local bay access",
+      "Total safety stock needed"
     ],
-    "answer": 2,
-    "coaching": "High city demand cancels out low city demand."
+    "answer": 3,
+    "coaching": "Central pooling balances high demand in one city against low demand in another city."
   },
   {
     "id": "SCM215-M-MCQ-032",
@@ -600,15 +796,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Best fit for a private company-owned warehouse:",
+    "stem": "When does a private company-owned warehouse make the strongest financial sense?",
     "options": [
-      "Short 2-month seasonal sales test",
-      "Early startup with unknown demand",
-      "One-time import overflow shipment",
-      "Steady huge volume needing control"
+      "Brief two-month test rollout",
+      "High steady volume long term",
+      "New startup with wild swings",
+      "One-time import surge cargo"
     ],
-    "answer": 3,
-    "coaching": "High utilization spreads fixed CapEx low."
+    "answer": 1,
+    "coaching": "Steady, high throughput spreads heavy building capital across millions of units cheaply."
   },
   {
     "id": "SCM215-M-MCQ-033",
@@ -619,15 +815,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Major GCC peak events needing 3-week early stock positioning:",
+    "stem": "Which Saudi peak seasons require pre-positioning stock weeks ahead of demand?",
     "options": [
-      "Ramadan, Eid & Hajj",
-      "Early January slowdowns",
-      "Mid-February lull weeks",
-      "Late autumn off-peak"
+      "Ramadan, Eid, and Hajj",
+      "Quiet mid-January weeks",
+      "Slow late-February days",
+      "Cool November off-peaks"
     ],
     "answer": 0,
-    "coaching": "Early staging dodges truck shortages & rate spikes."
+    "coaching": "Early staging ahead of major GCC peaks avoids truck shortages and sharp freight rate spikes."
   },
   {
     "id": "SCM215-M-MCQ-034",
@@ -638,15 +834,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "How often should low-cost Class C bolts usually be counted?",
+    "stem": "How often should a warehouse count low-cost Class C packing clips and bolts?",
     "options": [
-      "Every shift before line starts",
-      "Once a year or two-bin check",
-      "Once every week via full scan",
-      "Twice a month by two auditors"
+      "Every shift before packing",
+      "Weekly via full bin scan",
+      "Monthly with two checkers",
+      "Once yearly or two-bin"
     ],
-    "answer": 1,
-    "coaching": "Save counting labor for high-value items."
+    "answer": 3,
+    "coaching": "Simple annual or two-bin rules save staff hours for counting costly Class A SKUs."
   },
   {
     "id": "SCM215-M-MCQ-035",
@@ -657,15 +853,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Trucks idling 3 hrs waiting for dock signature = which waste?",
+    "stem": "Three trucks sit idling for two hours awaiting a dock signature. Which waste is this?",
     "options": [
       "Defects",
-      "Motion",
+      "Motions",
       "Waiting",
       "Skills"
     ],
     "answer": 2,
-    "coaching": "Idle capacity adds zero value."
+    "coaching": "Waiting waste occurs when drivers, cargo, or staff sit idle for paperwork or approvals."
   },
   {
     "id": "SCM215-M-MCQ-036",
@@ -676,15 +872,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "A visual card or empty bin signaling \"refill now\" is:",
+    "stem": "What do Lean teams call an empty bin or card that tells upstream staff to refill now?",
     "options": [
-      "Fishbone",
-      "Six Sigma",
-      "Incoterm",
-      "Kanban"
+      "Kaizen",
+      "Kanban",
+      "Pareto",
+      "Incoterm"
     ],
-    "answer": 3,
-    "coaching": "Drives smooth pull replenishment without guessing."
+    "answer": 1,
+    "coaching": "A Kanban card or empty bin triggers pull replenishment strictly from actual consumption."
   },
   {
     "id": "SCM215-M-MCQ-037",
@@ -695,15 +891,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Why is SCM called a \"business enabler\"?",
+    "stem": "Why do executives describe supply chain management as a core business enabler?",
     "options": [
-      "Cuts costs, speeds stock & builds loyalty",
-      "Focuses mainly on setting retail prices",
-      "Manages only hiring and payroll tasks",
-      "Handles only brand ads and media"
+      "Cuts cost and speeds delivery",
+      "Sets retail prices for stores",
+      "Runs staff hiring and payroll",
+      "Plans brand ads and media"
     ],
     "answer": 0,
-    "coaching": "Competitive advantage depends on chain execution."
+    "coaching": "Reliable cost and delivery performance directly unlock sales growth and buyer loyalty."
   },
   {
     "id": "SCM215-M-MCQ-038",
@@ -714,15 +910,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Promising \"lowest price in town + instant air delivery\" usually:",
+    "stem": "A firm promises the lowest price plus urgent air freight on every order. What fails?",
     "options": [
-      "Cuts unit freight cost by half",
-      "Breaks strategic fit and hurts margin",
-      "Removes need for any safety stock",
-      "Improves truck load fill at docks"
+      "Freight costs drop by half",
+      "Safety stock falls to zero",
+      "Dock trailer fill increases",
+      "Fit breaks and margins fall"
     ],
-    "answer": 1,
-    "coaching": "Promises must match chain cost structure."
+    "answer": 3,
+    "coaching": "Strategic fit requires aligning customer promises with what the chain can profitably fund."
   },
   {
     "id": "SCM215-M-MCQ-039",
@@ -733,15 +929,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Sharing honest rolling forecasts with a supplier helps prevent:",
+    "stem": "What problem does sharing rolling 90-day forecasts with vendors help avoid?",
     "options": [
-      "Lower unit cost on bulk orders",
-      "Steady quarterly capacity planning",
-      "Rush orders and material shortages",
-      "Stronger supplier delivery scores"
+      "Lower bulk contract rates",
+      "Rush orders and stockouts",
+      "Steady plant load factors",
+      "Higher vendor scorecards"
     ],
-    "answer": 2,
-    "coaching": "Visibility beats last-minute surprises."
+    "answer": 1,
+    "coaching": "Early demand visibility gives suppliers time to book materials and avoid urgent expediting."
   },
   {
     "id": "SCM215-M-MCQ-040",
@@ -752,15 +948,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Why is one identical 40-page email bad for all stakeholders?",
+    "stem": "Why should planners avoid sending one identical 40-page update to every stakeholder?",
     "options": [
-      "It raises annual ERP license fees",
-      "It prevents buyers placing orders",
-      "It removes all port customs holds",
-      "Each group needs different details"
+      "It boosts annual ERP billings",
+      "It blocks buyers from ordering",
+      "Each group needs tailored info",
+      "It triggers long customs holds"
     ],
-    "answer": 3,
-    "coaching": "Tailor depth, tone, and channel to audience."
+    "answer": 2,
+    "coaching": "Matching report length and focus to each group keeps key decisions fast and accurate."
   },
   {
     "id": "SCM215-M-MCQ-041",
@@ -771,15 +967,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Moving some production closer to customer markets is called:",
+    "stem": "A Saudi firm moves part of its manufacturing to nearby regional plants. What is this?",
     "options": [
-      "Nearshoring or localization",
-      "Global distant offshoring",
-      "Cross-border consolidation",
-      "Full-container break-bulk"
+      "Distant global offshoring",
+      "Nearshoring production",
+      "Port hub consolidation",
+      "Bulk vessel splitting"
     ],
-    "answer": 0,
-    "coaching": "Shortens lead times and lowers sea chokepoint risk."
+    "answer": 1,
+    "coaching": "Nearshoring places supply closer to buyers to shorten lead times and cut transit risk."
   },
   {
     "id": "SCM215-M-MCQ-042",
@@ -790,15 +986,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "A sudden 10% currency rise in a supplier’s country makes imports:",
+    "stem": "A supplier's home currency rises 10% against the Riyal. How does that hit imports?",
     "options": [
-      "Clear customs much faster",
-      "Cost more when paid in SAR",
-      "Exempt from local import duties",
-      "Ship cheaper by ocean freight"
+      "Imports cost more in Riyals",
+      "Cargo clears borders faster",
+      "Tariffs drop on each pallet",
+      "Ocean freight rates decline"
     ],
-    "answer": 1,
-    "coaching": "Exchange rate shifts alter landed cost overnight."
+    "answer": 0,
+    "coaching": "A stronger foreign currency raises the SAR landed cost of imported raw materials."
   },
   {
     "id": "SCM215-M-MCQ-043",
@@ -809,15 +1005,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Top priority when selecting a new warehouse site:",
+    "stem": "What should weigh most when choosing a city location for a national distribution center?",
     "options": [
-      "Lowest raw land price alone",
-      "Distance from rival warehouses",
-      "Highways, ports, buyers & staff",
-      "Largest empty roof area alone"
+      "Cheapest raw desert plot",
+      "Distance from rival depots",
+      "Roads, ports, buyers, labor",
+      "Largest empty yard roof"
     ],
     "answer": 2,
-    "coaching": "Freight savings outweigh tiny rent gaps."
+    "coaching": "Access to transport corridors, customers, and skilled crews outweighs cheap land alone."
   },
   {
     "id": "SCM215-M-MCQ-044",
@@ -828,15 +1024,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Merging many small LTL shipments into 1 full FTL truck is:",
+    "stem": "Dispatch merges twelve small LTL orders into one full truck heading to Dammam. Term?",
     "options": [
+      "Cross-docking",
       "Break-bulk",
-      "Return defect",
-      "Safety stock",
+      "Backhauling",
       "Consolidation"
     ],
     "answer": 3,
-    "coaching": "Lowers per-unit line-haul transport cost."
+    "coaching": "Consolidation fills trailer capacity to lower the shipping cost per single carton."
   },
   {
     "id": "SCM215-M-MCQ-045",
@@ -847,15 +1043,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Goal of Cost vs. Service trade-off management:",
+    "stem": "A Riyadh online store promises faster delivery while keeping prices low. Which SCM choice guides that promise?",
     "options": [
-      "Hit valued SLA at fair profit",
-      "Hit 100% fill on every SKU",
-      "Cut freight spend to the floor",
-      "Hold maximum buffer at all hubs"
+      "Balancing speed with total cost",
+      "Holding max stock at every hub",
+      "Cutting freight below safe rates",
+      "Keeping zero safety stock items"
     ],
     "answer": 0,
-    "coaching": "Smart balance wins loyal profit."
+    "coaching": "Managers weigh delivery speed against holding and freight costs to protect profit margins."
   },
   {
     "id": "SCM215-M-MCQ-046",
@@ -866,15 +1062,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "WMS shows 40 boxes, shelf holds 35. Best FIRST move:",
+    "stem": "The WMS lists 40 cartons, but the rack holds only 35. What should a supervisor do first?",
     "options": [
-      "Overwrite WMS to 35 right away",
-      "Find why 5 went missing first",
-      "Order 40 extra units today",
-      "Ship 35 and close the order"
+      "Change WMS to 35 right now",
+      "Find why five went missing",
+      "Order 40 more cartons now",
+      "Ship 35 and close the ticket"
     ],
     "answer": 1,
-    "coaching": "Prevents repeat theft or skipped scans."
+    "coaching": "Investigating the root cause stops repeated skipped scans, mispicks, or shrink losses."
   },
   {
     "id": "SCM215-M-MCQ-047",
@@ -885,15 +1081,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Workers walking 3 km hunting misplaced tools = which waste?",
+    "stem": "Packers walk back and forth across a bay searching for tape guns. Which waste is this?",
     "options": [
-      "Inventory",
-      "Overproduction",
+      "Skills",
+      "Defects",
       "Motion",
-      "Transport"
+      "Waiting"
     ],
     "answer": 2,
-    "coaching": "Motion = excess human movement inside workstation."
+    "coaching": "Motion waste covers unnecessary walking, bending, or reaching inside a single workstation."
   },
   {
     "id": "SCM215-M-MCQ-048",
@@ -904,15 +1100,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Small daily team improvements led by frontline staff =",
+    "stem": "What term names small daily process improvements suggested by frontline depot staff?",
     "options": [
-      "Overproduction",
-      "Batch Pushing",
-      "Cross-docking",
-      "Kaizen"
+      "Kaizen",
+      "Kanban",
+      "Overpack",
+      "Rework"
     ],
-    "answer": 3,
-    "coaching": "Compounds into massive cost & morale gains."
+    "answer": 0,
+    "coaching": "Kaizen builds continuous daily improvement through practical ideas from the people doing the work."
   },
   {
     "id": "SCM215-M-MCQ-049",
@@ -923,15 +1119,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Buying raw resin contracts from Jubail belongs to:",
+    "stem": "A plastics firm signs resin buying contracts in Jubail. Which SCOR stage fits best?",
     "options": [
-      "Source",
       "Deliver",
       "Return",
-      "Make"
+      "Make",
+      "Source"
     ],
-    "answer": 0,
-    "coaching": "Procurement and vendor management sit in Source."
+    "answer": 3,
+    "coaching": "The Source stage covers supplier selection, purchasing contracts, and inbound material receipt."
   },
   {
     "id": "SCM215-M-MCQ-050",
@@ -942,15 +1138,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "Strong logistics hubs diversify an economy by growing:",
+    "stem": "How do modern logistics hubs help diversify a national economy beyond oil exports?",
     "options": [
-      "Single-commodity oil exports only",
-      "Non-oil trade, jobs & export firms",
-      "Long-term warehouse holding costs",
-      "Manual border paper inspections"
+      "Boost crude oil exports only",
+      "Grow non-oil trade and jobs",
+      "Raise depot holding charges",
+      "Add manual customs checks"
     ],
     "answer": 1,
-    "coaching": "Key pillar of Vision 2030 GDP growth."
+    "coaching": "Efficient ports and freight corridors attract manufacturing, re-export trade, and skilled jobs."
   },
   {
     "id": "SCM215-M-MCQ-051",
@@ -961,15 +1157,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "During a sudden global shortage, vendors usually prioritize:",
+    "stem": "During a global chip shortage, which buyers typically receive scarce stock first?",
     "options": [
-      "Spot buyers placing one-off bids",
-      "Late-paying high-discount accounts",
-      "Trusted fair-paying SRM partners",
-      "Buyers sending last-minute orders"
+      "One-off spot auction buyers",
+      "Late-paying discount accounts",
+      "Last-minute rush order teams",
+      "Trusted fair-paying SRM firms"
     ],
-    "answer": 2,
-    "coaching": "Trust pays off massively in crisis weeks!"
+    "answer": 3,
+    "coaching": "Long-term trust and reliable payment terms protect allocation priority during tight markets."
   },
   {
     "id": "SCM215-M-MCQ-052",
@@ -980,15 +1176,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 1.1, 3.1",
     "inference": "L1",
-    "stem": "BEST time to talk to stakeholders about a major warehouse shift change:",
+    "stem": "When should a depot manager involve staff and drivers in a major shift-plan change?",
     "options": [
-      "After new shifts run for a month",
-      "Only once staff complaints rise",
-      "On the morning shifts take effect",
-      "Early before launch to get input"
+      "One month after launch starts",
+      "Only after complaints pile up",
+      "Early before launch for input",
+      "On the morning shifts change"
     ],
-    "answer": 3,
-    "coaching": "Early dialogue prevents late vetoes and rumors."
+    "answer": 2,
+    "coaching": "Early engagement catches practical blind spots and reduces resistance before launch day."
   },
   {
     "id": "SCM215-M-MCQ-053",
@@ -999,15 +1195,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Biggest weakness of 100% single-country distant sourcing:",
+    "stem": "What is the biggest weakness of buying 100% of a key part from one distant country?",
     "options": [
-      "No backup when lanes close down",
-      "Very short door-to-door lead time",
-      "No foreign exchange rate risk",
-      "Higher local factory labor cost"
+      "No backup if lanes close",
+      "Very short transit lead time",
+      "Zero currency rate exposure",
+      "Lower local dock labor costs"
     ],
     "answer": 0,
-    "coaching": "Distance magnifies disruption recovery time."
+    "coaching": "Single-country dependence leaves the entire chain exposed to local strikes, storms, or closures."
   },
   {
     "id": "SCM215-M-MCQ-054",
@@ -1018,15 +1214,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "The \"China+1\" / dual-region strategy aims mainly to:",
+    "stem": "What is the main goal of a dual-region sourcing plan such as China+1?",
     "options": [
-      "Move all volume to air freight",
-      "Cut reliance on one country",
-      "End contracts with Asian plants",
-      "Lower safety stock to zero"
+      "Shift all freight onto planes",
+      "Cut risk from one country",
+      "Drop contracts across Asia",
+      "Set safety buffers to zero"
     ],
     "answer": 1,
-    "coaching": "Splits supply risk across regions safely."
+    "coaching": "Splitting orders across two regions protects supply continuity if one country faces disruption."
   },
   {
     "id": "SCM215-M-MCQ-055",
@@ -1037,15 +1233,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "What is a company’s \"supply chain footprint\"?",
+    "stem": "Which statement accurately describes a company's supply chain footprint?",
     "options": [
-      "Annual total freight spend",
-      "List of top retail SKUs",
-      "Map of plants, hubs, lanes",
-      "Monthly supplier defect score"
+      "Total yearly freight spend",
+      "List of top selling SKUs",
+      "Monthly vendor defect score",
+      "Map of plants, hubs, lanes"
     ],
-    "answer": 2,
-    "coaching": "Guides long-term network decisions."
+    "answer": 3,
+    "coaching": "A footprint shows the physical locations and freight links that form the distribution network."
   },
   {
     "id": "SCM215-M-MCQ-056",
@@ -1056,15 +1252,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Splitting 1 giant rail/ship load into small store drops is:",
+    "stem": "A depot splits one giant ship container into small pallets for local stores. Term?",
     "options": [
+      "Break-bulk",
       "Consolidation",
-      "Overproduction",
-      "Nearshoring",
-      "Break-bulk"
+      "Cross-docking",
+      "Nearshoring"
     ],
-    "answer": 3,
-    "coaching": "Matches huge bulk intake to local retail size."
+    "answer": 0,
+    "coaching": "Break-bulk converts low-cost bulk arrivals into store-sized outbound deliveries."
   },
   {
     "id": "SCM215-M-MCQ-057",
@@ -1075,15 +1271,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Handling vast 1,000+ km Saudi distances safely requires:",
+    "stem": "What helps fleets cover 1,000+ km Saudi freight corridors safely and reliably?",
     "options": [
-      "Regional hubs & driver rest bays",
-      "Single nonstop 20-hour haul runs",
-      "One hub in Jeddah for all towns",
-      "Daily small vans from each plant"
+      "Nonstop solo 20-hour drives",
+      "Regional hubs and rest bays",
+      "Single coastal hub nationwide",
+      "Small daily vans from plants"
     ],
-    "answer": 0,
-    "coaching": "Safety + reliability across long corridors."
+    "answer": 1,
+    "coaching": "Regional hubs and scheduled rest stops protect driver alertness and on-time highway delivery."
   },
   {
     "id": "SCM215-M-MCQ-058",
@@ -1094,15 +1290,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Grouping SKUs by annual consumption value (price × usage) is:",
+    "stem": "Which inventory tool groups SKUs by annual usage value (unit price × yearly volume)?",
     "options": [
-      "5S Shine",
-      "ABC Analysis",
-      "SCOR Return",
-      "Fishbone"
+      "5S workplace",
+      "SCOR returns",
+      "ABC analysis",
+      "Kaizen board"
     ],
-    "answer": 1,
-    "coaching": "Focuses tight cash control where it matters most."
+    "answer": 2,
+    "coaching": "ABC analysis directs tighter tracking and capital controls toward high-value fast movers."
   },
   {
     "id": "SCM215-M-MCQ-059",
@@ -1113,15 +1309,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Manager ignores frontline operator’s smart fix idea =",
+    "stem": "A supervisor ignores a picker's smart layout fix without reading it. Which waste is this?",
     "options": [
-      "Overprocessing waste",
-      "Unnecessary waiting",
-      "Non-utilized talent",
-      "Excess stock buildup"
+      "Overprocessing",
+      "Excess waiting",
+      "High inventory",
+      "Unused talent"
     ],
-    "answer": 2,
-    "coaching": "Frontline crews see daily friction best."
+    "answer": 3,
+    "coaching": "Ignoring frontline ideas wastes employee skills that could quickly cut daily friction."
   },
   {
     "id": "SCM215-M-MCQ-060",
@@ -1132,15 +1328,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Why does 5S \"Shine\" do MORE than just make desks pretty?",
+    "stem": "Why does the 5S Shine step do more than keep a warehouse floor looking tidy?",
     "options": [
-      "Sets fixed bin labels on racks",
-      "Removes broken pallets from bays",
-      "Standardizes daily shift checklists",
-      "Spots leaks, frayed wires & faults"
+      "Sets fixed labels on racks",
+      "Sorts old pallets off bays",
+      "Spots oil leaks and faults",
+      "Audits shift sheets daily"
     ],
-    "answer": 3,
-    "coaching": "Cleaning doubles as daily preventive inspection."
+    "answer": 2,
+    "coaching": "Regular cleaning doubles as an inspection habit that reveals leaks and equipment faults early."
   },
   {
     "id": "SCM215-M-WR-001",
@@ -1376,15 +1572,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which flow runs BOTH ways in SCOR?",
+    "stem": "Which supply chain flow travels in both directions inside the SCOR model?",
     "options": [
-      "Information flow",
       "Physical goods flow",
-      "Supplier cash flow",
-      "Return scrap flow"
+      "Information flow",
+      "Outbound truck flow",
+      "Factory output flow"
     ],
-    "answer": 0,
-    "coaching": "Two-way sync prevents surprises."
+    "answer": 1,
+    "coaching": "Information flows both upstream and downstream so suppliers, hubs, and buyers stay in sync."
   },
   {
     "id": "SCM215-F-MCQ-002",
@@ -1395,15 +1591,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Merging small inbound loads into 1 full truck =",
+    "stem": "What do planners call combining small inbound orders into one full truckload?",
     "options": [
-      "Break-bulk",
+      "Cross-docking",
+      "Break-bulk work",
       "Consolidation",
-      "Motion",
-      "Defects"
+      "Safety buffering"
     ],
-    "answer": 1,
-    "coaching": "Cuts per-unit freight bill."
+    "answer": 2,
+    "coaching": "Consolidation merges small shipments into one full load to cut freight cost per unit."
   },
   {
     "id": "SCM215-F-MCQ-003",
@@ -1414,15 +1610,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Six Sigma’s target defect level per million opportunities:",
+    "stem": "Which defect rate does a true Six Sigma process aim to achieve?",
     "options": [
-      "340 defects per million",
-      "34 defects per million",
       "3.4 defects per million",
+      "34 defects per million",
+      "340 defects per million",
       "500 defects per million"
     ],
-    "answer": 2,
-    "coaching": "Represents extreme process consistency."
+    "answer": 0,
+    "coaching": "Six Sigma targets 3.4 defects per million opportunities by shrinking process variation."
   },
   {
     "id": "SCM215-F-MCQ-004",
@@ -1433,15 +1629,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which tool ranks defects tallest-to-shortest to find the vital 80/20 causes?",
+    "stem": "Which quality chart sorts defect counts from tallest bar to shortest bar to show the top 80%?",
     "options": [
-      "Fishbone Diagram",
-      "Control Chart",
-      "Check Sheet",
-      "Pareto Chart"
+      "Control chart",
+      "Check sheet",
+      "Fishbone map",
+      "Pareto chart"
     ],
     "answer": 3,
-    "coaching": "Helps focus limited budget on biggest wins."
+    "coaching": "A Pareto chart ranks defect causes highest to lowest so teams fix the vital few problems first."
   },
   {
     "id": "SCM215-F-MCQ-005",
@@ -1452,15 +1648,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which software manages receiving, bin slotting & picking INSIDE the warehouse?",
+    "stem": "A Jeddah manager needs to track stock slots, pallet scans, and pick waves inside four walls. Which tool fits?",
     "options": [
-      "WMS",
-      "TMS",
-      "ERP",
-      "CRM"
+      "TMS platform",
+      "CRM platform",
+      "WMS platform",
+      "ERP platform"
     ],
-    "answer": 0,
-    "coaching": "Warehouse Management System owns the 4 walls."
+    "answer": 2,
+    "coaching": "A Warehouse Management System controls inventory moves, bin locations, and picking inside the depot."
   },
   {
     "id": "SCM215-F-MCQ-006",
@@ -1471,15 +1667,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Total true cost to pick, pack, deliver & service one customer order:",
+    "stem": "Which metric captures the full cost to pick, pack, ship, and support one customer order?",
     "options": [
-      "Sticker price",
-      "Cost-to-Serve",
-      "Lead time",
-      "Kaizen"
+      "Gross unit price",
+      "Order fill rate",
+      "Cost to serve",
+      "Order cycle time"
     ],
-    "answer": 1,
-    "coaching": "Reveals whether big-revenue buyers actually earn profit."
+    "answer": 2,
+    "coaching": "Cost-to-Serve adds handling, freight, and service costs to show true profit per order or buyer."
   },
   {
     "id": "SCM215-F-MCQ-007",
@@ -1490,15 +1686,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Ability to absorb disruption and recover quickly/stronger:",
+    "stem": "What term describes a supply chain that absorbs a sudden shock and recovers fast?",
     "options": [
-      "Overproduction",
-      "Defects",
+      "Efficiency",
       "Resilience",
-      "Static push"
+      "Push flow",
+      "Utilization"
     ],
-    "answer": 2,
-    "coaching": "Core goal of modern SCRM."
+    "answer": 1,
+    "coaching": "Resilience keeps goods moving and speeds recovery after port closures, storms, or supplier halts."
   },
   {
     "id": "SCM215-F-MCQ-008",
@@ -1509,15 +1705,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "The 3 pillars of Triple Bottom Line (TBL) are:",
+    "stem": "Which three pillars form the Triple Bottom Line sustainability framework?",
     "options": [
-      "Plan, Source, and Make",
-      "Cost, Speed, and Quality",
-      "Lean, Agile, and Hybrid",
-      "Profit, Planet, & People"
+      "Profit, Planet, People",
+      "Plan, Source, Deliver",
+      "Cost, Speed, Quality",
+      "Lean, Agile, Hybrid"
     ],
-    "answer": 3,
-    "coaching": "Balanced economic, environmental, and social success."
+    "answer": 0,
+    "coaching": "Triple Bottom Line weighs financial return together with environmental impact and worker well-being."
   },
   {
     "id": "SCM215-F-MCQ-009",
@@ -1528,15 +1724,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which DMAIC step locks improvements permanently?",
+    "stem": "Which DMAIC phase sets up SOPs and monitoring charts to lock in a new improvement?",
     "options": [
-      "Control",
-      "Define",
       "Measure",
-      "Analyze"
+      "Analyze",
+      "Define",
+      "Control"
     ],
-    "answer": 0,
-    "coaching": "SOPs + charts keep gains alive."
+    "answer": 3,
+    "coaching": "Control uses standard procedures and live KPI charts so improved results do not slip back."
   },
   {
     "id": "SCM215-F-MCQ-010",
@@ -1547,15 +1743,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Predictable functional staples (rice, salt, cement) fit:",
+    "stem": "Which supply chain design best fits steady staple goods like rice, flour, or cement?",
     "options": [
-      "Responsive agile supply chain",
-      "Efficient lean supply chain",
-      "Express air-bridge network",
-      "Spot-market rush ordering"
+      "Spot-buy rush sourcing",
+      "Efficient lean chain",
+      "Responsive agile chain",
+      "Express air network"
     ],
     "answer": 1,
-    "coaching": "Lowest cost + steady utilization win."
+    "coaching": "Steady functional staples sell best through an efficient lean chain focused on low unit cost."
   },
   {
     "id": "SCM215-F-MCQ-011",
@@ -1566,15 +1762,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Strategic SRM partnerships prioritize:",
+    "stem": "Which type of vendor should receive the deepest SRM partnership effort?",
     "options": [
-      "Low-cost common office supplies",
-      "One-off seasonal spot brokers",
-      "Critical high-risk key vendors",
-      "Standard disposable tape lots"
+      "Low-risk office supply sellers",
+      "One-time spot market brokers",
+      "Disposable carton traders",
+      "Critical high-risk suppliers"
     ],
-    "answer": 2,
-    "coaching": "Focus deep time on top value."
+    "answer": 3,
+    "coaching": "Strategic SRM focuses close reviews and joint plans on critical suppliers that carry high risk or value."
   },
   {
     "id": "SCM215-F-MCQ-012",
@@ -1585,15 +1781,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Best strategy for 2-month Ramadan peak space:",
+    "stem": "Which warehouse option best handles a temporary two-month Ramadan demand spike?",
     "options": [
-      "Build a new owned hub",
-      "Sign a 10-year lease",
-      "Cap customer orders",
-      "Flexible 3PL overflow"
+      "Flexible 3PL overflow",
+      "New company-owned hub",
+      "Ten-year fixed lease",
+      "Hard cap on orders"
     ],
-    "answer": 3,
-    "coaching": "Avoids fixed idle rent."
+    "answer": 0,
+    "coaching": "Flexible 3PL overflow adds short-term space for peak months without leaving empty fixed rent later."
   },
   {
     "id": "SCM215-F-MCQ-013",
@@ -1604,15 +1800,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why can a \"3-day average\" hide an angry customer problem?",
+    "stem": "Why can an average 3-day delivery time still leave customers frustrated?",
     "options": [
-      "Wide 1–7 day swings hurt trust",
-      "Averages exclude weekend log times",
-      "Averages ignore air freight rates",
-      "Averages track Class A SKUs only"
+      "Averages skip weekend log notes",
+      "Averages drop air freight bills",
+      "Averages track bulk SKUs only",
+      "Wide 1–7 day swings hurt trust"
     ],
-    "answer": 0,
-    "coaching": "Variation is the true enemy of quality."
+    "answer": 3,
+    "coaching": "A normal average can hide wide late swings that break delivery promises and damage buyer trust."
   },
   {
     "id": "SCM215-F-MCQ-014",
@@ -1623,15 +1819,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which diagram organizes brainstormed causes into People, Machine, Method, Material?",
+    "stem": "Which visual layout sorts team-guessed failure triggers into Man, Machine, Method, and Material?",
     "options": [
-      "Pareto Chart",
-      "Fishbone Diagram",
-      "Control Chart",
-      "SCOR Matrix"
+      "Pareto bar chart",
+      "Fishbone diagram",
+      "Control run chart",
+      "SCOR flow matrix"
     ],
     "answer": 1,
-    "coaching": "Structures root-cause teamwork cleanly."
+    "coaching": "A Fishbone diagram groups brainstormed root causes into clear categories so teams investigate systematically."
   },
   {
     "id": "SCM215-F-MCQ-015",
@@ -1642,15 +1838,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which software plans routes, carriers & freight bills OUTSIDE?",
+    "stem": "Which software schedules road routes, carrier selection, and freight billing outside the depot?",
     "options": [
-      "WMS",
-      "ERP",
-      "TMS",
-      "CRM"
+      "TMS system",
+      "WMS system",
+      "CRM system",
+      "ERP system"
     ],
-    "answer": 2,
-    "coaching": "Transportation Management System owns moves on the road."
+    "answer": 0,
+    "coaching": "A Transportation Management System plans truckloads, carrier rates, routes, and freight invoices on the road."
   },
   {
     "id": "SCM215-F-MCQ-016",
@@ -1661,15 +1857,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Total elapsed time from order received to final customer delivery:",
+    "stem": "Which KPI counts the total days from order placement until final buyer delivery?",
     "options": [
-      "Order Fill Rate",
-      "Cost-to-Serve",
-      "Safety Stock Days",
-      "Order Cycle Time"
+      "Safety stock days",
+      "Order fill rate",
+      "Order cycle time",
+      "Asset turnover"
     ],
-    "answer": 3,
-    "coaching": "Shorter cycle times improve loyalty & working capital."
+    "answer": 2,
+    "coaching": "Order Cycle Time measures full end-to-end delivery speed from order entry to customer receipt."
   },
   {
     "id": "SCM215-F-MCQ-017",
@@ -1680,15 +1876,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Buying critical parts from 2+ qualified vendors is:",
+    "stem": "A firm splits orders for a key valve across three separate factories. What strategy is this?",
     "options": [
-      "Multi-sourcing",
       "Single-sourcing",
-      "Consolidation",
-      "Overprocessing"
+      "Multi-sourcing",
+      "Order batching",
+      "Postponement"
     ],
-    "answer": 0,
-    "coaching": "Eliminates single points of failure."
+    "answer": 1,
+    "coaching": "Multi-sourcing spreads orders across independent suppliers so one plant shutdown does not halt supply."
   },
   {
     "id": "SCM215-F-MCQ-018",
@@ -1699,15 +1895,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "In ESG, the letter \"G\" stands for:",
+    "stem": "What does the letter \"G\" represent in an ESG sustainability report?",
     "options": [
-      "Global green shipping",
-      "Governance & audit ethics",
-      "Growth in unit margin",
-      "Grid energy efficiency"
+      "Green freight lanes",
+      "Global market share",
+      "Grid power savings",
+      "Governance ethics"
     ],
-    "answer": 1,
-    "coaching": "Builds honest investor and regulator trust."
+    "answer": 3,
+    "coaching": "Governance covers honest audits, board oversight, anti-bribery rules, and transparent supplier records."
   },
   {
     "id": "SCM215-F-MCQ-019",
@@ -1718,15 +1914,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Best tool to brainstorm 6M root causes:",
+    "stem": "A warehouse team wants to list every possible reason for damaged cartons during a meeting. Which tool fits best?",
     "options": [
-      "Pareto",
-      "TMS",
-      "Fishbone",
-      "ERP"
+      "Pareto chart",
+      "Control chart",
+      "Check sheet",
+      "Fishbone map"
     ],
-    "answer": 2,
-    "coaching": "Visual cause-and-effect map."
+    "answer": 3,
+    "coaching": "Teams use a Fishbone diagram during brainstorming to capture all possible causes before testing them."
   },
   {
     "id": "SCM215-F-MCQ-020",
@@ -1737,15 +1933,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Unpredictable trendy Eid fashion fits:",
+    "stem": "Which supply chain model best suits trendy Eid fashion with unpredictable sales spikes?",
     "options": [
-      "Slow 10-month batch push",
-      "Bulk ocean-only sourcing",
-      "Fixed low-flex capacity",
-      "Responsive agile chain"
+      "Responsive agile chain",
+      "Long ocean batch push",
+      "Fixed low-flex plants",
+      "Bulk staple lean flow"
     ],
-    "answer": 3,
-    "coaching": "Speed & adaptability prevent dead stock."
+    "answer": 0,
+    "coaching": "Volatile seasonal fashion needs a responsive agile chain that adjusts output quickly to real sales."
   },
   {
     "id": "SCM215-F-MCQ-021",
@@ -1756,15 +1952,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "High Power / Low Interest quadrant rule:",
+    "stem": "How should you manage a stakeholder placed in the High Power, Low Interest quadrant?",
     "options": [
-      "Keep satisfied via brief KPIs",
-      "Monitor with light yearly checks",
-      "Manage closely with daily syncs",
-      "Keep informed via regular notes"
+      "Manage closely every day",
+      "Keep satisfied with briefs",
+      "Monitor with annual notes",
+      "Keep informed each week"
     ],
-    "answer": 0,
-    "coaching": "Respects executive time."
+    "answer": 1,
+    "coaching": "High-power, low-interest leaders need concise KPI summaries so they stay satisfied without overload."
   },
   {
     "id": "SCM215-F-MCQ-022",
@@ -1775,15 +1971,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Class A holds ~80% value so gets:",
+    "stem": "Class A SKUs hold about 80% of inventory value. Which count policy fits them best?",
     "options": [
-      "Annual physical count",
+      "One yearly full count",
+      "Random spot audits",
       "Frequent cycle counts",
-      "Visual two-bin check",
-      "Random spot audit"
+      "Loose visual checks"
     ],
-    "answer": 1,
-    "coaching": "High-value focus saves cash."
+    "answer": 2,
+    "coaching": "Frequent cycle counts protect accuracy on Class A items because small errors cost the most cash."
   },
   {
     "id": "SCM215-F-MCQ-023",
@@ -1794,15 +1990,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "DMAIC phase collecting exact baseline timestamps & defect rates:",
+    "stem": "In which DMAIC phase do teams gather baseline timestamps and current defect counts?",
     "options": [
       "Improve",
       "Control",
       "Measure",
-      "Define"
+      "Analyze"
     ],
     "answer": 2,
-    "coaching": "Never fix blind without baseline data."
+    "coaching": "Measure builds a reliable baseline of current errors and cycle times before proposing any fix."
   },
   {
     "id": "SCM215-F-MCQ-024",
@@ -1813,15 +2009,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "A temperature dot jumps ABOVE the Upper Control Limit (UCL) on a:",
+    "stem": "A cold-chain temperature reading jumps above the Upper Control Limit. Which chart caught it?",
     "options": [
-      "Pareto Chart",
-      "ABC table",
-      "Bill of Lading",
-      "Control Chart"
+      "Control chart",
+      "Pareto chart",
+      "ABC matrix",
+      "Gantt chart"
     ],
-    "answer": 3,
-    "coaching": "Signals abnormal special-cause trouble needing fast check."
+    "answer": 0,
+    "coaching": "A Control Chart flags out-of-limit spikes immediately so teams inspect special-cause problems fast."
   },
   {
     "id": "SCM215-F-MCQ-025",
@@ -1832,15 +2028,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which platform unites finance, sales, HR & procurement in one database?",
+    "stem": "Which central platform connects accounting, purchasing, staffing, and sales records together?",
     "options": [
-      "ERP",
-      "WMS",
-      "TMS",
-      "EDI"
+      "WMS hub",
+      "TMS hub",
+      "EDI feed",
+      "ERP suite"
     ],
-    "answer": 0,
-    "coaching": "Single source of truth stops department silos."
+    "answer": 3,
+    "coaching": "An ERP suite shares one database across finance, buying, HR, and sales to eliminate data silos."
   },
   {
     "id": "SCM215-F-MCQ-026",
@@ -1851,15 +2047,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Ordered 500 units, shipped 450 right away from stock. Fill Rate =",
+    "stem": "A customer orders 500 units and receives 450 right away from ready stock. What is the fill rate?",
     "options": [
       "10%",
+      "50%",
       "90%",
-      "100%",
-      "50%"
+      "100%"
     ],
-    "answer": 1,
-    "coaching": "450 ÷ 500 = 0.90 = 90%."
+    "answer": 2,
+    "coaching": "Fill rate divides shipped units by ordered units: 450 divided by 500 equals 90% on-hand fulfillment."
   },
   {
     "id": "SCM215-F-MCQ-027",
@@ -1870,15 +2066,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Your direct supplier’s own raw-material supplier is called:",
+    "stem": "What do supply chain managers call the raw-material vendor supplying your direct factory?",
     "options": [
       "Tier-1 vendor",
+      "Tier-2 vendor",
       "Direct buyer",
-      "Tier-2 supplier",
       "3PL carrier"
     ],
-    "answer": 2,
-    "coaching": "Hidden Tier-2 halts stop Tier-1 plants silently."
+    "answer": 1,
+    "coaching": "Tier-2 suppliers feed your Tier-1 factory, so hidden Tier-2 delays can silently halt your orders."
   },
   {
     "id": "SCM215-F-MCQ-028",
@@ -1889,15 +2085,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "Replacing single-use throwaway cartons with returnable crate loops =",
+    "stem": "Switching from disposable wooden boxes to returnable plastic crate loops demonstrates which model?",
     "options": [
-      "Linear Take-Make-Trash",
-      "Push Batch Production",
-      "Traditional Bulk Buy",
-      "Circular Economy Loop"
+      "Linear throwaway flow",
+      "Push batch production",
+      "Circular economy loop",
+      "Bulk spot purchasing"
     ],
-    "answer": 3,
-    "coaching": "Eliminates waste continuously."
+    "answer": 2,
+    "coaching": "A circular economy loop reuses crates repeatedly to cut packaging waste and recurring buy costs."
   },
   {
     "id": "SCM215-F-MCQ-029",
@@ -1908,15 +2104,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "System guiding picking inside warehouse:",
+    "stem": "Pickers use handheld barcode guns to verify every bin and pallet inside a Riyadh hub. Which software guides them?",
     "options": [
-      "WMS",
-      "TMS",
-      "CRM",
-      "EDI"
+      "WMS software",
+      "TMS software",
+      "CRM software",
+      "EDI software"
     ],
     "answer": 0,
-    "coaching": "Four walls ownership."
+    "coaching": "WMS software directs barcode scans, bin verification, and pick waves inside the warehouse walls."
   },
   {
     "id": "SCM215-F-MCQ-030",
@@ -1927,15 +2123,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Aligning supply chain design to customer Value Proposition =",
+    "stem": "Matching supply chain speed and cost structure directly to what customers value is called?",
     "options": [
-      "Overproduction",
-      "Strategic Fit",
-      "Defects",
-      "Pareto"
+      "Inventory pooling",
+      "Lean batching",
+      "Risk transfer",
+      "Strategic fit"
     ],
-    "answer": 1,
-    "coaching": "Core Unit 12 rule!"
+    "answer": 3,
+    "coaching": "Strategic fit aligns operational design with the customer value proposition so cost and speed match demand."
   },
   {
     "id": "SCM215-F-MCQ-031",
@@ -1946,15 +2142,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Foreign 100 + Freight 25 + Duty 15 =",
+    "stem": "An import costs 100 SAR at the factory, 25 SAR freight, and 15 SAR duty. What is the landed cost?",
     "options": [
-      "100 SAR unit price",
-      "125 SAR CIF freight",
-      "140 SAR landed cost",
-      "115 SAR duty price"
+      "100 SAR total",
+      "115 SAR total",
+      "125 SAR total",
+      "140 SAR total"
     ],
-    "answer": 2,
-    "coaching": "Sum all delivery charges."
+    "answer": 3,
+    "coaching": "Landed cost sums product price, freight, and customs duty (100 + 25 + 15 = 140 SAR) for true buying cost."
   },
   {
     "id": "SCM215-F-MCQ-032",
@@ -1965,15 +2161,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Excess human searching & walking =",
+    "stem": "Workers spend extra minutes walking and searching for misplaced packing tape. Which Lean waste is this?",
     "options": [
       "Transport waste",
-      "Overproduction",
-      "Defects",
-      "Motion waste"
+      "Motion waste",
+      "Waiting waste",
+      "Defect waste"
     ],
-    "answer": 3,
-    "coaching": "Fix with 5S Set in order."
+    "answer": 1,
+    "coaching": "Motion waste covers unnecessary worker walking, bending, or searching and is fixed by 5S Set in Order."
   },
   {
     "id": "SCM215-F-MCQ-033",
@@ -1984,15 +2180,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "DMAIC phase proving the TRUE root cause using data:",
+    "stem": "Which DMAIC phase uses data tests to confirm the real root cause of recurring errors?",
     "options": [
-      "Analyze",
-      "Control",
-      "Define",
-      "Improve"
+      "Analyze phase",
+      "Control phase",
+      "Measure phase",
+      "Improve phase"
     ],
     "answer": 0,
-    "coaching": "Separates real causes from loud opinions."
+    "coaching": "Analyze tests collected data to prove the true root cause instead of relying on team guesses."
   },
   {
     "id": "SCM215-F-MCQ-034",
@@ -2003,15 +2199,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Which tool feeds clean raw defect counts INTO a Pareto chart?",
+    "stem": "Which simple frontline tool collects raw defect tally marks before building a Pareto chart?",
     "options": [
-      "Annual KPI scorecard",
-      "Simple check sheet tally",
-      "Fishbone cause chart",
-      "Upper control limit chart"
+      "Annual KPI review",
+      "Fishbone cause map",
+      "Check sheet tally",
+      "Control limit line"
     ],
-    "answer": 1,
-    "coaching": "Fast frontline marks build honest charts."
+    "answer": 2,
+    "coaching": "A check sheet records fast, accurate defect tallies on the floor to feed clean data into charts."
   },
   {
     "id": "SCM215-F-MCQ-035",
@@ -2022,15 +2218,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Where does Blockchain add REAL extra value?",
+    "stem": "Which logistics task gains the strongest real benefit from a shared Blockchain ledger?",
     "options": [
-      "Single-site payroll shift entry",
-      "Internal warehouse bin slotting",
-      "Shared food/pharma origin tracking",
-      "Basic local truck route maps"
+      "Internal payroll timesheets",
+      "Warehouse bin slot labels",
+      "Shared food origin logs",
+      "Local van route schedules"
     ],
     "answer": 2,
-    "coaching": "Tamper-proof ledger across independent partners."
+    "coaching": "Blockchain adds real value when multiple independent firms need a shared tamper-proof origin record."
   },
   {
     "id": "SCM215-F-MCQ-036",
@@ -2041,15 +2237,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Comparing your KPIs against top industry leaders is:",
+    "stem": "A Dammam distributor measures its dock speed against the fastest regional hubs to set targets. What practice is this?",
     "options": [
-      "Overproduction",
-      "Return flow",
-      "5S Shine",
-      "Benchmarking"
+      "Risk pooling",
+      "Benchmarking",
+      "Cross-docking",
+      "Postponement"
     ],
-    "answer": 3,
-    "coaching": "Identifies realistic performance gaps."
+    "answer": 1,
+    "coaching": "Benchmarking compares your hub metrics with leading operators to uncover practical improvement gaps."
   },
   {
     "id": "SCM215-F-MCQ-037",
@@ -2060,15 +2256,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Core global lesson taught by COVID-19 supply shocks:",
+    "stem": "Which key lesson did global firms learn after COVID-19 disrupted long shipping lanes?",
     "options": [
-      "Zero-buffer JIT breaks under shocks",
-      "Hold large buffers on every SKU",
-      "Source all parts from one plant",
-      "Keep Tier-2 suppliers off maps"
+      "Zero-buffer JIT snaps fast",
+      "Huge stock across all SKUs",
+      "Single vendor for all parts",
+      "Drop Tier-2 supply mapping"
     ],
     "answer": 0,
-    "coaching": "Balance Lean cost with targeted resilience."
+    "coaching": "COVID-19 showed that lean zero-buffer chains break under shocks unless paired with targeted buffers and backups."
   },
   {
     "id": "SCM215-F-MCQ-038",
@@ -2079,15 +2275,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "Example of the Social (\"S\") pillar inside ESG:",
+    "stem": "Which warehouse action best fits the Social (\"S\") pillar of ESG?",
     "options": [
-      "Lower fuel CO2 per ton-km",
-      "Safe shifts & staff training",
-      "Clean supplier audit books",
-      "Reusable plastic crate loops"
+      "Cutting CO2 per trip",
+      "Safe shifts and training",
+      "Clean audit record books",
+      "Reusable plastic pallets"
     ],
     "answer": 1,
-    "coaching": "Protects & develops people."
+    "coaching": "The Social pillar protects worker safety, fair shift schedules, and ongoing skills training."
   },
   {
     "id": "SCM215-F-MCQ-039",
@@ -2098,15 +2294,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "950 of 1,000 units shipped immediately → Fill Rate =",
+    "stem": "A distributor receives orders for 1,000 cases and ships 950 immediately from stock. What is the fill rate?",
     "options": [
       "5%",
-      "100%",
+      "50%",
       "95%",
-      "50%"
+      "100%"
     ],
     "answer": 2,
-    "coaching": "950 ÷ 1,000 = 95%."
+    "coaching": "Immediate fill rate divides shipped cases by ordered cases: 950 out of 1,000 equals 95% on-hand supply."
   },
   {
     "id": "SCM215-F-MCQ-040",
@@ -2117,15 +2313,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Using Lean bulk upstream + Agile fast response downstream =",
+    "stem": "Combining lean bulk supply upstream with agile fast response downstream creates which model?",
     "options": [
-      "Single Point Failure",
-      "Pure Push Strategy",
-      "Linear Trash Model",
-      "Hybrid Leagile chain"
+      "Single point risk",
+      "Pure push model",
+      "Linear trash flow",
+      "Hybrid leagile flow"
     ],
     "answer": 3,
-    "coaching": "Captures low cost AND fast customer reaction."
+    "coaching": "A hybrid leagile chain keeps bulk upstream costs low while reacting quickly to final customer demand."
   },
   {
     "id": "SCM215-F-MCQ-041",
@@ -2136,15 +2332,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Moving production closer to markets to cut canal risk:",
+    "stem": "Moving a supplier plant closer to your home market to cut canal delay risk is called?",
     "options": [
       "Nearshoring",
-      "Overproduction",
-      "Defects",
-      "Motion"
+      "Backhauling",
+      "Consolidation",
+      "Cycle counting"
     ],
     "answer": 0,
-    "coaching": "Shortens lead time & risk."
+    "coaching": "Nearshoring places production closer to buyers to shorten lead times and reduce long-sea transit risk."
   },
   {
     "id": "SCM215-F-MCQ-042",
@@ -2155,15 +2351,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Visual card signaling refill ONLY when used =",
+    "stem": "Which pull signal triggers a refill bin only after workers use the previous batch?",
     "options": [
-      "Push guess",
-      "Kanban pull",
-      "Pareto",
-      "SCOR"
+      "Push forecast",
+      "Batch schedule",
+      "Safety buffer",
+      "Kanban signal"
     ],
-    "answer": 1,
-    "coaching": "Eliminates overstocking."
+    "answer": 3,
+    "coaching": "A Kanban pull signal authorizes replenishment only upon real consumption, preventing excess stock buildup."
   },
   {
     "id": "SCM215-F-MCQ-043",
@@ -2174,15 +2370,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "DMAIC phase ensuring fixes do NOT slip back months later:",
+    "stem": "Three months after fixing packing errors, a manager runs weekly chart audits to stop backsliding. Which DMAIC step is this?",
     "options": [
-      "Measure",
-      "Define",
-      "Control",
-      "Analyze"
+      "Measure step",
+      "Define step",
+      "Control step",
+      "Improve step"
     ],
     "answer": 2,
-    "coaching": "SOPs + KPI charts lock improvements permanently."
+    "coaching": "Control maintains solved improvements over time through routine audits, alerts, and updated work instructions."
   },
   {
     "id": "SCM215-F-MCQ-044",
@@ -2193,15 +2389,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Winning sequence using the 3 QC tools together:",
+    "stem": "Which order uses the three core quality tools most effectively from priority to sustain?",
     "options": [
-      "Control → Pareto → Fishbone",
-      "Fishbone → Control → Pareto",
-      "Control → Fishbone → Pareto",
-      "Pareto → Fishbone → Control"
+      "Pareto, Fishbone, Control",
+      "Control, Pareto, Fishbone",
+      "Fishbone, Control, Pareto",
+      "Control, Fishbone, Pareto"
     ],
-    "answer": 3,
-    "coaching": "Moves smartly from priority → cause → sustain."
+    "answer": 0,
+    "coaching": "Use Pareto to pick the biggest issue, Fishbone to find root causes, and Control to keep the fix steady."
   },
   {
     "id": "SCM215-F-MCQ-045",
@@ -2212,15 +2408,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Biggest problem caused by 14 disconnected Excel sheets:",
+    "stem": "What major risk grows when a depot runs 14 disconnected Excel sheets across teams?",
     "options": [
-      "Data silos, typos & double-selling",
-      "Higher software license renewal fees",
-      "Longer staff training on new tools",
-      "Too many automated API alerts"
+      "Extra API alert volume",
+      "Data silos and typos",
+      "Higher ERP license cost",
+      "Faster bin cycle counts"
     ],
-    "answer": 0,
-    "coaching": "Manual re-typing breeds constant errors."
+    "answer": 1,
+    "coaching": "Separate spreadsheets force manual retyping, creating data silos, stock mismatches, and double-selling."
   },
   {
     "id": "SCM215-F-MCQ-046",
@@ -2231,15 +2427,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "A great executive KPI dashboard should be:",
+    "stem": "Which feature makes an executive KPI dashboard most useful during a busy shift?",
     "options": [
-      "Dense raw tables per SKU",
-      "Clear visual exception alerts",
-      "Delivery speed metrics alone",
-      "Printed annual summary book"
+      "Dense raw SKU sheets",
+      "Printed annual log book",
+      "Speed metrics shown alone",
+      "Clear red-green alerts"
     ],
-    "answer": 1,
-    "coaching": "Clarity triggers rapid action."
+    "answer": 3,
+    "coaching": "Clear visual exception alerts help managers spot slipping targets fast and act before delays grow."
   },
   {
     "id": "SCM215-F-MCQ-047",
@@ -2250,15 +2446,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Relying 100% on ONE factory for a vital heart valve creates:",
+    "stem": "What risk appears when a hospital buys 100% of a vital valve from one factory?",
     "options": [
-      "Strong Strategic Fit",
-      "Continuous Kaizen Gain",
-      "Single Point of Failure",
-      "Circular Loop Design"
+      "Strong strategic fit",
+      "Single point failure",
+      "Kaizen cost savings",
+      "Circular asset reuse"
     ],
-    "answer": 2,
-    "coaching": "One fire or border block kills 100% supply."
+    "answer": 1,
+    "coaching": "Relying on one factory creates a single point of failure where any fire or block stops full supply."
   },
   {
     "id": "SCM215-F-MCQ-048",
@@ -2269,15 +2465,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "Making fake \"eco-friendly\" claims without real measured data =",
+    "stem": "What term describes claiming a product is \"eco-friendly\" without real verified data?",
     "options": [
       "Benchmarking",
       "Risk pooling",
-      "Kanban",
-      "Greenwashing"
+      "Greenwashing",
+      "Backhauling"
     ],
-    "answer": 3,
-    "coaching": "Honest measured CO2 KPIs defeat greenwashing."
+    "answer": 2,
+    "coaching": "Greenwashing makes unsupported green claims; measured CO2 and waste KPIs prove honest sustainability."
   },
   {
     "id": "SCM215-F-MCQ-049",
@@ -2288,15 +2484,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "High-revenue buyer with tiny rush drops hits profit via:",
+    "stem": "Which hidden KPI drain often turns a high-sales buyer into a low-profit account?",
     "options": [
-      "High Cost-to-Serve",
-      "High Fill Rate",
-      "Low Cycle Time",
-      "Daily Kaizen Gain"
+      "High cost to serve",
+      "High order fill rate",
+      "Short order cycle time",
+      "Low defect return rate"
     ],
     "answer": 0,
-    "coaching": "Always check client-level cost."
+    "coaching": "Frequent special handling and rush deliveries raise Cost-to-Serve until they wipe out sales margin."
   },
   {
     "id": "SCM215-F-MCQ-050",
@@ -2307,15 +2503,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Broken Strategic Fit example:",
+    "stem": "Which choice is a clear example of broken Strategic Fit?",
     "options": [
-      "Rail hauls for bulk iron ore",
-      "Air express for bulk gravel",
+      "Rail freight for bulk ore",
       "Local hubs for urgent meds",
-      "EV vans for short city drops"
+      "EV vans for short city drops",
+      "Air cargo for cheap gravel"
     ],
-    "answer": 1,
-    "coaching": "Air cost destroys staple margins."
+    "answer": 3,
+    "coaching": "Flying low-margin gravel destroys profit because expensive air speed does not match staple product needs."
   },
   {
     "id": "SCM215-F-MCQ-051",
@@ -2326,15 +2522,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Promise of \"cheapest + instant air speed\" violates:",
+    "stem": "Promising \"lowest price in Saudi plus instant air delivery\" violates which core rule?",
     "options": [
-      "5S Shine",
-      "Kanban",
-      "Strategic Fit",
-      "SCOR Return"
+      "Cycle count",
+      "5S sustain",
+      "Strategic fit",
+      "SCOR return"
     ],
     "answer": 2,
-    "coaching": "Capabilities must match promise."
+    "coaching": "Strategic fit requires your cost and speed design to match one realistic customer promise without contradiction."
   },
   {
     "id": "SCM215-F-MCQ-052",
@@ -2345,15 +2541,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "5th S keeping workplace tidy permanently:",
+    "stem": "Which 5S step uses daily habit checks to keep a warehouse tidy over the long term?",
     "options": [
       "Sort",
+      "Sustain",
       "Shine",
-      "Set",
-      "Sustain"
+      "Set up"
     ],
-    "answer": 3,
-    "coaching": "Daily 2-min habit audit."
+    "answer": 1,
+    "coaching": "Sustain turns sorting, setting, and shining into a permanent daily habit backed by brief team audits."
   },
   {
     "id": "SCM215-F-MCQ-053",
@@ -2364,15 +2560,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Jumping straight to \"Improve\" without Measure/Analyze risks:",
+    "stem": "What mistake happens when managers jump straight to changing a process without baseline data?",
     "options": [
-      "Spending cash on the wrong fix",
-      "Over-documenting the project charter",
-      "Delaying root-cause team kickoff",
-      "Adding extra manual check sheets"
+      "Spending budget on wrong fix",
+      "Delaying team kickoff plans",
+      "Adding extra tally sheets",
+      "Drafting too many SOP notes"
     ],
     "answer": 0,
-    "coaching": "Facts before action!"
+    "coaching": "Skipping Measure and Analyze leads teams to spend money on symptoms instead of the verified root cause."
   },
   {
     "id": "SCM215-F-MCQ-054",
@@ -2383,15 +2579,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.2, 3.1",
     "inference": "L1",
-    "stem": "Why NOT try fixing all 10 tiny complaint types at once?",
+    "stem": "Why should a team avoid fixing ten minor complaint types all at the same time?",
     "options": [
-      "Small issues always need new ERP",
-      "Focus budget on the top 80% first",
-      "Pareto charts only list two items",
-      "Control charts block quick edits"
+      "Small flaws need new ERP code",
+      "Focus cash on top 80% first",
+      "Pareto bars hold two items",
+      "Charts halt quick floor fixes"
     ],
     "answer": 1,
-    "coaching": "Focused fixes produce fastest real impact."
+    "coaching": "Focusing limited time and budget on the top 20% of causes removes most complaints much faster."
   },
   {
     "id": "SCM215-F-MCQ-055",
@@ -2402,15 +2598,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "How do AI tools supercharge an ERP/WMS stack?",
+    "stem": "How does an AI layer add the highest practical value on top of ERP and WMS data?",
     "options": [
-      "Replace physical dock forklifts",
-      "Remove need for cycle counts",
-      "Predict demand spikes & delays",
-      "Handle customs duty payments"
+      "Forecast spikes and delays",
+      "Replace physical dock lifts",
+      "End yearly cycle counts",
+      "Pay port customs duties"
     ],
-    "answer": 2,
-    "coaching": "Moves teams from reactive to predictive."
+    "answer": 0,
+    "coaching": "AI scans live ERP and WMS patterns to predict demand swings and route delays before shortages hit."
   },
   {
     "id": "SCM215-F-MCQ-056",
@@ -2421,15 +2617,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 2.2",
     "inference": "L1",
-    "stem": "Why can a \"VIP\" buyer placing 30 tiny rush orders lose you money?",
+    "stem": "Why can a VIP buyer placing 30 tiny urgent orders per month lose your company money?",
     "options": [
-      "Fill rate stays at zero percent",
-      "Bulk discounts raise unit price",
-      "Cycle time beats target SLA",
-      "High cost-to-serve eats margin"
+      "Fill rate stays at zero",
+      "Bulk deals hike unit cost",
+      "Cycle time beats target",
+      "Handling cost eats margin"
     ],
     "answer": 3,
-    "coaching": "Consolidating orders restores profitability."
+    "coaching": "Many tiny rush picks and separate truck drops push Cost-to-Serve above the margin earned on each sale."
   },
   {
     "id": "SCM215-F-MCQ-057",
@@ -2440,15 +2636,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLOs 2.1, 2.2, 3.1",
     "inference": "L1",
-    "stem": "Active 70/30 dual-sourcing beats cold emergency vendor hunting because:",
+    "stem": "Why does active 70/30 dual-sourcing beat searching for a backup vendor during a crisis?",
     "options": [
-      "Backup is vetted & contracted",
-      "Unit price drops below zero",
-      "No quality audits are needed",
-      "Lead time falls to one hour"
+      "Lead time hits one hour",
+      "Unit price falls to zero",
+      "Backup is already vetted",
+      "Quality audits end now"
     ],
-    "answer": 0,
-    "coaching": "Zero scrambling during crises!"
+    "answer": 2,
+    "coaching": "Active dual-sourcing keeps a pre-qualified supplier under contract so volume shifts smoothly in an outage."
   },
   {
     "id": "SCM215-F-MCQ-058",
@@ -2459,15 +2655,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO 3.1",
     "inference": "L1",
-    "stem": "Best double-win hitting BOTH Profit AND Planet:",
+    "stem": "Which transport action boosts both company Profit and Planet at the same time?",
     "options": [
-      "Express air for bulk cargo",
-      "Backhauls cut fuel and CO2",
-      "Half-full daily van trips",
-      "Single-use foam crate packs"
+      "Air cargo for rice",
+      "Backhauls cut fuel use",
+      "Half-full daily van runs",
+      "Single-use foam packs"
     ],
     "answer": 1,
-    "coaching": "Efficiency funds sustainability!"
+    "coaching": "Booking return backhauls eliminates empty truck miles, lowering both diesel spending and CO2 emissions."
   },
   {
     "id": "SCM215-F-MCQ-059",
@@ -2478,15 +2674,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Best fit for Blockchain:",
+    "stem": "Three separate exporters share cold-chain handoffs for vaccines and need unedited proof. Which tool fits best?",
     "options": [
-      "Private single-firm log",
+      "Shared origin ledger",
+      "Single-firm log book",
       "Local bin slot code",
-      "Shared origin trail",
-      "Daily truck route map"
+      "Daily truck map sheet"
     ],
-    "answer": 2,
-    "coaching": "Trust across independent partners."
+    "answer": 0,
+    "coaching": "A shared Blockchain origin ledger gives independent partners one trusted, tamper-proof custody record."
   },
   {
     "id": "SCM215-F-MCQ-060",
@@ -2497,15 +2693,15 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Final Capstone unites Resilience, KPI performance &:",
+    "stem": "Which third pillar joins Resilience and KPI tracking in a balanced Vision 2030 supply chain?",
     "options": [
-      "Manual ledger tracking",
-      "Pure single sourcing",
-      "Zero-buffer JIT policy",
-      "Triple Bottom Line ESG"
+      "Paper ledger records",
+      "Single-source buying",
+      "Zero-buffer JIT rule",
+      "Triple Bottom Line"
     ],
     "answer": 3,
-    "coaching": "Modern Saudi logistics leadership!"
+    "coaching": "A modern Vision 2030 logistics plan unites resilience, KPI control, and Triple Bottom Line sustainability."
   },
   {
     "id": "SCM215-F-WR-001",

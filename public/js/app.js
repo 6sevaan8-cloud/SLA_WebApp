@@ -7,7 +7,7 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=38';
+} from './course-loader.js?v=39';
 import {
   filterCourses,
   renderRootLoginHtml,
