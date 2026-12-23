@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=32';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=35';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,7 +7,7 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=32';
+} from './course-loader.js?v=35';
 import {
   filterCourses,
   renderRootLoginHtml,
@@ -82,8 +82,8 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=34';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=33';
+} from './views-shift.js?v=35';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=35';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
@@ -4248,6 +4248,62 @@ window.AIS = {
       if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
       else { a.streak = 0; playTone('err'); }
     } else if (action === 'waste_next' || action === 'esg_next') {
+      a.idx += 1;
+      a.picked = null;
+    }
+    render();
+  },
+
+  startHseArcade(kind) {
+    const cur = getCur();
+    const maxIdx = getMaxUnlockedSessionIdx();
+    const allowedCodes = new Set(cur.sessions.slice(0, maxIdx + 1).map((s) => s.code));
+    const mix = (arr) => [...arr].sort(() => Math.random() - 0.5);
+    const filterPool = (arr) => {
+      const f = (arr || []).filter((x) => allowedCodes.has(x.s));
+      return mix(f.length >= 2 ? f : arr || []);
+    };
+    const ha = cur.arcade?.hseArcade || {};
+    if (arcadeTickTimer) clearInterval(arcadeTickTimer);
+
+    if (kind === 'ptwgate') {
+      state.arcade = { active: 'ptwgate', pool: filterPool(ha.ptwGate), idx: 0, score: 0, streak: 0, time: 45, msg: '', over: false };
+      arcadeTickTimer = setInterval(() => {
+        if (!state.arcade || state.arcade.over) return;
+        state.arcade.time = Math.max(0, state.arcade.time - 1);
+        const sp = document.getElementById('arcTimerSpan');
+        if (sp) sp.textContent = `${state.arcade.time}s`;
+        if (state.arcade.time === 0) {
+          state.arcade.over = true;
+          clearInterval(arcadeTickTimer);
+          playTone('ok');
+          render();
+        }
+      }, 1000);
+    } else if (kind === 'kpi') {
+      state.arcade = { active: 'kpi', pool: filterPool(ha.kpiTriager), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    } else {
+      state.arcade = { active: 'ecospill', pool: filterPool(ha.ecoSpill), idx: 0, score: 0, streak: 0, picked: null, over: false };
+    }
+    playTone('ok');
+    render();
+  },
+
+  hseArcadeAction(action, payload) {
+    const a = state.arcade;
+    if (!a) return;
+    const card = a.pool[a.idx % Math.max(1, a.pool.length)] || {};
+    if (action === 'ptw_pick') {
+      const ok = Boolean(payload) === Boolean(card.clear);
+      if (ok) { a.score += 10; a.streak += 1; a.msg = `✅ ${card.why || 'Safe gate call!'}`; playTone('ok'); }
+      else { a.streak = 0; a.msg = `❌ ${card.why || 'Check the PTW / safety rule!'}`; playTone('err'); }
+      a.idx += 1;
+    } else if (action === 'kpi_pick' || action === 'eco_pick') {
+      if (a.picked !== null) return;
+      a.picked = payload;
+      if (payload === card.best) { a.score += 1; a.streak += 1; playTone('ok'); }
+      else { a.streak = 0; playTone('err'); }
+    } else if (action === 'kpi_next' || action === 'eco_next') {
       a.idx += 1;
       a.picked = null;
     }

@@ -899,6 +899,58 @@ function renderProjectGuideCardHtml(state, courseCode) {
       </div>
     `;
   }
+  if (codeUp === 'HSE215') {
+    return `
+      <div class="card accent-warn">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <div class="kicker" style="color:var(--warn);">HOW YOUR 20-MARK PRACTICAL PROJECT WORKS &bull; HSE215</div>
+            <h2 style="margin:2px 0 0;font-size:1.15rem;">Junior HSE Consultant Challenge: Riyadh Smart Fulfillment Hub</h2>
+          </div>
+          <button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.toggleUiFlag('showProjectArabic')">
+            ${showAr ? 'Hide Arabic' : '🌐 شرح المشروع بالعربية'}
+          </button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.94rem;color:var(--navy);">
+          Work <strong>solo (1-on-1 Coaching Mode) or in a team of 2–4</strong> as Junior HSE Consultants auditing <strong>KSA FastBox Logistics</strong> across Zones A–D (Outdoor 46°C Yard, High-Bay Racking, Packing Line, Charging/Hazmat/Fire Exits).
+        </p>
+        <div class="grid-4" style="gap:10px;">
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--warn);">
+            <span class="badge badge-warn">5 Marks &bull; Written</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 1: 5 Hazards</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Spot 5 distinct hazards across at least 3 HSE215 topics with exact hub zones (A–D).</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--cyan);">
+            <span class="badge badge-info">5 Marks &bull; Written</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 2: 5×5 Matrix &amp; Controls</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Score Likelihood × Severity, explain injury harm, and choose Hierarchy of Control fixes (beyond PPE).</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--teal);">
+            <span class="badge badge-ok">5 Marks &bull; Slides</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 3: 5-Slide Pitch Deck</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Build 5 clean, scan-friendly slides with Priority Action Plan, owner, deadline, and ESG impact.</div>
+          </div>
+          <div class="mini-card" style="background:#fff;border-top:4px solid var(--purple);">
+            <span class="badge badge-purple">5 Marks &bull; Live</span>
+            <div style="font-weight:800;margin:6px 0 4px;">Part 4: Defense &amp; Q&amp;A</div>
+            <div style="font-size:0.85rem;color:var(--muted);">Deliver a clear 5–10 min CEO pitch and defend your top safety investments calmly.</div>
+          </div>
+        </div>
+        ${
+          showAr
+            ? `<div dir="rtl" lang="ar" style="margin-top:12px;padding:12px 14px;background:#FFFBEB;border:1.5px solid #FDE68A;border-radius:10px;font-size:0.92rem;line-height:1.7;color:#0F172A;">
+                <strong>ملخص المشروع العملي (20 درجة عملية — 0 نظري / 20 عملي):</strong><br>
+                اعمل فردياً (التدريب الفردي) أو ضمن فريق من 2 إلى 4 متدربين كمستشاري صحة وسلامة وبيئة لفحص <strong>مركز الرياض الذكي للشحن</strong> (المناطق A–D):<br>
+                • <strong>الجزء 1 (5 درجات):</strong> تحديد 5 مخاطر واضحة من 3 موضوعات مختلفة على الأقل مع تحديد المنطقة بدقة.<br>
+                • <strong>الجزء 2 (5 درجات):</strong> حساب درجة المخاطر (الاحتمالية × الشدة) واختيار ضوابط أعلى من معدات الوقاية الشخصية (PPE).<br>
+                • <strong>الجزء 3 (5 درجات):</strong> تصميم عرض من 5 شرائح منظمة تتضمن خطة العمل والمسؤول والموعد والأثر البيئي.<br>
+                • <strong>الجزء 4 (5 درجات):</strong> تقديم العرض والدفاع عن أولوياتك أمام المدير (المدرب) والإجابة عن الأسئلة.
+              </div>`
+            : ''
+        }
+      </div>
+    `;
+  }
   if (codeUp === 'OHS113') {
     return `
       <div class="card accent-cyan">

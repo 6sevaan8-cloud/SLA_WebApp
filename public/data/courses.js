@@ -74,7 +74,7 @@ export const SLA_COURSES = [
   },
   {
     code: 'HSE215',
-    active: false,
+    active: true,
     rosterLocked: true,
     icon: '🛡️',
     accent: 'warn',
@@ -83,11 +83,10 @@ export const SLA_COURSES = [
     term: 'Term 1 • 22 Lessons (2/week)',
     title: 'Health, Safety, and Environment',
     titleAr: 'الصحة والسلامة والبيئة',
-    expectedCohortSize: '1 trainee (Solo Coaching Mode)',
-    placeholderNote: 'Course syllabus & textbook spec pending. Scheduled for 2 lessons/week (22 sessions) and configured for 1-on-1 Solo Coaching mode for Cohort 16.',
-    desc: 'Placeholder course (2 lessons/week) awaiting official HSE215 course specification. Configured for 1-on-1 Solo Coaching mode for Cohort 16.',
-    highlights: ['Spec Pending', '2 Lessons / Week', 'Solo Coaching Ready'],
-    keywords: ['hse', 'hse215', 'health', 'safety', 'environment', 'major', 'placeholder']
+    expectedCohortSize: '1 trainee (Solo Coaching Ready)',
+    desc: '22 live lessons covering ISO 45001, PTW, LOTO, COSHH, LTIR/TRIR KPIs, ISO 14001 ESG, 150Q study hub, and Junior HSE Consultant Project.',
+    highlights: ['22 Live Lessons', 'HSE Control Room', '150Q Study Hub', 'Solo & Team Ready'],
+    keywords: ['hse', 'hse215', 'health', 'safety', 'environment', 'iso 14001', 'iso 45001', 'ptw', 'loto', 'coshh', 'esg', 'ltir', 'trir', 'audit']
   },
   {
     code: 'OHS113',

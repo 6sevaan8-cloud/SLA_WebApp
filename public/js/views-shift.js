@@ -468,7 +468,7 @@ export function renderPhase1BriefingHtml(state, ses) {
         ${rowsHtml}
       </div>
     `;
-  } else if (lab?.type === 'order') {
+  } else if (lab?.type === 'order' || lab?.type === 'cause_chain') {
     const n = lab.steps.length;
     const perm = Array.from({ length: n }, (_, i) => (i * 2 + 1) % n);
     if (new Set(perm).size !== n) {
@@ -1021,6 +1021,101 @@ export function renderPhase1BriefingHtml(state, ses) {
         <div class="kicker" style="color:var(--teal);">STEP 1 &bull; VISION 2030 TRIPLE BOTTOM LINE SCORECARD (${solved}/${items.length})</div>
         <h3 style="margin:4px 0 6px;">🌍 ${esc(lab.title)}</h3>
         <p style="margin:0 0 10px;color:var(--muted);font-size:0.9rem;">${esc(lab.prompt || 'Rate Profit, Planet, and People impact for each initiative:')}</p>
+        ${rows}
+      </div>
+    `;
+  } else if (lab?.type === 'hazard_matrix') {
+    const items = lab.items || [];
+    const bands = ['🟢 Low (1–4)', '🟡 Medium (5–11)', '🔴 High (12–25)'];
+    let solved = 0;
+    const rows = items.map((it, idx) => {
+      const k = `hmx_${sc}_${idx}`;
+      const ch = state.labState[k];
+      if (ch === it.bandIdx) solved++;
+      return `
+        <div class="mini-card" style="margin-bottom:10px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+            <strong style="font-size:0.92rem;">${idx + 1}. ${esc(it.hazard)}</strong>
+            <span class="badge badge-warn">${esc(it.ls || '')}</span>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;">
+            ${bands.map((b, bi) => {
+              let cls = 'btn ghost';
+              if (ch !== undefined) {
+                if (bi === it.bandIdx) cls = 'btn ok';
+                else if (bi === ch) cls = 'btn err';
+              }
+              return `<button type="button" class="${cls}" style="flex:1;min-width:110px;padding:7px 9px;font-size:0.8rem;" onclick="window.AIS.tapLabChoice('${k}', ${bi})">${b}</button>`;
+            }).join('')}
+          </div>
+          ${ch !== undefined ? `<div style="margin-top:6px;font-size:0.83rem;font-weight:700;color:${ch === it.bandIdx ? '#065F46' : '#991B1B'};">${ch === it.bandIdx ? '✅ Right Risk Band!' : '💡 Risk Rule:'} ${esc(it.why || '')}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+    labHtml = `
+      <div class="card accent-warn">
+        <div class="kicker" style="color:var(--warn);">STEP 1 &bull; 5×5 RISK PRIORITY TRIAGE (${solved}/${items.length})</div>
+        <h3 style="margin:4px 0 6px;">🛡️ ${esc(lab.title)}</h3>
+        <p style="margin:0 0 10px;color:var(--muted);font-size:0.9rem;">${esc(lab.prompt || 'Score each warehouse hazard into the right Risk Band:')}</p>
+        ${rows}
+      </div>
+    `;
+  } else if (lab?.type === 'ptw_stamp') {
+    const items = lab.items || [];
+    let solved = 0;
+    const rows = items.map((it, idx) => {
+      const k = `ptws_${sc}_${idx}`;
+      const ch = state.labState[k];
+      const target = it.ok ? 1 : 0;
+      if (ch === target) solved++;
+      return `
+        <div class="mini-card" style="margin-bottom:10px;background:#fff;">
+          <div style="font-weight:800;font-size:0.92rem;margin-bottom:7px;">${idx + 1}. ${esc(it.doc)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn ${ch === 1 ? (target === 1 ? 'ok' : 'err') : ch !== undefined && target === 1 ? 'ok' : 'ghost'}" style="flex:1;min-width:120px;padding:7px 10px;font-size:0.82rem;" onclick="window.AIS.tapLabChoice('${k}', 1)">✅ Approve Work</button>
+            <button type="button" class="btn ${ch === 0 ? (target === 0 ? 'ok' : 'err') : ch !== undefined && target === 0 ? 'ok' : 'ghost'}" style="flex:1;min-width:120px;padding:7px 10px;font-size:0.82rem;" onclick="window.AIS.tapLabChoice('${k}', 0)">🛑 Hold — Fix First</button>
+          </div>
+          ${ch !== undefined ? `<div style="margin-top:6px;font-size:0.83rem;font-weight:700;color:${ch === target ? '#065F46' : '#991B1B'};">${ch === target ? '✅ Safe Gate Decision!' : '💡 Permit Rule:'} ${esc(it.why || '')}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+    labHtml = `
+      <div class="card accent-warn">
+        <div class="kicker" style="color:var(--warn);">STEP 1 &bull; PERMIT &amp; COMPLIANCE GATE (${solved}/${items.length})</div>
+        <h3 style="margin:4px 0 6px;">📋 ${esc(lab.title)}</h3>
+        <p style="margin:0 0 10px;color:var(--muted);font-size:0.9rem;">${esc(lab.prompt || 'Stamp APPROVE or HOLD on each high-risk request:')}</p>
+        ${rows}
+      </div>
+    `;
+  } else if (lab?.type === 'eco_audit') {
+    const items = lab.items || [];
+    let solved = 0;
+    const rows = items.map((it, idx) => {
+      const k = `ecoa_${sc}_${idx}`;
+      const ch = state.labState[k];
+      if (ch === it.best) solved++;
+      return `
+        <div class="mini-card" style="margin-bottom:10px;background:#fff;">
+          <div style="font-weight:800;font-size:0.92rem;margin-bottom:7px;">${idx + 1}. ${esc(it.scene)}</div>
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            ${(it.options || []).map((op, oi) => {
+              let cls = 'opt-btn';
+              if (ch !== undefined) {
+                if (oi === it.best) cls += ' correct';
+                else if (oi === ch) cls += ' wrong';
+              }
+              return `<button type="button" class="${cls}" style="padding:7px 10px;font-size:0.84rem;" onclick="window.AIS.tapLabChoice('${k}', ${oi})"><strong>${String.fromCharCode(65 + oi)})</strong> ${esc(op)}</button>`;
+            }).join('')}
+          </div>
+          ${ch !== undefined ? `<div style="margin-top:6px;font-size:0.83rem;font-weight:700;color:${ch === it.best ? '#065F46' : '#991B1B'};">${ch === it.best ? '✅ Solid Audit Call!' : '💡 ISO / HSE Rule:'} ${esc(it.why || '')}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+    labHtml = `
+      <div class="card accent-teal">
+        <div class="kicker" style="color:var(--teal);">STEP 1 &bull; HSE AUDIT &amp; SYSTEM CHECK (${solved}/${items.length})</div>
+        <h3 style="margin:4px 0 6px;">🌿 ${esc(lab.title)}</h3>
+        <p style="margin:0 0 10px;color:var(--muted);font-size:0.9rem;">${esc(lab.prompt || 'Pick the strongest HSE / ISO 14001 decision for each check:')}</p>
         ${rows}
       </div>
     `;
@@ -2709,6 +2804,90 @@ export function renderArcadeHtml(state) {
           <h3 style="margin:0 0 4px;">🌍 Vision 2030 ESG Pitch</h3>
           <p style="font-size:0.84rem;color:var(--muted);margin:0 0 10px;">Balance Profit, Planet, and People.</p>
           <button class="btn ok" onclick="window.AIS.startScmArcade('esg')">Play</button>
+        </div>
+      </div>
+      ${stageHtml}
+    `;
+  }
+
+  // HSE215 Unique HSE Control Room Wind-Down Arcade
+  if (curObj.arcade?.hseArcade) {
+    let stageHtml = '';
+    if (arc.active === 'ptwgate') {
+      const card = arc.pool[arc.idx % Math.max(1, arc.pool.length)] || {};
+      stageHtml = arc.over
+        ? `<div class="arena-stage" style="text-align:center;"><h2>📋 PTW Gate Done — ${arc.score} pts!</h2><button class="btn ok" onclick="window.AIS.startHseArcade('ptwgate')">Play Again</button></div>`
+        : `<div class="arena-stage" style="text-align:center;">
+            <div style="display:flex;justify-content:space-between;font-weight:800;margin-bottom:10px;">
+              <span>⏱️ <span id="arcTimerSpan">${arc.time}s</span></span>
+              <span>⭐ ${arc.score} pts (×${arc.streak})</span>
+              <span class="badge badge-info">${esc(card.s || '')}</span>
+            </div>
+            <div style="background:#fff;color:var(--navy);padding:16px;border-radius:12px;margin-bottom:12px;font-size:1.04rem;font-weight:800;">
+              ${esc(card.job || '')}
+            </div>
+            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+              <button class="btn ok lg" onclick="window.AIS.hseArcadeAction('ptw_pick', true)">✅ Approve Work</button>
+              <button class="btn err lg" onclick="window.AIS.hseArcadeAction('ptw_pick', false)">🛑 Hold — Fix First</button>
+            </div>
+            ${arc.msg ? `<div style="margin-top:10px;color:#FDE68A;font-weight:700;">${esc(arc.msg)}</div>` : ''}
+          </div>`;
+    } else if (arc.active === 'kpi') {
+      const card = arc.pool[arc.idx % Math.max(1, arc.pool.length)] || {};
+      stageHtml = `<div class="arena-stage">
+          <div style="display:flex;justify-content:space-between;font-weight:800;margin-bottom:8px;">
+            <span>⭐ ${arc.score} right</span>
+            <span class="badge badge-info">${esc(card.s || '')}</span>
+          </div>
+          <h3 style="margin:4px 0 10px;">📊 ${esc(card.prompt || '')}</h3>
+          ${(card.options || []).map((opt, oi) => {
+            let cls = 'btn ghost lg';
+            if (arc.picked !== null) {
+              if (oi === card.best) cls = 'btn ok lg';
+              else if (oi === arc.picked) cls = 'btn err lg';
+            }
+            return `<button class="${cls}" style="width:100%;justify-content:flex-start;margin-bottom:8px;text-align:left;" ${arc.picked !== null ? 'disabled' : ''} onclick="window.AIS.hseArcadeAction('kpi_pick', ${oi})">${oi + 1}) ${esc(opt)}</button>`;
+          }).join('')}
+          ${arc.picked !== null ? `<div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;"><span>${esc(card.why || '')}</span><button class="btn cyan" onclick="window.AIS.hseArcadeAction('kpi_next')">Next →</button></div>` : ''}
+        </div>`;
+    } else if (arc.active === 'ecospill') {
+      const card = arc.pool[arc.idx % Math.max(1, arc.pool.length)] || {};
+      stageHtml = `<div class="arena-stage">
+          <div style="display:flex;justify-content:space-between;font-weight:800;margin-bottom:8px;">
+            <span>⭐ ${arc.score} handled</span>
+            <span class="badge badge-info">${esc(card.s || '')}</span>
+          </div>
+          <h3 style="margin:4px 0 10px;">🌿 ${esc(card.incident || '')}</h3>
+          ${(card.options || []).map((opt, oi) => {
+            let cls = 'btn ghost lg';
+            if (arc.picked !== null) {
+              if (oi === card.best) cls = 'btn ok lg';
+              else if (oi === arc.picked) cls = 'btn err lg';
+            }
+            return `<button class="${cls}" style="width:100%;justify-content:flex-start;margin-bottom:8px;text-align:left;" ${arc.picked !== null ? 'disabled' : ''} onclick="window.AIS.hseArcadeAction('eco_pick', ${oi})">${oi + 1}) ${esc(opt)}</button>`;
+          }).join('')}
+          ${arc.picked !== null ? `<div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;"><span>${esc(card.why || '')}</span><button class="btn ok" onclick="window.AIS.hseArcadeAction('eco_next')">Next Incident →</button></div>` : ''}
+        </div>`;
+    }
+    return `
+      <div class="card hero" style="padding:16px 18px;">
+        <h1 style="margin:0;font-size:1.35rem;">🎮 ${esc(curCode)} HSE Control Room Games</h1>
+      </div>
+      <div class="grid-3" style="margin-bottom:16px;gap:10px;">
+        <div class="card accent-warn" style="margin-bottom:0;">
+          <h3 style="margin:0 0 4px;">📋 PTW Gate Rush</h3>
+          <p style="font-size:0.84rem;color:var(--muted);margin:0 0 10px;">Approve safe jobs or Hold unsafe requests fast!</p>
+          <button class="btn warn" onclick="window.AIS.startHseArcade('ptwgate')">Play (45s)</button>
+        </div>
+        <div class="card accent-cyan" style="margin-bottom:0;">
+          <h3 style="margin:0 0 4px;">📊 KPI &amp; Audit Triager</h3>
+          <p style="font-size:0.84rem;color:var(--muted);margin:0 0 10px;">Spot the right LTIR, TRIR, ISO, or RCA call!</p>
+          <button class="btn cyan" onclick="window.AIS.startHseArcade('kpi')">Play</button>
+        </div>
+        <div class="card accent-ok" style="margin-bottom:0;">
+          <h3 style="margin:0 0 4px;">🌿 Eco-Spill &amp; Fire Drill</h3>
+          <p style="font-size:0.84rem;color:var(--muted);margin:0 0 10px;">Stop chemical spills, electrical &amp; fire risks!</p>
+          <button class="btn ok" onclick="window.AIS.startHseArcade('ecospill')">Play</button>
         </div>
       </div>
       ${stageHtml}
