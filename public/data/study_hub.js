@@ -1,4 +1,8 @@
-// AIS215 Day-1 Unlocked Midterm & Final Study Material + 150-Question Practice Hub (3-Wall Firewalled from Confidential Exams)
+/**
+ * AIS215 — Offline 150-Question Exam Study Hub
+ * 12 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
+ */
+
 export const STUDY_UNITS = [
   {
     "unit": "Unit 1",
@@ -159,6 +163,7 @@ export const STUDY_UNITS = [
     "summary": "Successful Digital Transformation unites People (hands-on training & floor champions), Process (breaking Data Silos & simplifying steps), and Technology—starting with a measured small Pilot before scaling across depots."
   }
 ];
+
 export const OFFLINE_UNIT_AR = {
   "Unit 1": "الوحدة ١ (إنترنت الأشياء وبرج التحكم والتوأم الرقمي): يربط إنترنت الأشياء الحساسات الذكية بالشبكة (مثل eSIM) وتطبيقات التنبيه المبكر. برج التحكم يراقب العمليات الحية اليوم على شاشة واحدة، بينما التوأم الرقمي نسخة افتراضية لتجربة التغييرات قبل تنفيذها.",
   "Unit 2": "الوحدة ٢ (الذكاء الاصطناعي في المستودعات والتوصيل): توقع الطلب يمنع نفاد المخزون قبل المواسم، وتحسين المسارات يوفر الوقود، وكاميرات الرؤية الحاسوبية تكشف الكراتين التالفة، وعربات AGV تنقل البضائع تلقائياً.",
@@ -173,6 +178,7 @@ export const OFFLINE_UNIT_AR = {
   "Unit 11": "الوحدة ١١ (التنبؤ الذكي بالطلب): المتوسطات البسيطة تفشل مع المنتجات الجديدة وموجات الطلب الموسمية؛ بينما التنبؤ الذكي بالذكاء الاصطناعي يدمج الطقس والمواسم والعروض والمنتجات المشابهة.",
   "Unit 12": "الوحدة ١٢ (التحول الرقمي): شراء البرامج وحدَه لا يكفي أبداً؛ التحول الرقمي الحقيقي يوحّد التكنولوجيا + تدريب الأفراد + تبسيط العمليات لتحقيق المرونة (Agility) والقدرة على التعافي (Resilience)."
 };
+
 export const PRACTICE_150Q = [
   {
     "id": "M-MCQ-01",
@@ -183,15 +189,15 @@ export const PRACTICE_150Q = [
     "page": "p. 15",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which three parts work together inside an Internet of Things (IoT) tracking system?",
+    "stem": "Which three core parts work together inside a supply chain IoT tracking system?",
     "options": [
-      "Isolated spreadsheets in separate silos",
-      "Manual checks on fast pack lines",
+      "Barcodes, local printers, and paper clipboards",
+      "Servers, office desks, and landline phones",
       "Sensors, network links, and analytics apps",
-      "Testing virtual layouts inside a digital twin"
+      "Cameras, radio towers, and fuel receipts"
     ],
     "answer": 2,
-    "coaching": "IoT needs smart devices/sensors, a network connection, and software/apps to turn data into action."
+    "coaching": "An IoT tracking system needs sensors to collect data, a network to send it, and analytics apps to trigger action."
   },
   {
     "id": "M-MCQ-02",
@@ -202,15 +208,15 @@ export const PRACTICE_150Q = [
     "page": "p. 16",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A truck carrying fresh dates crosses from Saudi Arabia into a neighboring country. Why is a roaming eSIM helpful?",
+    "stem": "A chilled truck carries dates across the Saudi border. Why does a roaming eSIM help?",
     "options": [
-      "Waiting for full breakdowns before fixing motors",
-      "Collecting random tables before defining one goal",
-      "It prints customs papers inside the cabin",
-      "It keeps cellular data connected across networks"
+      "It lowers diesel fuel use on highway trips",
+      "It encrypts customs forms inside the cab",
+      "It cools reefers when power plugs fail",
+      "It keeps live data linked across networks"
     ],
     "answer": 3,
-    "coaching": "An eSIM lets connected trackers switch mobile carriers smoothly across regions without losing live data."
+    "coaching": "A roaming eSIM switches mobile carriers automatically across borders so cold-chain temperature and GPS updates never stop."
   },
   {
     "id": "M-MCQ-03",
@@ -221,15 +227,15 @@ export const PRACTICE_150Q = [
     "page": "p. 16",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Vibration sensors on a conveyor motor warn mechanics three days before a belt snaps. What practice is this?",
+    "stem": "Vibration sensors on a sorter motor warn staff three days before failure. What approach is this?",
     "options": [
-      "Emergency repair after a full breakdown",
-      "Early predictive maintenance before failure",
-      "Separate department Excel data silos",
-      "Manual counting of empty storage shelves"
+      "Reactive repair after an equipment stop",
+      "Predictive maintenance with early alerts",
+      "Preventive checks on fixed weekly dates",
+      "Scheduled swaps by outside technicians"
     ],
     "answer": 1,
-    "coaching": "Spotting early wear signals before a breakdown lets teams schedule maintenance calmly during quiet hours."
+    "coaching": "Predictive maintenance uses live sensor signals to catch wear early so teams fix motors before they break down."
   },
   {
     "id": "M-MCQ-04",
@@ -240,15 +246,15 @@ export const PRACTICE_150Q = [
     "page": "p. 17",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A grocery depot uses smart shelves that sense when yogurt packs run low. How does this help store staff?",
+    "stem": "A Riyadh grocery depot uses smart shelves that sense low stock. How does this help staff?",
     "options": [
-      "It alerts staff to restock before shelves empty",
-      "Waiting for full breakdowns before fixing motors",
-      "Testing virtual layouts inside a digital twin",
-      "Reporting a skewed mean distorted by outliers"
+      "It flags low items for early restocking",
+      "It locks aisle gates during busy hours",
+      "It adjusts shelf height for heavy crates",
+      "It prints price tags for returned goods"
     ],
     "answer": 0,
-    "coaching": "Smart shelves monitor stock levels in real time and warn teams before items run out on display."
+    "coaching": "Smart shelves track real-time stock weight or counts and send alerts before fast-moving items run out."
   },
   {
     "id": "M-MCQ-05",
@@ -259,15 +265,15 @@ export const PRACTICE_150Q = [
     "page": "p. 18",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What is a supply chain Control Tower in plain everyday words?",
+    "stem": "Which description best explains a supply chain Control Tower in simple terms?",
     "options": [
-      "Collecting random tables before defining one goal",
-      "Storing raw unstructured voice notes without tags",
-      "One central screen showing live supply operations",
-      "Filtering tables only after deploying live models"
+      "A backup archive for past invoice files",
+      "A warehouse dock booking paper logbook",
+      "A central view showing live supply data",
+      "A local scanner counting empty pallets"
     ],
     "answer": 2,
-    "coaching": "A control tower gives managers one live view across shipments, stock, and routes so they can spot delays fast."
+    "coaching": "A control tower brings live shipment, stock, and risk data onto one screen so planners spot disruptions quickly."
   },
   {
     "id": "M-MCQ-06",
@@ -278,15 +284,15 @@ export const PRACTICE_150Q = [
     "page": "p. 20",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A warehouse manager tests two new packing-aisle layouts on a virtual copy before moving real racks. Which tool is used?",
+    "stem": "A manager tests two packing-aisle layouts on a virtual copy before moving racks. Which tool is this?",
     "options": [
-      "Using a single Boolean flag for prices",
-      "Testing virtual layouts inside a digital twin",
-      "A digital twin simulation of the facility",
-      "Reporting a skewed mean distorted by outliers"
+      "A digital twin model of the site",
+      "A supplier portal for freight quotes",
+      "A barcode audit of returned cartons",
+      "A control tower for port gate delays"
     ],
-    "answer": 2,
-    "coaching": "A digital twin mirrors real operations digitally so teams can test changes safely before touching the real floor."
+    "answer": 0,
+    "coaching": "A digital twin creates a virtual replica of a facility so teams can test layout changes safely before moving real equipment."
   },
   {
     "id": "M-MCQ-07",
@@ -297,15 +303,15 @@ export const PRACTICE_150Q = [
     "page": "p. 21",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why is testing a route change in a digital twin safer than testing it first on live customer orders?",
+    "stem": "Why do planners test a new hub route in a digital twin before live launch?",
     "options": [
-      "It avoids real delays and disruption",
-      "Manual checks on fast pack lines",
-      "It removes any need for data",
-      "It erases old supplier contracts fast"
+      "It removes all fuel costs on highways",
+      "It skips the need for historical logs",
+      "It ends carrier contracts without notice",
+      "It spots delays without risking cargo"
     ],
-    "answer": 0,
-    "coaching": "Simulating changes virtually lets teams see bottlenecks or delays before real cargo or customers feel the impact."
+    "answer": 3,
+    "coaching": "Simulating route changes in a digital twin exposes bottlenecks early without disrupting real customer shipments."
   },
   {
     "id": "M-MCQ-08",
@@ -316,15 +322,15 @@ export const PRACTICE_150Q = [
     "page": "p. 15",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "A company buys 300 temperature sensors for pallets but skips network coverage and alerts. What is the main risk?",
+    "stem": "A depot places heat sensors on pallets but skips network links and alerts. What fails?",
     "options": [
-      "The internet stops working across the city",
-      "Trucks lose their GPS antennas on highways",
-      "Data stays trapped without timely team action",
-      "Testing virtual layouts inside a digital twin"
+      "Pallet frames bend inside cold trucks",
+      "Sensor readings never reach live teams",
+      "Forklift batteries drain twice as fast",
+      "Barcode labels fade during rainy trips"
     ],
-    "answer": 2,
-    "coaching": "Without connectivity and software alerts, raw sensor readings cannot reach people in time to prevent spoilage."
+    "answer": 1,
+    "coaching": "Without connectivity and alert software, raw sensor data stays stuck on the pallet and cannot warn staff about spoilage."
   },
   {
     "id": "M-MCQ-09",
@@ -335,15 +341,15 @@ export const PRACTICE_150Q = [
     "page": "p. 19",
     "clo": "CLO 2.1",
     "inference": "L3",
-    "stem": "A port control tower shows a ship delayed by six hours and three waiting trucks. What is the smartest next step?",
+    "stem": "A Jeddah control tower shows a ship delayed six hours with trucks waiting. What comes next?",
     "options": [
-      "Cancel all future deliveries for the month",
-      "Reschedule truck arrivals to cut idle waiting",
-      "Move the warehouse to another country tonight",
-      "Turn off live tracking on every vessel"
+      "Cancel incoming shipments for the week",
+      "Clear waiting trucks at earlier gates",
+      "Shift truck slots to cut gate waits",
+      "Hold port cranes until tomorrow morning"
     ],
-    "answer": 1,
-    "coaching": "Live visibility across ship and truck schedules lets dispatchers adjust arrival slots and cut port congestion."
+    "answer": 2,
+    "coaching": "Live visibility lets dispatchers reschedule truck arrival slots to avoid idle queues and port gate congestion."
   },
   {
     "id": "M-MCQ-10",
@@ -354,15 +360,15 @@ export const PRACTICE_150Q = [
     "page": "p. 33",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Why do beverage planners run AI demand models before summer holidays?",
+    "stem": "Why do beverage planners run AI demand forecasts before peak summer months?",
     "options": [
-      "By ordering right stock before peak demand",
-      "Testing virtual layouts inside a digital twin",
-      "By cutting warehouse truck gate hours",
-      "By printing thicker cardboard box labels"
+      "To order right stock before demand jumps",
+      "To track real-time container heat levels",
+      "To detect dented cans on packing belts",
+      "To grade supplier invoices for accuracy"
     ],
     "answer": 0,
-    "coaching": "AI demand models use past sales and seasonal spikes to order the right stock early and avoid empty shelves."
+    "coaching": "AI demand forecasting combines past sales and seasonal trends so planners stock enough goods before demand surges."
   },
   {
     "id": "M-MCQ-11",
@@ -373,15 +379,15 @@ export const PRACTICE_150Q = [
     "page": "p. 34",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Heavy traffic slows Ring Road near Riyadh during rush hour. How does AI route optimization help delivery vans?",
+    "stem": "Heavy traffic blocks the Riyadh ring road at noon. How does AI route optimization help?",
     "options": [
-      "It picks faster live paths to save time",
-      "Using a single Boolean flag for prices",
-      "It prints paper maps for every street",
-      "It locks van doors until evening shifts"
+      "It lowers highway tolls during midday",
+      "It picks faster paths from live data",
+      "It schedules annual van brake checks",
+      "It books fuel stops at depot yards"
     ],
-    "answer": 0,
-    "coaching": "Route optimization checks live traffic and stop constraints to guide drivers along quicker, more efficient paths."
+    "answer": 1,
+    "coaching": "AI route optimization reads live traffic and stop windows to guide delivery vans onto faster paths."
   },
   {
     "id": "M-MCQ-12",
@@ -392,15 +398,15 @@ export const PRACTICE_150Q = [
     "page": "p. 35",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Overhead cameras spot dented cans moving along a packing line and flag them immediately. Which AI area is this?",
+    "stem": "Cameras above a fast packing belt flag dented cans automatically. Which AI field powers this?",
     "options": [
-      "A supplier score table for late invoices",
-      "Manual checks on fast pack lines",
-      "A voice chatbot answering phone calls",
-      "Computer vision inspecting visual item quality"
+      "Voice chat answering tracking calls",
+      "Demand planning for summer sales",
+      "Supplier scoring for late orders",
+      "Computer vision checking box images"
     ],
     "answer": 3,
-    "coaching": "Computer vision lets systems 'see' images or video to spot damaged goods, wrong labels, or missing items."
+    "coaching": "Computer vision analyzes camera images or video in real time to detect dents, leaks, or wrong labels."
   },
   {
     "id": "M-MCQ-13",
@@ -411,15 +417,15 @@ export const PRACTICE_150Q = [
     "page": "p. 34",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "A procurement team compares five parts suppliers using past on-time delivery and defect rates. What AI use is this?",
+    "stem": "A buyer ranks five parts vendors by on-time rates and defects. Which AI use is this?",
     "options": [
-      "Separate department Excel data silos",
-      "Supplier risk and performance scoring",
-      "Designing new company logos for vans",
-      "Calculating monthly staff salary tax"
+      "Dynamic pricing for peak-day freight",
+      "Chatbot triage for missing deliveries",
+      "Supplier risk and reliability scoring",
+      "Demand forecasting for seasonal goods"
     ],
-    "answer": 1,
-    "coaching": "Scoring suppliers on past reliability helps buyers spot high-risk vendors before orders get stuck."
+    "answer": 2,
+    "coaching": "Supplier scoring blends delivery speed and defect history so buyers catch unreliable vendors before orders stall."
   },
   {
     "id": "M-MCQ-14",
@@ -430,15 +436,15 @@ export const PRACTICE_150Q = [
     "page": "p. 36",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Customers message a delivery app asking 'Where is my parcel?' at midnight. How does a logistics chatbot help?",
+    "stem": "Shoppers ask 'Where is my parcel?' at midnight. How does a logistics chatbot help?",
     "options": [
-      "It checks status and replies instantly 24/7",
-      "It drives the delivery van to the door",
-      "Testing virtual layouts inside a digital twin",
-      "It packs boxes inside the fulfillment center"
+      "It shares live tracking status anytime",
+      "It reroutes freight ships around storms",
+      "It predicts raw material price swings",
+      "It sorts heavy crates by pallet size"
     ],
     "answer": 0,
-    "coaching": "Chatbots answer routine tracking questions right away, freeing human agents for complex customer issues."
+    "coaching": "Logistics chatbots answer routine tracking requests 24/7, leaving complex cases for human support agents."
   },
   {
     "id": "M-MCQ-15",
@@ -449,15 +455,15 @@ export const PRACTICE_150Q = [
     "page": "p. 33",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why is over-ordering slow-moving items costly for a warehouse even when shelves look full?",
+    "stem": "Why does over-ordering slow-moving stock hurt a warehouse even when shelves look full?",
     "options": [
-      "Using a single Boolean flag for prices",
-      "Testing virtual layouts inside a digital twin",
-      "It ties up cash and crowds storage space",
-      "Reporting a skewed mean distorted by outliers"
+      "It speeds up customs clearance checks",
+      "It locks cash and fills rack space",
+      "It lowers daily chiller power bills",
+      "It cuts barcode scan error rates"
     ],
-    "answer": 2,
-    "coaching": "Too much slow stock locks up working capital and takes up valuable rack space needed for fast sellers."
+    "answer": 1,
+    "coaching": "Excess slow stock ties up working capital and crowds valuable rack space needed for fast-selling items."
   },
   {
     "id": "M-MCQ-16",
@@ -468,15 +474,15 @@ export const PRACTICE_150Q = [
     "page": "p. 35",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "In a busy fulfillment center, what role do Autonomous Guided Vehicles (AGVs) play alongside human pickers?",
+    "stem": "In a large Dammam fulfillment hub, how do Autonomous Guided Vehicles support pickers?",
     "options": [
-      "They write annual safety policy manuals",
-      "They move heavy racks or totes safely",
-      "They negotiate prices with overseas mills",
-      "Using a single Boolean flag for prices"
+      "They audit supplier bank statements",
+      "They answer buyer tracking emails",
+      "They train new shift supervisors",
+      "They haul heavy racks along paths"
     ],
-    "answer": 1,
-    "coaching": "AGVs follow set paths or sensors to move heavy loads steadily, reducing walking fatigue and lifting strain."
+    "answer": 3,
+    "coaching": "AGVs carry heavy loads safely along set floor paths, cutting picker walking time and physical lifting strain."
   },
   {
     "id": "M-MCQ-17",
@@ -487,15 +493,15 @@ export const PRACTICE_150Q = [
     "page": "p. 36",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A shipping alert warns that a Red Sea lane faces weather delays. How does an AI risk alert help early?",
+    "stem": "A Red Sea storm threatens container schedules next week. How does an AI risk alert help?",
     "options": [
-      "Using a single Boolean flag for prices",
-      "Testing virtual layouts inside a digital twin",
-      "Reporting a skewed mean distorted by outliers",
-      "It gives time to shift stock or routes"
+      "It gives time to shift active routes",
+      "It stops port cranes from unloading",
+      "It freezes supplier pricing for weeks",
+      "It clears delayed customs forms early"
     ],
-    "answer": 3,
-    "coaching": "Early risk alerts give planners lead time to reroute cargo, use backup stock, or warn customers ahead of time."
+    "answer": 0,
+    "coaching": "Early AI risk alerts give planners lead time to reroute cargo, tap safety stock, or update customers proactively."
   },
   {
     "id": "M-MCQ-18",
@@ -506,15 +512,15 @@ export const PRACTICE_150Q = [
     "page": "p. 43",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which three areas combine in practical logistics data science?",
+    "stem": "Which three skills combine to build practical supply chain data science solutions?",
     "options": [
-      "Manual checks on fast pack lines",
-      "Math/stats, computing tools, and supply knowledge",
-      "Collecting random tables before defining one goal",
-      "Storing raw unstructured voice notes without tags"
+      "Design, payroll, and legal compliance",
+      "Fueling, security, and customs entry",
+      "Statistics, software, and domain skill",
+      "Sales, marketing, and vendor outreach"
     ],
-    "answer": 1,
-    "coaching": "Useful supply chain data work blends numbers/logic, software tools, and real logistics domain understanding."
+    "answer": 2,
+    "coaching": "Effective logistics data science blends math and stats, software tools, and real supply chain operations knowledge."
   },
   {
     "id": "M-MCQ-19",
@@ -525,15 +531,15 @@ export const PRACTICE_150Q = [
     "page": "p. 44",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which example below is structured data in a warehouse system?",
+    "stem": "Which record below is structured data inside a warehouse management system?",
     "options": [
-      "A driver voice note recorded on radio",
-      "A blurry photo of a torn carton",
-      "A clean table with Order_ID and Weight_kg",
-      "A long email describing a road block"
+      "A voice memo from a delayed driver",
+      "A table with Order ID and weight",
+      "A photo of a crushed pallet wrap",
+      "A long email about road closures"
     ],
-    "answer": 2,
-    "coaching": "Structured data fits neatly into rows and columns with clear fields like IDs, dates, and weights."
+    "answer": 1,
+    "coaching": "Structured data sits in neat rows and columns with clear field types such as Order ID, date, and weight."
   },
   {
     "id": "M-MCQ-20",
@@ -544,15 +550,15 @@ export const PRACTICE_150Q = [
     "page": "p. 44",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Why is unstructured data—such as PDFs, photos, and free-text notes—harder for basic tables to read directly?",
+    "stem": "Why do PDFs, photos, and free-text notes resist direct checks in basic tables?",
     "options": [
-      "It deletes itself after one hour",
-      "It lacks fixed columns and uniform labels",
-      "It cannot be opened on any computer",
-      "It always contains zero useful facts"
+      "They erase themselves every night",
+      "They store only integer numbers",
+      "They require zero disk capacity",
+      "They lack fixed rows and labels"
     ],
-    "answer": 1,
-    "coaching": "Unstructured text, images, and audio do not sit in neat rows and columns until organized or extracted."
+    "answer": 3,
+    "coaching": "Unstructured files have no uniform rows or column headers, so systems must parse or tag them before analysis."
   },
   {
     "id": "M-MCQ-21",
@@ -563,15 +569,15 @@ export const PRACTICE_150Q = [
     "page": "p. 45",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A delivery log has blank dates, duplicate order rows, and 'Jdh' alongside 'Jeddah'. Which step fixes this first?",
+    "stem": "A log has blank dates, duplicate orders, and 'Jdh' beside 'Jeddah'. What comes first?",
     "options": [
-      "Buying ten new delivery trucks immediately",
-      "Publishing the raw report to all clients",
-      "Deleting every record from the last year",
-      "Data cleaning before building charts or models"
+      "Clean errors before making charts",
+      "Share raw logs with key clients",
+      "Train the model on messy records",
+      "Delete all entries from last year"
     ],
-    "answer": 3,
-    "coaching": "Cleaning duplicates, missing values, and inconsistent labels prevents 'garbage in, garbage out' errors."
+    "answer": 0,
+    "coaching": "Data cleaning removes duplicates, missing fields, and spelling mismatches so later charts and models stay trustworthy."
   },
   {
     "id": "M-MCQ-22",
@@ -582,15 +588,15 @@ export const PRACTICE_150Q = [
     "page": "p. 46",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "An analyst makes simple bar charts of weekly returns to spot spikes and odd entries. What step is this?",
+    "stem": "An analyst plots weekly returns in bar charts to find spikes. Which step is this?",
     "options": [
-      "Exploratory Data Analysis (EDA) with charts",
-      "Hiring night guards for the warehouse",
-      "Manual checks on fast pack lines",
-      "Signing a lease for a new office"
+      "Live model tuning in production",
+      "Exploratory data analysis (EDA)",
+      "Data encryption across networks",
+      "Feature scaling for deep models"
     ],
-    "answer": 0,
-    "coaching": "EDA uses charts and summaries to explore patterns, spot unusual spikes, and check data quality."
+    "answer": 1,
+    "coaching": "Exploratory data analysis uses simple plots and summaries to spot spikes, gaps, and unusual patterns early."
   },
   {
     "id": "M-MCQ-23",
@@ -601,15 +607,15 @@ export const PRACTICE_150Q = [
     "page": "p. 45",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "Why must a data project start by defining the clear business problem before collecting lots of data?",
+    "stem": "Why should a team define the business problem before gathering huge supply datasets?",
     "options": [
-      "It guarantees zero delays on every road",
-      "It keeps data work focused on real goals",
-      "It stops computers from saving any files",
-      "It removes the need to check numbers"
+      "It guarantees zero late shipments",
+      "It hides errors inside raw files",
+      "It focuses effort on clear goals",
+      "It removes all privacy rules fast"
     ],
-    "answer": 1,
-    "coaching": "Starting with a clear business question—like cutting late deliveries—keeps team effort tied to a real outcome."
+    "answer": 2,
+    "coaching": "Naming the real question first—such as reducing late Riyadh drops—stops teams from wasting effort on useless data."
   },
   {
     "id": "M-MCQ-24",
@@ -620,15 +626,15 @@ export const PRACTICE_150Q = [
     "page": "p. 49",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "What does a data type (such as text vs. number vs. date) tell a system about a column?",
+    "stem": "What does a column's data type (text, number, or date) tell an analytics tool?",
     "options": [
-      "How values are stored and what operations fit",
-      "Testing virtual layouts inside a digital twin",
-      "How many miles a van can drive empty",
-      "Reporting a skewed mean distorted by outliers"
+      "Which vendor owns the cloud host",
+      "How many trucks serve one route",
+      "When staff print backup invoices",
+      "Which calculations fit the data"
     ],
-    "answer": 0,
-    "coaching": "Knowing whether a field is a number, date, or text label tells tools how to sort, filter, or calculate it."
+    "answer": 3,
+    "coaching": "Data types tell software how to store, sort, and calculate values—for example, averaging numbers rather than text labels."
   },
   {
     "id": "M-MCQ-25",
@@ -639,15 +645,15 @@ export const PRACTICE_150Q = [
     "page": "p. 46",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "After a model goes live, season patterns shift and errors rise. Which step keeps the solution reliable?",
+    "stem": "Months after launch, buyer habits shift and forecast errors climb. What fixes this?",
     "options": [
-      "Stopping all shipments until next winter",
-      "Hiding error reports from the whole team",
-      "Monitoring performance and retraining with new data",
-      "Replacing every barcode with hand numbers"
+      "Monitor accuracy and retrain the model",
+      "Freeze all forecasts at old baselines",
+      "Hide weekly error charts from buyers",
+      "Stop tracking orders during peak weeks"
     ],
-    "answer": 2,
-    "coaching": "Models need ongoing checks and updates with fresh data when customer habits or seasons change."
+    "answer": 0,
+    "coaching": "Deployed models drift as seasons or habits change, so teams must monitor errors and retrain with fresh data."
   },
   {
     "id": "M-MCQ-26",
@@ -658,15 +664,15 @@ export const PRACTICE_150Q = [
     "page": "p. 55",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "Four deliveries take 2, 2, 3, and 28 hours because of one road closure. Which number gives a fairer typical trip?",
+    "stem": "Four trips take 2, 2, 3, and 28 hours after a road closure. Which summary is fairest?",
     "options": [
-      "The extreme 28-hour closure delay alone",
-      "The median middle value of 2.5 hours",
-      "A random guess without checking times",
-      "The sum of all four trips combined"
+      "The max value of 28 hours",
+      "The median value of 2.5 hours",
+      "The sum total of 35 hours",
+      "The mean average of 8.8 hours"
     ],
     "answer": 1,
-    "coaching": "The median resists extreme outliers like a 28-hour closure better than the mean average does."
+    "coaching": "The median stays grounded at 2.5 hours, whereas one extreme 28-hour closure skews the mean sharply upward."
   },
   {
     "id": "M-MCQ-27",
@@ -677,15 +683,15 @@ export const PRACTICE_150Q = [
     "page": "p. 55",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "In a list of order sizes, what does the Mode tell a warehouse planner?",
+    "stem": "In a table of daily parcel weights, what does the Mode identify for planners?",
     "options": [
-      "The largest number in the entire table",
-      "The sum divided by the total rows",
-      "The value that appears most often",
-      "The smallest number in the entire table"
+      "The total weight of all parcels",
+      "The midpoint of sorted weights",
+      "The weight seen most often",
+      "The gap from lowest to highest"
     ],
     "answer": 2,
-    "coaching": "The mode is the most frequent value—useful for spotting the most common box count or order size."
+    "coaching": "The mode points to the most frequent value, showing the most common carton weight or order size."
   },
   {
     "id": "M-MCQ-28",
@@ -696,15 +702,15 @@ export const PRACTICE_150Q = [
     "page": "p. 56",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Route A has a small standard deviation in arrival time, while Route B has a large one. What does this mean?",
+    "stem": "Route A has a small arrival-time standard deviation; Route B has a large one. What follows?",
     "options": [
-      "Route B has zero traffic lights anywhere",
-      "Route A is longer than Route B always",
-      "Route A is steadier; Route B swings widely",
-      "Route A never uses any fuel at all"
+      "Route A delivers far more steadily",
+      "Route A carries much heavier loads",
+      "Route B uses fewer highway miles",
+      "Route B always finishes earlier"
     ],
-    "answer": 2,
-    "coaching": "A smaller standard deviation means values cluster tightly around the average; a larger one shows wider spread."
+    "answer": 0,
+    "coaching": "Low standard deviation means arrival times stay close to the average; high spread signals unpredictable swings."
   },
   {
     "id": "M-MCQ-29",
@@ -715,15 +721,15 @@ export const PRACTICE_150Q = [
     "page": "p. 56",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "In plain terms, what does a probability of 0.80 (or 80%) mean for an on-time morning dispatch?",
+    "stem": "What does an on-time dispatch probability of 0.80 mean across repeated morning runs?",
     "options": [
-      "80 trucks will break down on the road",
-      "About 8 out of 10 similar dispatches succeed",
-      "There is zero chance of any delay",
-      "Testing virtual layouts inside a digital twin"
+      "Zero delays occur during peak weeks",
+      "Exactly 80 drivers start each shift",
+      "Every truck departs within 80 hours",
+      "About 80% of runs depart on time"
     ],
-    "answer": 1,
-    "coaching": "Probability runs from 0 (impossible) to 1 (certain); 0.80 means high likelihood across repeated cases."
+    "answer": 3,
+    "coaching": "Probability spans 0 to 1, so 0.80 means roughly 80% of similar dispatches succeed on schedule."
   },
   {
     "id": "M-MCQ-30",
@@ -734,15 +740,15 @@ export const PRACTICE_150Q = [
     "page": "p. 57",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Without writing code, what is the main job of the Pandas library in data work?",
+    "stem": "In non-coding terms, what is the main role of Pandas in supply chain analytics?",
     "options": [
-      "Working with tables, rows, and columns cleanly",
-      "Testing virtual layouts inside a digital twin",
-      "Printing shipping labels on thermal rolls",
-      "Steering delivery vans on city highways"
+      "Drawing bar plots and heatmaps",
+      "Cleaning and grouping table records",
+      "Encrypting live tracker signals",
+      "Tracking chilled freight on maps"
     ],
-    "answer": 0,
-    "coaching": "Pandas is built for loading, filtering, grouping, and cleaning tabular data like spreadsheets and databases."
+    "answer": 1,
+    "coaching": "Pandas lets analysts load, filter, clean, and summarize structured tables made of rows and columns."
   },
   {
     "id": "M-MCQ-31",
@@ -753,15 +759,15 @@ export const PRACTICE_150Q = [
     "page": "p. 57",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What is the main job of Matplotlib (and Seaborn) when analyzing supply chain numbers?",
+    "stem": "What is the main role of Matplotlib and Seaborn during logistics data reviews?",
     "options": [
-      "Sending SMS alerts to highway drivers",
-      "Testing virtual layouts inside a digital twin",
-      "Reporting a skewed mean distorted by outliers",
-      "Creating charts and visual graphs from data"
+      "Linking two apps through an API",
+      "Cleaning missing rows in tables",
+      "Building charts and visual graphs",
+      "Logging dock times as plain text"
     ],
-    "answer": 3,
-    "coaching": "Matplotlib and Seaborn turn numerical data into clear visual charts like bar graphs, lines, and distributions."
+    "answer": 2,
+    "coaching": "Matplotlib and Seaborn turn raw tables into readable line, bar, and distribution charts for faster insight."
   },
   {
     "id": "M-MCQ-32",
@@ -772,15 +778,15 @@ export const PRACTICE_150Q = [
     "page": "p. 58",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Why is checking spread/variation—not just the average—vital when setting safety stock levels?",
+    "stem": "Why check demand spread—not just the average—when setting safety stock levels?",
     "options": [
-      "Averages always equal zero on weekends",
-      "Big demand swings cause stockouts if ignored",
-      "Spread removes the need to count items",
-      "Testing virtual layouts inside a digital twin"
+      "Wide swings cause sudden stockouts",
+      "High spread cuts shelf rent costs",
+      "Low averages always hit zero sales",
+      "Spread replaces reorder point math"
     ],
-    "answer": 1,
-    "coaching": "Even a calm average can hide sharp demand spikes that empty shelves if safety stock is too thin."
+    "answer": 0,
+    "coaching": "An average hides sharp spikes; checking spread ensures safety stock covers busy days without running dry."
   },
   {
     "id": "M-MCQ-33",
@@ -791,15 +797,15 @@ export const PRACTICE_150Q = [
     "page": "p. 56",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "A manager sees most daily parcel counts sit near the middle of a bell-shaped curve. What is that pattern?",
+    "stem": "Daily parcel counts cluster around the center of a bell-shaped curve. What is that shape?",
     "options": [
-      "A single order from one customer",
-      "Testing virtual layouts inside a digital twin",
-      "Manual checks on fast pack lines",
-      "A normal distribution clustered near center"
+      "A skewed outlier cluster",
+      "A constant zero baseline",
+      "A random text frequency",
+      "A normal distribution"
     ],
     "answer": 3,
-    "coaching": "A normal distribution clusters most observations around the center, tapering off toward rare extremes."
+    "coaching": "A normal distribution places most values near the average and tapers smoothly toward rare high or low extremes."
   },
   {
     "id": "M-MCQ-34",
@@ -810,15 +816,15 @@ export const PRACTICE_150Q = [
     "page": "p. 57",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A team wants to group 20,000 shipment rows by city and find late counts fast. Which tool role fits?",
+    "stem": "A team must group 20,000 shipments by city and count late orders. Which tool fits?",
     "options": [
-      "A tabular data tool like Pandas",
-      "A physical barcode scanner gun",
-      "Manual checks on fast pack lines",
-      "A manual paper ledger book"
+      "A chart tool like Matplotlib",
+      "A table tool such as Pandas",
+      "A static PDF invoice viewer",
+      "A sensor ping from one dock"
     ],
-    "answer": 0,
-    "coaching": "Grouping and summarizing large multi-row tables by category is core tabular data work."
+    "answer": 1,
+    "coaching": "Pandas specializes in grouping, filtering, and counting thousands of spreadsheet-style rows quickly."
   },
   {
     "id": "M-MCQ-35",
@@ -829,15 +835,15 @@ export const PRACTICE_150Q = [
     "page": "p. 67",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "In plain-English automation logic, what is a variable like Safety_Stock = 50?",
+    "stem": "In plain automation logic, what does a variable like Safety_Stock = 50 represent?",
     "options": [
-      "A locked door at the main gate",
-      "A named holder storing a changeable value",
-      "A paper receipt signed by a driver",
-      "Using a single Boolean flag for prices"
+      "A named slot holding one value",
+      "A fixed alert text for delays",
+      "A loop ending after ten steps",
+      "A yes-or-no check for status"
     ],
-    "answer": 1,
-    "coaching": "A variable gives a name to a value—like a stock threshold or order count—so rules can check and update it."
+    "answer": 0,
+    "coaching": "A variable stores a changeable value under a clear name so automation rules can read and update it."
   },
   {
     "id": "M-MCQ-36",
@@ -848,15 +854,15 @@ export const PRACTICE_150Q = [
     "page": "p. 68",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What does a Boolean value represent in simple automation rules?",
+    "stem": "Which value type represents a yes-or-no state inside simple warehouse automation rules?",
     "options": [
-      "Manual checks on fast pack lines",
-      "A list of ten delivery street names",
-      "True or False decision state (yes/no)",
-      "A color photo of a shipping box"
+      "A text string for SKU names",
+      "A date stamp for dock gates",
+      "A true or false logic flag",
+      "A decimal field for box weight"
     ],
     "answer": 2,
-    "coaching": "Boolean logic works with two clear states—True or False—such as whether an order is paid or delayed."
+    "coaching": "A Boolean stores only two states—True or False—such as whether a pallet passed quality check."
   },
   {
     "id": "M-MCQ-37",
@@ -867,15 +873,15 @@ export const PRACTICE_150Q = [
     "page": "p. 68",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A rule says: IF Stock_Left < 25 THEN Send_Reorder_Alert ELSE Do_Nothing. What happens when Stock_Left = 18?",
+    "stem": "A rule states: IF Stock < 25 THEN Send_Alert ELSE Wait. What happens when Stock = 18?",
     "options": [
-      "It does nothing and hides the number",
-      "It sends a reorder alert automatically",
-      "It doubles the warehouse floor area",
-      "It deletes the entire product catalog"
+      "It waits for stock to hit zero",
+      "It triggers the alert at once",
+      "It resets the rule to 25 units",
+      "It pauses all daily reorder checks"
     ],
     "answer": 1,
-    "coaching": "Since 18 is less than 25, the IF condition is true and the action runs."
+    "coaching": "Because 18 is below 25, the IF condition evaluates to True and executes the alert action."
   },
   {
     "id": "M-MCQ-38",
@@ -886,15 +892,15 @@ export const PRACTICE_150Q = [
     "page": "p. 69",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A script checks 500 order rows one by one to flag overdue items. Which concept repeats the step across all rows?",
+    "stem": "A workflow checks 500 order rows one by one for late dates. Which concept repeats it?",
     "options": [
-      "Manual checks on fast pack lines",
-      "Virtual digital twin floor models",
-      "A manual phone call per row",
-      "A Loop repeating steps over items"
+      "An API link sharing order files",
+      "A static key encrypting records",
+      "A Boolean flag stopping scripts",
+      "A loop checking every order row"
     ],
     "answer": 3,
-    "coaching": "A loop repeats the same check or action across every item in a list or table without rewriting the rule 500 times."
+    "coaching": "A loop runs the same check across every row in a list so staff avoid copying rules 500 times."
   },
   {
     "id": "M-MCQ-39",
@@ -905,15 +911,15 @@ export const PRACTICE_150Q = [
     "page": "p. 70",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Why do teams group a repeated calculation into a reusable function?",
+    "stem": "Why do automation teams place a repeated fee calculation inside a reusable function?",
     "options": [
-      "To run clean logic without copy-pasting",
-      "To make monitors show larger fonts",
-      "Manual checks on fast pack lines",
-      "To erase timestamps from every log"
+      "To reuse logic without copies",
+      "To save notes without numbers",
+      "To lock logins on shared apps",
+      "To skip dates on daily sheets"
     ],
     "answer": 0,
-    "coaching": "A function packages a clear step once so teams can reuse it cleanly across workflows."
+    "coaching": "Wrapping a calculation in a function lets workflows call one reliable block instead of duplicating formulas."
   },
   {
     "id": "M-MCQ-40",
@@ -924,15 +930,15 @@ export const PRACTICE_150Q = [
     "page": "p. 71",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why is adding a timestamp (date and time) essential when logging delivery updates?",
+    "stem": "Why must automated delivery logs attach a timestamp to every status update?",
     "options": [
-      "It makes heavy boxes weigh less",
-      "Using a single Boolean flag for prices",
-      "It removes the need for drivers",
-      "It proves exact order and delay timing"
+      "It reduces warehouse rent fees",
+      "It predicts raw supplier pricing",
+      "It proves event order and delays",
+      "It compresses photo file sizes"
     ],
-    "answer": 3,
-    "coaching": "Timestamps show when events happened, helping teams measure delays, SLAs, and exact handoff times."
+    "answer": 2,
+    "coaching": "Timestamps record exact dates and times so teams can trace handoffs, spot bottlenecks, and verify SLA targets."
   },
   {
     "id": "M-MCQ-41",
@@ -943,15 +949,15 @@ export const PRACTICE_150Q = [
     "page": "p. 72",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "An automated script tries to read a file that is missing today. Why include error handling?",
+    "stem": "A script expects a daily vendor CSV file that fails to arrive. Why add error handling?",
     "options": [
-      "Testing virtual layouts inside a digital twin",
-      "To log the issue safely instead of crashing",
-      "To speed up trucks on desert roads",
-      "Reporting a skewed mean distorted by outliers"
+      "To retry uploads until disk fills",
+      "To log faults without crashing",
+      "To convert columns into text rows",
+      "To send raw files without backups"
     ],
     "answer": 1,
-    "coaching": "Error handling catches unexpected problems—like a missing file—so the system alerts someone cleanly instead of breaking."
+    "coaching": "Error handling catches missing files or bad rows cleanly, logs the problem, and alerts staff instead of halting everything."
   },
   {
     "id": "M-MCQ-42",
@@ -962,15 +968,15 @@ export const PRACTICE_150Q = [
     "page": "p. 72",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "In plain terms, what does an API let two software programs do?",
+    "stem": "In simple logistics terms, what does an API allow two software systems to do?",
     "options": [
-      "Exchange structured requests and data directly",
-      "Manual checks on fast pack lines",
-      "Print paper tickets at a gate booth",
-      "Measure room heat with a thermometer"
+      "Track pallet weights on docks",
+      "Store archive logs on servers",
+      "Draw bar charts on dashboards",
+      "Share live data between systems"
     ],
-    "answer": 0,
-    "coaching": "An API acts like a structured service counter so one software system can request or send data to another."
+    "answer": 3,
+    "coaching": "An API sets standard rules so one app—like a WMS—can request or send live updates to another system automatically."
   },
   {
     "id": "M-MCQ-43",
@@ -981,15 +987,15 @@ export const PRACTICE_150Q = [
     "page": "p. 79",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "In Supervised Learning, how does a model learn to predict whether a shipment will be 'On Time' or 'Late'?",
+    "stem": "How does supervised learning train a model to predict whether a load arrives late?",
     "options": [
-      "By training on past examples with labels",
-      "By counting empty shelves at midnight",
-      "By printing paper receipts in bulk",
-      "By guessing randomly without past data"
+      "By learning from labeled records",
+      "By clustering unlabeled trip data",
+      "By weighing past truck loads",
+      "By archiving scanned PDF receipts"
     ],
     "answer": 0,
-    "coaching": "Supervised learning studies historical examples that already have target labels so it can predict new cases."
+    "coaching": "Supervised learning trains on historical examples that already carry known target labels such as On Time or Late."
   },
   {
     "id": "M-MCQ-44",
@@ -1000,15 +1006,15 @@ export const PRACTICE_150Q = [
     "page": "p. 80",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What does Unsupervised Learning (such as clustering) do when data has no pre-assigned labels?",
+    "stem": "What does unsupervised learning do when warehouse order logs carry no target labels?",
     "options": [
-      "Drives delivery vans along fixed routes",
-      "Deletes every row with missing text",
-      "Groups similar items together by patterns",
-      "Prints shipping labels with barcodes"
+      "It grades labeled late deliveries",
+      "It groups similar order patterns",
+      "It checks password reset requests",
+      "It sends invoices to supplier APIs"
     ],
-    "answer": 2,
-    "coaching": "Unsupervised clustering finds natural groupings among unlabeled records, such as similar buying patterns."
+    "answer": 1,
+    "coaching": "Unsupervised methods like clustering discover natural groups inside unlabeled records based on shared traits."
   },
   {
     "id": "M-MCQ-45",
@@ -1019,15 +1025,15 @@ export const PRACTICE_150Q = [
     "page": "p. 80",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Which everyday supply chain task fits Generative AI extraction best?",
+    "stem": "Which everyday logistics task best demonstrates information extraction with Generative AI?",
     "options": [
-      "Cooling frozen fish in a cold room",
-      "Testing virtual layouts inside a digital twin",
-      "Reporting a skewed mean distorted by outliers",
-      "Pulling order ID, date, and city from text"
+      "Calculating median dock wait time",
+      "Measuring pallet heat with probes",
+      "Tracking GPS pins along highways",
+      "Pulling order IDs from email text"
     ],
     "answer": 3,
-    "coaching": "Generative AI can read unstructured emails or notes and pull out key fields like order IDs and delivery dates."
+    "coaching": "Generative AI reads messy emails or notes and extracts structured fields like order IDs, dates, and cities."
   },
   {
     "id": "M-MCQ-46",
@@ -1038,15 +1044,15 @@ export const PRACTICE_150Q = [
     "page": "p. 80",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A supervisor pastes 60 customer support messages and asks GenAI to sort them into 'Delay', 'Damage', or 'Billing'. What is this?",
+    "stem": "Staff ask GenAI to tag 60 emails as Delay, Damage, or Billing. What task is this?",
     "options": [
-      "Text classification into clear categories",
-      "Calculating monthly fuel tax rates",
-      "Isolated spreadsheets in separate silos",
-      "Separate department Excel data silos"
+      "Sorting messages into clear groups",
+      "Forecasting weekly fuel charges",
+      "Cleaning duplicate barcode rows",
+      "Encrypting customer card details"
     ],
     "answer": 0,
-    "coaching": "Classification assigns items or messages into predefined categories so teams can route them faster."
+    "coaching": "Text classification places each incoming message into a clear category so teams can route tickets quickly."
   },
   {
     "id": "M-MCQ-47",
@@ -1057,15 +1063,15 @@ export const PRACTICE_150Q = [
     "page": "p. 82",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "If past hiring or vendor records reflect an unfair old habit, what AI ethics issue can appear?",
+    "stem": "Past vendor records show unfair favoritism. What risk appears if AI trains on them?",
     "options": [
-      "Zero need for human review anywhere",
-      "Faster internet speeds across all offices",
-      "Automatic error-free math on every bill",
-      "Historical bias repeated in model outputs"
+      "Network links drop live updates",
+      "Tables lose numeric column tags",
+      "Old bias repeats in predictions",
+      "Storage bills fall to zero SAR"
     ],
-    "answer": 3,
-    "coaching": "Models learn patterns from historical data; unfair past patterns can create biased recommendations."
+    "answer": 2,
+    "coaching": "Models learn patterns from past records, so unfair historical choices get repeated unless teams audit and balance the data."
   },
   {
     "id": "M-MCQ-48",
@@ -1076,15 +1082,15 @@ export const PRACTICE_150Q = [
     "page": "p. 83",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why is human accountability essential even when an AI tool suggests a supplier or route?",
+    "stem": "Why must human managers stay accountable even when AI recommends a carrier choice?",
     "options": [
-      "AI understands common sense like people",
-      "Humans never need to check risky outputs",
-      "Humans own decisions and real-world impact",
-      "Manual checks on fast pack lines"
+      "AI tools delete audit logs fast",
+      "People own outcomes and ethics",
+      "Software always picks low cost",
+      "Models skip live contract rules"
     ],
-    "answer": 2,
-    "coaching": "People—not software—remain accountable for safety, fairness, and business decisions."
+    "answer": 1,
+    "coaching": "Humans—not automated tools—hold legal, safety, and ethical responsibility for final supply chain decisions."
   },
   {
     "id": "M-MCQ-49",
@@ -1095,15 +1101,15 @@ export const PRACTICE_150Q = [
     "page": "p. 84",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "How does encryption protect sensitive logistics and customer data?",
+    "stem": "How does data encryption protect sensitive client addresses and supplier pricing files?",
     "options": [
-      "Sharing private vendor tables without data encryption",
-      "Plotting charts before cleaning duplicate order rows",
-      "Training unsupervised clusters on unlabeled order logs",
-      "It scrambles data so unauthorized eyes cannot read it"
+      "It shrinks large tables for speed",
+      "It copies rows to backup servers",
+      "It codes data from outside eyes",
+      "It merges files into one folder"
     ],
-    "answer": 3,
-    "coaching": "Encryption turns readable data into coded form so people without the right key cannot read it in transit or storage."
+    "answer": 2,
+    "coaching": "Encryption turns readable records into coded text so only authorized users with the decryption key can read them."
   },
   {
     "id": "M-MCQ-50",
@@ -1114,15 +1120,15 @@ export const PRACTICE_150Q = [
     "page": "p. 85",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "A warehouse clerk needs only to view stock levels, not edit payroll or vendor bank accounts. Which rule helps?",
+    "stem": "A clerk should view stock counts only, not edit bank files. Which control enforces this?",
     "options": [
-      "Separate department Excel data silos",
-      "Leaving unlocked laptops on public desks",
-      "Posting customer phone numbers on walls",
-      "Role-based access control limiting permissions"
+      "Automated daily cloud backups",
+      "Strong Wi-Fi login encryption",
+      "Weekly table error scrubbing",
+      "Role-based access permissions"
     ],
     "answer": 3,
-    "coaching": "Access control gives each role only the permissions needed for its job, reducing accidental or unauthorized changes."
+    "coaching": "Role-based access control limits each employee strictly to the views and edits required for their specific job."
   },
   {
     "id": "F-MCQ-01",
@@ -1133,15 +1139,15 @@ export const PRACTICE_150Q = [
     "page": "p. 93",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Why should a logistics planner write clear, direct instructions instead of vague hints in an AI prompt?",
+    "stem": "Why should a planner write direct instructions instead of vague hints in a Generative AI prompt?",
     "options": [
-      "Vague hints make the internet connection run faster",
-      "Clear words prevent the AI from guessing wrong",
-      "Short hints automatically print paper shipping labels",
-      "Long guesses delete old warehouse stock spreadsheets"
+      "Direct wording limits AI guesses",
+      "Vague prompts speed ETL loading",
+      "Short prompts encrypt API tokens",
+      "Loose wording retrains ML models"
     ],
-    "answer": 1,
-    "coaching": "Generative AI predicts likely text; clear instructions narrow its choices so it does not guess wrong."
+    "answer": 0,
+    "coaching": "Generative AI predicts likely text, so direct instructions narrow its output and reduce guessing errors."
   },
   {
     "id": "F-MCQ-02",
@@ -1152,15 +1158,15 @@ export const PRACTICE_150Q = [
     "page": "p. 93",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A buyer asks an AI: 'Check these late orders.' The AI writes a general essay instead of a table. What is missing?",
+    "stem": "A buyer asks an AI to check late Riyadh orders, and it returns a long paragraph instead of rows. What is missing?",
     "options": [
-      "A specific output format rule",
-      "A longer supplier street address",
-      "A new wireless computer mouse",
-      "Accepting first AI drafts unedited"
+      "A recorded click macro",
+      "A clear output format",
+      "A scheduled batch job",
+      "A cloud storage bucket"
     ],
-    "answer": 0,
-    "coaching": "Without a format constraint (such as 'reply in a 3-column table'), an LLM defaults to general paragraphs."
+    "answer": 1,
+    "coaching": "Without a format rule such as a table or bullet list, a language model defaults to general paragraphs."
   },
   {
     "id": "F-MCQ-03",
@@ -1171,15 +1177,15 @@ export const PRACTICE_150Q = [
     "page": "p. 94",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A planner adds 'Act as a cold-chain customs compliance officer' at the start of a prompt. What element is this?",
+    "stem": "A Jeddah planner starts a prompt with \"Act as a cold-chain customs officer.\" Which prompt element is this?",
     "options": [
-      "Turning off cloud security checks",
-      "Adding a clear role persona",
-      "Printing blank truck gate passes",
-      "Erasing old shipping invoice files"
+      "A batch ETL extract step",
+      "A workflow timer trigger",
+      "A specific role persona",
+      "An API webhook callback"
     ],
-    "answer": 1,
-    "coaching": "Assigning a professional role persona sets the right tone, vocabulary, and priorities for the AI response."
+    "answer": 2,
+    "coaching": "Setting a role persona guides the AI toward the right vocabulary, tone, and compliance priorities."
   },
   {
     "id": "F-MCQ-04",
@@ -1190,15 +1196,15 @@ export const PRACTICE_150Q = [
     "page": "p. 95",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "When does a logistics clerk use Zero-shot prompting with a Large Language Model?",
+    "stem": "When is a logistics clerk using zero-shot prompting with a large language model?",
     "options": [
-      "Keeping sales and warehouse logs in separate silos",
-      "When pasting ten sample tables before asking",
-      "Averaging zero past sales rows on brand-new items",
-      "When asking a direct task without giving examples"
+      "Linking two cloud databases via API",
+      "Blending two forecast model outputs",
+      "Running a bot without UI recordings",
+      "Giving one direct task, no examples"
     ],
     "answer": 3,
-    "coaching": "Zero-shot prompting gives the model a clear task directly with zero input-output examples."
+    "coaching": "Zero-shot prompting asks the model to complete a task directly without showing sample input-output pairs."
   },
   {
     "id": "F-MCQ-05",
@@ -1209,15 +1215,15 @@ export const PRACTICE_150Q = [
     "page": "p. 95",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "An operations clerk wants an AI to format 50 messy port notices identically. Why does she paste two sample pairs first?",
+    "stem": "An analyst wants 50 port alerts formatted the exact same way, so she pastes two sample pairs first. Which method is this?",
     "options": [
-      "To show the exact pattern via few-shot prompting",
-      "Averaging zero past sales rows on brand-new items",
-      "Keeping sales and warehouse logs in separate silos",
-      "To lock other staff out of the computer"
+      "Few-shot example prompting",
+      "Zero-shot direct prompting",
+      "Scheduled RPA bot queuing",
+      "Ensemble forecast blending"
     ],
     "answer": 0,
-    "coaching": "Few-shot prompting uses 2–3 input/output examples so the AI copies your exact structure reliably."
+    "coaching": "Few-shot prompting gives two or three sample pairs so the model copies the exact output pattern reliably."
   },
   {
     "id": "F-MCQ-06",
@@ -1228,15 +1234,15 @@ export const PRACTICE_150Q = [
     "page": "p. 96",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A route planner asks an AI to calculate fuel stops and adds: 'Show your reasoning step by step.' Which method is this?",
+    "stem": "A dispatcher asks an AI to plan fuel stops and adds, \"List every logic step before the final answer.\" Which method is this?",
     "options": [
-      "Automating duplicate steps",
-      "Step-by-step math prompts",
-      "Isolated department silos",
-      "Chain-of-Thought step-by-step prompting"
+      "If/Else workflow branching",
+      "Chain-of-Thought prompting",
+      "JSON schema extraction",
+      "Screen click recording"
     ],
-    "answer": 3,
-    "coaching": "Chain-of-Thought prompting instructs the AI to break down intermediate logic steps, cutting math and planning errors."
+    "answer": 1,
+    "coaching": "Chain-of-Thought prompting asks the AI to show intermediate reasoning steps, which cuts multi-step planning errors."
   },
   {
     "id": "F-MCQ-07",
@@ -1247,15 +1253,15 @@ export const PRACTICE_150Q = [
     "page": "p. 97",
     "clo": "CLO 2.1",
     "inference": "L3",
-    "stem": "Which prompt below gives the clearest constraints for drafting a supplier delay update?",
+    "stem": "Which prompt gives the clearest instructions for drafting a vendor delay message?",
     "options": [
-      "Make a long story about shipping around Saudi Arabia",
-      "Draft a 35-word formal email explaining a 2-day port delay",
-      "Automating six messy steps before cutting duplicate work",
-      "Launching new software across depots without pilot tests"
+      "Write a short note on port delays",
+      "Explain shipping delays to store teams",
+      "Draft a 35-word formal 2-day delay email",
+      "Create a memo about customs rule updates"
     ],
-    "answer": 1,
-    "coaching": "The correct option combines length (35-word), tone (formal), purpose (explaining), and real logistics context (2-day port delay)."
+    "answer": 2,
+    "coaching": "A strong prompt defines exact length, tone, and operational details such as a 35-word formal two-day delay email."
   },
   {
     "id": "F-MCQ-08",
@@ -1266,15 +1272,15 @@ export const PRACTICE_150Q = [
     "page": "p. 94",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "A junior analyst gets a 300-word AI draft when she only needs a quick WhatsApp alert. What should she do next?",
+    "stem": "An analyst gets a 300-word AI draft when she needs a brief driver text alert. What is the best next step?",
     "options": [
-      "Copy the whole essay into an invoice",
-      "Typing vague two-word prompts without format limits",
-      "Refine the prompt with a 25-word limit",
-      "Print all 300 words for every driver"
+      "Switch to a moving-average sheet",
+      "Disable API retry error logging",
+      "Retrain the demand model nightly",
+      "Tighten the prompt word limit"
     ],
-    "answer": 2,
-    "coaching": "Iterative refinement means checking the first output and tightening prompt constraints (such as word count) until it fits."
+    "answer": 3,
+    "coaching": "Iterative refinement reviews the first draft and tightens prompt limits such as word count until the reply fits."
   },
   {
     "id": "F-MCQ-09",
@@ -1285,15 +1291,15 @@ export const PRACTICE_150Q = [
     "page": "p. 107",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What is a Robotic Process Automation (RPA) bot in a supply chain office?",
+    "stem": "What best describes a Robotic Process Automation (RPA) bot in a logistics back office?",
     "options": [
-      "Typing vague two-word prompts without format limits",
-      "Software that mimics human clicks and typing",
-      "Skipping hands-on floor training during system rollout",
-      "Relying only on backward-looking simple moving averages"
+      "Software mimicking user screen clicks",
+      "A model predicting holiday box sales",
+      "A dashboard graphing weekly late vans",
+      "A ledger locking multi-party records"
     ],
-    "answer": 1,
-    "coaching": "RPA bots are software workers—not physical robots—that log into apps, click buttons, copy fields, and type data."
+    "answer": 0,
+    "coaching": "RPA bots are software workers that log into apps, copy structured fields, click buttons, and type data."
   },
   {
     "id": "F-MCQ-10",
@@ -1304,15 +1310,15 @@ export const PRACTICE_150Q = [
     "page": "p. 108",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "Why do companies deploy RPA bots on legacy desktop software instead of rebuilding the whole IT system?",
+    "stem": "Why do firms run RPA bots on an older desktop ERP instead of rewriting the whole system?",
     "options": [
-      "RPA bots work through existing user screens",
-      "Typing vague two-word prompts without format limits",
-      "RPA bots erase old customer order records",
-      "Skipping hands-on floor training during system rollout"
+      "Bots retrain time-series forecast trends",
+      "Bots work across existing user screens",
+      "Bots convert scanned photos into tables",
+      "Bots replace cloud security firewalls"
     ],
-    "answer": 0,
-    "coaching": "Because RPA interacts with the user interface (UI) just like a clerk, it avoids expensive core-system rewrites."
+    "answer": 1,
+    "coaching": "RPA operates at the user interface layer like a clerk, avoiding costly core-system code rewrites."
   },
   {
     "id": "F-MCQ-11",
@@ -1323,15 +1329,15 @@ export const PRACTICE_150Q = [
     "page": "p. 109",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Which supply chain activity is a poor fit for a standard rule-based RPA bot?",
+    "stem": "A Jeddah hub lists four office jobs. Which one fits a rule-based RPA bot least well?",
     "options": [
-      "Downloading daily carrier CSV reports at 6 AM",
-      "Handling angry VIP clients with unique complaints",
-      "Matching standard PO numbers against digital receipts",
-      "Copying 400 tracking codes into an ERP form"
+      "Pulling daily carrier CSV exports",
+      "Matching PO numbers to e-receipts",
+      "Handling angry VIP order disputes",
+      "Typing 400 tracking IDs into ERP"
     ],
-    "answer": 1,
-    "coaching": "Standard RPA follows fixed rules; emotional complaints and unique exceptions require human empathy and judgment."
+    "answer": 2,
+    "coaching": "Rule-based RPA handles repeatable digital steps, whereas upset clients and unique disputes need human judgment."
   },
   {
     "id": "F-MCQ-12",
@@ -1342,15 +1348,15 @@ export const PRACTICE_150Q = [
     "page": "p. 109",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "A finance clerk spends three hours every morning copying standard freight charges from emails into SAP. What is the main gain from RPA?",
+    "stem": "A clerk spends three hours daily copying standard freight fees from emails into SAP. What is the main gain from RPA?",
     "options": [
-      "Slower payments to overseas shipping lines",
-      "Faster processing with zero typing mistakes",
-      "Higher overtime hours for night clerks",
-      "Rolling out tools without staff training"
+      "Lower yearly cloud storage bills",
+      "Fewer customs rule changes later",
+      "Stronger peak demand forecasts",
+      "Faster runs, zero typing errors"
     ],
-    "answer": 1,
-    "coaching": "Software bots execute repetitive copy-paste steps in minutes with 100% rule consistency and zero fatigue typos."
+    "answer": 3,
+    "coaching": "RPA bots execute routine copy-paste work in minutes with consistent rules and no manual typing mistakes."
   },
   {
     "id": "F-MCQ-13",
@@ -1361,15 +1367,15 @@ export const PRACTICE_150Q = [
     "page": "p. 110",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Which pair below names two widely used RPA platforms in business operations?",
+    "stem": "Which pair names two widely used RPA automation tools in logistics offices?",
     "options": [
-      "Accepting first AI drafts unedited",
-      "Static monthly charts after stockouts",
-      "UiPath and Microsoft Power Automate",
-      "Automating messy steps without mapping"
+      "UiPath and Power Automate",
+      "Tableau and Looker Studio",
+      "GitHub and Visual Studio",
+      "MySQL and Apache Airflow"
     ],
-    "answer": 2,
-    "coaching": "UiPath and Microsoft Power Automate (alongside Automation Anywhere and Blue Prism) are leading RPA tools."
+    "answer": 0,
+    "coaching": "UiPath and Microsoft Power Automate are widely used RPA platforms for automating repetitive office tasks."
   },
   {
     "id": "F-MCQ-14",
@@ -1380,15 +1386,15 @@ export const PRACTICE_150Q = [
     "page": "p. 111",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A non-programmer supervisor clicks 'Record' in Power Automate Desktop and performs an invoice upload once. What happens?",
+    "stem": "A supervisor clicks Record in Power Automate Desktop and completes one invoice upload. What does the tool create?",
     "options": [
-      "Keeping sales and warehouse logs in separate silos",
-      "Loading raw uncleaned files before the Transform step",
-      "The tool turns her clicks into repeatable bot steps",
-      "Using fragile screen-click bots instead of cloud APIs"
+      "An encrypted blockchain block",
+      "Editable repeatable bot steps",
+      "A cloud KPI threshold trigger",
+      "An ensemble lead-time model"
     ],
-    "answer": 2,
-    "coaching": "An RPA Recorder captures mouse clicks and keystrokes and converts them into an editable automation sequence."
+    "answer": 1,
+    "coaching": "The RPA Recorder logs clicks and keystrokes and converts them into an editable sequence of automation steps."
   },
   {
     "id": "F-MCQ-15",
@@ -1399,15 +1405,15 @@ export const PRACTICE_150Q = [
     "page": "p. 112",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "A logistics company runs 15 software bots across finance, customs, and stock control. Which component schedules and monitors them all?",
+    "stem": "A Yanbu carrier operates 15 RPA bots for invoicing and stock updates. Which hub schedules and monitors those bots?",
     "options": [
-      "Rolling out tools without staff training",
-      "The central Orchestrator or Control Room",
-      "Skipping manager approval on big bills",
-      "Ignoring live weather and holiday cues"
+      "The BI dashboard slicer",
+      "The ETL transform layer",
+      "The central Orchestrator",
+      "The LLM prompt template"
     ],
-    "answer": 1,
-    "coaching": "The Orchestrator (or Control Room) acts as the central hub to schedule bot runs, assign queues, and log errors."
+    "answer": 2,
+    "coaching": "The Orchestrator or Control Room schedules bot jobs, manages queues, monitors runs, and logs exceptions centrally."
   },
   {
     "id": "F-MCQ-16",
@@ -1418,15 +1424,15 @@ export const PRACTICE_150Q = [
     "page": "p. 109",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "A bot stops working every Friday because the supplier changes its website layout weekly. Which RPA requirement failed?",
+    "stem": "An RPA bot fails every Friday after a vendor updates its web portal buttons. Which requirement broke?",
     "options": [
-      "Loading raw uncleaned files before the Transform step",
-      "Keeping sales and warehouse logs in separate silos",
-      "The user screen must remain stable and predictable",
-      "Averaging zero past sales rows on brand-new items"
+      "Chronological forecast date order",
+      "Shared access keys across partners",
+      "Human sign-off on high-value bills",
+      "Stable, predictable screen layout"
     ],
-    "answer": 2,
-    "coaching": "Screen-based RPA relies on consistent screen layouts; frequent UI changes break where the bot expects to click."
+    "answer": 3,
+    "coaching": "Screen-based RPA depends on consistent interface layouts; frequent button or layout changes break bot selectors."
   },
   {
     "id": "F-MCQ-17",
@@ -1437,15 +1443,15 @@ export const PRACTICE_150Q = [
     "page": "p. 119",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "How does Workflow Automation improve operations beyond automating a single isolated button click?",
+    "stem": "What makes Workflow Automation stronger than automating one isolated button click?",
     "options": [
-      "It connects multi-step handoffs across teams smoothly",
-      "Skipping hands-on floor training during system rollout",
-      "It disconnects warehouse stock from sales apps",
-      "Typing vague two-word prompts without format limits"
+      "It links multi-step team handoffs",
+      "It predicts port delay days ahead",
+      "It cleans messy raw CSV columns",
+      "It builds tamper-proof audit logs"
     ],
     "answer": 0,
-    "coaching": "Workflow automation links end-to-end steps (intake -> validation -> approval -> dispatch) across departments."
+    "coaching": "Workflow automation connects intake, checks, approvals, and dispatch across teams in one end-to-end flow."
   },
   {
     "id": "F-MCQ-18",
@@ -1456,15 +1462,15 @@ export const PRACTICE_150Q = [
     "page": "p. 120",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Before building an automated return-order flow, a team draws a 5-box map of how clerks handle returns today. Why?",
+    "stem": "Before automating product returns, a Yanbu team draws a 5-step map of how returns move today. Why?",
     "options": [
-      "To waste ink before buying new computers",
-      "To hide delays from the warehouse director",
-      "To copy broken steps into the new app",
-      "To spot and remove slow manual bottlenecks first"
+      "To test prompt word limits first",
+      "To spot slow bottlenecks to fix",
+      "To train a new forecast model",
+      "To build cloud user permissions"
     ],
-    "answer": 3,
-    "coaching": "Mapping the 'As-Is' process exposes duplicate checks and delays so you fix the workflow before automating it."
+    "answer": 1,
+    "coaching": "Mapping the current As-Is process reveals duplicate steps and delays so teams improve the flow before automating."
   },
   {
     "id": "F-MCQ-19",
@@ -1475,15 +1481,15 @@ export const PRACTICE_150Q = [
     "page": "p. 121",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "In a workflow diagram, a new customer web order arrives and starts the fulfillment sequence. What is this starting event called?",
+    "stem": "A new online order enters the system and starts the automated packing flow. What is this starting event called?",
     "options": [
-      "An unattended night bot",
-      "A manual paper archive",
+      "A Transform cleaning rule",
+      "A Human-in-the-Loop check",
       "A workflow Trigger event",
-      "A yearly tax audit"
+      "A BI chart drill-down"
     ],
     "answer": 2,
-    "coaching": "Every automated workflow begins with a Trigger (such as a form submission, incoming email, or low-stock alert)."
+    "coaching": "Every automated workflow starts with a Trigger such as an incoming order, email, form submit, or stock alert."
   },
   {
     "id": "F-MCQ-20",
@@ -1494,15 +1500,15 @@ export const PRACTICE_150Q = [
     "page": "p. 121",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "In an automated leave-and-shift workflow, requests under 2 days auto-approve, while requests over 2 days route to a supervisor. What is this rule?",
+    "stem": "Leave requests under 2 days approve automatically, while longer ones go to a manager. Which logic rule is this?",
     "options": [
-      "A conditional If/Else branching rule",
-      "An automatic repeating batch loop",
-      "A scheduled daily time trigger",
-      "A fixed database field mapping"
+      "A scheduled batch loop",
+      "A data extract connector",
+      "A zero-shot prompt rule",
+      "An If/Else branch rule"
     ],
-    "answer": 0,
-    "coaching": "Conditions (If / Else branches) split workflow paths automatically based on business rules like duration or cost."
+    "answer": 3,
+    "coaching": "Conditional If/Else branches route workflow items down different paths based on thresholds or rules."
   },
   {
     "id": "F-MCQ-21",
@@ -1513,15 +1519,15 @@ export const PRACTICE_150Q = [
     "page": "p. 122",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why do IT teams prefer an API connection over screen-scraping RPA when linking two modern cloud apps?",
+    "stem": "Why do engineers prefer an API link over screen-scraping RPA between two modern cloud apps?",
     "options": [
-      "APIs work only when the internet is turned off",
-      "APIs print paper receipts on every warehouse desk",
-      "APIs require clerks to retype orders every night",
-      "APIs exchange data directly without fragile screen clicks"
+      "APIs swap data without UI clicks",
+      "APIs read scanned photo invoices",
+      "APIs add weather to forecasts",
+      "APIs skip manual manager checks"
     ],
-    "answer": 3,
-    "coaching": "APIs connect software systems cleanly behind the scenes, making them faster and less fragile than screen clicks."
+    "answer": 0,
+    "coaching": "APIs exchange structured data directly behind the scenes, so they run faster and resist screen-layout changes."
   },
   {
     "id": "F-MCQ-22",
@@ -1532,15 +1538,15 @@ export const PRACTICE_150Q = [
     "page": "p. 123",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "Scanned Arabic-English delivery notes arrive as photos, and data must enter a 1999 ERP screen. Which combination solves this?",
+    "stem": "Scanned Arabic-English delivery photos must enter a 1999 ERP screen. Which combination handles both steps?",
     "options": [
-      "Automating six messy steps before cutting duplicate work",
-      "Intelligent Automation pairing AI reading with RPA typing",
-      "Launching new software across depots without pilot tests",
-      "Loading raw uncleaned files before the Transform step"
+      "Moving average plus batch printing",
+      "AI text reading plus RPA typing",
+      "BI alerting plus manual retyping",
+      "API webhooks plus raw CSV dumps"
     ],
     "answer": 1,
-    "coaching": "Intelligent Automation combines AI (to extract text from unstructured photos/PDFs) with RPA (to type into legacy screens)."
+    "coaching": "Intelligent Automation pairs AI (to extract fields from unstructured photos) with RPA (to type into legacy screens)."
   },
   {
     "id": "F-MCQ-23",
@@ -1551,15 +1557,15 @@ export const PRACTICE_150Q = [
     "page": "p. 124",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "An automated customs bot flags a shipment whose declared value jumped 500% and pauses for a compliance officer. Why?",
+    "stem": "A customs bot flags an invoice with a sudden 500% value jump and pauses for an officer. What safeguard is this?",
     "options": [
-      "Rolling out tools without staff training",
-      "Human-in-the-Loop review prevents costly border errors",
-      "Skipping manager approval on big bills",
-      "Ignoring live weather and holiday cues"
+      "Few-shot template alignment",
+      "Cron-based night scheduling",
+      "Human-in-the-Loop approval",
+      "Automated ETL deduplication"
     ],
-    "answer": 1,
-    "coaching": "Human-in-the-Loop checkpoints keep humans in control of high-risk exceptions while bots handle routine volume."
+    "answer": 2,
+    "coaching": "Human-in-the-Loop checkpoints route high-risk exceptions to experts while bots process routine shipments."
   },
   {
     "id": "F-MCQ-24",
@@ -1570,15 +1576,15 @@ export const PRACTICE_150Q = [
     "page": "p. 119",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "After automating order approvals, average processing drops from 36 hours to 12 minutes. Which operational benefit is clearest?",
+    "stem": "Order approvals drop from 36 hours to 12 minutes after workflow automation. Which metric improved most?",
     "options": [
-      "More manual data-entry errors every afternoon",
-      "Longer queues at every warehouse loading bay",
-      "Higher paper consumption across regional offices",
-      "Faster cycle time and happier waiting customers"
+      "Data encryption strength",
+      "Forecast drift variance",
+      "Cloud server uptime rate",
+      "End-to-end cycle speed"
     ],
     "answer": 3,
-    "coaching": "Removing manual waiting queues between departments compresses end-to-end turnaround times dramatically."
+    "coaching": "Removing manual queues between departments slashes cycle time and delivers faster responses to waiting buyers."
   },
   {
     "id": "F-MCQ-25",
@@ -1589,15 +1595,15 @@ export const PRACTICE_150Q = [
     "page": "p. 133",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "How do Data Analytics and Automation complement each other in a modern supply chain?",
+    "stem": "How do Data Analytics and Automation work together inside a modern supply chain?",
     "options": [
-      "Analytics erases old orders; automation turns off computers",
-      "Automating six messy steps before cutting duplicate work",
-      "Launching new software across depots without pilot tests",
-      "Analytics finds what needs attention; automation acts fast"
+      "Analytics flags issues; automation acts",
+      "Analytics sends emails; bots store logs",
+      "Analytics locks access; bots clean dates",
+      "Analytics types forms; bots build charts"
     ],
-    "answer": 3,
-    "coaching": "Analytics turns raw numbers into insights/signals, and automation turns those signals into immediate operational actions."
+    "answer": 0,
+    "coaching": "Analytics turns raw data into actionable signals, and automation turns those signals into fast operational actions."
   },
   {
     "id": "F-MCQ-26",
@@ -1608,15 +1614,15 @@ export const PRACTICE_150Q = [
     "page": "p. 135",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "During the Transform step of an ETL pipeline, what happens to raw warehouse records?",
+    "stem": "What happens to raw warehouse records during the Transform stage of an ETL pipeline?",
     "options": [
-      "Duplicate rows and broken date formats get cleaned",
-      "Averaging zero past sales rows on brand-new items",
-      "Loading raw uncleaned files before the Transform step",
-      "Keeping sales and warehouse logs in separate silos"
+      "Charts refresh on wall screens",
+      "Duplicates and dates get fixed",
+      "Raw CSVs copy out unchanged",
+      "Bot jobs queue on schedules"
     ],
-    "answer": 0,
-    "coaching": "In ETL (Extract, Transform, Load), Transform standardizes units, fixes dates, and removes duplicates before loading."
+    "answer": 1,
+    "coaching": "The Transform step cleans missing rows, removes duplicates, and standardizes formats before loading data."
   },
   {
     "id": "F-MCQ-27",
@@ -1627,15 +1633,15 @@ export const PRACTICE_150Q = [
     "page": "p. 136",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A retail chain combines sales from 80 stores across Saudi Arabia into one central analytics view. Which platform supports this scale?",
+    "stem": "A retailer merges live sales from 80 Saudi stores into one analytics hub. Which platform handles that scale?",
     "options": [
-      "Averaging zero past sales rows on brand-new items",
-      "Keeping sales and warehouse logs in separate silos",
-      "Loading raw uncleaned files before the Transform step",
-      "A Cloud Data Platform (such as Azure or AWS)"
+      "A desktop macro workbook",
+      "A local RPA click player",
+      "A cloud data platform",
+      "A printed weekly binder"
     ],
-    "answer": 3,
-    "coaching": "Cloud Data Platforms centralize high-volume data from dozens of sites with scalable storage and compute power."
+    "answer": 2,
+    "coaching": "Cloud data platforms such as Azure or AWS centralize high-volume multi-site data with elastic storage and compute."
   },
   {
     "id": "F-MCQ-28",
@@ -1646,15 +1652,15 @@ export const PRACTICE_150Q = [
     "page": "p. 137",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A logistics director wants live visual charts showing on-time delivery rates by city every morning. Which tool fits best?",
+    "stem": "A director needs live morning charts of on-time delivery by Saudi city. Which tool fits best?",
     "options": [
-      "Automating six messy steps before cutting duplicate work",
-      "Launching new software across depots without pilot tests",
-      "Loading raw uncleaned files before the Transform step",
-      "A Business Intelligence dashboard like Power BI or Tableau"
+      "An RPA screen recorder tool",
+      "A zero-shot chat assistant",
+      "An ETL raw extract script",
+      "A Power BI visual dashboard"
     ],
     "answer": 3,
-    "coaching": "BI tools (Power BI, Tableau) turn clean data tables into interactive KPI charts and regional drill-downs."
+    "coaching": "Business Intelligence tools like Power BI and Tableau turn clean tables into live KPI charts and regional views."
   },
   {
     "id": "F-MCQ-29",
@@ -1665,15 +1671,15 @@ export const PRACTICE_150Q = [
     "page": "p. 134",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "A cold-storage dashboard detects room heat rising above 5°C and immediately sends an SMS alert plus a work order. What is this?",
+    "stem": "A cold-room sensor passes 5°C and instantly sends an SMS plus a repair ticket. What feature is running?",
     "options": [
-      "Running high-value vendor payouts without human approval",
-      "Automated threshold alerting that prevents cargo spoilage",
-      "Delayed yearly reporting after goods are ruined",
-      "Ignoring upcoming heatwaves and holiday calendar signals"
+      "Automated threshold alerting",
+      "Manual weekly batch variance",
+      "Chronological row sorting",
+      "Static monthly PDF export"
     ],
-    "answer": 1,
-    "coaching": "Automated threshold triggers connect live BI monitoring directly to instant notifications and maintenance tickets."
+    "answer": 0,
+    "coaching": "Automated threshold triggers link live monitoring directly to instant alerts and maintenance tickets to prevent spoilage."
   },
   {
     "id": "F-MCQ-30",
@@ -1684,15 +1690,15 @@ export const PRACTICE_150Q = [
     "page": "p. 134",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "Whenever safety stock for medical gloves drops below 200 boxes, an automated workflow generates a draft purchase order. Why keep it as a draft?",
+    "stem": "When medical gloves fall below 200 boxes, a flow builds a draft PO instead of auto-sending it. Why keep it a draft?",
     "options": [
-      "So warehouse staff must recount boxes by hand",
-      "Because computers cannot send emails over the internet",
-      "So a buyer verifies budget and supplier terms first",
-      "Keeping sales and warehouse logs in separate silos"
+      "So ERP hides vendor prices",
+      "So buyers check budget first",
+      "So bots skip unit conversion",
+      "So clouds drop old records"
     ],
-    "answer": 2,
-    "coaching": "Automated draft creation speeds up routine admin while preserving human financial sign-off before money leaves the firm."
+    "answer": 1,
+    "coaching": "Draft POs speed up admin prep while keeping human approval before committing company spend and supplier terms."
   },
   {
     "id": "F-MCQ-31",
@@ -1703,15 +1709,15 @@ export const PRACTICE_150Q = [
     "page": "p. 135",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "One branch records weights in kg while another records lbs. Which ETL stage fixes this mismatch before reporting?",
+    "stem": "One depot logs weight in kg while another logs lbs. Which ETL step fixes that unit mismatch?",
     "options": [
-      "The final printing of paper gate exit passes",
-      "The Transform stage standardizing units before loading",
-      "The Extract stage copying raw files unchanged",
-      "The physical loading of boxes onto delivery vans"
+      "The Extract copy stage",
+      "The Load archive stage",
+      "The Transform rule stage",
+      "The BI alert stage"
     ],
-    "answer": 1,
-    "coaching": "Unit conversion (lbs -> kg) is a classic Transform rule that keeps combined dashboards accurate."
+    "answer": 2,
+    "coaching": "Converting lbs to kg is a classic Transform rule that keeps combined dashboards and KPIs accurate."
   },
   {
     "id": "F-MCQ-32",
@@ -1722,15 +1728,15 @@ export const PRACTICE_150Q = [
     "page": "p. 133",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Instead of waiting for Monday morning reports, supervisors see live packing delays at 10 AM and move two workers to Bay 3. What improved?",
+    "stem": "Instead of waiting until Monday, leads see a 10 AM packing backlog and move two staff to Bay 3. What improved?",
     "options": [
-      "Faster real-time operational decision-making on the floor",
-      "More disconnected files across different warehouse shifts",
-      "Higher monthly printing costs for paper wall charts",
-      "Longer waiting times for afternoon delivery trucks"
+      "Long-term vendor contracts",
+      "Blockchain partner signing",
+      "Screen-click bot stability",
+      "Live shift decision speed"
     ],
-    "answer": 0,
-    "coaching": "Live analytics + alerts let supervisors act during the shift rather than discovering bottlenecks days later."
+    "answer": 3,
+    "coaching": "Real-time dashboards let supervisors rebalance staff during the shift instead of reacting days later."
   },
   {
     "id": "F-MCQ-33",
@@ -1741,15 +1747,15 @@ export const PRACTICE_150Q = [
     "page": "p. 145",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "A spreadsheet averages the last 4 weeks of umbrella sales and predicts low demand right before a heavy rainstorm. Why did it miss?",
+    "stem": "A 4-week average predicts low umbrella sales right before a heavy storm. Why did it miss?",
     "options": [
-      "The spreadsheet deleted all numbers from last month",
-      "Moving averages check live satellite weather maps hourly",
-      "Rainstorms never affect customer buying in any city",
-      "Simple moving averages look only backward at past sales"
+      "Moving averages look only backward",
+      "Moving averages read live weather",
+      "Moving averages blend three models",
+      "Moving averages track social cues"
     ],
-    "answer": 3,
-    "coaching": "Traditional moving averages assume tomorrow looks like yesterday and cannot see upcoming weather or events."
+    "answer": 0,
+    "coaching": "Simple moving averages assume future demand mirrors past sales and cannot react to upcoming weather shifts."
   },
   {
     "id": "F-MCQ-34",
@@ -1760,15 +1766,15 @@ export const PRACTICE_150Q = [
     "page": "p. 147",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "Which extra data source helps an AI model forecast cold-drink demand in Riyadh better than past sales alone?",
+    "stem": "Which external input helps AI predict Riyadh cold-drink sales better than history alone?",
     "options": [
-      "Typing vague two-word prompts without format limits",
-      "Upcoming heatwave forecasts and school holiday dates",
-      "Skipping hands-on floor training during system rollout",
-      "Relying only on backward-looking simple moving averages"
+      "Past desktop macro logs",
+      "Heatwave and holiday dates",
+      "Bot screen selector names",
+      "Old PDF invoice margins"
     ],
     "answer": 1,
-    "coaching": "AI Intelligent Forecasting combines internal sales history with external demand drivers like temperature and holidays."
+    "coaching": "Intelligent forecasting blends internal sales history with external demand drivers like heatwaves and school holidays."
   },
   {
     "id": "F-MCQ-35",
@@ -1779,15 +1785,15 @@ export const PRACTICE_150Q = [
     "page": "p. 149",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Why must daily shipment data stay in strict chronological date order when training a Time-Series forecast model?",
+    "stem": "Why must daily shipment records stay in strict date order when training a time-series model?",
     "options": [
-      "Because models learn trends and cycles over time",
-      "Because computers cannot sort numbers by date",
-      "Because date sorting speeds up delivery vans",
-      "Because older orders cost more than new ones"
+      "To reduce cloud license cost",
+      "To speed up screen-click bots",
+      "To learn trends over time",
+      "To skip ETL cleaning rules"
     ],
-    "answer": 0,
-    "coaching": "Time-series models rely on sequence order to detect upward/downward trends and weekly/seasonal patterns."
+    "answer": 2,
+    "coaching": "Time-series models rely on exact sequence order to detect upward trends, weekly cycles, and seasonal peaks."
   },
   {
     "id": "F-MCQ-36",
@@ -1798,15 +1804,15 @@ export const PRACTICE_150Q = [
     "page": "p. 150",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A planner combines a time-series model and a regression model so their combined forecast has fewer errors. What is this called?",
+    "stem": "A planner blends a time-series model and a regression model to cut forecast error. Name this approach.",
     "options": [
-      "Deleting historical warehouse stock tables",
-      "Turning off automatic reorder notifications",
-      "Using an Ensemble forecasting method",
-      "Guessing order quantities without any data"
+      "Zero-shot prompt chaining",
+      "Linear data extraction",
+      "Static moving averaging",
+      "Ensemble model forecasting"
     ],
-    "answer": 2,
-    "coaching": "Ensemble methods blend multiple models together so one model's blind spot is balanced by another's strength."
+    "answer": 3,
+    "coaching": "Ensemble forecasting combines multiple models so each model covers the blind spots of another."
   },
   {
     "id": "F-MCQ-37",
@@ -1817,15 +1823,15 @@ export const PRACTICE_150Q = [
     "page": "p. 148",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "A manufacturer uses AI to predict how many extra days customs clearance will take during peak season. What is it forecasting?",
+    "stem": "A factory uses AI to estimate how many extra days customs clearance will take in peak month. What is it predicting?",
     "options": [
-      "Office air-conditioning filter prices",
-      "Loading raw duplicates before Transform",
-      "Automating messy steps without mapping",
-      "Supplier and port lead-time variability"
+      "Port lead-time variability",
+      "Prompt token budget limits",
+      "ERP screen button changes",
+      "Cloud data backup speed"
     ],
-    "answer": 3,
-    "coaching": "Lead-time forecasting predicts arrival delays so buyers can order earlier and avoid factory stockouts."
+    "answer": 0,
+    "coaching": "Lead-time forecasting estimates delivery and clearance delays so buyers order earlier and prevent stockouts."
   },
   {
     "id": "F-MCQ-38",
@@ -1836,15 +1842,15 @@ export const PRACTICE_150Q = [
     "page": "p. 146",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "A sudden canal closure blocks global shipping routes overnight, breaking all normal historical patterns. How should planners respond?",
+    "stem": "A sudden canal closure breaks normal shipping history overnight. How should Riyadh planners treat this event?",
     "options": [
-      "Averaging zero past sales rows on brand-new items",
-      "Keeping sales and warehouse logs in separate silos",
-      "Treat it as a Black Swan shock with human review",
-      "Loading raw uncleaned files before the Transform step"
+      "Trust the 4-week moving average",
+      "Apply Black Swan human review",
+      "Freeze all BI alert thresholds",
+      "Run automatic stock reorders now"
     ],
-    "answer": 2,
-    "coaching": "Rare, extreme shocks (Black Swans) break historical data rules, requiring human scenario planning alongside AI."
+    "answer": 1,
+    "coaching": "Rare extreme disruptions (Black Swans) break past patterns and require human scenario planning alongside AI."
   },
   {
     "id": "F-MCQ-39",
@@ -1855,15 +1861,15 @@ export const PRACTICE_150Q = [
     "page": "p. 146",
     "clo": "CLO 2.1",
     "inference": "L2",
-    "stem": "A store launches a brand-new electric scooter with zero sales history. How can AI estimate first-month demand?",
+    "stem": "A store launches a new e-scooter with zero sales history. How can AI estimate first-month demand?",
     "options": [
-      "By comparing similar past launches and search interest",
-      "By averaging zero sales to order zero units",
-      "Loading raw uncleaned files before the Transform step",
-      "By waiting twelve months before stocking any items"
+      "Average zero rows for orders",
+      "Disable external trend inputs",
+      "Use similar past launch data",
+      "Wait twelve months to stock"
     ],
-    "answer": 0,
-    "coaching": "AI forecasts new products using look-alike product attributes, market trends, and early pre-order signals."
+    "answer": 2,
+    "coaching": "For new products, AI uses look-alike launch data, item features, and early search or pre-order interest."
   },
   {
     "id": "F-MCQ-40",
@@ -1874,15 +1880,15 @@ export const PRACTICE_150Q = [
     "page": "p. 151",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "After launching an AI forecast model, actual Ramadan demand shifts slightly. What keeps the model accurate over time?",
+    "stem": "Buyer habits shift after Ramadan, lowering forecast accuracy. What keeps the AI model sharp?",
     "options": [
-      "Locking the model forever without checking errors",
-      "Deleting all recent delivery records every Friday",
-      "Automating six messy steps before cutting duplicate work",
-      "Ongoing monitoring and retraining with fresh sales data"
+      "Locking weights for three years",
+      "Switching to raw uncleaned CSVs",
+      "Removing date column ordering",
+      "Retraining with fresh sales data"
     ],
     "answer": 3,
-    "coaching": "Forecast accuracy decays if buyer habits shift; tracking forecast error and retraining keeps predictions sharp."
+    "coaching": "Tracking forecast error and retraining on recent data adapts the model when customer buying habits shift."
   },
   {
     "id": "F-MCQ-41",
@@ -1893,15 +1899,15 @@ export const PRACTICE_150Q = [
     "page": "p. 157",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "What does true supply chain Digital Transformation focus on beyond buying new software?",
+    "stem": "True supply chain digital transformation depends on more than software. Which trio must align?",
     "options": [
-      "Rolling out tools without staff training",
-      "People, redesigned processes, and enabling technology",
-      "Closing all branches except one storage room",
-      "Replacing every manager with one robot arm"
+      "People, processes, and tech",
+      "Prompts, macros, and CSVs",
+      "Servers, cables, and printers",
+      "Charts, timers, and emails"
     ],
-    "answer": 1,
-    "coaching": "Digital transformation succeeds when people, processes, and technology align—not by buying software alone."
+    "answer": 0,
+    "coaching": "Digital transformation succeeds when trained people, redesigned workflows, and enabling technology move together."
   },
   {
     "id": "F-MCQ-42",
@@ -1912,15 +1918,15 @@ export const PRACTICE_150Q = [
     "page": "p. 158",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "What goes wrong when a logistics team automates an old, broken workflow without mapping it first?",
+    "stem": "What happens if a team automates a messy, duplicate workflow before mapping and fixing it?",
     "options": [
-      "Direct cloud APIs stop checking user logins",
-      "Clean ETL pipelines remove duplicate order rows",
-      "Pilot tests catch floor errors too early",
-      "Automating messy steps only speeds up waste"
+      "API links remove errors alone",
+      "It runs broken steps faster",
+      "Pilots stop working instantly",
+      "ETL skips the Transform step"
     ],
-    "answer": 3,
-    "coaching": "Automating a bad process just makes the old mess run faster; teams should map and improve the workflow first."
+    "answer": 1,
+    "coaching": "Automating an unfixed process speeds up waste; teams should map and streamline steps before automating."
   },
   {
     "id": "F-MCQ-43",
@@ -1931,15 +1937,15 @@ export const PRACTICE_150Q = [
     "page": "p. 159",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "In supply chain transformation, how does Agility differ from Resilience?",
+    "stem": "A Jeddah port reroutes cargo during sudden weather, while a Dammam hub recovers fast from a depot fire. What two abilities are shown?",
     "options": [
-      "Agility adapts fast; resilience recovers from shocks",
-      "Agility removes safety checks; resilience skips data",
-      "Typing vague two-word prompts without format limits",
-      "Agility stops all trucks; resilience moves offices"
+      "BI alerting and RPA queuing",
+      "Data silos and cloud backups",
+      "Agility and shock resilience",
+      "Zero-shot and batch looping"
     ],
-    "answer": 0,
-    "coaching": "Agility is speed in adapting to shifting needs; resilience is the ability to absorb shocks and bounce back."
+    "answer": 2,
+    "coaching": "Agility means adapting routes quickly to change, whereas resilience means absorbing major shocks and bouncing back."
   },
   {
     "id": "F-MCQ-44",
@@ -1950,15 +1956,15 @@ export const PRACTICE_150Q = [
     "page": "p. 160",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "How does a Blockchain shared ledger help multiple supply chain partners working together?",
+    "stem": "How does a shared blockchain ledger support multiple shipping partners on one corridor?",
     "options": [
-      "Typing vague two-word prompts without format limits",
-      "It cools refrigerated containers on highway roads",
-      "It keeps a shared, tamper-evident transaction record",
-      "It writes customer marketing emails automatically"
+      "It runs desktop click macros",
+      "It cleans bad date columns",
+      "It writes faster LLM replies",
+      "It locks shared audit records"
     ],
-    "answer": 2,
-    "coaching": "Blockchain provides a shared, verifiable history across partners so parties do not argue over conflicting records."
+    "answer": 3,
+    "coaching": "Blockchain maintains a shared, tamper-evident history so trading partners rely on one trusted transaction record."
   },
   {
     "id": "F-MCQ-45",
@@ -1969,15 +1975,15 @@ export const PRACTICE_150Q = [
     "page": "p. 161",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why do companies start Digital Transformation with a small pilot before rolling out across every site?",
+    "stem": "Why test a new digital picking tool in one bay before rolling it out across all branches?",
     "options": [
-      "To test value, catch snags early, and learn safely",
-      "To hide new tools from every team leader",
-      "Keeping sales and warehouse logs in separate silos",
-      "Averaging zero past sales rows on brand-new items"
+      "To catch snags before scaling",
+      "To lock clerks out of KPIs",
+      "To bypass API security keys",
+      "To skip workflow step maps"
     ],
     "answer": 0,
-    "coaching": "A focused pilot lets teams test workflows in real conditions, fix issues cheaply, and build confidence before scaling."
+    "coaching": "A small pilot proves value in real conditions, surfaces issues cheaply, and builds team confidence before scaling."
   },
   {
     "id": "F-MCQ-46",
@@ -1988,15 +1994,15 @@ export const PRACTICE_150Q = [
     "page": "p. 162",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Sales, warehouse, and transport teams each keep separate spreadsheets that do not sync. What problem is this?",
+    "stem": "At a Yanbu depot, dispatch, finance, and stock teams store unlinked Excel copies with conflicting numbers. Name this barrier.",
     "options": [
-      "An automated end-to-end cloud control tower",
-      "A shared blockchain record across all sites",
-      "Disconnected data silos blocking shared visibility",
-      "Real-time threshold alerting on a BI screen"
+      "Cloud data consolidation",
+      "Disconnected data silos",
+      "Real-time threshold alerts",
+      "Shared partner visibility"
     ],
-    "answer": 2,
-    "coaching": "Data silos trap information inside single departments or files, slowing cross-team coordination."
+    "answer": 1,
+    "coaching": "Data silos trap records inside separate teams or files, blocking end-to-end visibility and coordination."
   },
   {
     "id": "F-MCQ-47",
@@ -2007,15 +2013,15 @@ export const PRACTICE_150Q = [
     "page": "p. 163",
     "clo": "CLO 2.2",
     "inference": "L2",
-    "stem": "Why is strong cybersecurity essential when connecting warehouses, cloud platforms, and partner portals?",
+    "stem": "Why is strong cybersecurity vital when linking depots, cloud hubs, and vendor portals?",
     "options": [
-      "It protects systems and data from breaches or tampering",
-      "It makes delivery trucks run without fuel stops",
-      "Automating six messy steps before cutting duplicate work",
-      "Launching new software across depots without pilot tests"
+      "It speeds up prompt drafting",
+      "It flattens time-series drift",
+      "It blocks breaches and leaks",
+      "It fixes unit mismatch rows"
     ],
-    "answer": 0,
-    "coaching": "Connected digital supply chains need strong security—access controls, backups, and protection—against cyber threats."
+    "answer": 2,
+    "coaching": "Connected supply chains need access controls, encryption, and backups to protect systems from cyber attacks."
   },
   {
     "id": "F-MCQ-48",
@@ -2026,15 +2032,15 @@ export const PRACTICE_150Q = [
     "page": "p. 164",
     "clo": "CLO 3.1",
     "inference": "L2",
-    "stem": "Warehouse clerks worry a new system will replace them or confuse their daily routine. What change step helps most?",
+    "stem": "Floor staff fear a new WMS rollout will confuse their shift routine. What change step helps most?",
     "options": [
-      "Blaming staff whenever a screen looks new",
-      "Ignoring questions and changing rules overnight",
-      "Clear communication and hands-on team practice",
-      "Removing all support guides on launch day"
+      "Hiding errors during launch",
+      "Cutting support guides early",
+      "Changing shift rules quietly",
+      "Training and clear updates"
     ],
-    "answer": 2,
-    "coaching": "Involving staff early, explaining benefits clearly, and offering hands-on practice build trust and adoption."
+    "answer": 3,
+    "coaching": "Clear communication and hands-on practice reduce anxiety and help staff adopt new tools smoothly."
   },
   {
     "id": "F-MCQ-49",
@@ -2045,15 +2051,15 @@ export const PRACTICE_150Q = [
     "page": "p. 164",
     "clo": "CLO 3.1",
     "inference": "L3",
-    "stem": "During a team rollout, two teammates disagree on how to hand off morning order checks. What builds teamwork?",
+    "stem": "Two teammates disagree on who handles morning order checks during a rollout. What restores teamwork?",
     "options": [
-      "Letting one person do everything while others watch",
-      "Averaging zero past sales rows on brand-new items",
-      "Agreeing on clear roles, steps, and shared goals",
-      "Keeping sales and warehouse logs in separate silos"
+      "Clear roles and shared goals",
+      "Separate unlinked task lists",
+      "Skipping daily shift huddles",
+      "Automating raw team handoffs"
     ],
-    "answer": 2,
-    "coaching": "Clear team roles, shared workflow steps, and mutual check-ins keep handoffs smooth and accountable."
+    "answer": 0,
+    "coaching": "Defined roles, agreed handoff steps, and shared goals keep teams aligned and accountable during change."
   },
   {
     "id": "F-MCQ-50",
@@ -2064,15 +2070,15 @@ export const PRACTICE_150Q = [
     "page": "p. 157",
     "clo": "CLO 2.2",
     "inference": "L3",
-    "stem": "Which sequence best matches a healthy supply chain transformation roadmap?",
+    "stem": "Which sequence represents a low-risk supply chain digital transformation roadmap?",
     "options": [
-      "Map current flow, pilot small, then scale safely",
-      "Guess demand, ignore alerts, and skip security checks",
-      "Delete old logs, hide charts, and stop training",
-      "Buy big software first and skip mapping steps"
+      "Buy big, skip maps, launch wide",
+      "Map flow, pilot small, scale up",
+      "Deploy live, skip checks, retrain",
+      "Guess goals, run bots, ignore KPIs"
     ],
-    "answer": 0,
-    "coaching": "Mapping current needs, running a controlled pilot, and scaling with continuous improvement reduces transformation risk."
+    "answer": 1,
+    "coaching": "Mapping current work, running a controlled pilot, and scaling steadily lowers transformation risk."
   },
   {
     "id": "M-SAQ-01",
@@ -2174,14 +2180,14 @@ export const PRACTICE_150Q = [
     "page": "p. 44",
     "clo": "CLO 1.1",
     "inference": "L1",
-    "stem": "Give one key difference between structured and unstructured logistics data in one complete sentence (10–20 words).",
+    "stem": "Contrast neat ERP shipment tables with raw driver photos and carrier emails at a Riyadh depot in one clear sentence (10–20 words).",
     "minWords": 6,
     "targetRange": "1 complete sentence (10–20 words)",
     "keywords": [
       "table",
       "unstructured"
     ],
-    "modelAnswer": "Structured data fits neatly into rows and columns, whereas unstructured data includes messy emails, photos, and notes."
+    "modelAnswer": "Structured data sits in neat ERP tables with rows and columns, whereas unstructured data includes messy emails, photos, and notes."
   },
   {
     "id": "M-SAQ-07",
@@ -2390,14 +2396,14 @@ export const PRACTICE_150Q = [
     "page": "p. 96",
     "clo": "CLO 1.1",
     "inference": "L2",
-    "stem": "Explain how Chain-of-Thought prompting helps on a multi-step task in one complete sentence (10–20 words).",
+    "stem": "A Dammam planner uses Chain-of-Thought on complex customs duty quotes. State its main accuracy benefit in one sentence (10–20 words).",
     "minWords": 6,
     "targetRange": "1 complete sentence (10–20 words)",
     "keywords": [
       "step",
       "mistake"
     ],
-    "modelAnswer": "Chain-of-Thought prompting guides the model step by step, reducing reasoning mistakes on multi-step tasks."
+    "modelAnswer": "Chain-of-Thought prompting guides the AI step by step, cutting reasoning mistakes on complex customs quotes."
   },
   {
     "id": "F-SAQ-04",

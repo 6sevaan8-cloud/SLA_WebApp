@@ -1830,108 +1830,108 @@ export const CURRICULUM = {
         "hub": "Jeddah Cold Chain",
         "crisis": "A medicine trailer's cooling unit fails near Taif, 4 hours from Riyadh!",
         "choices": [
-          "Wait until the truck arrives in Riyadh to check.",
-          "Trigger an instant 4°C IoT/eSIM alert so the driver gets help now.",
-          "Turn off GPS to save trailer battery."
+          "Check trailer temperature at Riyadh dock",
+          "Send 4°C eSIM alert for cooling help",
+          "Wait for hourly batch SMS summary"
         ],
         "ans": 1,
-        "why": "Live IoT sensors + eSIM alerts save chilled medicine hours before spoilage!"
+        "why": "Live IoT sensors with eSIM alerts save chilled medicine hours before spoilage."
       },
       {
         "s": "L02",
         "hub": "Dammam Port Depot",
         "crisis": "Leadership wants to move 12 sorting lanes worth 3M SAR next Monday!",
         "choices": [
-          "Test the new layout inside a Digital Twin first.",
-          "Shut down the live floor for 10 days and guess.",
-          "Ask drivers to sort boxes on the highway."
+          "Test layout inside a Digital Twin",
+          "Move 4 lanes live to test traffic",
+          "Review static PDF rack drawings only"
         ],
         "ans": 0,
-        "why": "A Digital Twin tests expensive layout changes safely before moving real racks."
+        "why": "A Digital Twin tests costly layout changes safely before moving real racks."
       },
       {
         "s": "L05",
         "hub": "Riyadh Parcel Hub",
         "crisis": "Your weekly delay chart shows impossible negative hours and 90 duplicate rows!",
         "choices": [
-          "Present the broken chart anyway.",
-          "Run Data Cleaning to fix blanks, typos, and duplicates first.",
-          "Delete all on-time orders."
+          "Present chart with small warning note",
+          "Hide negative rows, keep duplicates",
+          "Clean blanks and 90 duplicates first"
         ],
-        "ans": 1,
-        "why": "Clean data always comes before charts or AI decisions."
+        "ans": 2,
+        "why": "Clean data must come before charts or AI decisions to avoid wrong KPIs."
       },
       {
         "s": "L08",
         "hub": "Yanbu Pharmacy Store",
         "crisis": "Row 85 of a 600-row medicine CSV has a blank clinic name!",
         "choices": [
-          "Let the rule crash and stop all 600 checks.",
-          "Order 10,000 random boxes.",
-          "Skip Row 85 and flag it for quick human supervisor review."
+          "Halt all 600 rows for review",
+          "Copy last clinic name into blank",
+          "Flag Row 85, run remaining 599"
         ],
         "ans": 2,
-        "why": "Smart exception handling keeps automation running while humans fix missing data."
+        "why": "Smart exception handling keeps automation running while staff fix missing fields."
       },
       {
         "s": "L11",
         "hub": "Jeddah Dispatch Desk",
         "crisis": "A vague 2-word AI prompt produced a 300-word confusing email for a VIP client!",
         "choices": [
-          "Send the 300-word draft immediately.",
-          "Rewrite with Role + Context + 50-word Format limit, then check it.",
-          "Stop using digital tools forever."
+          "Trim half the 300-word draft text",
+          "Set Role, ETA, 50-word limit",
+          "Resend prompt, pick Draft 2"
         ],
         "ans": 1,
-        "why": "Role + Context + Format produces concise, accurate drafts every time."
+        "why": "Role, Context, and Format rules produce clear, accurate drafts every time."
       },
       {
         "s": "L13",
         "hub": "Riyadh Accounts Office",
         "crisis": "Clerks spend 4 hours daily typing 250 carrier invoices with 15 errors a week!",
         "choices": [
-          "Deploy an RPA software bot + supervisor check on mismatches.",
-          "Buy a heavy metal warehouse arm for the office.",
-          "Ignore carrier invoices for a month."
+          "Run RPA bot on clean bills; flag mismatches",
+          "Hire extra clerks to retype peak bills daily",
+          "Switch from daily bills to weekly batch entry"
         ],
         "ans": 0,
-        "why": "RPA software bots copy routine screen fields 24/7 with zero typing errors."
+        "why": "RPA software bots copy routine invoice fields fast and flag errors for staff."
       },
       {
         "s": "L15",
         "hub": "King Abdullah Port",
         "crisis": "An automated payment workflow is about to auto-pay a 95,000 SAR invoice with a typo!",
         "choices": [
-          "Remove all checks so it pays faster.",
-          "Trigger the Human-in-the-Loop manager approval gate above 10,000 SAR.",
-          "Delete the ERP table."
+          "Hold payment at the >10k SAR approval gate",
+          "Auto-pay now and request a credit note later",
+          "Pause all vendor payments for the whole week"
         ],
-        "ans": 1,
-        "why": "High-value payments always need a Human-in-the-Loop safety gate."
+        "ans": 0,
+        "why": "High-value payments need a human approval gate to stop costly typo losses."
       },
       {
         "s": "L16",
         "hub": "National BI Control Room",
         "crisis": "Duplicate depot files are breaking the Sunday Power BI dashboard!",
         "choices": [
-          "Load dirty files first and hope charts fix themselves.",
-          "Clean duplicates during the ETL Transform step BEFORE Loading.",
-          "Turn off all low-stock alerts."
+          "Load all files, filter in BI views",
+          "Email files for Sunday manual merge",
+          "Drop dupes in ETL Transform step"
         ],
-        "ans": 1,
-        "why": "Extract -> Transform -> Load cleans messy data before it ever reaches BI charts."
+        "ans": 2,
+        "why": "ETL cleans duplicate depot records before they ever reach live BI charts."
       },
       {
         "s": "L18",
         "hub": "Saudi Logistics HQ",
         "crisis": "Staff ignore a new 2M SAR cloud WMS and keep using old paper clipboards!",
         "choices": [
-          "Buy another expensive software tool.",
-          "Train floor champions and simplify daily processes alongside the WMS.",
-          "Hide all clipboards without training staff."
+          "Send a PDF manual and mandate login Monday",
+          "Train floor champions and simplify WMS steps",
+          "Buy a second cloud app with extra dashboards"
         ],
         "ans": 1,
-        "why": "Real Digital Transformation always unites Technology, People, and Processes."
+        "why": "Digital transformation succeeds only when Technology, People, and Process align."
       }
     ],
     "mythBlitz": [
@@ -2151,27 +2151,27 @@ export const CURRICULUM = {
           {
             "label": "1. Inside the Truck",
             "opts": [
-              "Driver checks once at Riyadh",
-              "Live IoT heat + GPS sensor",
-              "Camera on outside bumper"
+              "Driver log at Riyadh dock",
+              "Live IoT heat, GPS sensor",
+              "Outside bumper road camera"
             ],
             "best": 1
           },
           {
             "label": "2. Highway Signal",
             "opts": [
-              "Warehouse Wi-Fi only",
-              "One local city SIM card",
-              "Roaming eSIM (works across borders)"
+              "Warehouse Wi-Fi link only",
+              "Single city SIM card only",
+              "Roaming highway eSIM card"
             ],
             "best": 2
           },
           {
             "label": "3. Warning & Action",
             "opts": [
-              "Alert boss above 4°C to call driver",
-              "Check Excel report next month",
-              "Lock truck brakes on highway"
+              "Send 4°C alert to manager",
+              "Log heat for monthly review",
+              "Pause GPS pings overnight"
             ],
             "best": 0
           }
@@ -2197,12 +2197,12 @@ export const CURRICULUM = {
         "ccq": "Why would buying sensors WITHOUT the network and alert app fail to save the medicine?",
         "twistAlert": "⚡ LIVE UPDATE: A dust storm near Taif knocked out one mobile tower! Which part of your plan keeps the signal working?",
         "decisions": [
-          "Use IoT heat/GPS sensors + roaming eSIM + >4°C alert to supervisor",
-          "Use depot Wi-Fi tags and check heat only after arriving in Riyadh",
-          "Pay coders for 6 months to build a new phone app from scratch",
-          "Stick RFID tags on boxes with no network and no alert app"
+          "Depot Wi-Fi tags checked at Riyadh dock arrival",
+          "Custom phone app built over 6 months, no sensors",
+          "IoT sensors, roaming eSIM, and 4°C boss alerts",
+          "Offline RFID box tags, no network or alert rule"
         ],
-        "bestDecision": 0,
+        "bestDecision": 2,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -2217,11 +2217,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Last week, a chilled medicine truck warmed to 9°C near Taif and lost 80,000 SAR of stock.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "A chilled medicine truck warmed near Taif, spoiling 80k SAR stock.",
               "Weekly Excel sheets arrived late after the cold shipment left Jeddah.",
+              "A chilled medicine truck warmed near Taif, spoiling 80k SAR stock.",
               "Drivers logged cabin heat manually once each trip ended at night."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الحساسات الذكية (RFID وGPS): تقيس الحرارة والاهتزاز والموقع على الشاحنات والمنصات."
           },
           {
@@ -2237,11 +2237,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Temperature sensors + GPS tags can read cabin heat every 2 minutes automatically.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Monthly paper checklists record trailer temperature after unloading finishes.",
               "Sensors with GPS tags send cabin heat readings every two minutes.",
-              "Manual phone calls ask drivers for dashboard heat once every hour."
+              "Hourly phone calls ask drivers for dashboard heat on the road.",
+              "Paper logbooks record trailer heat values only after unloading ends."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "الاتصال المستمر (eSIM / 5G): يحافظ على إرسال البيانات تلقائياً عند عبور الحدود بدون انقطاع."
           },
           {
@@ -2277,11 +2277,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
+              "Morning shifts wait ten minutes for gate scanner battery swaps.",
               "Two desert zones have weak signal, dropping a single local SIM.",
-              "The depot server stores only twelve months of closed trip logs.",
-              "Morning shifts wait ten minutes for gate scanner battery swaps."
+              "The depot server stores only twelve months of closed trip logs."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الصيانة التنبؤية: تكتشف اهتزاز المحرك مبكراً لإصلاحه قبل توقف المستودع."
           }
         ]
@@ -2362,85 +2362,85 @@ export const CURRICULUM = {
           "id": "L01_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Which three parts are required for a working IoT system in a supply chain?",
+          "stem": "Which three parts make a working IoT system in a supply chain?",
           "options": [
-            "Separate department Excel data silos",
-            "Sensors, networks, and analytics apps",
-            "Skipping manager human review checks",
-            "Reactive fixes after machine failure"
+            "Spreadsheets, emails, and PDFs",
+            "Sensors, networks, and cloud apps",
+            "Servers, cables, and local drives",
+            "Barcodes, clipboards, and ledgers"
           ],
           "ans": 1,
-          "rationale": "IoT needs devices to gather data, networks to send it, and apps to analyze it."
+          "rationale": "IoT links field sensors to networks and analytics apps so teams act on live alerts."
         },
         {
           "id": "L01_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Why do cross-border refrigerated trucks use eSIMs inside their IoT trackers?",
+          "stem": "Why do cross-border cold trucks use eSIMs in their IoT trackers?",
           "options": [
-            "To cool fresh fruit without power",
-            "Manual checks on fast pack lines",
-            "To switch mobile networks across borders",
-            "To replace human truck drivers completely"
+            "To print port permits onboard",
+            "To replace route tracking maps",
+            "To switch carrier signals live",
+            "To chill fresh pallet loads fast"
           ],
           "ans": 2,
-          "rationale": "An eSIM switches mobile networks automatically across borders so live alerts never drop."
+          "rationale": "An eSIM swaps mobile networks across borders automatically so live temperature alerts never drop."
         },
         {
           "id": "L01_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A sensor on a packing belt feels strange shaking four days early, so mechanics fix it during a quiet break. What is this?",
+          "stem": "A belt sensor detects odd shaking four days early, so crews fix it during a quiet break. What is this?",
           "options": [
-            "Slow manual stock counting",
-            "Late emergency towing service",
-            "Random worker shift swapping",
-            "Early predictive maintenance care"
+            "Reactive breakdown servicing",
+            "Late emergency belt repair",
+            "Fixed monthly service checks",
+            "Early predictive maintenance"
           ],
           "ans": 3,
-          "rationale": "Predictive maintenance fixes worn parts early using sensor warnings before breakdowns stop work."
+          "rationale": "Predictive maintenance uses early sensor warnings to fix worn parts before sudden stops happen."
         },
         {
           "id": "L01_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A depot puts 400 RFID tags on pallets, but buys no reader network and no software screen. What happens?",
+          "stem": "A depot puts 400 RFID tags on pallets but buys no reader network or alert screen. What happens?",
           "options": [
-            "Managers still get zero live alerts",
-            "Manual checks on fast pack lines",
-            "Unstructured voice notes and photos",
-            "Static variables holding one number"
+            "Managers get zero live alerts",
+            "Tags upload stock via Bluetooth",
+            "Forklifts pick doors by radio",
+            "Screens refresh live in cloud"
           ],
           "ans": 0,
-          "rationale": "Without connectivity and analytics software, tags alone cannot send useful warnings to managers."
+          "rationale": "Tags alone cannot warn staff without reader connectivity and analytics software."
         },
         {
           "id": "L01_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Cold Truck #14 hit 7.8°C near Taif. Send red alert to supervisor now.",
+          "stem": "AI Action: Cold Truck #14 hit 7.8°C near Taif. Send a red alert to the supervisor now.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "⏸️ Wait Until Tomorrow",
-            "🗑️ Delete Reading"
+            "⏸️ Delay check until morning",
+            "🗑️ Drop spike from trip log",
+            "✅ Send alert to supervisor",
+            "🛑 Mute warning until arrival"
           ],
-          "ans": 0,
-          "rationale": "Fast sensor + network + >4°C alert lets the supervisor call the driver in time."
+          "ans": 2,
+          "rationale": "Fast alerts above 4°C let the supervisor call the driver before chilled cargo spoils."
         },
         {
           "id": "L01_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Forklift #4 motor is shaking hard. Mute the sensor warning until next month.",
+          "stem": "AI Action: Forklift #4 motor is shaking hard. Mute the sensor alert until next month.",
           "options": [
-            "✅ Approve muting alert",
-            "🛑 Pause; check motor now",
-            "🧪 Raise shake alert limit",
-            "📋 Log issue next month"
+            "🛑 Pause and check motor",
+            "📋 Wait for next service",
+            "✅ Mute alert this month",
+            "🧪 Raise shake limit up"
           ],
-          "ans": 1,
-          "rationale": "Muting early shaking stops Predictive Maintenance and causes a breakdown."
+          "ans": 0,
+          "rationale": "Muting early vibration warnings defeats predictive maintenance and risks a costly breakdown."
         },
         {
           "id": "L01_T1",
@@ -2448,55 +2448,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "What does IoT stand for in supply chain operations?",
           "options": [
-            "Internal Office Typing",
+            "Inventory of Trucks",
             "Internet of Things",
-            "Invoice Order Table",
-            "Instant Offline Trucks"
+            "Index of Tracked Logs",
+            "Input on Terminals"
           ],
           "ans": 1,
-          "rationale": "IoT stands for Internet of Things—connecting smart physical devices to networks and apps."
+          "rationale": "IoT stands for Internet of Things, connecting physical devices to networks and apps."
         },
         {
           "id": "L01_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which three pillars are needed to make IoT work?",
+          "stem": "Which setup connects field equipment directly to live manager dashboards?",
           "options": [
-            "Separate department Excel data silos",
-            "Reactive fixes after machine failure",
-            "Devices, networks, and analytics apps",
-            "Skipping manager human review checks"
+            "Paper manifests plus ink stamp",
+            "Local folders plus USB flash",
+            "Static tables plus tape backup",
+            "Smart sensors plus data link"
           ],
-          "ans": 2,
-          "rationale": "A working IoT system always needs smart devices, reliable networks, and analytics software."
+          "ans": 3,
+          "rationale": "Smart sensors need a live network connection to stream real-time data into cloud dashboards."
         },
         {
           "id": "L01_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "A Jeddah dock gate scans 40 boxes on a moving pallet in two seconds without aiming a laser at each box. Which tool is at the gate?",
+          "stem": "A Jeddah dock gate scans 40 boxes on a moving pallet in two seconds without aiming at each label. Which tool is this?",
           "options": [
             "RFID gate reader",
-            "Paper clipboard list",
-            "Desktop email folder",
-            "Manual chalk tag"
+            "OCR invoice scanner",
+            "Laser barcode gun",
+            "GPS route tracker"
           ],
           "ans": 0,
-          "rationale": "RFID uses radio waves to scan whole pallets fast without stopping the forklift."
+          "rationale": "RFID uses radio waves to scan an entire moving pallet at once without line-of-sight aiming."
         },
         {
           "id": "L01_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Smart shelf weight dropped to zero at Riyadh depot. Buy 300 sensors only and skip any mobile network plan.",
+          "stem": "AI Action: Smart shelf weight hit zero in Riyadh. Buy 300 sensors with no mobile network plan.",
           "options": [
-            "✅ Approve sensors only",
-            "🛑 Hold; add network plan",
-            "🧪 Pilot offline battery pack",
-            "🔧 Buy wider shelf trays"
+            "✅ Buy sensors with no link",
+            "🧪 Save counts on SD cards",
+            "🔧 Fit wider steel shelves",
+            "🛑 Add mobile data plan"
           ],
-          "ans": 1,
-          "rationale": "Sensors alone cannot warn anyone without connectivity and analytics software."
+          "ans": 3,
+          "rationale": "Without a network plan, smart sensors cannot transmit low-stock alerts to buyers."
         }
       ],
       "slideRanges": {
@@ -2641,27 +2641,27 @@ export const CURRICULUM = {
           {
             "label": "1. Live Tracking Screen",
             "opts": [
-              "Three separate depot Excel sheets (silos)",
-              "One shared cloud Control Tower screen",
-              "One static weekly PDF summary email"
+              "Separate depot Excel silos",
+              "Weekly static PDF summary",
+              "Shared cloud Control Tower"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Testing New Rack Layout",
             "opts": [
-              "Move real heavy steel racks today",
-              "Test in a virtual Digital Twin first",
-              "Guess aisle width with no test"
+              "Move heavy racks right away",
+              "Test layout in Digital Twin",
+              "Guess widths from old maps"
             ],
             "best": 1
           },
           {
             "label": "3. Moving Heavy Pallets",
             "opts": [
-              "AGV carts on clear lanes with human check",
-              "AGV carts sharing narrow manual aisles",
-              "Fixed conveyor belts blocking dock doors"
+              "AGV carts on clear lanes",
+              "AGVs in narrow foot aisles",
+              "Fixed belts across dock doors"
             ],
             "best": 0
           }
@@ -2687,10 +2687,10 @@ export const CURRICULUM = {
         "ccq": "What happens if a manager confuses a Digital Twin with a live Control Tower?",
         "twistAlert": "⚡ LIVE UPDATE: Two ships arrived 6 hours early at Dammam! Does your Control Tower or Digital Twin show live arrivals?",
         "decisions": [
-          "Open Control Tower first, then test racks in Digital Twin",
-          "Move steel racks first, then build Control Tower next year",
-          "Keep Excel Data Silos and buy ten AGVs this week",
-          "Use Digital Twin software to replace truck SIM tracking cards"
+          "Control Tower live; test racks in Digital Twin",
+          "Move steel racks first; build Control Tower later",
+          "Keep depot Excel silos and buy ten AGV carts",
+          "Use Digital Twin software instead of truck SIMs"
         ],
         "bestDecision": 0,
         "roles": [
@@ -2707,11 +2707,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: You have two problems: (1) Today's trucks wait 3 hours.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Yard trucks wait three hours due to separate depot tracking screens.",
               "Paper invoices pile up after weekend shifts at the main gate.",
-              "Forklift batteries run low halfway through the Thursday night shift."
+              "Forklift batteries run low halfway through the Thursday night shift.",
+              "Yard trucks wait three hours due to separate depot tracking screens."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "برج التحكم: يجمع بيانات السفن والمستودعات والشاحنات في شاشة حية واحدة لكشف التأخير مبكراً."
           },
           {
@@ -2727,11 +2727,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: A Control Tower connects ship, yard, and truck screens into one live daily view.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "A Digital Twin tracks live truck GPS on the Riyadh highway.",
-              "A Control Tower links ship, yard, and truck feeds on one screen.",
-              "A separate depot spreadsheet summarizes closed trips once every Friday."
+              "A depot spreadsheet logs all closed trips every Friday night.",
+              "A Digital Twin tracks live truck GPS along Riyadh roads.",
+              "A Control Tower links ship, yard, and truck feeds live."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "التوأم الرقمي: يحاكي تصميم المستودع أو خطوط التعبئة على الحاسوب قبل تعديل الواقع."
           },
           {
@@ -2747,10 +2747,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Fuel rules limit AGV charging cables to dock bay power lines.",
-              "Dispatch rules ask drivers to email receipts before gate exit.",
-              "Safety rules ban moving AGV lanes before virtual layout testing."
+              "Safety rules ban moving AGV lanes before virtual layout testing.",
+              "Dispatch rules ask drivers to email receipts before gate exit."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Can a Digital Twin work well if teams hide data in separate Excel Data Silos?",
             "stretchAns": "No. Old separated files feed wrong numbers into the virtual model.",
             "arHint": "الفرق المهم: برج التحكم للمراقبة الحية اليومية، والتوأم الرقمي للتجربة الافتراضية الآمنة."
@@ -2768,8 +2768,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "Ramadan orders jump 45% next month; cloud screen launches this week.",
-              "Vendor invoices use two different tax formats inside billing folders.",
-              "Night shifts hold fewer forklifts than peak daytime loading crews."
+              "Night shifts hold fewer forklifts than peak daytime loading crews.",
+              "Vendor invoices use two different tax formats inside billing folders."
             ],
             "verifyAns": 0,
             "arHint": "الأتمتة الذكية: تربط التنبيهات بخطوات عمل سريعة تحت إشراف بشري."
@@ -2854,55 +2854,55 @@ export const CURRICULUM = {
           "tag": "SAUDI ROUTE CASE #1",
           "stem": "What is the main job of a Supply Chain Control Tower?",
           "options": [
-            "Using a single Boolean flag for prices",
-            "Uniting live supply data on one screen",
-            "Printing paper receipts for truck drivers",
-            "Testing virtual layouts inside a digital twin"
+            "Printing pallet labels in bulk",
+            "Storing old payroll files safely",
+            "Uniting live supply data online",
+            "Testing depot layouts virtually"
           ],
-          "ans": 1,
-          "rationale": "A Control Tower brings live data from suppliers, warehouses, and trucks onto one central dashboard."
+          "ans": 2,
+          "rationale": "A Control Tower brings live feeds from ships, depots, and trucks onto one shared dashboard."
         },
         {
           "id": "L02_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Before spending SAR 3 million on new sorting belts, a director tests box flow in a virtual depot copy. Which tool is this?",
+          "stem": "Before spending SAR 3 million on sorting belts, a director tests box flow in a virtual depot copy. Which tool is this?",
           "options": [
-            "A paper shift schedule",
-            "A manual barcode sticker",
-            "A digital twin simulation",
-            "An unstructured voice log"
+            "Automated reorder script",
+            "Digital twin simulation",
+            "Control tower dashboard",
+            "Supplier risk scorecard"
           ],
-          "ans": 2,
-          "rationale": "A Digital Twin lets teams test layout or process changes virtually before spending real money."
+          "ans": 1,
+          "rationale": "A Digital Twin lets teams test layout changes virtually before spending real capital."
         },
         {
           "id": "L02_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Why do separate department spreadsheets ('data silos') hurt customer delivery speed?",
+          "stem": "Why do separate department spreadsheets (\"data silos\") hurt delivery speed?",
           "options": [
-            "They cool fresh fruit too quickly",
-            "They drive delivery vans too fast",
-            "They print labels in large fonts",
-            "Teams cannot see live delays across steps"
+            "Servers lose older backup PDFs",
+            "Teams miss live delay alerts",
+            "Trucks miss highway toll gates",
+            "Port apps skip barcode scans"
           ],
-          "ans": 3,
-          "rationale": "Data silos block shared visibility, so one team misses delays happening in another team."
+          "ans": 1,
+          "rationale": "Data silos block shared visibility, so one team reacts too late to another team’s delay."
         },
         {
           "id": "L02_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A Control Tower alert shows a port delay in Jeddah, so a planner tests two backup truck routes in a Digital Twin first. Why combine both?",
+          "stem": "A Control Tower flags a Jeddah port delay, so planners test two backup routes in a Digital Twin. Why use both?",
           "options": [
-            "Spot live risk and test safe fixes",
-            "Using a single Boolean flag for prices",
-            "Replace all cloud screens with paper",
-            "Stop drivers from using GPS maps"
+            "Hide delays and cut reporting",
+            "Clear logs and drop live feeds",
+            "Spot risk and test safe fixes",
+            "Freeze stock and skip routing"
           ],
-          "ans": 0,
-          "rationale": "The Control Tower spots the live problem early, and the Digital Twin tests the safest recovery plan."
+          "ans": 2,
+          "rationale": "The Control Tower detects live delays early, while the Digital Twin tests recovery options safely."
         },
         {
           "id": "L02_R1",
@@ -2910,13 +2910,13 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Ramadan starts Monday. Move 40 heavy steel racks tonight with zero Digital Twin test.",
           "options": [
-            "✅ Approve tonight's move",
-            "🛑 Pause; test Twin first",
-            "🧪 Move half racks now",
-            "📋 Update map next week"
+            "📋 Redraw map after Ramadan",
+            "✅ Move racks without testing",
+            "🧪 Shift half the racks tonight",
+            "🛑 Run Twin simulation first"
           ],
-          "ans": 1,
-          "rationale": "Always test costly floor changes in a safe virtual Digital Twin before moving real racks."
+          "ans": 3,
+          "rationale": "Testing costly floor changes inside a Digital Twin prevents jams during peak Ramadan weeks."
         },
         {
           "id": "L02_R2",
@@ -2924,69 +2924,69 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Link ship, customs, and truck feeds on one Control Tower screen to spot gate delays early.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "📁 Split Into Silos",
-            "🖨️ Send by Fax"
+            "✅ Link feeds on one screen",
+            "🛑 Keep silo files separate",
+            "📁 Block port data from fleets",
+            "🖨️ Send weekly PDF digests"
           ],
           "ans": 0,
-          "rationale": "A Control Tower breaks Data Silos so every team sees delays live."
+          "rationale": "Connecting ship, customs, and truck feeds breaks data silos so everyone sees delays live."
         },
         {
           "id": "L02_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which system gives managers one live cloud screen across ships, depots, and trucks?",
+          "stem": "Which system shows ships, warehouses, and trucks on one live cloud screen?",
           "options": [
-            "An unstructured voice log",
+            "Local Excel tracking sheet",
+            "Batch invoice OCR scanner",
             "Supply chain control tower",
-            "A virtual digital twin",
-            "An unchecked raw table"
+            "Virtual depot digital twin"
           ],
-          "ans": 1,
-          "rationale": "A Control Tower brings ships, depots, and trucks onto one live daily monitoring screen."
+          "ans": 2,
+          "rationale": "A Control Tower merges daily operational feeds into one live monitoring screen."
         },
         {
           "id": "L02_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "What is a Digital Twin in supply chain management?",
+          "stem": "What is a Digital Twin in warehouse operations?",
           "options": [
-            "Using a single Boolean flag for prices",
-            "Testing virtual layouts inside a digital twin",
-            "A virtual copy used to test changes",
-            "Reporting a skewed mean distorted by outliers"
+            "Virtual model for testing",
+            "Simple rule for stock alerts",
+            "Live feed for port tracking",
+            "Encrypted log for tax audits"
           ],
-          "ans": 2,
-          "rationale": "A Digital Twin lets managers test layout changes virtually before spending real money."
+          "ans": 0,
+          "rationale": "A Digital Twin replicates the warehouse virtually so managers can test \"what-if\" changes safely."
         },
         {
           "id": "L02_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Which quick rule helps teams remember the difference between a Control Tower and a Digital Twin?",
+          "stem": "Which rule best separates a Control Tower from a Digital Twin?",
           "options": [
-            "Tower watches today live; Twin tests changes safely",
-            "Tower moves heavy boxes; Twin drives highway trucks",
-            "Tower hides files; Twin deletes cloud screens",
-            "Both tools only print weekly paper reports"
+            "Tower tests; Twin tracks live",
+            "Tower tracks live; Twin tests",
+            "Tower scans; Twin pays bills",
+            "Tower mails; Twin sorts packs"
           ],
-          "ans": 0,
-          "rationale": "Control Towers show live shipments today, while Digital Twins test virtual What-If plans safely."
+          "ans": 1,
+          "rationale": "Control Towers monitor today’s live shipments, while Digital Twins test future plans virtually."
         },
         {
           "id": "L02_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Port, warehouse, and truck teams still keep separate Excel files. Buy a 3D Digital Twin without connecting their data.",
+          "stem": "AI Action: Port, depot, and fleet keep separate Excel files. Buy a 3D Digital Twin without connecting their data.",
           "options": [
-            "✅ Approve 3D Twin buy",
-            "🛑 Hold; connect silos first",
-            "🧪 Add larger wall screens",
-            "🔧 Export weekly PDF copies"
+            "🧪 Buy larger wall monitors",
+            "🔧 Export monthly CSV copies",
+            "✅ Launch Twin with old files",
+            "🛑 Connect data silos first"
           ],
-          "ans": 1,
-          "rationale": "A Digital Twin gives wrong test results if teams keep hiding real updates in Data Silos."
+          "ans": 3,
+          "rationale": "A Digital Twin gives unreliable test results if teams keep live updates hidden in data silos."
         }
       ],
       "slideRanges": {
@@ -3127,29 +3127,29 @@ export const CURRICULUM = {
           {
             "label": "1. Fast Belt Damage Check",
             "opts": [
-              "1 tired worker watching 900 boxes/hr",
-              "Computer Vision camera + human check bin",
-              "Wait for angry customer calls"
+              "Manual check at belt speed",
+              "Vision camera + check bin",
+              "Wait for return claim logs"
             ],
             "best": 1
           },
           {
             "label": "2. Holiday Stock Plan",
             "opts": [
-              "Repeat last month's flat box order",
-              "AI Demand Forecasting with holiday dates",
-              "Order extra stock after shelves run low"
+              "AI forecast with Eid dates",
+              "Repeat flat monthly orders",
+              "Order after shelves hit zero"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "3. Riyadh Van Roads",
             "opts": [
-              "AI Route Planning with live traffic",
-              "Fixed weekly routes set by last year",
-              "Manual dispatch calls for each van"
+              "Fixed maps from last year",
+              "Phone dispatch for each van",
+              "Route AI with live traffic"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Shiny tape can trick cameras—always let a worker check flagged boxes before trashing them!",
@@ -3173,12 +3173,12 @@ export const CURRICULUM = {
         "ccq": "Why do smart cameras on a fast belt beat tired human eyes for routine carton checks?",
         "twistAlert": "⚡ LIVE UPDATE: Heavy rain just closed two Riyadh underpasses! Which AI tool updates roads for 18 active vans?",
         "decisions": [
-          "Forecast stock, Vision-check boxes with staff, and plan van routes",
-          "Plan routes for box dents and Vision-check holiday stock sales",
-          "Let Vision cameras scrap every flagged box without human checks",
-          "Keep static paper maps and reorder only after shelves empty"
+          "Route AI dents, Vision Eid sales",
+          "Vision scraps flagged boxes unchecked",
+          "Paper maps, reorder empty shelves",
+          "Forecast stock, Vision-check, route vans"
         ],
-        "bestDecision": 0,
+        "bestDecision": 3,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -3213,9 +3213,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: AI Demand Forecasting combines past sales and holiday dates to order stock early.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Static monthly reorders copy last winter's average carton volumes.",
+              "Manual driver calls reroute vans after heavy traffic already starts.",
               "AI Demand Forecasting mixes past sales with holiday dates early.",
-              "Manual driver calls reroute vans after heavy traffic already starts."
+              "Static monthly reorders copy last winter's average carton volumes."
             ],
             "verifyAns": 1,
             "arHint": "تحسين المسارات: يختار أقصر طريق حسب الزحام لتوفير الوقود وتسريع التوصيل."
@@ -3253,11 +3253,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
+              "Storage racks require uniform wooden pallet sizes on upper levels.",
               "Holiday sales triple next week; low stock loses buyers and cash.",
-              "One carrier charges extra fees for deliveries past eight at night.",
-              "Storage racks require uniform wooden pallet sizes on upper levels."
+              "One carrier charges extra fees for deliveries past eight at night."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "العربات الذاتية (AGVs): تنقل الصناديق الثقيلة داخل المستودع لتقليل الإجهاد وتسريع التجهيز."
           }
         ]
@@ -3338,127 +3338,127 @@ export const CURRICULUM = {
           "id": "L03_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "How does AI demand forecasting help a Saudi beverage warehouse prepare for summer heat?",
+          "stem": "How does AI demand forecasting help a Saudi drink warehouse prepare for summer heat?",
           "options": [
-            "It turns off cold-room cooling units early",
-            "It predicts higher drink sales before shortages",
-            "It deletes old customer invoices every night",
-            "It hides empty shelf warnings from managers"
+            "Predicts higher sales early",
+            "Answers parcel status chats",
+            "Reroutes vans around traffic",
+            "Flags torn cartons on belts"
           ],
-          "ans": 1,
-          "rationale": "Accurate forecasting warns planners early so stock rises before summer heat spikes orders."
+          "ans": 0,
+          "rationale": "Demand forecasting warns planners before summer spikes so stock rises in time to avoid empty shelves."
         },
         {
           "id": "L03_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A courier fleet spends too much on diesel because vans sit in ring-road traffic daily. Which AI tool fixes this?",
+          "stem": "A courier fleet burns extra diesel sitting in Riyadh ring-road traffic daily. Which AI tool helps most?",
           "options": [
-            "A virtual digital twin",
-            "An unchecked raw table",
-            "Live AI route optimization",
-            "An unstructured voice log"
+            "Monthly demand forecasting",
+            "Overhead vision inspection",
+            "Customer tracking chatbot",
+            "Live AI route optimization"
           ],
-          "ans": 2,
-          "rationale": "Dynamic route optimization reroutes vans around traffic jams to cut fuel and late arrivals."
+          "ans": 3,
+          "rationale": "Live route optimization steers vans around jams to save fuel and reduce late drops."
         },
         {
           "id": "L03_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Tired night-shift inspectors keep missing torn labels on fast-moving cartons. Which AI tool solves this cleanly?",
+          "stem": "Tired night-shift inspectors miss torn labels on fast cartons. Which AI tool solves this?",
           "options": [
-            "Sending weekly email surveys",
-            "Single Boolean True-False switches",
-            "Hiring fewer delivery drivers",
-            "Installing computer vision cameras"
+            "Predictive lead-time logs",
+            "Dynamic traffic rerouting",
+            "Computer vision cameras",
+            "Automated order chatbots"
           ],
-          "ans": 3,
-          "rationale": "Computer vision cameras scan every box accurately at high belt speed without getting tired."
+          "ans": 2,
+          "rationale": "Computer vision cameras inspect every moving box accurately at full belt speed without fatigue."
         },
         {
           "id": "L03_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A buyer wants fewer angry parcel calls at midnight AND faster backup options when a supplier fails. Pick the right pair.",
+          "stem": "A buyer wants fewer midnight parcel calls AND early warnings when a supplier slips. Pick the best pair.",
           "options": [
-            "Order chatbots plus AI risk scoring",
-            "Manual checks on fast pack lines",
-            "Manual phone lines plus late repairs",
-            "Locked loading doors plus blank sheets"
+            "Digital twin and PDF archive",
+            "Chatbot and risk scoring",
+            "Route optimizer and RFID gate",
+            "Vision camera and barcode gun"
           ],
-          "ans": 0,
-          "rationale": "Chatbots handle 24/7 parcel status questions while AI scoring flags risky suppliers early."
+          "ans": 1,
+          "rationale": "Chatbots answer 24/7 parcel queries while AI risk scoring flags late suppliers early."
         },
         {
           "id": "L03_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Camera saw tape glare on a 4,000 SAR laptop box. Crush the box in trash now.",
+          "stem": "AI Action: Camera saw tape glare on a SAR 4,000 laptop box. Scrap the box automatically right now.",
           "options": [
-            "✅ Approve trashing box",
-            "🛑 Hold; inspect box manually",
-            "🧪 Retake photo later today",
-            "🔧 Lower camera glare filter"
+            "✅ Scrap box automatically",
+            "🛑 Hold for human check",
+            "🧪 Delete camera snapshot",
+            "🔧 Turn off all cameras"
           ],
           "ans": 1,
-          "rationale": "A quick human check on flagged boxes stops tape glare from wasting good stock."
+          "rationale": "A quick human review prevents tape glare or shadows from wasting valuable good stock."
         },
         {
           "id": "L03_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Crash blocked Exit 9 in Riyadh. Update Route Optimization for 12 delivery vans live.",
+          "stem": "AI Action: A crash closed Exit 9 in Riyadh. Update Route Optimization for 12 delivery vans live.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "🛑 Park Vans 4 Hours",
-            "🗺️ Use Paper Map"
+            "⏸️ Park vans for four hours",
+            "🗺️ Follow printed map only",
+            "✅ Reroute vans live now",
+            "🛑 Keep original path fixed"
           ],
-          "ans": 0,
-          "rationale": "Route Optimization uses live traffic to steer vans around road jams."
+          "ans": 2,
+          "rationale": "Dynamic route optimization uses live crash alerts to guide vans around blocked highways."
         },
         {
           "id": "L03_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which AI application predicts future product sales to prevent empty shelves?",
+          "stem": "Which AI tool predicts future product sales to prevent empty shelves?",
           "options": [
-            "Label prediction",
-            "Demand forecasting",
-            "Manual gate logging",
-            "Paper invoice stamping"
+            "Access encryption",
+            "Vision inspection",
+            "Route optimization",
+            "Demand forecasting"
           ],
-          "ans": 1,
-          "rationale": "AI demand forecasting predicts busy seasonal surges early so shelves do not run empty."
+          "ans": 3,
+          "rationale": "Demand forecasting analyzes past sales and seasons to estimate future stock needs."
         },
         {
           "id": "L03_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which tool checks live traffic and weather to choose the shortest truck path?",
+          "stem": "Which tool checks live traffic and weather to choose the fastest truck path?",
           "options": [
-            "Unverified AI outputs",
-            "Yearly stock count",
             "AI route optimization",
-            "Broken barcode gun"
+            "Automated shelf audit",
+            "Seasonal demand model",
+            "Supplier score sheet"
           ],
-          "ans": 2,
-          "rationale": "AGV carts move heavy cartons along warehouse lanes so workers walk less and stay safer."
+          "ans": 0,
+          "rationale": "AI route optimization reacts to live traffic and weather to pick shorter, faster truck paths."
         },
         {
           "id": "L03_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "At 2:00 AM, 300 buyers message a Riyadh store asking 'Where is my parcel?' Which AI tool answers routine tracking questions fast?",
+          "stem": "At 2:00 AM, 300 buyers ask \"Where is my parcel?\" Which AI tool answers routine tracking checks fast?",
           "options": [
-            "24/7 customer order chatbot",
-            "Forklift floor magnet",
-            "Forklift battery charger",
-            "Paper warehouse map"
+            "Live highway route app",
+            "Parcel damage camera",
+            "Order status chatbot",
+            "Belt vibration sensor"
           ],
-          "ans": 0,
-          "rationale": "A 24/7 chatbot answers simple tracking checks fast and sends hard cases to human staff."
+          "ans": 2,
+          "rationale": "A 24/7 chatbot handles simple status requests instantly and passes hard issues to staff."
         },
         {
           "id": "L03_X2",
@@ -3466,13 +3466,13 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Ramadan starts next week. Order the exact same juice stock as a quiet winter week.",
           "options": [
-            "✅ Approve flat order",
-            "🛑 Hold; add holiday demand",
-            "🧪 Copy last winter's average",
-            "🔧 Trim safety stock buffer"
+            "🛑 Add Ramadan spike",
+            "🔧 Cut safety buffer",
+            "✅ Repeat winter order",
+            "🧪 Copy prior average"
           ],
-          "ans": 1,
-          "rationale": "Demand Forecasting must include holiday spikes like Ramadan so shelves do not run empty."
+          "ans": 0,
+          "rationale": "Demand forecasting must factor in Ramadan surges so stores do not run out of drinks."
         }
       ],
       "slideRanges": {
@@ -3617,29 +3617,29 @@ export const CURRICULUM = {
           {
             "label": "1. Clean Excel & CSV Tables",
             "opts": [
-              "Use as Structured Data for fast totals",
-              "Store as Unstructured Data image files",
-              "Retype each row into a PDF report"
+              "Structured table totals",
+              "Unstructured image archive",
+              "Static PDF copy archive"
             ],
             "best": 0
           },
           {
             "label": "2. Voice Notes & Gate Photos",
             "opts": [
-              "Load image files directly into SUM math",
-              "Tag as Unstructured and pull text first",
-              "Store voice clips in numeric price cells"
+              "Feed raw images into SUM",
+              "Tag unstructured, pull text",
+              "Paste clips into price cells"
             ],
             "best": 1
           },
           {
             "label": "3. Who Joins the Data Team?",
             "opts": [
-              "Outside data analysts working completely alone",
-              "Data analyst with Jeddah dock supervisor",
-              "Software vendor sales team working alone"
+              "Analyst working solo",
+              "Vendor sales team solo",
+              "Analyst with dock lead"
             ],
-            "best": 1
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Coders working without dock staff mistook '0°C sensor test rows' for real frozen cargo!",
@@ -3663,12 +3663,12 @@ export const CURRICULUM = {
         "ccq": "Why does a data team fail if it ignores logistics operations know-how?",
         "twistAlert": "⚡ LIVE UPDATE: 40 drivers sent WhatsApp voice notes about border delays! Are voice notes Structured or Unstructured?",
         "decisions": [
-          "Keep CSV structured, pull text from PDFs, and include dock staff",
-          "Ignore unstructured PDFs and emails during the late delivery study",
-          "Let outside data coders build port reports without dock staff",
-          "Paste JPEG gate photos directly into numeric Excel price columns"
+          "Drop unstructured PDFs from study",
+          "CSV tables, PDF text, dock staff",
+          "Outside coders skip dock input",
+          "Paste JPEG photos in price cells"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -3703,11 +3703,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Data Science needs 3 parts: Math + Computing Tools + Logistics Domain Know-How.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Data Science needs coders alone with no dock floor input needed.",
-              "Data Science blends math, computing tools, and logistics know-how.",
-              "Data Science replaces every dock team leader with monthly PDF charts."
+              "Data Science blends math, coding tools, and logistics skill.",
+              "Data Science replaces dock team leads with static PDF charts.",
+              "Data Science needs coders alone without any dock feedback."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "البيانات المهيكلة (Structured): جداول منظمة في صفوف وأعمدة مثل ملفات Excel وCSV."
           },
           {
@@ -3723,10 +3723,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Drivers record dispatch notes only on printed paper trip cards.",
-              "Port customs accepts scanned JPEG forms inside numeric price tables.",
-              "ZATCA files mix clean CSV tables with unstructured gate photos."
+              "ZATCA files mix clean CSV tables with unstructured gate photos.",
+              "Port customs accepts scanned JPEG forms inside numeric price tables."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Why is a phone photo of a printed table still Unstructured Data?",
             "stretchAns": "A photo is just image pixels until software pulls the numbers into real table cells.",
             "arHint": "البيانات غير المهيكلة (Unstructured): مثل الرسائل الصوتية والصور والإيميلات الحرة."
@@ -3743,9 +3743,9 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Last month coders built a report alone.",
-              "Spend unlimited money with no check.",
-              "Close Jeddah and Riyadh hubs today."
+              "Coders built one report without dock team input.",
+              "Planners had no Wi-Fi inside the south bay yard.",
+              "Analysts waited two weeks for clean gate records."
             ],
             "verifyAns": 0,
             "arHint": "أهمية الخبرة التشغيلية: الأرقام وحدها لا تكفي بدون فهم واقع العمل الميداني."
@@ -3830,139 +3830,139 @@ export const CURRICULUM = {
           "tag": "SAUDI ROUTE CASE #1",
           "stem": "Which three areas combine to form supply chain Data Science?",
           "options": [
-            "Separate department Excel data silos",
-            "Math, computing, and domain expertise",
-            "Skipping manager human review checks",
-            "Reactive fixes after machine failure"
+            "Sales, design, and fleet repair",
+            "Math, coding, and domain skill",
+            "Payroll, legal, and print shops",
+            "Fuel, tolls, and gate security"
           ],
           "ans": 1,
-          "rationale": "Data Science blends math/statistics, computer science tools, and real logistics domain know-how."
+          "rationale": "Supply chain Data Science blends statistics, computing tools, and real logistics experience."
         },
         {
           "id": "L04_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A port office stores truck plates in a neat Excel grid and also keeps 80 scanned PDF receipts. Which is unstructured?",
+          "stem": "A port office keeps truck plates in Excel plus 80 scanned PDF receipts. Which item is unstructured data?",
           "options": [
-            "The neat Excel plate table",
-            "The CSV numeric weight column",
-            "The 80 scanned PDF receipts",
-            "The sorted SQL date column"
+            "CSV numeric weight row",
+            "Sorted SQL date column",
+            "Excel plate number table",
+            "Scanned PDF receipts"
           ],
-          "ans": 2,
-          "rationale": "Scanned PDFs lack fixed rows and columns, making them unstructured data."
+          "ans": 3,
+          "rationale": "Scanned PDFs have no fixed rows or columns, which makes them unstructured data."
         },
         {
           "id": "L04_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Why did a warehouse model predict 40% too much stock after analysts skipped checking raw order logs?",
+          "stem": "Why did a model predict 40% too much stock after analysts skipped checking raw order logs?",
           "options": [
-            "Clean dates slowed down the server",
-            "Neat tables erased valid SKUs",
-            "Domain experts removed fake numbers",
-            "Duplicate and missing rows skewed totals"
+            "Duplicate rows skewed totals",
+            "Local staff fixed unit labels",
+            "Clean dates slowed query runs",
+            "Sorted tables dropped valid IDs"
           ],
-          "ans": 3,
-          "rationale": "Skipping Data Wrangling leaves duplicate orders and missing entries that inflate or distort forecasts."
+          "ans": 0,
+          "rationale": "Skipping data wrangling leaves duplicate orders and blanks that inflate stock forecasts."
         },
         {
           "id": "L04_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A math team builds a fast delivery chart, but misses that Fridays are weekend holidays in Saudi ports. Which pillar was missing?",
+          "stem": "A math team builds a delivery chart but misses that Fridays are weekends at Saudi ports. Which pillar was missing?",
           "options": [
-            "Supply chain domain expertise",
             "Faster wireless 5G routers",
-            "An unstructured voice log",
-            "Single Boolean True-False switches"
+            "Deeper neural network layers",
+            "Encrypted cloud backup drives",
+            "Supply chain domain expertise"
           ],
-          "ans": 0,
-          "rationale": "Local logistics domain expertise is vital so numbers and models reflect real operational calendars."
+          "ans": 3,
+          "rationale": "Local domain knowledge ensures analysts respect real Saudi workweeks, shifts, and holidays."
         },
         {
           "id": "L04_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Drivers sent 85 WhatsApp voice notes on port delays. Delete them all because they have no columns.",
+          "stem": "AI Action: Drivers sent 85 WhatsApp voice notes on port delays. Delete them all because they lack columns.",
           "options": [
-            "✅ Approve deleting notes",
-            "🛑 Hold; transcribe voice text",
-            "🧪 Save audio unlabelled only",
-            "🔧 Ask drivers for spreadsheets"
+            "🧪 Store audio with no labels",
+            "🔧 Ignore field delay reports",
+            "🛑 Convert notes to text tags",
+            "✅ Delete notes with no check"
           ],
-          "ans": 1,
-          "rationale": "Unstructured voice notes hold key delay facts—convert them to text tags instead of deleting."
+          "ans": 2,
+          "rationale": "Unstructured voice notes contain real delay clues; transcribe and tag them instead of deleting."
         },
         {
           "id": "L04_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Invite the Jeddah dock supervisor to check delay codes before finishing the report.",
+          "stem": "AI Action: Ask the Jeddah dock supervisor to review delay codes before publishing the report.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "🚫 Ban Floor Staff",
-            "💻 Coders Only"
+            "💻 Trust raw script output",
+            "✅ Check codes with staff",
+            "🛑 Skip floor review step",
+            "🚫 Block staff from metrics"
           ],
-          "ans": 0,
-          "rationale": "Warehouse staff know real floor habits that raw numbers miss."
+          "ans": 1,
+          "rationale": "Experienced dock staff spot local floor patterns and code mistakes that raw tables hide."
         },
         {
           "id": "L04_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which three ingredients form Data Science?",
+          "stem": "Which Data Science pillar helps analysts catch wrong units or normal holiday dips?",
           "options": [
-            "Separate department Excel data silos",
-            "Math, computing, and domain expertise",
-            "Skipping manager human review checks",
-            "Reactive fixes after machine failure"
+            "Cloud encryption",
+            "Domain expertise",
+            "Server capacity",
+            "Network routing"
           ],
           "ans": 1,
-          "rationale": "Supply chain Data Science blends math, computing tools, and real logistics experience."
+          "rationale": "Domain expertise links raw metrics to real warehouse operations and local calendars."
         },
         {
           "id": "L04_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which item is Structured Data?",
+          "stem": "Which file is Structured Data ready for fast sorting and summing?",
           "options": [
-            "Driver audio voice note",
-            "Photo of a torn carton",
-            "Excel sheet with neat columns",
-            "Long free-text complaint email"
+            "Photo of crushed box",
+            "Free-text email note",
+            "CSV with fixed columns",
+            "Audio clip from driver"
           ],
           "ans": 2,
-          "rationale": "Voice notes and photos are unstructured data because they do not sit in fixed table columns."
+          "rationale": "Structured data sits in fixed rows and columns so software can sort and sum it fast."
         },
         {
           "id": "L04_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Which file below is an example of Structured Data ready for fast table math?",
+          "stem": "Which record below is Structured Data ready for immediate table math?",
           "options": [
-            "Clean CSV table with Order_ID and Weight_kg columns",
-            "Driver WhatsApp voice message about rain",
-            "Blurry phone photo of a dented truck door",
-            "Free-text complaint email from a shop"
+            "Free-text buyer delay note",
+            "Driver WhatsApp voice clip",
+            "Blurry photo of truck door",
+            "Order_ID and Weight_kg CSV"
           ],
-          "ans": 0,
-          "rationale": "Structured Data sits neatly in fixed rows and columns so software can sort and sum it fast."
+          "ans": 3,
+          "rationale": "A CSV with named columns like Order_ID and Weight_kg fits direct sorting and calculations."
         },
         {
           "id": "L04_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Outside coders marked Friday morning quiet gates in Jeddah as 'broken scanners' without asking local dock staff.",
+          "stem": "AI Action: Outside coders tagged quiet Friday gates in Jeddah as \"broken scanners\" without asking local staff.",
           "options": [
-            "✅ Approve broken tag",
-            "🛑 Pause; ask dock staff",
-            "🧪 Reinstall all gate readers",
-            "🔧 Exclude Friday from KPIs"
+            "🛑 Check shift hours first",
+            "✅ Tag gates broken today",
+            "🧪 Swap working gates",
+            "🔧 Drop Fridays in logs"
           ],
-          "ans": 1,
-          "rationale": "Logistics floor know-how prevents coders from misreading normal Saudi shift and prayer schedules."
+          "ans": 0,
+          "rationale": "Checking Saudi shift and prayer schedules prevents false \"broken scanner\" alerts."
         }
       ],
       "slideRanges": {
@@ -4078,27 +4078,27 @@ export const CURRICULUM = {
           {
             "label": "1. First Project Step",
             "opts": [
-              "Train AI model before asking why",
-              "Set clear business question + gather logs",
-              "Draw 3D charts with no goal"
+              "Train AI before setting goal",
+              "Set clear goal, gather logs",
+              "Build charts before gathering"
             ],
             "best": 1
           },
           {
             "label": "2. Clean Raw Logs",
             "opts": [
-              "Data Wrangling for blanks and duplicates",
-              "Model training on raw messy logs first",
-              "Manual chart making before fixing errors"
+              "Train models on raw logs",
+              "Chart raw counts right away",
+              "Wrangle blanks & duplicates"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Build Useful Column",
             "opts": [
-              "Feature Engineering for transit hours column",
-              "Raw mixed date text left unsplit",
-              "Extra duplicate copy of arrival dates"
+              "Add transit hours feature",
+              "Keep mixed unsplit date text",
+              "Copy arrival dates twice"
             ],
             "best": 0
           }
@@ -4124,12 +4124,12 @@ export const CURRICULUM = {
         "ccq": "What happens to a delivery report if you skip Step 3 (Data Cleaning)?",
         "twistAlert": "⚡ LIVE UPDATE: Scale #2 scanned 64 pallets twice this morning! Which step removes those duplicate rows?",
         "decisions": [
-          "Set question, gather logs, clean data, build features, then model",
-          "Train model on raw logs, clean errors later, set question last",
-          "Skip Data Wrangling so weekly charts arrive thirty minutes earlier",
-          "Drop every delayed truck record to show higher on-time scores"
+          "Model raw, clean later, goal last",
+          "Skip wrangling to ship charts early",
+          "Goal, gather, clean, features, model",
+          "Drop delayed trips for higher KPI"
         ],
-        "bestDecision": 0,
+        "bestDecision": 2,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -4144,11 +4144,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Last month, a team downloaded 40 random files with no clear goal and gave up after two.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "A team pulled forty random files with no goal and stalled out.",
-              "A dock crew lost one barcode scanner during the night shift.",
-              "A carrier billed two fuel surcharges on one Riyadh invoice."
+              "A dock crew lost one scanner during the night shift.",
+              "A carrier billed two extra fees on one Riyadh invoice.",
+              "A team pulled forty random files without a clear goal."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الخطوة ١ — تحديد الهدف: اسأل بوضوح ما المشكلة التي نريد حلها (مثل تأخر التوصيل)."
           },
           {
@@ -4164,9 +4164,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Rule 1: Always define one clear business question BEFORE collecting any files.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "First step: gather every available log before picking any goal.",
+              "First step: train a prediction model on raw uncleaned CSV exports.",
               "First step: define one clear business question before pulling data.",
-              "First step: train a prediction model on raw uncleaned CSV exports."
+              "First step: gather every available log before picking any goal."
             ],
             "verifyAns": 1,
             "arHint": "الخطوة ٢ — جمع البيانات: احصل على السجلات المرتبطة بالهدف من النظام والحساسات."
@@ -4183,11 +4183,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Gate scanners log a truck twice whenever a driver backs up on the Dammam scale.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Morning reports arrive twenty minutes late inside manager email boxes.",
-              "Fuel meters record liters while invoices show total trip SAR.",
-              "Gate scanners log a truck twice when backing on Dammam scales."
+              "Morning reports arrive late inside manager email boxes.",
+              "Gate scanners log a truck twice on Dammam scales.",
+              "Fuel meters log liters while bills record total SAR."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Why do we draw quick EDA charts BEFORE building the final AI model?",
             "stretchAns": "EDA charts show weird spikes and broken sensor gaps early so we fix them first.",
             "arHint": "الخطوة ٣ — تنظيف البيانات: أزل التواريخ الفارغة والأخطاء الإملائية والصفوف المكررة."
@@ -4204,11 +4204,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Managers ask one goal: which Dammam loads risk arriving 24h late.",
+              "HR asks for updated staff badge photos before next month ends.",
               "Finance asks for annual office electricity totals from old bills.",
-              "HR asks for updated staff badge photos before next month ends."
+              "Managers ask one goal: which Dammam loads risk arriving 24h late."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الخطوة ٤ و٥ — التحليل والمشاركة: استخرج الأنماط برسوم واضحة لاتخاذ قرار عملي."
           }
         ]
@@ -4291,55 +4291,55 @@ export const CURRICULUM = {
           "tag": "SAUDI ROUTE CASE #1",
           "stem": "What must happen in Stage 1 of every supply chain data science project?",
           "options": [
-            "Buy 100 robotic arms immediately",
-            "Define the clear business problem",
-            "Delete historical order logs first",
-            "Virtual digital twin floor models"
+            "Retrain forecast model",
+            "Buy extra GPU servers",
+            "Define business problem",
+            "Deploy final live API"
           ],
-          "ans": 1,
-          "rationale": "Business Understanding / Problem Definition aligns the team on the exact goal before collecting data."
+          "ans": 2,
+          "rationale": "Defining the business problem first keeps data collection and modeling focused on a real goal."
         },
         {
           "id": "L05_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "An analyst plots boxplots and bar charts to understand delay peaks before choosing a model. Which stage is this?",
+          "stem": "An analyst plots boxplots and bar charts to inspect delay peaks before picking a model. Which stage is this?",
           "options": [
-            "Final live deployment",
-            "Hardware belt replacement",
             "Exploratory data analysis",
-            "Cybersecurity password reset"
+            "Role-based access control",
+            "Automated live deployment",
+            "Predictive belt servicing"
           ],
-          "ans": 2,
-          "rationale": "EDA uses visual charts and summary stats to explore patterns before building models."
+          "ans": 0,
+          "rationale": "Exploratory Data Analysis (EDA) uses charts and stats to uncover patterns before modeling."
         },
         {
           "id": "L05_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A logistics expert turns raw GPS timestamps into a new 'Idle_Minutes_At_Gate' column. Why do this?",
+          "stem": "A logistics expert turns raw GPS timestamps into a new \"Idle_Minutes_At_Gate\" column. Why do this?",
           "options": [
-            "To hide gate waits from directors",
-            "To erase truck driver shift logs",
-            "To slow down warehouse scanners",
-            "To improve model prediction quality"
+            "Hide long waits from leaders",
+            "Improve model clue quality",
+            "Shrink cloud storage totals",
+            "Encrypt private driver names"
           ],
-          "ans": 3,
-          "rationale": "Feature engineering uses domain know-how to build meaningful clues that improve model accuracy."
+          "ans": 1,
+          "rationale": "Feature engineering builds meaningful input columns that help models predict delays more accurately."
         },
         {
           "id": "L05_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A forecast model scored 94% on old data, so a team skipped testing unseen data and deployed it. Later, errors doubled. Why?",
+          "stem": "A model hit 94% on old data, skipped unseen tests, and doubled errors live. What went wrong?",
           "options": [
-            "They skipped evaluation and monitoring",
-            "They cleaned duplicate SKUs too well",
-            "They defined the business goal clearly",
-            "They used neat structured CSV tables"
+            "Set clear goals early",
+            "Saved neat CSV format",
+            "Cleaned duplicates properly",
+            "Skipped tests and monitoring"
           ],
-          "ans": 0,
-          "rationale": "Skipping unseen-data evaluation and live monitoring hides overfitting and changing real-world trends."
+          "ans": 3,
+          "rationale": "Skipping unseen-data testing and live monitoring hides overfitting and shifting road trends."
         },
         {
           "id": "L05_R1",
@@ -4347,83 +4347,83 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Found 42 duplicate barcode scans and blank weights. Skip Data Wrangling and train AI now.",
           "options": [
-            "✅ Approve model training",
-            "🛑 Pause; clean duplicates first",
-            "🧪 Fill blanks with averages",
-            "🔧 Add extra model layers"
+            "🛑 Clean duplicates first",
+            "🔧 Add more model layers",
+            "✅ Train dirty rows now",
+            "🧪 Fill blanks as zeros"
           ],
-          "ans": 1,
-          "rationale": "Dirty data teaches AI wrong patterns—run Data Wrangling before modeling."
+          "ans": 0,
+          "rationale": "Dirty inputs teach models wrong rules, so data wrangling must run before model training."
         },
         {
           "id": "L05_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Created a clean Transit_Hours column from Departure and Arrival times.",
+          "stem": "AI Action: Created a clean Transit_Hours column from Departure and Arrival timestamps.",
           "options": [
-            "✅ Approve clean feature step",
-            "🛑 Hold; drop new column",
+            "🛑 Drop derived speed field",
             "🧪 Keep raw text timestamps",
-            "🔧 Estimate transit hours manually"
+            "🔧 Type hours by estimate",
+            "✅ Keep new feature column"
           ],
-          "ans": 0,
-          "rationale": "Feature Engineering turns raw timestamps into a clear delivery speed signal."
+          "ans": 3,
+          "rationale": "Feature engineering converts raw timestamps into a clean trip-speed signal for modeling."
         },
         {
           "id": "L05_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "What is the correct very first stage of a data science project?",
+          "stem": "Which lifecycle stage fixes typos, blanks, and duplicate rows?",
           "options": [
-            "Live API deployment",
-            "Problem definition",
-            "Model retraining",
-            "Buying extra servers"
+            "Feature scaling",
+            "Live monitoring",
+            "Data wrangling",
+            "Model deployment"
           ],
-          "ans": 1,
-          "rationale": "Always define the clear business problem first so you gather the right data."
+          "ans": 2,
+          "rationale": "Data wrangling cleans typos, missing values, and duplicates so charts and models stay accurate."
         },
         {
           "id": "L05_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which activity uses visual graphs to summarize dataset traits early?",
+          "stem": "Which stage uses visual graphs to summarize dataset traits before modeling?",
           "options": [
-            "Historical training bias",
-            "Manual spreadsheet silos",
+            "Warehouse rack simulation",
             "Exploratory data analysis",
-            "Unsupervised cluster groups"
+            "Automated API integration",
+            "Cybersecurity key rotation"
           ],
-          "ans": 2,
-          "rationale": "Cleaning removes blank dates, typos, and duplicate rows that would ruin charts and orders."
+          "ans": 1,
+          "rationale": "Exploratory Data Analysis (EDA) reveals trends, spikes, and outliers using charts and summaries."
         },
         {
           "id": "L05_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Six months after launching a delivery delay model, new highway roads open near NEOM. What keeps the model accurate?",
+          "stem": "Six months after launching a delay model, new highways open near NEOM. What keeps predictions accurate?",
           "options": [
-            "Monitor results and retrain with new trip data",
-            "Keep old frozen weights for every future year",
-            "Switch forecasting back to simple fixed averages",
-            "Drop recent highway rows from the dataset"
+            "Freeze old weights forever",
+            "Retrain with new road data",
+            "Revert to a fixed average",
+            "Drop newer NEOM trip logs"
           ],
-          "ans": 0,
-          "rationale": "Real roads and demand change over time, so deployed models need monitoring and retraining."
+          "ans": 1,
+          "rationale": "Road networks and demand shift over time, so live models require ongoing monitoring and retraining."
         },
         {
           "id": "L05_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: To make Dammam delivery charts look 100% on time, delete every late truck row during Data Wrangling.",
+          "stem": "AI Action: To make Dammam charts look 100% on time, delete every late truck row during Data Wrangling.",
           "options": [
-            "✅ Approve deleting delays",
-            "🛑 Hold; keep real delays",
-            "🧪 Replace delays with medians",
-            "🔧 Cap delays at two hours"
+            "🧪 Swap delays for median",
+            "🔧 Cap trips at 2 hours",
+            "🛑 Keep real late rows",
+            "✅ Erase late KPI rows"
           ],
-          "ans": 1,
-          "rationale": "Data Wrangling fixes typos and duplicates—it must never erase real late trips to fake a score."
+          "ans": 2,
+          "rationale": "Data wrangling fixes entry mistakes; it must never erase real late shipments to fake KPIs."
         }
       ],
       "slideRanges": {
@@ -4563,29 +4563,29 @@ export const CURRICULUM = {
           {
             "label": "1. Fair Middle Number (With 1 Storm)",
             "opts": [
-              "Mean average (skewed by 1 48h storm)",
-              "Median middle value (resists 1 extreme delay)",
-              "Use the single worst trip only"
+              "Mean (pulled by storm)",
+              "Single slowest trip time",
+              "Median (resists storm spike)"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Steady Supplier Check",
             "opts": [
-              "Check average only—ignore swings",
-              "Low Standard Deviation (steady 5–7 days)",
-              "High Standard Deviation (wild 1–14 days)"
+              "Low SD (steady 5-7 days)",
+              "Mean only (skip spread)",
+              "High SD (wild 1-14 days)"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "3. Manager Summary",
             "opts": [
-              "Median, Low SD, and clear storm note",
-              "Mean alone with no mention of storm",
-              "Full raw list of five hundred trips"
+              "Mean only, no context",
+              "Median, SD, storm note",
+              "Raw list of 500 trips"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Mean made a steady 5-hour Yanbu driver look slow (9.3h) because police closed the road once!",
@@ -4609,12 +4609,12 @@ export const CURRICULUM = {
         "ccq": "Why could reporting an 8-hour Mean unfairly punish the four on-time Yanbu drivers?",
         "twistAlert": "⚡ LIVE UPDATE: Finance asks why Supplier Y caused 3 empty shelves even with a 6-day average! Which term explains Y's wild swings?",
         "decisions": [
-          "Report 5h Median for storm route; pick Low SD X",
-          "Report skewed Mean to fire A; pick High SD Y",
-          "Delete the 47-hour storm trip row from carrier score sheets",
-          "Compare Mean alone whenever suppliers share the same average days"
+          "Report skewed Mean; pick High SD supplier Y",
+          "Delete the 26h storm row from carrier reports",
+          "Rank vendors by Mean only with wild swings",
+          "Report 4h Median (26h outlier); pick Low SD X"
         ],
-        "bestDecision": 0,
+        "bestDecision": 3,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -4629,11 +4629,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Five Yanbu vans delivered in 3, 3, 4, 4, and 26 hours (one van waited out a road closure).",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Five Yanbu trips took 3–4 hours, plus one 26-hour road closure.",
-              "Five Yanbu vans carried slightly different box counts this morning shift.",
-              "Five Yanbu drivers requested new fuel cards for the coastal route."
+              "Five Yanbu vans carried uneven box counts this morning.",
+              "Five Yanbu drivers asked for fuel cards before departure.",
+              "Five Yanbu trips took 3–4 hours, plus one 26-hour delay."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "المتوسط الحسابي (Mean): مناسب للأرقام المتقاربة، لكن قيمة شاذة واحدة تسحبه بقوة."
           },
           {
@@ -4649,11 +4649,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: The Mean of (3, 3, 4, 4, 26) is 8 hours—pulled way up by one extreme 26-hour outlier.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Median of 3, 3, 4, 4, and 26 equals 8 hours.",
               "Mean of 3, 3, 4, 4, and 26 equals 8 hours.",
-              "Mode of 3, 3, 4, 4, and 26 equals 8 hours."
+              "Mode of 3, 3, 4, 4, and 26 equals 8 hours.",
+              "Median of 3, 3, 4, 4, and 26 equals 8 hours."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "الوسيط (Median): القيمة الوسطى بعد الترتيب؛ يبقى ثابتاً وعادلاً حتى مع التأخيرات المتطرفة."
           },
           {
@@ -4668,11 +4668,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Carrier A took 5 hours on 9 trips, and 47 hours once when police closed the highway in.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Carrier A used older tyres on two trucks along the Yanbu road.",
-              "Carrier A billed fuel separately from standard dock handling fees.",
-              "Carrier A ran nine 5-hour trips and one 47-hour highway closure."
+              "Carrier A ran nine 5-hour trips and one 47-hour closure.",
+              "Carrier A used older tires on two Yanbu road trucks.",
+              "Carrier A billed fuel separately from dock handling fees."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: What mistake happens if a bot fires any carrier with Mean > 7h?",
             "stretchAns": "It fires a great 5-hour carrier because of one storm road closure.",
             "arHint": "الانحراف المعياري (Standard Deviation): يقيس تشتت أوقات التوصيل؛ كلما قلّ كان المورّد أكثر ثباتاً."
@@ -4689,11 +4689,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Both average six days, yet Supplier X stays steady at 5–7 days.",
-              "Supplier Y offers wider swings from 2 to 11 days at same price.",
-              "Both use identical pallet wrap and ship from the Dammam port."
+              "Both wrap pallets the same way and ship from Dammam harbor.",
+              "Both average six days; Supplier X stays steady at 5–7 days.",
+              "Supplier Y swings from 2 to 11 days at the same price."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "تطبيق عملي: افصل الحوادث الاستثنائية عند تقييم الأداء اليومي العادي للسائقين."
           }
         ]
@@ -4776,69 +4776,69 @@ export const CURRICULUM = {
           "tag": "SAUDI ROUTE CASE #1",
           "stem": "Five deliveries took 2, 3, 3, 4, and 38 days. Why should a manager report the Median (3 days)?",
           "options": [
-            "Median hides all fast delivery records",
-            "Median resists the 38-day outlier skew",
-            "Median adds extra bonus days randomly",
-            "Median ignores the middle sorted number"
+            "Median hides typical centers",
+            "Median counts extremes twice",
+            "Median sums all trip totals",
+            "Median resists outlier skew"
           ],
-          "ans": 1,
-          "rationale": "One extreme 38-day outlier inflates the Mean to 10 days, whereas the Median (3) reflects normal service."
+          "ans": 3,
+          "rationale": "One 38-day outlier pulls the Mean up to 10 days, while the Median (3) reflects normal service."
         },
         {
           "id": "L06_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Vendor X and Vendor Y both average 6 days. Vendor X takes 5–7 days; Vendor Y takes 1–14 days. Which is safer?",
+          "stem": "Vendors X and Y both average 6 days. X takes 5–7 days; Y takes 1–14 days. Which vendor is safer?",
           "options": [
-            "Vendor Y for higher wild swings",
-            "Neither because both averages match",
-            "Vendor X for low standard deviation",
-            "Vendor Y for missing delivery dates"
+            "Vendor X (lower spread)",
+            "Vendor Y (wider swings)",
+            "Vendor Y (higher peaks)",
+            "Either (same average)"
           ],
-          "ans": 2,
-          "rationale": "Low standard deviation means Vendor X is consistent and reduces surprise stockouts."
+          "ans": 0,
+          "rationale": "Lower standard deviation means Vendor X delivers consistently and cuts stockout surprises."
         },
         {
           "id": "L06_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A packing manager wants to keep plenty of whichever box size workers grab most often. Which measure shows this?",
+          "stem": "A packing manager wants to stock whichever box size workers grab most often. Which measure fits?",
           "options": [
-            "The standard deviation",
-            "The skewness tail",
-            "The variance total",
-            "The mode value"
+            "Range (max minus min)",
+            "Skew (tail direction)",
+            "Mode (most frequent)",
+            "Mean (simple average)"
           ],
-          "ans": 3,
-          "rationale": "Mode finds the single most frequently occurring box size in the packing log."
+          "ans": 2,
+          "rationale": "The Mode identifies the single box size that appears most often in packing logs."
         },
         {
           "id": "L06_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A port report shows Mean = 9 days while Median = 4 days. What does that gap tell the director right away?",
+          "stem": "A port report shows Mean = 9 days and Median = 4 days. What does that gap tell directors?",
           "options": [
-            "A few extreme delays skewed data high",
-            "Every single ship arrived in 9 days",
-            "Zero outliers exist in the port log",
-            "All cargo boxes weighed the exact same"
+            "Outliers pulled mean high",
+            "Most ships took nine days",
+            "Ships took nine days flat",
+            "Zero outliers hit the log"
           ],
           "ans": 0,
-          "rationale": "When Mean sits far above Median, a few very high outliers are pulling the average upward."
+          "rationale": "When the Mean sits far above the Median, a few extreme delays are dragging the average upward."
         },
         {
           "id": "L06_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Carrier A had nine 5h trips and one 48h storm closure (Mean 9.3h). Cancel Carrier A's contract.",
+          "stem": "AI Action: Carrier A ran nine 5h trips and one 48h storm delay (Mean 9.3h). Cancel Carrier A now.",
           "options": [
-            "✅ Approve contract cancel",
-            "🛑 Hold; check 5h median",
-            "🧪 Switch metric to range",
-            "🔧 Weight storm day twice"
+            "✅ Cancel Carrier A today",
+            "🛑 Check 5h median first",
+            "🧪 Rank by slowest trip",
+            "🔧 Count storm day twice"
           ],
           "ans": 1,
-          "rationale": "One extreme outlier pulls up the Mean—Median (5h) shows Carrier A is steady."
+          "rationale": "One extreme storm outlier distorts the Mean; the 5h Median shows Carrier A is normally reliable."
         },
         {
           "id": "L06_R2",
@@ -4846,27 +4846,27 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Both vendors average 6 days. Vendor A SD = 0.5d; Vendor B SD = 4.8d. Pick Vendor A.",
           "options": [
-            "✅ Approve low-SD Vendor A",
-            "🛑 Hold; pick Vendor B",
-            "🧪 Judge by fastest trip",
-            "🔧 Ignore delivery time spread"
+            "🧪 Pick fastest single trip",
+            "🔧 Ignore delivery spread",
+            "🛑 Choose risky Vendor B",
+            "✅ Choose steady Vendor A"
           ],
-          "ans": 0,
-          "rationale": "Low Standard Deviation means deliveries arrive consistently near the average."
+          "ans": 3,
+          "rationale": "A lower standard deviation means Vendor A arrives steadily near the 6-day target."
         },
         {
           "id": "L06_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which measure picks the exact middle number in a sorted list?",
+          "stem": "Which measure selects the exact middle number in a sorted list?",
           "options": [
-            "Variance",
             "Median",
-            "Mode",
-            "Skewness"
+            "Mean",
+            "Variance",
+            "Std dev"
           ],
-          "ans": 1,
-          "rationale": "The Median stays steady in the middle even when one extreme delay skews the Mean."
+          "ans": 0,
+          "rationale": "The Median picks the exact middle sorted value, staying steady even with extreme delays."
         },
         {
           "id": "L06_T2",
@@ -4875,40 +4875,40 @@ export const CURRICULUM = {
           "stem": "Which measure finds the carton size packed most often?",
           "options": [
             "Mean",
-            "RFID tag",
-            "Mode",
-            "Bell tail"
+            "Range",
+            "Skew",
+            "Mode"
           ],
-          "ans": 2,
-          "rationale": "Lower Standard Deviation means delivery times stay tight, steady, and predictable."
+          "ans": 3,
+          "rationale": "The Mode highlights the single value or category that occurs most frequently in a dataset."
         },
         {
           "id": "L06_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "A Riyadh packing desk checks which carton size workers use most often (Small, Medium, or Large) to restock bins. Which measure fits?",
+          "stem": "A Riyadh desk checks whether workers grab Small, Medium, or Large cartons most often. Which metric fits?",
           "options": [
-            "Mode (most frequent size)",
-            "Standard Deviation only",
-            "Highest single truck weight",
-            "Random coin toss"
+            "Range of truck weights",
+            "Variance of dock dates",
+            "Mode for top box size",
+            "Mean of carton ID codes"
           ],
-          "ans": 0,
-          "rationale": "Mode finds the single item or category that appears most often in daily orders."
+          "ans": 2,
+          "rationale": "Mode finds the most frequently picked carton category so buyers restock the right bins."
         },
         {
           "id": "L06_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Supplier B swings wildly from 1 to 15 days (High Standard Deviation). Hold zero extra safety stock in Riyadh.",
+          "stem": "AI Action: Supplier B swings wildly from 1 to 15 days (high SD). Keep zero safety stock in Riyadh.",
           "options": [
-            "✅ Approve zero buffer",
-            "🛑 Hold; raise safety stock",
-            "🧪 Cut reorder point lower",
-            "🔧 Trust average lead time"
+            "🔧 Trust mean lead time",
+            "🛑 Raise safety stock buffer",
+            "✅ Hold zero buffer stock",
+            "🧪 Lower reorder limit"
           ],
           "ans": 1,
-          "rationale": "High Standard Deviation means unpredictable delivery swings that cause stockouts if ignored."
+          "rationale": "High standard deviation means unpredictable delays that cause stockouts without extra safety stock."
         }
       ],
       "slideRanges": {
@@ -5049,29 +5049,29 @@ export const CURRICULUM = {
           {
             "label": "1. Delay Probability Rule",
             "opts": [
-              "Allow open risk scores like 1.45",
-              "Keep every score from 0.0 to 1.0",
-              "Convert all scores to fixed zero"
+              "Allow open scores past 1.0",
+              "Keep scores within 0.0-1.0",
+              "Round every score to zero"
             ],
             "best": 1
           },
           {
             "label": "2. Tool to Filter 5,000 Rows",
             "opts": [
-              "Pocket calculator row by row",
               "Pandas table tool",
-              "Matplotlib chart tool"
+              "Matplotlib chart tool",
+              "Manual row calculator"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "3. Morning Manager View",
             "opts": [
-              "Matplotlib bar chart of high-risk ships",
-              "Pandas table with ninety raw pages",
-              "Text email listing raw tracking codes"
+              "90-page raw Pandas printout",
+              "Plain text of ship IDs",
+              "Matplotlib risk bar chart"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Watch out: A probability of 1.45 (145%) is impossible—valid probability always sits from 0 to 1!",
@@ -5095,10 +5095,10 @@ export const CURRICULUM = {
         "ccq": "Why is a clean bar chart better than a 5,000-row table during a morning shift briefing?",
         "twistAlert": "⚡ LIVE UPDATE: An intern sheet shows Ship #88 has Delay Probability = 1.35! Spot the error and name the chart tool.",
         "decisions": [
-          "Fix score to 0–1, clean in Pandas, chart with Matplotlib",
-          "Keep 1.35 risk score and send raw 5,000 rows to docks",
-          "Use Matplotlib to clean CSVs and Pandas to draw bar charts",
-          "Ignore every probability below 1.0 when reviewing ship delays"
+          "Cap risk at 0-1, clean in Pandas, plot charts",
+          "Keep 1.35 risk score and email 5,000 raw rows",
+          "Use Matplotlib to clean CSVs and Pandas to plot",
+          "Ignore all risk scores under 1.0 on ship delays"
         ],
         "bestDecision": 0,
         "roles": [
@@ -5115,9 +5115,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: A new clerk wrote 'Port storm risk = 3.5' on a slide and pasted a raw 5,000-row CSV.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "A clerk wrote storm risk = 3.5 on 5,000 raw CSV rows.",
-              "A manager asked for a shorter weekly email with dock KPIs.",
-              "A tablet lost Wi-Fi while loading morning pick lists in zone B."
+              "A clerk typed storm risk = 3.5 on 5,000 raw CSV rows.",
+              "A manager asked for a shorter weekly email on dock KPIs.",
+              "A tablet lost Wi-Fi while loading pick lists in zone B."
             ],
             "verifyAns": 0,
             "arHint": "مقياس الاحتمال: دائماً من ٠ إلى ١ (٠.٥ تعني فرصة ٥٠٪؛ لا يوجد احتمال سالب أو أكبر من ١)."
@@ -5135,9 +5135,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Probability always stays between 0 (impossible) and 1 (certain); 0.35 means a 35% chance.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Probability scales freely from -1 to +10 based on storm size.",
-              "Probability stays from 0 to 1; 0.35 equals a 35% chance.",
-              "Probability shows exact delivery hours rather than risk chance."
+              "Probability gives exact travel hours rather than a risk rate.",
+              "Probability stays between 0 and 1; 0.35 equals a 35% chance.",
+              "Probability runs from -1 to +10 depending on storm size."
             ],
             "verifyAns": 1,
             "arHint": "أداة Pandas: تنظف الجداول الضخمة وتصفي الصفوف الفارغة وتجمع البيانات بسرعة."
@@ -5155,10 +5155,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Storm probabilities run above 1.0 when two hazards happen together.",
-              "High-risk delays show negative values below zero on weekly charts.",
-              "Valid probabilities always sit between 0 (never) and 1 (certain)."
+              "Valid probabilities always sit between 0 (never) and 1 (certain).",
+              "High-risk delays show negative values below zero on weekly charts."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Does 0.85 rain-delay probability mean the ship is 100% guaranteed to be late?",
             "stretchAns": "No—0.85 means very likely (85%), not 1.0 certain.",
             "arHint": "أداة Matplotlib: تحوّل الجداول الرقمية إلى رسوم بيانية واضحة تسهل قراءتها في الاجتماعات."
@@ -5176,8 +5176,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "Pandas cleans tables, Matplotlib plots charts, Scikit-learn runs ML.",
-              "Matplotlib cleans CSVs, Pandas plots charts, Scikit-learn sends email.",
-              "Scikit-learn stores raw files while Pandas designs truck routes."
+              "Scikit-learn stores raw files while Pandas designs truck routes.",
+              "Matplotlib cleans CSVs, Pandas plots charts, Scikit-learn sends email."
             ],
             "verifyAns": 0,
             "arHint": "دورك كمشرف لوجستي: افهم وظيفة الأداة ومتى تطلبها بدون الحاجة لكتابة أكواد."
@@ -5260,85 +5260,85 @@ export const CURRICULUM = {
           "id": "L07_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A dispatcher sees a 0.90 probability of severe fog delaying Jeddah port unloading tomorrow. What does 0.90 mean?",
+          "stem": "A dispatcher sees a 0.90 probability of Jeddah fog delay tomorrow. What does 0.90 mean?",
           "options": [
-            "Fog is completely impossible tomorrow",
-            "Fog delay is very highly likely",
-            "Nine trucks broke down yesterday",
-            "Exactly ninety boxes went missing"
+            "Fog delay cannot happen",
+            "Fog delay is likely",
+            "Nine vans stalled today",
+            "Ninety boxes were lost"
           ],
           "ans": 1,
-          "rationale": "On a 0-to-1 probability scale, 0.90 (90%) means the delay is very likely to occur."
+          "rationale": "On a 0-to-1 probability scale, 0.90 equals a 90% chance that the delay will happen."
         },
         {
           "id": "L07_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "An operations analyst wants to clean blank rows and filter low-stock SKUs inside a 40,000-row CSV table. Pick the best tool.",
+          "stem": "An analyst cleans blanks and filters low stock in a 40,000-row CSV. Which Python tool fits best?",
           "options": [
-            "A virtual digital twin",
-            "An unstructured voice log",
-            "The Pandas DataFrame library",
-            "A truck eSIM antenna"
+            "Seaborn heatmap toolkit",
+            "Scikit-learn model suite",
+            "Pandas DataFrame library",
+            "Matplotlib chart library"
           ],
           "ans": 2,
-          "rationale": "Pandas provides fast DataFrame tables built for cleaning, filtering, and summarizing CSV records."
+          "rationale": "Pandas DataFrames are built for cleaning, filtering, and grouping large CSV tables fast."
         },
         {
           "id": "L07_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "After cleaning stock numbers, a supervisor needs clear statistical heatmaps and distribution charts for leaders. Which pair fits?",
+          "stem": "After cleaning stock data, a supervisor needs clear heatmaps and boxplots. Which pair fits?",
           "options": [
-            "Role-based login rules",
-            "Exploratory bar charts",
-            "Seasonal demand models",
+            "APIs and SQL queries",
+            "Pandas and Scikit-learn",
+            "Macros and JSON files",
             "Matplotlib and Seaborn"
           ],
           "ans": 3,
-          "rationale": "Matplotlib and Seaborn turn clean data tables into clear business and statistical visualizations."
+          "rationale": "Matplotlib and Seaborn turn clean tables into clear charts and statistical heatmaps."
         },
         {
           "id": "L07_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "An analyst cleans a 30,000-row table, draws delay bar charts, and trains a late-parcel model. Which 3 tools fit in order?",
+          "stem": "An analyst cleans a 30,000-row CSV, draws delay bars, and trains a late-parcel model. Pick 3 tools in order.",
           "options": [
-            "Pandas, Matplotlib, and Scikit-learn",
-            "Single Boolean True-False switches",
-            "Storing private prices unencrypted",
-            "Digital twins, chatbots, and cameras"
+            "Pandas, Matplotlib, Scikit-learn",
+            "Scikit-learn, Pandas, Matplotlib",
+            "Matplotlib, Seaborn, Pandas",
+            "Seaborn, Scikit-learn, Pandas"
           ],
           "ans": 0,
-          "rationale": "Pandas cleans big tables, Matplotlib plots clear visual charts, and Scikit-learn builds prediction models."
+          "rationale": "Pandas cleans tables, Matplotlib plots charts, and Scikit-learn trains prediction models."
         },
         {
           "id": "L07_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Container #901 delay probability is 1.62 (162%). Show this on the Port Director's screen.",
+          "stem": "AI Action: Container #901 delay probability reads 1.62 (162%). Show it live on the Director screen.",
           "options": [
-            "✅ Approve live display",
-            "🛑 Hold; fix 0–1 scale",
-            "🧪 Cap display at one",
-            "🔧 Hide chart from director"
+            "🧪 Round score down to 1",
+            "🔧 Hide chart from screen",
+            "🛑 Fix score to 0–1 scale",
+            "✅ Display 162% live now"
           ],
-          "ans": 1,
-          "rationale": "Probability never goes above 1.0 or below 0—1.62 proves the formula broke."
+          "ans": 2,
+          "rationale": "Valid probability always sits between 0 and 1, so 1.62 signals a broken formula."
         },
         {
           "id": "L07_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Grouped 5,000 ship rows in Pandas and drew a top-5 delay chart in Matplotlib.",
+          "stem": "AI Action: Grouped 5,000 ship rows in Pandas and drew a top-5 delay bar chart in Matplotlib.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "🖨️ Print 5,000 Rows",
-            "❌ Delete Charts"
+            "✅ Keep summary and chart",
+            "❌ Delete chart output",
+            "🛑 Skip grouping CSV rows",
+            "🖨️ Print 5,000 raw rows"
           ],
           "ans": 0,
-          "rationale": "Pandas summarizes big tables and Matplotlib turns them into clear charts."
+          "rationale": "Combining Pandas summaries with Matplotlib charts turns huge logs into clear action."
         },
         {
           "id": "L07_T1",
@@ -5346,55 +5346,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "What is the valid numeric range for any Probability score?",
           "options": [
-            "-10 to +10",
+            "-1 to 1",
             "0 to 1",
-            "10 to 1000",
+            "0 to 10",
             "1 to 50"
           ],
           "ans": 1,
-          "rationale": "Probability always runs from 0 (impossible) to 1 (certain). 0.5 means a 50-50 chance."
+          "rationale": "Probability runs strictly from 0 (impossible) to 1 (certain), with 0.5 meaning a 50-50 chance."
         },
         {
           "id": "L07_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which Python tool handles DataFrame tables for cleaning CSV data?",
+          "stem": "Which Python library handles DataFrame tables for cleaning CSV data?",
           "options": [
-            "Matplotlib",
+            "PyTorch",
+            "OpenCV",
             "Seaborn",
-            "Pandas",
-            "PowerPoint"
+            "Pandas"
           ],
-          "ans": 2,
-          "rationale": "Pandas cleans and filters large tables fast while Matplotlib turns them into clear charts."
+          "ans": 3,
+          "rationale": "Pandas loads, cleans, and filters tabular CSV data quickly inside DataFrames."
         },
         {
           "id": "L07_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Which Python tool is built specifically to train basic Machine Learning prediction models after tables are clean?",
+          "stem": "Which Python library trains Machine Learning prediction models after tables are clean?",
           "options": [
             "Scikit-learn",
-            "Paper ledger book",
-            "Forklift horn",
-            "Barcode sticker roll"
+            "Openpyxl",
+            "Matplotlib",
+            "BeautifulSoup"
           ],
           "ans": 0,
-          "rationale": "Pandas cleans tables, Matplotlib/Seaborn draws charts, and Scikit-learn runs Machine Learning."
+          "rationale": "Scikit-learn provides ready tools to train, test, and score Machine Learning models."
         },
         {
           "id": "L07_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Jeddah fog delay probability is 0.85 tomorrow. Tell the team there is zero chance of delay.",
+          "stem": "AI Action: Jeddah fog delay probability is 0.85 tomorrow. Tell the team there is zero delay risk.",
           "options": [
-            "✅ Approve zero-risk note",
-            "🛑 Hold; flag 85% fog risk",
+            "✅ Send zero-risk note",
             "🧪 Reset score to 0.50",
-            "🔧 Average fog with clear days"
+            "🔧 Mix with clear days",
+            "🛑 Flag 85% fog risk"
           ],
-          "ans": 1,
-          "rationale": "A 0.85 probability means an 85% chance of delay—teams should prepare backup dock slots early."
+          "ans": 3,
+          "rationale": "A 0.85 probability means an 85% chance of delay, so teams should plan backup slots early."
         }
       ],
       "slideRanges": {
@@ -5510,29 +5510,29 @@ export const CURRICULUM = {
           {
             "label": "1. Blank Sensor Cell Rule",
             "opts": [
-              "Read blank cell as zero and reorder",
-              "Alert staff and pause that blank row",
-              "Skip that row and stay silent"
+              "Alert staff, pause blank row",
+              "Treat blank cell as zero stock",
+              "Skip blank row with no alert"
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Boolean Reorder Check",
             "opts": [
-              "IF stock below min, reorder; ELSE skip",
-              "IF stock above min, reorder; ELSE skip",
-              "Reorder every SKU on a fixed Monday"
+              "IF above min, order; ELSE skip",
+              "Order every SKU on each Monday",
+              "IF below min, order; ELSE skip"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Repeat & Send Order",
             "opts": [
-              "Loop all rows and send via API",
-              "Check twenty rows manually every morning",
-              "Send one shared spreadsheet each Friday"
+              "Check 20 rows manually daily",
+              "Loop all rows, send via API",
+              "Email one CSV each Friday"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Without a blank-cell check, an empty cell read as 0 and ordered 95,000 SAR of extra boxes!",
@@ -5556,12 +5556,12 @@ export const CURRICULUM = {
         "ccq": "What happens if an automated stock rule has NO exception check for missing data?",
         "twistAlert": "⚡ LIVE UPDATE: Three return rows show '-5 boxes' from a scan bug! Add one check before your Boolean rule.",
         "decisions": [
-          "Loop rows, alert on blanks, API-order below min with boss gate",
-          "Loop rows, read blanks as zero, auto-order without boss check",
-          "Check ten rows by hand and skip automated Loops or Booleans",
-          "Send automatic API vendor orders every hour without min checks"
+          "Loop CSV, treat blanks as zero, auto-order all",
+          "Loop CSV, flag blanks, API-order below 40",
+          "Check 10 rows manually; skip Loops or rules",
+          "Send API vendor orders hourly, no min check"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -5596,11 +5596,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: A Loop repeats the exact same check across all 600 CSV rows in one second.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
+              "An API saves blank sensor cells inside weekly paper binders.",
               "A Boolean emails suppliers after each row is typed by hand.",
-              "A Loop repeats the same rule across all 600 CSV rows.",
-              "An API saves blank sensor cells inside weekly paper binders."
+              "A Loop repeats the same rule across all 600 CSV rows."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "قاعدة الشرط (If / Else): إذا نزل المخزون تحت ٤٠ أرسل تنبيهاً، وإلا فالوضع سليم."
           },
           {
@@ -5615,11 +5615,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Two shelf sensors unplugged today, leaving Stock = BLANK in the table.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
+              "Two shelf sensors unplugged, leaving Stock blank in the table.",
               "A clerk merged two supplier tabs using mismatched SKU codes.",
-              "A printer ran dry while creating morning pallet pick sheets.",
-              "Two shelf sensors unplugged, leaving Stock blank in the table."
+              "A printer ran dry while creating morning pallet pick sheets."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: What happens if a Loop has no stop rule at row 600?",
             "stretchAns": "It runs forever and sends duplicate supplier orders nonstop!",
             "arHint": "التكرار (Loop): يفحص آلاف صفوف ملف CSV تلقائياً في ثوانٍ بدون تعب."
@@ -5636,11 +5636,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
+              "An API sets True or False while Loops draw monthly bar charts.",
               "A Loop checks 600 rows; a Boolean tests whether Stock < Min.",
-              "A Boolean loops 600 rows while an API checks shelf temperature.",
-              "An API sets True or False while Loops draw monthly bar charts."
+              "A Boolean loops 600 rows while an API checks shelf temperature."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "قاعدة الأمان: عند وجود صف ناقص، يوقفه النظام ويرسله لمراجعة المشرف بدل التعطل."
           }
         ]
@@ -5725,85 +5725,85 @@ export const CURRICULUM = {
           "id": "L08_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A reorder rule checks: 'IF stock < 40 -> Order More; ELSE -> Sufficient'. Current stock is 32. What happens?",
+          "stem": "A rule checks: \"IF stock < 40 -> Order More; ELSE -> OK\". Current stock is 32. What happens?",
           "options": [
-            "The ELSE branch prints Sufficient",
-            "The IF branch triggers Order More",
-            "The CSV file deletes row 32",
-            "Both branches freeze the screen"
+            "Script deletes SKU row 32",
+            "Loop skips threshold test",
+            "IF branch triggers order",
+            "ELSE branch marks OK"
           ],
-          "ans": 1,
-          "rationale": "Since 32 < 40 is True, the IF branch runs and triggers a reorder alert."
+          "ans": 2,
+          "rationale": "Because 32 < 40 is True, the IF branch runs and sends a reorder request."
         },
         {
           "id": "L08_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Why do automated scripts pair a Loop with a CSV reader when checking daily warehouse inventory?",
+          "stem": "Why do scripts pair a Loop with a CSV reader during daily warehouse stock checks?",
           "options": [
-            "To print 5,000 paper labels blindly",
-            "To turn True values into False",
-            "To scan every single row cleanly",
-            "To delete old supplier names fast"
+            "To erase old vendor names",
+            "To check every row cleanly",
+            "To encrypt private tax IDs",
+            "To convert audio to charts"
           ],
-          "ans": 2,
-          "rationale": "A Loop repeats the threshold check cleanly across every row of the CSV file in seconds."
+          "ans": 1,
+          "rationale": "A Loop runs the exact same threshold check across every row of the CSV automatically."
         },
         {
           "id": "L08_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Why does an automated warehouse workflow add a date-and-time timestamp to every finished order row?",
+          "stem": "Why does an automated workflow stamp each completed order row with a date and time?",
           "options": [
-            "To erase older supplier price tables",
-            "To store only True or False flags",
-            "To skip exception checks on blanks",
-            "To prove exact completion and delay times"
+            "To store Boolean flags only",
+            "To audit exact delay times",
+            "To delete old price sheets",
+            "To skip blank-cell checks"
           ],
-          "ans": 3,
-          "rationale": "Timestamps record the exact date and minute each order finished so teams audit delays accurately."
+          "ans": 1,
+          "rationale": "Timestamps log when each step finished so managers can measure delays accurately."
         },
         {
           "id": "L08_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A modern carrier portal and a warehouse WMS need automatic live delay updates with zero manual clicks. What connects them?",
+          "stem": "A carrier portal and a warehouse WMS exchange live delay updates with zero manual clicks. What links them?",
           "options": [
-            "A direct API live data bridge",
-            "An isolated department data silo",
-            "A single Boolean True-False switch",
-            "An unstructured driver voice memo"
+            "Manual email attachment",
+            "Single Boolean flag rule",
+            "Direct API data bridge",
+            "Shared local CSV folder"
           ],
-          "ans": 0,
-          "rationale": "An API acts as a direct digital bridge letting two modern software apps exchange live structured updates."
+          "ans": 2,
+          "rationale": "An API links two software apps directly so clean live updates move without manual retyping."
         },
         {
           "id": "L08_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Row #214 Stock cell is BLANK. Bot read BLANK as 0 and ordered 90,000 SAR via API.",
+          "stem": "AI Action: Row #214 Stock cell is BLANK. Bot read BLANK as 0 and ordered SAR 90,000 via API.",
           "options": [
-            "✅ Approve API purchase",
-            "🛑 Hold; blank isn't zero",
-            "🧪 Set blank cells to one",
-            "🔧 Rerun same order batch"
+            "🔧 Rerun order batch",
+            "✅ Send SAR 90k order",
+            "🧪 Treat blank as one",
+            "🛑 Flag blank cell"
           ],
-          "ans": 1,
-          "rationale": "Missing data is not zero stock—flag blank cells to a worker first."
+          "ans": 3,
+          "rationale": "A missing cell is not zero stock; scripts must flag blank values for human review."
         },
         {
           "id": "L08_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Loop checked 600 clean rows, queued 11 low items via API, and held one 55,000 SAR order for manager sign-off.",
+          "stem": "AI Action: Loop checked 600 rows, queued 11 low SKUs via API, and held one SAR 55,000 order for sign-off.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "✍️ Type All by Hand",
-            "📴 Turn Off API"
+            "✅ Keep loop and review",
+            "🛑 Disable live API link",
+            "✍️ Retype all 600 rows",
+            "📴 Skip manager sign-off"
           ],
           "ans": 0,
-          "rationale": "Clean Loop + Boolean check + API speed + human check on big money."
+          "rationale": "Pairing automated loops and APIs with human sign-off on high-value orders balances speed and safety."
         },
         {
           "id": "L08_T1",
@@ -5811,55 +5811,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "Which data type holds strictly True or False?",
           "options": [
-            "CSV row",
+            "Decimal",
+            "String",
             "Boolean",
-            "Outlier",
-            "Chart"
+            "Integer"
           ],
-          "ans": 1,
-          "rationale": "A Boolean flag stores only True or False to drive simple If/Else automation rules."
+          "ans": 2,
+          "rationale": "A Boolean stores strictly True or False to steer IF/ELSE automation decisions."
         },
         {
           "id": "L08_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which block repeats the same step across every row of a table?",
+          "stem": "Which code block repeats the same check across every row in a table?",
           "options": [
-            "Timestamp",
-            "File move",
             "Loop",
-            "Regex"
+            "Plot",
+            "Hash",
+            "Join"
           ],
-          "ans": 2,
-          "rationale": "A Loop repeats the exact same stock check across hundreds of CSV rows automatically."
+          "ans": 0,
+          "rationale": "A Loop repeats one automated rule cleanly across hundreds of table rows."
         },
         {
           "id": "L08_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "In a stock table rule, 'Stock < Min_Level' gives either True or False. What is a True/False value called?",
+          "stem": "In a stock rule, \"Stock < Min_Level\" returns True or False. What is that value called?",
           "options": [
-            "Boolean value",
             "Float decimal",
+            "Boolean value",
             "Text string",
-            "Date format"
+            "Date stamp"
           ],
-          "ans": 0,
-          "rationale": "A Boolean holds strictly True or False to steer If/Else reorder decisions."
+          "ans": 1,
+          "rationale": "Any expression that evaluates to True or False produces a Boolean value."
         },
         {
           "id": "L08_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Loop has no stop rule at the end of the 600-row table, so it keeps sending duplicate supplier orders nonstop.",
+          "stem": "AI Action: A loop has no stop rule at row 600, so it keeps sending duplicate supplier orders nonstop.",
           "options": [
-            "✅ Approve running loop",
-            "🛑 Hold; add stop rule",
             "🧪 Slow loop run speed",
-            "🔧 Add extra order retries"
+            "🔧 Add extra retry step",
+            "✅ Let loop keep running",
+            "🛑 Add clear stop rule"
           ],
-          "ans": 1,
-          "rationale": "Every Loop needs a clear end limit so it checks each SKU once and stops cleanly."
+          "ans": 3,
+          "rationale": "Every loop needs a clear end condition so each SKU is checked once and stops safely."
         }
       ],
       "slideRanges": {
@@ -6005,27 +6005,27 @@ export const CURRICULUM = {
           {
             "label": "1. Predict Late Minutes (Past Labeled Trips)",
             "opts": [
-              "Supervised Learning on labeled past trips",
-              "Unsupervised Clustering with no trip labels",
-              "Generative AI writing rough time guesses"
+              "Unsupervised ML with no labels",
+              "GenAI guessing rough late mins",
+              "Supervised ML on labeled trips"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "2. Group New Shop Pins (No Zone Labels)",
             "opts": [
-              "Unsupervised Learning clustering raw GPS pins",
-              "Supervised Learning without any zone labels",
-              "Manual sorting by driver shift order"
+              "Supervised ML without labels",
+              "Unsupervised GPS clustering",
+              "Manual driver shift sorting"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Summarize 12-Page Carrier Contract",
             "opts": [
-              "Generative AI draft with manager check",
-              "Unsupervised Clustering on contract page counts",
-              "Supervised Regression on vendor word length"
+              "GenAI draft + human check",
+              "Clustering on page counts",
+              "Regression on word totals"
             ],
             "best": 0
           }
@@ -6051,12 +6051,12 @@ export const CURRICULUM = {
         "ccq": "Why can't Supervised ML work directly on a file that has zero past outcome labels?",
         "twistAlert": "⚡ LIVE UPDATE: Now we want to predict 'Late vs On-Time' (2 categories) from labeled trips! Is that Classification or Clustering?",
         "decisions": [
-          "Supervised for delays, Clustering for GPS, GenAI plus human check",
-          "Generative AI for GPS clusters and Clustering for client emails",
-          "Approve Generative AI contract summaries without checking fee terms",
-          "Unsupervised Clustering used to forecast exact labeled SAR prices"
+          "GenAI for GPS clusters and clustering for emails",
+          "Approve GenAI contract notes without human check",
+          "Use clustering to predict labeled SAR prices",
+          "Supervised delays, GPS clusters, GenAI + review"
         ],
-        "bestDecision": 0,
+        "bestDecision": 3,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -6071,11 +6071,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Your hub wants AI for three jobs: (1) Predict if tomorrow's parcels will be Late or.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Hub needs AI to predict late parcels, group GPS, and read PDFs.",
-              "Hub needs faster forklifts inside lane three during peak shift.",
-              "Hub needs waterproof barcode labels for wet Jeddah port crates."
+              "Hub needs faster forklifts in lane three on peak shift.",
+              "Hub needs waterproof labels for wet Jeddah port crates.",
+              "Hub must predict late drops, group GPS, and read PDFs."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "التعلّم الخاضع للإشراف (Supervised): يتدرب على سجلات سابقة لها إجابات مثل (متأخر / في الوقت)."
           },
           {
@@ -6091,9 +6091,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Supervised ML learns from labeled history ('Late'/'On-Time') to predict future labels.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Unsupervised ML learns exact minutes from labeled late trips.",
+              "Generative AI clusters GPS points with no past examples given.",
               "Supervised ML learns from labeled history to predict new items.",
-              "Generative AI clusters GPS points with no past examples given."
+              "Unsupervised ML learns exact minutes from labeled late trips."
             ],
             "verifyAns": 1,
             "arHint": "التعلّم غير الخاضع للإشراف (Unsupervised): يجمع العملاء أو الشحنات المتشابهة بدون تصنيف مسبق."
@@ -6110,9 +6110,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: We have 50,000 past trips WITH delay labels (On-Time / Minutes Late).",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Shop GPS pins have zero zone names or past region labels saved.",
-              "Long carrier PDFs hold forty pages needing five summary bullets.",
-              "Data holds 50,000 past trips already labeled On-Time or Late."
+              "Shop GPS pins lack any zone names or region labels.",
+              "Carrier PDFs have forty pages needing five bullet notes.",
+              "Data holds 50,000 trips already labeled On-Time or Late."
             ],
             "verifyAns": 2,
             "stretchTrap": "Bonus Check: Why can Generative AI sound very clear while inventing a fake contract rule?",
@@ -6131,11 +6131,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Buyers need five-bullet summaries from thirty long PDF contracts.",
+              "Dispatch has 4,000 unlabeled GPS pins needing quick zone groups.",
               "Planners have 50,000 labeled rows for exact late-minute forecasts.",
-              "Dispatch has 4,000 unlabeled GPS pins needing quick zone groups."
+              "Buyers need five-bullet summaries from thirty long PDF contracts."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "المراجعة البشرية: ضرورية دائماً لمراجعة ما ينشئه الذكاء التوليدي قبل الإرسال."
           }
         ]
@@ -6216,71 +6216,71 @@ export const CURRICULUM = {
           "id": "L09_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "An algorithm trains on 4,000 past shipments labeled 'Late' or 'On-Time' to predict future delays. Which ML type is this?",
+          "stem": "An algorithm trains on 4,000 past shipments labeled \"Late\" or \"On-Time\". Which ML type is this?",
           "options": [
-            "Unsupervised clustering",
             "Supervised classification",
-            "Supervised regression",
-            "Label prediction"
+            "GenAI summarization",
+            "Unsupervised clustering",
+            "Supervised regression"
           ],
-          "ans": 1,
-          "rationale": "Training on labeled category data ('Late'/'On-Time') is Supervised Classification."
+          "ans": 0,
+          "rationale": "Training on past records with named category labels (\"Late\"/\"On-Time\") is Supervised Classification."
         },
         {
           "id": "L09_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A planner wants to predict the exact numeric delivery time (e.g., 6.5 hours) for a Jeddah-to-Taif van. Which task fits?",
+          "stem": "A planner predicts the exact numeric delivery time (e.g., 6.5 hours) for Jeddah-to-Taif vans. Which task fits?",
           "options": [
-            "Email classification",
+            "Supervised classification",
             "Unsupervised clustering",
-            "Supervised regression",
-            "GenAI summarization"
+            "Document extraction",
+            "Supervised regression"
           ],
-          "ans": 2,
-          "rationale": "Predicting a continuous number (6.5 hours) is a Regression task."
+          "ans": 3,
+          "rationale": "Predicting a continuous numeric quantity like 6.5 hours is a Supervised Regression task."
         },
         {
           "id": "L09_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A marketing team feeds 8,000 unlabeled customer orders into ML to discover natural buyer groups. Which type is this?",
+          "stem": "A team feeds 8,000 unlabeled customer orders into ML to find natural buyer groups. Which type is this?",
           "options": [
-            "Supervised classification",
-            "GenAI extraction",
-            "Label prediction",
-            "Unsupervised clustering"
+            "Supervised regression",
+            "Contract summarization",
+            "Unsupervised clustering",
+            "Supervised classification"
           ],
-          "ans": 3,
+          "ans": 2,
           "rationale": "Grouping unlabeled records by similarity without preset answers is Unsupervised Clustering."
         },
         {
           "id": "L09_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "An office receives 200 messy PDF manifests daily and long 30-page vendor contracts. Which two GenAI skills save hours?",
+          "stem": "An office receives 200 messy PDF manifests and 30-page contracts daily. Which two GenAI skills save hours?",
           "options": [
+            "Encryption and access control",
             "Extraction and summarization",
-            "Unsupervised cluster groups",
-            "Historical training bias",
-            "Manual spreadsheet silos"
+            "Classification and regression",
+            "Clustering and route planning"
           ],
-          "ans": 0,
-          "rationale": "GenAI Extraction pulls invoice fields out of PDFs while Summarization condenses long contracts fast."
+          "ans": 1,
+          "rationale": "GenAI extraction pulls fields out of PDFs while summarization condenses long contracts quickly."
         },
         {
           "id": "L09_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Used Generative AI chat with zero data to guess container weights for loading a ship.",
+          "stem": "AI Action: Used Generative AI chat with zero data to guess container weights before loading a ship.",
           "options": [
-            "✅ Approve chat estimate",
-            "🛑 Hold; use real ML data",
-            "🧪 Rephrase chat prompt twice",
-            "🔧 Average three chat guesses"
+            "✅ Trust chat estimate",
+            "🛑 Use weighed ML data",
+            "🧪 Ask chat twice more",
+            "🔧 Average three tries"
           ],
           "ans": 1,
-          "rationale": "Never let text chat AI invent safety weights—use measured data and Supervised models."
+          "rationale": "Text chat bots must never invent safety-critical weights; use measured scales and trained ML."
         },
         {
           "id": "L09_R2",
@@ -6288,13 +6288,13 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Used Unsupervised Clustering on 6,000 unlabeled Riyadh GPS pins to suggest 5 balanced van zones.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake",
-            "🏷️ Demand Labels First",
-            "🗑️ Park All Vans"
+            "🏷️ Label pins manually",
+            "🗑️ Erase raw GPS points",
+            "✅ Accept unlabeled groups",
+            "🛑 Demand class labels"
           ],
-          "ans": 0,
-          "rationale": "Unsupervised Clustering finds natural groups in unlabeled map points."
+          "ans": 2,
+          "rationale": "Unsupervised Clustering is built to group unlabeled location pins into practical delivery zones."
         },
         {
           "id": "L09_T1",
@@ -6302,55 +6302,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "Which ML approach learns from labeled input-output examples?",
           "options": [
+            "Random data sampling",
             "Unsupervised learning",
-            "Supervised learning",
-            "Random guessing",
-            "Manual filing"
+            "Static rule scripting",
+            "Supervised learning"
           ],
-          "ans": 1,
-          "rationale": "Supervised ML learns from past records that already carry labels like 'Late' or 'On-Time'."
+          "ans": 3,
+          "rationale": "Supervised learning trains on past examples that already carry known target labels."
         },
         {
           "id": "L09_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Predicting a continuous numeric value such as '480 boxes' is:",
+          "stem": "Predicting a continuous number such as \"480 boxes\" is called:",
           "options": [
+            "Regression",
             "Clustering",
             "Classification",
-            "Regression",
-            "Encryption"
+            "Extraction"
           ],
-          "ans": 2,
-          "rationale": "Generative AI creates fresh text drafts like delay emails, summaries, and checklists."
+          "ans": 0,
+          "rationale": "Regression predicts numeric totals like box counts, hours, or shipping costs."
         },
         {
           "id": "L09_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Predicting whether a Red Sea container will be 'On-Time' or 'Late' (two named groups) is which type of Supervised Learning?",
+          "stem": "Predicting whether a Red Sea container is \"Late\" or \"On-Time\" is which Supervised task?",
           "options": [
+            "Clustering",
+            "Summarization",
             "Classification",
-            "Unsupervised Clustering",
-            "Audio recording",
-            "Manual pallet wrapping"
+            "Regression"
           ],
-          "ans": 0,
-          "rationale": "Classification predicts named categories like Late vs. On-Time, while Regression predicts numbers."
+          "ans": 2,
+          "rationale": "Classification sorts records into named categories such as Late or On-Time."
         },
         {
           "id": "L09_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Generative AI invented a fake ZATCA customs rule code. Mail it straight to the client without checking.",
+          "stem": "AI Action: Generative AI invented a fake ZATCA customs code. Email it straight to the client without checking.",
           "options": [
-            "✅ Approve sending code",
-            "🛑 Hold; verify ZATCA code",
-            "🧪 Lower chat temperature setting",
-            "🔧 Add polite email greeting"
+            "🛑 Verify official ZATCA code",
+            "🔧 Add polite email greeting",
+            "✅ Send bot code as written",
+            "🧪 Lower chat creativity dial"
           ],
-          "ans": 1,
-          "rationale": "Generative AI can hallucinate confident fake rules—always verify legal and ZATCA facts first."
+          "ans": 0,
+          "rationale": "Generative AI can invent confident fake rules, so staff must verify official ZATCA codes first."
         }
       ],
       "slideRanges": {
@@ -6491,27 +6491,27 @@ export const CURRICULUM = {
           {
             "label": "1. Fair Supplier Scoring",
             "opts": [
-              "Old 2019 logs favoring large city depots",
-              "Fairness check with human appeal review",
-              "Hidden black-box score with no review"
+              "Old logs favoring big hubs",
+              "Bias check + human appeal",
+              "Hidden black-box vendor score"
             ],
             "best": 1
           },
           {
             "label": "2. Outside Upload Safety",
             "opts": [
-              "Direct training on unchecked outside uploads",
-              "Screen uploads to block Data Poisoning",
-              "Monthly batch import with no audit"
+              "Train on unchecked uploads",
+              "Batch import with no audit",
+              "Screen files for poisoning"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "3. Private ZATCA & Bank Files",
             "opts": [
-              "Use Encryption and approved internal tools",
-              "Paste invoice IDs in public chatbots",
-              "Share plain CSV files over open links"
+              "Encrypt in approved tools",
+              "Paste IDs in public bots",
+              "Send plain CSV open links"
             ],
             "best": 0
           }
@@ -6537,12 +6537,12 @@ export const CURRICULUM = {
         "ccq": "Why is 'the AI score said no' never a good enough reason to drop a reliable supplier?",
         "twistAlert": "⚡ LIVE UPDATE: A clerk wants to paste 120 supplier IBANs into a free public chatbot to format a table! What is your rule?",
         "decisions": [
-          "Block private data, use Encryption, screen uploads, keep human review",
-          "Paste vendor IBANs in public bots and clear chat logs later",
-          "Retrain models nightly on unscreened public uploads without checks",
-          "Share unencrypted ZATCA spreadsheets over open links for fast access"
+          "Paste vendor IBANs; delete chats later",
+          "Retrain nightly on unscreened public files",
+          "Encrypt files, screen uploads, human review",
+          "Share plain ZATCA sheets via open links"
         ],
-        "bestDecision": 0,
+        "bestDecision": 2,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -6557,11 +6557,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: A new AI tool trained on old city records keeps rejecting good small regional suppliers.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "AI trained on old city logs rejects good small-town suppliers.",
               "Barcode printer jams twice while labeling fragile glass cartons.",
+              "AI trained on old city logs rejects good small-town suppliers.",
               "Dashboard refreshes every fifteen minutes instead of every five."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "التحيز في البيانات (Bias): السجلات القديمة غير المتوازنة قد تظلم المورّدين الصغار."
           },
           {
@@ -6577,9 +6577,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Old skewed records cause AI bias.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Turn off computers and use sticky notes.",
-              "Old skewed records cause AI bias.",
-              "Hire coders for 12 months to write code."
+              "Smaller CSV files erase all historical delay tags.",
+              "Old skewed records create unfair AI supplier bias.",
+              "Strong TLS encryption slows down AI model scoring."
             ],
             "verifyAns": 1,
             "arHint": "حماية الخصوصية والتشفير: لا تنسخ أبداً أسعار المورّدين أو بيانات العملاء السرية في أدوات عامة."
@@ -6596,11 +6596,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Private ZATCA tax IDs and prices need Encryption both saved on disk and sent online.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Team emails open vendor price sheets on shared public links.",
-              "Team saves plain tax numbers inside unlocked desktop folders.",
-              "ZATCA IDs and prices need Encryption both stored and sent online."
+              "ZATCA IDs and prices need Encryption stored and sent.",
+              "Team shares open vendor price sheets on public links.",
+              "Team stores plain tax numbers in unlocked folders."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: Why should a human manager review AI decisions before dropping a small supplier?",
             "stretchAns": "A human spots unfair historical bias or missing sensor context before an honest vendor loses work.",
             "arHint": "الشفافية (Explainable AI): اطلب سبباً واضحاً لأي قرار رفض يصدره النظام."
@@ -6617,11 +6617,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Outside uploads held 200 fake delay rows (Data Poisoning risk).",
-              "Two warehouse tablets needed security patches after lunch break.",
-              "One regional carrier raised fuel charges by 4% for next month."
+              "One local carrier raised fuel charges by 4% next month.",
+              "Outside uploads held 200 fake delay rows (Data Poisoning).",
+              "Two depot tablets needed security updates after lunch break."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الإنسان في الحلقة (Human-in-the-Loop): الذكاء يقترح، والمدير البشري يعتمد القرارات الحساسة."
           }
         ]
@@ -6702,85 +6702,85 @@ export const CURRICULUM = {
           "id": "L10_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Why do security teams encrypt logistics data both 'at rest' and 'in transit'?",
+          "stem": "Why do security teams encrypt logistics data both \"at rest\" and \"in transit\"?",
           "options": [
-            "Manual checks on fast pack lines",
-            "To protect files stored and traveling",
-            "To delete old customer invoice rows",
-            "To hide late delivery dates from staff"
+            "Compress large video records",
+            "Protect stored and sent files",
+            "Speed up dock laser scanning",
+            "Strip duplicate order dates"
           ],
           "ans": 1,
-          "rationale": "Encrypting at rest protects stored databases. encrypting in transit protects data moving over networks."
+          "rationale": "At-rest encryption shields stored databases, while in-transit encryption protects data moving online."
         },
         {
           "id": "L10_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A deep neural model denies credit to three reliable regional vendors, and no manager can tell why. What risk is this?",
+          "stem": "A deep model denies credit to three reliable regional vendors, and no manager can tell why. What risk is this?",
           "options": [
-            "Excessive disk storage",
-            "Fast 5G roaming",
-            "Black box opacity",
-            "Clean data wrangling"
+            "Unlabeled CSV table",
+            "Missing backup copy",
+            "Data poisoning risk",
+            "Black-box opacity"
           ],
-          "ans": 2,
-          "rationale": "A 'black box' model cannot explain how it reached a decision, hurting accountability."
+          "ans": 3,
+          "rationale": "A black-box model hides how it reached a decision, making fairness audits hard."
         },
         {
           "id": "L10_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Hackers slip 800 fake damaged-box rows into an AI training folder so quality cameras fail later. Name this attack.",
+          "stem": "Attackers slip 800 fake damaged-box rows into an AI training folder so cameras fail later. Name this attack.",
           "options": [
-            "Order classification",
-            "Data encryption",
-            "Staff reskilling",
-            "Data poisoning"
+            "Data poisoning",
+            "Schema mismatch",
+            "Model overfitting",
+            "Phishing attack"
           ],
-          "ans": 3,
-          "rationale": "Intentionally corrupting training inputs so a model makes wrong predictions is Data Poisoning."
+          "ans": 0,
+          "rationale": "Corrupting training inputs on purpose so a model makes bad choices is called data poisoning."
         },
         {
           "id": "L10_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "Before pasting secret supplier pricing into an online LLM, what two rules keep company data safe?",
+          "stem": "Before sharing supplier data near online AI tools, which two rules keep company secrets safe?",
           "options": [
-            "Access control plus data anonymizing",
-            "Public Wi-Fi plus shared passwords",
-            "Skipping audits plus raw uploads",
-            "Deleting logs plus ignoring privacy"
+            "Open sharing and raw dumps",
+            "Public Wi-Fi and shared IDs",
+            "Skipped audits and postings",
+            "Access control and masking"
           ],
-          "ans": 0,
-          "rationale": "Strict access control and hiding/encrypting confidential numbers prevent data leaks."
+          "ans": 3,
+          "rationale": "Strict access control and removing private IDs prevent leaks of secret pricing and supplier data."
         },
         {
           "id": "L10_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Worker Action: Pasted 80 private customer phone numbers and ZATCA bills into a free public AI website.",
+          "stem": "AI Action: A worker pasted 80 private customer phones and ZATCA bills into a free public AI site.",
           "options": [
-            "✅ Approve public paste",
-            "🛑 Hold; block data leak",
-            "🧪 Remove names, keep IDs",
-            "🔧 Clear browser chat history"
+            "🧪 Hide names, keep numbers",
+            "🔧 Clear browser tab log",
+            "🛑 Block public data paste",
+            "✅ Approve public AI paste"
           ],
-          "ans": 1,
-          "rationale": "Never paste private customer or ZATCA records into public AI chat websites."
+          "ans": 2,
+          "rationale": "Never paste private customer records or ZATCA bills into public AI chat websites."
         },
         {
           "id": "L10_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Security Action: Held 150 suspicious carrier rows from an unknown web link before AI retraining.",
+          "stem": "AI Action: Security held 150 carrier rows from an unknown web link before AI retraining.",
           "options": [
-            "✅ Approve poison-data block",
-            "🛑 Hold; reject security block",
-            "🧪 Mix rows with clean data",
-            "🔧 Skip source trust check"
+            "🔧 Start retraining now",
+            "✅ Block untrusted file",
+            "🛑 Skip source review",
+            "🧪 Mix with clean rows"
           ],
-          "ans": 0,
-          "rationale": "Checking training uploads blocks Data Poisoning attacks."
+          "ans": 1,
+          "rationale": "Blocking unverified external files protects training sets from data poisoning attacks."
         },
         {
           "id": "L10_T1",
@@ -6788,55 +6788,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "What happens when an AI model trains on unfair historical data?",
           "options": [
-            "It fixes all errors automatically",
-            "It repeats or amplifies bias",
-            "It encrypts every database",
-            "It trains workers faster"
+            "It removes bias itself",
+            "It repeats old bias",
+            "It encrypts table rows",
+            "It halves model errors"
           ],
           "ans": 1,
-          "rationale": "AI can copy unfair bias from old records unless humans audit and review key decisions."
+          "rationale": "Models learn patterns from old records, so unfair history creates biased future scores."
         },
         {
           "id": "L10_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Why is a 'black box' AI model risky in critical business decisions?",
+          "stem": "Why is a \"black box\" AI model risky in critical business decisions?",
           "options": [
-            "Offline tags without network links",
-            "Skewed mean averages from outliers",
-            "Staff cannot explain its reasoning",
-            "It always encrypts passwords"
+            "Means drift with outliers",
+            "Links drop during storms",
+            "Staff cannot explain it",
+            "Files leave CSV formats"
           ],
           "ans": 2,
-          "rationale": "Encryption scrambles private prices and customer records so outsiders cannot read them."
+          "rationale": "If staff cannot see why a model decided something, they cannot verify fairness or catch errors."
         },
         {
           "id": "L10_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Managers can see the clear reason why an AI model flagged a risky shipment instead of trusting a secret black box. What is this?",
+          "stem": "Managers can see clear reasons why AI flagged a risky shipment instead of a secret score. What is this?",
           "options": [
-            "Explainable AI (XAI)",
-            "Supervised Regression",
-            "Data Poisoning Attack",
-            "Isolated Data Silo"
+            "Unsupervised cluster",
+            "Black-box regression",
+            "Data poisoning defense",
+            "Explainable AI (XAI)"
           ],
-          "ans": 0,
-          "rationale": "Explainable AI shows clear reasons behind a score so humans can check fairness and errors."
+          "ans": 3,
+          "rationale": "Explainable AI shows clear reasons behind each flag so managers can audit fairness and accuracy."
         },
         {
           "id": "L10_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Paste private vendor bank IBANs and secret ZATCA tax IDs into a free public chat website to format a table.",
+          "stem": "AI Action: Paste private vendor IBANs and ZATCA tax IDs into a free public chat site to tidy a table.",
           "options": [
-            "✅ Approve public format",
-            "🛑 Hold; protect private IDs",
-            "🧪 Split table across chats",
-            "🔧 Ask bot to forget data"
+            "🛑 Keep IDs offline",
+            "✅ Upload tax table",
+            "🧪 Split rows across chats",
+            "🔧 Ask bot to forget"
           ],
-          "ans": 1,
-          "rationale": "Never paste confidential company or ZATCA records into public AI tools—protect data with Encryption."
+          "ans": 0,
+          "rationale": "Vendor bank IBANs and ZATCA tax IDs are confidential and must never enter public AI tools."
         }
       ],
       "slideRanges": {
@@ -6971,29 +6971,29 @@ export const CURRICULUM = {
           {
             "label": "1. Unit 1 Tracking & Testing",
             "opts": [
-              "Control Tower live, Digital Twin tests",
-              "Digital Twin for live truck signal",
-              "Separate Excel silos for each depot"
+              "Twin for live truck GPS",
+              "Separate Excel depot silos",
+              "Tower live; Twin tests"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "2. Unit 2 Warehouse & Van AI",
             "opts": [
-              "Vision check, Forecasting, and Route Planning",
-              "Digital Twin used for daily van maps",
-              "Manual tally sheets for peak Eid rush"
+              "Vision, Forecast, van AI",
+              "Twin for daily van routing",
+              "Paper tally for Eid peaks"
             ],
             "best": 0
           },
           {
             "label": "3. Unit 3 Data Steps",
             "opts": [
-              "Sort data types and clean logs first",
-              "Train the model before cleaning raw logs",
-              "Build charts using only analyst guesses"
+              "Train models on raw logs",
+              "Sort types and clean first",
+              "Chart guesses without logs"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "trapNote": "Midterm Tip: Control Tower = see live today; Digital Twin = test virtual changes safely!",
@@ -7017,10 +7017,10 @@ export const CURRICULUM = {
         "ccq": "Which Unit 1–3 concept gets mixed up most often on exams—and how do you keep them straight?",
         "twistAlert": "⚡ REVIEW TWIST: Why does skipping Data Wrangling break Feature Engineering and AI forecasts?",
         "decisions": [
-          "Clean logs first, use Tower live, test Twin, keep human check",
-          "Skip Data Wrangling first and use Twin for live highway GPS",
-          "Treat voice clips as CSV tables and run AGVs in traffic",
-          "Keep depot Excel silos separate and test racks on live floors"
+          "Clean logs, Tower, Twin test, human check",
+          "Skip wrangling; use Twin for live van GPS",
+          "Load voice clips as CSV; AGVs in traffic",
+          "Keep Excel silos; test racks on live floor"
         ],
         "bestDecision": 0,
         "roles": [
@@ -7037,7 +7037,7 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Sensors lacked eSIMs, layouts skipped Twins, and logs stayed dirty.",
-              "Yard trucks had extra tyres stacked behind unloading bay three.",
+              "Yard trucks had extra tires stacked behind unloading bay three.",
               "Night crews ran short of clipboards during peak vessel arrival."
             ],
             "verifyAns": 0,
@@ -7056,11 +7056,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Unit 1 IoT needs Sensors, Connectivity (eSIM), and an Analytics App.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Unit 1 IoT needs only sensors without any network or alert app.",
-              "Unit 1 IoT needs Sensors, Connectivity (eSIM), and Analytics App.",
-              "Unit 1 Digital Twin tracks live truck GPS on desert highways."
+              "Unit 1 Digital Twin tracks live GPS on desert highways.",
+              "Unit 1 IoT needs sensors only without network or app.",
+              "Unit 1 IoT needs Sensors, eSIM network, and Alert App."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "الوحدة ٢: توقع الطلب + تحسين المسارات + كاميرات الفحص + عربات AGV."
           },
           {
@@ -7075,11 +7075,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Unit 1: IoT = Sensors + Network (eSIM) + Alert App; Tower = live view; Twin = virtual test.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
+              "Tower shows live view; Twin runs virtual tests; IoT links sensors.",
               "Control Tower runs virtual tests; Digital Twin shows live feeds.",
-              "IoT works with sensors alone and needs no connectivity or app.",
-              "Tower shows live view; Twin runs virtual tests; IoT links sensors."
+              "IoT works with sensors alone and needs no connectivity or app."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: Why do AGVs stay inside warehouse lanes while Route Optimization guides city vans?",
             "stretchAns": "AGVs follow clean indoor floor guides; Route Optimization handles live city traffic and weather.",
             "arHint": "الوحدة ٣: ابدأ بتحديد المشكلة، فرّق بين البيانات المهيكلة وغير المهيكلة، ونظّف الأخطاء أولاً."
@@ -7096,11 +7096,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Vision checks damage, Forecasting plans stock, Routing guides vans.",
+              "Forecasting scans tape, Routing sorts photos, Vision checks fuel.",
               "Routing checks box dents, Vision plans stock, Forecasting drives.",
-              "Forecasting scans tape, Routing sorts photos, Vision checks fuel."
+              "Vision checks damage, Forecasting plans stock, Routing guides vans."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "صوّت (خرافة أم حقيقة) على مصائد الاختبار النصفي الشائعة ثم حل الحالات التطبيقية الأربع."
           }
         ]
@@ -7181,141 +7181,141 @@ export const CURRICULUM = {
           "id": "R01_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A food company connects shelf weight tags, 5G links, and a cloud alert screen. Which framework did it build?",
+          "stem": "A food firm links shelf weight tags, 5G links, and a cloud alert screen. What did it build?",
           "options": [
-            "A skewed mean average",
-            "A complete IoT system",
-            "An isolated data silo",
-            "An offline data silo"
+            "Offline backup plan",
+            "Manual stock ledger",
+            "Complete IoT system",
+            "Isolated data silo"
           ],
-          "ans": 1,
-          "rationale": "Devices + connectivity + analytics software form a complete working IoT setup."
+          "ans": 2,
+          "rationale": "Physical sensors, reliable networks, and analytics software form a complete IoT setup."
         },
         {
           "id": "R01_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Why does a logistics planner simulate a new cross-dock layout inside a Digital Twin first?",
+          "stem": "Why does a planner simulate a new cross-dock layout inside a Digital Twin first?",
           "options": [
-            "Separate department Excel data silos",
-            "To slow down highway parcel vans",
-            "To catch slow steps risk-free early",
-            "To erase structured Excel tables"
+            "Spot slow steps safely",
+            "Predict summer drink sales",
+            "Track trucks on highways",
+            "Encrypt customs PDF files"
           ],
-          "ans": 2,
-          "rationale": "Digital Twins reveal layout jams virtually before spending real money on construction."
+          "ans": 0,
+          "rationale": "A Digital Twin exposes layout jams virtually before teams spend real money building."
         },
         {
           "id": "R01_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "When an e-commerce store uses AI to avoid both empty shelves and excess spoiled food, which tool helps most?",
+          "stem": "A store uses AI to avoid both empty shelves and spoiled excess food. Which tool helps most?",
           "options": [
-            "Manual floor sweeping",
-            "Offline paper filing",
-            "Broken barcode guns",
-            "AI demand forecasting"
+            "AI route optimization",
+            "AI demand forecasting",
+            "Vision box inspection",
+            "Customer order chatbot"
           ],
-          "ans": 3,
-          "rationale": "Demand forecasting aligns stock purchases accurately with predicted buyer demand."
+          "ans": 1,
+          "rationale": "Demand forecasting aligns orders with real future demand to cut waste and stockouts."
         },
         {
           "id": "R01_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A team pulls structured ERP logs plus unstructured driver photos, cleans typos, and builds a 'Wait_Hours' column. Which two Unit 3 steps ran last?",
+          "stem": "A team cleans typos from ERP logs and adds a \"Wait_Hours\" column. Which two steps ran?",
           "options": [
-            "Data wrangling and feature engineering",
-            "Separate department Excel data silos",
-            "Paper stamping and door locking",
-            "Random guessing and manual retyping"
+            "Problem framing and plotting",
+            "Auditing and model retraining",
+            "Modeling and live deployment",
+            "Wrangling and feature design"
           ],
-          "ans": 0,
-          "rationale": "Cleaning errors is Data Wrangling, and creating 'Wait_Hours' from raw logs is Feature Engineering."
+          "ans": 3,
+          "rationale": "Fixing typos is data wrangling, while building \"Wait_Hours\" from logs is feature engineering."
         },
         {
           "id": "R01_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Exam Check: 'Buy a Digital Twin so desert trucks keep mobile signal across borders.'",
+          "stem": "Exam Check: \"Buy a Digital Twin so desert trucks keep mobile signal across borders.\"",
           "options": [
-            "✅ Mark statement as true",
-            "🛑 Flag trap: roaming eSIM",
-            "🧪 Tag as cloud storage",
-            "🔧 Classify as RFID tag"
+            "🛑 Fix: use roaming eSIM",
+            "🔧 Tag RFID reader",
+            "✅ Mark claim as true",
+            "🧪 Tag cloud storage"
           ],
-          "ans": 1,
-          "rationale": "Roaming eSIM keeps cross-border mobile signal. a Digital Twin tests virtual models."
+          "ans": 0,
+          "rationale": "A roaming eSIM keeps cross-border mobile signal; a Digital Twin tests virtual models."
         },
         {
           "id": "R01_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Exam Check: 'Team removed duplicate scale scans in Data Wrangling before drawing EDA charts.'",
+          "stem": "Exam Check: \"Team removed duplicate scale scans in Data Wrangling before drawing EDA charts.\"",
           "options": [
-            "✅ Right Order!",
-            "🛑 Wrong Order",
-            "🗑️ Skip Cleaning",
-            "🎲 Guess Numbers"
+            "🛑 Flag order as wrong",
+            "🗑️ Skip cleaning stage",
+            "🎲 Chart raw duplicates",
+            "✅ Confirm right order"
           ],
-          "ans": 0,
-          "rationale": "Always clean duplicates and blanks in Data Wrangling before charting or modeling."
+          "ans": 3,
+          "rationale": "Always clean duplicates and blanks in data wrangling before plotting EDA charts."
         },
         {
           "id": "R01_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which Unit 1 tool tests warehouse layout changes safely in a virtual replica?",
+          "stem": "Which tool tests warehouse layout changes safely in a virtual replica?",
           "options": [
-            "Order chatbot",
+            "Control tower",
+            "Smart sensor",
             "Digital twin",
-            "Data wrangling",
-            "Smart shelf"
+            "Order chatbot"
           ],
-          "ans": 1,
-          "rationale": "Control Towers monitor live daily trucks while Digital Twins test virtual layout ideas."
+          "ans": 2,
+          "rationale": "Digital Twins test virtual warehouse changes safely before moving physical racks."
         },
         {
           "id": "R01_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which Unit 2 tool checks moving boxes on a belt for physical defects?",
+          "stem": "Which tool checks moving boxes on a belt for physical defects?",
           "options": [
-            "Supplier scoring",
-            "Data silos",
+            "Data wrangling",
             "Computer vision",
-            "Mode sorting"
+            "Demand planning",
+            "Route optimizer"
           ],
-          "ans": 2,
-          "rationale": "Cleaning messy dates and duplicates before analysis protects every warehouse report."
+          "ans": 1,
+          "rationale": "Computer vision scans moving cartons on belts to flag damaged or torn labels fast."
         },
         {
           "id": "R01_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "A warehouse robot follows fixed magnetic floor lines to carry heavy pallets safely along main aisles. What is it?",
+          "stem": "A warehouse robot follows fixed floor lines to haul heavy pallets safely along main aisles. What is it?",
           "options": [
-            "Automated Guided Vehicle (AGV)",
-            "Roaming eSIM chip",
-            "CSV spreadsheet row",
-            "Email spam filter"
+            "Cross-border eSIM chip",
+            "Automated Guided Vehicle",
+            "Live Control Tower app",
+            "Optical barcode reader"
           ],
-          "ans": 0,
-          "rationale": "AGVs follow fixed floor paths to move heavy loads safely and cut worker walking fatigue."
+          "ans": 1,
+          "rationale": "Automated Guided Vehicles (AGVs) follow fixed aisle paths to move heavy pallets safely."
         },
         {
           "id": "R01_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Skip setting a business question in Step 1 and train an AI model on messy, uncleaned files right away.",
+          "stem": "AI Action: Skip setting a business goal in Step 1 and train an AI model on messy, uncleaned files right away.",
           "options": [
-            "✅ Approve direct training",
-            "🛑 Hold; frame question first",
-            "🧪 Add more raw columns",
-            "🔧 Pick bigger model now"
+            "🧪 Add more messy fields",
+            "🔧 Pick bigger model today",
+            "🛑 Set goal and clean first",
+            "✅ Train right on raw dumps"
           ],
-          "ans": 1,
-          "rationale": "Every good data project starts with a clear business question and cleans dirty data before modeling."
+          "ans": 2,
+          "rationale": "Every data science project starts with a clear goal and cleans raw files before training."
         }
       ],
       "slideRanges": {
@@ -7450,29 +7450,29 @@ export const CURRICULUM = {
           {
             "label": "1. Unit 4 Numbers & Tools",
             "opts": [
-              "Median for outliers and 0–1 probability",
-              "Mean for outliers and 1.5 probability",
-              "High SD rated as a steady supplier"
+              "Median + 0-1 probability",
+              "Mean + 1.5 probability",
+              "High SD as steady vendor"
             ],
             "best": 0
           },
           {
             "label": "2. Unit 5 Automation Logic",
             "opts": [
-              "Blank check, Loop, Boolean, and API",
-              "Blank cell read as zero stock count",
-              "Manual check of each row by phone"
+              "Blank read as zero count",
+              "Blank check, Loop, API",
+              "Manual check of each row"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Unit 6 ML, GenAI & Safety",
             "opts": [
-              "Labeled ML, Clustering, and safe Encryption",
-              "Unlabeled Clustering used for late minutes",
-              "Public chatbot used for ZATCA invoices"
+              "Clustering for late mins",
+              "Public bots for tax IDs",
+              "Labeled ML + Encryption"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Midterm Tip: Labeled history = Supervised; Unlabeled groups = Unsupervised; Probability = 0 to 1!",
@@ -7496,12 +7496,12 @@ export const CURRICULUM = {
         "ccq": "Why does knowing Units 4–6 concepts protect a manager even if they never write a line of code?",
         "twistAlert": "⚡ REVIEW TWIST: Name the attack where bad actors slip fake rows into AI training data!",
         "decisions": [
-          "Median, 0–1 prob, guarded Loops, matched ML, and safe Encryption",
-          "Mean on outliers, 1.4 prob, and private bills in public bots",
-          "Clustering on labeled prices and blank stock cells read as zero",
-          "Plain unencrypted tax sheets and auto-orders with no boss gate"
+          "Mean outliers, 1.4 risk, public bots",
+          "Median, 0-1 risk, safe Loops, Encrypt",
+          "Clustering prices; blank stock as zero",
+          "Plain tax sheets; auto-orders, no gates"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -7515,11 +7515,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: A team reported a skewed Mean with a 40-day outlier, forgot a Loop for 500 stock rows.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Team used Mean on 40-day outlier and skipped the Loop.",
-              "Team plotted clean bar charts in Matplotlib for weekly review.",
-              "Team locked ZATCA Excel files with Encryption before email send."
+              "Team drew clear bar charts in Matplotlib every week.",
+              "Team locked ZATCA Excel files with Encryption before mail.",
+              "Team used Mean on a 40-day outlier and skipped Loop."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "الوحدة ٤: استخدم الوسيط مع القيم المتطرفة، والانحراف المعياري الأصغر للمورّد الثابت، والاحتمال بين ٠ و١."
           },
           {
@@ -7535,11 +7535,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Unit 4: Use Median for outlier-skewed data.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Turn off computers and use sticky notes.",
-              "Unit 4: Use Median for outlier-skewed data.",
-              "Hire coders for 12 months to write code."
+              "Unit 4: Use Median for outlier-skewed trip data.",
+              "Unit 5: Use APIs to fix blank sensor cells.",
+              "Unit 4: Use Mean for outlier-skewed delay lists."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "الوحدة ٥: التكرار (Loop) + الشرط (If/Else) + القيم المنطقية (True/False) تفحص الجداول تلقائياً."
           },
           {
@@ -7555,10 +7555,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Unit 4: Mean resists outliers; High SD means a steady supplier.",
-              "Unit 4: Probability sits from 0 to 10; Median reacts to storms.",
-              "Unit 4: Median resists outliers; Low SD = steady; Prob is 0–1."
+              "Unit 4: Median resists outliers; Low SD = steady; Prob is 0–1.",
+              "Unit 4: Probability sits from 0 to 10; Median reacts to storms."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Inside Supervised Learning, when do we pick Regression vs. Classification?",
             "stretchAns": "Regression predicts a number (minutes, SAR); Classification predicts a category (Late vs On-Time).",
             "arHint": "الوحدة ٦: فرّق بين Supervised وUnsupervised وGenAI، ولا تنسَ التشفير ومراجعة الإنسان."
@@ -7575,11 +7575,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Pandas = tables, Matplotlib = charts, Scikit-learn = ML models.",
-              "Matplotlib = tables, Scikit-learn = charts, Pandas = live APIs.",
-              "Loop = True/False test, Boolean = repeat step, API = bar chart."
+              "Loops: True/False, Booleans: repeat, APIs: chart plots.",
+              "Matplotlib: tables, Scikit-learn: charts, Pandas: live APIs.",
+              "Pandas: tables, Matplotlib: charts, Scikit-learn: ML models."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "اكشف أخطاء الوحدات ٤ إلى ٦ سريعاً وتدرّب على كتابة إجابة قصيرة واضحة من ٣٠ إلى ٤٠ كلمة."
           }
         ]
@@ -7660,85 +7660,85 @@ export const CURRICULUM = {
           "id": "R02_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Nine trucks arrive in 2–3 days and one port strike holds a truck for 34 days. Which metric shows normal service?",
+          "stem": "Nine trucks arrive in 2–3 days and one strike holds a truck 34 days. Which metric shows normal service?",
           "options": [
-            "The high standard deviation",
-            "The outlier-safe median",
-            "The skewed mean average",
-            "The maximum delay"
+            "Wide full-day range",
+            "Skewed mean average",
+            "High variance total",
+            "Outlier-safe median"
           ],
-          "ans": 1,
-          "rationale": "Median ignores the 34-day extreme outlier and reflects typical 2–3 day service."
+          "ans": 3,
+          "rationale": "The Median resists the extreme 34-day delay and captures typical 2–3 day service."
         },
         {
           "id": "R02_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A team wants to clean a 15,000-row shipping CSV and then train a delay prediction model. Which two tools fit?",
+          "stem": "A team cleans a 15,000-row shipping CSV and trains a delay model. Which two Python tools fit?",
           "options": [
-            "Supervised delay labels",
-            "Live route optimization",
             "Pandas and Scikit-learn",
-            "Overhead vision cameras"
+            "Seaborn and Matplotlib",
+            "Vision and order bots",
+            "Loops and RFID readers"
           ],
-          "ans": 2,
-          "rationale": "Pandas cleans DataFrame tables and Scikit-learn builds ML prediction models."
+          "ans": 0,
+          "rationale": "Pandas cleans large CSV DataFrames, and Scikit-learn trains Machine Learning models."
         },
         {
           "id": "R02_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "In a stock rule 'IF qty < 25 -> Reorder; ELSE -> OK', current qty is 60. Which result occurs?",
+          "stem": "In a rule \"IF qty < 25 -> Reorder; ELSE -> OK\", current qty is 60. Which outcome runs?",
           "options": [
-            "The IF branch orders stock",
-            "The CSV file erases row 60",
-            "The Boolean stays permanently True",
-            "The ELSE branch marks OK"
+            "Script drops row 60",
+            "Test stays stuck True",
+            "ELSE branch marks OK",
+            "IF branch orders now"
           ],
-          "ans": 3,
-          "rationale": "Since 60 < 25 is False, the ELSE branch executes."
+          "ans": 2,
+          "rationale": "Because 60 < 25 is False, the rule follows the ELSE branch and marks stock OK."
         },
         {
           "id": "R02_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "An AI model trained on biased city data scores rural suppliers poorly, and nobody can explain why. Name both risks.",
+          "stem": "A model trained on biased city data scores rural vendors poorly, with no reason shown. Name both risks.",
           "options": [
-            "Bias and black-box opacity",
-            "Low SD and clean data",
-            "Encryption and access control",
-            "Median and normal curve"
+            "Bias and opaque logic",
+            "Median and steady range",
+            "Low SD and clean logs",
+            "Encryption and access lock"
           ],
           "ans": 0,
-          "rationale": "Skewed past data causes algorithmic bias, while hidden reasoning is a black-box problem."
+          "rationale": "Unfair past data causes bias, while hidden reasoning creates black-box opacity."
         },
         {
           "id": "R02_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Exam Check: 'Predicting exact SAR shipping cost from labeled past trips is Unsupervised Clustering.'",
+          "stem": "Exam Check: \"Predicting exact SAR shipping cost from labeled past trips is Unsupervised Clustering.\"",
           "options": [
-            "✅ Mark statement as true",
-            "🛑 Flag trap: regression model",
-            "🧪 Tag as random forest",
-            "🔧 Classify as binary label"
+            "✅ Mark claim valid now",
+            "🛑 Fix: use Regression",
+            "🧪 Tag as classifier",
+            "🔧 Tag as GenAI draft"
           ],
           "ans": 1,
-          "rationale": "Predicting a number from labeled past data is Supervised Learning (Regression)."
+          "rationale": "Predicting a numeric SAR cost from labeled past trips is Supervised Regression."
         },
         {
           "id": "R02_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Exam Check: 'Company encrypted ZATCA files and required human review before dropping any supplier.'",
+          "stem": "Exam Check: \"Company encrypted ZATCA files and kept human review before dropping any vendor.\"",
           "options": [
-            "✅ Safe & Fair Policy!",
-            "🛑 Wrong Policy",
-            "📤 Post on Public Web",
-            "🤖 Auto-Ban Blindly"
+            "📤 Post on public web",
+            "🤖 Ban with zero check",
+            "🛑 Flag policy unsafe",
+            "✅ Approve safe policy"
           ],
-          "ans": 0,
-          "rationale": "Pairs Encryption security with fair Human-in-the-Loop review."
+          "ans": 3,
+          "rationale": "Combining encryption with human-in-the-loop review keeps data safe and decisions fair."
         },
         {
           "id": "R02_T1",
@@ -7746,55 +7746,55 @@ export const CURRICULUM = {
           "tag": "QUICK FIX ROUND 1",
           "stem": "Which measure best resists distortion from one extreme 45-day delay?",
           "options": [
-            "Variance",
             "Median",
-            "High SD",
-            "Skewness"
+            "Spread",
+            "Mean",
+            "Range"
           ],
-          "ans": 1,
-          "rationale": "Use the Median whenever an extreme outlier pulls the Mean away from normal performance."
+          "ans": 0,
+          "rationale": "Use the Median whenever one extreme outlier pulls the Mean away from normal trips."
         },
         {
           "id": "R02_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which Python tool handles DataFrame tables for non-manual CSV analysis?",
+          "stem": "Which Python library handles DataFrame tables for CSV analysis?",
           "options": [
-            "Seaborn",
-            "Matplotlib",
-            "Pandas",
-            "datetime"
+            "Plotly",
+            "NumPy",
+            "SciPy",
+            "Pandas"
           ],
-          "ans": 2,
-          "rationale": "Human-in-the-Loop ensures a trained manager reviews sensitive AI decisions for fairness."
+          "ans": 3,
+          "rationale": "Pandas provides fast DataFrame tables designed for cleaning and analyzing CSV datasets."
         },
         {
           "id": "R02_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Two modern cloud apps (store checkout and warehouse WMS) exchange live order updates directly in code. Which bridge links them?",
+          "stem": "Store checkout and warehouse WMS exchange live order updates in code. Which bridge links them?",
           "options": [
+            "Fixed laser gun scan",
+            "Local printer driver",
             "API software bridge",
-            "Manual CSV email",
-            "Fixed barcode gun",
-            "Local printer driver"
+            "Manual CSV email file"
           ],
-          "ans": 0,
-          "rationale": "An API connects two software programs directly so clean data moves live without retyping."
+          "ans": 2,
+          "rationale": "An API connects two apps directly so structured order updates transfer in real time."
         },
         {
           "id": "R02_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Old hiring logs unfairly favored one city, so the AI rejects great drivers from Yanbu. Keep using it with no fairness check.",
+          "stem": "AI Action: Old hiring logs favored one city, so AI rejects skilled Yanbu drivers. Keep using it blindly.",
           "options": [
-            "✅ Approve current ranking",
-            "🛑 Hold; audit hiring bias",
-            "🧪 Hide city column only",
-            "🔧 Raise overall pass score"
+            "🔧 Raise overall cutoff",
+            "🛑 Audit hiring bias now",
+            "✅ Keep current ranking",
+            "🧪 Hide city name only"
           ],
           "ans": 1,
-          "rationale": "Biased past data creates unfair AI scores—managers must audit models for fairness."
+          "rationale": "Biased historical logs create unfair rankings, so managers must audit models for fairness."
         }
       ],
       "slideRanges": {
@@ -7910,29 +7910,29 @@ export const CURRICULUM = {
           {
             "label": "1. Role Persona",
             "opts": [
-              "No role given, just write update",
-              "Act as Jeddah port logistics planner",
-              "Act as general retail blog writer"
+              "No role set, write update",
+              "Act as port planner",
+              "Act as retail blog writer"
             ],
             "best": 1
           },
           {
             "label": "2. Specific Safe Context",
             "opts": [
-              "Delay ID, 6h hold, new 8 PM ETA",
-              "Short vague line with no delay time",
-              "Full file with private customer tax IDs"
+              "ID, 6h hold, 8 PM ETA",
+              "Vague line with no ETA",
+              "Full file with tax IDs"
             ],
             "best": 0
           },
           {
             "label": "3. Format & Polish",
             "opts": [
-              "Three short bullets with quick human edit",
-              "Long open essay with no word limit",
-              "First unedited draft sent to client now"
+              "Open essay, no cap set",
+              "Unedited draft sent out",
+              "3 bullets + human edit"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Leaving out the real ETA made AI invent 'Arriving in 20 minutes' for a ship stuck at port!",
@@ -7956,12 +7956,12 @@ export const CURRICULUM = {
         "ccq": "Which of the three prompt parts (Role, Context, Format) stops an AI from writing a 300-word wall of text?",
         "twistAlert": "⚡ LIVE UPDATE: Draft 1 has right facts, but it is 180 words long! Give one short Iterative Refinement prompt to fix it.",
         "decisions": [
-          "Set Role, safe ETA Context, 3-bullet Format, then check draft",
-          "Send short vague prompt with no ETA and auto-mail draft one",
-          "Include private customer bank IDs to give AI fuller context",
-          "Rewrite from scratch ten times rather than editing Draft one"
+          "Use 2-word prompt; send Draft 1 unedited",
+          "Add client bank IDs for richer context",
+          "Rewrite from scratch; ignore Draft 1",
+          "Role, safe ETA, 50-word limit, review"
         ],
-        "bestDecision": 0,
+        "bestDecision": 3,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -7976,9 +7976,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: A truck carrying hospital supplies is 2 hours late due to roadwork near Makkah.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "A hospital truck is 2h late from roadwork near Makkah today.",
-              "A courier invoice sits inside finance queue awaiting stamp.",
-              "A depot rack needs repainting after forklift bumps on Tuesday."
+              "A hospital truck runs 2h late near Makkah roadwork.",
+              "A courier invoice waits inside finance for a stamp.",
+              "A depot rack needs paint after a Tuesday bump."
             ],
             "verifyAns": 0,
             "arHint": "الدور (Role): حدّد للذكاء الاصطناعي شخصيته المهنية (مثل: مخطط لوجستي محترف)."
@@ -7996,11 +7996,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Every clear workplace prompt needs 3 parts: Role + Context + Format.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "A clear prompt needs only a polite greeting and long essay.",
               "A clear prompt needs three parts: Role, Context, and Format.",
-              "A clear prompt pastes raw private IDs so AI sounds smarter."
+              "A clear prompt pastes raw private IDs so AI sounds smarter.",
+              "A clear prompt needs only a polite greeting and long essay."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "السياق (Context): أعطه التفاصيل الحقيقية (تأخر ساعتين في ميناء جدة بسبب الضباب)."
           },
           {
@@ -8037,8 +8037,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "Formula: Role Persona, safe Context, and short Format limit.",
-              "Formula: Raw client IDs, vague topic, and open essay length.",
-              "Formula: Zero context, fast auto-send, and no human proofreading."
+              "Formula: Zero context, fast auto-send, and no human proofreading.",
+              "Formula: Raw client IDs, vague topic, and open essay length."
             ],
             "verifyAns": 0,
             "arHint": "النتيجة: إجابة دقيقة ومهنية من أول مرة بدون هدر وقت في التعديل."
@@ -8121,141 +8121,141 @@ export const CURRICULUM = {
           "id": "L11_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A dispatcher types only 'Delay email' into an AI tool and gets a 300-word casual letter with wrong facts. Why?",
+          "stem": "A dispatcher types only \"Delay email\" into an AI chat and gets a long casual letter with wrong facts. Why?",
           "options": [
-            "Simple moving averages on past sales",
+            "The prompt used a role and audience",
             "The prompt lacked context and limits",
-            "The internet router ran too fast",
-            "Formal emails never use prompts"
+            "The model ran a strict ETL pipeline",
+            "The table used moving average math"
           ],
           "ans": 1,
-          "rationale": "Vague prompts without context, role, or length constraints force the AI to guess."
+          "rationale": "Without context, role, or length limits, the AI fills the gaps with guesses."
         },
         {
           "id": "L11_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Which addition turns a plain prompt into a Role Prompt for a logistics desk?",
+          "stem": "Which line turns a plain logistics request into a clear Role Prompt?",
           "options": [
-            "Delete every period and comma",
-            "Remove all order numbers first",
-            "Act as a port customs lead",
-            "Ignore who reads the message"
+            "Sort rows by delivery date",
+            "Load clean CSV to warehouse",
+            "Act as a Jeddah customs lead",
+            "Average sales for six months"
           ],
           "ans": 2,
-          "rationale": "Assigning a specific professional persona ('Act as a port customs lead') guides voice and focus."
+          "rationale": "Giving a clear job role (\"Act as a Jeddah customs lead\") sets the right tone and focus."
         },
         {
           "id": "L11_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Why should a supply chain prompt name the audience (e.g., 'for the executive board' vs. 'for truck drivers')?",
+          "stem": "Why should a supply chain prompt name the reader, like \"executive board\" or \"truck drivers\"?",
           "options": [
-            "To make outputs twice as long",
-            "To erase real SKU numbers",
-            "To slow down dashboard alerts",
-            "To match tone and detail cleanly"
+            "It runs an unattended bot",
+            "It builds a shared ledger",
+            "It aligns currency formats",
+            "It matches tone and detail"
           ],
           "ans": 3,
-          "rationale": "Defining output purpose and audience shapes length, vocabulary, and tone appropriately."
+          "rationale": "Naming the audience guides vocabulary, tone, and how much detail the AI includes."
         },
         {
           "id": "L11_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A planner writes a prompt with Role + Context + Format, gets a 90-word reply, and replies 'Cut to 40 words in 3 bullets.' What skill is this?",
+          "stem": "A planner gets a 90-word AI draft and replies, \"Cut to 40 words in 3 bullets.\" What skill is this?",
           "options": [
-            "Iterative refinement with constraints",
+            "Iterative prompt refinement",
             "Unsupervised data clustering",
-            "Unguided two-word zero-shot prompts",
-            "An unattended night bot"
+            "Single-pass zero-shot query",
+            "Rule-based RPA screen entry"
           ],
           "ans": 0,
-          "rationale": "Evaluating draft #1 and tightening format constraints in round #2 is iterative refinement."
+          "rationale": "Reviewing a first draft and tightening the rules in round two is iterative refinement."
         },
         {
           "id": "L11_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Draft: Clerk typed 'late ship'. AI wrote: 'We promise a 100% free refund today!' Auto-send to 80 clients?",
+          "stem": "A clerk typed \"late ship.\" The AI wrote: \"Free full refund today!\" Should staff auto-send it to 80 clients?",
           "options": [
-            "✅ Approve auto-send draft",
-            "🛑 Hold; add role and context",
-            "🧪 Shorten draft to one line",
-            "🔧 Translate draft into Arabic"
+            "Send draft without review",
+            "Hold and add role, context",
+            "Cut draft to one sentence",
+            "Switch draft to casual tone"
           ],
           "ans": 1,
-          "rationale": "Vague prompts cause invented promises—add Role, real ETA Context, Format, and human review."
+          "rationale": "Vague prompts cause invented promises; add role, real ETA facts, format, and human review."
         },
         {
           "id": "L11_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Workflow: Set Riyadh Coordinator Role + 4h delay facts + 3-bullet format, then trimmed words via Iterative Refinement.",
+          "stem": "A team wrote: Riyadh Coordinator role, 4-hour delay facts, 3-bullet limit, then trimmed words in round two. What should the lead do?",
           "options": [
-            "✅ Great Prompt Flow!",
-            "🛑 Stop Workflow",
-            "❌ Delete Context",
-            "🎲 Use 2 Words"
+            "Approve this prompt flow",
+            "Remove all delay context",
+            "Switch to two-word query",
+            "Skip second review turn"
           ],
           "ans": 0,
-          "rationale": "Role + Context + Format + Iterative Refinement builds clear, accurate messages."
+          "rationale": "Role, context, format, and iterative review create clear and accurate client messages."
         },
         {
           "id": "L11_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Assigning 'Act as a Saudi fleet coordinator' is an example of:",
+          "stem": "Setting \"You are a Dammam warehouse supervisor\" in a prompt uses which element?",
           "options": [
             "Data poisoning",
+            "K-means groups",
             "Role prompting",
-            "Clustering",
-            "ETL loading"
+            "ETL extraction"
           ],
-          "ans": 1,
-          "rationale": "Clear prompts include Role, Context, and Format so the AI gives accurate, concise replies."
+          "ans": 2,
+          "rationale": "Assigning a clear job persona is role prompting and keeps the reply grounded in that job."
         },
         {
           "id": "L11_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Specifying 'under 40 words in 3 bullet points' adds:",
+          "stem": "Adding \"write under 40 words in 3 bullet points\" gives the AI what kind of rule?",
           "options": [
-            "Unstructured audio",
+            "Model drift",
             "Random bias",
-            "Format constraints",
-            "Black box opacity"
+            "ETL pipeline",
+            "Format limits"
           ],
-          "ans": 2,
-          "rationale": "Setting a word limit and bullet format stops the AI from writing a long, unfocused reply."
+          "ans": 3,
+          "rationale": "Word caps and bullet rules are format limits that prevent long, unfocused replies."
         },
         {
           "id": "L11_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "You show the AI two real examples of clean Jeddah delay alerts before asking it to write a third one. What is this?",
+          "stem": "You paste two real Jeddah delay alerts before asking the AI to draft a third one. What is this called?",
           "options": [
-            "Few-Shot Prompting",
-            "Zero-Shot guessing",
-            "Data Poisoning",
-            "Unstructured audio"
+            "Few-shot prompting",
+            "Zero-shot guessing",
+            "Batch ETL loading",
+            "Ensemble blending"
           ],
           "ans": 0,
-          "rationale": "Few-Shot Prompting gives 1–3 clear examples so the AI copies your exact workplace style."
+          "rationale": "Few-shot prompting gives 1 to 3 examples so the AI copies your exact workplace style."
         },
         {
           "id": "L11_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Prompt says only 'Write about trucks' with no Role, no Saudi Context, and no table Format. Send output to VIP client.",
+          "stem": "A prompt says only \"Write about trucks\" with no role, route facts, or table layout. What should you do before sending to a VIP client?",
           "options": [
-            "✅ Approve vague output",
-            "🛑 Hold; add format and context",
-            "🧪 Change output font style",
-            "🔧 Ask bot to write longer"
+            "Approve draft as written",
+            "Ask bot for more words",
+            "Add role, route, format",
+            "Change only output font"
           ],
-          "ans": 1,
-          "rationale": "Vague prompts create useless fluff—lock Role, Context, and Format first."
+          "ans": 2,
+          "rationale": "Open prompts produce weak fluff; define role, Saudi route context, and format first."
         }
       ],
       "slideRanges": {
@@ -8396,27 +8396,27 @@ export const CURRICULUM = {
           {
             "label": "1. Copy Exact Company Tag Style",
             "opts": [
-              "Zero-Shot prompt with no sample tags",
-              "Few-Shot prompt with three sample pairs",
-              "Long vague paragraph with no tag list"
+              "Zero-Shot with no samples",
+              "Vague text with no tags",
+              "Few-Shot with 3 examples"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. Multi-Stop Late Fee Math",
             "opts": [
-              "One-line total with no math steps",
-              "Chain-of-Thought steps with human check",
-              "Zero-Shot summary with no fee rules"
+              "One-line total, no steps",
+              "Chain-of-Thought + check",
+              "Zero-Shot with no rules"
             ],
             "best": 1
           },
           {
             "label": "3. Big 4-Part Vendor Audit",
             "opts": [
-              "Task Breakdown in three small prompts",
-              "One giant prompt mixing all four jobs",
-              "One sample copy with no final check"
+              "Breakdown into 3 steps",
+              "One giant mixed prompt",
+              "Single sample, no review"
             ],
             "best": 0
           }
@@ -8442,10 +8442,10 @@ export const CURRICULUM = {
         "ccq": "When is simple Zero-Shot prompting fine, and when should you switch to Few-Shot?",
         "twistAlert": "⚡ LIVE UPDATE: A trainee wrote 3 Few-Shot examples just to ask 'Define RFID simply'! Which faster method fits?",
         "decisions": [
-          "Zero-Shot simple, Few-Shot tags, CoT math, Breakdown big jobs",
-          "Zero-Shot custom tags and one-word guesses for fee math",
-          "Pack four big audit jobs into one giant unreviewed prompt",
-          "Accept AI SAR invoice totals without checking step math"
+          "Zero-Shot simple, Few-Shot, CoT math",
+          "Zero-Shot tables; guess fee math",
+          "Mix four tasks, one giant prompt",
+          "Accept AI totals unchecked daily"
         ],
         "bestDecision": 0,
         "roles": [
@@ -8462,11 +8462,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: You have two daily AI jobs: (1) Pull Invoice #, Origin, and Weight from messy emails.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Pull Invoice ID, Origin, and Weight cleanly from messy emails.",
               "Write one general greeting wishing clients a safe Ramadan week.",
-              "Sort clean Excel rows into alphabetical order by supplier city."
+              "Sort clean Excel rows into alphabetical order by supplier city.",
+              "Pull Invoice ID, Origin, and Weight cleanly from messy emails."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "Zero-Shot (بدون أمثلة): سريع للملخصات البسيطة التي لا تحتاج قالباً صارماً."
           },
           {
@@ -8482,11 +8482,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Few-Shot prompting gives 2–3 input/output examples so the AI copies your exact.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Zero-Shot gives three pairs so AI copies custom internal tags.",
-              "Few-Shot gives 2–3 examples so AI copies your exact tag style.",
-              "Chain-of-Thought skips steps and outputs one fast final number."
+              "Few-Shot gives 2–3 examples to match your tag style.",
+              "Chain-of-Thought skips steps to print one fast number.",
+              "Zero-Shot gives three pairs to copy internal tag codes."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "Few-Shot (٢–٣ أمثلة): يضبط شكل الأعمدة والجدول بدقة متكررة كل يوم."
           },
           {
@@ -8501,11 +8501,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Our Riyadh desk uses custom internal tags ([ZATCA-DOC], [COLD-HOLD]) unknown to outside AI.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Public AI models memorize every internal Saudi logistics tag code.",
-              "Zero-Shot always outperforms Few-Shot on custom private labels.",
-              "Riyadh uses custom tags ([ZATCA-DOC]) unknown to outside AI."
+              "Public AI models already know every private Saudi tag code.",
+              "Riyadh uses custom tags ([ZATCA-DOC]) unknown to public AI.",
+              "Zero-Shot always beats Few-Shot on your private tag codes."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Even with neat Chain-of-Thought steps, why do we still check final SAR totals?",
             "stretchAns": "Text AI can still slip on arithmetic—showing steps makes human checking fast and easy.",
             "arHint": "التفكير خطوة بخطوة (Chain-of-Thought): يمنع أخطاء الحساب ويسهّل مراجعة التكاليف."
@@ -8523,8 +8523,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "Zero-Shot fits simple daily tasks needing no sample pairs.",
-              "Zero-Shot fits multi-step penalty math with custom company codes.",
-              "Few-Shot should replace Task Breakdown on huge four-part audits."
+              "Few-Shot should replace Task Breakdown on huge four-part audits.",
+              "Zero-Shot fits multi-step penalty math with custom company codes."
             ],
             "verifyAns": 0,
             "arHint": "التحسين المتتابع: يمكنك توجيه الذكاء لاحقاً لاختصار النص أو تبسيط الأسلوب."
@@ -8607,141 +8607,141 @@ export const CURRICULUM = {
           "id": "L12_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A clerk wants AI to pull product codes from messy emails in an exact 'SKU | Qty' line format. Which technique locks that format best?",
+          "stem": "A clerk needs the AI to pull codes from messy emails in the exact format \"SKU | Qty\". What locks that layout best?",
           "options": [
-            "Zero-shot three-word hint",
+            "Zero-shot short hint",
+            "Open brainstorming chat",
             "Few-shot sample pairs",
-            "Public chat without rules",
-            "Deleting all punctuation"
+            "Moving average table"
           ],
-          "ans": 1,
-          "rationale": "Few-shot prompting gives 2–3 sample input-output pairs so the model follows the exact layout."
+          "ans": 2,
+          "rationale": "Two or three sample input-output pairs show the exact layout you want the model to follow."
         },
         {
           "id": "L12_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A planner asks AI to compare three shipping carriers across transit days, customs fees, and late penalties—and keeps getting rushed math errors. What fixes this?",
+          "stem": "An AI rushes math when comparing three carriers across days, fees, and late penalties. What technique fixes this?",
           "options": [
-            "Removing all carrier numbers",
-            "Automating duplicate steps",
-            "Adding step-by-step Chain-of-Thought",
-            "Switching to casual slang"
+            "Using Chain-of-Thought steps",
+            "Zero-shot short reply",
+            "Screen-click RPA macro",
+            "Batch ETL warehouse load"
           ],
-          "ans": 2,
-          "rationale": "Chain-of-Thought prompting makes the model verify each calculation step before the final pick."
+          "ans": 0,
+          "rationale": "Chain-of-Thought tells the model to show each math step before choosing a carrier."
         },
         {
           "id": "L12_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Which prompt below is a clear Constraint-Based prompt for a warehouse report?",
+          "stem": "Which request is a clear constraint-based prompt for a weekly depot report?",
           "options": [
-            "Tell me everything about ships",
-            "Write a fun warehouse story",
-            "Answer without reading data",
-            "100 words max, inventory only"
+            "Tell me about Saudi ports",
+            "Draft a broad shipping note",
+            "Guess next week port delays",
+            "Max 100 words on stock only"
           ],
           "ans": 3,
-          "rationale": "Stating strict length (100 words) and scope (inventory only) defines constraint-based prompting."
+          "rationale": "Setting a strict word cap and narrow topic makes a clear constraint-based prompt."
         },
         {
           "id": "L12_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A single giant prompt asks AI to read 50 invoices, compute supplier averages, and draft 5 emails—and misses half the rules. What is the clean fix?",
+          "stem": "One huge prompt asks AI to read 50 bills, average supplier scores, and write 5 emails, so it skips rules. How do you fix it?",
           "options": [
-            "Break into 3 sequential prompts",
-            "Remove every constraint rule",
-            "Paste raw passwords inside",
-            "Stop using AI altogether"
+            "Remove all limit rules now",
+            "Split into 3 linked prompts",
+            "Retry the same long prompt",
+            "Drop the email summary step"
           ],
-          "ans": 0,
-          "rationale": "Breaking complex multi-step workflows into sequential sub-prompts prevents skipped instructions."
+          "ans": 1,
+          "rationale": "Breaking a complex job into smaller ordered prompts stops the model from skipping rules."
         },
         {
           "id": "L12_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Action: Used Zero-Shot with 0 examples for custom Riyadh tags. AI invented [TAG-BANANA-99]. Save to ERP?",
+          "stem": "A clerk used zero-shot prompting for custom Riyadh tags, and the AI invented \"[TAG-EXTRA-99]\". What next?",
           "options": [
-            "✅ Approve saving tag",
-            "🛑 Hold; use few-shot examples",
-            "🧪 Retry same zero-shot prompt",
-            "🔧 Convert tag to lowercase"
+            "Save tag straight to ERP",
+            "Run the exact prompt again",
+            "Hold and add few-shot pairs",
+            "Switch tag to lowercase"
           ],
-          "ans": 1,
-          "rationale": "Show 2–3 sample input→output pairs (Few-Shot) when AI must match exact company tags."
+          "ans": 2,
+          "rationale": "Without sample pairs, the AI invents codes; add 2 to 3 real examples before saving."
         },
         {
           "id": "L12_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "AI Action: Split a big audit via Task Breakdown (1: Pull dates → 2: Chain-of-Thought fee steps → 3: Draft note) + human check.",
+          "stem": "An analyst split an audit into three steps: pull dates, calculate fees step by step, then draft a note for human review. How should you rate this?",
           "options": [
-            "✅ Smart Prompt Plan!",
-            "🛑 Stop Plan",
-            "📜 1 Giant Prompt",
-            "🙈 Skip Math Check"
+            "Merge into one huge prompt",
+            "Remove the fee check step",
+            "Stop all AI draft reviews",
+            "Approve the staged plan"
           ],
-          "ans": 0,
-          "rationale": "Task Breakdown + Chain-of-Thought keeps every step clear and easy to check."
+          "ans": 3,
+          "rationale": "Task breakdown with Chain-of-Thought and human review keeps every step easy to verify."
         },
         {
           "id": "L12_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which technique gives 2–3 input-output sample pairs inside the prompt?",
+          "stem": "Which prompt method puts 2 or 3 input-output examples right inside the prompt?",
           "options": [
             "Zero-shot",
             "Few-shot",
             "Black box",
-            "Data silos"
+            "RPA macro"
           ],
           "ans": 1,
-          "rationale": "Few-Shot prompting uses 2–3 examples so the AI copies your exact table format every time."
+          "rationale": "Few-shot prompting teaches exact patterns by showing a few input-output examples."
         },
         {
           "id": "L12_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which technique tells the AI to explain reasoning step by step?",
+          "stem": "Which prompt method asks the AI to explain each reasoning step before giving the final answer?",
           "options": [
-            "Zero-shot",
-            "Encryption",
             "Chain-of-Thought",
-            "Mode sorting"
+            "Zero-shot",
+            "ETL loading",
+            "Screen macro"
           ],
-          "ans": 2,
-          "rationale": "Step-by-step prompting lets you verify each fee and catch math errors quickly."
+          "ans": 0,
+          "rationale": "Chain-of-Thought reveals each step so staff can spot math or logic errors quickly."
         },
         {
           "id": "L12_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Why do smart prompt writers add a rule like 'Use ONLY numbers from the pasted table; write UNKNOWN if missing'?",
+          "stem": "Why do analysts write: \"Use ONLY numbers from this table; write UNKNOWN if a cell is blank\"?",
           "options": [
-            "To stop AI Hallucinations (invented numbers)",
-            "To make the AI invent creative stories",
-            "To slow down internet Wi-Fi",
-            "To delete real ZATCA invoices"
+            "To trigger moving averages",
+            "To widen model creativity",
+            "To bypass human approval",
+            "To stop invented numbers"
           ],
-          "ans": 0,
-          "rationale": "Strict source limits stop LLMs from guessing or inventing fake shipment numbers."
+          "ans": 3,
+          "rationale": "Strict source grounding stops language models from guessing missing shipment figures."
         },
         {
           "id": "L12_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: First prompt draft missed the SAR cost column. Give up and type 200 reports by hand instead of refining the prompt.",
+          "stem": "The first AI draft missed the SAR cost column. A trainee plans to retype 200 reports by hand instead. What is better?",
           "options": [
-            "✅ Approve manual typing",
-            "🛑 Hold; refine prompt steps",
-            "🧪 Switch to shorter prompt",
-            "🔧 Export chat without columns"
+            "Retype all reports manually",
+            "Refine prompt to add SAR",
+            "Export draft with no costs",
+            "Shorten prompt to 2 words"
           ],
           "ans": 1,
-          "rationale": "Iterative prompt refinement fixes missing columns in seconds without starting over by hand."
+          "rationale": "Iterative refinement adds the missing SAR column in seconds without manual retyping."
         }
       ],
       "slideRanges": {
@@ -8881,27 +8881,27 @@ export const CURRICULUM = {
           {
             "label": "1. Best Job for RPA Software Bot",
             "opts": [
-              "Copy clean fields from repeat invoices",
-              "Handle upset VIP client delay calls",
-              "Decide new carrier price deals alone"
+              "Copy clean bill fields",
+              "Handle upset VIP calls",
+              "Set new price deals solo"
             ],
             "best": 0
           },
           {
             "label": "2. Blurry / Handwritten Bills",
             "opts": [
-              "Force bot to guess unclear handwriting",
-              "Send unclear bills to human check queue",
-              "Process unclear scans as zero SAR"
+              "Let bot guess handwriting",
+              "Post unclear bills as zero",
+              "Queue messy scans for staff"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "3. Big Money Safety Rule",
             "opts": [
-              "Auto-pay every invoice without value cap",
-              "Hold bills over 25k SAR for manager",
-              "Delay all clean bills for manual typing"
+              "Auto-pay all with no cap",
+              "Hold >25k SAR bills",
+              "Retype all clean bills"
             ],
             "best": 1
           }
@@ -8927,12 +8927,12 @@ export const CURRICULUM = {
         "ccq": "Why is routine invoice copy-paste a great fit for RPA, while negotiating a new carrier contract is not?",
         "twistAlert": "⚡ LIVE UPDATE: IT moved the 'Total SAR' box on the billing screen last night! What must you do before running the RPA bot?",
         "decisions": [
-          "Use RPA on clean bills; send messy or high-value to humans",
-          "Order RPA software expecting a physical arm at dock gate three",
-          "Let RPA guess handwritten edits and auto-pay mismatched bills",
-          "Use RPA bots to manage sensitive client contract disputes alone"
+          "Order RPA software as a dock loading robot arm",
+          "Let RPA guess unclear edits and auto-pay bills",
+          "Use RPA on clean bills; route messy to clerks",
+          "Let RPA bots settle VIP contract disputes solo"
         ],
-        "bestDecision": 0,
+        "bestDecision": 2,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -8947,11 +8947,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Three clerks spend 4 hours every morning copying 250 carrier invoices from emails into.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Three clerks spend 4h daily copying 250 email invoices into ERP.",
               "One sales lead negotiates custom annual pricing with key clients.",
+              "Three clerks spend 4h daily copying 250 email invoices into ERP.",
               "Two dock loaders wrap heavy pallet stacks before truck departure."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "ما هو RPA؟ روبوت برمجي ينفذ النقرات والنسخ واللصق المتكرر داخل أنظمة ERP وWMS."
           },
           {
@@ -8967,11 +8967,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: RPA (Robotic Process Automation) is a software bot on computer screens.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "RPA is a physical robot arm unloading crates off Jeddah trucks.",
-              "RPA is a software bot repeating clicks and typing on screens.",
-              "RPA is a generative chatbot negotiating supplier discount deals."
+              "RPA is a chatbot negotiating new supplier price deals.",
+              "RPA is a robot arm unloading crates off Jeddah trucks.",
+              "RPA is a bot repeating clicks and typing on screens."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "الفرق عن الروبوت الفيزيائي: الروبوت الفيزيائي يحمل الصناديق؛ وRPA ينجز الأعمال المكتبية المتكررة."
           },
           {
@@ -8987,10 +8987,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "RPA drives electric warehouse forklifts along painted aisle lanes.",
-              "RPA reads angry client tone and writes heartfelt apology calls.",
-              "RPA is screen software copying repeat typed rules reliably."
+              "RPA is screen software copying repeat typed rules reliably.",
+              "RPA reads angry client tone and writes heartfelt apology calls."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Why should a human—not an RPA bot—negotiate annual carrier discounts?",
             "stretchAns": "Negotiation needs human relationship skills and flexible judgment, not fixed click rules.",
             "arHint": "الفائدة الكبرى: يعمل ٢٤/٧ بسرعة عالية وبصفر أخطاء كتابية."
@@ -9007,11 +9007,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "12% of bills show pen edits or mismatches; bots fail guessing.",
-              "Clean CSV invoices repeat the exact same five columns every day.",
-              "Standard PDF forms arrive from approved portals on schedule."
+              "Standard PDF bills arrive from approved portals on time.",
+              "Clean CSV bills repeat the same five columns daily.",
+              "12% of bills have pen edits; bots cannot guess those."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "دور الموظف: يركز على الاستثناءات وخدمة العملاء بدلاً من النسخ الممل."
           }
         ]
@@ -9096,141 +9096,141 @@ export const CURRICULUM = {
           "id": "L13_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "How does an RPA bot move data between two office software programs?",
+          "stem": "How does a software RPA bot move order data between two office applications?",
           "options": [
-            "Easy-to-break screen bots after UI shifts",
-            "It mimics human clicks on screens",
-            "It prints and mails paper forms",
-            "It deletes old company databases"
+            "It rewrites server code",
+            "It builds a cloud API",
+            "It trains a neural net",
+            "It mimics screen clicks"
           ],
-          "ans": 1,
-          "rationale": "RPA interacts with applications through the visual User Interface just like a human clerk."
+          "ans": 3,
+          "rationale": "RPA interacts through the visual user interface just like a human clerk typing and clicking."
         },
         {
           "id": "L13_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "An office uses a 15-year-old ERP system with zero modern APIs and no budget to rebuild it. Why is RPA helpful here?",
+          "stem": "A depot uses a 15-year-old ERP with no APIs and no budget to rebuild it. Why does RPA help here?",
           "options": [
-            "RPA requires rewriting every line",
-            "Accepting first AI drafts unedited",
-            "RPA works non-invasively on screens",
-            "RPA erases all historical orders"
+            "It rebuilds core ERP servers",
+            "It runs on existing screens",
+            "It skips all input testing",
+            "It clears legacy databases"
           ],
-          "ans": 2,
-          "rationale": "Because RPA clicks on top of the existing UI, it integrates non-invasively without changing core IT."
+          "ans": 1,
+          "rationale": "RPA works non-invasively on top of existing screens without changing core legacy code."
         },
         {
           "id": "L13_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Which supply chain office task is a POOR fit for pure rule-based RPA?",
+          "stem": "Which supply chain office task is a POOR match for rule-only RPA?",
           "options": [
-            "Entering standard SKU quantities",
-            "Updating daily order status codes",
-            "Matching identical PO numbers",
-            "Negotiating sensitive supplier terms"
+            "Settling angry vendor terms",
+            "Copying SKU count columns",
+            "Updating daily status codes",
+            "Matching identical PO IDs"
           ],
-          "ans": 3,
-          "rationale": "Negotiating custom terms requires human judgment and flexibility, unlike rule-based form entry."
+          "ans": 0,
+          "rationale": "Negotiating vendor terms needs judgment and empathy, which rule-based RPA cannot provide."
         },
         {
           "id": "L13_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "During Ramadan, daily order entries jump 4× while human clerks make late-night typos. Which two RPA traits solve both issues?",
+          "stem": "During Ramadan, daily orders jump 4x and night staff make typing errors. Which two RPA traits help most?",
           "options": [
-            "24/7 scalability and rule accuracy",
-            "Accepting first AI drafts unedited",
-            "Unstructured audio and guesses",
-            "Static monthly charts after stockouts"
+            "Open chat and creative tone",
+            "Data silos and manual checks",
+            "24/7 scale and rule accuracy",
+            "Slow batches and static PDFs"
           ],
-          "ans": 0,
-          "rationale": "RPA scales smoothly for seasonal spikes and follows exact rules without tired typos."
+          "ans": 2,
+          "rationale": "RPA scales fast for seasonal spikes and repeats fixed rules 24/7 without tired typos."
         },
         {
           "id": "L13_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Order Alert: Supervisor bought an RPA Software Bot license to lift heavy 50-kg tires onto Dammam racks.",
+          "stem": "A supervisor wants to buy an RPA bot license to lift 50-kg tires onto Dammam racks. What should you advise?",
           "options": [
-            "✅ Approve RPA purchase",
-            "🛑 Hold; RPA is software",
-            "🧪 Buy faster cloud license",
-            "🔧 Train clerks on RPA"
+            "Approve RPA bot purchase",
+            "Buy faster cloud license",
+            "Add memory to the laptop",
+            "Stop; RPA is software only"
           ],
-          "ans": 1,
-          "rationale": "RPA Software Bots automate computer screen clicks and typing—physical lifting uses warehouse machines/AGVs."
+          "ans": 3,
+          "rationale": "RPA automates digital screen work only; physical lifting requires warehouse robots or forklifts."
         },
         {
           "id": "L13_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "RPA Log: Bot copied 91 clean XML bills in 40s and sent 9 price mismatches to the Finance Manager.",
+          "stem": "An RPA bot copied 91 clean XML bills in 40 seconds and sent 9 price mismatches to Finance. How should the lead respond?",
           "options": [
-            "✅ Approve exception-routing bot",
-            "🛑 Hold; stop active bot",
-            "🧪 Auto-pay all nine mismatches",
-            "🔧 Retype all ninety-one bills"
+            "Stop working bot now",
+            "Approve exception routing",
+            "Auto-pay 9 mismatches",
+            "Retype 91 XML bills"
           ],
-          "ans": 0,
-          "rationale": "Bots handle clean volume fast while humans judge exceptions."
+          "ans": 1,
+          "rationale": "Good RPA handles clean volume fast and routes exceptions straight to a human reviewer."
         },
         {
           "id": "L13_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "How do RPA bots interact with existing software applications?",
+          "stem": "Through which layer do basic RPA bots connect with older office software?",
           "options": [
-            "Accepting first AI drafts unedited",
-            "Through the visual user interface",
-            "By rewriting core servers",
-            "Through printed paper logs"
+            "The visual user interface",
+            "Direct kernel source code",
+            "Raw fiber cable hardware",
+            "Neural weight adjustments"
           ],
-          "ans": 1,
-          "rationale": "RPA stands for Robotic Process Automation—software bots working on computer screens."
+          "ans": 0,
+          "rationale": "RPA bots act on the visual user interface by reading fields, clicking buttons, and typing text."
         },
         {
           "id": "L13_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which task fits RPA best?",
+          "stem": "Which daily logistics task fits a rule-based RPA bot best?",
           "options": [
-            "Calming an upset VIP client",
-            "Designing new brand logos",
-            "Matching 500 standard invoices",
-            "Leading team negotiations"
+            "Calming stressed clients",
+            "Planning port expansions",
+            "Copying 500 invoices",
+            "Debating contract prices"
           ],
           "ans": 2,
-          "rationale": "RPA excels at high-volume, rule-based screen tasks like copying invoices 24/7."
+          "rationale": "High-volume, fixed-rule copying across screens is the strongest use case for RPA."
         },
         {
           "id": "L13_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Which office job is the BEST fit for a rule-based RPA software bot?",
+          "stem": "Which job is the BEST candidate for a standard RPA software bot?",
           "options": [
-            "Copying standard invoice rows from clean PDFs to ERP",
-            "Handling upset hospital clients during severe storm delays",
-            "Negotiating long-term port lease terms with city officials",
-            "Designing new cold-storage aisles for future depot growth"
+            "Leading storm delay calls",
+            "Copying PDF rows to ERP",
+            "Setting port lease terms",
+            "Planning depot aisle maps"
           ],
-          "ans": 0,
-          "rationale": "RPA shines on high-volume, repetitive, fixed-rule screen tasks—humans lead judgment and empathy."
+          "ans": 1,
+          "rationale": "RPA shines on high-volume, repetitive, fixed-rule entry; humans lead judgment calls."
         },
         {
           "id": "L13_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Vendor changed its invoice layout today, so the RPA bot pasted phone numbers into the SAR price box. Keep running!",
+          "stem": "A supplier changed its invoice screen layout, so the bot pasted phone numbers into the SAR price box. What must you do?",
           "options": [
-            "✅ Approve running bot",
-            "🛑 Pause; remap invoice fields",
-            "🧪 Add second copy bot",
-            "🔧 Mute bot mismatch alerts"
+            "Keep running the live bot",
+            "Clone a second broken bot",
+            "Mute the field error alerts",
+            "Pause and remap form fields"
           ],
-          "ans": 1,
-          "rationale": "RPA bots follow fixed screen fields—pause and update the bot whenever form layouts change."
+          "ans": 3,
+          "rationale": "Screen bots break when UI layouts shift; pause immediately and update the field selectors."
         }
       ],
       "slideRanges": {
@@ -9371,27 +9371,27 @@ export const CURRICULUM = {
           {
             "label": "1. Visual Trigger Block",
             "opts": [
-              "When Claim Form arrives (Trigger)",
-              "Clerk refreshes inbox every 5m",
-              "Write 500 lines of C++ code"
+              "Clerk checks inbox 5m",
+              "Claim form Trigger block",
+              "Write 500 lines of C++"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Condition & Manager Gate",
             "opts": [
-              "Draft small claims, hold large for boss",
-              "Auto-pay every claim without value limit",
-              "Send all claims straight to top director"
+              "Auto-pay with no cap",
+              "Escalate all small items",
+              "Hold big claims for boss"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Safe Test Before Launch",
             "opts": [
-              "Test ten fake rows and keep logs",
-              "Launch straight on live vendor payouts",
-              "Skip audit logs to run slightly faster"
+              "Test 10 fake rows first",
+              "Launch on live payouts",
+              "Skip logs to go faster"
             ],
             "best": 0
           }
@@ -9417,12 +9417,12 @@ export const CURRICULUM = {
         "ccq": "Why should you always add an approval step before a no-code bot places a paid supplier order?",
         "twistAlert": "⚡ LIVE UPDATE: A trainee wants to connect a brand-new bot straight to 4,000 live customer accounts on Try #1! What comes first?",
         "decisions": [
-          "Snap Trigger, Condition, Action; test fake rows, log, add gate",
-          "Connect untested bot straight to live bank payouts right away",
-          "Wait four months for custom software on simple email alerts",
-          "Skip audit logs and boss gates to save two clicks"
+          "Connect untested flow to live payouts",
+          "Trigger flow, 5-mail test, boss gate",
+          "Wait 4 months for custom alert coding",
+          "Drop audit logs to save extra clicks"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -9437,11 +9437,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: You want a simple bot that reads daily stock emails and posts low-stock alerts to your.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Build a bot reading stock emails to post low-stock team alerts.",
               "Hire drivers to move pallets between Riyadh and Dammam hubs.",
+              "Build a bot reading stock emails to post low-stock team alerts.",
               "Paint fresh safety yellow crossing lines across dock bay four."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "أدوات بدون كود: Power Automate وUiPath وBlue Prism وAutomation Anywhere."
           },
           {
@@ -9457,11 +9457,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: No-code tools (Power Automate, UiPath, Automation Anywhere) use drag-and-drop blocks.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "No-code tools require writing custom software scripts from blank files.",
               "No-code tools (Power Automate, UiPath) snap visual flow blocks.",
-              "No-code tools replace human managers on high-value bank payouts."
+              "No-code tools replace human managers on high-value bank payouts.",
+              "No-code tools require writing custom software scripts from blank files."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "مسجّل الشاشة (Recorder): يسجّل خطوات الموظف الروتينية مرة واحدة ليكررها الروبوت بدقة."
           },
           {
@@ -9476,9 +9476,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: No-code tools (Power Automate, UiPath) use drag-and-drop Trigger → Condition → Action.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "No-code flows skip Conditions and send every invoice unreviewed.",
-              "No-code flows run Actions first before checking any Trigger.",
-              "No-code flows snap Trigger → Condition → Action in clear order."
+              "No-code flows skip Conditions and send every bill unreviewed.",
+              "No-code flows run Actions before checking any Trigger.",
+              "No-code flows run Trigger, Condition, then Action cleanly."
             ],
             "verifyAns": 2,
             "stretchTrap": "Bonus Check: What happens if an email bot triggers on 'Any New Email' and replies to its own inbox?",
@@ -9497,11 +9497,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
+              "Turn off error logs during week one to save server storage.",
               "Test new bots on 5–10 fake rows before touching live bank data.",
-              "Run new bots live on 500 real customer bills to test fast.",
-              "Turn off error logs during week one to save server storage."
+              "Run new bots live on 500 real customer bills to test fast."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الاختبار المستمر: إذا تغيّر شكل الشاشة يجب اختبار الروبوت للتأكد من سلامته."
           }
         ]
@@ -9582,141 +9582,141 @@ export const CURRICULUM = {
           "id": "L14_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Why do platforms like UiPath and Power Automate include pre-built Excel and email activity blocks?",
+          "stem": "Why do tools like UiPath and Power Automate offer pre-built Excel and email blocks?",
           "options": [
-            "To force staff to memorize code",
-            "To help users build bots faster",
-            "To hide bot schedules from IT",
-            "To erase company invoices daily"
+            "To build bots much faster",
+            "To force low-level coding",
+            "To block IT audit logging",
+            "To replace live cloud APIs"
           ],
-          "ans": 1,
-          "rationale": "Pre-built modules eliminate coding common steps from scratch, speeding up delivery."
+          "ans": 0,
+          "rationale": "Pre-built activity blocks save staff from coding common actions from scratch."
         },
         {
           "id": "L14_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A coordinator has never built a bot before and wants the tool to copy her exact mouse clicks on an order screen. Which feature helps?",
+          "stem": "A new coordinator wants the tool to copy her exact mouse clicks on an order screen. Which feature does this?",
           "options": [
-            "The disk formatter",
-            "The physical crane",
-            "The visual Recorder",
-            "Few-shot sample pairs"
+            "The prompt template",
+            "The cloud warehouse",
+            "The ensemble engine",
+            "The visual Recorder"
           ],
-          "ans": 2,
-          "rationale": "The RPA Recorder captures real screen actions automatically to generate the initial bot steps."
+          "ans": 3,
+          "rationale": "The Recorder watches real screen clicks and turns them into starter bot steps automatically."
         },
         {
           "id": "L14_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A company now runs 35 RPA bots across billing, customs, and stock teams. What manages schedules, failures, and logs centrally?",
+          "stem": "A firm runs 35 RPA bots across billing, customs, and stock. Which tool manages schedules, errors, and logs in one place?",
           "options": [
-            "Static monthly KPI sheets",
-            "Separate email drafts",
-            "An unattended night bot",
-            "An Orchestrator Control Room"
+            "Single Excel tab",
+            "Shared email box",
+            "Orchestrator hub",
+            "Zero-shot prompt"
           ],
-          "ans": 3,
-          "rationale": "An Orchestrator centrally schedules, deploys, monitors, and audits multiple bots."
+          "ans": 2,
+          "rationale": "An Orchestrator schedules, deploys, monitors, and audits many bots from one control screen."
         },
         {
           "id": "L14_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "An office already uses Microsoft Outlook, Excel, and Teams daily and wants a code-free tool to connect them fast. Pick the best match.",
+          "stem": "An office uses Outlook, Excel, and Teams daily and wants a code-free tool to link them. Which fits best?",
           "options": [
-            "Microsoft Power Automate",
-            "Physical warehouse AGVs",
-            "Unsupervised clustering",
-            "Manual data silos"
+            "Unsupervised text clusters",
+            "Power Automate flows",
+            "Manual CSV email handoffs",
+            "Custom C++ desktop modules"
           ],
-          "ans": 0,
-          "rationale": "Power Automate integrates seamlessly across Microsoft Office apps using no-code visual flows."
+          "ans": 1,
+          "rationale": "Microsoft Power Automate links Outlook, Excel, and Teams easily with visual no-code flows."
         },
         {
           "id": "L14_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Bot Alert: Trainee connected a brand-new refund bot straight to live bank money with zero fake-row testing.",
+          "stem": "A trainee linked a brand-new refund flow directly to live bank payouts without dummy data tests. What should you do?",
           "options": [
-            "✅ Approve live launch",
-            "🛑 Hold; test fake rows",
-            "🧪 Lower refund cap slightly",
-            "🔧 Run flow after midnight"
+            "Hold and test dummy rows",
+            "Approve live bank launch",
+            "Lower the daily cap only",
+            "Schedule flow after dark"
           ],
-          "ans": 1,
-          "rationale": "Always test new no-code flows on safe dummy rows before connecting live customers or money."
+          "ans": 0,
+          "rationale": "Always test new no-code flows on safe sample rows before touching real customer funds."
         },
         {
           "id": "L14_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Flow Check: Form Trigger → Check photo → Claims >2,000 SAR sent to Manager Approval → Save log.",
+          "stem": "A flow runs: Form trigger, photo check, claims over 2,000 SAR to manager approval, then audit log. How do you judge it?",
           "options": [
-            "✅ Safe No-Code Flow!",
-            "🛑 Stop Flow",
-            "🤖 Auto-Pay 100k",
-            "✍️ Paper Notebook"
+            "Delete the photo check",
+            "Auto-pay huge claims",
+            "Approve this safe flow",
+            "Remove the audit log"
           ],
-          "ans": 0,
-          "rationale": "Clear visual blocks with condition rules, human approval, and an audit log."
+          "ans": 2,
+          "rationale": "Visual rules, a SAR threshold approval gate, and an audit log keep no-code automation safe."
         },
         {
           "id": "L14_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which feature watches human screen clicks to generate bot steps automatically?",
+          "stem": "Which no-code feature records screen actions to build a starter bot?",
           "options": [
             "Data silo",
-            "Recorder",
-            "Encryption",
-            "Bell curve"
+            "Firewall",
+            "Bell curve",
+            "Recorder"
           ],
-          "ans": 1,
-          "rationale": "No-code tools like Power Automate and UiPath use drag-and-drop blocks and screen recorders."
+          "ans": 3,
+          "rationale": "A screen Recorder captures your clicks and keystrokes to generate initial automation steps."
         },
         {
           "id": "L14_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which central tool schedules, deploys, and monitors dozens of active bots?",
+          "stem": "Which central platform schedules, tracks, and logs dozens of running bots?",
           "options": [
-            "Zero-shot",
-            "Spreadsheet row",
+            "Few-shot tab",
             "Orchestrator",
-            "Cold-start"
+            "Single macro",
+            "Cold average"
           ],
-          "ans": 2,
-          "rationale": "Adding a manager approval block prevents a bot from paying wrong or risky invoices."
+          "ans": 1,
+          "rationale": "An Orchestrator gives teams one central control room to schedule, monitor, and audit bots."
         },
         {
           "id": "L14_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "A warehouse supervisor connects 'New Form Row → Filter >10,000 SAR → Send Teams Alert' using visual blocks and zero coding. What is this?",
+          "stem": "A supervisor builds \"Form row -> Over 10,000 SAR -> Teams alert\" using drag-and-drop blocks with no code. What tool type is this?",
           "options": [
-            "No-code drag-and-drop workflow tool",
-            "Manual paper filing cabinet",
-            "C++ kernel programming",
-            "Diesel engine repair"
+            "Deep learning model hub",
+            "Static SQL backup drive",
+            "No-code flow builder",
+            "Manual EDI batch sheet"
           ],
-          "ans": 0,
-          "rationale": "No-code platforms let operations staff build safe trigger-and-action flows visually."
+          "ans": 2,
+          "rationale": "No-code workflow builders let operations staff link triggers and actions visually without coding."
         },
         {
           "id": "L14_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: No-code flow emails a red alert on every tiny 5-SAR pen order, flooding the manager with 900 emails an hour.",
+          "stem": "A flow sends a red alert for every 5-SAR pen order, flooding the manager with 900 emails an hour. What is the fix?",
           "options": [
-            "✅ Approve alert setup",
-            "🛑 Hold; add SAR threshold",
-            "🧪 Route emails to new inbox",
-            "🔧 Change alert subject text"
+            "Add a SAR filter rule",
+            "Keep alerts as they are",
+            "Move spam to new folder",
+            "Edit the subject wording"
           ],
-          "ans": 1,
-          "rationale": "Always place a filter condition (like Amount > 20,000 SAR) after the trigger to prevent alert spam."
+          "ans": 0,
+          "rationale": "Adding a value filter (like over 10,000 SAR) stops alert spam and protects manager focus."
         }
       ],
       "slideRanges": {
@@ -9832,29 +9832,29 @@ export const CURRICULUM = {
           {
             "label": "1. Clean Steps First",
             "opts": [
-              "Automate all seven paper steps as-is",
-              "Cut three wasted steps before automating",
-              "Digitize paper stamps with extra checks"
+              "Automate 7 steps as-is",
+              "Digitize extra stamp steps",
+              "Cut waste steps first"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. App-to-App Link",
             "opts": [
-              "Direct API link connecting core apps",
-              "Weekly CSV upload sent over email",
-              "Fragile screen clicks despite open API"
+              "Direct API app link",
+              "Weekly emailed CSVs",
+              "Fragile screen clicks"
             ],
             "best": 0
           },
           {
             "label": "3. Internet / Credit Backup",
             "opts": [
-              "Retry queue with alert on credit hold",
-              "Drop failed orders after brief lag",
-              "Dispatch blocked orders before credit clear"
+              "Drop orders on brief lag",
+              "Retry queue + hold alert",
+              "Ship on credit hold"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Automating a messy process just makes mistakes faster! Cut wasted steps FIRST, and use stable APIs when apps support them.",
@@ -9878,10 +9878,10 @@ export const CURRICULUM = {
         "ccq": "Why does automating a messy process without cleaning it first create faster mistakes?",
         "twistAlert": "⚡ LIVE UPDATE: Carrier API lags for 8 minutes at peak hour! Does your plan lose 22 orders or hold them in a retry queue?",
         "decisions": [
-          "Cut waste first, link apps by API, hold timeouts for staff",
-          "Build three bots to automate all seven old printed paper steps",
-          "Delete customer orders whenever an app API pauses three seconds",
-          "Release unpaid or out-of-stock orders before credit checks pass"
+          "Cut dupes, API link, >25k SAR gate",
+          "Automate 7 old paper steps unchanged",
+          "Drop orders on 3-sec API timeouts",
+          "Ship unpaid orders before credit check"
         ],
         "bestDecision": 0,
         "roles": [
@@ -9898,11 +9898,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Right now, customer orders pass through 6 steps.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Customer orders pass through six slow manual print-and-retype steps.",
               "Drivers wait outside port gate for fresh diesel fuel vouchers.",
+              "Customer orders pass through six slow manual print-and-retype steps.",
               "Cold rooms beep softly whenever pallet doors stay open briefly."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "نظّف قبل أن تؤتمت: أتمتة عملية فوضوية تسرّع الأخطاء فقط ولا تحل المشكلة."
           },
           {
@@ -9918,11 +9918,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Golden Rule: Draw the 'As-Is' process first and cut duplicate waste BEFORE automating.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Automate all old paper steps unchanged to protect team habits.",
               "Map the As-Is flow and cut duplicate waste BEFORE automating.",
-              "Pick screen-click RPA even when clean direct app APIs exist."
+              "Pick screen-click RPA even when clean direct app APIs exist.",
+              "Automate all old paper steps unchanged to protect team habits."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "المحفّز (Trigger): الحدث الذي يبدأ التدفق (مثل وصول فاتورة جديدة بالإيميل)."
           },
           {
@@ -9938,10 +9938,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "APIs pass stock totals between apps without manual retyping.",
-              "Clean digital orders trigger pick tickets inside WMS instantly.",
-              "Staff print email orders, stamp twice, then retype into WMS."
+              "Staff print email orders, stamp twice, then retype into WMS.",
+              "Clean digital orders trigger pick tickets inside WMS instantly."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: When do we pick a direct API versus an RPA screen bot?",
             "stretchAns": "Pick an API whenever modern apps support it; use RPA when older software has no API.",
             "arHint": "الشرط والإجراء (Condition & Action): فحص القيمة وتوجيه الفواتير الكبيرة للمدير."
@@ -9958,11 +9958,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "End-to-End links Order, Stock, Pick, Truck, and ZATCA bill.",
+              "End-to-End keeps paper stamps between every software step.",
               "End-to-End links email replies only with no WMS update.",
-              "End-to-End keeps paper stamps between every software step."
+              "End-to-End links Order, Stock, Pick, Truck, and ZATCA bill."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "API مقابل RPA: واجهة API تربط الأنظمة الحديثة مباشرة، وRPA يربط الشاشات القديمة."
           }
         ]
@@ -10047,141 +10047,141 @@ export const CURRICULUM = {
           "id": "L15_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "How does Business Workflow Automation differ from single-task RPA?",
+          "stem": "How does end-to-end workflow automation differ from a single-task RPA bot?",
           "options": [
-            "Simple moving averages on past sales",
-            "It automates a full multi-team chain",
-            "It removes all API bridges",
-            "Keeping teams in separate data silos"
+            "It clicks only one legacy screen",
+            "It links a full multi-team flow",
+            "It removes all human approvals",
+            "It blocks modern cloud API links"
           ],
           "ans": 1,
-          "rationale": "Workflow automation connects an entire sequence of tasks across systems and departments."
+          "rationale": "Workflow automation connects connected steps across apps and departments from start to finish."
         },
         {
           "id": "L15_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Before automating its returns flow, a hub draws every current step and finds two duplicate checks. What did Process Mapping prevent?",
+          "stem": "Before automating returns, a hub maps every step and cuts two duplicate checks. What mistake did this prevent?",
           "options": [
-            "Fast real-time API syncing",
-            "Clean order confirmations",
-            "Automating wasted duplicate steps",
-            "Protecting customer passwords"
+            "Using direct cloud APIs",
+            "Tracking clear KPI logs",
+            "Adding human risk gates",
+            "Automating wasted steps"
           ],
-          "ans": 2,
-          "rationale": "Mapping the As-Is state exposes slow steps so teams cut waste before automating."
+          "ans": 3,
+          "rationale": "Mapping the current As-Is workflow lets teams delete waste before building any automation."
         },
         {
           "id": "L15_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A modern e-commerce checkout and modern cloud ERP both offer APIs, while an old billing terminal has none. Which pairing works best?",
+          "stem": "Two modern cloud apps have APIs, while one old billing screen has none. Which connection plan is smartest?",
           "options": [
-            "Manual typing for both apps",
-            "Easy-to-break screen bots after UI shifts",
-            "RPA only on the modern checkout",
-            "APIs for modern, RPA for legacy"
+            "API for cloud, RPA for legacy",
+            "RPA bots for all three tools",
+            "Manual typing for old screens",
+            "CSV exports every single hour"
           ],
-          "ans": 3,
-          "rationale": "Direct APIs connect modern apps cleanly, while RPA bridges old UI-only legacy screens."
+          "ans": 0,
+          "rationale": "Use stable direct APIs for modern cloud apps and save RPA screen bots for old UI-only tools."
         },
         {
           "id": "L15_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "An inbound desk receives messy unstructured supplier PDFs that must enter an old green-screen ERP, with SAR 50k+ orders checked by a lead. Name the full setup.",
+          "stem": "Messy PDFs enter an old ERP, and orders above SAR 50,000 pause for a team lead. What setup is this?",
           "options": [
-            "Intelligent Automation plus HITL",
-            "Zero-shot guessing without checks",
-            "Data silos plus manual retyping",
-            "Unguided two-word zero-shot prompts"
+            "Pure rule-based screen entry",
+            "Unguided zero-shot chat drafts",
+            "Intelligent automation + HITL",
+            "Unconnected desktop data silos"
           ],
-          "ans": 0,
-          "rationale": "AI + RPA (Intelligent Automation) handles messy PDFs into legacy ERP, and HITL secures big orders."
+          "ans": 2,
+          "rationale": "AI reads messy PDFs, RPA enters the old ERP, and HITL reviews high-value orders safely."
         },
         {
           "id": "L15_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Design Check: Team kept 3 duplicate paper-typing steps and built bots to email copies between 3 clerks faster.",
+          "stem": "A team kept three duplicate paper checks and built bots to email copies faster between clerks. What should you advise?",
           "options": [
-            "✅ Approve bot design",
-            "🛑 Hold; cut waste first",
-            "🧪 Speed up email relay",
-            "🔧 Add fourth approval clerk"
+            "Hold and cut waste first",
+            "Approve the faster bots",
+            "Add a fourth email step",
+            "Speed up the mail timer"
           ],
-          "ans": 1,
-          "rationale": "Simplify first—never automate wasted duplicate work."
+          "ans": 0,
+          "rationale": "Never automate wasteful steps; simplify the As-Is process before adding bots."
         },
         {
           "id": "L15_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Flow Check: Order App → API Stock Check → WMS Pick → Carrier API Label + retry queue & >50k credit gate.",
+          "stem": "An order flow uses API stock check, WMS pick, carrier API label, a retry queue, and a 50k credit gate. How do you rate it?",
           "options": [
-            "✅ Approve clean end-to-end flow",
-            "🛑 Hold; pause whole flow",
-            "🧪 Remove retry queue step",
-            "🔧 Skip credit gate check"
+            "Pause the entire pipeline",
+            "Delete the retry queue",
+            "Skip the credit gate",
+            "Approve end-to-end flow"
           ],
-          "ans": 0,
-          "rationale": "Trimmed steps, direct APIs, safe timeout queue, and human credit check."
+          "ans": 3,
+          "rationale": "Direct APIs, a retry queue for timeouts, and a human credit gate form a strong workflow."
         },
         {
           "id": "L15_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "What should a team ALWAYS do before automating a slow business workflow?",
+          "stem": "What must a team ALWAYS do before automating a slow office process?",
           "options": [
-            "Accepting first AI drafts unedited",
-            "Map the current As-Is steps",
-            "Static monthly charts after stockouts",
-            "Automating messy steps without mapping"
+            "Skip directly to coding",
+            "Buy extra bot licenses",
+            "Map current As-Is steps",
+            "Turn off error logging"
           ],
-          "ans": 1,
-          "rationale": "Always map and simplify a messy workflow first so you never automate wasted steps."
+          "ans": 2,
+          "rationale": "Mapping the current As-Is steps reveals bottlenecks and duplicates to remove first."
         },
         {
           "id": "L15_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which bridge connects modern cloud software applications directly?",
+          "stem": "Which digital bridge connects two modern cloud software systems directly without screen clicks?",
           "options": [
-            "Threshold ping",
-            "Approval gate",
+            "Screen recorder",
             "API integration",
-            "Shared ledger"
+            "Moving average",
+            "Shared silo file"
           ],
-          "ans": 2,
-          "rationale": "Automated workflows follow a clear Trigger -> Condition -> Action chain with human gates."
+          "ans": 1,
+          "rationale": "API integration links modern systems directly behind the scenes for fast, stable updates."
         },
         {
           "id": "L15_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Why must a team map the current 'As-Is' steps and cut wasted double-stamps BEFORE building automation?",
+          "stem": "Why should teams simplify their As-Is process and drop double-stamps BEFORE building automation?",
           "options": [
-            "Automating wasteful steps only spreads errors faster",
-            "APIs refuse connections unless paper forms exist",
-            "Bots cannot read clean digital order tables",
-            "Digital workflows cost more without duplicate approvals"
+            "APIs reject digital forms only",
+            "Bots need double paper stamps",
+            "Clean maps disable audit logs",
+            "Waste spreads faster with bots"
           ],
-          "ans": 0,
-          "rationale": "Simplify and remove wasted steps first so you build a clean, fast 'To-Be' workflow."
+          "ans": 3,
+          "rationale": "Automating a broken process only makes waste happen faster; simplify first to build To-Be."
         },
         {
           "id": "L15_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Both modern cloud apps have fast direct APIs. Build a slow screen-clicking macro instead of linking the API.",
+          "stem": "Both modern cloud apps offer fast APIs, yet a builder makes a slow screen-clicking macro instead. What should you do?",
           "options": [
-            "✅ Approve screen macro",
-            "🛑 Hold; use direct API",
-            "🧪 Slow macro click speed",
-            "🔧 Add screenshot error logs"
+            "Switch to the direct API",
+            "Approve the screen macro",
+            "Slow down the click speed",
+            "Add more screen snapshots"
           ],
-          "ans": 1,
-          "rationale": "Use direct APIs whenever both apps support them; save RPA screen-bots for legacy tools without APIs."
+          "ans": 0,
+          "rationale": "Direct APIs are faster and far less fragile than screen macros when both apps support them."
         }
       ],
       "slideRanges": {
@@ -10297,29 +10297,29 @@ export const CURRICULUM = {
           {
             "label": "1. Clean Data Pipe (ETL)",
             "opts": [
-              "Extract, Transform units, then Load to BI",
-              "Load mixed °F and °C straight to BI",
-              "Merge raw CSV files by hand weekly"
+              "Extract, Transform, then Load",
+              "Load mixed °F/°C raw data",
+              "Merge CSV files manually"
             ],
             "best": 0
           },
           {
             "label": "2. Manager Dashboard Screen",
             "opts": [
-              "Five core KPIs with clear status limits",
-              "Forty small charts packed on one view",
-              "Raw spreadsheet grid with no summaries"
+              "40 charts on one view",
+              "5 KPIs with limits",
+              "Raw grid, no summary"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Smart Phone Alert Rule",
             "opts": [
-              "Alert only when heat or KPI fails",
-              "Alert phone after every normal delivery",
-              "Send one weekly digest for urgent faults"
+              "Ping every normal trip",
+              "Weekly note for faults",
+              "Alert on broken limits"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Skipping Transform mixed 39°F (safe 3.9°C!) with 39°C hot—and buzzing phones every minute makes staff mute alerts!",
@@ -10343,12 +10343,12 @@ export const CURRICULUM = {
         "ccq": "What goes wrong on a Power BI dashboard if you skip the Transform step in ETL?",
         "twistAlert": "⚡ LIVE UPDATE: Imported US containers report '37.4°F'! Which step of E-T-L converts °F to °C before loading?",
         "decisions": [
-          "Clean ETL units, show five KPIs, alert only on broken limits",
-          "Skip Transform, show forty charts, alert phones on every trip",
-          "Merge four depot Excel files manually every Sunday night late",
-          "Use static monthly PDF reports for urgent cold-room alarms"
+          "Skip Transform, 40 charts, ping all",
+          "Merge 4 Excel files late each Sunday",
+          "Use monthly PDFs for cold-room alarms",
+          "Run ETL, 5 KPIs, alert under 100"
         ],
-        "bestDecision": 0,
+        "bestDecision": 3,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -10363,11 +10363,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Every Sunday, managers waste 3 hours copying numbers from 4 depot spreadsheets into.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Managers spend 3h Sundays merging four depot sheets into slides.",
               "Drivers swap expired trailer plates inside Dammam maintenance yard.",
+              "Managers spend 3h Sundays merging four depot sheets into slides.",
               "Clerks order fresh thermal label rolls before weekend rush."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "ترتيب ETL الصارم: استخراج (Extract) ← تحويل وتنظيف (Transform) ← تحميل (Load)."
           },
           {
@@ -10383,11 +10383,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: ETL runs in exact order: Extract raw depot files → Transform (clean blanks/duplicates).",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
+              "ETL order: Transform blank rows → Load PDF → Extract emails.",
               "ETL order: Load raw files → Transform units → Extract to BI.",
-              "ETL order: Extract raw files → Transform clean → Load to BI.",
-              "ETL order: Transform blank rows → Load PDF → Extract emails."
+              "ETL order: Extract raw files → Transform clean → Load to BI."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "أهمية التنظيف أولاً: يمنع الصفوف المكررة والأخطاء من إفساد رسوم لوحة القيادة."
           },
           {
@@ -10402,9 +10402,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: ETL = Extract (pull data), Transform (clean duplicates, convert °F to °C and USD to.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Transform skips mixed °F/°C units so raw depot numbers stay.",
-              "Load happens before Extract so live dashboards open faster.",
-              "Transform fixes duplicates, °F to °C, and USD to SAR cleanly."
+              "Transform keeps mixed °F and °C values inside BI charts.",
+              "Load runs before Extract so live boards open faster.",
+              "Transform cleans duplicates, °F to °C, and USD to SAR."
             ],
             "verifyAns": 2,
             "stretchTrap": "Bonus Check: What happens when a dashboard sends 200 'everything is normal' texts per shift?",
@@ -10423,9 +10423,9 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "A good BI view shows 4–6 clear KPIs; 40 charts hide faults.",
-              "A good BI view packs 40 small charts to show every raw row.",
-              "A good BI view displays unmerged CSV tables with no limits."
+              "Good BI views show 4–6 KPIs; 40 charts hide faults.",
+              "Good BI views display unmerged CSV tables with no cap.",
+              "Good BI views pack 40 charts to show every raw row."
             ],
             "verifyAns": 0,
             "arHint": "التنبيهات التلقائية: ترسل إنذاراً فورياً للمشتريات إذا هبط المخزون عن الحد الآمن."
@@ -10508,141 +10508,141 @@ export const CURRICULUM = {
           "id": "L16_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "What does the 'Transform' stage of an ETL pipeline do before loading data into a warehouse?",
+          "stem": "What does the Transform stage of an ETL pipeline do before data enters the warehouse?",
           "options": [
-            "Deletes all valid customer names",
-            "Cleans and standardizes raw formats",
-            "Draws Power BI pie charts",
-            "Drives backup delivery vans"
+            "Plots final KPI trend charts",
+            "Exports raw logs with errors",
+            "Cleans raw data formats",
+            "Triggers fleet truck routing"
           ],
-          "ans": 1,
-          "rationale": "Transform fixes errors, removes duplicates, and converts disparate files into one consistent format."
+          "ans": 2,
+          "rationale": "Transform removes duplicates, fixes blanks, and converts units so all rows match one standard."
         },
         {
           "id": "L16_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Why do logistics hubs connect Power BI dashboards to Power Automate or Zapier instead of printing weekly KPI PDFs?",
+          "stem": "Why do depots link Power BI dashboards to Power Automate instead of mailing weekly KPI PDFs?",
           "options": [
-            "To hide low stock until Friday",
-            "To increase manual typing work",
-            "To trigger instant automated actions",
-            "To turn off cloud storage"
+            "To delay low-stock warnings",
+            "To fire instant rule actions",
+            "To keep spreadsheets offline",
+            "To skip ETL data cleaning"
           ],
-          "ans": 2,
-          "rationale": "Linking BI threshold alerts to automation platforms triggers fast reorders or alerts right away."
+          "ans": 1,
+          "rationale": "Connecting BI thresholds to automation triggers instant reorder requests and alerts."
         },
         {
           "id": "L16_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "In the textbook's automated fleet example, cloud ML predicts a truck part will fail next week. What happens automatically next?",
+          "stem": "Cloud ML warns that a fleet truck part may fail next week. What can an integrated workflow trigger next?",
           "options": [
-            "Accepting first AI drafts unedited",
-            "All deliveries cancel for a month",
-            "The sensor disconnects its SIM",
-            "Service books and backup assigns"
+            "Freeze all depot deliveries",
+            "Turn off live sensor feeds",
+            "Delete last month trip logs",
+            "Book service and backup van"
           ],
           "ans": 3,
-          "rationale": "The workflow alerts the manager, schedules quiet-hour maintenance, and assigns a backup truck."
+          "rationale": "An automated workflow notifies the manager, books quiet-hour repair, and assigns a backup truck."
         },
         {
           "id": "L16_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A multi-branch retailer wants one scalable cloud hub storing clean ERP + IoT logs plus live threshold reorder charts. Pick the right combo.",
+          "stem": "A retailer needs one cloud hub combining clean ERP plus IoT logs with live reorder charts. Pick the right stack.",
           "options": [
-            "ETL, Cloud Platform, and BI",
-            "Accepting first AI drafts unedited",
-            "Data silos and weekly guessing",
-            "Static past averages without signals"
+            "ETL, cloud hub, BI alerts",
+            "RPA screen bots on files",
+            "Weekly PDFs and phone logs",
+            "Flat past sales averages"
           ],
           "ans": 0,
-          "rationale": "ETL cleans and loads data into a Cloud Data Platform, where BI dashboards monitor and trigger reorders."
+          "rationale": "ETL cleans ERP and IoT feeds into a cloud hub where BI dashboards monitor and alert."
         },
         {
           "id": "L16_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "BI Rule: Buzz the Cold-Hub Manager's phone every 2 minutes saying 'All 80 freezers are still normal.'",
+          "stem": "A BI rule pings the cold-hub manager every 2 minutes: \"All 80 freezers normal.\" What change should you make?",
           "options": [
-            "✅ Approve 2-minute ping",
-            "🛑 Hold; alert above 4°C",
-            "🧪 Ping every five minutes",
-            "🔧 Change alert ringtone sound"
+            "Keep the 2-minute ping",
+            "Send alerts every hour",
+            "Alert only above 4 C",
+            "Change alarm ring tone"
           ],
-          "ans": 1,
-          "rationale": "Constant normal buzzes cause alert fatigue—only alert when a limit is crossed."
+          "ans": 2,
+          "rationale": "Constant normal pings cause alert fatigue; fire alerts only when a KPI crosses its threshold."
         },
         {
           "id": "L16_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "ETL Flow: Extract WMS/IoT → Transform (°F to °C, remove duplicates) → Load 5-KPI Power BI screen.",
+          "stem": "A pipeline extracts WMS and IoT data, converts °F to °C, drops duplicates, and loads a 5-KPI board. How should you rate it?",
           "options": [
-            "✅ Clean ETL + BI!",
-            "🛑 Stop Flow",
-            "🔀 Skip Transform",
-            "📊 Add 40 Pie Charts"
+            "Skip the unit transform",
+            "Approve clean ETL setup",
+            "Add 40 raw pie charts",
+            "Halt the data pipeline"
           ],
-          "ans": 0,
-          "rationale": "Transform cleans and matches units so the 5-KPI board stays accurate."
+          "ans": 1,
+          "rationale": "Standardizing units and removing duplicates before loading keeps the 5-KPI board reliable."
         },
         {
           "id": "L16_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "What does ETL stand for in data integration?",
+          "stem": "What do the letters ETL stand for in data integration?",
           "options": [
-            "Enter, Type, Lock",
-            "Extract, Transform, Load",
-            "Erase, Track, Limit",
-            "Email, Text, Log"
+            "Export, Translate, Link",
+            "Encode, Trigger, Locate",
+            "Evaluate, Track, Limit",
+            "Extract, Transform, Load"
           ],
-          "ans": 1,
-          "rationale": "ETL runs in strict order: Extract raw files, Transform (clean) them, then Load to cloud."
+          "ans": 3,
+          "rationale": "ETL runs in order: Extract raw data, Transform and clean it, then Load it to storage."
         },
         {
           "id": "L16_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which tools turn clean tables into visual KPI dashboards and threshold alerts?",
+          "stem": "Which BI tools turn clean warehouse tables into live KPI dashboards and threshold alerts?",
           "options": [
-            "A easy-to-break screen bot",
-            "An As-Is process map",
-            "Power BI and Tableau",
-            "Printed barcode stickers"
+            "Power BI, Tableau",
+            "Basic screen macros",
+            "As-Is process maps",
+            "Zero-shot text bots"
           ],
-          "ans": 2,
-          "rationale": "BI alert thresholds notify buyers automatically the instant stock drops below a safe limit."
+          "ans": 0,
+          "rationale": "Power BI and Tableau visualize live KPIs and trigger alerts when numbers pass safe limits."
         },
         {
           "id": "L16_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "What do the three letters in an ETL data pipeline stand for?",
+          "stem": "In a data warehouse pipeline, what happens during the final Load stage of ETL?",
           "options": [
-            "Extract, Transform, Load",
-            "Email, Type, Lose",
-            "Enter, Trash, Lock",
-            "Export, Tape, Lift"
+            "Pulls raw files from apps",
+            "Fixes broken date formats",
+            "Writes clean rows to storage",
+            "Sends raw client delay alerts"
           ],
-          "ans": 0,
-          "rationale": "ETL Extracts data from source apps, Transforms/cleans units and dates, and Loads one clean BI warehouse."
+          "ans": 2,
+          "rationale": "Load writes the cleaned and standardized rows into the final cloud warehouse for BI use."
         },
         {
           "id": "L16_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Skip the 'Transform' step in ETL and mix SAR prices with USD prices in one sum column on the director's BI screen.",
+          "stem": "A builder skipped Transform and summed SAR and USD prices inside one KPI card. What must happen first?",
           "options": [
-            "✅ Approve mixed totals",
-            "🛑 Hold; convert currencies first",
-            "🧪 Round totals to integers",
-            "🔧 Hide currency unit labels"
+            "Approve mixed KPI sum",
+            "Round totals to tens",
+            "Hide the currency label",
+            "Hold and convert units"
           ],
-          "ans": 1,
-          "rationale": "The Transform step must standardize currencies, units, and dates before loading dashboards."
+          "ans": 3,
+          "rationale": "Transform must convert currencies, weights, and units to one standard before BI displays them."
         }
       ],
       "slideRanges": {
@@ -10783,29 +10783,29 @@ export const CURRICULUM = {
           {
             "label": "1. Seasonal Ramadan Drinks & Dates",
             "opts": [
-              "Flat average copied from quiet months",
-              "AI Forecasting with Ramadan and promos",
-              "Manual guess based on one old order"
+              "Flat average, quiet months",
+              "AI, Ramadan, promo signals",
+              "Guess from one old order"
             ],
             "best": 1
           },
           {
             "label": "2. Extra Outside Signals",
             "opts": [
-              "Heatwaves, port lead times, and paydays",
-              "Past month volume only, no outside data",
-              "Fixed warehouse rack size without sales"
+              "Heat, lead time, payday",
+              "Last month volume only",
+              "Rack size without sales"
             ],
             "best": 0
           },
           {
             "label": "3. Surprise Supplier Factory Fire Today",
             "opts": [
-              "Planner updates AI order right away",
-              "Keep AI order locked for thirty days",
-              "Pause reorders until next quarter ends"
+              "Lock AI order 30 days",
+              "Stop orders till Q-end",
+              "Planner edits AI order"
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Last month's simple average misses Ramadan shifting dates—and AI cannot know about a factory fire 10 minutes ago without a human!",
@@ -10829,12 +10829,12 @@ export const CURRICULUM = {
         "ccq": "Why does a brand-new product launch break a traditional moving average formula?",
         "twistAlert": "⚡ LIVE UPDATE: Sales just announced a surprise 50% Weekend Sale starting tonight! Why must a human update yesterday's forecast?",
         "decisions": [
-          "Averages for tape, AI signals for peaks, human shock edits",
-          "Copy quiet-month flat averages for peak Ramadan drink orders",
-          "Lock AI forecasts yearly and block planner overrides on shocks",
-          "Order maximum buffer stock of slow spare parts every quarter"
+          "Copy quiet-month averages for Ramadan SKUs",
+          "Averages for basics, AI for Ramadan peaks",
+          "Lock AI plans yearly; block planner edits",
+          "Order peak buffer on slow parts quarterly"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -10849,11 +10849,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Your team uses a simple 6-month moving average for all drinks and new snacks.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Team uses a flat 6-month average for drinks and new snacks.",
-              "Team tests barcode scan speed inside cold zone three today.",
-              "Team updates emergency contact phone numbers on wall posters."
+              "Team tests scan speed inside cold zone three today.",
+              "Team updates emergency phone numbers on wall posters.",
+              "Team uses a flat 6-month average for new snacks."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "حدود المتوسط المتحرك: يناسب السلع الثابتة، لكنه يفشل مع المنتجات الجديدة بلا مبيعات سابقة."
           },
           {
@@ -10869,11 +10869,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Simple moving averages work only for steady everyday goods.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Turn off computers and use sticky notes.",
-              "Simple moving averages work only for steady everyday goods.",
-              "Hire coders for 12 months to write code."
+              "Moving averages work best for brand-new drinks.",
+              "Moving averages predict sudden Eid flash sales.",
+              "Moving averages fit only steady everyday goods."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "التنبؤ الذكي بالذكاء الاصطناعي: يضيف إشارات خارجية مثل رمضان وموجات الحر والعروض."
           },
           {
@@ -10888,11 +10888,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Simple averages work fine for steady everyday supplies like packing tape.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
+              "Simple averages fit steady everyday supplies like packing tape.",
               "Flat averages work best for sudden Eid flash-sale promotions.",
-              "Flat averages predict exact sales for brand-new summer drinks.",
-              "Simple averages fit steady everyday supplies like packing tape."
+              "Flat averages predict exact sales for brand-new summer drinks."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: How do you forecast a brand-new item with zero past sales?",
             "stretchAns": "Use a similar item's launch pattern plus promo plans, and check weekly with a human planner.",
             "arHint": "التعامل مع الصدمات: تنبيهات الطوارئ تساعد المخططين على التكيف السريع عند أزمات الموانئ."
@@ -10910,8 +10910,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "AI Forecasting blends history, holidays, 45°C heat, and promos.",
-              "AI Forecasting locks last year's average with no human edits.",
-              "AI Forecasting uses only warehouse rack counts, ignoring sales."
+              "AI Forecasting uses only warehouse rack counts, ignoring sales.",
+              "AI Forecasting locks last year's average with no human edits."
             ],
             "verifyAns": 0,
             "arHint": "حكم المخطط البشري: يراجع الطلبات الموسمية الكبيرة قبل اعتماد الشراء النهائي."
@@ -10994,141 +10994,141 @@ export const CURRICULUM = {
           "id": "L17_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Why do simple moving averages fail when a brand-new smartphone launches in Saudi stores?",
+          "stem": "Why do simple moving averages fail when a brand-new phone launches in Saudi stores?",
           "options": [
-            "Stores have too much warehouse space",
-            "New items lack historical sales rows",
-            "Moving averages use weather alerts",
-            "AI models refuse new categories"
+            "New items need no stock",
+            "Models block phone data",
+            "Weather alters price tags",
+            "New items lack past sales"
           ],
-          "ans": 1,
-          "rationale": "Traditional historical averages rely on past sales data that new products do not yet have."
+          "ans": 3,
+          "rationale": "Moving averages depend on historical sales rows that a brand-new launch does not have."
         },
         {
           "id": "L17_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A cold-drink warehouse using only a 6-month moving average suffers empty shelves during an unseasonal May heatwave. Why?",
+          "stem": "A drink depot uses only a 6-month average and runs out during a surprise May heatwave. Why?",
           "options": [
-            "Moving averages over-read social media",
-            "It included too many AI models",
-            "It ignored live external weather cues",
-            "It used ensemble forecasting methods"
+            "It missed live weather cues",
+            "It overfit social trend logs",
+            "It trained too many models",
+            "It ran ensemble blending"
           ],
-          "ans": 2,
-          "rationale": "Traditional methods struggle to incorporate external drivers like sudden heatwaves."
+          "ans": 0,
+          "rationale": "Classic averages look only backward and ignore outside drivers like sudden heatwaves."
         },
         {
           "id": "L17_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A forecasting team blends three different AI demand models together so single-model errors cancel out. Name this method.",
+          "stem": "A team blends three different AI demand models so single-model errors cancel out. What method is this?",
           "options": [
-            "A single 6-month moving average",
-            "Zero-shot unguided text prompting",
-            "Unguided two-word zero-shot prompts",
-            "An Ensemble multi-model forecast"
+            "Simple moving average",
+            "Ensemble forecasting",
+            "Zero-shot text query",
+            "Screen RPA automation"
           ],
-          "ans": 3,
-          "rationale": "Ensemble methods combine predictions from multiple diverse models to achieve steadier, more accurate forecasts."
+          "ans": 1,
+          "rationale": "Ensemble methods combine several models to produce steadier and more accurate predictions."
         },
         {
           "id": "L17_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A retailer wants to adapt fast to viral social trends AND predict shifting port delivery times for 2,000 SKUs. Pick the best capability.",
+          "stem": "A retailer needs forecasts for 2,000 SKUs that track viral trends and shifting port delays. Which approach fits?",
           "options": [
-            "AI forecasting with external signals",
-            "Static 12-month paper averages",
-            "Disconnecting all cloud feeds",
-            "Static monthly charts after stockouts"
+            "Static 12-month averages",
+            "Rule-only RPA screen bots",
+            "AI with external signals",
+            "Isolated Excel data silos"
           ],
-          "ans": 0,
-          "rationale": "AI/ML blends big sales data with social/port signals and forecasts both SKU demand and lead times."
+          "ans": 2,
+          "rationale": "AI forecasting blends sales history with outside signals like trends, weather, and lead times."
         },
         {
           "id": "L17_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "AI Order: Ramadan starts next week. Last month's flat average was low, so cut cold juice orders by 20%.",
+          "stem": "Ramadan starts next week, yet the AI suggests cutting juice orders 20% from a quiet past month. What should you do?",
           "options": [
-            "✅ Approve 20% cut",
-            "🛑 Hold; add Ramadan signals",
-            "🧪 Copy last month's average",
-            "🔧 Cut buffer ten percent"
+            "Approve the 20 percent cut",
+            "Repeat last month average",
+            "Cut safety stock as well",
+            "Hold and add holiday cues"
           ],
-          "ans": 1,
-          "rationale": "Flat 30-day averages miss moving holidays like Ramadan."
+          "ans": 3,
+          "rationale": "Flat 30-day averages miss moving holidays like Ramadan; add calendar signals before ordering."
         },
         {
           "id": "L17_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Team Plan: AI used 46°C heat + Ramadan signals; human planner added +15% buffer after a Red Sea ship delay notice.",
+          "stem": "AI factored 46°C heat and Ramadan; the planner added +15% buffer after a Red Sea delay notice. How should you rate this?",
           "options": [
-            "✅ Approve AI plus human plan",
-            "🛑 Hold; reject human adjustment",
-            "🧪 Lock forecast to history",
-            "🔧 Drop weather signal inputs"
+            "Approve AI plus human plan",
+            "Reject the human buffer",
+            "Lock orders to last year",
+            "Drop all weather signals"
           ],
           "ans": 0,
-          "rationale": "AI spots big seasonal patterns while humans react to breaking news today."
+          "rationale": "Combining AI pattern forecasts with human judgment on breaking port news gives strong plans."
         },
         {
           "id": "L17_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which limitation makes simple moving averages struggle on brand-new products?",
+          "stem": "Which gap makes simple moving averages weak for brand-new product launches?",
           "options": [
-            "Too much AI training",
-            "No historical sales data",
-            "Excessive weather signals",
-            "An unattended night bot"
+            "Too many ML layers",
+            "No past sales data",
+            "Extra weather feeds",
+            "Slow ETL connectors"
           ],
           "ans": 1,
-          "rationale": "New products have no sales history, so simple moving averages struggle to predict demand."
+          "rationale": "Without past sales history, a moving average has no baseline to project demand."
         },
         {
           "id": "L17_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Rare, high-impact shocks such as pandemics or canal closures are called:",
+          "stem": "What term describes rare, huge supply shocks like pandemics or canal closures?",
           "options": [
-            "Time series",
-            "Normal curves",
+            "Time series lags",
+            "Normal bell curves",
             "Black Swan events",
             "Moving averages"
           ],
           "ans": 2,
-          "rationale": "Intelligent AI forecasting blends weather, holidays, and promotions to catch demand spikes."
+          "rationale": "Black Swan events are rare, high-impact shocks that break normal historical patterns."
         },
         {
           "id": "L17_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "How does Intelligent Automation differ from basic rule-only RPA?",
+          "stem": "How does Intelligent Automation go further than basic rule-only RPA?",
           "options": [
-            "Pairs AI reading messy data with bots and human checks",
-            "Runs only fixed button clicks inside single screen tables",
-            "Replaces every human planner on high-value freight orders",
-            "Works purely through printed weekly email status summaries"
+            "Links AI vision, bots, and checks",
+            "Clicks only fixed static ERP cells",
+            "Removes human sign-off on high cost",
+            "Replaces APIs with manual emails"
           ],
           "ans": 0,
-          "rationale": "Intelligent Automation combines AI brains (understanding/prediction) with RPA/API hands and human safety gates."
+          "rationale": "Intelligent Automation pairs AI understanding with RPA or API execution and human gates."
         },
         {
           "id": "L17_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Autonomous agent wants to sign a 450,000 SAR emergency air-freight charter with zero human manager approval.",
+          "stem": "An autonomous agent prepares to sign a 450,000 SAR urgent air-freight charter with zero manager sign-off. What next?",
           "options": [
-            "✅ Approve auto-charter spend",
-            "🛑 Hold; add human approval",
-            "🧪 Raise agent spend limit",
-            "🔧 Notify manager next week"
+            "Approve the auto charter",
+            "Hold for manager approval",
+            "Raise the spend cap higher",
+            "Email details next Friday"
           ],
           "ans": 1,
-          "rationale": "High-cost or high-risk actions always require a Human-in-the-Loop manager approval gate."
+          "rationale": "High-value or high-risk freight commitments always need a Human-in-the-Loop sign-off."
         }
       ],
       "slideRanges": {
@@ -11268,27 +11268,27 @@ export const CURRICULUM = {
           {
             "label": "1. Safe Rollout Plan",
             "opts": [
-              "Switch all fourteen depots next Monday",
-              "Run two-week pilot in one depot first",
-              "Buy AI license before setting any goal"
+              "Switch all 14 depots",
+              "Buy AI before goals",
+              "2-week 1-depot pilot"
             ],
-            "best": 1
+            "best": 2
           },
           {
             "label": "2. People & Floor Support",
             "opts": [
-              "Hands-on training with floor champions",
-              "Short slide email with no floor practice",
-              "Silent update released without staff notice"
+              "Short email, no practice",
+              "Hands-on floor training",
+              "Silent update, no notice"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Process & Security",
             "opts": [
-              "API links, Encryption, and human gates",
-              "Separate Excel sheets saved per depot",
-              "Shared open folder with no access rules"
+              "APIs, Encryption, gates",
+              "Separate Excel silos",
+              "Open shared folders"
             ],
             "best": 0
           }
@@ -11314,12 +11314,12 @@ export const CURRICULUM = {
         "ccq": "Why can two companies buy the exact same software and get completely different results?",
         "twistAlert": "⚡ LIVE UPDATE: The CEO wants to skip the 2-week Pilot and switch all 14 warehouses tonight! Give 1 reason to run the Pilot first.",
         "decisions": [
-          "Unite People, Process, Tech: 1-depot Pilot, training, and Encryption",
-          "Switch all fourteen depots next Monday without any pilot test",
-          "Buy new AI tools while keeping separate depot Excel silos",
-          "Skip staff training and Encryption rules for a faster launch"
+          "Launch 14 depots, no pilot test",
+          "Buy AI tools, keep Excel silos",
+          "Pair WMS, training, 4-step routine",
+          "Skip training and Encryption rules"
         ],
-        "bestDecision": 0,
+        "bestDecision": 2,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -11334,11 +11334,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Your company spent 2 million SAR on a modern cloud WMS six months ago.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Company paid 2M SAR for cloud WMS; staff still use Excel.",
-              "Company painted fresh yellow walkways inside depot loading zone.",
-              "Company ordered ten spare charging docks for handheld scanners."
+              "Firm painted yellow walkways inside the loading zone.",
+              "Firm bought ten spare docks for handheld scanners.",
+              "Firm bought cloud WMS, yet staff still use Excel."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "ليس برنامجاً وحدَه: شراء نظام سحابي بدون تدريب يجعل الموظفين يعودون للأوراق."
           },
           {
@@ -11354,11 +11354,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Digital Transformation is NEVER software alone.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Turn off computers and use sticky notes.",
-              "Digital Transformation is NEVER software alone.",
-              "Hire coders for 12 months to write code."
+              "Digital Transformation keeps every Excel silo.",
+              "Digital Transformation skips staff training days.",
+              "Digital Transformation is never software alone."
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "الركائز الثلاث: التكنولوجيا (Technology) + الأفراد (People) + العمليات (Processes)."
           },
           {
@@ -11374,10 +11374,10 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Transformation needs new software alone; old Excel silos stay.",
-              "Transformation replaces staff training with fast Monday cutovers.",
-              "Transformation unites People, clean Process, and secure Tech."
+              "Transformation unites People, clean Process, and secure Tech.",
+              "Transformation replaces staff training with fast Monday cutovers."
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "stretchTrap": "Bonus Check: Do AI and bots replace logistics pros, or upgrade their role?",
             "stretchAns": "Bots take over repetitive typing while humans design flows, solve exceptions, and lead teams.",
             "arHint": "المرونة والقدرة على التعافي (Agility & Resilience): سرعة التكيف مع السوق والتعافي السريع من الأزمات."
@@ -11394,11 +11394,11 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "A 2-week Pilot in 1 depot finds bugs cheaply before scaling.",
-              "Switching 14 depots overnight avoids running any pilot test.",
-              "Hiding scan errors speeds up launch across regional warehouses."
+              "Hiding scan errors speeds launch across all depots.",
+              "Switching 14 depots overnight skips any pilot test.",
+              "A 2-week Pilot in 1 depot catches bugs early."
             ],
-            "verifyAns": 0,
+            "verifyAns": 2,
             "arHint": "قيادة التغيير: تدريب أبطال ميدانيين في كل مستودع يضمن استمرار النجاح."
           }
         ]
@@ -11479,141 +11479,141 @@ export const CURRICULUM = {
           "id": "L18_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Besides Technology, which two elements must change for successful Digital Transformation?",
+          "stem": "Alongside Technology, which two pillars must align for lasting Digital Transformation?",
           "options": [
-            "An unattended night bot",
-            "People and business processes",
-            "Static monthly KPI sheets",
-            "A manager approval gate"
+            "People and processes",
+            "Macros and local folders",
+            "Static PDFs and printers",
+            "Data silos and overtime"
           ],
-          "ans": 1,
-          "rationale": "Digital transformation requires aligning Technology, People, and Processes together."
+          "ans": 0,
+          "rationale": "Real transformation succeeds only when Technology, People, and Processes change together."
         },
         {
           "id": "L18_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A 15-depot logistics firm wants to adopt AI picking without risking an expensive company-wide failure. What is Stage 3 of the roadmap?",
+          "stem": "A 15-depot firm wants to test AI picking without risking a network-wide failure. What step comes first?",
           "options": [
-            "Switch all 15 depots blindly",
-            "Delete every manual checklist",
-            "Run a small-scale pilot first",
-            "Fire experienced shift leads"
+            "Switch all 15 depots now",
+            "Drop all backup manuals",
+            "Run one depot pilot",
+            "Cut veteran floor leads"
           ],
           "ans": 2,
-          "rationale": "Starting with a small Pilot / Proof of Concept tests real results cheaply before scaling."
+          "rationale": "A small pilot proves value and exposes glitches safely before scaling across all depots."
         },
         {
           "id": "L18_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Food exporters, port customs, and retail buyers want a shared, tamper-proof record of every handoff. Which technology provides this?",
+          "stem": "Exporters, customs, and buyers need one shared, tamper-proof record of every cargo handoff. What fits best?",
           "options": [
-            "Static monthly KPI sheets",
-            "Offline local text files",
-            "Static weekly PDFs",
-            "A shared Blockchain ledger"
+            "Isolated local CSV files",
+            "Shared blockchain ledger",
+            "Weekly scanned PDF logs",
+            "Single-team email threads"
           ],
-          "ans": 3,
-          "rationale": "Blockchain offers decentralized, transparent, traceable shared records across partners."
+          "ans": 1,
+          "rationale": "Blockchain gives multiple partners a shared, traceable record that resists silent edits."
         },
         {
           "id": "L18_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "Workers fear a new automation tool and secretly return to manual Excel sheets, while sales and warehouse files stay separate. Name both barriers.",
+          "stem": "Staff secretly return to old Excel files, and sales and depot data never connect. Name both barriers.",
           "options": [
-            "Change resistance and data silos",
-            "Excess training and agility",
-            "Pilot success and resilience",
-            "Strong security and clear team rules"
+            "Agility and high accuracy",
+            "Pilot KPIs and resilience",
+            "Strong roles and clear APIs",
+            "Resistance and data silos"
           ],
-          "ans": 0,
-          "rationale": "Staff hesitation is Resistance to Change, and unshared systems are Data Silos."
+          "ans": 3,
+          "rationale": "Returning to old habits shows change resistance; unshared systems are data silos."
         },
         {
           "id": "L18_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Rollout Plan: Bought 2M SAR cloud WMS. Turn off old system in all 12 depots tomorrow with zero Pilot or training.",
+          "stem": "Management bought a 2M SAR cloud WMS and plans to shut down the old tool in 12 depots tomorrow with zero training. What next?",
           "options": [
-            "✅ Approve full switchover",
-            "🛑 Hold; run depot pilot",
-            "🧪 Send long PDF guide",
-            "🔧 Upgrade cloud server RAM"
+            "Hold and run depot pilot",
+            "Approve full cutover now",
+            "Send a long PDF manual",
+            "Add extra server memory"
           ],
-          "ans": 1,
-          "rationale": "Skipping a small Pilot and hands-on training stalls depots and pushes staff back to old sheets."
+          "ans": 0,
+          "rationale": "Skipping a pilot and staff coaching stalls operations and drives workers back to old sheets."
         },
         {
           "id": "L18_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Rollout Plan: 2-week Riyadh Pilot hit 97% accuracy; floor champions trained Jeddah crew; Encryption active.",
+          "stem": "A 2-week Riyadh pilot hit 97% accuracy, floor champions trained Jeddah staff, and encryption is live. What should leadership do?",
           "options": [
-            "✅ Ready to Scale Up!",
-            "🛑 Stop Rollout",
-            "📁 Rebuild Data Silos",
-            "🚫 Cancel Training"
+            "Cancel the project now",
+            "Rebuild local data silos",
+            "Approve phased scale-up",
+            "Stop all floor coaching"
           ],
-          "ans": 0,
-          "rationale": "Proves People + Process + Technology working together safely."
+          "ans": 2,
+          "rationale": "Proven pilot metrics, trained champions, and active security mean the rollout is ready to scale."
         },
         {
           "id": "L18_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Digital transformation requires aligning Technology, Processes, and:",
+          "stem": "Successful Digital Transformation unites Technology, Processes, and:",
           "options": [
-            "Extract",
+            "Macros",
             "People",
-            "Data silos",
-            "Few-shot"
+            "Alerts",
+            "Charts"
           ],
           "ans": 1,
-          "rationale": "Real Digital Transformation aligns Technology, People, and Processes together over time."
+          "rationale": "Without trained, willing people, new software and updated workflows will fail in practice."
         },
         {
           "id": "L18_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "The ability of a supply chain to withstand and recover from disruptions is:",
+          "stem": "What term describes a supply chain ability to absorb shocks and recover quickly?",
           "options": [
-            "Data bias",
+            "Model bias",
             "Resistance",
-            "Resilience",
-            "Skewness"
+            "Opacity",
+            "Resilience"
           ],
-          "ans": 2,
-          "rationale": "Agility means adapting fast to change, while Resilience means recovering quickly from shocks."
+          "ans": 3,
+          "rationale": "Resilience means bouncing back fast from disruptions, while agility means adapting quickly."
         },
         {
           "id": "L18_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "Before rolling a new AI workflow out to all 14 Saudi depots, what is the safest first launch step?",
+          "stem": "Before launching a new AI tool at all 14 Saudi depots, what is the safest first step?",
           "options": [
-            "Run a small one-depot pilot with KPIs and training",
-            "Switch all fourteen depots live together on day one",
-            "Turn off legacy software before verifying new workflows",
-            "Skip floor staff training until after launch week"
+            "Launch all 14 depots today",
+            "Run one-depot pilot with KPIs",
+            "Drop old tools before tests",
+            "Delay staff coaching a month"
           ],
-          "ans": 0,
-          "rationale": "A small 1-depot Pilot catches bugs early, proves ROI, and builds worker confidence before scaling."
+          "ans": 1,
+          "rationale": "A one-depot pilot catches bugs early, tracks real KPIs, and builds staff trust before scaling."
         },
         {
           "id": "L18_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Launch new warehouse software Monday at 6 AM with zero floor training, and punish staff who ask questions.",
+          "stem": "A depot plans to launch new WMS software at 6 AM Monday with no training and penalize staff questions. What should you do?",
           "options": [
-            "✅ Approve Monday launch",
-            "🛑 Hold; train floor champions",
-            "🧪 Post slides on intranet",
-            "🔧 Track clicks before coaching"
+            "Approve the Monday launch",
+            "Post slides with no demo",
+            "Hold; coach shift leads",
+            "Track errors without help"
           ],
-          "ans": 1,
-          "rationale": "People and Change Management—training floor staff early—prevents fear and secret shadow spreadsheets."
+          "ans": 2,
+          "rationale": "Change management and hands-on coaching prevent fear, errors, and shadow spreadsheets."
         }
       ],
       "slideRanges": {
@@ -11748,29 +11748,29 @@ export const CURRICULUM = {
           {
             "label": "1. Unit 7 Prompts",
             "opts": [
-              "Role, Context, Format, and Few-Shot steps",
-              "Short vague prompt with raw client IDs",
-              "One first draft sent with no review"
+              "Role, Context, Few-Shot",
+              "Vague prompt, tax IDs",
+              "Draft 1 sent unchecked"
             ],
             "best": 0
           },
           {
             "label": "2. Unit 8 RPA & No-Code",
             "opts": [
-              "Rule-based bot, test rows, human gate",
-              "RPA bot used for heavy dock lifting",
-              "Live bot launched with no test batch"
+              "RPA lifting heavy loads",
+              "Live bot with no test",
+              "Rule bot, tests, gate"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Unit 9 End-to-End Flow",
             "opts": [
-              "Cut waste first, APIs, and retry queue",
-              "Automate all seven duplicate steps as-is",
-              "Screen-click bots replacing ready API links"
+              "Automate dupes as-is",
+              "Cut waste, API, retry",
+              "Click bots over APIs"
             ],
-            "best": 0
+            "best": 1
           }
         ],
         "trapNote": "Final Tip: Few-Shot = 2–3 examples; RPA = screen software; always cut wasted steps BEFORE automating!",
@@ -11794,10 +11794,10 @@ export const CURRICULUM = {
         "ccq": "What is the fastest way a strong team accidentally loses marks during the 5-minute Showcase?",
         "twistAlert": "⚡ SHOWCASE CHECK: If your carrier API drops for 10 minutes, what safe backup keeps orders from disappearing?",
         "decisions": [
-          "Cut waste, use Few-Shot/CoT, test fake rows, keep boss gates",
-          "Automate wasted paper steps unchanged using two-word prompts",
-          "Use screen-click RPA software to lift heavy wooden dock crates",
-          "Skip fake-row testing and launch unlogged bots on live bills"
+          "Cut waste, Few-Shot, test rows, gates",
+          "Automate waste using 2-word prompts",
+          "Click RPA lifting heavy dock crates",
+          "Skip tests; launch on live bills"
         ],
         "bestDecision": 0,
         "roles": [
@@ -11814,11 +11814,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: Your team has 5 minutes to present your 4-Part Smart Workflow Project (every member.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Team has 5 minutes to pitch a 4-Part Smart Workflow Project.",
               "Team needs to print fifty extra attendance sheets before class.",
+              "Team has 5 minutes to pitch a 4-Part Smart Workflow Project.",
               "Team needs to repair one loose HDMI cable near projector wall."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "العرض التقديمي (٥ دقائق): يشارك جميع أعضاء الفريق بالتساوي وبإنجليزية بسيطة واضحة."
           },
           {
@@ -11833,11 +11833,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Rubric Check: (1) Clear manual slow step & risk [5m], (2) Right tools in 'After' flow.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Rubric grades only slide colors and ignores manual risk steps.",
               "Rubric checks manual slow step [5m] and right After tools.",
-              "Rubric asks one speaker to cover all slides while others watch."
+              "Rubric asks one speaker to cover all slides while others watch.",
+              "Rubric grades only slide colors and ignores manual risk steps."
             ],
-            "verifyAns": 1,
+            "verifyAns": 0,
             "arHint": "الوحدة ٧: Role + Context + Format، وFew-Shot للجداول الدقيقة، وخطوة بخطوة للحسابات."
           },
           {
@@ -11852,9 +11852,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Unit 7: Role + Context + Format.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Remove all managers and passwords.",
-              "Post private ZATCA bills on public chat.",
-              "Unit 7: Role + Context + Format."
+              "Unit 7: Prompt with raw client ZATCA numbers.",
+              "Unit 7: Prompt with no context or output limit.",
+              "Unit 7: Prompt with Role, Context, and Format."
             ],
             "verifyAns": 2,
             "stretchTrap": "Bonus Check: Why does Few-Shot beat Zero-Shot for custom company delay codes?",
@@ -11873,9 +11873,9 @@ export const CURRICULUM = {
             "spokenStarter": "Let's hear every clue first. Then let's test which plan fits all our rules!",
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
-              "Unit 9: Cut wasted manual steps BEFORE automating.",
-              "Spend unlimited money with no check.",
-              "Close Jeddah and Riyadh hubs today."
+              "Unit 9: Cut wasted manual steps before automating.",
+              "Unit 9: Pick click-bots when clean APIs exist.",
+              "Unit 9: Automate all old paper steps without changes."
             ],
             "verifyAns": 0,
             "arHint": "راجع معايير تقييم المشروع الأربعة مع زميلك، ثم اختبر جاهزيتك لوحدات ٧–٩."
@@ -11962,141 +11962,141 @@ export const CURRICULUM = {
           "id": "R03_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "A prompt asks an AI to list carrier delays in a strict 'Carrier | Hours | Action' pipe format, and keeps drifting. What fixes it fast?",
+          "stem": "An AI keeps drifting from your required \"Carrier | Hours | Action\" pipe layout. What fixes it fast?",
           "options": [
-            "Remove all context details",
-            "Add 2 few-shot sample pairs",
-            "Make the prompt 2 words long",
-            "Delete all formatting rules"
+            "Remove all route context",
+            "Add 2 few-shot examples",
+            "Cut prompt to two words",
+            "Drop every format limit"
           ],
           "ans": 1,
-          "rationale": "Adding 2–3 input-output sample pairs locks output formatting cleanly."
+          "rationale": "Showing two or three sample pairs locks the AI onto your exact pipe-separated layout."
         },
         {
           "id": "R03_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "Why do managers choose low-code tools like Power Automate or UiPath for supply chain analysts?",
+          "stem": "Why do operations teams choose low-code platforms like Power Automate or UiPath?",
           "options": [
-            "They force analysts to code C++",
-            "They replace physical cargo trucks",
-            "Visual blocks let non-coders build",
-            "They erase old Excel inventory"
+            "Visual blocks suit non-coders",
+            "They eliminate all KPI reviews",
+            "They rewrite legacy ERP cores",
+            "They block all email alerts"
           ],
-          "ans": 2,
-          "rationale": "Drag-and-drop visual blocks and Recorders empower non-programmers to automate workflows."
+          "ans": 0,
+          "rationale": "Drag-and-drop blocks and recorders let non-programmers build useful workflows safely."
         },
         {
           "id": "R03_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "A clerk checks 400 standard customs receipts daily on an old portal with no APIs, while settling rare damage disputes. What handles the 400 receipts?",
+          "stem": "A clerk checks 400 standard customs receipts daily on an old portal with no API. Which tool handles that volume?",
           "options": [
-            "Creative human negotiation",
-            "An unattended night bot",
-            "Physical floor AGVs",
-            "Non-invasive RPA screen bots"
+            "Human vendor negotiation",
+            "Creative zero-shot drafts",
+            "Rule-based RPA screen bots",
+            "Ensemble demand forecasts"
           ],
-          "ans": 3,
-          "rationale": "High-volume, rule-based clicks on legacy screens fit non-invasive RPA."
+          "ans": 2,
+          "rationale": "High-volume, fixed-rule checks on legacy portals without APIs fit RPA screen bots."
         },
         {
           "id": "R03_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A team maps its Order-to-Cash steps, uses APIs between modern apps, and adds a pause for orders above SAR 75,000. Which two Unit 9 concepts protect quality?",
+          "stem": "A team maps Order-to-Cash, connects modern apps with APIs, and pauses orders over SAR 75,000 for review. Name the two key controls.",
           "options": [
-            "Process mapping and Human-in-the-Loop",
-            "Data silos and manual retyping",
-            "Skipping tests and blind auto-pay",
-            "Unguided two-word zero-shot prompts"
+            "Data silos and retyping",
+            "Auto-pay and skipped tests",
+            "Zero-shot and no checks",
+            "Process map and HITL gate"
           ],
-          "ans": 0,
-          "rationale": "Process Mapping cuts workflow waste upfront, while HITL prevents costly high-value errors."
+          "ans": 3,
+          "rationale": "Process mapping removes waste early, and Human-in-the-Loop protects high-value orders."
         },
         {
           "id": "R03_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Exam Check: 'Team gave 3 sample input→output pairs so AI matches exact Riyadh ticket codes (Few-Shot).'",
+          "stem": "Review note: \"Team gave 3 input-output examples so AI matched Riyadh ticket codes (Few-Shot).\" Is this accurate?",
           "options": [
-            "✅ Spot On!",
-            "🛑 Wrong Term",
-            "❌ Call It Zero-Shot",
-            "🗑️ Delete Examples"
+            "Label it as zero-shot",
+            "Accurate few-shot term",
+            "Remove the sample pairs",
+            "Call it ETL extraction"
           ],
-          "ans": 0,
-          "rationale": "Showing 2–3 input→output examples is Few-Shot Prompting."
+          "ans": 1,
+          "rationale": "Supplying 2 or 3 input-output examples inside the prompt is the definition of few-shot prompting."
         },
         {
           "id": "R03_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Exam Check: 'Team automated all 8 duplicate paper-stamp steps without removing wasted steps first.'",
+          "stem": "Review note: \"Team automated 8 duplicate paper-stamp steps without simplifying first.\" How should you flag it?",
           "options": [
-            "✅ Approve current design",
-            "🛑 Flag trap: cut waste",
-            "🧪 Add extra stamp bot",
-            "🔧 Keep duplicate log step"
+            "Flag trap; cut waste first",
+            "Approve the current design",
+            "Add a ninth stamp bot",
+            "Keep all duplicate logs"
           ],
-          "ans": 1,
-          "rationale": "Always simplify and cut wasted steps before automating."
+          "ans": 0,
+          "rationale": "Always remove wasted duplicate steps before automating so bots do not speed up waste."
         },
         {
           "id": "R03_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which Unit 7 technique shows 2–3 sample pairs to lock output structure?",
+          "stem": "Which prompting skill puts 2 to 3 sample pairs in the prompt to lock table layout?",
           "options": [
             "Zero-shot",
-            "Few-shot",
             "Black box",
-            "ETL"
+            "Data silo",
+            "Few-shot"
           ],
-          "ans": 1,
-          "rationale": "Few-Shot examples lock in strict table layouts much better than zero-shot prompts."
+          "ans": 3,
+          "rationale": "Few-shot examples lock structure much more reliably than unguided zero-shot requests."
         },
         {
           "id": "R03_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Which Unit 8 feature captures mouse clicks once to build a bot?",
+          "stem": "Which automation tool feature captures mouse clicks once to draft a bot workflow?",
           "options": [
-            "Orchestrator",
-            "Data silo",
+            "API gate",
+            "Warehouse",
             "Recorder",
-            "Blockchain"
+            "Dashboard"
           ],
           "ans": 2,
-          "rationale": "Cut duplicate manual steps first before connecting RPA bots or API bridges."
+          "rationale": "The Recorder watches clicks and typing once and turns them into repeatable starter steps."
         },
         {
           "id": "R03_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "In your 20-mark practical project pitch, which four parts earn the full 20 practical marks?",
+          "stem": "In the 20-mark practical project pitch, which four parts earn full marks?",
           "options": [
-            "Problem data, 4-step flow, guarded prompt, and team pitch",
-            "Python scripts, server tuning, SQL queries, and code review",
-            "Vendor bids, warehouse leases, truck purchases, and HR plans",
-            "Single speaker talk, slide theory, quiz memory, and notes"
+            "Problem data, flow, prompt, pitch",
+            "Python code, SQL, tuning, servers",
+            "Bids, depot lease, fleet, hiring",
+            "Theory quiz, notes, essays, solo"
           ],
           "ans": 0,
-          "rationale": "The 20-mark project scores all 4 practical parts and requires every squad member to present."
+          "rationale": "The 20-mark project grades problem data, 4-step workflow, guarded prompt, and team pitch."
         },
         {
           "id": "R03_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Team project workflow automates 4 steps, but has zero Human-in-the-Loop check on 100,000 SAR refunds.",
+          "stem": "A student project flow automates 4 steps with zero human check on 100,000 SAR refunds. What is missing?",
           "options": [
-            "✅ Approve full auto-refund",
-            "🛑 Hold; add human gate",
-            "🧪 Split refunds into halves",
-            "🔧 Check logs every Friday"
+            "Approve full auto payout",
+            "Hold and add human gate",
+            "Split payouts in half",
+            "Check logs every Friday"
           ],
           "ans": 1,
-          "rationale": "Every high-mark AIS215 workflow includes a clear Human-in-the-Loop safety check on big money or risk."
+          "rationale": "Every safe AIS215 workflow puts a Human-in-the-Loop gate before high-value payouts."
         }
       ],
       "slideRanges": {
@@ -12231,27 +12231,27 @@ export const CURRICULUM = {
           {
             "label": "1. Unit 10 ETL & BI",
             "opts": [
-              "Clean ETL, five KPIs, and limit alerts",
-              "Raw load, forty charts, constant phone buzz",
-              "Manual Sunday CSV merges with static PDF"
+              "Raw load, 40 charts",
+              "ETL, 5 KPIs, alerts",
+              "Sunday CSV + PDF"
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "2. Unit 11 AI Forecasting",
             "opts": [
-              "History, Ramadan signals, and human edit",
-              "Flat quiet-month average for peak Ramadan",
-              "Locked AI order with no planner review"
+              "Flat Ramadan average",
+              "Locked AI, no review",
+              "Signals + human edit"
             ],
-            "best": 0
+            "best": 2
           },
           {
             "label": "3. Unit 12 Transformation",
             "opts": [
-              "Small pilot, staff training, and Encryption",
-              "Fourteen-depot launch with no pilot test",
-              "New software kept on old depot silos"
+              "Pilot, train, Encrypt",
+              "14-depot launch solo",
+              "AI on Excel silos"
             ],
             "best": 0
           }
@@ -12277,12 +12277,12 @@ export const CURRICULUM = {
         "ccq": "How do Units 10, 11, and 12 connect inside one modern Saudi supply chain?",
         "twistAlert": "⚡ FINAL CHECK: Connect ETL, AI Forecasting, and a 1-Depot Pilot in one simple sentence!",
         "decisions": [
-          "Clean ETL, 5-KPI alerts, AI peaks, human edits, trained Pilots",
-          "Skip Transform, flat Ramadan orders, fourteen-depot instant launch",
-          "Forty tiny charts with constant alerts for every normal truck",
-          "Buy modern AI tools while keeping old depot Excel silos"
+          "Skip Transform, flat Ramadan, 14-depot launch",
+          "ETL, AI peaks, human edits, trained pilots",
+          "40 tiny charts pinging every normal truck",
+          "New AI software running on Excel silos"
         ],
-        "bestDecision": 0,
+        "bestDecision": 1,
         "roles": [
           {
             "key": "SENSOR_DATA",
@@ -12296,11 +12296,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows our main problem: A student mixed up ETL order (put Load first), chose a moving average for a new.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
-              "Student put Load first in ETL and flat average for new stock.",
               "Student tested a new RPA flow on ten fake rows before launch.",
+              "Student put Load first in ETL and flat average for new stock.",
               "Student built a 5-KPI BI board with alert limits on cold rooms."
             ],
-            "verifyAns": 0,
+            "verifyAns": 1,
             "arHint": "الوحدة ١٠: الترتيب الدائم Extract ثم Transform (تنظيف) ثم Load، ثم لوحات BI والتنبيهات."
           },
           {
@@ -12316,9 +12316,9 @@ export const CURRICULUM = {
             "spokenStarter": "My card shows the smart tool: Unit 10: Always Extract → Transform (clean) → Load into Cloud → Live BI Dashboard +.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
-              "Unit 10: Load → Extract → Transform raw units straight to BI.",
+              "Unit 10: Skip Transform so mixed °F and °C hit live screens.",
               "Unit 10: Extract → Transform clean → Load to BI dashboard.",
-              "Unit 10: Skip Transform so mixed °F and °C hit live screens."
+              "Unit 10: Load → Extract → Transform raw units straight to BI."
             ],
             "verifyAns": 1,
             "arHint": "الوحدة ١١: التنبؤ الذكي يتفوق على المتوسطات البسيطة في المواسم والمنتجات الجديدة."
@@ -12335,11 +12335,11 @@ export const CURRICULUM = {
             "spokenStarter": "My card has an important safety rule: Unit 10: ETL = Extract, Transform (clean °C/SAR & duplicates), Load into 5-KPI BI.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
-              "Unit 10: ETL keeps °F/°C mixed inside forty tiny BI charts.",
-              "Unit 10: Load raw files first, then fix blanks next Monday.",
-              "Unit 10: Extract, Transform (°C/SAR), Load into 5-KPI BI."
+              "Unit 10: Extract, Transform (°C/SAR), then Load to BI.",
+              "Unit 10: Keep °F/°C mixed inside forty tiny BI charts.",
+              "Unit 10: Load raw files first, fix blanks next week."
             ],
-            "verifyAns": 2,
+            "verifyAns": 0,
             "stretchTrap": "Bonus Check: Why do BI boards and AI Forecasts both fail if teams keep separate Excel Data Silos?",
             "stretchAns": "Hidden files starve dashboards and forecasts of real stock and sales updates.",
             "arHint": "الوحدة ١٢: نجاح التحول الرقمي يتطلب توافق التكنولوجيا والأفراد والعمليات معاً."
@@ -12357,8 +12357,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Quick Check — Tap your card's key limit:",
             "verifyOptions": [
               "Unit 12: Digital Transformation = People + Process + Tech.",
-              "Unit 12: Digital Transformation = Big Software + Zero Training.",
-              "Unit 12: Digital Transformation = Excel Silos + Faster Laptops."
+              "Unit 12: Digital Transformation = Excel Silos + Faster Laptops.",
+              "Unit 12: Digital Transformation = Big Software + Zero Training."
             ],
             "verifyAns": 0,
             "arHint": "أكمل اختبار الخرافة والحقيقة السريع ثم جرّب ألعاب المراجعة في الصالة التفاعلية لترسيخ المعلومات!"
@@ -12441,141 +12441,141 @@ export const CURRICULUM = {
           "id": "R04_C1",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #1",
-          "stem": "Why do logistics analysts clean and standardize data during ETL Transform before loading into Power BI?",
+          "stem": "Why must analysts clean and match units during ETL Transform before loading Power BI?",
           "options": [
-            "To hide empty shelf warnings",
-            "So charts show accurate metrics",
-            "To increase duplicate order rows",
-            "To disable cloud data storage"
+            "To hide empty shelf alerts",
+            "To keep duplicate rows live",
+            "So KPIs stay true and clear",
+            "To block cloud sync feeds"
           ],
-          "ans": 1,
-          "rationale": "Clean standardized ETL outputs guarantee BI dashboards and automated triggers act on reliable numbers."
+          "ans": 2,
+          "rationale": "Clean, matched ETL data ensures BI boards and automated alerts act on trustworthy numbers."
         },
         {
           "id": "R04_C2",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #2",
-          "stem": "A grocery chain's 4-month moving average failed badly during a sudden heatwave and new product launch. Which upgrade fixes both?",
+          "stem": "A grocer 4-month average failed during both a heatwave and a new item launch. Which upgrade fixes both?",
           "options": [
-            "Static past averages without signals",
-            "Removing weather alerts entirely",
-            "AI forecasting with external signals",
-            "Static monthly charts after stockouts"
+            "Static moving averages",
+            "Weekly manual tally log",
+            "Separate warehouse silos",
+            "AI with weather signals"
           ],
-          "ans": 2,
-          "rationale": "AI intelligent forecasting incorporates external weather/market signals and complex patterns."
+          "ans": 3,
+          "rationale": "AI forecasting brings in outside drivers like weather and launch traits to react faster."
         },
         {
           "id": "R04_C3",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #3",
-          "stem": "Why do data science teams combine multiple models using Ensemble Methods?",
+          "stem": "Why do forecasting teams combine several models using Ensemble methods?",
           "options": [
-            "To make predictions slower overall",
-            "To delete historical sales tables",
-            "To avoid checking test accuracy",
-            "To boost accuracy and stability"
+            "To drop old sales tables",
+            "To raise forecast accuracy",
+            "To slow down daily scoring",
+            "To skip accuracy checks"
           ],
-          "ans": 3,
-          "rationale": "Blending multiple base models reduces single-model errors and increases robustness."
+          "ans": 1,
+          "rationale": "Blending diverse models smooths out single-model mistakes and stabilizes predictions."
         },
         {
           "id": "R04_C4",
           "kind": "CASE_BLITZ",
           "tag": "SAUDI ROUTE CASE #4",
-          "stem": "A 10-warehouse distributor launches new cloud AI tools across all sites on Day 1 without staff coaching, and workers return to paper. What two Unit 12 steps were skipped?",
+          "stem": "A firm launched cloud AI across 10 depots on Day 1 with no coaching, so staff went back to paper. What two steps were missed?",
           "options": [
-            "Pilot testing and change management",
-            "Data silos and password sharing",
-            "Moving averages and paper logs",
-            "Ignoring cyber defenses completely"
+            "Pilot and staff coaching",
+            "Data silos and shared keys",
+            "Paper logs and flat averages",
+            "Slow bots and manual typing"
           ],
           "ans": 0,
-          "rationale": "Starting with a small Pilot and supporting staff via Change Management & Training prevents rejection."
+          "rationale": "A small pilot plus change management and coaching stop rejection and shadow spreadsheets."
         },
         {
           "id": "R04_R1",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #1",
-          "stem": "Exam Check: 'Skipping Transform in ETL let °F and °C mix together on the live Power BI screen.'",
+          "stem": "Review note: \"Skipping ETL Transform mixed °F and °C on the live Power BI screen.\" What is the right flag?",
           "options": [
-            "✅ Approve quick shortcut",
-            "🛑 Flag trap: transform units",
-            "🧪 Plot raw Fahrenheit chart",
-            "🔧 Hide chart axis labels"
+            "Approve quick shortcut",
+            "Plot raw mixed values",
+            "Flag trap; match units",
+            "Hide chart axis labels"
           ],
-          "ans": 1,
-          "rationale": "Transform cleans data and matches units (°C, SAR) before loading BI."
+          "ans": 2,
+          "rationale": "Transform must standardize units (°C, SAR) and formats before loading dashboards."
         },
         {
           "id": "R04_R2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #2",
-          "stem": "Exam Check: 'Company tested a 2-week Dammam Pilot, trained floor champions, broke Data Silos, then scaled up.'",
+          "stem": "Review note: \"2-week Dammam pilot, trained champions, broke data silos, then scaled.\" How do you rate it?",
           "options": [
-            "✅ Best Rollout Plan!",
-            "🛑 Wrong Plan",
-            "💥 Switch Overnight",
-            "📁 Keep Silos"
+            "Mark plan as unsafe",
+            "Switch sites overnight",
+            "Keep teams in silos",
+            "Approve rollout plan"
           ],
-          "ans": 0,
-          "rationale": "Small Pilot + hands-on training + broken silos = lasting Digital Transformation."
+          "ans": 3,
+          "rationale": "A small pilot, hands-on training, and connected data build lasting digital transformation."
         },
         {
           "id": "R04_T1",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 1",
-          "stem": "Which ETL step cleans errors and standardizes formats before storage?",
+          "stem": "Which ETL stage fixes errors and matches units before loading into storage?",
           "options": [
             "Extract",
-            "Transform",
             "Load",
-            "Chart"
+            "Transform",
+            "Trigger"
           ],
-          "ans": 1,
-          "rationale": "Transforming and cleaning data BEFORE loading keeps Power BI dashboards trustworthy."
+          "ans": 2,
+          "rationale": "Transform cleans raw errors and aligns units before data lands in the BI warehouse."
         },
         {
           "id": "R04_T2",
           "kind": "RAPID_FIX",
           "tag": "QUICK FIX ROUND 2",
-          "stem": "Combining multiple AI forecasting models for higher accuracy uses:",
+          "stem": "Blending multiple AI demand models to cut single-model error uses:",
           "options": [
             "Moving averages",
-            "Data silos",
             "Ensemble methods",
-            "Paper ledgers"
+            "Process mapping",
+            "Screen macros"
           ],
-          "ans": 2,
-          "rationale": "Buying software alone fails unless teams receive training and simpler daily processes."
+          "ans": 1,
+          "rationale": "Ensemble methods average or weight several models to achieve stronger forecast accuracy."
         },
         {
           "id": "R04_X1",
           "kind": "QUIZ",
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
-          "stem": "A BI dashboard automatically pings the Riyadh duty manager on Teams the moment cold-room heat passes 4.0°C. What feature is this?",
+          "stem": "A Power BI board pings the Riyadh manager on Teams the moment cold-room heat passes 4.0°C. What feature is this?",
           "options": [
-            "Automated KPI threshold alert",
-            "Manual monthly PDF archive",
-            "Data Silo spreadsheet",
-            "Zero-Shot poem prompt"
+            "Monthly PDF archive",
+            "Offline data silo",
+            "Zero-shot text rule",
+            "KPI threshold alert"
           ],
-          "ans": 0,
-          "rationale": "BI threshold alerts watch live KPIs 24/7 and notify humans immediately when a safety limit breaks."
+          "ans": 3,
+          "rationale": "Automated KPI threshold alerts watch live metrics and warn humans as soon as limits break."
         },
         {
           "id": "R04_X2",
           "kind": "ROGUE_AI",
           "tag": "🚨 SPOT THE AI MISTAKE #3",
-          "stem": "AI Action: Old customs system has no API, while modern WMS has an API. Refuse to connect them and keep typing rows by hand forever.",
+          "stem": "An old customs tool has no API while the modern WMS has an API, so staff retype every row by hand. What is better?",
           "options": [
-            "✅ Approve manual typing",
-            "🛑 Hold; pair RPA and API",
-            "🧪 Wait for legacy rebuild",
-            "🔧 Disconnect WMS cloud feed"
+            "Pair RPA with WMS API",
+            "Keep typing rows by hand",
+            "Wait for a full rebuild",
+            "Turn off the WMS API"
           ],
-          "ans": 1,
-          "rationale": "Use RPA for the legacy screen without an API and direct APIs for modern cloud apps."
+          "ans": 0,
+          "rationale": "Use RPA for the legacy screen without an API and direct APIs for modern cloud systems."
         }
       ],
       "slideRanges": {
