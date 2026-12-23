@@ -97,7 +97,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Heavy steel storage rack\" and confirm with your team.\" — Follow \"Heavy steel storage rack\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "First [receiving] -> Next [put-away] -> Finally [packing] — e.g. After receiving, workers complete put-away.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -331,7 +331,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Order picking from shelves\" and confirm with your team.\" — Follow \"Order picking from shelves\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Could you please + [Base Verb V1]...? — e.g. Could you please sign in at reception?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -565,7 +565,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Order Desk Phone Call & Missing-Parcel Follow-Up) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Advance Shipping Notice alert\" and confirm with your team.\" — Follow \"Advance Shipping Notice alert\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Could you please confirm / spell + [Noun]? — e.g. Could you please confirm the exact quantity?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -799,7 +799,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery Window) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"An e-commerce fulfillment center\" and confirm with your team.\" — Follow \"An e-commerce fulfillment center\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "within + [X business days] • in + [Month] — e.g. Orders arrive within three business days.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -1033,7 +1033,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (International Shipment Tracking & Customs Delay Phone Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"We regret the unforeseen delay.\" and confirm with your team.\" — Follow \"We regret the unforeseen delay.\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "AWB = Air Waybill (Air) • BOL = Bill of Lading (Sea/Land) — e.g. Verify the AWB before the cargo jet departs.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1267,7 +1267,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Use clear 'to / via' routing with calm delay updates.\" — Follow \"to / via\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Please find attached... • Kindly confirm receipt... — e.g. Please find attached the BOL for your reference.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -1501,7 +1501,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Transport Mode Shark-Tank: Defending Your Route & Mode Choice) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"International maritime sea freight\" and confirm with your team.\" — Follow \"International maritime sea freight\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "good -> better -> the best • bad -> worse -> the worst — e.g. Road haulage is better than rail for doorstep drops.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -1740,7 +1740,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Loading Dock Supervisor Briefing & Active-to-Passive Safety Check) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"A sloped loading ramp\" and confirm with your team.\" — Follow \"A sloped loading ramp\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "1 FEU (40-ft) = 2 TEUs (2 × 20-ft) • FTL vs. LTL — e.g. Five FEU containers equal ten TEUs of cargo.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1974,7 +1974,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Warehouse Inventory Audit Clinic: Diagnosing Losses & Pitching Lean Controls) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Confirming exact order quantity\" and confirm with your team.\" — Follow \"Confirming exact order quantity\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Perishables = FIFO • Lean Factory = JIT • Buffer = Safety Stock — e.g. Pharmacies apply FIFO and hold safety stock.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -2208,7 +2208,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Supplier Price & TCO/ROI Negotiation + Project Team Check) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Assigned parcel tracking number\" and confirm with your team.\" — Follow \"Assigned parcel tracking number\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Are you open to negotiating [payment terms / volume pricing]? — e.g. What is your best offer for five hundred units?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -2442,7 +2442,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (60s + 60s Units 1–3 Speed Quiz & Role-Play Relay) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Order picking from shelves\" and confirm with your team.\" — Follow \"Order picking from shelves\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "PO (buy) vs. SO (confirm) vs. ASN (pre-alert) vs. POD (signed) — e.g. EDI sends the ASN before drivers collect the POD.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -2676,7 +2676,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Midterm Oral Dress Rehearsal: Mode Pitch, Inventory Fix & Vendor Negotiation) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"They become obsolete models\" and confirm with your team.\" — Follow \"They become obsolete models\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "[Term] is/means [Core Function] so/whereas [Contrast/Goal]. — e.g. Dunnage is protective padding placed between crates to stop shifting.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -2910,7 +2910,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live 5-Step Customer Hotline Call: Missing or Late Medical Delivery) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"We apologize for the delay.\" and confirm with your team.\" — Follow \"We apologize for the delay.\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Our records show... + We can offer [refund / replacement] — e.g. We will dispatch the missing cartons immediately.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -3144,7 +3144,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (De-Escalating a High-Stakes Call Using Formal Tone & 2 First-Conditional Promises) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Overall customer satisfaction score\" and confirm with your team.\" — Follow \"Overall customer satisfaction score\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "One moment, please, while I verify your record. — e.g. Let me check the live GPS status for you right now.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -3383,7 +3383,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Presenting Mini-Report Findings & Resolving a Formal B2B Supplier Complaint) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"At the end Appendices\" and confirm with your team.\" — Follow \"At the end Appendices\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "We recommend + [Verb-ing] + [Object] — e.g. We recommend upgrading route optimization software.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -3617,7 +3617,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Project Slide 3 Rehearsal: 4-Move Damaged Cargo & Insurance Claim Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Cracked across front glass\" and confirm with your team.\" — Follow \"Cracked across front glass\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "I understand how frustrating... + Please accept our apologies... — e.g. We recognize the impact and apologize for this oversight.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -3856,7 +3856,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Export Desk Audit: Spotting & Fixing a Packing List vs. Commercial Invoice Mismatch) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"National balance of trade\" and confirm with your team.\" — Follow \"National balance of trade\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "Quota = Limit • Embargo = Total Ban • FTA = Lower Barriers — e.g. An embargo bans trade completely, whereas a quota caps volume.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4090,7 +4090,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder vs. Exporter)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Approved import licensing permit\" and confirm with your team.\" — Follow \"Approved import licensing permit\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "HS Code (classifies) • Cert. of Origin (country) • Duty (tax) — e.g. Correct HS codes and Certificates of Origin prevent port holds.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -4324,7 +4324,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Pitching AMRs & AI Demand Forecasting to a Cautious Warehouse Director) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"High upfront installation costs\" and confirm with your team.\" — Follow \"High upfront installation costs\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "[People] + used to + [Base Verb V1] (past only!) — e.g. Pickers used to walk fifteen kilometers every shift.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -4558,7 +4558,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4 Dress Rehearsal!)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"To begin with, sensors save\" and confirm with your team.\" — Follow \"To begin with, sensors save\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "As a result, / Consequently, + [Subject + Verb] — e.g. As a result, order processing takes under five minutes.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4792,7 +4792,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (60s + 60s Units 8–9 Hotline, Report & Insurance Claim Relay) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Use 'is / will' clearly and record damage photos fast.\" — Follow \"is / will\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "dented (hollow) • crushed (flat) • cracked (glass) • torn (paper) • leaking (liquid) — e.g. Drums arrived dented; cardboard sacks arrived torn.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -5026,7 +5026,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete Summary!)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Best team choice: \"Follow \"Robot Fleet Management System\" and confirm with your team.\" — Follow \"Robot Fleet Management System\" and confirm with your team.",
+      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
       "jigsawStretchQ": "AMR (floor robot) ≠ RPA (office software) • HS Code ≠ SaaS — e.g. AMRs move boxes on floors, whereas RPA automates invoice entry.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
