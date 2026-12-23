@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=30';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=31';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,24 +7,24 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=30';
+} from './course-loader.js?v=31';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=30';
+} from './views-home.js?v=31';
 import {
   makeCohortId,
   parseBulkRosterText,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=30';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=30';
-import { renderAdminPanelHtml } from './views-admin.js?v=30';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=30';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=30';
+} from './views-roster.js?v=31';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=31';
+import { renderAdminPanelHtml } from './views-admin.js?v=31';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=31';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=31';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -33,7 +33,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=30';
+} from './mixer-engine.js?v=31';
 import {
   auth,
   db,
@@ -65,7 +65,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=30';
+} from './firebase-config.js?v=31';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -81,15 +81,15 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=30';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=30';
+} from './views-shift.js?v=31';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=31';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=30';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=30';
+} from './views-extra-time.js?v=31';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=31';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -3644,8 +3644,9 @@ window.AIS = {
     const ok = choiceIdx === q.answer;
     playTone(ok ? 'ok' : 'err');
     const statKey = getPracticeStatKey(qId);
-    const nextStats = { ...(state.userProfile?.practiceStats || {}), [statKey]: { choice: choiceIdx, ok } };
-    if (state.userProfile) state.userProfile.practiceStats = nextStats;
+    if (!state.userProfile) state.userProfile = { practiceStats: {} };
+    const nextStats = { ...(state.userProfile.practiceStats || {}), [statKey]: { choice: choiceIdx, ok } };
+    state.userProfile.practiceStats = nextStats;
     render();
 
     if (state.user && !state.isTeacher) {
@@ -3658,10 +3659,11 @@ window.AIS = {
 
   resetStudyItem(qId) {
     const statKey = getPracticeStatKey(qId);
-    const nextStats = { ...(state.userProfile?.practiceStats || {}) };
+    if (!state.userProfile) state.userProfile = { practiceStats: {} };
+    const nextStats = { ...(state.userProfile.practiceStats || {}) };
     delete nextStats[statKey];
     delete nextStats[qId];
-    if (state.userProfile) state.userProfile.practiceStats = nextStats;
+    state.userProfile.practiceStats = nextStats;
     render();
   },
 
@@ -3682,11 +3684,12 @@ window.AIS = {
     const ok = wc >= (q.minWords || 15) && hits.length >= Math.min(2, kws.length);
     playTone(ok ? 'ok' : 'warn');
 
+    if (!state.userProfile) state.userProfile = { practiceStats: {} };
     const nextStats = {
-      ...(state.userProfile?.practiceStats || {}),
+      ...(state.userProfile.practiceStats || {}),
       [statKey]: { ok, text: text.slice(0, 400) }
     };
-    if (state.userProfile) state.userProfile.practiceStats = nextStats;
+    state.userProfile.practiceStats = nextStats;
     state.studyReveal[qId] = true;
     render();
 

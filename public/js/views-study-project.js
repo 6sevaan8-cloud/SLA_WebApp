@@ -6,7 +6,7 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=30';
+} from './course-loader.js?v=31';
 
 function esc(s) {
   return String(s ?? '')
@@ -557,7 +557,7 @@ export function renderStudyHubHtml(state) {
         return `
           <div class="card ${isDone ? (picked === q.answer ? 'accent-ok' : 'accent-err') : 'accent-cyan'}">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:6px;">
-              <span class="kicker">${esc(q.id)} &bull; ${esc(q.exam)} &bull; ${esc(q.unit)} (${esc(q.page || '')}) &bull; ${q.marks} Mark</span>
+              <span class="kicker">${esc(q.id)} &bull; ${esc(q.exam)} &bull; ${esc(q.unit)}${q.page ? ` (${esc(q.page)})` : ''} &bull; ${q.marks} Mark</span>
               ${
                 isDone
                   ? `<span class="badge ${picked === q.answer ? 'badge-ok' : 'badge-err'}">${picked === q.answer ? '✓ Mastered' : '✗ Retry Needed'}</span>`
@@ -568,18 +568,24 @@ export function renderStudyHubHtml(state) {
             ${q.options
               .map((opt, oi) => {
                 let cls = 'opt-btn';
+                let mark = '';
                 if (isDone) {
-                  if (oi === q.answer) cls += ' correct';
-                  else if (oi === picked) cls += ' wrong';
+                  if (oi === q.answer) {
+                    cls += ' correct';
+                    mark = '✅ ';
+                  } else if (oi === picked) {
+                    cls += ' wrong';
+                    mark = '❌ ';
+                  }
                 }
-                return `<button class="${cls}" onclick="window.AIS.answerStudyMcq('${esc(q.id)}', ${oi})"><strong>${letters[oi]})</strong> ${esc(opt)}</button>`;
+                return `<button class="${cls}" onclick="window.AIS.answerStudyMcq('${esc(q.id)}', ${oi})">${mark}<strong>${letters[oi]})</strong> ${esc(opt)}</button>`;
               })
               .join('')}
             ${
               isDone
-                ? `<div style="margin-top:8px;padding:10px 12px;border-radius:9px;background:#ECFDF5;border:1px solid #A7F3D0;font-size:0.89rem;">
-                    <strong>Why:</strong> ${esc(q.coaching)}
-                    <button class="btn ghost" style="padding:3px 8px;font-size:0.76rem;margin-left:8px;" onclick="window.AIS.resetStudyItem('${esc(q.id)}')">↺ Retry</button>
+                ? `<div style="margin-top:8px;padding:10px 12px;border-radius:9px;background:${picked === q.answer ? '#ECFDF5' : '#FEF2F2'};border:1px solid ${picked === q.answer ? '#A7F3D0' : '#FECACA'};color:${picked === q.answer ? '#065F46' : '#991B1B'};font-size:0.89rem;">
+                    <strong>${picked === q.answer ? '✅ Correct!' : `❌ Correct answer: ${letters[q.answer]}) ${esc(q.options[q.answer] || '')}`}</strong>${q.coaching ? `<div style="margin-top:4px;color:#0F172A;"><strong>Why:</strong> ${esc(q.coaching)}</div>` : ''}
+                    <button class="btn ghost" style="padding:3px 8px;font-size:0.76rem;margin-top:6px;" onclick="window.AIS.resetStudyItem('${esc(q.id)}')">↺ Retry</button>
                   </div>`
                 : ''
             }
@@ -707,7 +713,7 @@ export function renderStudyHubHtml(state) {
         </div>
       </div>
       <div style="margin-top:10px;">
-        <input class="input" type="text" placeholder="Search topic or keyword (e.g., Digital Twin, Median, Few-Shot, RPA, ETL)..." value="${esc(f.search || '')}" oninput="window.AIS.setStudyFilter('search', this.value)">
+        <input class="input" type="text" placeholder="${String(courseCode || '').toUpperCase() === 'AIS215' ? 'Search topic or keyword (e.g., Digital Twin, Median, Few-Shot, RPA, ETL)...' : 'Search topic, unit, or keyword...'}" value="${esc(f.search || '')}" oninput="window.AIS.setStudyFilter('search', this.value)">
       </div>
     </div>
 

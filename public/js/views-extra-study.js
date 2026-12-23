@@ -1,5 +1,5 @@
-import { esc } from './views-shift.js?v=30';
-import { getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=30';
+import { esc } from './views-shift.js?v=31';
+import { getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=31';
 
 // ============================================================================
 // Pure Worksheet & 1-on-1 Private Lesson Guide Generators (Print-Ready A4)
