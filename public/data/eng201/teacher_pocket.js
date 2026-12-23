@@ -83,12 +83,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Fulfillment Hub",
       "simTitle": "L01 Scenario Test — Riyadh Fulfillment Hub",
       "simWinningSwitches": [
-        "1. Which vertical metal framework stores pallets in multiple tiers to save floor area? → \"Heavy steel storage rack\"",
-        "2. What do warehouse staff call the clear walkway separating two rows of shelving? → \"A marked warehouse aisle\"",
-        "3. Which initial stage accepts incoming supplier trucks and checks delivery paperwork at bays? → \"The dock receiving stage\""
+        "1. Action verb slot: Pick the correct sentence for hourly SKU picking. → \"Staff pick urgent SKUs.\"",
+        "2. Location be-slot: Show where the heavy pallets sit inside Zone A. → \"Heavy pallets are on racks.\"",
+        "3. Process sequence: Which order matches normal warehouse floor flow? → \"Receiving, put-away, packing.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L01 rule (\"Action Verb Slot\") — e.g., \"Heavy steel storage rack\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L01 rules cleanly at Riyadh Fulfillment Hub.",
+      "simTrapDebrief": "Check the red box — compare action verbs, be-verbs, and the 3-step floor flow.",
+      "simGoodOutcome": "3/3 right! You used accurate action verbs, location be-verbs, and zone flow.",
       "jigsawTitle": "5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Shift Supervisor (60 Seconds)): Your Desk Brief: Give your new teammate a live spoken tour of Receiving, Put-Away, and Rack/Aisle layout in Zone A.",
@@ -97,7 +97,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Walk the dock-to-pack path first, then check racks.\"",
       "jigsawStretchQ": "First [receiving] -> Next [put-away] -> Finally [packing] — e.g. After receiving, workers complete put-away.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -317,12 +317,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "L02 Scenario Test — Jeddah Islamic Port",
       "simWinningSwitches": [
-        "1. During order assembly, which task retrieves specific requested items from storage bins? → \"Order picking from shelves\"",
-        "2. Why do workers place bubble wrap around fragile bottles before sealing shipping cartons? → \"Safe packing prevents breakage\"",
-        "3. Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning? → \"RFID smart wireless tag\""
+        "1. Mandatory rule: Tell new guests the helmet rule clearly. → \"Guests must wear helmets.\"",
+        "2. Polite visitor request: Ask a guest to sign in at the desk. → \"Could you please sign in?\"",
+        "3. Tool function: Pick the line that explains what RFID gates do. → \"RFID gates read pallet tags.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L02 rule (\"Mandatory Rule\") — e.g., \"Order picking from shelves\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L02 rules cleanly at Jeddah Islamic Port.",
+      "simTrapDebrief": "Check the red box — remember no 'to' after must, and match each tool verb.",
+      "simGoodOutcome": "3/3 right! You used must, polite visitor requests, and tool verbs accurately.",
       "jigsawTitle": "Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Warehouse Safety Host (60 Seconds)): Your Desk Brief: Welcome your visiting client warmly, ask them politely to sign in, and explain 2 mandatory PPE & forklift rules.",
@@ -331,7 +331,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Issue PPE after sign-in, then brief floor rules.\"",
       "jigsawStretchQ": "Could you please + [Base Verb V1]...? — e.g. Could you please sign in at reception?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -551,12 +551,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Gulf Terminal",
       "simTitle": "L03 Scenario Test — Dammam Gulf Terminal",
       "simWinningSwitches": [
-        "1. Which electronic message warns a receiving hub ahead of time about incoming pallets? → \"Advance Shipping Notice alert\"",
-        "2. An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this? → \"Confirming exact order quantity\"",
-        "3. Select the accurate preposition for an exact daily dispatch cut-off clock time. → \"Orders close at 4:00 PM.\""
+        "1. Problem phrasal: An agent must locate a missing van right now. → \"I will track down the van.\"",
+        "2. Polite order question: Check the exact number of boxes requested. → \"Could you confirm the count?\"",
+        "3. Echo-check frame: Repeat the order clearly before ending the call. → \"Just to confirm, forty boxes.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L03 rule (\"Movement Phrasals\") — e.g., \"Advance Shipping Notice alert\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L03 rules cleanly at Dammam Gulf Terminal.",
+      "simTrapDebrief": "Check the red box — match pick up/drop off/track down and echo-check frames.",
+      "simGoodOutcome": "3/3 right! Your phrasal verbs and order echo-checks are clear and accurate.",
       "jigsawTitle": "Live Order Desk Phone Call & Missing-Parcel Follow-Up",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Fulfillment Order Agent (60 Seconds)): Your Desk Brief: Greet the caller, take an order for 25 PPE kits, ask them to spell their district, and echo-confirm quantity + total.",
@@ -565,7 +565,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Order Desk Phone Call & Missing-Parcel Follow-Up) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Echo the order details, then trace the missing stop.\"",
       "jigsawStretchQ": "Could you please confirm / spell + [Noun]? — e.g. Could you please confirm the exact quantity?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -785,12 +785,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Air Cargo",
       "simTitle": "L04 Scenario Test — King Khalid Air Cargo",
       "simWinningSwitches": [
-        "1. What kind of specialized facility processes thousands of individual online retail parcels daily? → \"An e-commerce fulfillment center\"",
-        "2. In which retail model does an online seller forward orders directly to manufacturers? → \"Direct vendor drop shipping\"",
-        "3. Which virtual GPS boundary triggers an automatic phone alert when a van approaches? → \"Smart delivery zone geofencing\""
+        "1. Exact clock time: Complete the same-day dispatch cut-off notice. → \"Cut-off closes at 4:00 PM.\"",
+        "2. Specific day & duration: Which promise uses both prepositions right? → \"Ships on Monday, arrives in 3d.\"",
+        "3. Document chain: Pick the correct order from buyer order to proof. → \"PO, SO, ASN, then POD.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L04 rule (\"Exact Clock Time\") — e.g., \"An e-commerce fulfillment center\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L04 rules cleanly at King Khalid Air Cargo.",
+      "simTrapDebrief": "Check the red box — use 'at' for clock times, 'on' for days, and check PO→POD.",
+      "simGoodOutcome": "3/3 right! You matched at/on/within and the PO-SO-ASN-POD document chain.",
       "jigsawTitle": "Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery Window",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — OPD Dispatch Coordinator (60 Seconds)): Your Desk Brief: Explain politely why a 4:35 PM Purchase Order missed today's cut-off, give the new Monday delivery window, and mention ASN + POD.",
@@ -799,7 +799,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery Window) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Explain the cut-off, then book tomorrow's window.\"",
       "jigsawStretchQ": "within + [X business days] • in + [Month] — e.g. Orders arrive within three business days.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -1019,12 +1019,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Yanbu Industrial Port",
       "simTitle": "L05 Scenario Test — Yanbu Industrial Port",
       "simWinningSwitches": [
-        "1. Select the formal email sentence notifying a client about an unexpected port postponement. → \"We regret the unforeseen delay.\"",
-        "2. Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.' → \"has / cleared\"",
-        "3. Which polite closing line invites a client to reach out with follow-up questions? → \"Please contact us anytime.\""
+        "1. Route movement: Complete 'Goods moved ___ Busan ___ Jeddah ___ Dubai.' → \"from / to / via\"",
+        "2. Present Perfect status: Complete '___ the shipment ___ customs yet?' → \"Has / cleared\"",
+        "3. Air vs. sea contract: Which document covers cargo flown on a jet? → \"Air Waybill (AWB) form\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L05 rule (\"Route Movement\") — e.g., \"We regret the unforeseen delay.\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L05 rules cleanly at Yanbu Industrial Port.",
+      "simTrapDebrief": "Check the red box — use from/to/via, has/have + V3, and AWB (air) vs. BOL (sea).",
+      "simGoodOutcome": "3/3 right! Your route phrasing, Present Perfect, and AWB/BOL choice are spot on.",
       "jigsawTitle": "International Shipment Tracking & Customs Delay Phone Call",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Saudi Importer / Logistics Manager (60 Seconds)): Your Desk Brief: Call your overseas shipping agent to ask for an update on Consignment #TRK-920, verify the AWB/BOL number, and ask for ETD & ETA.",
@@ -1033,7 +1033,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (International Shipment Tracking & Customs Delay Phone Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Share AWB status calmly, then state the next update.\"",
       "jigsawStretchQ": "AWB = Air Waybill (Air) • BOL = Bill of Lading (Sea/Land) — e.g. Verify the AWB before the cargo jet departs.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1253,12 +1253,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Logistics Zone",
       "simTitle": "L06 Scenario Test — NEOM Logistics Zone",
       "simWinningSwitches": [
-        "1. Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.' → \"to / via\"",
-        "2. What does the acronym ETD indicate on an ocean vessel schedule from Dammam? → \"Expected departure time out\"",
-        "3. Which unique code lets both shipper and buyer monitor parcel location online? → \"Assigned parcel tracking number\""
+        "1. Crisp subject line: Pick the clearest subject for a Riyadh delay email. → \"Delay Notice - Order #AB12\"",
+        "2. Attachment line: Send the Bill of Lading in a polite formal email. → \"Please find attached the BOL.\"",
+        "3. Formal apology & close: End a delay notification professionally. → \"We apologize. Kind regards,\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L06 rule (\"Crisp Subject Line\") — e.g., \"to / via\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L06 rules cleanly at NEOM Logistics Zone.",
+      "simTrapDebrief": "Check the red box — include the order ID, polite request, and formal apology.",
+      "simGoodOutcome": "3/3 right! Your subject line, attachment cue, and formal closing fit B2B tone.",
       "jigsawTitle": "Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Senior Shipping Coordinator (60 Seconds)): Your Desk Brief: Coach your partner aloud by upgrading 3 sloppy chat lines ('Hi bro', 'boxes stuck', 'send invoice fast, cheers') into a spoken formal email draft.",
@@ -1267,7 +1267,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Verify customs status, then send a calm delay email.\"",
       "jigsawStretchQ": "Please find attached... • Kindly confirm receipt... — e.g. Please find attached the BOL for your reference.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -1487,12 +1487,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Fulfillment Hub",
       "simTitle": "L07 Scenario Test — Riyadh Fulfillment Hub",
       "simWinningSwitches": [
-        "1. Which transport mode moves hundreds of heavy steel containers across oceans at low cost? → \"International maritime sea freight\"",
-        "2. Which action verb means combining several small shop orders into one larger shipment? → \"combine smaller cargo batches\"",
-        "3. What raised warehouse platform aligns directly with truck beds for smooth pallet movement? → \"An elevated loading dock\""
+        "1. Short adjective: Compare air cargo speed against ocean shipping. → \"Air is faster than sea.\"",
+        "2. Long adjective: Compare air cargo price against ocean shipping. → \"Air is more costly than sea.\"",
+        "3. Irregular form: Pick the right comparison for doorstep van drops. → \"Road is better than rail.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L07 rule (\"Short Adj (1 Syllable)\") — e.g., \"International maritime sea freight\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L07 rules cleanly at Riyadh Fulfillment Hub.",
+      "simTrapDebrief": "Check the red box — never mix 'more' with '-er', and watch irregular 'better'.",
+      "simGoodOutcome": "3/3 right! You used -er, more + adj, and better/worse accurately for modes.",
       "jigsawTitle": "Transport Mode Shark-Tank: Defending Your Route & Mode Choice",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Urgent Air & Road Planner (60 Seconds)): Your Desk Brief: Pitch why high-value electronics from Korea to Riyadh should fly by Air Cargo + local Road Haulage using >=2 comparatives and 1 superlative.",
@@ -1501,7 +1501,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Transport Mode Shark-Tank: Defending Your Route & Mode Choice) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Compare cost and speed, then defend one best mode.\"",
       "jigsawStretchQ": "good -> better -> the best • bad -> worse -> the worst — e.g. Road haulage is better than rail for doorstep drops.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -1726,12 +1726,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "L08 Scenario Test — Jeddah Islamic Port",
       "simWinningSwitches": [
-        "1. What inclined metal plate bridges a height gap between ground level and a van? → \"A sloped loading ramp\"",
-        "2. Which loading term describes tying cargo firmly with straps or chains inside containers? → \"Secure cargo lashing straps\"",
-        "3. How many standard twenty-foot container units equal three forty-foot FEU containers? → \"Six standard TEU units\""
+        "1. Present passive: Say how fragile crates are protected every shift. → \"Crates are padded with foam.\"",
+        "2. Capacity math: How many TEUs equal five 40-foot FEU containers? → \"Ten standard TEU units\"",
+        "3. Dock safety trio: Which item stops truck wheels from rolling away? → \"Wedges called chocks\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L08 rule (\"Present Passive\") — e.g., \"A sloped loading ramp\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L08 rules cleanly at Jeddah Islamic Port.",
+      "simTrapDebrief": "Check the red box — passive needs be + V3, and 1 FEU equals 2 TEUs.",
+      "simGoodOutcome": "3/3 right! Your passive forms, TEU/FEU math, and dock safety terms are exact.",
       "jigsawTitle": "Loading Dock Supervisor Briefing & Active-to-Passive Safety Check",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Loading Dock Supervisor (60 Seconds)): Your Desk Brief: Explain the difference between FTL/LTL and TEU/FEU to a junior loader, and give 3 passive-voice loading rules ('Wheels are chocked...').",
@@ -1740,7 +1740,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Loading Dock Supervisor Briefing & Active-to-Passive Safety Check) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Chock wheels and pad loads, then lash straps tight.\"",
       "jigsawStretchQ": "1 FEU (40-ft) = 2 TEUs (2 × 20-ft) • FTL vs. LTL — e.g. Five FEU containers equal ten TEUs of cargo.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1960,12 +1960,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Gulf Terminal",
       "simTitle": "L09 Scenario Test — Dammam Gulf Terminal",
       "simWinningSwitches": [
-        "1. An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this? → \"Confirming exact order quantity\"",
-        "2. Select the accurate preposition for an exact daily dispatch cut-off clock time. → \"Orders close at 4:00 PM.\"",
-        "3. What does the acronym ETD indicate on an ocean vessel schedule from Dammam? → \"Expected departure time out\""
+        "1. Adj + noun slot: Pick the right phrase for missing-stock cost. → \"High financial loss\"",
+        "2. Cause -> effect: Link poor stock rotation to spoiled dairy goods. → \"Poor rotation led to spoilage.\"",
+        "3. Method selector: Which system ships the oldest milk cartons first? → \"FIFO rotation method\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L09 rule (\"Adj + Noun Slot\") — e.g., \"Confirming exact order quantity\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L09 rules cleanly at Dammam Gulf Terminal.",
+      "simTrapDebrief": "Check the red box — never pluralize adjectives, and match FIFO/JIT/Safety Stock.",
+      "simGoodOutcome": "3/3 right! You chose exact noun slots, cause-effect verbs, and FIFO/JIT/buffer.",
       "jigsawTitle": "Warehouse Inventory Audit Clinic: Diagnosing Losses & Pitching Lean Controls",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Operations Director (60 Seconds)): Your Desk Brief: Challenge your Inventory Lead about 3 recent warehouse problems: WMS shrinkage, spoiled chilled goods, and peak-week stock-outs.",
@@ -1974,7 +1974,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Warehouse Inventory Audit Clinic: Diagnosing Losses & Pitching Lean Controls) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Count loss causes first, then match FIFO or cycle checks.\"",
       "jigsawStretchQ": "Perishables = FIFO • Lean Factory = JIT • Buffer = Safety Stock — e.g. Pharmacies apply FIFO and hold safety stock.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -2194,12 +2194,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Air Cargo",
       "simTitle": "L10 Scenario Test — King Khalid Air Cargo",
       "simWinningSwitches": [
-        "1. Which unique code lets both shipper and buyer monitor parcel location online? → \"Assigned parcel tracking number\"",
-        "2. Which term refers to bulk commercial goods moved by truck, train, ship, or plane? → \"Commercial transported cargo freight\"",
-        "3. Choose the formal phone inquiry asking a carrier for a consignment status check. → \"Could you update Shipment #52?\""
+        "1. Countable vs. uncountable: Pick the correct purchasing sentence. → \"A few vendors meet our SLA.\"",
+        "2. Negotiation frame: Ask a supplier politely to review unit pricing. → \"Are you open to lower rates?\"",
+        "3. Financial pitch: Explain why a higher-price tool still saves money. → \"Lower TCO gives strong ROI.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L10 rule (\"Countable Plural\") — e.g., \"Assigned parcel tracking number\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L10 rules cleanly at King Khalid Air Cargo.",
+      "simTrapDebrief": "Check the red box — 'a few' takes plural nouns; 'equipment' stays singular.",
+      "simGoodOutcome": "3/3 right! Your quantifiers, RFQ/SLA negotiation tone, and TCO logic are sharp.",
       "jigsawTitle": "Live Supplier Price & TCO/ROI Negotiation + Project Team Check",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — SLA Procurement Specialist (60 Seconds)): Your Desk Brief: Thank the vendor for answering your RFQ, ask to negotiate a 5% volume discount + 30-day payment terms, and insist on a 98% OTD SLA.",
@@ -2208,7 +2208,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Supplier Price & TCO/ROI Negotiation + Project Team Check) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Compare TCO and SLA terms, then ask for volume rates.\"",
       "jigsawStretchQ": "Are you open to negotiating [payment terms / volume pricing]? — e.g. What is your best offer for five hundred units?",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -2428,12 +2428,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Yanbu Industrial Port",
       "simTitle": "R01 Scenario Test — Yanbu Industrial Port",
       "simWinningSwitches": [
-        "1. During order assembly, which task retrieves specific requested items from storage bins? → \"Order picking from shelves\"",
-        "2. Why do workers place bubble wrap around fragile bottles before sealing shipping cartons? → \"Safe packing prevents breakage\"",
-        "3. Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning? → \"RFID smart wireless tag\""
+        "1. Trap 1 (verb & modal): Pick the sentence with zero grammar errors. → \"Clerks must scan every SKU.\"",
+        "2. Trap 3 (acronym pair): Which doc alerts the hub before trucks arrive? → \"ASN pre-arrival alert\"",
+        "3. Trap 4 (email tone): Choose the formal opening after 'Dear Mr. Ali,' → \"We are writing to inform you.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact R01 rule (\"Trap 1: Verb & Modal\") — e.g., \"Order picking from shelves\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow R01 rules cleanly at Yanbu Industrial Port.",
+      "simTrapDebrief": "Check the red box — review action verbs, PO/SO/ASN/POD, and formal openings.",
+      "simGoodOutcome": "3/3 right! You beat all three Midterm Revision 1 grammar and acronym traps.",
       "jigsawTitle": "60s + 60s Units 1–3 Speed Quiz & Role-Play Relay",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Warehouse & Order Desk Coach (60 Seconds)): Your Desk Brief: Quiz Partner B aloud on 3 Unit 1–2 scenarios (visitor PPE tour, 4:00 PM cut-off, and PO vs. ASN vs. POD), correcting any grammar slip!",
@@ -2442,7 +2442,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (60s + 60s Units 1–3 Speed Quiz & Role-Play Relay) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Pair each acronym fast, then run the 60s email relay.\"",
       "jigsawStretchQ": "PO (buy) vs. SO (confirm) vs. ASN (pre-alert) vs. POD (signed) — e.g. EDI sends the ASN before drivers collect the POD.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -2662,12 +2662,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Logistics Zone",
       "simTitle": "R02 Scenario Test — NEOM Logistics Zone",
       "simWinningSwitches": [
-        "1. Why do old spare parts for discontinued printers become unsaleable inside storage? → \"They become obsolete models\"",
-        "2. What backup buffer protects a pharmacy hub when supplier trucks face unexpected delays? → \"Dedicated emergency safety stock\"",
-        "3. Which inventory control technique counts a small rotating subset of shelves every week? → \"Regular scheduled cycle counting\""
+        "1. Comparisons & passive: Pick the correct dock-status sentence. → \"Pallets were loaded on Bay 4.\"",
+        "2. Adj + noun & quantifier: Pick the error-free purchasing line. → \"We bought some equipment.\"",
+        "3. 2-mark SAQ formula: Pick the strongest 1-sentence dunnage answer. → \"Dunnage is foam stopping shifts.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact R02 rule (\"Comparisons & Passive\") — e.g., \"They become obsolete models\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow R02 rules cleanly at NEOM Logistics Zone.",
+      "simTrapDebrief": "Check the red box — watch passive V3, uncountable 'equipment', and crisp SAQs.",
+      "simGoodOutcome": "3/3 right! Your comparisons, uncountables, and SAQ definitions are exam-ready.",
       "jigsawTitle": "Midterm Oral Dress Rehearsal: Mode Pitch, Inventory Fix & Vendor Negotiation",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Transport & Inventory Lead (60 Seconds)): Your Desk Brief: Compare 2 transport modes using '-er/more... than', describe passive container loading (chocks/dunnage/lashing), and pitch FIFO + safety stock!",
@@ -2676,7 +2676,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Midterm Oral Dress Rehearsal: Mode Pitch, Inventory Fix & Vendor Negotiation) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Check SAQ definitions first, then rehearse the oral pitch.\"",
       "jigsawStretchQ": "[Term] is/means [Core Function] so/whereas [Contrast/Goal]. — e.g. Dunnage is protective padding placed between crates to stop shifting.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -2896,12 +2896,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Fulfillment Hub",
       "simTitle": "L11 Scenario Test — Riyadh Fulfillment Hub",
       "simWinningSwitches": [
-        "1. Select the accurate preposition after 'apologize' in a formal delay message. → \"We apologize for the delay.\"",
-        "2. A customer rejects a replacement because the event passed. What alternative resolution fits? → \"Issue a full refund\"",
-        "3. Which tone rule applies when speaking with a first-time corporate logistics client? → \"Maintain respectful polite formal tone\""
+        "1. Verb + preposition: Choose the correct apology line for a late load. → \"We apologize for this delay.\"",
+        "2. Step 1–2 (calm & ask): Respond calmly to a missing-carton report. → \"I understand; share Order #?\"",
+        "3. Step 5 (close cleanly): Check that the buyer agrees with your fix. → \"Does this plan sound fair?\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L11 rule (\"Verb + Preposition\") — e.g., \"We apologize for the delay.\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L11 rules cleanly at Riyadh Fulfillment Hub.",
+      "simTrapDebrief": "Check the red box — pair verb + preposition (for / with / to / on) accurately.",
+      "simGoodOutcome": "3/3 right! You used apologize for, escalate to, and polite 5-step closing.",
       "jigsawTitle": "Live 5-Step Customer Hotline Call: Missing or Late Medical Delivery",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Frustrated Clinic Buyer (60 Seconds)): Your Desk Brief: Call customer service upset because Order #5520 arrived 1 day late AND 4 boxes of surgical masks are missing. Demand a fast fix!",
@@ -2910,7 +2910,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live 5-Step Customer Hotline Call: Missing or Late Medical Delivery) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Calm caller, check Order #, then offer options.\"",
       "jigsawStretchQ": "Our records show... + We can offer [refund / replacement] — e.g. We will dispatch the missing cartons immediately.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -3130,12 +3130,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "L12 Scenario Test — Jeddah Islamic Port",
       "simWinningSwitches": [
-        "1. What metric reflects how pleased buyers feel about delivery speed and parcel condition? → \"Overall customer satisfaction score\"",
-        "2. Why do logistics hubs collect short post-delivery customer rating surveys every week? → \"Feedback drives service improvements\"",
-        "3. Which customer service verb means checking progress two days later to ensure resolution? → \"Follow up with caller\""
+        "1. If-clause grammar: Pick the correct first-conditional payment alert. → \"If it fails, we will call.\"",
+        "2. Phone hold phrase: Ask a client to pause while you check GPS data. → \"One moment while I check GPS.\"",
+        "3. Call tone rule: Greet a new corporate client in formal English. → \"How may I assist you today?\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L12 rule (\"If-Clause (Condition)\") — e.g., \"Overall customer satisfaction score\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L12 rules cleanly at Jeddah Islamic Port.",
+      "simTrapDebrief": "Check the red box — If + Present Simple (no 'will'!), then will/can + V1.",
+      "simGoodOutcome": "3/3 right! You kept 'will' out of the if-clause and picked the right tone.",
       "jigsawTitle": "De-Escalating a High-Stakes Call Using Formal Tone & 2 First-Conditional Promises",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Stressed Event / Retail Director (60 Seconds)): Your Desk Brief: Call in stressed because Order #8810 is running 3 hours late before a store launch. Ask 'What will you do if...?' twice!",
@@ -3144,7 +3144,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (De-Escalating a High-Stakes Call Using Formal Tone & 2 First-Conditional Promises) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Stay formal, check GPS, then give two if/will fixes.\"",
       "jigsawStretchQ": "One moment, please, while I verify your record. — e.g. Let me check the live GPS status for you right now.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -3369,12 +3369,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Gulf Terminal",
       "simTitle": "L13 Scenario Test — Dammam Gulf Terminal",
       "simWinningSwitches": [
-        "1. Where do authors place long raw WMS tables that would clutter the main report? → \"At the end Appendices\"",
-        "2. Read: 'This report examines Q2 cold-chain delays.' Which report section opens like this? → \"Introduction stating report purpose\"",
-        "3. Which formal phrase opens a written B2B complaint about repeated late pallet deliveries? → \"I wish to complain formally.\""
+        "1. Methodology (passive): State how three months of WMS logs were used. → \"Data was pulled from logs.\"",
+        "2. Findings vs. analysis: Which line states a pure measurable finding? → \"Delays rose 15% in July.\"",
+        "3. Recommendation verb: Pick the accurate grammar after 'recommend'. → \"We recommend upgrading tools.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L13 rule (\"Methodology (Passive)\") — e.g., \"At the end Appendices\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L13 rules cleanly at Dammam Gulf Terminal.",
+      "simTrapDebrief": "Check the red box — Findings = facts/%; Recommendations = recommend + V-ing.",
+      "simGoodOutcome": "3/3 right! You separated findings from analysis and used recommend + V-ing.",
       "jigsawTitle": "Presenting Mini-Report Findings & Resolving a Formal B2B Supplier Complaint",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Supply Chain Analyst & Buyer (60 Seconds)): Your Desk Brief: Present a 30s spoken Executive Summary (Methodology -> 15% delay Finding -> 'We recommend + V-ing'), then lodge a formal complaint about Shipment #308!",
@@ -3383,7 +3383,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Presenting Mini-Report Findings & Resolving a Formal B2B Supplier Complaint) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Present Q2 facts and root cause, then offer next steps.\"",
       "jigsawStretchQ": "We recommend + [Verb-ing] + [Object] — e.g. We recommend upgrading route optimization software.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -3603,12 +3603,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Air Cargo",
       "simTitle": "L14 Scenario Test — King Khalid Air Cargo",
       "simWinningSwitches": [
-        "1. Which damage word describes a glass display screen split by a sharp fracture line? → \"Cracked across front glass\"",
-        "2. In insurance policies, what regular fee does a company pay to keep coverage active? → \"The cargo insurance premium\"",
-        "3. What out-of-pocket amount must the insured company cover before insurance pays the rest? → \"The agreed policy deductible\""
+        "1. Exact damage word: Describe metal oil drums with shallow side dents. → \"Arrived dented on sides\"",
+        "2. Insurance claim slot: Pick the right term for the buyer's self-paid share. → \"The agreed deductible sum\"",
+        "3. Move 3–4 (calm & act): Reassure the buyer right after apologizing. → \"Rest assured, we will ship.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L14 rule (\"Exact Damage Word\") — e.g., \"Cracked across front glass\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L14 rules cleanly at King Khalid Air Cargo.",
+      "simTrapDebrief": "Check the red box — cracked = glass, crushed = box, leaking = liquid.",
+      "simGoodOutcome": "3/3 right! You used exact damage words, claim phrases, and 4-move empathy.",
       "jigsawTitle": "Live Project Slide 3 Rehearsal: 4-Move Damaged Cargo & Insurance Claim Call",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Buyer Reporting Damaged Insured Cargo (60 Seconds)): Your Desk Brief: Call in urgently: describe 2 specific damage types (crushed/dented/cracked/torn/leaking) on BOL #704, cite your Policy #, and state workplace impact!",
@@ -3617,7 +3617,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Project Slide 3 Rehearsal: 4-Move Damaged Cargo & Insurance Claim Call) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Show empathy, log photos, then open the policy claim.\"",
       "jigsawStretchQ": "I understand how frustrating... + Please accept our apologies... — e.g. We recognize the impact and apologize for this oversight.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -3842,12 +3842,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Yanbu Industrial Port",
       "simTitle": "L15 Scenario Test — Yanbu Industrial Port",
       "simWinningSwitches": [
-        "1. What economic figure compares a country's total export value against total import value? → \"National balance of trade\"",
-        "2. Which international treaty lowers tariffs and simplifies border trade between partner countries? → \"A Free Trade Agreement\"",
-        "3. What general term covers tariffs, quotas, and restrictions slowing cross-border commerce? → \"Government international trade barriers\""
+        "1. Import verb (IN): Complete 'Local stores ___ fresh salmon ___ Norway.' → \"bring in / from\"",
+        "2. Trade barrier trio: Which rule puts a strict volume cap on imports? → \"A strict import quota\"",
+        "3. Weight & doc match: Which document lists gross weight without prices? → \"Packing List (PL) sheet\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L15 rule (\"Import Verbs (IN)\") — e.g., \"National balance of trade\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L15 rules cleanly at Yanbu Industrial Port.",
+      "simTrapDebrief": "Check the red box — Packing List = weights/count; Invoice = unit prices.",
+      "simGoodOutcome": "3/3 right! You nailed bring in/send out, quota/embargo/FTA, and doc roles.",
       "jigsawTitle": "Live Export Desk Audit: Spotting & Fixing a Packing List vs. Commercial Invoice Mismatch",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Export Documentation Specialist (60 Seconds)): Your Desk Brief: Explain your company's trade flow ('bring in... from' & 'send out... to'), then alert Partner B to 2 mistakes between the Packing List and Commercial Invoice!",
@@ -3856,7 +3856,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Live Export Desk Audit: Spotting & Fixing a Packing List vs. Commercial Invoice Mismatch) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Match gross weight and price docs, then clear export.\"",
       "jigsawStretchQ": "Quota = Limit • Embargo = Total Ban • FTA = Lower Barriers — e.g. An embargo bans trade completely, whereas a quota caps volume.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4076,12 +4076,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Logistics Zone",
       "simTitle": "L16 Scenario Test — NEOM Logistics Zone",
       "simWinningSwitches": [
-        "1. What official government permission is required before importing restricted medical chemicals? → \"Approved import licensing permit\"",
-        "2. Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.' → \"sell / to\"",
-        "3. Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.' → \"buy / from\""
+        "1. Time connector: Complete 'Once customs ___ cargo, vans will depart.' → \"clears\"",
+        "2. Subjectless V-ing: Pick the accurate line for checking HS codes. → \"Before loading, check HS code.\"",
+        "3. Customs key trio: Which paper proves the country making the goods? → \"Certificate of Origin\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L16 rule (\"Time Connector Clause\") — e.g., \"Approved import licensing permit\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L16 rules cleanly at NEOM Logistics Zone.",
+      "simTrapDebrief": "Check the red box — Once + Present Simple (no 'will'!), and Before + V-ing.",
+      "simGoodOutcome": "3/3 right! Your time connectors, before+V-ing, and customs docs are accurate.",
       "jigsawTitle": "Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder vs. Exporter)",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Freight Forwarder / Customs Broker (60 Seconds)): Your Desk Brief: Call your exporter client calmly: explain why Container #815 hit a port hold (HS code mismatch + missing Certificate of Origin) using 'Before releasing...'",
@@ -4090,7 +4090,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder vs. Exporter)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Verify HS code and Origin paper, then release cargo.\"",
       "jigsawStretchQ": "HS Code (classifies) • Cert. of Origin (country) • Duty (tax) — e.g. Correct HS codes and Certificates of Origin prevent port holds.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -4310,12 +4310,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Fulfillment Hub",
       "simTitle": "L17 Scenario Test — Riyadh Fulfillment Hub",
       "simWinningSwitches": [
-        "1. Why might smaller logistics firms hesitate before installing full robotic warehouse systems? → \"High upfront installation costs\"",
-        "2. Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots ___ reduce worker strain.' → \"in order to\"",
-        "3. Choose the STEP-accurate contrast between past habit and tool function with 'used to'. → \"Clerks used to type invoices.\""
+        "1. Tool function (FOR): Say what robotic end effectors do on shelves. → \"Used for gripping cartons.\"",
+        "2. Purpose clause: Complete 'We apply ML forecasting ___ cut stock-outs.' → \"in order to\"",
+        "3. Past habit contrast: Describe what pickers did before AMRs arrived. → \"Pickers used to walk far.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L17 rule (\"Tool Function (FOR)\") — e.g., \"High upfront installation costs\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L17 rules cleanly at Riyadh Fulfillment Hub.",
+      "simTrapDebrief": "Check the red box — used FOR + V-ing, in order TO + V1, used TO + V1 (past).",
+      "simGoodOutcome": "3/3 right! You separated used for, in order to, and past habit 'used to'.",
       "jigsawTitle": "Pitching AMRs & AI Demand Forecasting to a Cautious Warehouse Director",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Innovation & Robotics Lead (60 Seconds)): Your Desk Brief: Pitch replacing manual carts with AMRs + a Fleet Management System and ML demand forecasting, using 'are used for + V-ing' and 'in order to + V1'!",
@@ -4324,7 +4324,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Pitching AMRs & AI Demand Forecasting to a Cautious Warehouse Director) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Weigh cost versus speed, then pitch a pilot.\"",
       "jigsawStretchQ": "[People] + used to + [Base Verb V1] (past only!) — e.g. Pickers used to walk fifteen kilometers every shift.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",
@@ -4544,12 +4544,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port",
       "simTitle": "L18 Scenario Test — Jeddah Islamic Port",
       "simWinningSwitches": [
-        "1. During a technical pitch, which signpost cleanly introduces your first main argument? → \"To begin with, sensors save\"",
-        "2. Which signpost introduces concrete numbers or a real Saudi port example mid-presentation? → \"For instance, Jeddah cut waits\"",
-        "3. Which closing presentation element tells decision-makers the exact next step to approve? → \"A clear call to action\""
+        "1. Opening signpost: Start your first point about IoT temperature sensors. → \"To begin with, IoT tracks cold.\"",
+        "2. Evidence signpost: Add a real Jeddah port example mid-pitch. → \"For example, Jeddah cut waits.\"",
+        "3. Cause-result bridge: Show the impact of RPA on order speed. → \"As a result, orders move fast.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact L18 rule (\"Opening Signposts\") — e.g., \"To begin with, sensors save\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow L18 rules cleanly at Jeddah Islamic Port.",
+      "simTrapDebrief": "Check the red box — match opening, example, result, and closing signposts.",
+      "simGoodOutcome": "3/3 right! Your signposts move smoothly from start to proof to result.",
       "jigsawTitle": "2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4 Dress Rehearsal!)",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Digital Transformation Presenter (60 Seconds)): Your Desk Brief: Deliver a 60-second signposted pitch ('To begin with... -> Furthermore... -> As a result... -> In conclusion...') combining >=3 Unit 11B technologies + a Call to Action!",
@@ -4558,7 +4558,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4 Dress Rehearsal!)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Signpost start, proof, and result, then pitch a pilot.\"",
       "jigsawStretchQ": "As a result, / Consequently, + [Subject + Verb] — e.g. As a result, order processing takes under five minutes.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4778,12 +4778,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Gulf Terminal",
       "simTitle": "R03 Scenario Test — Dammam Gulf Terminal",
       "simWinningSwitches": [
-        "1. Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.' → \"is / will\"",
-        "2. Which polite closing question checks whether a phone caller needs any extra help? → \"May I assist further today?\"",
-        "3. Select the accurate preposition after 'apologize' in a formal delay message. → \"We apologize for the delay.\""
+        "1. Trap 1 (if-clause law): Pick the right delay-alert sentence. → \"If cargo lags, we will call.\"",
+        "2. Trap 2 (report bucket): Which line belongs inside Recommendations? → \"We suggest adding GPS tags.\"",
+        "3. Trap 3 (5 damage words): Describe paper cargo sacks ripped open. → \"Sacks arrived torn\""
       ],
-      "simTrapDebrief": "Remind students to match the exact R03 rule (\"Trap 1: If-Clause Law\") — e.g., \"is / will\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow R03 rules cleanly at Dammam Gulf Terminal.",
+      "simTrapDebrief": "Check the red box — no 'will' in if-clause; match crushed/torn/cracked/dented.",
+      "simGoodOutcome": "3/3 right! Your Unit 8–9 grammar, report buckets, and damage terms hold up.",
       "jigsawTitle": "60s + 60s Units 8–9 Hotline, Report & Insurance Claim Relay",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — Hotline & Crisis Specialist (60 Seconds)): Your Desk Brief: Act out a 60s formal response to an angry caller with torn/leaking goods: use all 4 Crisis Moves + 1 First-Conditional ('If..., we will...') + 'follow up on'!",
@@ -4792,7 +4792,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (60s + 60s Units 8–9 Hotline, Report & Insurance Claim Relay) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Follow 4 crisis moves, log damage, then share report.\"",
       "jigsawStretchQ": "dented (hollow) • crushed (flat) • cracked (glass) • torn (paper) • leaking (liquid) — e.g. Drums arrived dented; cardboard sacks arrived torn.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "RAID",
@@ -5012,12 +5012,12 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Khalid Air Cargo",
       "simTitle": "R04 Scenario Test — King Khalid Air Cargo",
       "simWinningSwitches": [
-        "1. What software coordinates battery charging and task assignment across fifty warehouse robots? → \"Robot Fleet Management System\"",
-        "2. What term describes massive streams of GPS, scanner, and weather records analyzed for trends? → \"Supply chain Big Data\"",
-        "3. What benefit does Cloud Computing offer growing Saudi third-party logistics providers? → \"On-demand scalable online servers\""
+        "1. Trade & time clause: Complete 'Once HS codes match, trucks ___ leave.' → \"will\"",
+        "2. Preposition + V-ing: Pick the accurate sentence for packing checks. → \"After shipping, check weight.\"",
+        "3. Acronym contrast lock: Pick the line showing AMR vs. RPA clearly. → \"AMRs haul racks; RPA types.\""
       ],
-      "simTrapDebrief": "Remind students to match the exact R04 rule (\"Trade & Time Clauses\") — e.g., \"Robot Fleet Management System\" — instead of guessing a nearby logistics word.",
-      "simGoodOutcome": "Strong work! All 3 choices follow R04 rules cleanly at King Khalid Air Cargo.",
+      "simTrapDebrief": "Check the red box — check Once+Present, After+V-ing, and AMR vs. RPA roles.",
+      "simGoodOutcome": "3/3 right! You locked trade clauses, V-ing slots, and AMR/RPA distinctions.",
       "jigsawTitle": "Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete Summary!)",
       "jigsawRoles": [
         "📡 Card 1 • Partner A (Partner A — International Trade & Customs Director (60 Seconds)): Your Desk Brief: Brief Partner B aloud on importing/exporting ('bring in from / send out to'), quota vs. embargo vs. FTA, the 4 customs docs, and 1 'Once/Before' rule!",
@@ -5026,7 +5026,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • Team Lead (Team Lead & Timekeeper): Resolve the live logistics scenario (Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete Summary!)) by bridging Partner A's floor facts with Partner B's partner record using exact technical acronyms."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
-      "jigsawWinningPlan": "Both partners share their card facts and complete: Write 3 short sentences together on paper.",
+      "jigsawWinningPlan": "Best team choice: \"Review Units 10–11 terms, then finish the 2-min pitch.\"",
       "jigsawStretchQ": "AMR (floor robot) ≠ RPA (office software) • HS Code ≠ SaaS — e.g. AMRs move boxes on floors, whereas RPA automates invoice entry.",
       "jigsawStretchA": "Skipping the key rule causes errors, delays, and rework.",
       "recommendedArenaMode": "BLITZ",

@@ -1,4 +1,3 @@
-// Auto-generated live ENG201 curriculum (zero PINs / zero confidential exams)
 export const CURRICULUM = {
   "courseCode": "ENG201",
   "courseName": "ENG201 — Technical English",
@@ -1895,40 +1894,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L01 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L01 Warehouse Language Check",
+        "brief": "Pick the clearest technical English choice for each of the 3 warehouse tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which vertical metal framework stores pallets in multiple tiers to save floor area?",
+            "label": "1. Action verb slot: Pick the correct sentence for hourly SKU picking.",
             "opts": [
-              "Printed buyer invoice sheet",
-              "Heavy steel storage rack",
-              "Wooden wheel chock wedge"
+              "Staff are pick urgent SKUs.",
+              "Staff pick urgent SKUs.",
+              "Staff picks urgent SKUs."
             ],
             "best": 1
           },
           {
-            "label": "2. What do warehouse staff call the clear walkway separating two rows of shelving?",
+            "label": "2. Location be-slot: Show where the heavy pallets sit inside Zone A.",
             "opts": [
-              "A sealed ocean container",
-              "A marked warehouse aisle",
-              "A signed supplier quote"
+              "Heavy pallets on the rack.",
+              "Heavy pallets is on the rack.",
+              "Heavy pallets are on racks."
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. Which initial stage accepts incoming supplier trucks and checks delivery paperwork at bays?",
+            "label": "3. Process sequence: Which order matches normal warehouse floor flow?",
             "opts": [
-              "The dock receiving stage",
-              "The final parcel packing",
-              "The retail store checkout"
+              "Receiving, put-away, packing.",
+              "Put-away, packing, receiving.",
+              "Packing, receiving, put-away."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You used accurate action verbs, location be-verbs, and zone flow.",
+        "trapNote": "Check the red box — compare action verbs, be-verbs, and the 3-step floor flow."
       },
       "liveJigsaw": {
         "title": "5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)",
@@ -2034,9 +2033,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Heavy steel storage rack\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Walk the dock-to-pack path first, then check racks.",
+          "Start at packing first, then check incoming trucks.",
+          "Tour each zone fast without naming its storage use."
         ],
         "bestDecision": 0
       },
@@ -2067,113 +2066,113 @@ export const CURRICULUM = {
           "id": "L01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which vertical metal framework stores pallets in multiple tiers to save floor area?",
+          "stem": "Which vertical metal frame stores loaded pallets on several levels to save floor space?",
           "options": [
-            "Heavy steel storage rack",
-            "Printed buyer invoice sheet",
-            "Wooden wheel chock wedge",
-            "Digital customs duty rate"
+            "Wide loading apron",
+            "Sloped access ramp",
+            "Sealed dock shelter",
+            "Heavy steel racking"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 3,
+          "rationale": "Heavy steel racking lifts pallets vertically in tiers to multiply storage capacity inside a fixed floor area."
         },
         {
           "id": "L01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What do warehouse staff call the clear walkway separating two rows of shelving?",
+          "stem": "What do warehouse staff call the clear lane between two long rows of storage shelves?",
           "options": [
-            "A sealed ocean container",
-            "A marked warehouse aisle",
-            "A signed supplier quote",
-            "A broken shrink-wrap roll"
+            "Secure customs cage",
+            "Marked pallet aisle",
+            "Open staging yard",
+            "Raised dock leveler"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "rationale": "A marked pallet aisle gives forklifts a clear, safe driving lane between parallel rows of racking."
         },
         {
           "id": "L01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which initial stage accepts incoming supplier trucks and checks delivery paperwork at bays?",
+          "stem": "Which warehouse step comes first when a supplier truck arrives at Bay 4 in Jeddah?",
           "options": [
-            "The final parcel packing",
-            "The retail store checkout",
-            "The dock receiving stage",
-            "The annual budget audit"
+            "Final parcel packing",
+            "Dock receiving check",
+            "Outbound van loading",
+            "Deep rack put-away"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 1,
+          "rationale": "Dock receiving comes first because staff must unload, inspect, and log incoming goods before moving them inside."
         },
         {
           "id": "L01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "During order assembly, which task retrieves specific requested items from storage bins?",
+          "stem": "After goods are checked at receiving, which step moves them to their assigned shelf slot?",
           "options": [
-            "Truck lashing with chains",
-            "Vendor sourcing by email",
-            "Tariff coding at port",
-            "Order picking from shelves"
+            "Label printing job",
+            "Carton sealing step",
+            "Order picking run",
+            "Stock put-away task"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "rationale": "Put-away transfers verified stock from the receiving bay to its exact designated rack location."
         },
         {
           "id": "L01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+          "stem": "Which process gathers specific listed SKUs from bins to build one customer order?",
           "options": [
-            "Loose stacking saves tape",
-            "Safe packing prevents breakage",
-            "Heavy boxes skip customs",
-            "Open lids cool air"
+            "Order picking step",
+            "Pallet wrapping job",
+            "Fleet fueling stop",
+            "Trailer door check"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 0,
+          "rationale": "Order picking selects the exact items and quantities listed on a customer order from storage shelves."
         },
         {
           "id": "L01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+          "stem": "Which wireless tag lets a portal read pallet data automatically without a laser line of sight?",
           "options": [
-            "RFID smart wireless tag",
-            "Paper visitor sign-in slip",
-            "Manual wooden hand ramp",
-            "Printed highway toll pass"
+            "Chalk bin marker",
+            "Printed SKU slip",
+            "RFID smart tag",
+            "Barcode sticker"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 2,
+          "rationale": "An RFID smart tag sends data by radio waves, unlike a barcode that requires direct line-of-sight scanning."
         },
         {
           "id": "L01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.",
+          "stem": "Choose the correct Present Simple sentence for a Riyadh forklift driver's daily habit.",
           "options": [
+            "Omar checking the brakes.",
             "Omar is check brakes.",
-            "Omar checking brakes daily.",
-            "Omar are checks brakes.",
-            "Omar checks brakes daily."
+            "Omar checks the brakes.",
+            "Omar are checks brakes."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 2,
+          "rationale": "Present Simple uses the base verb plus -s ('checks') with singular 'Omar', with no 'is' or 'are'."
         },
         {
           "id": "L01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1A (pp. 12–20) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Select the accurate sentence showing where safety helmets sit inside Zone C.",
+          "stem": "Choose the correct sentence showing the exact location of pallets inside Zone C.",
           "options": [
-            "Helmets near Gate 2.",
-            "Helmets is near Gate 2.",
-            "Helmets are near Gate 2.",
-            "Helmets be near Gate 2."
+            "Pallets are in Zone C.",
+            "Pallets is in Zone C.",
+            "Pallets be in Zone C.",
+            "Pallets in the Zone C."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L01 lesson rule."
+          "ans": 0,
+          "rationale": "Plural subject 'Pallets' needs the plural linking verb 'are' to describe a location."
         }
       ],
       "slideRanges": {
@@ -2355,40 +2354,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L02 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L02 Visitor & PPE Language Check",
+        "brief": "Pick the accurate safety modal, polite request, or tool line for each task.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. During order assembly, which task retrieves specific requested items from storage bins?",
+            "label": "1. Mandatory rule: Tell new guests the helmet rule clearly.",
             "opts": [
-              "Truck lashing with chains",
-              "Vendor sourcing by email",
-              "Order picking from shelves"
+              "Guests must to wear helmets.",
+              "Guests must wearing helmets.",
+              "Guests must wear helmets."
             ],
             "best": 2
           },
           {
-            "label": "2. Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+            "label": "2. Polite visitor request: Ask a guest to sign in at the desk.",
             "opts": [
-              "Safe packing prevents breakage",
-              "Loose stacking saves tape",
-              "Heavy boxes skip customs"
+              "Could you please sign in?",
+              "Could you signing in now?",
+              "You must please sign in."
             ],
             "best": 0
           },
           {
-            "label": "3. Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+            "label": "3. Tool function: Pick the line that explains what RFID gates do.",
             "opts": [
-              "RFID smart wireless tag",
-              "Paper visitor sign-in slip",
-              "Manual wooden hand ramp"
+              "RFID gates wrap cartons fast.",
+              "RFID gates read pallet tags.",
+              "RFID gates lift heavy loads."
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You used must, polite visitor requests, and tool verbs accurately.",
+        "trapNote": "Check the red box — remember no 'to' after must, and match each tool verb."
       },
       "liveJigsaw": {
         "title": "Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing",
@@ -2494,11 +2493,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Order picking from shelves\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Escort guests straight in, then issue badges inside.",
+          "Issue PPE after sign-in, then brief floor rules.",
+          "Hand out helmets first, then skip safety line rules."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -2527,113 +2526,113 @@ export const CURRICULUM = {
           "id": "L02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "During order assembly, which task retrieves specific requested items from storage bins?",
+          "stem": "Which item protects a visitor's feet from falling steel tools inside an active dock zone?",
           "options": [
-            "Truck lashing with chains",
-            "Vendor sourcing by email",
-            "Tariff coding at port",
-            "Order picking from shelves"
+            "Leather gloves",
+            "High-vis vests",
+            "Safety goggles",
+            "Steel-toe boots"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "Steel-toe boots shield toes from heavy falling objects, whereas vests improve visibility and goggles guard eyes."
         },
         {
           "id": "L02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+          "stem": "Why must every outside guest wear a bright reflective vest inside the Riyadh hub?",
           "options": [
-            "Loose stacking saves tape",
-            "Safe packing prevents breakage",
-            "Heavy boxes skip customs",
-            "Open lids cool air"
+            "To inspect dock hatches",
+            "To scan tall shipments",
+            "To stay clearly visible",
+            "To lift heavy packages"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 2,
+          "rationale": "A high-visibility vest helps forklift operators spot pedestrians quickly in busy warehouse aisles."
         },
         {
           "id": "L02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+          "stem": "Which piece of equipment lifts heavy pallets high onto the top tier of a rack?",
           "options": [
-            "RFID smart wireless tag",
-            "Paper visitor sign-in slip",
-            "Manual wooden hand ramp",
-            "Printed highway toll pass"
+            "Heavy steel shelving",
+            "Reach forklift truck",
+            "Plastic stretch wrap",
+            "Wooden deck platform"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 1,
+          "rationale": "A reach forklift truck raises heavy pallet loads safely to high warehouse shelving levels."
         },
         {
           "id": "L02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.",
+          "stem": "A guest arrives at Reception before a tour. Which rule protects site security?",
           "options": [
-            "Omar is check brakes.",
-            "Omar checking brakes daily.",
-            "Omar are checks brakes.",
-            "Omar checks brakes daily."
+            "Leave vests in cars.",
+            "Keep your badge visible.",
+            "Borrow parked forklifts.",
+            "Walk into bays alone."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 1,
+          "rationale": "Keeping a visitor badge visible lets staff confirm that the guest has signed in and been cleared for entry."
         },
         {
           "id": "L02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Select the accurate sentence showing where safety helmets sit inside Zone C.",
+          "stem": "Choose the correct mandatory safety rule using the modal verb 'must'.",
           "options": [
-            "Helmets near Gate 2.",
-            "Helmets is near Gate 2.",
-            "Helmets are near Gate 2.",
-            "Helmets be near Gate 2."
+            "Guests must wear helmets.",
+            "Guests must wears helmets.",
+            "Guests must to wear gear.",
+            "Guests must wearing hats."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 0,
+          "rationale": "Modal verbs like 'must' are followed directly by the base verb ('wear') with no 'to', '-ing', or '-s'."
         },
         {
           "id": "L02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A visiting auditor reaches Reception. Which polite instruction enforces security compliance?",
+          "stem": "Choose the correct rule forbidding pedestrians from entering an active forklift lane.",
           "options": [
-            "Keep your badge visible.",
-            "Keep your badge in bags.",
-            "Roam dock bays freely.",
-            "Borrow any parked forklift."
+            "Staff must not cross here.",
+            "Staff not must cross here.",
+            "Staff must to not cross.",
+            "Staff do not must cross."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "rationale": "The negative modal places 'not' directly after 'must' before the base verb ('must not cross')."
         },
         {
           "id": "L02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Complete the safety modal rule cleanly: 'Pedestrians ___ cross active forklift loading lanes.'",
+          "stem": "Which polite request asks a visiting auditor to sign the safety form at Reception?",
           "options": [
-            "must to not",
-            "are not must",
-            "must not",
-            "do not must"
+            "You must sign this paper.",
+            "Sign this visitor sheet.",
+            "Why not sign that report?",
+            "Could you sign this form?"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 3,
+          "rationale": "'Could you + base verb?' is the standard polite workplace frame for asking a visitor to complete a step."
         },
         {
           "id": "L02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 1B (pp. 21–35) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which vertical metal framework stores pallets in multiple tiers to save floor area?",
+          "stem": "Which sentence accurately explains the main function of a handheld barcode scanner?",
           "options": [
-            "Heavy steel storage rack",
-            "Printed buyer invoice sheet",
-            "Wooden wheel chock wedge",
-            "Digital customs duty rate"
+            "It moves heavy pallets.",
+            "It wraps loose cartons.",
+            "It reads SKU labels.",
+            "It guards worker heads."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L02 lesson rule."
+          "ans": 2,
+          "rationale": "A barcode scanner reads product SKU labels digitally to update stock records accurately."
         }
       ],
       "slideRanges": {
@@ -2814,40 +2813,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L03 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L03 Order Desk & Phrasal Verbs",
+        "brief": "Pick the best phrasal verb, polite question, or echo-check for each call task.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which electronic message warns a receiving hub ahead of time about incoming pallets?",
+            "label": "1. Problem phrasal: An agent must locate a missing van right now.",
             "opts": [
-              "Expired Stock Write-Off slip",
-              "Employee Vacation Request card",
-              "Advance Shipping Notice alert"
+              "I will ship out the van.",
+              "I will pick up the van.",
+              "I will track down the van."
             ],
             "best": 2
           },
           {
-            "label": "2. An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+            "label": "2. Polite order question: Check the exact number of boxes requested.",
             "opts": [
-              "Ending call without sale",
-              "Confirming exact order quantity",
-              "Complaining about buyer voice"
+              "Tell me your box count.",
+              "Confirm the exact box count?",
+              "Could you confirm the count?"
             ],
-            "best": 1
+            "best": 2
           },
           {
-            "label": "3. Select the accurate preposition for an exact daily dispatch cut-off clock time.",
+            "label": "3. Echo-check frame: Repeat the order clearly before ending the call.",
             "opts": [
-              "Orders close at 4:00 PM.",
-              "Orders close in 4:00 PM.",
-              "Orders close on 4:00 PM."
+              "Just to confirm, forty boxes.",
+              "Maybe you wanted forty boxes.",
+              "We will guess forty boxes."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your phrasal verbs and order echo-checks are clear and accurate.",
+        "trapNote": "Check the red box — match pick up/drop off/track down and echo-check frames."
       },
       "liveJigsaw": {
         "title": "Live Order Desk Phone Call & Missing-Parcel Follow-Up",
@@ -2953,11 +2952,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Advance Shipping Notice alert\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Check order code first, then promise delivery today.",
+          "End the call quickly, then email the driver later.",
+          "Echo the order details, then trace the missing stop."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -2986,113 +2985,113 @@ export const CURRICULUM = {
           "id": "L03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which electronic message warns a receiving hub ahead of time about incoming pallets?",
+          "stem": "Which facility picks, packs, and dispatches thousands of small online retail parcels daily?",
           "options": [
-            "Expired Stock Write-Off slip",
-            "Advance Shipping Notice alert",
-            "Employee Vacation Request card",
-            "Broken Forklift Tag note"
+            "Container depot yard",
+            "Bulk silo terminal",
+            "Timber sawmill shed",
+            "Fulfillment center"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 3,
+          "rationale": "An e-commerce fulfillment center handles high volumes of individual parcel orders for direct shipping."
         },
         {
           "id": "L03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+          "stem": "In which retail model does an online store send orders straight to a factory to ship?",
           "options": [
-            "Confirming exact order quantity",
-            "Ending call without sale",
-            "Complaining about buyer voice",
-            "Asking for bank loan"
+            "In-store shelf pickup",
+            "Direct drop shipping",
+            "Cold storage staging",
+            "Hub cross-dock sorting"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 1,
+          "rationale": "Drop shipping forwards customer orders directly to the supplier, so the seller holds no warehouse stock."
         },
         {
           "id": "L03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Select the accurate preposition for an exact daily dispatch cut-off clock time.",
+          "stem": "Which GPS map boundary triggers an alert automatically when a van nears a buyer's street?",
           "options": [
-            "Orders close in 4:00 PM.",
-            "Orders close on 4:00 PM.",
-            "Orders close at 4:00 PM.",
-            "Orders close since 4:00 PM."
+            "Manual route sheet",
+            "Dock bay booking",
+            "Delivery geofencing",
+            "Pallet barcode scan"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "rationale": "Geofencing sets a virtual GPS zone that sends automated arrival updates when a vehicle crosses it."
         },
         {
           "id": "L03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What kind of specialized facility processes thousands of individual online retail parcels daily?",
+          "stem": "Which phrasal verb means collecting a ready parcel from a seller's warehouse?",
           "options": [
-            "A bulk coal mining pit",
-            "An e-commerce fulfillment center",
-            "A maritime lighthouse tower",
-            "A passenger airline lounge"
+            "Sort out the error",
+            "Pick up the parcel",
+            "Drop off the box",
+            "Look into the call"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "rationale": "'Pick up' means collect cargo from an origin point, while 'drop off' means deliver it to the destination."
         },
         {
           "id": "L03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In which retail model does an online seller forward orders directly to manufacturers?",
+          "stem": "A customer says one carton arrived at the wrong clinic. Which phrasal verb means 'solve'?",
           "options": [
-            "Cash store shelf pickup",
-            "In-house cold room aging",
-            "Annual cycle count check",
-            "Direct vendor drop shipping"
+            "Ship out the crate",
+            "Pick up the receipt",
+            "Drop off the order",
+            "Sort out the issue"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "rationale": "'Sort out' means fix or resolve a problem, whereas 'ship out' means dispatch goods."
         },
         {
           "id": "L03_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which virtual GPS boundary triggers an automatic phone alert when a van approaches?",
+          "stem": "An agent asks a buyer, 'Twelve boxes of masks, correct?' Why does the agent do this?",
           "options": [
-            "Smart delivery zone geofencing",
-            "Manual wooden pallet stacking",
-            "Fixed quarterly budget cap",
-            "Paper customs stamp seal"
+            "To echo-check quantity",
+            "To quote ocean freight",
+            "To confirm net invoice",
+            "To cancel the pickup"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "rationale": "Echo-checking repeats the key item and quantity aloud so order errors are caught before dispatch."
         },
         {
           "id": "L03_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which phrasal verb means resolving an unexpected address mix-up for an online shopper?",
+          "stem": "Choose the most polite phone question to check a new client's street spelling.",
           "options": [
-            "Give away the truck",
-            "Sort out the error",
-            "Turn down the radio",
-            "Throw away the invoice"
+            "Spell your road name faster.",
+            "Please repeat your phone ID.",
+            "Could you spell your road?",
+            "Why spell it like that?"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 2,
+          "rationale": "'Could you + base verb?' keeps the order-taking call polite while confirming an exact delivery address."
         },
         {
           "id": "L03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2A (pp. 36–45) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which internal team manages customer purchase requests from initial receipt through final dispatch?",
+          "stem": "Which phrasal verb describes investigating why a tracking link stopped updating yesterday?",
           "options": [
-            "Port Crane Repair crew",
-            "External Tax Audit board",
-            "Building Janitorial Night shift",
-            "Order Processing Department staff"
+            "Look into the delay",
+            "Ship out the carton",
+            "Pick up the shipment",
+            "Drop off the parcel"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L03 lesson rule."
+          "ans": 0,
+          "rationale": "'Look into' means examine or check the cause of a problem such as a stalled shipment update."
         }
       ],
       "slideRanges": {
@@ -3269,40 +3268,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L04 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L04 Delivery Times & Doc Flow",
+        "brief": "Pick the exact time preposition or document sequence for each fulfillment item.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What kind of specialized facility processes thousands of individual online retail parcels daily?",
+            "label": "1. Exact clock time: Complete the same-day dispatch cut-off notice.",
             "opts": [
-              "A bulk coal mining pit",
-              "An e-commerce fulfillment center",
-              "A maritime lighthouse tower"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. In which retail model does an online seller forward orders directly to manufacturers?",
-            "opts": [
-              "Cash store shelf pickup",
-              "Direct vendor drop shipping",
-              "In-house cold room aging"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Which virtual GPS boundary triggers an automatic phone alert when a van approaches?",
-            "opts": [
-              "Smart delivery zone geofencing",
-              "Manual wooden pallet stacking",
-              "Fixed quarterly budget cap"
+              "Cut-off closes at 4:00 PM.",
+              "Cut-off closes on 4:00 PM.",
+              "Cut-off closes in 4:00 PM."
             ],
             "best": 0
+          },
+          {
+            "label": "2. Specific day & duration: Which promise uses both prepositions right?",
+            "opts": [
+              "Ships in Monday, arrives on 3d.",
+              "Ships on Monday, arrives in 3d.",
+              "Ships at Monday, arrives by 3d."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Document chain: Pick the correct order from buyer order to proof.",
+            "opts": [
+              "ASN, PO, POD, then SO.",
+              "PO, POD, SO, then ASN.",
+              "PO, SO, ASN, then POD."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You matched at/on/within and the PO-SO-ASN-POD document chain.",
+        "trapNote": "Check the red box — use 'at' for clock times, 'on' for days, and check PO→POD."
       },
       "liveJigsaw": {
         "title": "Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery Window",
@@ -3408,9 +3407,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"An e-commerce fulfillment center\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Explain the cut-off, then book tomorrow's window.",
+          "Move the order ahead without sending the ASN.",
+          "Approve same-day dispatch after the 4:00 PM close."
         ],
         "bestDecision": 0
       },
@@ -3441,113 +3440,113 @@ export const CURRICULUM = {
           "id": "L04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What kind of specialized facility processes thousands of individual online retail parcels daily?",
+          "stem": "Choose the correct preposition for an exact daily dispatch cut-off clock time.",
           "options": [
-            "A bulk coal mining pit",
-            "An e-commerce fulfillment center",
-            "A maritime lighthouse tower",
-            "A passenger airline lounge"
+            "Orders close to 4:00 PM.",
+            "Orders close in 4:00 PM.",
+            "Orders close at 4:00 PM.",
+            "Orders close on 4:00 PM."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 2,
+          "rationale": "Use 'at' before exact clock times such as 4:00 PM, 'on' for days, and 'in' for months."
         },
         {
           "id": "L04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "In which retail model does an online seller forward orders directly to manufacturers?",
+          "stem": "Choose the correct sentence giving a specific weekday for a Riyadh van delivery.",
           "options": [
-            "Cash store shelf pickup",
-            "In-house cold room aging",
-            "Annual cycle count check",
-            "Direct vendor drop shipping"
+            "The van arrives on Sunday.",
+            "The van arrives by Sunday.",
+            "The van arrives in Sunday.",
+            "The van arrives at Sunday."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 0,
+          "rationale": "Specific days of the week and exact calendar dates take the preposition 'on'."
         },
         {
           "id": "L04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which virtual GPS boundary triggers an automatic phone alert when a van approaches?",
+          "stem": "Which phrase expresses a promised delivery time range measured in business days?",
           "options": [
-            "Smart delivery zone geofencing",
-            "Manual wooden pallet stacking",
-            "Fixed quarterly budget cap",
-            "Paper customs stamp seal"
+            "During three work days",
+            "After three work days",
+            "Within three work days",
+            "Before three work days"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 2,
+          "rationale": "'Within' shows a maximum completion duration before the deadline passes."
         },
         {
           "id": "L04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which phrasal verb means resolving an unexpected address mix-up for an online shopper?",
+          "stem": "Which document does a buyer send first to request specific goods at an agreed price?",
           "options": [
-            "Give away the truck",
-            "Sort out the error",
-            "Turn down the radio",
-            "Throw away the invoice"
+            "Purchase Order (PO)",
+            "Proof of Delivery",
+            "Sales Order (SO)",
+            "Shipping Notice (ASN)"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 0,
+          "rationale": "The buyer initiates the cycle with a Purchase Order before the seller confirms it with a Sales Order."
         },
         {
           "id": "L04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which internal team manages customer purchase requests from initial receipt through final dispatch?",
+          "stem": "Which electronic pre-alert warns a receiving hub before incoming pallets reach the gate?",
           "options": [
-            "Port Crane Repair crew",
-            "External Tax Audit board",
-            "Building Janitorial Night shift",
-            "Order Processing Department staff"
+            "Monthly Credit Statement",
+            "Signed Delivery Receipt",
+            "Annual Vendor Contract",
+            "Advance Shipping Notice"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "rationale": "An Advance Shipping Notice (ASN) tells the hub what is arriving and when so docks can prepare."
         },
         {
           "id": "L04_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "What electronic system exchanges standard POs and invoices directly between two company computers?",
+          "stem": "Which signed document proves the buyer received the carton in good condition at the door?",
           "options": [
-            "Less Than Truckload van",
-            "Personal Protective Equipment kit",
-            "Electronic Data Interchange link",
-            "First-In First-Out rack"
+            "Supplier Quotation (RFQ)",
+            "Proof of Delivery (POD)",
+            "Advance Shipping Notice",
+            "Commercial Sales Order"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 1,
+          "rationale": "A signed Proof of Delivery confirms final handover and protects the carrier against delivery disputes."
         },
         {
           "id": "L04_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which electronic message warns a receiving hub ahead of time about incoming pallets?",
+          "stem": "Which digital link exchanges standard POs and invoices directly between two companies?",
           "options": [
-            "Expired Stock Write-Off slip",
-            "Advance Shipping Notice alert",
-            "Employee Vacation Request card",
-            "Broken Forklift Tag note"
+            "Printed Warehouse Log",
+            "Phone Tracking Hotline",
+            "Manual Carrier Dispatch",
+            "Electronic Data Link"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 3,
+          "rationale": "EDI (Electronic Data Interchange) sends structured order documents computer-to-computer without retyping."
         },
         {
           "id": "L04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 2B (pp. 46–57) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+          "stem": "What does a high On-Time Delivery (OTD) rate show about a fulfillment team's work?",
           "options": [
-            "Confirming exact order quantity",
-            "Ending call without sale",
-            "Complaining about buyer voice",
-            "Asking for bank loan"
+            "Warehouses cut shelf height.",
+            "Orders arrive as promised.",
+            "Buyers order fewer cartons.",
+            "Trucks burn heavier fuel."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L04 lesson rule."
+          "ans": 1,
+          "rationale": "OTD measures the percentage of orders delivered within the promised customer delivery window."
         }
       ],
       "slideRanges": {
@@ -3752,40 +3751,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L05 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L05 Routes, Status & Waybills",
+        "brief": "Choose the right route prepositions, Present Perfect form, or transport doc.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Select the formal email sentence notifying a client about an unexpected port postponement.",
+            "label": "1. Route movement: Complete 'Goods moved ___ Busan ___ Jeddah ___ Dubai.'",
             "opts": [
-              "Too bad ships moved slow.",
-              "Sorry, the port was busy.",
-              "We regret the unforeseen delay."
+              "to / from / via",
+              "from / to / via",
+              "via / to / from"
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Present Perfect status: Complete '___ the shipment ___ customs yet?'",
+            "opts": [
+              "Have / clearing",
+              "Did / cleared",
+              "Has / cleared"
             ],
             "best": 2
           },
           {
-            "label": "2. Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'",
+            "label": "3. Air vs. sea contract: Which document covers cargo flown on a jet?",
             "opts": [
-              "has / cleared",
-              "is / clear",
-              "have / clearing"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Which polite closing line invites a client to reach out with follow-up questions?",
-            "opts": [
-              "Please contact us anytime.",
-              "Stop emailing our desk.",
-              "Figure out the rest."
+              "Air Waybill (AWB) form",
+              "Bill of Lading (BOL) form",
+              "Packing List (PL) form"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your route phrasing, Present Perfect, and AWB/BOL choice are spot on.",
+        "trapNote": "Check the red box — use from/to/via, has/have + V3, and AWB (air) vs. BOL (sea)."
       },
       "liveJigsaw": {
         "title": "International Shipment Tracking & Customs Delay Phone Call",
@@ -3891,11 +3890,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"We regret the unforeseen delay.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Cite the route first, then skip customs hold status.",
+          "Share AWB status calmly, then state the next update.",
+          "Give a new arrival date before calling customs desk."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -3924,113 +3923,113 @@ export const CURRICULUM = {
           "id": "L05_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Select the formal email sentence notifying a client about an unexpected port postponement.",
+          "stem": "Complete the route sentence: 'Export cargo moved ___ Dammam ___ Jeddah ___ Riyadh.'",
           "options": [
-            "We regret the unforeseen delay.",
-            "Too bad ships moved slow.",
-            "Sorry, the port was busy.",
-            "Boats got stuck again today."
+            "on / past / under",
+            "from / to / via",
+            "since / by / over",
+            "at / into / during"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 1,
+          "rationale": "Use 'from' for origin, 'to' for destination, and 'via' for an intermediate transit hub."
         },
         {
           "id": "L05_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'",
+          "stem": "Complete the Present Perfect update: 'Your parcel ___ already ___ ZATCA customs.'",
           "options": [
-            "is / clear",
-            "have / clearing",
             "was / clears",
+            "have / clearing",
+            "is / clear",
             "has / cleared"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "Singular 'parcel' uses 'has' plus past participle 'cleared' for a completed recent action with 'already'."
         },
         {
           "id": "L05_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which polite closing line invites a client to reach out with follow-up questions?",
+          "stem": "Which Present Perfect negative correctly reports that a shipment is still waiting?",
           "options": [
-            "Stop emailing our desk.",
-            "Please contact us anytime.",
-            "Figure out the rest.",
-            "Never write back here."
+            "It has not departed yet.",
+            "It was not departing yet.",
+            "It did not departed yet.",
+            "It have not depart yet."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "ans": 0,
+          "rationale": "Present Perfect uses 'has not' + V3 ('departed') + 'yet' for an expected action still incomplete."
         },
         {
           "id": "L05_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'",
+          "stem": "Which transport contract covers cargo travelling by international air freight?",
           "options": [
-            "into / since",
-            "at / during",
-            "to / via",
-            "under / ago"
+            "Packing List Sheet",
+            "Bill of Lading (BOL)",
+            "Air Waybill (AWB)",
+            "Dock Gate Pass"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "An Air Waybill is the official transport contract for air cargo, while a BOL covers sea or land."
         },
         {
           "id": "L05_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+          "stem": "What does the schedule acronym ETD show for a vessel leaving King Abdulaziz Port?",
           "options": [
-            "Exact duty tax owed",
-            "Empty trailer door width",
-            "Emergency tire repair kit",
-            "Expected departure time out"
+            "Exact tariff duty rate",
+            "Expected delivery cost",
+            "Estimated arrival hour",
+            "Expected departure time"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "ETD stands for Estimated Time of Departure, telling clients when a ship or truck should leave."
         },
         {
           "id": "L05_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which unique code lets both shipper and buyer monitor parcel location online?",
+          "stem": "Which unique reference lets a shipper and buyer check live parcel scans online?",
           "options": [
-            "Assigned parcel tracking number",
-            "Forklift engine serial plate",
-            "Warehouse aisle paint code",
-            "Monthly utility meter reading"
+            "Tracking number code",
+            "Container tare plate",
+            "Pallet location code",
+            "Customs HS code line"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "A tracking number links each scan event from pickup to final delivery inside the carrier portal."
         },
         {
           "id": "L05_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+          "stem": "Which term refers to commercial goods moved in volume by truck, rail, ship, or air?",
           "options": [
-            "Office desk paper clips",
-            "Commercial transported cargo freight",
-            "Staff cafeteria lunch menu",
-            "Visitor lobby sofa set"
+            "Empty return pallets",
+            "Transported freight",
+            "Warehouse dock bays",
+            "Unused packing tape"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "Freight (or cargo) describes goods carried commercially across transport modes."
         },
         {
           "id": "L05_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3A (pp. 58–67) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Choose the formal phone inquiry asking a carrier for a consignment status check.",
+          "stem": "Choose the calm formal frame to open a shipment delay update for a corporate buyer.",
           "options": [
-            "Where is my stuff?",
-            "Say that street faster!",
-            "Could you update Shipment #52?",
-            "You lost our boxes?"
+            "Bad news, trucks stopped.",
+            "Your goods are stuck now.",
+            "We regret to inform you.",
+            "Sorry, ships arrived late."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L05 lesson rule."
+          "rationale": "Opening with 'We regret to inform you' signals a delay politely before giving the new ETA."
         }
       ],
       "slideRanges": {
@@ -4212,40 +4211,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L06 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L06 Formal Shipment Email Check",
+        "brief": "Pick the most professional B2B subject line, attachment phrase, or apology.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'",
+            "label": "1. Crisp subject line: Pick the clearest subject for a Riyadh delay email.",
             "opts": [
-              "into / since",
-              "at / during",
-              "to / via"
+              "Big delay problem right now",
+              "Order update for your team",
+              "Delay Notice - Order #AB12"
             ],
             "best": 2
           },
           {
-            "label": "2. What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+            "label": "2. Attachment line: Send the Bill of Lading in a polite formal email.",
             "opts": [
-              "Exact duty tax owed",
-              "Expected departure time out",
-              "Empty trailer door width"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Which unique code lets both shipper and buyer monitor parcel location online?",
-            "opts": [
-              "Assigned parcel tracking number",
-              "Forklift engine serial plate",
-              "Warehouse aisle paint code"
+              "Please find attached the BOL.",
+              "Check the BOL I threw inside.",
+              "Here is that sea paper thing."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Formal apology & close: End a delay notification professionally.",
+            "opts": [
+              "Sorry for waits. Talk soon.",
+              "We apologize. Kind regards,",
+              "My bad on delays. Cheers,"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your subject line, attachment cue, and formal closing fit B2B tone.",
+        "trapNote": "Check the red box — include the order ID, polite request, and formal apology."
       },
       "liveJigsaw": {
         "title": "Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call",
@@ -4351,11 +4350,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use clear 'to / via' routing with calm delay updates.",
-          "Send the draft email first and confirm customs facts later.",
-          "Promise a firm delivery time before checking the port status."
+          "Email the draft early, then confirm port facts later.",
+          "Promise a firm ETA first, then check carrier updates.",
+          "Verify customs status, then send a calm delay email."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -4384,113 +4383,113 @@ export const CURRICULUM = {
           "id": "L06_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'",
+          "stem": "Which email subject line lets a logistics manager identify the issue immediately?",
           "options": [
-            "into / since",
-            "at / during",
-            "to / via",
-            "under / ago"
+            "Urgent question for you",
+            "Quick note on order delay",
+            "Hello please read email",
+            "Delay Notice - Order #418"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 3,
+          "rationale": "A strong subject line states the exact purpose plus the order or tracking number for fast filing."
         },
         {
           "id": "L06_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+          "stem": "Choose the most formal opening greeting when you know the client's family name.",
           "options": [
-            "Exact duty tax owed",
-            "Empty trailer door width",
-            "Emergency tire repair kit",
-            "Expected departure time out"
+            "Hello friend Samir,",
+            "Hi there Al-Harbi,",
+            "Dear Mr. Al-Harbi,",
+            "Good day Al-Harbi,"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 2,
+          "rationale": "Formal B2B emails open with 'Dear' followed by the title and surname."
         },
         {
           "id": "L06_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which unique code lets both shipper and buyer monitor parcel location online?",
+          "stem": "Which line correctly directs a buyer to check the PDF Bill of Lading sent with your email?",
           "options": [
-            "Assigned parcel tracking number",
-            "Forklift engine serial plate",
-            "Warehouse aisle paint code",
-            "Monthly utility meter reading"
+            "Look at the attached BOL.",
+            "Please find the BOL attached.",
+            "Read the BOL file here.",
+            "Check this BOL file now."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 1,
+          "rationale": "'Please find attached' is the standard formal phrase introducing an attached shipping document."
         },
         {
           "id": "L06_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+          "stem": "Which formal sentence asks a receiving warehouse to confirm a rescheduled delivery slot?",
           "options": [
-            "Office desk paper clips",
-            "Commercial transported cargo freight",
-            "Staff cafeteria lunch menu",
-            "Visitor lobby sofa set"
+            "Confirm this slot right now.",
+            "Text your answer by noon.",
+            "Send us your reply soon.",
+            "Kindly confirm receipt now."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 3,
+          "rationale": "'Kindly confirm receipt' politely requests written confirmation without sounding abrupt."
         },
         {
           "id": "L06_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Choose the formal phone inquiry asking a carrier for a consignment status check.",
+          "stem": "Which formal sentence notifies a hospital buyer about a vessel delay at Jeddah Port?",
           "options": [
-            "Where is my stuff?",
-            "Say that street faster!",
-            "Could you update Shipment #52?",
-            "You lost our boxes?"
+            "We apologize for the delay.",
+            "Too bad the ship was stalled.",
+            "Port traffic ruined our day.",
+            "Our vessel got delayed late."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 0,
+          "rationale": "A formal apology accepts responsibility politely before explaining the cause and revised ETA."
         },
         {
           "id": "L06_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Select the formal email sentence notifying a client about an unexpected port postponement.",
+          "stem": "Choose the best polite closing sentence inviting questions about Shipment #92.",
           "options": [
-            "We regret the unforeseen delay.",
-            "Too bad ships moved slow.",
-            "Sorry, the port was busy.",
-            "Boats got stuck again today."
+            "Please contact us anytime.",
+            "Message another desk first.",
+            "Check the portal yourself.",
+            "Reply only if urgent today."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "rationale": "Closing with an invitation to contact your team keeps client trust high during a delay."
         },
         {
           "id": "L06_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'",
+          "stem": "Which sign-off matches a formal shipment email opened with 'Dear Ms. Mansour,'?",
           "options": [
-            "is / clear",
-            "have / clearing",
-            "was / clears",
-            "has / cleared"
+            "Thanks loads,",
+            "Catch you later,",
+            "Kind regards,",
+            "See ya soon,"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "ans": 2,
+          "rationale": "'Kind regards,' or 'Sincerely,' matches the formal tone of a named business greeting."
         },
         {
           "id": "L06_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 3B (pp. 68–75) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which polite closing line invites a client to reach out with follow-up questions?",
+          "stem": "Which detail must every clear delay notification email include right after the apology?",
           "options": [
-            "Stop emailing our desk.",
-            "Please contact us anytime.",
-            "Figure out the rest.",
-            "Never write back here."
+            "Last year's invoice log",
+            "The updated ETA window",
+            "The driver's shift swap",
+            "The carrier's logo size"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L06 lesson rule."
+          "rationale": "Clients need the revised Estimated Time of Arrival so they can adjust receiving schedules."
         }
       ],
       "slideRanges": {
@@ -4671,40 +4670,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L07 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L07 Transport Mode Comparison",
+        "brief": "Choose the accurate comparative, irregular form, or mode pitch frame.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which transport mode moves hundreds of heavy steel containers across oceans at low cost?",
+            "label": "1. Short adjective: Compare air cargo speed against ocean shipping.",
             "opts": [
-              "Express urban bike courier",
-              "International maritime sea freight",
-              "Helicopter rooftop air shuttle"
+              "Air is more fast than sea.",
+              "Air is faster than sea.",
+              "Air is fastest than sea."
             ],
             "best": 1
           },
           {
-            "label": "2. Which action verb means combining several small shop orders into one larger shipment?",
+            "label": "2. Long adjective: Compare air cargo price against ocean shipping.",
             "opts": [
-              "Abandon broken wooden crates",
-              "combine smaller cargo batches",
-              "Overcharge loyal local buyers"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. What raised warehouse platform aligns directly with truck beds for smooth pallet movement?",
-            "opts": [
-              "An elevated loading dock",
-              "A rooftop solar panel",
-              "A manager glass office"
+              "Air is more costly than sea.",
+              "Air is costlier than to sea.",
+              "Air is most costly than sea."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Irregular form: Pick the right comparison for doorstep van drops.",
+            "opts": [
+              "Road is gooder than rail.",
+              "Road is more good than rail.",
+              "Road is better than rail."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You used -er, more + adj, and better/worse accurately for modes.",
+        "trapNote": "Check the red box — never mix 'more' with '-er', and watch irregular 'better'."
       },
       "liveJigsaw": {
         "title": "Defending Your Route & Mode Choice",
@@ -4810,9 +4809,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"International maritime sea freight\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Compare cost and speed, then defend one best mode.",
+          "Pick the fastest mode first, then hide freight cost.",
+          "Pick the cheapest ship only, then ignore cut-off date."
         ],
         "bestDecision": 0
       },
@@ -4843,113 +4842,113 @@ export const CURRICULUM = {
           "id": "L07_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which transport mode moves hundreds of heavy steel containers across oceans at low cost?",
+          "stem": "Which mode moves high volumes of steel containers across oceans at the lowest cost per ton?",
           "options": [
-            "Express urban bike courier",
-            "Helicopter rooftop air shuttle",
-            "Subway commuter rail car",
-            "International maritime sea freight"
+            "Long-haul road truck",
+            "Express air courier",
+            "Maritime sea freight",
+            "Urban parcel van"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 2,
+          "rationale": "Sea freight offers the lowest unit cost for heavy international container volumes, though it is slower."
         },
         {
           "id": "L07_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which action verb means combining several small shop orders into one larger shipment?",
+          "stem": "When must a Jeddah pharmacy choose air freight over sea freight for urgent vaccines?",
           "options": [
-            "combine smaller cargo batches",
-            "Abandon broken wooden crates",
-            "Overcharge loyal local buyers",
-            "Misplace printed customs forms"
+            "When cargo is oversized",
+            "When budgets stay tight",
+            "When ports stay crowded",
+            "When speed is critical"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 3,
+          "rationale": "Air freight costs more per kilo but delivers urgent, high-value, time-sensitive cargo in hours."
         },
         {
           "id": "L07_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What raised warehouse platform aligns directly with truck beds for smooth pallet movement?",
+          "stem": "Which action verb means combining several small orders into one shared truck or container?",
           "options": [
-            "A rooftop solar panel",
-            "An elevated loading dock",
-            "A manager glass office",
-            "A basement server rack"
+            "Consolidate loads",
+            "Dispatch couriers",
+            "Discharge vessels",
+            "Unpack containers"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 0,
+          "rationale": "Consolidating groups small shipments together to cut freight cost and reduce wasted space."
         },
         {
           "id": "L07_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What inclined metal plate bridges a height gap between ground level and a van?",
+          "stem": "Which raised concrete platform matches a trailer bed height for smooth forklift entry?",
           "options": [
-            "A barcode label printer",
-            "A digital twin screen",
-            "A financial audit sheet",
-            "A sloped loading ramp"
+            "Tire wheel chock",
+            "Timber floor deck",
+            "Loading dock bay",
+            "Access steel ramp"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 2,
+          "rationale": "A loading dock aligns level with truck trailers so forklifts drive straight inside safely."
         },
         {
           "id": "L07_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which loading term describes tying cargo firmly with straps or chains inside containers?",
+          "stem": "Which sloped metal plate bridges the gap when a van parks lower than the warehouse door?",
           "options": [
-            "Secure cargo lashing straps",
-            "Random loose box tossing",
-            "Quarterly supplier price bidding",
-            "Automated invoice data entry"
+            "Ceiling LED light",
+            "Loading ramp plate",
+            "Steel pallet rack",
+            "Dock rubber bumper"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 1,
+          "rationale": "A ramp bridges height differences between ground level and a vehicle floor during loading."
         },
         {
           "id": "L07_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "How many standard twenty-foot container units equal three forty-foot FEU containers?",
+          "stem": "Choose the correct comparative sentence for a one-syllable adjective comparing rail and road.",
           "options": [
-            "Two standard TEU units",
-            "Twelve standard TEU units",
-            "Six standard TEU units",
-            "One standard TEU unit"
+            "Rail is greener than road.",
+            "Rail is greenest than road.",
+            "Rail greener from trucks.",
+            "Rail is more greener now."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "ans": 0,
+          "rationale": "Short adjectives add '-er' plus 'than' ('greener than') without adding 'more'."
         },
         {
           "id": "L07_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Choose the STEP-accurate comparative sentence comparing rail freight and road trucks.",
+          "stem": "Choose the correct comparative sentence using the long adjective 'expensive'.",
           "options": [
-            "Rail is more greener.",
-            "Rail is greener than trucks.",
-            "Rail greener from road trucks.",
-            "Rail is greenest than trucks."
+            "Air is expensiver now.",
+            "Air is more expensive.",
+            "Air most expensive than.",
+            "Air is more expensiver."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "rationale": "Multi-syllable adjectives like 'expensive' form comparatives with 'more + adjective', not '-er'."
         },
         {
           "id": "L07_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4A (pp. 76–84) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Choose the STEP-accurate comparative sentence for multi-syllable adjective 'expensive'.",
+          "stem": "Choose the correct irregular superlative sentence comparing three delivery routes.",
           "options": [
-            "Air is expensiver today.",
-            "Air more expensiver now.",
-            "Air is most expensive than.",
-            "Air is more expensive."
+            "Route A is the goodest one.",
+            "Route A is the more better.",
+            "Route A is bestest option.",
+            "Route A is the best option."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L07 lesson rule."
+          "rationale": "The irregular adjective 'good' changes to comparative 'better' and superlative 'the best'."
         }
       ],
       "slideRanges": {
@@ -5126,40 +5125,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L08 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L08 Containers & Passive Voice",
+        "brief": "Select the correct passive verb, container math, or dock safety term.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What inclined metal plate bridges a height gap between ground level and a van?",
+            "label": "1. Present passive: Say how fragile crates are protected every shift.",
             "opts": [
-              "A barcode label printer",
-              "A digital twin screen",
-              "A sloped loading ramp"
+              "Crates are pad with foam.",
+              "Crates padded with foam.",
+              "Crates are padded with foam."
             ],
             "best": 2
           },
           {
-            "label": "2. Which loading term describes tying cargo firmly with straps or chains inside containers?",
+            "label": "2. Capacity math: How many TEUs equal five 40-foot FEU containers?",
             "opts": [
-              "Secure cargo lashing straps",
-              "Random loose box tossing",
-              "Quarterly supplier price bidding"
+              "Ten standard TEU units",
+              "Five standard TEU units",
+              "Twenty standard TEU units"
             ],
             "best": 0
           },
           {
-            "label": "3. How many standard twenty-foot container units equal three forty-foot FEU containers?",
+            "label": "3. Dock safety trio: Which item stops truck wheels from rolling away?",
             "opts": [
-              "Six standard TEU units",
-              "Two standard TEU units",
-              "Twelve standard TEU units"
+              "Straps called lashing",
+              "Wedges called chocks",
+              "Padding called dunnage"
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your passive forms, TEU/FEU math, and dock safety terms are exact.",
+        "trapNote": "Check the red box — passive needs be + V3, and 1 FEU equals 2 TEUs."
       },
       "liveJigsaw": {
         "title": "Loading Dock Supervisor Briefing & Active-to-Passive Safety Check",
@@ -5265,11 +5264,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"A sloped loading ramp\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Load heavy pallets first, then add wheel chocks last.",
+          "Chock wheels and pad loads, then lash straps tight.",
+          "Book FTL space only, then skip dock passive checks."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -5302,113 +5301,113 @@ export const CURRICULUM = {
           "id": "L08_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What inclined metal plate bridges a height gap between ground level and a van?",
+          "stem": "How many standard 20-foot TEU units equal four 40-foot FEU sea containers?",
           "options": [
-            "A barcode label printer",
-            "A digital twin screen",
-            "A financial audit sheet",
-            "A sloped loading ramp"
+            "Two TEU units",
+            "Four TEU units",
+            "Eight TEU units",
+            "Twelve TEU units"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 2,
+          "rationale": "One 40-foot FEU equals two 20-foot TEUs, so four FEUs hold eight TEUs of capacity."
         },
         {
           "id": "L08_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which loading term describes tying cargo firmly with straps or chains inside containers?",
+          "stem": "When does a shipper book an LTL truck instead of a full FTL trailer from Riyadh to Khobar?",
           "options": [
-            "Secure cargo lashing straps",
-            "Random loose box tossing",
-            "Quarterly supplier price bidding",
-            "Automated invoice data entry"
+            "When freight is partial",
+            "When cargo crosses oceans",
+            "When freight fills trailers",
+            "When goods fly overseas"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "rationale": "LTL (Less Than Truckload) lets smaller shippers pay only for the trailer space their pallets use."
         },
         {
           "id": "L08_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "How many standard twenty-foot container units equal three forty-foot FEU containers?",
+          "stem": "Which safety item is wedged behind trailer tires so a parked truck cannot roll at the dock?",
           "options": [
-            "Two standard TEU units",
-            "Twelve standard TEU units",
-            "Six standard TEU units",
-            "One standard TEU unit"
+            "Foam dunnage pads",
+            "Rubber wheel chocks",
+            "Steel corner guards",
+            "Nylon lashing straps"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 1,
+          "rationale": "Wheel chocks stop a parked trailer from shifting forward while forklifts drive across the ramp."
         },
         {
           "id": "L08_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Choose the STEP-accurate comparative sentence comparing rail freight and road trucks.",
+          "stem": "What do dock crews pack inside empty gaps between fragile crates to stop shifting?",
           "options": [
-            "Rail is more greener.",
-            "Rail is greener than trucks.",
-            "Rail greener from road trucks.",
-            "Rail is greenest than trucks."
+            "Paper BOL folders",
+            "Protective dunnage",
+            "Metal wheel chocks",
+            "Heavy steel chains"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "rationale": "Dunnage fills voids and cushions cargo against bumps during road, rail, or ocean transit."
         },
         {
           "id": "L08_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Choose the STEP-accurate comparative sentence for multi-syllable adjective 'expensive'.",
+          "stem": "Which loading step ties heavy machinery firmly to floor rings inside a container?",
           "options": [
-            "Air is expensiver today.",
-            "Air more expensiver now.",
-            "Air is most expensive than.",
-            "Air is more expensive."
+            "Order picking job",
+            "Pallet shrink wrap",
+            "Stock cycle count",
+            "Cargo lashing work"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "rationale": "Lashing uses tension straps or chains to lock heavy cargo in place during movement."
         },
         {
           "id": "L08_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Select the accurate passive sentence describing morning truck dispatch at Hub 3.",
+          "stem": "Choose the correct Present Passive sentence for a daily warehouse packing routine.",
           "options": [
-            "Ten vans are dispatched early.",
-            "Ten vans is dispatch early.",
-            "Ten vans dispatching every morning.",
-            "Ten vans has dispatch early."
+            "Crates are pad every day.",
+            "Crates padding every day.",
+            "Crates are padded daily.",
+            "Crates is pad daily."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 2,
+          "rationale": "Present Passive uses plural 'are' + past participle ('padded') to focus on the cargo."
         },
         {
           "id": "L08_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which transport mode moves hundreds of heavy steel containers across oceans at low cost?",
+          "stem": "Choose the correct Past Passive sentence reporting yesterday's Jeddah Port unloading.",
           "options": [
-            "Express urban bike courier",
-            "Helicopter rooftop air shuttle",
-            "Subway commuter rail car",
-            "International maritime sea freight"
+            "Forty TEUs were unloaded.",
+            "Forty TEUs were unloading.",
+            "Forty TEUs did unload it.",
+            "Forty TEUs was unloading."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 0,
+          "rationale": "Past Passive for plural 'Forty TEUs' requires 'were' + past participle ('unloaded')."
         },
         {
           "id": "L08_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 4B (pp. 85–97) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which action verb means combining several small shop orders into one larger shipment?",
+          "stem": "Why do technical warehouse reports often use passive voice for process steps?",
           "options": [
-            "combine smaller cargo batches",
-            "Abandon broken wooden crates",
-            "Overcharge loyal local buyers",
-            "Misplace printed customs forms"
+            "To avoid safety checks",
+            "To drop all main verbs",
+            "To hide every number",
+            "To focus on the cargo"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L08 lesson rule."
+          "ans": 3,
+          "rationale": "Passive voice keeps attention on the shipment and action rather than naming individual workers."
         }
       ],
       "slideRanges": {
@@ -5613,40 +5612,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L09 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L09 Inventory Controls & Grammar",
+        "brief": "Pick the clean adjective+noun phrase, cause-effect link, or stock method.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+            "label": "1. Adj + noun slot: Pick the right phrase for missing-stock cost.",
             "opts": [
-              "Ending call without sale",
-              "Complaining about buyer voice",
-              "Confirming exact order quantity"
-            ],
-            "best": 2
-          },
-          {
-            "label": "2. Select the accurate preposition for an exact daily dispatch cut-off clock time.",
-            "opts": [
-              "Orders close in 4:00 PM.",
-              "Orders close at 4:00 PM.",
-              "Orders close on 4:00 PM."
+              "High financials loss",
+              "High financial loss",
+              "High financially loss"
             ],
             "best": 1
           },
           {
-            "label": "3. What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+            "label": "2. Cause -> effect: Link poor stock rotation to spoiled dairy goods.",
             "opts": [
-              "Expected departure time out",
-              "Exact duty tax owed",
-              "Empty trailer door width"
+              "Poor rotation led of spoilage.",
+              "Poor rotation led at spoilage.",
+              "Poor rotation led to spoilage."
+            ],
+            "best": 2
+          },
+          {
+            "label": "3. Method selector: Which system ships the oldest milk cartons first?",
+            "opts": [
+              "FIFO rotation method",
+              "JIT delivery method",
+              "Buffer safety stock"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You chose exact noun slots, cause-effect verbs, and FIFO/JIT/buffer.",
+        "trapNote": "Check the red box — never pluralize adjectives, and match FIFO/JIT/Safety Stock."
       },
       "liveJigsaw": {
         "title": "Diagnosing Losses & Pitching Lean Controls",
@@ -5752,11 +5751,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Confirming exact order quantity\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Order extra buffer stock first, then skip cycle counts.",
+          "Run JIT for fresh milk first, then stop FIFO checks.",
+          "Count loss causes first, then match FIFO or cycle checks."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -5785,113 +5784,113 @@ export const CURRICULUM = {
           "id": "L09_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+          "stem": "Which inventory problem happens when system records show 50 boxes but shelves hold 46?",
           "options": [
-            "Confirming exact order quantity",
-            "Ending call without sale",
-            "Complaining about buyer voice",
-            "Asking for bank loan"
+            "Planned safety stock",
+            "Excess overstock pile",
+            "Normal cycle count",
+            "Stock shrinkage loss"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 3,
+          "rationale": "Shrinkage is unexplained missing stock caused by theft, damage, or unrecorded counting errors."
         },
         {
           "id": "L09_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Select the accurate preposition for an exact daily dispatch cut-off clock time.",
+          "stem": "What happens to a retailer when fast-selling items hit zero on the shelf before restock?",
           "options": [
-            "Orders close in 4:00 PM.",
-            "Orders close on 4:00 PM.",
-            "Orders close at 4:00 PM.",
-            "Orders close since 4:00 PM."
+            "A costly stock-out",
+            "A fresh cycle count",
+            "An active JIT drop",
+            "A planned FIFO run"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 0,
+          "rationale": "A stock-out leaves shelves empty, causing lost sales and unhappy customers."
         },
         {
           "id": "L09_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+          "stem": "Which rotation rule must a cold-chain pharmacy follow so older vaccines leave first?",
           "options": [
-            "Exact duty tax owed",
-            "Empty trailer door width",
-            "Emergency tire repair kit",
-            "Expected departure time out"
+            "JIT delivery plan",
+            "LIFO stacking rule",
+            "FIFO rotation rule",
+            "ABC tier sorting"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 2,
+          "rationale": "FIFO (First-In, First-Out) ships the oldest received batch first to prevent expiry waste."
         },
         {
           "id": "L09_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which unique code lets both shipper and buyer monitor parcel location online?",
+          "stem": "Why does a modern car plant schedule parts using Just-In-Time (JIT) deliveries?",
           "options": [
-            "Assigned parcel tracking number",
-            "Forklift engine serial plate",
-            "Warehouse aisle paint code",
-            "Monthly utility meter reading"
+            "To hide missing SKUs",
+            "To cut storage space",
+            "To halt daily counts",
+            "To raise expiry risk"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 1,
+          "rationale": "JIT delivers parts right when assembly needs them, lowering holding costs and warehouse clutter."
         },
         {
           "id": "L09_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+          "stem": "Which extra reserve protects a Riyadh hub when a supplier truck faces sandstorm delays?",
           "options": [
-            "Office desk paper clips",
-            "Commercial transported cargo freight",
-            "Staff cafeteria lunch menu",
-            "Visitor lobby sofa set"
+            "Obsolete spare parts",
+            "Unscanned loose tags",
+            "Hidden damaged goods",
+            "Planned safety stock"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 3,
+          "rationale": "Safety stock acts as a buffer against sudden demand spikes or late inbound deliveries."
         },
         {
           "id": "L09_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Choose the formal phone inquiry asking a carrier for a consignment status check.",
+          "stem": "In ABC inventory control, which items receive the tightest security and frequent counts?",
           "options": [
-            "Where is my stuff?",
-            "Say that street faster!",
-            "Could you update Shipment #52?",
-            "You lost our boxes?"
+            "Bulk scrap pallets",
+            "Low-cost C washers",
+            "High-value A items",
+            "Mid-tier B tape"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "rationale": "Category A holds the smallest item count but the highest value share, so it needs strict checks."
         },
         {
           "id": "L09_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Select the formal email sentence notifying a client about an unexpected port postponement.",
+          "stem": "Choose the correct adjective-plus-noun phrase for a formal inventory audit summary.",
           "options": [
-            "We regret the unforeseen delay.",
-            "Too bad ships moved slow.",
-            "Sorry, the port was busy.",
-            "Boats got stuck again today."
+            "High financial losses",
+            "Financials high losses",
+            "Losses financial high",
+            "Highs financial loss"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "rationale": "In English, adjectives sit before the noun and never take a plural '-s' ending."
         },
         {
           "id": "L09_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 5 (pp. 98–111) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'",
+          "stem": "Choose the accurate cause-and-effect sentence explaining spoiled dairy stock.",
           "options": [
-            "is / clear",
-            "have / clearing",
-            "was / clears",
-            "has / cleared"
+            "Poor rotation lead waste.",
+            "Poor rotation led to waste.",
+            "Poor rotation led for loss.",
+            "Poor rotation result waste."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L09 lesson rule."
+          "ans": 1,
+          "rationale": "Use 'led to' or 'resulted in' followed directly by a noun phrase to link cause and effect."
         }
       ],
       "slideRanges": {
@@ -6073,40 +6072,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L10 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L10 Sourcing, SLA & TCO Check",
+        "brief": "Pick the accurate quantifier, polite negotiation line, or TCO/ROI pitch.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which unique code lets both shipper and buyer monitor parcel location online?",
+            "label": "1. Countable vs. uncountable: Pick the correct purchasing sentence.",
             "opts": [
-              "Forklift engine serial plate",
-              "Assigned parcel tracking number",
-              "Warehouse aisle paint code"
+              "A few vendor meets our SLA.",
+              "A few vendors meet our SLA.",
+              "A little vendors meet SLA."
             ],
             "best": 1
           },
           {
-            "label": "2. Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+            "label": "2. Negotiation frame: Ask a supplier politely to review unit pricing.",
             "opts": [
-              "Office desk paper clips",
-              "Commercial transported cargo freight",
-              "Staff cafeteria lunch menu"
+              "We refuse to pay your rate.",
+              "Are you open to lower rates?",
+              "Could you send free samples?"
             ],
             "best": 1
           },
           {
-            "label": "3. Choose the formal phone inquiry asking a carrier for a consignment status check.",
+            "label": "3. Financial pitch: Explain why a higher-price tool still saves money.",
             "opts": [
-              "Could you update Shipment #52?",
-              "Where is my stuff?",
-              "Say that street faster!"
+              "Lower TCO gives strong ROI.",
+              "High upfront cost kills ROI.",
+              "No warranty cuts all TCO."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your quantifiers, RFQ/SLA negotiation tone, and TCO logic are sharp.",
+        "trapNote": "Check the red box — 'a few' takes plural nouns; 'equipment' stays singular."
       },
       "liveJigsaw": {
         "title": "Live Supplier Price & TCO/ROI Negotiation + Project Team Check",
@@ -6212,9 +6211,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Assigned parcel tracking number\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Compare TCO and SLA terms, then ask for volume rates.",
+          "Pick the lowest unit price now, then skip SLA terms.",
+          "Sign the quote before checking warranty and repair cost."
         ],
         "bestDecision": 0
       },
@@ -6245,113 +6244,113 @@ export const CURRICULUM = {
           "id": "L10_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which unique code lets both shipper and buyer monitor parcel location online?",
+          "stem": "What document does a buyer send to several vendors to compare unit prices and lead times?",
           "options": [
-            "Assigned parcel tracking number",
-            "Forklift engine serial plate",
-            "Warehouse aisle paint code",
-            "Monthly utility meter reading"
+            "Bill of Lading (BOL)",
+            "Request for Quote (RFQ)",
+            "Service Level Pact (SLA)",
+            "Proof of Delivery (POD)"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 1,
+          "rationale": "An RFQ invites multiple suppliers to submit written price quotes before a buyer picks one."
         },
         {
           "id": "L10_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+          "stem": "Which contract sets strict targets like 98% on-time delivery and damage limits?",
           "options": [
-            "Office desk paper clips",
-            "Commercial transported cargo freight",
-            "Staff cafeteria lunch menu",
-            "Visitor lobby sofa set"
+            "Internal Cycle Count",
+            "Commercial Sales Invoice",
+            "Service Level Agreement",
+            "Advance Shipping Notice"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 2,
+          "rationale": "An SLA defines measurable vendor performance standards and remedies if targets are missed."
         },
         {
           "id": "L10_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Choose the formal phone inquiry asking a carrier for a consignment status check.",
+          "stem": "Which metric captures purchase price plus energy, repair, and disposal costs over five years?",
           "options": [
-            "Where is my stuff?",
-            "Say that street faster!",
-            "Could you update Shipment #52?",
-            "You lost our boxes?"
+            "Return on Investment",
+            "Service Level Metric",
+            "On-Time Delivery Rate",
+            "Total Cost Ownership"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 3,
+          "rationale": "TCO sums every lifetime cost of buying, running, and maintaining equipment—not just the sticker price."
         },
         {
           "id": "L10_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Select the formal email sentence notifying a client about an unexpected port postponement.",
+          "stem": "A smart scanner costs SAR 50,000 and saves SAR 25,000 yearly. What does ROI measure?",
           "options": [
-            "We regret the unforeseen delay.",
-            "Too bad ships moved slow.",
-            "Sorry, the port was busy.",
-            "Boats got stuck again today."
+            "Net gain on spend",
+            "Annual repair budget",
+            "Total dock capacity",
+            "Monthly freight bill"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "rationale": "ROI (Return on Investment) compares financial benefit earned against the upfront project cost."
         },
         {
           "id": "L10_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'",
+          "stem": "Choose the correct countable quantifier for comparing competing vendors in an RFQ.",
           "options": [
-            "is / clear",
-            "have / clearing",
-            "was / clears",
-            "has / cleared"
+            "Only much vendors bid.",
+            "Only a few vendors bid.",
+            "Only a little vendors bid.",
+            "Only less vendor bid."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 1,
+          "rationale": "Use 'a few', 'many', or 'several' before countable plural nouns like 'vendors'."
         },
         {
           "id": "L10_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which polite closing line invites a client to reach out with follow-up questions?",
+          "stem": "Choose the correct uncountable noun sentence about new conveyor gear.",
           "options": [
-            "Stop emailing our desk.",
-            "Please contact us anytime.",
-            "Figure out the rest.",
-            "Never write back here."
+            "New equipment saves power.",
+            "Many equipment save power.",
+            "New equipments save power.",
+            "A few equipments saved it."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 0,
+          "rationale": "'Equipment' is uncountable in English, so it takes no '-s' and uses a singular verb ('saves')."
         },
         {
           "id": "L10_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'",
+          "stem": "Choose the polite negotiation question asking a supplier for better payment terms.",
           "options": [
-            "into / since",
-            "at / during",
-            "to / via",
-            "under / ago"
+            "Pay us back double today.",
+            "Cut your prices right now.",
+            "Give free trucks or else.",
+            "Could we adjust net terms?"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 3,
+          "rationale": "Polite negotiation questions keep supplier partnerships open while seeking improved contract terms."
         },
         {
           "id": "L10_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 6&7 (pp. 112–129) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which transport mode moves hundreds of heavy steel containers across oceans at low cost?",
+          "stem": "Which pitch sentence balances high upfront cost against strong long-term value?",
           "options": [
-            "Express urban bike courier",
-            "Helicopter rooftop air shuttle",
-            "Subway commuter rail car",
-            "International maritime sea freight"
+            "Cost stays high, so ROI falls.",
+            "Price is low, yet repair rises.",
+            "Cost is high, yet TCO drops.",
+            "Fees rise as total TCO doubles."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L10 lesson rule."
+          "ans": 2,
+          "rationale": "A balanced procurement pitch acknowledges initial spend while proving lower lifetime TCO."
         }
       ],
       "slideRanges": {
@@ -6532,40 +6531,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "R01 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "R01 Units 1–3 Revision Check",
+        "brief": "Spot the grammar trap, acronym match, and formal email step for Units 1–3.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. During order assembly, which task retrieves specific requested items from storage bins?",
+            "label": "1. Trap 1 (verb & modal): Pick the sentence with zero grammar errors.",
             "opts": [
-              "Truck lashing with chains",
-              "Vendor sourcing by email",
-              "Order picking from shelves"
+              "Clerks are scan every SKU.",
+              "Clerks must to scan SKUs.",
+              "Clerks must scan every SKU."
             ],
             "best": 2
           },
           {
-            "label": "2. Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+            "label": "2. Trap 3 (acronym pair): Which doc alerts the hub before trucks arrive?",
             "opts": [
-              "Safe packing prevents breakage",
-              "Loose stacking saves tape",
-              "Heavy boxes skip customs"
+              "ASN pre-arrival alert",
+              "POD signed proof slip",
+              "PO buyer order sheet"
             ],
             "best": 0
           },
           {
-            "label": "3. Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+            "label": "3. Trap 4 (email tone): Choose the formal opening after 'Dear Mr. Ali,'",
             "opts": [
-              "RFID smart wireless tag",
-              "Paper visitor sign-in slip",
-              "Manual wooden hand ramp"
+              "Hey, just checking your box.",
+              "We are writing to inform you.",
+              "Quick note about your stuff."
             ],
-            "best": 0
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You beat all three Midterm Revision 1 grammar and acronym traps.",
+        "trapNote": "Check the red box — review action verbs, PO/SO/ASN/POD, and formal openings."
       },
       "liveJigsaw": {
         "title": "60s + 60s Units 1–3 Speed Quiz & Role-Play Relay",
@@ -6671,11 +6670,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Order picking from shelves\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Skip time drills first, then draft long email bodies.",
+          "Pair each acronym fast, then run the 60s email relay.",
+          "Read answers aloud solo, then drop the role-play turn."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -6704,113 +6703,113 @@ export const CURRICULUM = {
           "id": "R01_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "During order assembly, which task retrieves specific requested items from storage bins?",
+          "stem": "Pick the accurate warehouse sentence combining a plural subject and active work verb.",
           "options": [
-            "Truck lashing with chains",
-            "Vendor sourcing by email",
-            "Tariff coding at port",
-            "Order picking from shelves"
+            "Workers scanning boxes.",
+            "Workers are scan boxes.",
+            "Workers scans pallets.",
+            "Workers scan pallets."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "Present Simple for plural 'Workers' uses the bare active verb 'scan' with no helper verb 'are'."
         },
         {
           "id": "R01_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+          "stem": "A guest wants to step past the yellow line into a reach-truck aisle. Which rule fits?",
           "options": [
-            "Loose stacking saves tape",
-            "Safe packing prevents breakage",
-            "Heavy boxes skip customs",
-            "Open lids cool air"
+            "Guests do not must enter.",
+            "Guests must stay outside.",
+            "Guests must staying out.",
+            "Guests must to stay out."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "Modal 'must' pairs directly with the base verb 'stay' without 'to' or '-ing'."
         },
         {
           "id": "R01_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+          "stem": "Pick the accurate sentence showing exact day, clock time, and hub route together.",
           "options": [
-            "RFID smart wireless tag",
-            "Paper visitor sign-in slip",
-            "Manual wooden hand ramp",
-            "Printed highway toll pass"
+            "It sailed in May 4 by noon.",
+            "It sailed to May 4 in noon.",
+            "It sailed on May 4 at noon.",
+            "It sailed at May 4 on noon."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 2,
+          "rationale": "Use 'on' before specific dates (May 4) and 'at' before exact clock times (noon)."
         },
         {
           "id": "R01_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.",
+          "stem": "A cargo plane lands in Riyadh from Seoul via Dubai. Which preposition marks Dubai?",
           "options": [
-            "Omar is check brakes.",
-            "Omar checking brakes daily.",
-            "Omar are checks brakes.",
-            "Omar checks brakes daily."
+            "Shipped from Dubai hub",
+            "Shipped via Dubai hub",
+            "Shipped since Dubai hub",
+            "Shipped on Dubai hub"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 1,
+          "rationale": "'Via' marks the transit stop passed along the way between origin ('from') and destination ('to')."
         },
         {
           "id": "R01_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Select the accurate sentence showing where safety helmets sit inside Zone C.",
+          "stem": "Which fulfillment doc confirms the seller has accepted the buyer's Purchase Order?",
           "options": [
-            "Helmets near Gate 2.",
-            "Helmets is near Gate 2.",
-            "Helmets are near Gate 2.",
-            "Helmets be near Gate 2."
+            "Purchase Order (PO)",
+            "Signed Receipt (POD)",
+            "Sales Order (SO)",
+            "Advance Notice (ASN)"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "rationale": "After receiving the buyer's PO, the seller issues a Sales Order to confirm stock and dispatch terms."
         },
         {
           "id": "R01_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A visiting auditor reaches Reception. Which polite instruction enforces security compliance?",
+          "stem": "Which contract is used for air cargo instead of a maritime Bill of Lading?",
           "options": [
-            "Keep your badge visible.",
-            "Keep your badge in bags.",
-            "Roam dock bays freely.",
-            "Borrow any parked forklift."
+            "Cycle Count Sheet",
+            "Safety Audit Form",
+            "Bill of Lading (BOL)",
+            "Air Waybill (AWB)"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 3,
+          "rationale": "An Air Waybill governs international air shipments, whereas a Bill of Lading governs sea freight."
         },
         {
           "id": "R01_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Complete the safety modal rule cleanly: 'Pedestrians ___ cross active forklift loading lanes.'",
+          "stem": "Choose the accurate Present Perfect line confirming a customs hold is still active.",
           "options": [
-            "must to not",
-            "are not must",
-            "must not",
-            "do not must"
+            "Cargo has not cleared yet.",
+            "Cargo is not clearing yet.",
+            "Cargo did not cleared yet.",
+            "Cargo have not clear yet."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 0,
+          "rationale": "Singular 'cargo' takes 'has not' + past participle 'cleared' + 'yet' in Present Perfect."
         },
         {
           "id": "R01_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 1–3 Revision (pp. 12–75) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "What kind of specialized facility processes thousands of individual online retail parcels daily?",
+          "stem": "Which email line is the strongest formal subject for a damaged pallet notification?",
           "options": [
-            "A bulk coal mining pit",
-            "An e-commerce fulfillment center",
-            "A maritime lighthouse tower",
-            "A passenger airline lounge"
+            "Damage Alert - PO #709",
+            "Bad news about boxes",
+            "Hey check this problem",
+            "Some pallets broke bad"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R01 lesson rule."
+          "ans": 0,
+          "rationale": "Clear subject lines pair the exact issue with the reference number so teams act faster."
         }
       ],
       "slideRanges": {
@@ -6987,40 +6986,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "R02 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "R02 Units 4–7 Revision Check",
+        "brief": "Verify passive voice, quantifiers, and 2-mark SAQ phrasing for Units 4–7.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Why do old spare parts for discontinued printers become unsaleable inside storage?",
+            "label": "1. Comparisons & passive: Pick the correct dock-status sentence.",
             "opts": [
-              "They become rapid movers",
-              "They gain double value",
-              "They become obsolete models"
+              "Pallets were load on Bay 4.",
+              "Pallets are loading on Bay 4.",
+              "Pallets were loaded on Bay 4."
             ],
             "best": 2
           },
           {
-            "label": "2. What backup buffer protects a pharmacy hub when supplier trucks face unexpected delays?",
+            "label": "2. Adj + noun & quantifier: Pick the error-free purchasing line.",
             "opts": [
-              "Unrecorded stolen shelf shrinkage",
-              "Dedicated emergency safety stock",
-              "Expired summer promotional flyers"
+              "We bought new equipments.",
+              "We bought some equipment.",
+              "We bought many equipment."
             ],
             "best": 1
           },
           {
-            "label": "3. Which inventory control technique counts a small rotating subset of shelves every week?",
+            "label": "3. 2-mark SAQ formula: Pick the strongest 1-sentence dunnage answer.",
             "opts": [
-              "Regular scheduled cycle counting",
-              "Complete annual store shutdown",
-              "Blind random pallet guessing"
+              "Dunnage is foam stopping shifts.",
+              "Dunnage means a wooden dock gate.",
+              "Dunnage tracks late ocean ships."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your comparisons, uncountables, and SAQ definitions are exam-ready.",
+        "trapNote": "Check the red box — watch passive V3, uncountable 'equipment', and crisp SAQs."
       },
       "liveJigsaw": {
         "title": "Mode Pitch, Inventory Fix & Vendor Negotiation",
@@ -7126,11 +7125,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"They become obsolete models\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Repeat one topic only, then skip passive and TCO cues.",
+          "Pitch all four LAQ lines fast, then check word counts.",
+          "Check SAQ definitions first, then rehearse the oral pitch."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -7159,113 +7158,113 @@ export const CURRICULUM = {
           "id": "R02_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Why do old spare parts for discontinued printers become unsaleable inside storage?",
+          "stem": "Why do obsolete spare parts for retired printers sit unsaleable in a spare-parts aisle?",
           "options": [
-            "They become rapid movers",
-            "They gain double value",
-            "They become obsolete models",
-            "They pass safety checks"
+            "Cycle counts sold them.",
+            "FIFO expired their ink.",
+            "Demand dropped to zero.",
+            "Safety stock doubled up."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "rationale": "Obsolete stock loses market value when the machine or model it supports is discontinued."
         },
         {
           "id": "R02_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What backup buffer protects a pharmacy hub when supplier trucks face unexpected delays?",
+          "stem": "Which inventory control check counts a few rotating zones every week without closing?",
           "options": [
-            "Unrecorded stolen shelf shrinkage",
-            "Expired summer promotional flyers",
-            "Empty broken plastic crates",
-            "Dedicated emergency safety stock"
+            "Monthly bin clearance",
+            "Quarterly scrap review",
+            "Scheduled cycle count",
+            "Annual full audit day"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 2,
+          "rationale": "Cycle counting verifies stock accuracy continuously while daily warehouse operations keep running."
         },
         {
           "id": "R02_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which inventory control technique counts a small rotating subset of shelves every week?",
+          "stem": "In which rare yard setting is Last-In, First-Out (LIFO) unloading practical and safe?",
           "options": [
-            "Complete annual store shutdown",
-            "Regular scheduled cycle counting",
-            "Blind random pallet guessing",
-            "Zero record drop shipping"
+            "Bulk gravel heaps",
+            "Boxed dairy yogurt",
+            "Ripe export dates",
+            "Fresh chilled food"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 0,
+          "rationale": "Non-perishable bulk materials like gravel do not expire, unlike food or medical stock."
         },
         {
           "id": "R02_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "In ABC inventory analysis, which category receives the tightest security and frequent checks?",
+          "stem": "How many 20-foot TEU slots are used by a shipment of five 40-foot FEU containers?",
           "options": [
-            "High-value Category A items",
-            "Low-cost Category C washers",
-            "Recycled cardboard scrap bins",
-            "Discarded wooden pallet nails"
+            "Ten TEU container slots",
+            "Eight TEU container slots",
+            "Five TEU container slots",
+            "Twenty TEU cargo slots"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "rationale": "Each 40-foot FEU equals two 20-foot TEUs, so five FEUs occupy ten TEU slots."
         },
         {
           "id": "R02_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In which limited case might a construction yard apply LIFO unloading safely?",
+          "stem": "Choose the accurate Past Passive sentence describing dock safety steps completed early.",
           "options": [
-            "Fresh chilled hospital vaccines",
-            "Pasteurized morning dairy milk",
-            "Non-perishable sand or gravel",
-            "Boxed ripe strawberries today"
+            "Wheels chocking early did.",
+            "Wheels were chock early.",
+            "Wheels was chocked early.",
+            "Wheels were chocked early."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 3,
+          "rationale": "Plural 'Wheels' takes 'were' + past participle 'chocked' in Past Passive voice."
         },
         {
           "id": "R02_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Select the sentence using accurate English adjective placement for an audit summary.",
+          "stem": "Choose the accurate comparative comparing air cargo speed against sea freight.",
           "options": [
-            "Spoilage created waste costly.",
-            "Spoilage created costly waste.",
-            "Spoilage is create costly.",
-            "Spoilage creating wastes costly."
+            "Air fastest than ocean.",
+            "Air is faster than sea.",
+            "Air is more fast ocean.",
+            "Air is more faster sea."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "rationale": "One-syllable 'fast' adds '-er' plus 'than' ('faster than') with no 'more'."
         },
         {
           "id": "R02_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which procurement step finds and evaluates qualified manufacturers before signing supply contracts?",
+          "stem": "Which procurement step evaluates new factories before inviting them to bid on an RFQ?",
           "options": [
-            "Final doorstep parcel drop-off",
-            "Forklift battery acid refilling",
-            "Broken carton tape patching",
-            "Strategic supplier market sourcing"
+            "Outbound trailer lashing",
+            "Inbound carton taping",
+            "Last-mile doorstep drop",
+            "Supplier market sourcing"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "rationale": "Sourcing identifies and screens qualified suppliers before formal price bidding begins."
         },
         {
           "id": "R02_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 4–7 Revision (pp. 76–129) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which inspection team verifies that delivered components meet agreed technical specifications?",
+          "stem": "Which team checks delivered parts against agreed engineering specs at the dock?",
           "options": [
-            "External Social Media writers",
-            "Lobby Reception Greeting hosts",
-            "Warehouse Quality Control inspectors",
-            "Highway Toll Booth cashiers"
+            "Parcel courier drivers",
+            "Quality control team",
+            "Outbound dispatch crew",
+            "Sales account desks"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R02 lesson rule."
+          "ans": 1,
+          "rationale": "Quality Control inspectors verify that incoming goods match contracted specifications before storage."
         }
       ],
       "slideRanges": {
@@ -7470,40 +7469,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L11 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L11 Hotline 5-Step Check",
+        "brief": "Pick the exact verb preposition, calm opening, or clean close for a hotline call.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Select the accurate preposition after 'apologize' in a formal delay message.",
+            "label": "1. Verb + preposition: Choose the correct apology line for a late load.",
             "opts": [
-              "We apologize on the delay.",
-              "We apologize for the delay.",
-              "We apologize at the delay."
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. A customer rejects a replacement because the event passed. What alternative resolution fits?",
-            "opts": [
-              "Block their phone number",
-              "Issue a full refund",
-              "Charge double return freight"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Which tone rule applies when speaking with a first-time corporate logistics client?",
-            "opts": [
-              "Maintain respectful polite formal tone",
-              "Use casual text abbreviations",
-              "Drop greetings to hurry"
+              "We apologize for this delay.",
+              "We apologize about this delay.",
+              "We apologize at this delay."
             ],
             "best": 0
+          },
+          {
+            "label": "2. Step 1–2 (calm & ask): Respond calmly to a missing-carton report.",
+            "opts": [
+              "Wait and check it yourself.",
+              "I understand; share Order #?",
+              "Stop calling until tomorrow."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Step 5 (close cleanly): Check that the buyer agrees with your fix.",
+            "opts": [
+              "Your case is closed now.",
+              "That is all we can offer.",
+              "Does this plan sound fair?"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You used apologize for, escalate to, and polite 5-step closing.",
+        "trapNote": "Check the red box — pair verb + preposition (for / with / to / on) accurately."
       },
       "liveJigsaw": {
         "title": "Missing or Late Medical Delivery",
@@ -7609,9 +7608,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"We apologize for the delay.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Calm caller, check Order #, then offer options.",
+          "Offer a refund first, then check WMS stock logs.",
+          "Escalate the case before hearing the SKU details."
         ],
         "bestDecision": 0
       },
@@ -7642,113 +7641,113 @@ export const CURRICULUM = {
           "id": "L11_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Select the accurate preposition after 'apologize' in a formal delay message.",
+          "stem": "Choose the correct preposition after 'apologize' in a formal late-delivery email.",
           "options": [
-            "We apologize for the delay.",
+            "We apologize to the delay.",
             "We apologize on the delay.",
-            "We apologize at the delay.",
-            "We apologize with the delay."
+            "We apologize for the delay.",
+            "We apologize at the delay."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 2,
+          "rationale": "The fixed verb-preposition collocation is 'apologize for' + the problem or mistake."
         },
         {
           "id": "L11_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
+          "stem": "Which verb-preposition pair fits when moving an unresolved claim up to a senior manager?",
           "options": [
-            "Block their phone number",
-            "Charge double return freight",
-            "Issue a full refund",
-            "Delete their order history"
+            "Escalate it at a lead.",
+            "Escalate it for a lead.",
+            "Escalate it to a lead.",
+            "Escalate it on a lead."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "rationale": "Use 'escalate TO' a higher-level team or manager when front-line staff cannot resolve a case."
         },
         {
           "id": "L11_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which tone rule applies when speaking with a first-time corporate logistics client?",
+          "stem": "A client rejects a replacement because their Jeddah event already passed. What fits best?",
           "options": [
-            "Use casual text abbreviations",
-            "Maintain respectful polite formal tone",
-            "Drop greetings to hurry",
-            "Joke about late drivers"
+            "Ignore the next email.",
+            "Send another box anyway.",
+            "Add extra return fees.",
+            "Offer a full refund."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 3,
+          "rationale": "When late goods can no longer be used, issuing a refund resolves the failed service fairly."
         },
         {
           "id": "L11_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What metric reflects how pleased buyers feel about delivery speed and parcel condition?",
+          "stem": "Which metric shows how happy buyers feel about delivery speed and parcel condition?",
           "options": [
-            "Gross container tare weight",
-            "Overall customer satisfaction score",
-            "Harmonized tariff duty code",
-            "Robotic arm grip torque"
+            "Customer satisfaction rate",
+            "Warehouse rack height",
+            "Customs tariff number",
+            "Gross container tare"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 0,
+          "rationale": "Customer satisfaction tracks buyer sentiment on delivery quality, speed, and support."
         },
         {
           "id": "L11_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Why do logistics hubs collect short post-delivery customer rating surveys every week?",
+          "stem": "Which service phrase means checking back in two days to confirm the fix worked?",
           "options": [
-            "Feedback drives service improvements",
-            "Surveys replace customs forms",
-            "Ratings waive import taxes",
-            "Polls charge extra freight"
+            "Pick up the ticket",
+            "Run out of the stock",
+            "Drop off the ticket",
+            "Follow up on the ticket"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 3,
+          "rationale": "'Follow up on' means re-contacting the customer later to verify complete resolution."
         },
         {
           "id": "L11_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which customer service verb means checking progress two days later to ensure resolution?",
+          "stem": "A caller asks where Order #640 sits right now. Which desk action applies first?",
           "options": [
-            "Give up on ticket",
-            "Break down at dock",
-            "Run out of stock",
-            "Follow up with caller"
+            "Run a rack cycle count",
+            "Check live tracking scans",
+            "Draft a new vendor RFQ",
+            "Sign an export treaty"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 1,
+          "rationale": "Live tracking lookups show the latest hub scan and current estimated arrival time."
         },
         {
           "id": "L11_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "A client calls asking where Order #640 is right now. Which task applies?",
+          "stem": "Which polite phrase gathers key facts right after empathizing with an upset buyer?",
           "options": [
-            "Annual vendor contract bid",
-            "Forklift tire pressure test",
-            "Live order tracking check",
-            "Warehouse rack bolt check"
+            "Could you share Order #?",
+            "Did you read our policy?",
+            "Why did you lose patience?",
+            "Who packed your carton?"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 0,
+          "rationale": "Calm fact-gathering asks for the order reference politely without blaming the caller."
         },
         {
           "id": "L11_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8A (pp. 130–139) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which polite phrase gathers essential facts right after empathizing with an upset caller?",
+          "stem": "Which Step 5 closing line confirms the agreed fix cleanly before ending a call?",
           "options": [
-            "Which items are missing?",
-            "Why did you order?",
-            "Who packed your bag?",
-            "Did somebody steal it?"
+            "Are you finished talking?",
+            "Does that plan suit you?",
+            "Can I hang up quickly?",
+            "Any more complaints now?"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L11 lesson rule."
+          "ans": 1,
+          "rationale": "Confirming agreement politely ensures both agent and client leave with the same expectation."
         }
       ],
       "slideRanges": {
@@ -7930,40 +7929,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L12 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L12 First-Conditional & Tone",
+        "brief": "Pick the error-free if-clause, hold line, or formal tone for each call task.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What metric reflects how pleased buyers feel about delivery speed and parcel condition?",
+            "label": "1. If-clause grammar: Pick the correct first-conditional payment alert.",
             "opts": [
-              "Gross container tare weight",
-              "Harmonized tariff duty code",
-              "Overall customer satisfaction score"
+              "If it will fail, we call.",
+              "If it fails, we will call.",
+              "If it failed, we will call."
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Phone hold phrase: Ask a client to pause while you check GPS data.",
+            "opts": [
+              "Hang on while I dig around.",
+              "Stay quiet, I am looking.",
+              "One moment while I check GPS."
             ],
             "best": 2
           },
           {
-            "label": "2. Why do logistics hubs collect short post-delivery customer rating surveys every week?",
+            "label": "3. Call tone rule: Greet a new corporate client in formal English.",
             "opts": [
-              "Feedback drives service improvements",
-              "Surveys replace customs forms",
-              "Ratings waive import taxes"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Which customer service verb means checking progress two days later to ensure resolution?",
-            "opts": [
-              "Follow up with caller",
-              "Give up on ticket",
-              "Break down at dock"
+              "How may I assist you today?",
+              "Hey team, what is the error?",
+              "Hi Ali, need help with it?"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You kept 'will' out of the if-clause and picked the right tone.",
+        "trapNote": "Check the red box — If + Present Simple (no 'will'!), then will/can + V1."
       },
       "liveJigsaw": {
         "title": "De-Escalating a High-Stakes Call Using Formal Tone & 2 First-Conditional Promises",
@@ -8069,11 +8068,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Overall customer satisfaction score\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use casual teammate tone, then skip the hold phrase.",
+          "Stay formal, check GPS, then give two if/will fixes.",
+          "Make one big promise first, then verify stock later."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -8102,113 +8101,113 @@ export const CURRICULUM = {
           "id": "L12_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What metric reflects how pleased buyers feel about delivery speed and parcel condition?",
+          "stem": "Choose the correct First Conditional promise for an urgent Riyadh address check.",
           "options": [
-            "Gross container tare weight",
-            "Overall customer satisfaction score",
-            "Harmonized tariff duty code",
-            "Robotic arm grip torque"
+            "If you confirms, we ship.",
+            "If you will confirm, ship.",
+            "If you confirm, we ship.",
+            "If you confirmed, we ship."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 2,
+          "rationale": "First Conditional keeps Present Simple in the 'if' clause—never 'will' inside the condition."
         },
         {
           "id": "L12_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Why do logistics hubs collect short post-delivery customer rating surveys every week?",
+          "stem": "Complete the promise: 'If the item ___ faulty on arrival, we ___ refund you.'",
           "options": [
-            "Feedback drives service improvements",
-            "Surveys replace customs forms",
-            "Ratings waive import taxes",
-            "Polls charge extra freight"
+            "are / would",
+            "will be / will",
+            "is / will",
+            "was / are"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 2,
+          "rationale": "Use Present Simple ('is') in the 'if' clause and 'will + base verb' in the result clause."
         },
         {
           "id": "L12_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which customer service verb means checking progress two days later to ensure resolution?",
+          "stem": "A parcel scan shows cargo moving between Riyadh and Dammam hubs. What status fits?",
           "options": [
-            "Give up on ticket",
-            "Break down at dock",
-            "Run out of stock",
-            "Follow up with caller"
+            "The parcel is embargoed.",
+            "The parcel is obsolete.",
+            "The parcel is refunded.",
+            "The parcel is in transit."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "'In transit' means the shipment is actively moving along its route toward delivery."
         },
         {
           "id": "L12_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "A client calls asking where Order #640 is right now. Which task applies?",
+          "stem": "Which formal phone hold phrase fits an external hospital supply manager?",
           "options": [
-            "Annual vendor contract bid",
-            "Forklift tire pressure test",
-            "Live order tracking check",
-            "Warehouse rack bolt check"
+            "Just chill while I check.",
+            "One moment, I will check.",
+            "Hold on, let me check.",
+            "Hang tight for a second."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 1,
+          "rationale": "External corporate clients expect polite formal language rather than casual slang."
         },
         {
           "id": "L12_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which polite phrase gathers essential facts right after empathizing with an upset caller?",
+          "stem": "Which tone works best when messaging a close shift teammate about a missing dock key?",
           "options": [
-            "Which items are missing?",
-            "Why did you order?",
-            "Who packed your bag?",
-            "Did somebody steal it?"
+            "Polite informal chat",
+            "Official customs claim",
+            "Formal board report",
+            "Strict legal warning"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "rationale": "Everyday messages to close colleagues may use polite informal English to act quickly."
         },
         {
           "id": "L12_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "A package scan shows it is currently moving between hubs. What status fits?",
+          "stem": "Choose the best formal phone upgrade for: 'Yeah, the van driver is super late.'",
           "options": [
-            "The parcel is obsolete.",
-            "The parcel is in transit.",
-            "The parcel is embargoed.",
-            "The parcel is automated."
+            "The driver is delayed.",
+            "Nothing moves on time.",
+            "That driver messed up.",
+            "Trucks always run slow."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 0,
+          "rationale": "Replacing slang ('super late') with 'delayed' sounds calm, objective, and professional."
         },
         {
           "id": "L12_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Choose the formal phone upgrade for: 'Yeah, wait while I look.'",
+          "stem": "Complete the outcome clause: 'If stock arrives early, dispatch ___ load tonight.'",
           "options": [
-            "Just wait a minute now.",
-            "Hang tight one sec.",
-            "I am checking right now.",
-            "Chill while screens boot."
+            "loaded",
+            "loads to",
+            "loading",
+            "will load"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 3,
+          "rationale": "After a Present Simple condition ('arrives'), the main clause expresses future action with 'will + V1'."
         },
         {
           "id": "L12_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 8B (pp. 140–151) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Choose the STEP-accurate first-conditional promise for an address verification call.",
+          "stem": "Which polite phrase closes a formal corporate support call before saying goodbye?",
           "options": [
-            "If you will confirm, depart.",
-            "If you confirmed, vans departing.",
-            "If you confirms, van departed.",
-            "If you confirm, vans depart."
+            "Are we done talking yet?",
+            "May I assist further today?",
+            "I need to leave right now.",
+            "Anything else or hang up?"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L12 lesson rule."
+          "ans": 1,
+          "rationale": "'May I assist further today?' checks politely whether the caller has any remaining question."
         }
       ],
       "slideRanges": {
@@ -8389,40 +8388,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L13 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L13 Report & Complaint Check",
+        "brief": "Pick the right passive method, finding vs. analysis, or recommendation verb.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Where do authors place long raw WMS tables that would clutter the main report?",
+            "label": "1. Methodology (passive): State how three months of WMS logs were used.",
             "opts": [
-              "Inside the Title Page",
-              "Above the short Greeting",
-              "At the end Appendices"
+              "We checked logs last week.",
+              "Data is checked in the log.",
+              "Data was pulled from logs."
             ],
             "best": 2
           },
           {
-            "label": "2. Read: 'This report examines Q2 cold-chain delays.' Which report section opens like this?",
+            "label": "2. Findings vs. analysis: Which line states a pure measurable finding?",
             "opts": [
-              "Appendices listing raw scans",
-              "Introduction stating report purpose",
-              "References citing three books"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Which formal phrase opens a written B2B complaint about repeated late pallet deliveries?",
-            "opts": [
-              "I wish to complain formally.",
-              "Your company stinks every week!",
-              "Hey guys stop being late!"
+              "Delays rose 15% in July.",
+              "Traffic caused late loads.",
+              "Staff need better routing."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Recommendation verb: Pick the accurate grammar after 'recommend'.",
+            "opts": [
+              "We recommend to upgrade tools.",
+              "We recommend upgrading tools.",
+              "We recommend upgraded tools."
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You separated findings from analysis and used recommend + V-ing.",
+        "trapNote": "Check the red box — Findings = facts/%; Recommendations = recommend + V-ing."
       },
       "liveJigsaw": {
         "title": "Presenting Mini-Report Findings & Resolving a Formal B2B Supplier Complaint",
@@ -8528,11 +8527,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"At the end Appendices\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Read raw appendix tables first, then skip root cause.",
+          "Blame the carrier politely first, then check WMS facts.",
+          "Present Q2 facts and root cause, then offer next steps."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -8565,113 +8564,113 @@ export const CURRICULUM = {
           "id": "L13_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Where do authors place long raw WMS tables that would clutter the main report?",
+          "stem": "Where should report writers put long raw WMS tables that would clutter main pages?",
           "options": [
-            "At the end Appendices",
-            "Inside the Title Page",
-            "Above the short Greeting",
+            "Inside the Table List",
+            "Inside the Appendices",
+            "Above the Title Page",
             "Before the Cover Logo"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 1,
+          "rationale": "Appendices hold large raw datasets at the end so readers can focus on key findings first."
         },
         {
           "id": "L13_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Read: 'This report examines Q2 cold-chain delays.' Which report section opens like this?",
+          "stem": "Which report line belongs in the Findings section rather than the Analysis section?",
           "options": [
-            "Appendices listing raw scans",
-            "Introduction stating report purpose",
-            "References citing three books",
-            "Conclusion closing final page"
+            "Switch to night routes.",
+            "Delays rose 15% in Q2.",
+            "Teams should hire clerks.",
+            "Traffic caused all delays."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "rationale": "Findings report pure measurable facts and percentages; Analysis explains causes and meaning."
         },
         {
           "id": "L13_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which formal phrase opens a written B2B complaint about repeated late pallet deliveries?",
+          "stem": "Which sentence accurately explains the difference between Findings and Analysis?",
           "options": [
-            "Your company stinks every week!",
-            "Hey guys stop being late!",
-            "Why are trucks so slow?",
-            "I wish to complain formally."
+            "Analysis lists raw tables.",
+            "Analysis names the author.",
+            "Analysis explains root cause.",
+            "Analysis gives page counts."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 2,
+          "rationale": "Findings state what the data shows, while Analysis interprets why those patterns happened."
         },
         {
           "id": "L13_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which damage word describes a glass display screen split by a sharp fracture line?",
+          "stem": "Choose the correct Methodology sentence written in formal Past Passive voice.",
           "options": [
-            "Leaking oil onto pallets",
-            "Expired past winter season",
-            "Cracked across front glass",
-            "Short by four cartons"
+            "Data was gathered weekly.",
+            "Data is gather last June.",
+            "Data were gathers weekly.",
+            "Data gathered by we now."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 0,
+          "rationale": "Methodology sections use Past Passive ('was gathered') to describe how research was conducted."
         },
         {
           "id": "L13_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "In insurance policies, what regular fee does a company pay to keep coverage active?",
+          "stem": "Choose the correct grammar pattern after the recommendation verb 'recommend'.",
           "options": [
-            "The customs import quota",
-            "The cargo insurance premium",
-            "The warehouse aisle width",
-            "The robotic gripper speed"
+            "We recommends upgrade it.",
+            "We recommend to upgrade.",
+            "We recommend upgraded it.",
+            "We recommend upgrading."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 3,
+          "rationale": "The standard formal pattern is 'recommend + verb-ing' ('recommend upgrading'), not 'to upgrade'."
         },
         {
           "id": "L13_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "What out-of-pocket amount must the insured company cover before insurance pays the rest?",
+          "stem": "Which list shows every report heading alongside its exact starting page number?",
           "options": [
-            "The agreed policy deductible",
-            "The Harmonized System code",
-            "The gross pallet weight",
-            "The free trade rebate"
+            "The Table of Contents",
+            "The Raw Data Appendix",
+            "The Executive Summary",
+            "The Reference Records"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "rationale": "The Table of Contents maps section headings to page numbers for quick navigation."
         },
         {
           "id": "L13_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which phrase belongs to the 'Reassuring' stage of handling an urgent supply crisis?",
+          "stem": "Which formal phrase opens a written B2B complaint over repeated late pallets?",
           "options": [
-            "Honestly nobody knows what happened.",
-            "Maybe check again next week.",
-            "Complaints take months around here.",
-            "Rest assured, teams are acting."
+            "Late loads broke our plan.",
+            "Our dock waited too long.",
+            "We incurred extra costs.",
+            "Your trucks run terribly."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 2,
+          "rationale": "Objective impact statements like 'We incurred extra costs' keep formal complaints factual and credible."
         },
         {
           "id": "L13_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9A (pp. 152–159) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which noun in a polite apology means an unintentional mistake or missed detail?",
+          "stem": "Which response best answers a formal complaint requesting urgent investigation?",
           "options": [
-            "A discuss customs embargo",
-            "An unfortunate team oversight",
-            "A decentralized ledger block",
-            "A programmable robot arm"
+            "Nobody saw that issue.",
+            "Wait until next quarter.",
+            "Send fewer pallets next.",
+            "We are checking now."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L13 lesson rule."
+          "ans": 3,
+          "rationale": "Confirming an urgent investigation shows ownership and moves the exchange toward action."
         }
       ],
       "slideRanges": {
@@ -8848,40 +8847,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L14 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L14 Damage & Claim Moves",
+        "brief": "Match exact damage words, insurance claim lines, and empathy-to-action steps.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which damage word describes a glass display screen split by a sharp fracture line?",
+            "label": "1. Exact damage word: Describe metal oil drums with shallow side dents.",
             "opts": [
-              "Leaking oil onto pallets",
-              "Cracked across front glass",
-              "Expired past winter season"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. In insurance policies, what regular fee does a company pay to keep coverage active?",
-            "opts": [
-              "The customs import quota",
-              "The cargo insurance premium",
-              "The warehouse aisle width"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. What out-of-pocket amount must the insured company cover before insurance pays the rest?",
-            "opts": [
-              "The agreed policy deductible",
-              "The Harmonized System code",
-              "The gross pallet weight"
+              "Arrived dented on sides",
+              "Arrived cracked on sides",
+              "Arrived torn open wide"
             ],
             "best": 0
+          },
+          {
+            "label": "2. Insurance claim slot: Pick the right term for the buyer's self-paid share.",
+            "opts": [
+              "The policy premium fee",
+              "The agreed deductible sum",
+              "The ocean tariff duty"
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Move 3–4 (calm & act): Reassure the buyer right after apologizing.",
+            "opts": [
+              "Wait weeks for our broker.",
+              "Please file it with police.",
+              "Rest assured, we will ship."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You used exact damage words, claim phrases, and 4-move empathy.",
+        "trapNote": "Check the red box — cracked = glass, crushed = box, leaking = liquid."
       },
       "liveJigsaw": {
         "title": "4-Move Damaged Cargo & Insurance Claim Call",
@@ -8987,9 +8986,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Cracked across front glass\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Show empathy, log photos, then open the policy claim.",
+          "Pay full cash replacement first, then ask for photos.",
+          "Deny liability on the call, then read policy terms."
         ],
         "bestDecision": 0
       },
@@ -9020,113 +9019,113 @@ export const CURRICULUM = {
           "id": "L14_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Which damage word describes a glass display screen split by a sharp fracture line?",
+          "stem": "Which damage word describes a flat metal drum pushed inward on one side by a bump?",
           "options": [
-            "Leaking oil onto pallets",
-            "Expired past winter season",
-            "Cracked across front glass",
-            "Short by four cartons"
+            "Arrived visibly cracked",
+            "Arrived visibly dented",
+            "Arrived visibly torn",
+            "Arrived visibly leaking"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 1,
+          "rationale": "'Dented' describes a hollow dent in metal, while 'cracked' suits glass and 'torn' suits paper."
         },
         {
           "id": "L14_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "In insurance policies, what regular fee does a company pay to keep coverage active?",
+          "stem": "Which damage word describes a cardboard carton smashed completely flat under heavy weight?",
           "options": [
-            "The customs import quota",
-            "The cargo insurance premium",
-            "The warehouse aisle width",
-            "The robotic gripper speed"
+            "Leaking steel valve",
+            "Cracked glass panel",
+            "Crushed carton wall",
+            "Torn shipping label"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 2,
+          "rationale": "'Crushed' means collapsed flat under heavy pressure, whereas 'torn' means ripped open."
         },
         {
           "id": "L14_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What out-of-pocket amount must the insured company cover before insurance pays the rest?",
+          "stem": "Which damage word describes liquid oil dripping onto the trailer floor from a drum?",
           "options": [
-            "The agreed policy deductible",
-            "The Harmonized System code",
-            "The gross pallet weight",
-            "The free trade rebate"
+            "Leaking steel drum",
+            "Dented wooden beam",
+            "Cracked paper sack",
+            "Torn carton corner"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "rationale": "'Leaking' describes liquid or fluid escaping from a damaged seal or punctured container."
         },
         {
           "id": "L14_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which phrase belongs to the 'Reassuring' stage of handling an urgent supply crisis?",
+          "stem": "In cargo insurance, what regular fee keeps a company's shipping coverage active?",
           "options": [
-            "Honestly nobody knows what happened.",
-            "Maybe check again next week.",
-            "Complaints take months around here.",
-            "Rest assured, teams are acting."
+            "The customs duty tax",
+            "The insurance premium",
+            "The gross freight bill",
+            "The policy deductible"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 1,
+          "rationale": "The premium is the recurring payment to maintain coverage; the deductible applies only after a loss."
         },
         {
           "id": "L14_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which noun in a polite apology means an unintentional mistake or missed detail?",
+          "stem": "What out-of-pocket share must the insured shipper pay before insurance covers the rest?",
           "options": [
-            "A discuss customs embargo",
-            "An unfortunate team oversight",
-            "A decentralized ledger block",
-            "A programmable robot arm"
+            "The port gate charge",
+            "The annual fee refund",
+            "The insurance premium",
+            "The policy deductible"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 3,
+          "rationale": "A deductible is the agreed first portion of a claim paid by the policyholder."
         },
         {
           "id": "L14_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Choose the STEP-accurate verb pattern after 'propose' when offering a customer fix.",
+          "stem": "Why must dock staff photograph soaked cartons before shifting them off the pallet?",
           "options": [
-            "We propose send replacements.",
-            "We are propose to sends.",
-            "We propose sending replacements.",
-            "We proposes sent replacements."
+            "Photos close tickets.",
+            "Photos log SKU tags.",
+            "Photos prove claims.",
+            "Photos track weights."
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "rationale": "Immediate photos provide timestamped evidence of condition on arrival for insurers."
         },
         {
           "id": "L14_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Why must warehouse staff photograph wet cartons immediately before moving damaged pallets?",
+          "stem": "Which line fits the 'Rest Assured' step of an Empathy-to-Action crisis email?",
           "options": [
-            "Photos prove insurance claims",
-            "Cameras dry soaked cardboard",
-            "Pictures cancel customs duties",
-            "Flashes repair broken glass"
+            "Rest assured, we will act.",
+            "We will archive this file.",
+            "Please wait for next week.",
+            "Claims need extra review."
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "rationale": "Saying 'Rest assured' calms the client after the apology and signals active ownership."
         },
         {
           "id": "L14_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 9B (pp. 160–177) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which front page of a formal supply chain report lists title, author, and recipient?",
+          "stem": "Which polite formal noun replaces 'careless error' inside a cargo claim apology?",
           "options": [
-            "The report Title Page",
-            "The raw data Appendix",
-            "The insurance claim receipt",
-            "The customs tariff table"
+            "A standard tariff code",
+            "A routine cycle count",
+            "A total trade embargo",
+            "An internal oversight"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L14 lesson rule."
+          "ans": 3,
+          "rationale": "'Oversight' professionally acknowledges an unintentional error without sounding defensive."
         }
       ],
       "slideRanges": {
@@ -9331,40 +9330,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L15 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L15 Trade Verbs & Export Docs",
+        "brief": "Pick the correct import/export verb, trade barrier, or Packing List rule.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What economic figure compares a country's total export value against total import value?",
+            "label": "1. Import verb (IN): Complete 'Local stores ___ fresh salmon ___ Norway.'",
             "opts": [
-              "Daily warehouse cycle count",
-              "Single trailer axle load",
-              "National balance of trade"
+              "send out / to",
+              "bring in / from",
+              "export / to"
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Trade barrier trio: Which rule puts a strict volume cap on imports?",
+            "opts": [
+              "A total trade embargo",
+              "A free trade treaty",
+              "A strict import quota"
             ],
             "best": 2
           },
           {
-            "label": "2. Which international treaty lowers tariffs and simplifies border trade between partner countries?",
+            "label": "3. Weight & doc match: Which document lists gross weight without prices?",
             "opts": [
-              "A Free Trade Agreement",
-              "A strict trade embargo",
-              "A damaged cargo claim"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. What general term covers tariffs, quotas, and restrictions slowing cross-border commerce?",
-            "opts": [
-              "Government international trade barriers",
-              "Autonomous mobile floor robots",
-              "Cloud software hosting tools"
+              "Packing List (PL) sheet",
+              "Commercial Invoice sheet",
+              "Purchase Order (PO) form"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You nailed bring in/send out, quota/embargo/FTA, and doc roles.",
+        "trapNote": "Check the red box — Packing List = weights/count; Invoice = unit prices."
       },
       "liveJigsaw": {
         "title": "Spotting & Fixing a Packing List vs. Commercial Invoice Mismatch",
@@ -9470,11 +9469,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"National balance of trade\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Ship cargo immediately, then fix weight errors at port.",
+          "Match gross weight and price docs, then clear export.",
+          "Copy invoice prices onto the Packing List to finish."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -9507,113 +9506,113 @@ export const CURRICULUM = {
           "id": "L15_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What economic figure compares a country's total export value against total import value?",
+          "stem": "Which figure compares a nation's total export value against its total import value?",
           "options": [
-            "Daily warehouse cycle count",
-            "Single trailer axle load",
-            "Monthly software license fee",
-            "National balance of trade"
+            "Gross weight sum",
+            "Net carton count",
+            "Port tariff rate",
+            "Balance of trade"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "rationale": "The balance of trade shows whether a country exports more (surplus) or imports more (deficit)."
         },
         {
           "id": "L15_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which international treaty lowers tariffs and simplifies border trade between partner countries?",
+          "stem": "Which agreement lowers tariffs and speeds border trade between partner nations?",
           "options": [
-            "A strict trade embargo",
-            "A damaged cargo claim",
-            "A Free Trade Agreement",
-            "A warehouse visitor log"
+            "Total trade embargo",
+            "Free Trade Agreement",
+            "Import volume quota",
+            "Customs hold notice"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 1,
+          "rationale": "An FTA reduces duties and trade barriers, unlike a quota (cap) or embargo (total ban)."
         },
         {
           "id": "L15_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What general term covers tariffs, quotas, and restrictions slowing cross-border commerce?",
+          "stem": "How does an import quota differ from a total trade embargo on foreign goods?",
           "options": [
-            "Autonomous mobile floor robots",
-            "Government international trade barriers",
-            "Cloud software hosting tools",
-            "Internal aisle safety mirrors"
+            "A quota lowers freight.",
+            "A quota bans all trade.",
+            "A quota removes duties.",
+            "A quota caps volume."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 3,
+          "rationale": "A quota sets a maximum quantity limit, whereas an embargo prohibits trade completely."
         },
         {
           "id": "L15_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "What official government permission is required before importing restricted medical chemicals?",
+          "stem": "Which export verb phrase fits: 'Saudi plants ___ polymers ___ buyers in Asia.'",
           "options": [
-            "Approved import licensing permit",
-            "Informal driver phone text",
-            "Standard wooden pallet tag",
-            "Monthly cafeteria meal card"
+            "send out / to",
+            "pick up / from",
+            "bring in / from",
+            "buy from / into"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "rationale": "Export verbs move goods outward: 'send out TO' or 'sell TO' an overseas market."
         },
         {
           "id": "L15_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.'",
+          "stem": "Which import verb phrase fits: 'Local clinics ___ sterile kits ___ Germany.'",
           "options": [
-            "buy / to",
-            "bring / into",
-            "sell / to",
-            "borrow / from"
+            "ship off / into",
+            "send out / to",
+            "bring in / from",
+            "sell out / from"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "rationale": "Import verbs bring goods inward: 'bring in FROM' or 'buy FROM' a foreign origin."
         },
         {
           "id": "L15_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.'",
+          "stem": "What official permission is needed before importing restricted lab chemicals?",
           "options": [
-            "sell / from",
-            "buy / from",
-            "send / from",
-            "export / into"
+            "Import license permit",
+            "Outbound packing list",
+            "Commercial invoice sheet",
+            "Signed delivery receipt"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 0,
+          "rationale": "Regulated goods require government import permits before customs will clear them."
         },
         {
           "id": "L15_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which trade verb describes two countries swapping crude oil directly for industrial machinery?",
+          "stem": "Which weight on a Packing List equals product weight plus all cartons and pallets?",
           "options": [
-            "Escalate oil to customs",
-            "Lashing oil onto pallets",
-            "Indent oil with forklifts",
-            "Trade oil for machinery"
+            "Quoted tariff rate",
+            "Exact net quantity",
+            "Total gross weight",
+            "Total pallet count"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 2,
+          "rationale": "Gross weight includes product and packaging; net weight counts only the product itself."
         },
         {
           "id": "L15_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10A (pp. 178–187) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Why do customs officers compare the Packing List against physical cartons at port gates?",
+          "stem": "Which trade document shows carton counts and weights but never lists selling prices?",
           "options": [
-            "Verify exact contents match",
-            "Check employee salary grades",
-            "Test forklift horn volume",
-            "Measure office Wi-Fi speed"
+            "Commercial Invoice doc",
+            "The Packing List doc",
+            "Supplier Price Quote",
+            "Insurance Claim Form"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L15 lesson rule."
+          "ans": 1,
+          "rationale": "Packing Lists detail quantities, dimensions, and weights, while Commercial Invoices state prices."
         }
       ],
       "slideRanges": {
@@ -9795,40 +9794,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L16 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L16 Customs Clauses & Forwarders",
+        "brief": "Choose the clean time clause, V-ing phrase, or customs document function.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What official government permission is required before importing restricted medical chemicals?",
+            "label": "1. Time connector: Complete 'Once customs ___ cargo, vans will depart.'",
             "opts": [
-              "Informal driver phone text",
-              "Standard wooden pallet tag",
-              "Approved import licensing permit"
+              "will clear",
+              "cleared",
+              "clears"
             ],
             "best": 2
           },
           {
-            "label": "2. Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.'",
+            "label": "2. Subjectless V-ing: Pick the accurate line for checking HS codes.",
             "opts": [
-              "buy / to",
-              "sell / to",
-              "bring / into"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.'",
-            "opts": [
-              "buy / from",
-              "sell / from",
-              "send / from"
+              "Before loading, check HS code.",
+              "Before to load, check HS code.",
+              "Before loaded, check HS code."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Customs key trio: Which paper proves the country making the goods?",
+            "opts": [
+              "HS Tariff Code number",
+              "Certificate of Origin",
+              "Import Duty receipt"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your time connectors, before+V-ing, and customs docs are accurate.",
+        "trapNote": "Check the red box — Once + Present Simple (no 'will'!), and Before + V-ing."
       },
       "liveJigsaw": {
         "title": "Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder vs. Exporter)",
@@ -9934,11 +9933,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Approved import licensing permit\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Pay extra demurrage first, then check the HS number.",
+          "Hold the driver outside, then wait for port email.",
+          "Verify HS code and Origin paper, then release cargo."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -9967,113 +9966,113 @@ export const CURRICULUM = {
           "id": "L16_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What official government permission is required before importing restricted medical chemicals?",
+          "stem": "Which international numeric code classifies goods so customs sets the right duty rate?",
           "options": [
-            "Approved import licensing permit",
-            "Informal driver phone text",
-            "Standard wooden pallet tag",
-            "Monthly cafeteria meal card"
+            "Container serial plate",
+            "Vendor SLA target ID",
+            "Parcel tracking number",
+            "Harmonized System code"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 3,
+          "rationale": "The HS Code identifies exact product types globally to calculate accurate customs tariffs."
         },
         {
           "id": "L16_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.'",
+          "stem": "What happens at ZATCA gates if an exporter enters the wrong HS Code on paperwork?",
           "options": [
-            "buy / to",
-            "bring / into",
-            "sell / to",
-            "borrow / from"
+            "Vessels clear at once.",
+            "Customs holds delay it.",
+            "Cargo skips inspection.",
+            "Duty drops to zero."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 1,
+          "rationale": "Mismatched HS codes trigger inspection holds and potential fines until corrected."
         },
         {
           "id": "L16_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.'",
+          "stem": "Which customs document proves the exact country where exported goods were made?",
           "options": [
-            "sell / from",
-            "buy / from",
-            "send / from",
-            "export / into"
+            "Advance Shipping Alert",
+            "Purchase Order request",
+            "Certificate of Origin",
+            "Proof of Delivery note"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 2,
+          "rationale": "A Certificate of Origin verifies manufacturing country for duty exemptions under trade pacts."
         },
         {
           "id": "L16_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Which trade verb describes two countries swapping crude oil directly for industrial machinery?",
+          "stem": "Which specialist coordinates ocean carriers, paperwork, and customs clearance together?",
           "options": [
-            "Escalate oil to customs",
-            "Lashing oil onto pallets",
-            "Indent oil with forklifts",
-            "Trade oil for machinery"
+            "A shelf cycle clerk",
+            "A fork truck driver",
+            "A retail store host",
+            "A freight forwarder"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Freight forwarders manage multi-leg bookings, documents, and customs steps on behalf of shippers."
         },
         {
           "id": "L16_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Why do customs officers compare the Packing List against physical cartons at port gates?",
+          "stem": "Choose the correct time clause: 'Once the vessel ___, unloading will begin.'",
           "options": [
-            "Verify exact contents match",
-            "Check employee salary grades",
-            "Test forklift horn volume",
-            "Measure office Wi-Fi speed"
+            "docked ago",
+            "will dock",
+            "docks",
+            "docking"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 2,
+          "rationale": "Future time clauses with 'once', 'when', or 'as soon as' use Present Simple, never 'will'."
         },
         {
           "id": "L16_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "What happens at port if an exporter enters the wrong Harmonized System code?",
+          "stem": "Choose the correct subjectless phrase: '___ releasing cargo, check the HS Code.'",
           "options": [
-            "Ships sail twice faster",
-            "Insurance premiums drop zero",
-            "Customs holds delay clearance",
-            "Robots unpack vans free"
+            "Before",
+            "Before will",
+            "During to",
+            "Once to"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "ans": 0,
+          "rationale": "A subjectless time phrase uses 'Before/After + verb-ing' ('Before releasing')."
         },
         {
           "id": "L16_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Choose the STEP-accurate subjectless time phrase: '___ signing the BOL, check carton counts.'",
+          "stem": "Choose the correct connector: '___ signing the BOL, count every loaded pallet.'",
           "options": [
-            "Before will",
-            "Before",
-            "Before you will",
-            "During to"
+            "After will sign",
+            "Before signing",
+            "Before to sign",
+            "When signed to"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "Pair 'Before' or 'After' directly with the '-ing' gerund form when no subject follows."
         },
         {
           "id": "L16_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 10B (pp. 188–201) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Choose the STEP-accurate time clause: 'As soon as the vessel ___, unloading will start.'",
+          "stem": "Complete the rule: 'As soon as ZATCA clears entry, our trucks ___ leave the port.'",
           "options": [
-            "docks",
-            "will dock",
-            "docked yesterday",
-            "docking"
+            "will leave",
+            "left early",
+            "will going",
+            "leaving by"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the L16 lesson rule."
+          "rationale": "After the Present Simple condition ('clears'), the main clause takes 'will + base verb'."
         }
       ],
       "slideRanges": {
@@ -10254,21 +10253,21 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L17 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L17 Robotics & Purpose Grammar",
+        "brief": "Pick the correct 'used for + V-ing', 'in order to + V1', or past habit line.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Why might smaller logistics firms hesitate before installing full robotic warehouse systems?",
+            "label": "1. Tool function (FOR): Say what robotic end effectors do on shelves.",
             "opts": [
-              "Robots lower picking speed",
-              "High upfront installation costs",
-              "Automation increases human fatigue"
+              "Used for gripping cartons.",
+              "Used for grip cartons.",
+              "Used to gripping cartons."
             ],
-            "best": 1
+            "best": 0
           },
           {
-            "label": "2. Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots ___ reduce worker strain.'",
+            "label": "2. Purpose clause: Complete 'We apply ML forecasting ___ cut stock-outs.'",
             "opts": [
               "in order for",
               "in order to",
@@ -10277,17 +10276,17 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "3. Choose the STEP-accurate contrast between past habit and tool function with 'used to'.",
+            "label": "3. Past habit contrast: Describe what pickers did before AMRs arrived.",
             "opts": [
-              "Clerks used to type invoices.",
-              "Clerks used to typing invoices.",
-              "Clerks are used to type."
+              "Pickers are used to walk.",
+              "Pickers used to walking.",
+              "Pickers used to walk far."
             ],
-            "best": 0
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You separated used for, in order to, and past habit 'used to'.",
+        "trapNote": "Check the red box — used FOR + V-ing, in order TO + V1, used TO + V1 (past)."
       },
       "liveJigsaw": {
         "title": "Pitching AMRs & AI Demand Forecasting to a Cautious Warehouse Director",
@@ -10393,9 +10392,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Fulfillment Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"High upfront installation costs\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Weigh cost versus speed, then pitch a pilot.",
+          "Hide training costs first, then buy fifty AMRs.",
+          "Promise zero training first, then launch tomorrow."
         ],
         "bestDecision": 0
       },
@@ -10426,113 +10425,113 @@ export const CURRICULUM = {
           "id": "L17_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Why might smaller logistics firms hesitate before installing full robotic warehouse systems?",
+          "stem": "How does an AGV differ from a newer Autonomous Mobile Robot (AMR) on a hub floor?",
           "options": [
-            "Robots lower picking speed",
-            "Automation increases human fatigue",
-            "Scanners erase product barcodes",
-            "High upfront installation costs"
+            "AMRs cannot steer around.",
+            "AGVs dodge freely alone.",
+            "AGVs follow fixed paths.",
+            "AMRs follow floor wires."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 2,
+          "rationale": "AGVs travel along fixed tracks or tapes, whereas AMRs navigate dynamically around obstacles."
         },
         {
           "id": "L17_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots ___ reduce worker strain.'",
+          "stem": "How does Machine Learning improve delivery route planning across months of trips?",
           "options": [
-            "in order for",
-            "in order to",
-            "so that to",
-            "for to"
+            "It fixes old routes.",
+            "It learns traffic.",
+            "It halts live scans.",
+            "It erases GPS maps."
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "rationale": "ML analyzes past traffic and delivery logs to predict delays and sharpen route choices over time."
         },
         {
           "id": "L17_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Choose the STEP-accurate contrast between past habit and tool function with 'used to'.",
+          "stem": "Why might a small logistics firm pause before installing full warehouse robotics?",
           "options": [
-            "Clerks used to type invoices.",
-            "Clerks used to typing invoices.",
-            "Clerks are used to type.",
-            "Clerks use to typed invoices."
+            "Weak rack frame",
+            "High paper load",
+            "Slow scan speed",
+            "High setup cost"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 3,
+          "rationale": "Heavy initial capital and integration costs often slow adoption for smaller operators."
         },
         {
           "id": "L17_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "During a technical pitch, which signpost cleanly introduces your first main argument?",
+          "stem": "Which grammar frame correctly states the function of robotic end effectors?",
           "options": [
-            "In conclusion, welcome everyone",
-            "Finally, let us start",
-            "By the way, goodbye",
-            "To begin with, sensors save"
+            "Used for gripped.",
+            "Used for grip it.",
+            "Used to gripping.",
+            "Used for gripping."
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "rationale": "Tool-function descriptions use 'is/are used FOR + verb-ing' ('used for gripping')."
         },
         {
           "id": "L17_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?",
+          "stem": "Complete the purpose phrase: 'Hubs deploy cobots ___ reduce heavy lifting strain.'",
           "options": [
-            "In summary, hello team",
-            "For instance, Jeddah cut waits",
-            "To start, thank you",
-            "Last of all, welcome"
+            "so that to",
+            "in order to",
+            "for order to",
+            "in order for"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "rationale": "'In order to' is followed directly by the base verb ('reduce') to show purpose."
         },
         {
           "id": "L17_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which closing presentation element tells decision-makers the exact next step to approve?",
+          "stem": "Choose the correct 'used to' sentence describing an old manual warehouse habit.",
           "options": [
-            "A random personal riddle",
-            "An unexplained silence break",
-            "A clear call to action",
-            "A list of typos"
+            "Staff used to type logs.",
+            "Staff are used to type.",
+            "Staff used to typing logs.",
+            "Staff use to typed logs."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 0,
+          "rationale": "Past habits take 'used to + base verb' ('used to type') for actions no longer done today."
         },
         {
           "id": "L17_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "How does Machine Learning improve delivery route planning over months of operation?",
+          "stem": "Choose the balanced pitch line acknowledging cost while promoting AMR speed gains.",
           "options": [
-            "Drivers guess random streets",
-            "Paper maps print thicker",
-            "Algorithms learn traffic patterns",
-            "Trucks remove GPS antennas"
+            "Costs are high, yet AMRs pay.",
+            "Costs are high; skip all bots.",
+            "AMRs have zero setup costs.",
+            "Manual walking beats all tech."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 0,
+          "rationale": "Strong tech pitches weigh upfront setup cost honestly against measurable operational returns."
         },
         {
           "id": "L17_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11A (pp. 202–211) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "How does an Automated Guided Vehicle (AGV) differ from an Autonomous Mobile Robot?",
+          "stem": "Which automation tool handles repetitive office invoice entry rather than moving boxes?",
           "options": [
-            "AGVs follow fixed tracks",
-            "AGVs fly above clouds",
-            "AGVs write legal contracts",
-            "AGVs negotiate vendor prices"
+            "AMR floor robots",
+            "End effector arms",
+            "RPA software bots",
+            "AGV towing carts"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L17 lesson rule."
+          "ans": 2,
+          "rationale": "RPA (Robotic Process Automation) automates digital office tasks, unlike physical warehouse robots."
         }
       ],
       "slideRanges": {
@@ -10709,40 +10708,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L18 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "L18 Tech Pitch Signpost Check",
+        "brief": "Pick the best signpost for opening, adding evidence, and linking results.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. During a technical pitch, which signpost cleanly introduces your first main argument?",
+            "label": "1. Opening signpost: Start your first point about IoT temperature sensors.",
             "opts": [
-              "In conclusion, welcome everyone",
-              "Finally, let us start",
-              "To begin with, sensors save"
+              "In conclusion, IoT tracks cold.",
+              "To begin with, IoT tracks cold.",
+              "As a result, IoT tracks cold."
+            ],
+            "best": 1
+          },
+          {
+            "label": "2. Evidence signpost: Add a real Jeddah port example mid-pitch.",
+            "opts": [
+              "Finally, Jeddah cut waits.",
+              "In closing, Jeddah cut waits.",
+              "For example, Jeddah cut waits."
             ],
             "best": 2
           },
           {
-            "label": "2. Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?",
+            "label": "3. Cause-result bridge: Show the impact of RPA on order speed.",
             "opts": [
-              "For instance, Jeddah cut waits",
-              "In summary, hello team",
-              "To start, thank you"
-            ],
-            "best": 0
-          },
-          {
-            "label": "3. Which closing presentation element tells decision-makers the exact next step to approve?",
-            "opts": [
-              "A clear call to action",
-              "A random personal riddle",
-              "An unexplained silence break"
+              "As a result, orders move fast.",
+              "To start with, orders move fast.",
+              "In contrast, orders move fast."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your signposts move smoothly from start to proof to result.",
+        "trapNote": "Check the red box — match opening, example, result, and closing signposts."
       },
       "liveJigsaw": {
         "title": "2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4 Dress Rehearsal!)",
@@ -10848,11 +10847,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"To begin with, sensors save\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Skip the problem statement, then read SaaS specs fast.",
+          "Signpost start, proof, and result, then pitch a pilot.",
+          "End with no clear next step, then wait for questions."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [],
       "deliverable": {
@@ -10881,113 +10880,113 @@ export const CURRICULUM = {
           "id": "L18_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "During a technical pitch, which signpost cleanly introduces your first main argument?",
+          "stem": "Which sensor network streams live reefer temperature and shock readings to a dashboard?",
           "options": [
-            "In conclusion, welcome everyone",
-            "Finally, let us start",
-            "By the way, goodbye",
-            "To begin with, sensors save"
+            "IoT sensor tags",
+            "Paper shift logs",
+            "Static rack tags",
+            "Dock wheel stops"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 0,
+          "rationale": "IoT sensors continuously send live cargo condition data over networks for instant alerts."
         },
         {
           "id": "L18_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?",
+          "stem": "What advantage does Cloud SaaS software give a growing Saudi 3PL company?",
           "options": [
-            "In summary, hello team",
-            "For instance, Jeddah cut waits",
-            "To start, thank you",
-            "Last of all, welcome"
+            "Fixed hardware costs",
+            "Manual backup tapes",
+            "Offline server rooms",
+            "Scalable online access"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 3,
+          "rationale": "Cloud SaaS scales storage and users online without buying expensive on-site server rooms."
         },
         {
           "id": "L18_Q3",
           "kind": "ROGUE_AI",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Which closing presentation element tells decision-makers the exact next step to approve?",
+          "stem": "What is a Digital Twin inside a modern automated logistics hub?",
           "options": [
-            "A random personal riddle",
-            "An unexplained silence break",
-            "A clear call to action",
-            "A list of typos"
+            "Spare forklift deck",
+            "Extra rack terminal",
+            "Paper backup binder",
+            "Live virtual replica"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 3,
+          "rationale": "A Digital Twin mirrors the physical warehouse virtually so managers can test layout changes safely."
         },
         {
           "id": "L18_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "How does Machine Learning improve delivery route planning over months of operation?",
+          "stem": "What software balances battery charging and job queues across fifty floor robots?",
           "options": [
-            "Drivers guess random streets",
-            "Paper maps print thicker",
-            "Algorithms learn traffic patterns",
-            "Trucks remove GPS antennas"
+            "Dock booking calendar",
+            "Fleet manager app",
+            "Barcode label printer",
+            "Invoice ledger sheet"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 1,
+          "rationale": "A Robot Fleet Management System schedules tasks, routes, and charging across many active bots."
         },
         {
           "id": "L18_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "How does an Automated Guided Vehicle (AGV) differ from an Autonomous Mobile Robot?",
+          "stem": "What term covers huge streams of GPS, scanner, and weather data mined for trends?",
           "options": [
-            "AGVs follow fixed tracks",
-            "AGVs fly above clouds",
-            "AGVs write legal contracts",
-            "AGVs negotiate vendor prices"
+            "Single pallet note",
+            "Fixed dock schedule",
+            "Supply chain Big Data",
+            "Small local shift memo"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 2,
+          "rationale": "Big Data brings together massive operational datasets to uncover bottlenecks and demand patterns."
         },
         {
           "id": "L18_Q6",
           "kind": "ROGUE_AI",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which aerial technology is tested for rapid last-mile medical parcel drops in remote areas?",
+          "stem": "During a technical pitch, which signpost opens your very first main point cleanly?",
           "options": [
-            "Heavy forty-foot sea container",
-            "Autonomous delivery drone aircraft",
-            "Hydraulic dock leveling ramp",
-            "Stationary metal pallet rack"
+            "To begin with, cost drops.",
+            "In conclusion, cost drops.",
+            "Finally, let us start now.",
+            "As a result, hello team."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 0,
+          "rationale": "'To begin with,' introduces the opening argument, while 'In conclusion' closes a pitch."
         },
         {
           "id": "L18_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "What software coordinates battery charging and task assignment across fifty warehouse robots?",
+          "stem": "Which signpost adds a real Saudi port example or KPI figure mid-presentation?",
           "options": [
-            "Paper Visitor Sign-In Book",
-            "Manual Customs Tariff Binder",
-            "Printed Packing List Stamp",
-            "Robot Fleet Management System"
+            "Finally, let us welcome.",
+            "To begin with, thank you.",
+            "For instance, waits fell.",
+            "In summary, good morning."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 2,
+          "rationale": "'For instance,' signals concrete evidence supporting the claim you just stated."
         },
         {
           "id": "L18_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Unit 11B (pp. 212–218) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "What term describes massive streams of GPS, scanner, and weather records analyzed for trends?",
+          "stem": "Which closing element tells executives the exact next action to approve after a pitch?",
           "options": [
-            "Supply chain Big Data",
-            "Single Sticky Note memo",
-            "Manual Wheel Chock block",
-            "Empty Cardboard Dunnage pad"
+            "A raw appendix table",
+            "A clear call to action",
+            "A long slide transition",
+            "A blank title header"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the L18 lesson rule."
+          "ans": 1,
+          "rationale": "A call to action asks decision-makers to approve a concrete next step such as a pilot launch."
         }
       ],
       "slideRanges": {
@@ -11192,40 +11191,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "R03 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "R03 Units 8–9 Revision Check",
+        "brief": "Beat the Final Revision 1 traps on if-clauses, reports, and damage words.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.'",
+            "label": "1. Trap 1 (if-clause law): Pick the right delay-alert sentence.",
             "opts": [
-              "will be / will",
-              "was / are",
-              "is / will"
+              "If cargo lags, we called.",
+              "If cargo will lag, we call.",
+              "If cargo lags, we will call."
             ],
             "best": 2
           },
           {
-            "label": "2. Which polite closing question checks whether a phone caller needs any extra help?",
+            "label": "2. Trap 2 (report bucket): Which line belongs inside Recommendations?",
             "opts": [
-              "Is there any other detail?",
-              "May I assist further today?",
-              "Do you have more orders?"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. Select the accurate preposition after 'apologize' in a formal delay message.",
-            "opts": [
-              "We apologize for the delay.",
-              "We apologize on the delay.",
-              "We apologize at the delay."
+              "We suggest adding GPS tags.",
+              "Delays hit 12% last quarter.",
+              "Logs came from Dammam WMS."
             ],
             "best": 0
+          },
+          {
+            "label": "3. Trap 3 (5 damage words): Describe paper cargo sacks ripped open.",
+            "opts": [
+              "Sacks arrived leaking",
+              "Sacks arrived torn",
+              "Sacks arrived dented"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! Your Unit 8–9 grammar, report buckets, and damage terms hold up.",
+        "trapNote": "Check the red box — no 'will' in if-clause; match crushed/torn/cracked/dented."
       },
       "liveJigsaw": {
         "title": "60s + 60s Units 8–9 Hotline, Report & Insurance Claim Relay",
@@ -11331,11 +11330,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Use 'is / will' clearly and record damage photos fast.",
-          "Close the call first and log damage details after lunch.",
-          "Approve the full claim payment before checking insurance cover."
+          "Promise a cash refund first, then check policy terms.",
+          "Close the hotline ticket fast, then record photos later.",
+          "Follow 4 crisis moves, log damage, then share report."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [],
       "deliverable": {
@@ -11368,113 +11367,113 @@ export const CURRICULUM = {
           "id": "R03_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.'",
+          "stem": "Spot the accurate First Conditional promise for a missing medical carton call.",
           "options": [
-            "will be / will",
-            "is / will",
-            "was / are",
-            "be / would"
+            "If it will fail, we resend.",
+            "If it failed, we will send.",
+            "If it fails, we resending.",
+            "If it fails, we will resend."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 3,
+          "rationale": "First Conditional uses Present Simple ('fails') in the 'if' clause and 'will + V1' in the result."
         },
         {
           "id": "R03_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "Which polite closing question checks whether a phone caller needs any extra help?",
+          "stem": "Which report section gives a short overview of key results for busy executives?",
           "options": [
-            "Are you done talking?",
-            "Can I hang up?",
-            "Anything else or bye?",
-            "May I assist further today?"
+            "The Methodology Chart",
+            "The Raw Data Appendix",
+            "The Executive Summary",
+            "The Reference Records"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 2,
+          "rationale": "The Executive Summary condenses purpose, headline findings, and top actions for leadership."
         },
         {
           "id": "R03_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "Select the accurate preposition after 'apologize' in a formal delay message.",
+          "stem": "Which report section explains how WMS logs were sampled over three months?",
           "options": [
-            "We apologize for the delay.",
-            "We apologize on the delay.",
-            "We apologize at the delay.",
-            "We apologize with the delay."
+            "The Methodology part",
+            "The Cover Title Page",
+            "The End References",
+            "The Table of Contents"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "Methodology documents data sources, sample sizes, and methods used to collect facts."
         },
         {
           "id": "R03_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
+          "stem": "In which report section do writers interpret why Q3 delays spiked at Yanbu Port?",
           "options": [
-            "Block their phone number",
-            "Charge double return freight",
-            "Issue a full refund",
-            "Delete their order history"
+            "Bibliography list page",
+            "Table of Contents box",
+            "Analysis and Discussion",
+            "Title Page block list"
           ],
           "ans": 2,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "Analysis and Discussion interprets patterns and explains root causes behind reported numbers."
         },
         {
           "id": "R03_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Which tone rule applies when speaking with a first-time corporate logistics client?",
+          "stem": "Pick the damage word matching a cardboard outer sleeve ripped open by a sharp hook.",
           "options": [
-            "Use casual text abbreviations",
-            "Maintain respectful polite formal tone",
-            "Drop greetings to hurry",
-            "Joke about late drivers"
+            "Dented metal drum",
+            "Torn outer sleeve",
+            "Cracked glass jar",
+            "Leaking fuel tank"
           ],
           "ans": 1,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "'Torn' describes ripped paper, tape, or cardboard, unlike 'cracked' (glass) or 'dented' (metal)."
         },
         {
           "id": "R03_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Which front page of a formal supply chain report lists title, author, and recipient?",
+          "stem": "Pick the damage word matching a glass display split by a thin diagonal line.",
           "options": [
-            "The report Title Page",
-            "The raw data Appendix",
-            "The insurance claim receipt",
-            "The customs tariff table"
+            "Cracked glass panel",
+            "Crushed carton flap",
+            "Torn plastic liner",
+            "Leaking valve hose"
           ],
           "ans": 0,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "rationale": "'Cracked' fits brittle glass or rigid plastic split by a sharp fracture line."
         },
         {
           "id": "R03_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "Which report list shows every section heading alongside its exact starting page number?",
+          "stem": "Which crisis move immediately follows apologizing in a four-step recovery email?",
           "options": [
-            "The Executive Summary box",
-            "The Methodology sample size",
-            "The Table of Contents",
-            "The References citation list"
+            "Archiving the complaint",
+            "Closing the ticket log",
+            "Confirming the order ID",
+            "Reassuring prompt fixes"
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 3,
+          "rationale": "After empathy and apology, step three reassures the client that teams are fixing the issue."
         },
         {
           "id": "R03_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 8–9 Revision (pp. 130–177) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "In which report section does the writer interpret data trends and explain why delays happened?",
+          "stem": "Which recommendation sentence uses the exact formal report grammar pattern?",
           "options": [
-            "Title Page header block",
-            "Table of Contents list",
-            "External References bibliography",
-            "Analysis and Discussion section"
+            "We recommends audit docks.",
+            "We recommend auditing docks.",
+            "We recommend audited docks.",
+            "We recommend to audit docks."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R03 lesson rule."
+          "ans": 1,
+          "rationale": "Formal technical reports pair 'recommend' with a gerund ('auditing'), not 'to audit'."
         }
       ],
       "slideRanges": {
@@ -11656,40 +11655,40 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "R04 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "title": "R04 Units 10–11 Revision Check",
+        "brief": "Check trade clauses, preposition + V-ing, and AMR vs. RPA contrasts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What software coordinates battery charging and task assignment across fifty warehouse robots?",
+            "label": "1. Trade & time clause: Complete 'Once HS codes match, trucks ___ leave.'",
             "opts": [
-              "Paper Visitor Sign-In Book",
-              "Robot Fleet Management System",
-              "Manual Customs Tariff Binder"
-            ],
-            "best": 1
-          },
-          {
-            "label": "2. What term describes massive streams of GPS, scanner, and weather records analyzed for trends?",
-            "opts": [
-              "Single Sticky Note memo",
-              "Supply chain Big Data",
-              "Manual Wheel Chock block"
-            ],
-            "best": 1
-          },
-          {
-            "label": "3. What benefit does Cloud Computing offer growing Saudi third-party logistics providers?",
-            "opts": [
-              "On-demand scalable online servers",
-              "Heavier wooden warehouse pallets",
-              "Zero need for internet"
+              "will",
+              "does",
+              "were"
             ],
             "best": 0
+          },
+          {
+            "label": "2. Preposition + V-ing: Pick the accurate sentence for packing checks.",
+            "opts": [
+              "After ship, check gross weight.",
+              "After shipping, check weight.",
+              "After shipped, check weight."
+            ],
+            "best": 1
+          },
+          {
+            "label": "3. Acronym contrast lock: Pick the line showing AMR vs. RPA clearly.",
+            "opts": [
+              "RPA drives heavy pallet jacks.",
+              "AMRs file customs PDF forms.",
+              "AMRs haul racks; RPA types."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
-        "trapNote": "Check the red box and try again."
+        "goodOutcome": "3/3 right! You locked trade clauses, V-ing slots, and AMR/RPA distinctions.",
+        "trapNote": "Check the red box — check Once+Present, After+V-ing, and AMR vs. RPA roles."
       },
       "liveJigsaw": {
         "title": "Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete Summary!)",
@@ -11795,9 +11794,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at King Khalid Air Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Robot Fleet Management System\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Review Units 10–11 terms, then finish the 2-min pitch.",
+          "Spend two minutes on customs, then drop the tech pitch.",
+          "Read Unit 1–3 notes instead, then skip final pacing."
         ],
         "bestDecision": 0
       },
@@ -11828,113 +11827,113 @@ export const CURRICULUM = {
           "id": "R04_Q1",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #1",
-          "stem": "What software coordinates battery charging and task assignment across fifty warehouse robots?",
+          "stem": "Choose the correct direction pair for exporting Saudi aluminum overseas.",
           "options": [
-            "Paper Visitor Sign-In Book",
-            "Manual Customs Tariff Binder",
-            "Printed Packing List Stamp",
-            "Robot Fleet Management System"
+            "bring in / to Europe",
+            "send out / from Europe",
+            "buy from / to Europe",
+            "send out / to Europe"
           ],
           "ans": 3,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "rationale": "Exporting sends goods outward, so use 'send out TO' the destination market."
         },
         {
           "id": "R04_Q2",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #2",
-          "stem": "What term describes massive streams of GPS, scanner, and weather records analyzed for trends?",
+          "stem": "Choose the correct time clause for customs clearance before truck dispatch.",
           "options": [
-            "Supply chain Big Data",
-            "Single Sticky Note memo",
-            "Manual Wheel Chock block",
-            "Empty Cardboard Dunnage pad"
+            "Once it will clear, depart.",
+            "Once it clears, we depart.",
+            "Once clearing, we will go.",
+            "Once it cleared, we depart."
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 1,
+          "rationale": "Time clauses introduced by 'Once' take Present Simple ('clears') for future conditions."
         },
         {
           "id": "R04_Q3",
           "kind": "ROGUE_AI",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #3",
-          "stem": "What benefit does Cloud Computing offer growing Saudi third-party logistics providers?",
+          "stem": "Choose the correct subjectless '-ing' rule for pre-export gross weight checks.",
           "options": [
-            "Heavier wooden warehouse pallets",
-            "Zero need for internet",
-            "On-demand scalable online servers",
-            "Free diesel highway fuel"
+            "Before will ship, weigh.",
+            "Before to ship, weigh it.",
+            "Before ship, weigh every.",
+            "Before shipping, weigh it."
           ],
-          "ans": 2,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 3,
+          "rationale": "When no subject follows 'Before', use the '-ing' gerund form ('Before shipping')."
         },
         {
           "id": "R04_Q4",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #4",
-          "stem": "Why might smaller logistics firms hesitate before installing full robotic warehouse systems?",
+          "stem": "Which acronym names a physical floor robot, NOT office invoice software?",
           "options": [
-            "Robots lower picking speed",
-            "Automation increases human fatigue",
-            "Scanners erase product barcodes",
-            "High upfront installation costs"
+            "RPA office script",
+            "AMR warehouse unit",
+            "EDI data exchange",
+            "SaaS cloud portal"
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 1,
+          "rationale": "AMRs move cargo physically across warehouse floors, while RPA automates software tasks."
         },
         {
           "id": "R04_Q5",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #5",
-          "stem": "Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots ___ reduce worker strain.'",
+          "stem": "Which acronym classifies products for tariff calculation, NOT cloud software?",
           "options": [
-            "in order for",
-            "in order to",
-            "so that to",
-            "for to"
+            "HS customs code",
+            "SaaS online app",
+            "OCR label scan",
+            "IoT sensor chip"
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 0,
+          "rationale": "HS Codes classify traded commodities for duties, whereas SaaS delivers cloud apps."
         },
         {
           "id": "R04_Q6",
           "kind": "ROGUE_AI",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #6",
-          "stem": "Choose the STEP-accurate contrast between past habit and tool function with 'used to'.",
+          "stem": "Which aerial tool is tested for fast last-mile medical drops to remote desert sites?",
           "options": [
-            "Clerks used to type invoices.",
-            "Clerks used to typing invoices.",
-            "Clerks are used to type.",
-            "Clerks use to typed invoices."
+            "Heavy sea cargo container",
+            "Hydraulic leveling ramp",
+            "Autonomous delivery drone",
+            "Electric pallet jack lift"
           ],
-          "ans": 0,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 2,
+          "rationale": "Delivery drones fly light urgent parcels over long distances without road access."
         },
         {
           "id": "R04_Q7",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #7",
-          "stem": "During a technical pitch, which signpost cleanly introduces your first main argument?",
+          "stem": "Choose the correct cause-and-result signpost linking IoT alerts to lower spoilage.",
           "options": [
-            "In conclusion, welcome everyone",
-            "Finally, let us start",
-            "By the way, goodbye",
-            "To begin with, sensors save"
+            "As a result, waste fell.",
+            "For instance, waste fell.",
+            "To begin with, waste fell.",
+            "In addition, waste fell."
           ],
-          "ans": 3,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 0,
+          "rationale": "'As a result,' bridges a technical cause directly to its measured operational outcome."
         },
         {
           "id": "R04_Q8",
           "kind": "CASE_BLITZ",
           "tag": "Units 10–11 Revision (pp. 178–218) • CLOs 1.1–3.1 • ROUND #8",
-          "stem": "Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?",
+          "stem": "Choose the correct tool-function line describing an automated dock scanner.",
           "options": [
-            "In summary, hello team",
-            "For instance, Jeddah cut waits",
-            "To start, thank you",
-            "Last of all, welcome"
+            "Used to scanning.",
+            "Used for scanned.",
+            "Used for scanning.",
+            "Used for scan it."
           ],
-          "ans": 1,
-          "rationale": "Correct answer matches the R04 lesson rule."
+          "ans": 2,
+          "rationale": "State equipment function with 'is/are used FOR + verb-ing' ('used for scanning')."
         }
       ],
       "slideRanges": {

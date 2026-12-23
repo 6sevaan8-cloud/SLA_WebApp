@@ -1,4 +1,3084 @@
-// Auto-generated live ENG201 150Q study hub (zero confidential exams)
-export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"Warehouse Layout, Storage Zones & Process Flow","keyTerms":["pallet","rack","aisle","SKU","receiving","put-away"],"summary":"Covers: Warehouse Layout, Storage Zones & Process Flow • Hosting Warehouse Visitors, Safety PPE & Equipment • Midterm Revision 1: Warehousing, Orders & Shipment Emails."},{"unit":"Unit 2","exam":"Midterm","sessions":"L03–R01","title":"E-Commerce, Last-Mile Delivery & Taking Orders","keyTerms":["receiving","put-away","picking","packing","PPE","forklift"],"summary":"Covers: E-Commerce, Last-Mile Delivery & Taking Orders • Delivery Windows, Cut-Off Times, OTD & Fulfillment Docs • Midterm Revision 1: Warehousing, Orders & Shipment Emails."},{"unit":"Unit 3","exam":"Midterm","sessions":"L05–R01","title":"Shipping Terms, Prepositions of Movement & Status Update…","keyTerms":["PPE","forklift","RFID","last-mile","cut-off","OTD"],"summary":"Covers: Shipping Terms, Prepositions of Movement & Status Updates • Professional Shipment Emails & Delay Notifications • Midterm Revision 1: Warehousing, Orders & Shipment Emails."},{"unit":"Unit 4","exam":"Midterm","sessions":"L07–R02","title":"Transport Modes, Comparisons & Logistics Action Verbs","keyTerms":["cut-off","OTD","PO","POD","ASN","AWB"],"summary":"Covers: Transport Modes, Comparisons & Logistics Action Verbs • Container Acronyms (FTL/LTL/TEU), Loading & Passive Voice • Midterm Revision 2: Transport, Passive, Inventory & Procurement."},{"unit":"Unit 5","exam":"Midterm","sessions":"L09–R02","title":"Inventory Challenges (Shrinkage/Stock-Outs) & FIFO/JIT","keyTerms":["ASN","AWB","BOL","ETA","ETD","consignment"],"summary":"Covers: Inventory Challenges (Shrinkage/Stock-Outs) & FIFO/JIT • Midterm Revision 2: Transport, Passive, Inventory & Procurement."},{"unit":"Unit 6","exam":"Midterm","sessions":"L10–R02","title":"Purchasing, Supplier Negotiation (RFQ/SLA) & ROI/TCO","keyTerms":["ETD","consignment","dispatch","consolidate","FTL","LTL"],"summary":"Covers: Purchasing, Supplier Negotiation (RFQ/SLA) & ROI/TCO • Midterm Revision 2: Transport, Passive, Inventory & Procurement."},{"unit":"Unit 7","exam":"Midterm","sessions":"R02","title":"Midterm Revision 2: Transport, Passive, Inventory & Proc…","keyTerms":["FTL","LTL","TEU","FEU","dunnage","lashing"],"summary":"Covers: Midterm Revision 2: Transport, Passive, Inventory & Procurement."},{"unit":"Unit 8","exam":"Final","sessions":"L11–R03","title":"Customer Service Responsibilities, Tracking & Problem-So…","keyTerms":["dunnage","lashing","chock","shrinkage","stock-out","FIFO"],"summary":"Covers: Customer Service Responsibilities, Tracking & Problem-Solving • First-Conditional Solutions & Formal vs. Informal Call Tones • Final Revision 1: Customer Calls, Reports, Damage & Claims."},{"unit":"Unit 9","exam":"Final","sessions":"L13–R03","title":"Supply Chain Technical Reports & Formal Complaint Exchan…","keyTerms":["stock-out","FIFO","JIT","procurement","RFQ","ROI"],"summary":"Covers: Supply Chain Technical Reports & Formal Complaint Exchanges • Cargo Damage Vocabulary, Insurance Claims & Empathy-to-Action • Final Revision 1: Customer Calls, Reports, Damage & Claims."},{"unit":"Unit 10","exam":"Final","sessions":"L15–R04","title":"International Trade, Import/Export Verbs & Packing Lists","keyTerms":["RFQ","ROI","TCO","escalate","proactive","empathize"],"summary":"Covers: International Trade, Import/Export Verbs & Packing Lists • Customs Clearance, HS Codes, Certificates & Freight Forwarding • Final Revision 2: International Trade, Customs, AI & Robotics."},{"unit":"Unit 11","exam":"Final","sessions":"L17–R04","title":"AI, Machine Learning & Warehouse Robotics (AGVs/AMRs)","keyTerms":["proactive","empathize","reassure","methodology","findings","recommendations"],"summary":"Covers: AI, Machine Learning & Warehouse Robotics (AGVs/AMRs) • Automation, IoT, Cloud/SaaS, Digital Twins & Tech Pitches • Final Revision 2: International Trade, Customs, AI & Robotics."}];
-export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1 (المستودع والسلامة): تذكر التدفق الخماسي (Receiving → Put-Away → Storage → Picking → Packing)، ولا تضع is/are قبل الفعل الحركي، واستخدم must + فعل مجرد لقواعد السلامة (PPE).","Unit 2":"الوحدة 2 (التجارة الإلكترونية والطلبات): فرق بين pick up (استلام) و drop off (توصيل)، واحفظ المستندات: PO (أمر شراء)، SO (أمر بيع)، ASN (إشعار شحن مسبق)، POD (إثبات تسليم)، و OTD (التسليم في الوقت).","Unit 3":"الوحدة 3 (الشحن والإيميلات): استخدم FROM → VIA → TO للمسار، وفرق بين AWB (جوي) و BOL (بحري/بري)، واكتب إيميلات التأخير بأسلوب رسمي مهذب مع موعد وصول جديد (ETA).","Unit 4":"الوحدة 4 (النقل والحاويات): لا تجمع بين more و -er في المقارنة، وفرق بين FTL (شاحنة كاملة) و LTL (مشتركة) و TEU (حاوية 20 قدم)، واستخدم المبني للمجهول (is/are + V3).","Unit 5":"الوحدة 5 (المخزون): الأغذية القابلة للتلف ← FIFO؛ نفاد المخزون ← Safety Stock؛ الفقد والعجز ← Cycle Counting؛ وتقليل التخزين ← JIT.","Unit 6":"الوحدة 6 (المشتريات والموردون): RFQ لطلب عروض الأسعار، SLA لاتفاقية مستوى الخدمة، وتذكر أن equipment و information غير معدودة (بدون s).","Unit 7":"الوحدة 7 (التكلفة والعائد): قارن بين سعر الشراء والتكلفة الإجمالية للملكية (TCO) والعائد على الاستثمار (ROI) قبل اختيار المورد.","Unit 8":"الوحدة 8 (خدمة العملاء): ابدأ بالتعاطف والاعتذار، احفظ (assist with / apologize for / escalate to / follow up on)، واستخدم الشرط الأول (If + مضارع بسيط، will + مصدر).","Unit 9":"الوحدة 9 (التقارير والأضرار والتأمين): Findings للحقائق فقط، Methodology لكيفية جمع البيانات، Recommendations تبدأ بـ (We recommend + V-ing)، وطبق خطوات التعاطف الأربع لمطالبات التأمين.","Unit 10":"الوحدة 10 (التجارة الدولية والجمارك): import FROM / export TO؛ طابق الفاتورة التجارية (Commercial Invoice) وقائمة التعبئة (Packing List) وشهادة المنشأ ورمز HS Code للتخليص الجمركي.","Unit 11":"الوحدة 11 (الذكاء الاصطناعي والروبوتات): AMR ذكي بالحساسات أكثر مرونة من AGV؛ واستخدم (used FOR + V-ing) و (in order TO + V1)؛ وتذكر IoT و Cloud/SaaS و Digital Twin."};
-export const PRACTICE_150Q = [{"id":"M-MCQ-01","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Which vertical metal framework stores pallets in multiple tiers to save floor area?","options":["Heavy steel storage rack","Printed buyer invoice sheet","Wooden wheel chock wedge","Digital customs duty rate"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-02","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"What do warehouse staff call the clear walkway separating two rows of shelving?","options":["A sealed ocean container","A marked warehouse aisle","A signed supplier quote","A broken shrink-wrap roll"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-03","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Which initial stage accepts incoming supplier trucks and checks delivery paperwork at bays?","options":["The final parcel packing","The retail store checkout","The dock receiving stage","The annual budget audit"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-04","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"During order assembly, which task retrieves specific requested items from storage bins?","options":["Truck lashing with chains","Vendor sourcing by email","Tariff coding at port","Order picking from shelves"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-05","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?","options":["Loose stacking saves tape","Safe packing prevents breakage","Heavy boxes skip customs","Open lids cool air"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-06","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?","options":["RFID smart wireless tag","Paper visitor sign-in slip","Manual wooden hand ramp","Printed highway toll pass"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-07","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.","options":["Omar is check brakes.","Omar checking brakes daily.","Omar are checks brakes.","Omar checks brakes daily."],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-08","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Select the accurate sentence showing where safety helmets sit inside Zone C.","options":["Helmets near Gate 2.","Helmets is near Gate 2.","Helmets are near Gate 2.","Helmets be near Gate 2."],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-09","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"A visiting auditor reaches Reception. Which polite instruction enforces security compliance?","options":["Keep your badge visible.","Keep your badge in bags.","Roam dock bays freely.","Borrow any parked forklift."],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-10","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Complete the safety modal rule cleanly: 'Pedestrians ___ cross active forklift loading lanes.'","options":["must to not","are not must","must not","do not must"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-11","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"What kind of specialized facility processes thousands of individual online retail parcels daily?","options":["A bulk coal mining pit","An e-commerce fulfillment center","A maritime lighthouse tower","A passenger airline lounge"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-12","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"In which retail model does an online seller forward orders directly to manufacturers?","options":["Cash store shelf pickup","In-house cold room aging","Annual cycle count check","Direct vendor drop shipping"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-13","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Which virtual GPS boundary triggers an automatic phone alert when a van approaches?","options":["Smart delivery zone geofencing","Manual wooden pallet stacking","Fixed quarterly budget cap","Paper customs stamp seal"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-14","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Which phrasal verb means resolving an unexpected address mix-up for an online shopper?","options":["Give away the truck","Sort out the error","Turn down the radio","Throw away the invoice"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-15","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Which internal team manages customer purchase requests from initial receipt through final dispatch?","options":["Port Crane Repair crew","External Tax Audit board","Building Janitorial Night shift","Order Processing Department staff"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-16","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"What electronic system exchanges standard POs and invoices directly between two company computers?","options":["Less Than Truckload van","Personal Protective Equipment kit","Electronic Data Interchange link","First-In First-Out rack"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-17","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Which electronic message warns a receiving hub ahead of time about incoming pallets?","options":["Expired Stock Write-Off slip","Advance Shipping Notice alert","Employee Vacation Request card","Broken Forklift Tag note"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-18","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?","options":["Confirming exact order quantity","Ending call without sale","Complaining about buyer voice","Asking for bank loan"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-19","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Select the accurate preposition for an exact daily dispatch cut-off clock time.","options":["Orders close in 4:00 PM.","Orders close on 4:00 PM.","Orders close at 4:00 PM.","Orders close since 4:00 PM."],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-20","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"What does the acronym ETD indicate on an ocean vessel schedule from Dammam?","options":["Exact duty tax owed","Empty trailer door width","Emergency tire repair kit","Expected departure time out"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-21","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Which unique code lets both shipper and buyer monitor parcel location online?","options":["Assigned parcel tracking number","Forklift engine serial plate","Warehouse aisle paint code","Monthly utility meter reading"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-22","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Which term refers to bulk commercial goods moved by truck, train, ship, or plane?","options":["Office desk paper clips","Commercial transported cargo freight","Staff cafeteria lunch menu","Visitor lobby sofa set"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-23","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Choose the formal phone inquiry asking a carrier for a consignment status check.","options":["Where is my stuff?","Say that street faster!","Could you update Shipment #52?","You lost our boxes?"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-24","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Select the formal email sentence notifying a client about an unexpected port postponement.","options":["We regret the unforeseen delay.","Too bad ships moved slow.","Sorry, the port was busy.","Boats got stuck again today."],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-25","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Complete the Present Perfect dispatch update: 'Your medical consignment ___ already ___ customs.'","options":["is / clear","have / clearing","was / clears","has / cleared"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-26","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Which polite closing line invites a client to reach out with follow-up questions?","options":["Stop emailing our desk.","Please contact us anytime.","Figure out the rest.","Never write back here."],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-27","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'","options":["into / since","at / during","to / via","under / ago"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-28","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Which transport mode moves hundreds of heavy steel containers across oceans at low cost?","options":["Express urban bike courier","Helicopter rooftop air shuttle","Subway commuter rail car","International maritime sea freight"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-29","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Which action verb means combining several small shop orders into one larger shipment?","options":["combine smaller cargo batches","Abandon broken wooden crates","Overcharge loyal local buyers","Misplace printed customs forms"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-30","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"What raised warehouse platform aligns directly with truck beds for smooth pallet movement?","options":["A rooftop solar panel","An elevated loading dock","A manager glass office","A basement server rack"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-31","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"What inclined metal plate bridges a height gap between ground level and a van?","options":["A barcode label printer","A digital twin screen","A financial audit sheet","A sloped loading ramp"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-32","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Which loading term describes tying cargo firmly with straps or chains inside containers?","options":["Secure cargo lashing straps","Random loose box tossing","Quarterly supplier price bidding","Automated invoice data entry"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-33","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"How many standard twenty-foot container units equal three forty-foot FEU containers?","options":["Two standard TEU units","Twelve standard TEU units","Six standard TEU units","One standard TEU unit"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-34","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate comparative sentence comparing rail freight and road trucks.","options":["Rail is more greener.","Rail is greener than trucks.","Rail greener from road trucks.","Rail is greenest than trucks."],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-35","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate comparative sentence for multi-syllable adjective 'expensive'.","options":["Air is expensiver today.","Air more expensiver now.","Air is most expensive than.","Air is more expensive."],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-36","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Select the accurate passive sentence describing morning truck dispatch at Hub 3.","options":["Ten vans are dispatched early.","Ten vans is dispatch early.","Ten vans dispatching every morning.","Ten vans has dispatch early."],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-37","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"What happens when a popular smartphone hits zero available units in warehouse storage?","options":["A profitable surplus clearance","A frustrating customer stock-out","A smooth cross-dock transfer","A discounted bulk renewal"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-38","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Why do old spare parts for discontinued printers become unsaleable inside storage?","options":["They become rapid movers","They gain double value","They become obsolete models","They pass safety checks"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-39","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"What backup buffer protects a pharmacy hub when supplier trucks face unexpected delays?","options":["Unrecorded stolen shelf shrinkage","Expired summer promotional flyers","Empty broken plastic crates","Dedicated emergency safety stock"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-40","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Which inventory control technique counts a small rotating subset of shelves every week?","options":["Complete annual store shutdown","Regular scheduled cycle counting","Blind random pallet guessing","Zero record drop shipping"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-41","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"In ABC inventory analysis, which category receives the tightest security and frequent checks?","options":["High-value Category A items","Low-cost Category C washers","Recycled cardboard scrap bins","Discarded wooden pallet nails"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-42","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"In which limited case might a construction yard apply LIFO unloading safely?","options":["Fresh chilled hospital vaccines","Pasteurized morning dairy milk","Non-perishable sand or gravel","Boxed ripe strawberries today"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-43","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Select the sentence using accurate English adjective placement for an audit summary.","options":["Spoilage created waste costly.","Spoilage created costly waste.","Spoilage is create costly.","Spoilage creating wastes costly."],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-44","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Which procurement step finds and evaluates qualified manufacturers before signing supply contracts?","options":["Final doorstep parcel drop-off","Forklift battery acid refilling","Broken carton tape patching","Strategic supplier market sourcing"],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-MCQ-45","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Which inspection team verifies that delivered components meet agreed technical specifications?","options":["External Social Media writers","Lobby Reception Greeting hosts","Warehouse Quality Control inspectors","Highway Toll Booth cashiers"],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-46","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"What financial term describes a percentage price deduction offered for large pallet orders?","options":["A volume supplier discount","A customs import penalty","A mandatory fuel surcharge","A late payment fine"],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-47","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"What is the key difference between 'purchasing' and 'procurement' in supply chains?","options":["Purchasing covers legal treaties","Procurement covers full strategy","Procurement ignores vendor quality","Purchasing avoids paying invoices"],"answer":1,"coaching":"","modelAnswer":""},{"id":"M-MCQ-48","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate quantifier sentence describing pallet stock in Aisle 9.","options":["Much pallets await wrapping.","A little pallets await.","Several pallets await wrapping.","Every pallets await wrapping."],"answer":2,"coaching":"","modelAnswer":""},{"id":"M-MCQ-49","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate sentence using an uncountable noun without plural '-s' traps.","options":["Accurate information saves money.","Accurate informations save monies.","Many informations saves money.","A few informations save."],"answer":0,"coaching":"","modelAnswer":""},{"id":"M-MCQ-50","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Which polite closing builds strong long-term rapport at the end of a vendor email?","options":["Send cheaper boxes next.","Your prices hurt budgets.","Reply within ten seconds.","We value our partnership."],"answer":3,"coaching":"","modelAnswer":""},{"id":"M-SAQ-01","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Explain the function of a warehouse 'aisle' in one complete sentence (10–20 words).","coaching":"","keywords":["aisle","pathway","racks"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"A warehouse aisle provides a clear pathway between racks so workers and forklifts move goods safely."},{"id":"M-SAQ-02","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Write one polite sentence (10–20 words) reminding a warehouse visitor to wear a high-visibility vest.","coaching":"","keywords":["must","wear","vest"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"For your safety inside the storage zone, you must wear a high-visibility vest at all times."},{"id":"M-SAQ-03","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Describe what happens during the 'picking' stage in one complete sentence (10–20 words).","coaching":"","keywords":["picking","retrieve","storage"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"During the picking stage, warehouse staff retrieve ordered items from storage shelves for customer packing."},{"id":"M-SAQ-04","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Explain what 'cut-off time' means for online orders in one complete sentence (10–20 words).","coaching":"","keywords":["cut-off","deadline","processing"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Cut-off time is the daily deadline by which customers must order to qualify for same-day processing."},{"id":"M-SAQ-05","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Define 'Advance Shipping Notice (ASN)' in one complete sentence (10–20 words).","coaching":"","keywords":["Advance","alert","arrival"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"An Advance Shipping Notice is a digital alert informing the receiver about incoming cargo before arrival."},{"id":"M-SAQ-06","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Write one polite phone sentence (10–20 words) confirming a buyer's quantity and Friday delivery window.","coaching":"","keywords":["confirm","cartons","Friday"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Just to confirm, you ordered thirty cartons scheduled for Friday between nine and twelve, correct?"},{"id":"M-SAQ-07","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Explain the difference between 'ETD' and 'ETA' in one complete sentence (10–20 words).","coaching":"","keywords":["depart","whereas","arrive"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"ETD shows when a shipment is expected to depart, whereas ETA shows when it should arrive."},{"id":"M-SAQ-08","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Write one clear formal email subject line and opening sentence (10–20 words) confirming Order #608 dispatch.","coaching":"","keywords":["confirms","Order #608","dispatched"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"This email confirms that Order #608 was dispatched today via road freight toward your Dammam store."},{"id":"M-SAQ-09","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Define 'dunnage' in cargo loading operations in one complete sentence (10–20 words).","coaching":"","keywords":["Dunnage","padding","shifting"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Dunnage is protective padding placed between crates to stop cargo shifting or breaking during transport."},{"id":"M-SAQ-10","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Explain the difference between 'FTL' and 'LTL' shipping in one complete sentence (10–20 words).","coaching":"","keywords":["FTL","entire","LTL"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"FTL dedicates an entire truck to one shipper, whereas LTL combines smaller loads from multiple shippers."},{"id":"M-SAQ-11","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Rewrite in the passive voice in one complete sentence (10–20 words): 'Drivers deliver chilled medicines every morning.'","coaching":"","keywords":["are","delivered","morning"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Chilled medicines are delivered every morning to clinics across Riyadh by our temperature-controlled vans."},{"id":"M-SAQ-12","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Define 'inventory shrinkage' in one complete sentence (10–20 words).","coaching":"","keywords":["shrinkage","loss","damage"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Inventory shrinkage is the loss of stock caused by theft, physical damage, or counting errors."},{"id":"M-SAQ-13","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Explain why food warehouses keep 'safety stock' in one complete sentence (10–20 words).","coaching":"","keywords":["safety stock","buffer","stock-outs"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Warehouses hold extra safety stock as a buffer to prevent sudden stock-outs during demand spikes."},{"id":"M-SAQ-14","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Define 'Request for Quotation (RFQ)' in procurement using one complete sentence (10–20 words).","coaching":"","keywords":["Request","suppliers","price"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"A Request for Quotation is a formal document asking suppliers to submit price bids for goods."},{"id":"M-SAQ-15","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Write one formal sentence (10–20 words) reporting a short delivery on PO #419 to a supplier.","coaching":"","keywords":["mistake","Purchase Order","delivered"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Please note that there is a five-pallet mistake on Purchase Order #419 delivered this morning."},{"id":"M-LAQ-01","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word summary of a warehouse receiving-to-packing workflow covering: [1] receiving and put-away on racks, [2] picking by SKU code, and [3] protective packing.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"At our distribution hub, staff inspect incoming pallets during receiving before completing put-away onto steel racks. Next, workers use barcode scanners to complete accurate picking by SKU code, and finally protective packing prepares every box for safe dispatch."},{"id":"M-LAQ-02","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word safety memo for new warehouse trainees covering: [1] mandatory PPE gear, [2] staying inside marked aisles, and [3] checking forklift zones.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"All warehouse trainees must wear approved PPE, including safety boots and high-visibility vests, before entering storage zones. Please walk strictly inside marked pedestrian aisles and watch carefully for moving forklifts near loading bays at all times."},{"id":"M-LAQ-03","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word customer message explaining e-commerce order processing covering: [1] missing the 4:00 PM cut-off time, [2] next business day dispatch, and [3] tracking number and POD.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Because your online order arrived after our 4:00 PM cut-off time, processing begins on the next business day. Our fulfillment center will ship out your parcel tomorrow morning, send a tracking number, and capture digital Proof of Delivery."},{"id":"M-LAQ-04","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 2","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word operations note explaining fulfillment documents covering: [1] buyer Purchase Order (PO), [2] Advance Shipping Notice (ASN), and [3] signed Proof of Delivery (POD).","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Every smooth B2B shipment begins when the buyer issues an approved Purchase Order confirming item quantities. Before the van arrives, EDI sends an Advance Shipping Notice, and upon final handover the driver collects a signed Proof of Delivery."},{"id":"M-LAQ-05","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 3","page":"","clo":"","inference":"L1","stem":"Draft a 30–40 word airway dispatch confirmation message for a buyer covering: [1] Order #812 departure notice, [2] Air Waybill reference number, and [3] Wednesday ETA with polite closing.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"We are writing to confirm that Order #812 has been dispatched today from Riyadh Airport. Your Air Waybill tracking number is AWB-9921, with an estimated time of arrival on Wednesday afternoon. Please contact us with any questions."},{"id":"M-LAQ-06","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word transport justification comparing air freight and sea freight covering: [1] speed comparison for urgent electronics, [2] cost difference, and [3] recommended choice.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Although sea freight is significantly cheaper than air transport for heavy containers, ocean vessels travel too slowly for urgent microchips. Air freight is the fastest and safest option, so we recommend booking an Air Waybill flight tonight."},{"id":"M-LAQ-07","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 4","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word loading dock SOP explaining cargo protection covering: [1] placing wheel chocks at the dock, [2] adding dunnage between crates, and [3] securing pallets with lashing.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Before forklift loading begins at the loading dock, drivers must place wheel chocks firmly against rear tires. Inside the container, fragile crates are padded with dunnage and secured tightly with heavy lashing straps to prevent transit damage."},{"id":"M-LAQ-08","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 5","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word inventory audit paragraph covering: [1] causes of recent shrinkage or stock-outs, [2] introducing weekly cycle counting, and [3] keeping safety stock under FIFO.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Inaccurate shelf records and damaged cartons caused costly inventory shrinkage and frustrating customer stock-outs last quarter. To restore WMS accuracy, our team will run weekly cycle counting while maintaining buffer safety stock rotated strictly under FIFO rules."},{"id":"M-LAQ-09","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word supplier inquiry email covering: [1] Request for Quotation (RFQ) for 300 pallets, [2] asking about volume discounts and lead time, and [3] Service Level Agreement standards.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"We are sourcing packaging vendors and would like to submit an RFQ for three hundred plastic pallets. Could you please provide your best volume discount and delivery lead time? All shipments must meet our Service Level Agreement standards."},{"id":"M-LAQ-10","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 6&7","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word procurement financial justification for electric forklifts covering: [1] upfront purchase price, [2] lower Total Cost of Ownership (TCO) from energy savings, and [3] two-year ROI.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Although electric forklifts carry a higher initial purchase price than diesel units, they deliver a lower Total Cost of Ownership through reduced maintenance and energy expenditure. Consequently, our warehouse achieves a positive Return on Investment within two years."},{"id":"F-MCQ-01","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"What metric reflects how pleased buyers feel about delivery speed and parcel condition?","options":["Gross container tare weight","Overall customer satisfaction score","Harmonized tariff duty code","Robotic arm grip torque"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-02","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Why do logistics hubs collect short post-delivery customer rating surveys every week?","options":["Feedback drives service improvements","Surveys replace customs forms","Ratings waive import taxes","Polls charge extra freight"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-03","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Which customer service verb means checking progress two days later to ensure resolution?","options":["Give up on ticket","Break down at dock","Run out of stock","Follow up with caller"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-04","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"A client calls asking where Order #640 is right now. Which task applies?","options":["Annual vendor contract bid","Forklift tire pressure test","Live order tracking check","Warehouse rack bolt check"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-05","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Which polite phrase gathers essential facts right after empathizing with an upset caller?","options":["Which items are missing?","Why did you order?","Who packed your bag?","Did somebody steal it?"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-06","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"A package scan shows it is currently moving between hubs. What status fits?","options":["The parcel is obsolete.","The parcel is in transit.","The parcel is embargoed.","The parcel is automated."],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-07","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Choose the formal phone upgrade for: 'Yeah, wait while I look.'","options":["Just wait a minute now.","Hang tight one sec.","I am checking right now.","Chill while screens boot."],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-08","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate first-conditional promise for an address verification call.","options":["If you will confirm, depart.","If you confirmed, vans departing.","If you confirms, van departed.","If you confirm, vans depart."],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-09","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.'","options":["will be / will","is / will","was / are","be / would"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-10","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Which polite closing question checks whether a phone caller needs any extra help?","options":["Are you done talking?","Can I hang up?","Anything else or bye?","May I assist further today?"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-11","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Select the accurate preposition after 'apologize' in a formal delay message.","options":["We apologize for the delay.","We apologize on the delay.","We apologize at the delay.","We apologize with the delay."],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-12","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"A customer rejects a replacement because the event passed. What alternative resolution fits?","options":["Block their phone number","Charge double return freight","Issue a full refund","Delete their order history"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-13","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Which tone rule applies when speaking with a first-time corporate logistics client?","options":["Use casual text abbreviations","Maintain respectful polite formal tone","Drop greetings to hurry","Joke about late drivers"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-14","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which front page of a formal supply chain report lists title, author, and recipient?","options":["The report Title Page","The raw data Appendix","The insurance claim receipt","The customs tariff table"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-15","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which report list shows every section heading alongside its exact starting page number?","options":["The Executive Summary box","The Methodology sample size","The Table of Contents","The References citation list"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-16","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"In which report section does the writer interpret data trends and explain why delays happened?","options":["Title Page header block","Table of Contents list","External References bibliography","Analysis and Discussion section"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-17","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Where do authors place long raw WMS tables that would clutter the main report?","options":["At the end Appendices","Inside the Title Page","Above the short Greeting","Before the Cover Logo"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-18","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Read: 'This report examines Q2 cold-chain delays.' Which report section opens like this?","options":["Appendices listing raw scans","Introduction stating report purpose","References citing three books","Conclusion closing final page"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-19","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which formal phrase opens a written B2B complaint about repeated late pallet deliveries?","options":["Your company stinks every week!","Hey guys stop being late!","Why are trucks so slow?","I wish to complain formally."],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-20","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which damage word describes a glass display screen split by a sharp fracture line?","options":["Leaking oil onto pallets","Expired past winter season","Cracked across front glass","Short by four cartons"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-21","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"In insurance policies, what regular fee does a company pay to keep coverage active?","options":["The customs import quota","The cargo insurance premium","The warehouse aisle width","The robotic gripper speed"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-22","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"What out-of-pocket amount must the insured company cover before insurance pays the rest?","options":["The agreed policy deductible","The Harmonized System code","The gross pallet weight","The free trade rebate"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-23","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which phrase belongs to the 'Reassuring' stage of handling an urgent supply crisis?","options":["Honestly nobody knows what happened.","Maybe check again next week.","Complaints take months around here.","Rest assured, teams are acting."],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-24","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Which noun in a polite apology means an unintentional mistake or missed detail?","options":["A discuss customs embargo","An unfortunate team oversight","A decentralized ledger block","A programmable robot arm"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-25","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate verb pattern after 'propose' when offering a customer fix.","options":["We propose send replacements.","We are propose to sends.","We propose sending replacements.","We proposes sent replacements."],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-26","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Why must warehouse staff photograph wet cartons immediately before moving damaged pallets?","options":["Photos prove insurance claims","Cameras dry soaked cardboard","Pictures cancel customs duties","Flashes repair broken glass"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-27","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"What economic figure compares a country's total export value against total import value?","options":["Daily warehouse cycle count","Single trailer axle load","Monthly software license fee","National balance of trade"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-28","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Which international treaty lowers tariffs and simplifies border trade between partner countries?","options":["A strict trade embargo","A damaged cargo claim","A Free Trade Agreement","A warehouse visitor log"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-29","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"What general term covers tariffs, quotas, and restrictions slowing cross-border commerce?","options":["Autonomous mobile floor robots","Government international trade barriers","Cloud software hosting tools","Internal aisle safety mirrors"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-30","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"What official government permission is required before importing restricted medical chemicals?","options":["Approved import licensing permit","Informal driver phone text","Standard wooden pallet tag","Monthly cafeteria meal card"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-31","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.'","options":["buy / to","bring / into","sell / to","borrow / from"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-32","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.'","options":["sell / from","buy / from","send / from","export / into"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-33","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Which trade verb describes two countries swapping crude oil directly for industrial machinery?","options":["Escalate oil to customs","Lashing oil onto pallets","Indent oil with forklifts","Trade oil for machinery"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-34","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Why do customs officers compare the Packing List against physical cartons at port gates?","options":["Verify exact contents match","Check employee salary grades","Test forklift horn volume","Measure office Wi-Fi speed"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-35","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"What happens at port if an exporter enters the wrong Harmonized System code?","options":["Ships sail twice faster","Insurance premiums drop zero","Customs holds delay clearance","Robots unpack vans free"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-36","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate subjectless time phrase: '___ signing the BOL, check carton counts.'","options":["Before will","Before","Before you will","During to"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-37","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate time clause: 'As soon as the vessel ___, unloading will start.'","options":["docks","will dock","docked yesterday","docking"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-38","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Which trade specialist consolidates LCL ocean cargo and books multimodal port connections?","options":["A building security guard","A graphic slide designer","A payroll tax accountant","A global freight forwarder"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-39","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"How does Machine Learning improve delivery route planning over months of operation?","options":["Drivers guess random streets","Paper maps print thicker","Algorithms learn traffic patterns","Trucks remove GPS antennas"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-40","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"How does an Automated Guided Vehicle (AGV) differ from an Autonomous Mobile Robot?","options":["AGVs follow fixed tracks","AGVs fly above clouds","AGVs write legal contracts","AGVs negotiate vendor prices"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-41","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Which aerial technology is tested for rapid last-mile medical parcel drops in remote areas?","options":["Heavy forty-foot sea container","Autonomous delivery drone aircraft","Hydraulic dock leveling ramp","Stationary metal pallet rack"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-42","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"What software coordinates battery charging and task assignment across fifty warehouse robots?","options":["Paper Visitor Sign-In Book","Manual Customs Tariff Binder","Printed Packing List Stamp","Robot Fleet Management System"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-43","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"What term describes massive streams of GPS, scanner, and weather records analyzed for trends?","options":["Supply chain Big Data","Single Sticky Note memo","Manual Wheel Chock block","Empty Cardboard Dunnage pad"],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-44","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"What benefit does Cloud Computing offer growing Saudi third-party logistics providers?","options":["Heavier wooden warehouse pallets","Zero need for internet","On-demand scalable online servers","Free diesel highway fuel"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-MCQ-45","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Why might smaller logistics firms hesitate before installing full robotic warehouse systems?","options":["Robots lower picking speed","Automation increases human fatigue","Scanners erase product barcodes","High upfront installation costs"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-46","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots ___ reduce worker strain.'","options":["in order for","in order to","so that to","for to"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-47","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Choose the STEP-accurate contrast between past habit and tool function with 'used to'.","options":["Clerks used to type invoices.","Clerks used to typing invoices.","Clerks are used to type.","Clerks use to typed invoices."],"answer":0,"coaching":"","modelAnswer":""},{"id":"F-MCQ-48","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"During a technical pitch, which signpost cleanly introduces your first main argument?","options":["In conclusion, welcome everyone","Finally, let us start","By the way, goodbye","To begin with, sensors save"],"answer":3,"coaching":"","modelAnswer":""},{"id":"F-MCQ-49","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?","options":["In summary, hello team","For instance, Jeddah cut waits","To start, thank you","Last of all, welcome"],"answer":1,"coaching":"","modelAnswer":""},{"id":"F-MCQ-50","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Which closing presentation element tells decision-makers the exact next step to approve?","options":["A random personal riddle","An unexplained silence break","A clear call to action","A list of typos"],"answer":2,"coaching":"","modelAnswer":""},{"id":"F-SAQ-01","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Explain what 'order tracking' accomplishes for logistics customers in one complete sentence (10–20 words).","coaching":"","keywords":["tracking","monitors","updates"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Order tracking monitors live parcel movement so customer service agents give callers accurate delivery updates."},{"id":"F-SAQ-02","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Write one formal phone sentence (10–20 words) asking a caller to confirm their tracking number.","coaching":"","keywords":["tracking","number","status"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Could you please share your ten-digit tracking number so I can check your shipment status?"},{"id":"F-SAQ-03","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Write one first-conditional sentence (10–20 words) explaining what happens if a delivery van faces heavy traffic.","coaching":"","keywords":["If","traffic","will"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"If our delivery van encounters heavy highway traffic, our dispatch system will send an updated ETA."},{"id":"F-SAQ-04","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Explain what it means to 'escalate' a customer complaint in one complete sentence (10–20 words).","coaching":"","keywords":["referring","supervisor","action"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Escalating a complaint means referring a complex unresolved issue to a senior supervisor for urgent action."},{"id":"F-SAQ-05","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Explain the difference between 'Findings' and 'Recommendations' in a report in one sentence (10–20 words).","coaching":"","keywords":["Findings","data","Recommendations"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Findings present objective workplace data, whereas Recommendations propose practical future actions to solve identified problems."},{"id":"F-SAQ-06","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Describe the difference between 'dented' and 'leaking' cargo containers in one sentence (10–20 words).","coaching":"","keywords":["dented","whereas","leaking"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"A dented drum has an inward surface hollow, whereas a leaking drum allows liquid to escape."},{"id":"F-SAQ-07","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Write one formal sentence (10–20 words) apologizing and promising immediate investigation for damaged tiles.","coaching":"","keywords":["apologies","cracked","investigation"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Please accept our sincere apologies for the cracked tiles; we will open a carrier investigation immediately."},{"id":"F-SAQ-08","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Explain why an 'insurance deductible' matters during a cargo claim in one sentence (10–20 words).","coaching":"","keywords":["deductible","pay","insurer"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"The deductible is the initial loss amount the policyholder must pay before the insurer covers damages."},{"id":"F-SAQ-09","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Define 'import quota' in international trade using one complete sentence (10–20 words).","coaching":"","keywords":["quota","limit","goods"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"An import quota is a government limit restricting the quantity or value of goods entering annually."},{"id":"F-SAQ-10","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Explain the role of an 'HS Code' during customs clearance in one sentence (10–20 words).","coaching":"","keywords":["Harmonized","classifies","duties"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"A Harmonized System code classifies traded products numerically so customs officers calculate accurate import duties."},{"id":"F-SAQ-11","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Write one complete sentence (10–20 words) using 'bring in' or 'send out' to describe Saudi trade.","coaching":"","keywords":["send out","bring in","ports"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Saudi petrochemical hubs send out industrial polymers to global ports while retailers bring in consumer electronics."},{"id":"F-SAQ-12","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Explain what a 'Packing List' shows customs officers in one complete sentence (10–20 words).","coaching":"","keywords":["Packing List","weight","counts"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"A Packing List details carton numbers, dimensions, gross weight, and item counts without showing commercial prices."},{"id":"F-SAQ-13","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Explain the difference between 'AMR' floor robots and 'RPA' software in one sentence (10–20 words).","coaching":"","keywords":["AMRs","floors","RPA"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"AMRs physically move goods across warehouse floors, whereas RPA software automates repetitive digital office tasks."},{"id":"F-SAQ-14","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Explain how 'IoT sensors' protect cold-chain medicine shipments in one complete sentence (10–20 words).","coaching":"","keywords":["IoT","sensors","temperatures"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"Connected IoT sensors monitor live container temperatures and alert managers immediately if cooling units fail."},{"id":"F-SAQ-15","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Write one signposted closing sentence (10–20 words) summarizing a warehouse automation presentation.","coaching":"","keywords":["In conclusion","AI","robotics"],"minWords":6,"targetRange":"1 complete sentence","modelAnswer":"In conclusion, combining AI demand forecasting with smart robotics reduces picking errors and accelerates daily fulfillment."},{"id":"F-LAQ-01","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word customer service call response for a delayed parcel covering: [1] polite empathy and apology, [2] live tracking explanation, and [3] first-conditional promise if delayed past tonight.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"I understand your frustration and sincerely apologize for this unexpected delivery delay. Our tracking indicates your parcel is currently in transit near Riyadh. If the driver does not arrive by eight tonight, we will refund your shipping fee."},{"id":"F-LAQ-02","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 8","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word coaching note contrasting formal and informal phone tones covering: [1] avoiding casual slang with clients, [2] verifying tracking numbers politely, and [3] confirming final resolution.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"On external logistics calls, representatives must maintain a formal tone and avoid casual slang that weakens customer trust. Agents should politely ask callers to confirm tracking numbers, offer clear solutions, and verify that the agreed resolution restores satisfaction."},{"id":"F-LAQ-03","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word Executive Summary for a warehouse delay report covering: [1] WMS data methodology, [2] key 15% delay finding, and [3] recommendation to adopt route optimization software.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Based on three months of WMS dispatch logs, this report analyzes recurring last-mile delays across Jeddah. Our findings show average delivery times rose fifteen percent due to traffic, so we recommend implementing cloud route optimization software immediately."},{"id":"F-LAQ-04","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word formal B2B complaint email to a carrier covering: [1] Shipment #730 arriving with torn and crushed cartons, [2] production delay impact, and [3] request for urgent investigation or replacement.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"We wish to complain formally regarding Shipment #730, which arrived yesterday with six cartons severely crushed and torn. This damage halted our assembly line and caused extra costs, so we request an urgent carrier investigation and full replacement."},{"id":"F-LAQ-05","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 9","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word cargo insurance claim notification covering: [1] Policy #CG-208 and leaking chemical drums, [2] attached inspection photos, and [3] request for surveyor review under the deductible.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Under Cargo Policy #CG-208, we are reporting four industrial drums that arrived leaking on Dock 3 today. Please see the attached inspection photos documenting the spill, and advise on next claim steps after applying our policy deductible."},{"id":"F-LAQ-06","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word customs export checklist briefing covering: [1] matching Packing List weights with the Commercial Invoice, [2] attaching the Certificate of Origin, and [3] entering accurate HS Codes.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Before sending out cargo overseas, exporters must confirm that gross weights on the Packing List match the Commercial Invoice. Attaching a signed Certificate of Origin and entering accurate Harmonized System codes ensures fast customs clearance without port holds."},{"id":"F-LAQ-07","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 10","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word international trade briefing explaining barriers and forwarding covering: [1] difference between import quotas and embargoes, [2] Free Trade Agreement benefits, and [3] hiring a freight forwarder.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"While an import quota limits annual cargo volume and an embargo bans trade completely, a Free Trade Agreement reduces customs duties between partner nations. Hiring an experienced freight forwarder helps importers prepare compliant documents and avoid border delays."},{"id":"F-LAQ-08","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word warehouse robotics comparison covering: [1] fixed-path AGVs versus sensor-guided AMRs, [2] robotic arms with end effectors for palletizing, and [3] Fleet Management System coordination.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"Unlike track-bound AGVs, Autonomous Mobile Robots use onboard sensors to navigate busy warehouse aisles independently. Meanwhile, robotic arms equipped with precision end effectors stack heavy cartons, while a central Fleet Management System coordinates charging and picking tasks."},{"id":"F-LAQ-09","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word digital supply chain pitch covering: [1] RPA automating repetitive invoice entry, [2] IoT sensors feeding cloud SaaS dashboards, and [3] blockchain or Digital Twin visibility.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"To begin with, Robotic Process Automation eliminates repetitive invoice typing across back-office teams. Connected IoT sensors stream live cold-chain alerts into cloud SaaS dashboards, while Digital Twins and blockchain ledgers give partners secure end-to-end supply chain visibility."},{"id":"F-LAQ-10","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 11","page":"","clo":"","inference":"L1","stem":"Write a 30–40 word signposted presentation conclusion on logistics AI covering: [1] AI predictive analytics benefit, [2] addressing installation cost and cybersecurity, and [3] a clear pilot call to action.","coaching":"","minWords":20,"targetRange":"30–40 words (2–3 sentences)","modelAnswer":"In conclusion, AI predictive analytics cuts stock-outs and speeds up route planning across Saudi hubs. By budgeting for staff training and strong cybersecurity, we reduce adoption risks, so we urge leadership to approve our thirty-day Riyadh pilot."}];
+export const STUDY_UNITS = [
+  {
+    "unit": "Unit 1",
+    "exam": "Midterm",
+    "sessions": "L01–R01",
+    "title": "Warehouse Layout, Storage Zones & Process Flow",
+    "keyTerms": [
+      "pallet",
+      "rack",
+      "aisle",
+      "SKU",
+      "receiving",
+      "put-away"
+    ],
+    "summary": "Covers: Warehouse Layout, Storage Zones & Process Flow • Hosting Warehouse Visitors, Safety PPE & Equipment • Midterm Revision 1: Warehousing, Orders & Shipment Emails."
+  },
+  {
+    "unit": "Unit 2",
+    "exam": "Midterm",
+    "sessions": "L03–R01",
+    "title": "E-Commerce, Last-Mile Delivery & Taking Orders",
+    "keyTerms": [
+      "receiving",
+      "put-away",
+      "picking",
+      "packing",
+      "PPE",
+      "forklift"
+    ],
+    "summary": "Covers: E-Commerce, Last-Mile Delivery & Taking Orders • Delivery Windows, Cut-Off Times, OTD & Fulfillment Docs • Midterm Revision 1: Warehousing, Orders & Shipment Emails."
+  },
+  {
+    "unit": "Unit 3",
+    "exam": "Midterm",
+    "sessions": "L05–R01",
+    "title": "Shipping Terms, Movement & Status Updates",
+    "keyTerms": [
+      "PPE",
+      "forklift",
+      "RFID",
+      "last-mile",
+      "cut-off",
+      "OTD"
+    ],
+    "summary": "Covers: Shipping Terms, Prepositions of Movement & Status Updates • Professional Shipment Emails & Delay Notifications • Midterm Revision 1: Warehousing, Orders & Shipment Emails."
+  },
+  {
+    "unit": "Unit 4",
+    "exam": "Midterm",
+    "sessions": "L07–R02",
+    "title": "Transport Modes, Comparisons & Logistics Action Verbs",
+    "keyTerms": [
+      "cut-off",
+      "OTD",
+      "PO",
+      "POD",
+      "ASN",
+      "AWB"
+    ],
+    "summary": "Covers: Transport Modes, Comparisons & Logistics Action Verbs • Container Acronyms (FTL/LTL/TEU), Loading & Passive Voice • Midterm Revision 2: Transport, Passive, Inventory & Procurement."
+  },
+  {
+    "unit": "Unit 5",
+    "exam": "Midterm",
+    "sessions": "L09–R02",
+    "title": "Inventory Challenges (Shrinkage/Stock-Outs) & FIFO/JIT",
+    "keyTerms": [
+      "ASN",
+      "AWB",
+      "BOL",
+      "ETA",
+      "ETD",
+      "consignment"
+    ],
+    "summary": "Covers: Inventory Challenges (Shrinkage/Stock-Outs) & FIFO/JIT • Midterm Revision 2: Transport, Passive, Inventory & Procurement."
+  },
+  {
+    "unit": "Unit 6",
+    "exam": "Midterm",
+    "sessions": "L10–R02",
+    "title": "Purchasing, Supplier Negotiation (RFQ/SLA) & ROI/TCO",
+    "keyTerms": [
+      "ETD",
+      "consignment",
+      "dispatch",
+      "consolidate",
+      "FTL",
+      "LTL"
+    ],
+    "summary": "Covers: Purchasing, Supplier Negotiation (RFQ/SLA) & ROI/TCO • Midterm Revision 2: Transport, Passive, Inventory & Procurement."
+  },
+  {
+    "unit": "Unit 7",
+    "exam": "Midterm",
+    "sessions": "R02",
+    "title": "Transport, Passive, Inventory & Procurement",
+    "keyTerms": [
+      "FTL",
+      "LTL",
+      "TEU",
+      "FEU",
+      "dunnage",
+      "lashing"
+    ],
+    "summary": "Covers: Midterm Revision 2: Transport, Passive, Inventory & Procurement."
+  },
+  {
+    "unit": "Unit 8",
+    "exam": "Final",
+    "sessions": "L11–R03",
+    "title": "Customer Service, Tracking & Solutions",
+    "keyTerms": [
+      "dunnage",
+      "lashing",
+      "chock",
+      "shrinkage",
+      "stock-out",
+      "FIFO"
+    ],
+    "summary": "Covers: Customer Service Responsibilities, Tracking & Problem-Solving • First-Conditional Solutions & Formal vs. Informal Call Tones • Final Revision 1: Customer Calls, Reports, Damage & Claims."
+  },
+  {
+    "unit": "Unit 9",
+    "exam": "Final",
+    "sessions": "L13–R03",
+    "title": "Technical Reports & Complaint Exchanges",
+    "keyTerms": [
+      "stock-out",
+      "FIFO",
+      "JIT",
+      "procurement",
+      "RFQ",
+      "ROI"
+    ],
+    "summary": "Covers: Supply Chain Technical Reports & Formal Complaint Exchanges • Cargo Damage Vocabulary, Insurance Claims & Empathy-to-Action • Final Revision 1: Customer Calls, Reports, Damage & Claims."
+  },
+  {
+    "unit": "Unit 10",
+    "exam": "Final",
+    "sessions": "L15–R04",
+    "title": "International Trade, Import/Export Verbs & Packing Lists",
+    "keyTerms": [
+      "RFQ",
+      "ROI",
+      "TCO",
+      "escalate",
+      "proactive",
+      "empathize"
+    ],
+    "summary": "Covers: International Trade, Import/Export Verbs & Packing Lists • Customs Clearance, HS Codes, Certificates & Freight Forwarding • Final Revision 2: International Trade, Customs, AI & Robotics."
+  },
+  {
+    "unit": "Unit 11",
+    "exam": "Final",
+    "sessions": "L17–R04",
+    "title": "AI, Machine Learning & Warehouse Robotics (AGVs/AMRs)",
+    "keyTerms": [
+      "proactive",
+      "empathize",
+      "reassure",
+      "methodology",
+      "findings",
+      "recommendations"
+    ],
+    "summary": "Covers: AI, Machine Learning & Warehouse Robotics (AGVs/AMRs) • Automation, IoT, Cloud/SaaS, Digital Twins & Tech Pitches • Final Revision 2: International Trade, Customs, AI & Robotics."
+  }
+];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "الوحدة 1 (المستودع والسلامة): تذكر التدفق الخماسي (Receiving → Put-Away → Storage → Picking → Packing)، ولا تضع is/are قبل الفعل الحركي، واستخدم must + فعل مجرد لقواعد السلامة (PPE).",
+  "Unit 2": "الوحدة 2 (التجارة الإلكترونية والطلبات): فرق بين pick up (استلام) و drop off (توصيل)، واحفظ المستندات: PO (أمر شراء)، SO (أمر بيع)، ASN (إشعار شحن مسبق)، POD (إثبات تسليم)، و OTD (التسليم في الوقت).",
+  "Unit 3": "الوحدة 3 (الشحن والإيميلات): استخدم FROM → VIA → TO للمسار، وفرق بين AWB (جوي) و BOL (بحري/بري)، واكتب إيميلات التأخير بأسلوب رسمي مهذب مع موعد وصول جديد (ETA).",
+  "Unit 4": "الوحدة 4 (النقل والحاويات): لا تجمع بين more و -er في المقارنة، وفرق بين FTL (شاحنة كاملة) و LTL (مشتركة) و TEU (حاوية 20 قدم)، واستخدم المبني للمجهول (is/are + V3).",
+  "Unit 5": "الوحدة 5 (المخزون): الأغذية القابلة للتلف ← FIFO؛ نفاد المخزون ← Safety Stock؛ الفقد والعجز ← Cycle Counting؛ وتقليل التخزين ← JIT.",
+  "Unit 6": "الوحدة 6 (المشتريات والموردون): RFQ لطلب عروض الأسعار، SLA لاتفاقية مستوى الخدمة، وتذكر أن equipment و information غير معدودة (بدون s).",
+  "Unit 7": "الوحدة 7 (التكلفة والعائد): قارن بين سعر الشراء والتكلفة الإجمالية للملكية (TCO) والعائد على الاستثمار (ROI) قبل اختيار المورد.",
+  "Unit 8": "الوحدة 8 (خدمة العملاء): ابدأ بالتعاطف والاعتذار، احفظ (assist with / apologize for / escalate to / follow up on)، واستخدم الشرط الأول (If + مضارع بسيط، will + مصدر).",
+  "Unit 9": "الوحدة 9 (التقارير والأضرار والتأمين): Findings للحقائق فقط، Methodology لكيفية جمع البيانات، Recommendations تبدأ بـ (We recommend + V-ing)، وطبق خطوات التعاطف الأربع لمطالبات التأمين.",
+  "Unit 10": "الوحدة 10 (التجارة الدولية والجمارك): import FROM / export TO؛ طابق الفاتورة التجارية (Commercial Invoice) وقائمة التعبئة (Packing List) وشهادة المنشأ ورمز HS Code للتخليص الجمركي.",
+  "Unit 11": "الوحدة 11 (الذكاء الاصطناعي والروبوتات): AMR ذكي بالحساسات أكثر مرونة من AGV؛ واستخدم (used FOR + V-ing) و (in order TO + V1)؛ وتذكر IoT و Cloud/SaaS و Digital Twin."
+};
+
+export const PRACTICE_150Q = [
+  {
+    "id": "M-MCQ-01",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which vertical metal frame stores stacked pallets across several levels to save floor space?",
+    "options": [
+      "Floor aisle",
+      "Pallet jack",
+      "Storage rack",
+      "Loading dock"
+    ],
+    "answer": 2,
+    "coaching": "A storage rack stacks pallets vertically to maximize warehouse height, whereas docks, pallet jacks, and aisles serve unloading, moving, and walking.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-02",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What do warehouse staff call the open lane between two rows of storage racks?",
+    "options": [
+      "Holding section",
+      "Warehouse aisle",
+      "Receiving dock",
+      "Packing station"
+    ],
+    "answer": 1,
+    "coaching": "A warehouse aisle is the marked lane between rack rows for safe forklift travel, unlike receiving docks, packing stations, or holding sections.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-03",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which first warehouse step accepts incoming supplier trucks and checks delivery papers?",
+    "options": [
+      "Goods put-away",
+      "Dock receiving",
+      "Carton packing",
+      "Order picking"
+    ],
+    "answer": 1,
+    "coaching": "Dock receiving is the inbound step where staff unload trucks and verify paperwork before put-away, picking, or packing begins.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-04",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "During order assembly, which task collects specific requested items from storage shelves?",
+    "options": [
+      "Order packing",
+      "Dock receiving",
+      "Stock put-away",
+      "Order picking"
+    ],
+    "answer": 3,
+    "coaching": "Order picking retrieves the exact requested items from shelves, while receiving accepts inbound cargo, put-away stores it, and packing seals it.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-05",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why do packers wrap fragile glass bottles in bubble wrap before sealing shipping boxes?",
+    "options": [
+      "It lowers shipment weight.",
+      "It speeds port clearance.",
+      "It absorbs transit shocks.",
+      "It prevents heat buildup."
+    ],
+    "answer": 2,
+    "coaching": "Bubble wrap cushions fragile items against bumps during transport, rather than reducing weight, speeding customs, or preventing heat.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-06",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which tag uses radio waves to track pallets automatically without line-of-sight scanning?",
+    "options": [
+      "RFID wireless tag",
+      "Manual lot label",
+      "Linear barcode ID",
+      "QR matrix sticker"
+    ],
+    "answer": 0,
+    "coaching": "An RFID wireless tag broadcasts data by radio waves so readers scan pallets automatically, whereas barcodes, QR codes, and lot labels need visual scanning.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-07",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct sentence describing a Riyadh forklift driver's daily safety check.",
+    "options": [
+      "Omar checks brakes daily.",
+      "Omar check brakes daily.",
+      "Omar checking the brakes.",
+      "Omar is check the brakes."
+    ],
+    "answer": 0,
+    "coaching": "Present Simple adds -s for a singular subject ('Omar checks') when stating a daily routine, making the other verb forms ungrammatical.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-08",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct sentence showing where safety helmets sit near Gate 2.",
+    "options": [
+      "Helmets is near Gate 2.",
+      "Helmets are near Gate 2.",
+      "Helmets near Gate 2 now.",
+      "Helmets be near Gate 2."
+    ],
+    "answer": 1,
+    "coaching": "The plural noun 'helmets' requires the plural Present Simple verb 'are' to state a location cleanly.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-09",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "A visitor arrives at Reception for a tour. Which instruction enforces site security?",
+    "options": [
+      "Remove your badge inside.",
+      "Leave your badge outside.",
+      "Keep your badge visible.",
+      "Store your badge inside."
+    ],
+    "answer": 2,
+    "coaching": "Keeping a visitor badge visible lets staff confirm authorized entry at any moment, while leaving, storing, or removing it inside hides access status.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-10",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which modal verb completes this safety rule? Pedestrians ___ cross active forklift lanes alone.",
+    "options": [
+      "must not",
+      "need not",
+      "might not",
+      "could not"
+    ],
+    "answer": 0,
+    "coaching": "In workplace safety rules, 'must not' expresses a strict ban, whereas 'need not', 'could not', and 'might not' fail to prohibit crossing.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-11",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which facility processes thousands of single online retail parcels for fast dispatch?",
+    "options": [
+      "Fulfillment center",
+      "Raw material yard",
+      "Container terminal",
+      "Bulk grain silo"
+    ],
+    "answer": 0,
+    "coaching": "A fulfillment center specializes in picking, packing, and shipping individual online orders, unlike bulk silos, yards, or container terminals.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-12",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "In which model does a web seller forward orders straight to suppliers for shipping?",
+    "options": [
+      "Cross docking",
+      "Drop shipping",
+      "Zone stacking",
+      "Batch picking"
+    ],
+    "answer": 1,
+    "coaching": "Drop shipping lets the manufacturer ship directly to the customer without the seller holding stock, unlike cross docking, batch picking, or zone stacking.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-13",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which virtual GPS boundary triggers an alert when a delivery van enters a neighborhood?",
+    "options": [
+      "Paper route sheet",
+      "Barcode scan log",
+      "Geofencing alert",
+      "Voice pick device"
+    ],
+    "answer": 2,
+    "coaching": "A geofencing alert uses a virtual GPS perimeter to notify staff as a van approaches, whereas barcodes, voice devices, and paper sheets handle other tasks.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-14",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which phrasal verb means fixing an unexpected address mistake for an online shopper?",
+    "options": [
+      "put off",
+      "turn down",
+      "sort out",
+      "hold back"
+    ],
+    "answer": 2,
+    "coaching": "The phrasal verb 'sort out' means resolving a problem such as an address error, whereas 'put off' delays, 'hold back' restrains, and 'turn down' refuses.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-15",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which team manages customer orders from initial receipt through final carrier dispatch?",
+    "options": [
+      "Order processing",
+      "Asset maintenance",
+      "Inventory control",
+      "Quality assurance"
+    ],
+    "answer": 0,
+    "coaching": "Order processing coordinates every step from order entry to dispatch, while quality assurance checks defects, inventory control counts stock, and maintenance repairs gear.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-16",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which system exchanges standard POs and invoices directly between two company servers?",
+    "options": [
+      "Warehouse Management System",
+      "Electronic Data Interchange",
+      "Enterprise Resource Planning",
+      "Transport Management System"
+    ],
+    "answer": 1,
+    "coaching": "Electronic Data Interchange (EDI) transfers standardized business documents computer-to-computer, whereas WMS, TMS, and ERP run internal operations.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-17",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which electronic message warns a receiving hub before incoming supplier pallets arrive?",
+    "options": [
+      "Final Commercial Invoice",
+      "Original Purchase Order",
+      "Advance Shipping Notice",
+      "Signed Proof of Delivery"
+    ],
+    "answer": 2,
+    "coaching": "An Advance Shipping Notice (ASN) previews incoming shipment details before arrival, whereas a PO requests goods, an invoice bills them, and a POD confirms receipt.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-18",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+    "options": [
+      "To confirm unit pricing",
+      "To quote freight charges",
+      "To verify exact quantity",
+      "To check delivery dates"
+    ],
+    "answer": 2,
+    "coaching": "Repeating the carton count confirms the exact order quantity before processing, rather than verifying price, freight charges, or delivery dates.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-19",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct preposition for a daily dispatch cut-off clock time.",
+    "options": [
+      "Orders close at 4:00 PM.",
+      "Orders close of 4:00 PM.",
+      "Orders close on 4:00 PM.",
+      "Orders close in 4:00 PM."
+    ],
+    "answer": 0,
+    "coaching": "English uses 'at' before an exact clock time such as 4:00 PM, while 'in', 'on', and 'of' are incorrect with clock times.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-20",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What does the acronym ETD tell a planner on a vessel schedule out of Dammam?",
+    "options": [
+      "Exact tariff duty amount",
+      "Empty trailer door width",
+      "Estimated arrival time",
+      "Estimated departure time"
+    ],
+    "answer": 3,
+    "coaching": "ETD means Estimated Time of Departure, showing when a ship is scheduled to leave port rather than arrive or list duties.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-21",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which unique code lets both shipper and buyer check a parcel's live route online?",
+    "options": [
+      "Tracking number",
+      "Invoice number",
+      "Pallet lot code",
+      "HS tariff code"
+    ],
+    "answer": 0,
+    "coaching": "A tracking number links directly to carrier scan events so users see live location, unlike tariff codes, pallet lot codes, or invoices.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-22",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which term describes commercial goods transported by truck, train, vessel, or plane?",
+    "options": [
+      "Packaging dunnage",
+      "Commercial freight",
+      "Inventory buffer",
+      "Customs surcharge"
+    ],
+    "answer": 1,
+    "coaching": "Commercial freight refers to goods moved across transport modes, whereas buffers, dunnage, and surcharges are stock, padding, or extra fees.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-23",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the polite phone question asking a carrier for a shipment status update.",
+    "options": [
+      "Where did Shipment 52 go?",
+      "Tell me Shipment 52 status.",
+      "Send the Shipment 52 update.",
+      "Could you check Shipment 52?"
+    ],
+    "answer": 3,
+    "coaching": "'Could you check Shipment 52?' uses polite modal phrasing for business calls, while the other options sound blunt or commanding.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-24",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the formal email line informing a buyer about an unexpected port delay.",
+    "options": [
+      "Bad news, ships wait now.",
+      "We regret the port delay.",
+      "Port crews were late again.",
+      "Sorry, the port was slow."
+    ],
+    "answer": 1,
+    "coaching": "'We regret the port delay' keeps a formal, neutral business tone, whereas the other sentences sound too casual or blameful.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-25",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which verb pair completes this update? Your medical shipment ___ already ___ customs.",
+    "options": [
+      "has / cleared",
+      "is / clearing",
+      "have / cleared",
+      "was / clears"
+    ],
+    "answer": 0,
+    "coaching": "Singular subject 'shipment' takes 'has' plus the past participle 'cleared' to form Present Perfect with 'already'.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-26",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which polite email closing invites a client to send follow-up questions anytime?",
+    "options": [
+      "Please contact us anytime.",
+      "Write questions next week.",
+      "Call our office tomorrow.",
+      "Ask questions after noon."
+    ],
+    "answer": 0,
+    "coaching": "'Please contact us anytime' is a courteous, open closing welcoming follow-up, unlike the rigid time-bound alternatives.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-27",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which preposition pair completes this route? The forklift drove ___ Gate B ___ Bay 4.",
+    "options": [
+      "since / during",
+      "through / into",
+      "under / until",
+      "beside / ago"
+    ],
+    "answer": 1,
+    "coaching": "'Through' shows passing across an opening (Gate B) and 'into' shows entering an enclosed space (Bay 4), whereas the other pairs express time or wrong position.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-28",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which transport mode moves hundreds of heavy containers overseas at the lowest cost?",
+    "options": [
+      "Road trucks",
+      "Sea freight",
+      "Rail wagons",
+      "Air freight"
+    ],
+    "answer": 1,
+    "coaching": "Sea freight carries massive container volumes across oceans at the lowest unit cost, while air, road, and rail cost more or lack ocean range.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-29",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which verb means combining several small shop orders into one larger shipment?",
+    "options": [
+      "Deconstruct",
+      "Reallocate",
+      "Consolidate",
+      "Liquidate"
+    ],
+    "answer": 2,
+    "coaching": "To consolidate is to merge smaller orders into one efficient load to save freight cost, unlike breaking down, selling off, or shifting budgets.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-30",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What raised warehouse platform sits level with truck beds for easy pallet unloading?",
+    "options": [
+      "Holding lane",
+      "Storage rack",
+      "Packing desk",
+      "Loading dock"
+    ],
+    "answer": 3,
+    "coaching": "A loading dock matches trailer floor height for smooth pallet transfer, whereas racks store goods, lanes hold stock, and desks pack parcels.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-31",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What sloped metal plate bridges a height gap between ground level and a van?",
+    "options": [
+      "Loading ramp",
+      "Dock bumper",
+      "Wheel chock",
+      "Hand trolley"
+    ],
+    "answer": 0,
+    "coaching": "A loading ramp provides an inclined surface for rolling goods up or down, whereas chocks block tires, bumpers cushion docks, and trolleys move boxes.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-32",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which loading task secures cargo inside a container using tight straps or chains?",
+    "options": [
+      "Label coding",
+      "Cargo lashing",
+      "Order picking",
+      "Cross docking"
+    ],
+    "answer": 1,
+    "coaching": "Cargo lashing ties loads down with straps or chains so they cannot shift at sea or on the road, unlike picking, cross docking, or labeling.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-33",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "How many twenty-foot TEU units equal three forty-foot FEU steel containers?",
+    "options": [
+      "Six TEU units",
+      "Two TEU units",
+      "Four TEU units",
+      "Nine TEU units"
+    ],
+    "answer": 0,
+    "coaching": "Each forty-foot FEU equals two twenty-foot TEUs, so three FEUs equal six TEU units in total.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-34",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct comparative sentence comparing rail freight and road trucks.",
+    "options": [
+      "Rail greener than the road.",
+      "Rail is greenest than road.",
+      "Rail is greener than road.",
+      "Rail is more green road."
+    ],
+    "answer": 2,
+    "coaching": "One-syllable adjective 'green' forms the comparative with '-er + than' ('greener than'), making the other forms ungrammatical.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-35",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct comparative sentence using the long adjective 'expensive'.",
+    "options": [
+      "Air is most expensive than sea.",
+      "Air is expensiver than sea.",
+      "Air more expensive than sea.",
+      "Air is more expensive than sea."
+    ],
+    "answer": 3,
+    "coaching": "Multi-syllable adjectives like 'expensive' require 'more + adjective + than' to compare two transport modes.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-36",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct passive sentence describing daily van dispatch at Hub 3.",
+    "options": [
+      "Ten vans are dispatched daily.",
+      "Ten vans were dispatch daily.",
+      "Ten vans are dispatch daily.",
+      "Ten vans is dispatched daily."
+    ],
+    "answer": 0,
+    "coaching": "Plural subject 'ten vans' needs 'are' plus the past participle 'dispatched' to form a correct Present Simple passive sentence.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-37",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What occurs when a popular smartphone reaches zero available units in storage?",
+    "options": [
+      "Overstock",
+      "Shrinkage",
+      "Backflush",
+      "Stock-out"
+    ],
+    "answer": 3,
+    "coaching": "A stock-out happens when sellable inventory hits zero and orders cannot ship, unlike overstock (excess), shrinkage (loss), or backflush (accounting).",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-38",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why do spare parts for discontinued printers lose value sitting in storage?",
+    "options": [
+      "They are buffer stock.",
+      "They are seasonal stock.",
+      "They are cycle stock.",
+      "They are obsolete stock."
+    ],
+    "answer": 3,
+    "coaching": "Parts for discontinued models become obsolete stock because buyers no longer need them, unlike seasonal, cycle, or buffer stock.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-39",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What extra inventory protects a pharmacy hub when supplier deliveries run late?",
+    "options": [
+      "Excess stock",
+      "Cycle stock",
+      "Safety stock",
+      "Scrap stock"
+    ],
+    "answer": 2,
+    "coaching": "Safety stock is a dedicated buffer held to cover supply delays or demand spikes, whereas cycle stock meets normal demand and excess or scrap stock lacks purpose.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-40",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which method counts a small rotating group of warehouse shelves every week?",
+    "options": [
+      "Cycle counting",
+      "Cross docking",
+      "Annual closing",
+      "Batch picking"
+    ],
+    "answer": 0,
+    "coaching": "Cycle counting checks small shelf sections continuously all year without shutting down, unlike annual stocktakes, picking, or cross docking.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-41",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "In ABC inventory control, which tier requires the tightest checks and security?",
+    "options": [
+      "Obsolete slow-move goods",
+      "Class C low-value goods",
+      "Class A high-value goods",
+      "Class B mid-value goods"
+    ],
+    "answer": 2,
+    "coaching": "Class A items drive the largest share of inventory value, so they receive the strictest security and most frequent counts.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-42",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which bulk yard material can safely use LIFO unloading without spoiling?",
+    "options": [
+      "Fresh bakery bread trays",
+      "Cold vaccine glass vials",
+      "Chilled dairy milk crates",
+      "Bulk sand or gravel"
+    ],
+    "answer": 3,
+    "coaching": "Non-perishable bulk materials like sand or gravel never expire, so LIFO fits safely unlike dairy, bread, or vaccines.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-43",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which sentence places describing words in the right order for a delay summary?",
+    "options": [
+      "Late trucks caused fees extra.",
+      "Trucks late caused fees extra.",
+      "Trucks late caused extra fees.",
+      "Late trucks caused extra fees."
+    ],
+    "answer": 3,
+    "coaching": "In English, descriptive adjectives come directly before the noun they modify ('late trucks', 'extra fees').",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-44",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which procurement step finds and evaluates qualified suppliers before signing contracts?",
+    "options": [
+      "Invoice matching",
+      "Freight auditing",
+      "Supplier sourcing",
+      "Vendor expediting"
+    ],
+    "answer": 2,
+    "coaching": "Supplier sourcing identifies and qualifies capable vendors before contracting, whereas expediting tracks late POs and matching or auditing check bills.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-45",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which internal team checks that delivered parts meet agreed technical specs?",
+    "options": [
+      "Freight booking",
+      "Demand planning",
+      "Account billing",
+      "Quality control"
+    ],
+    "answer": 3,
+    "coaching": "Quality control inspects incoming components against technical specifications, while booking, planning, and billing cover transport, forecasts, and payments.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-46",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What pricing term describes a percentage price cut given for large bulk orders?",
+    "options": [
+      "Fuel surcharge",
+      "Volume discount",
+      "Customs tariff",
+      "Demurrage charge"
+    ],
+    "answer": 1,
+    "coaching": "A volume discount lowers the unit price for ordering larger quantities, unlike surcharges, demurrage penalties, or customs tariffs.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-47",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "How does 'procurement' differ from 'purchasing' in supply chain management?",
+    "options": [
+      "Procurement skips vendor checks.",
+      "Procurement spans full strategy.",
+      "Purchasing avoids paying bills.",
+      "Purchasing handles full audits."
+    ],
+    "answer": 1,
+    "coaching": "Procurement covers end-to-end sourcing, negotiation, and supplier strategy, while purchasing focuses on placing orders and buying transactions.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-48",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct quantifier sentence describing wrapped pallets in Aisle 9.",
+    "options": [
+      "Every pallets are wrapped.",
+      "A little pallets are wrapped.",
+      "Much pallets are wrapped.",
+      "Several pallets are wrapped."
+    ],
+    "answer": 3,
+    "coaching": "'Several' correctly modifies plural countable nouns like 'pallets', whereas 'much', 'a little', and 'every' break countability or agreement.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-49",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct sentence using the uncountable noun 'information'.",
+    "options": [
+      "A few informations save money.",
+      "Accurate informations save money.",
+      "Many informations save money.",
+      "Accurate information saves money."
+    ],
+    "answer": 3,
+    "coaching": "'Information' is uncountable in English, so it takes no plural '-s' and pairs with a singular verb ('saves').",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-MCQ-50",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which polite closing line builds strong long-term rapport in a vendor email?",
+    "options": [
+      "Your prices hurt budgets.",
+      "We value our partnership.",
+      "Reply before noon today.",
+      "Send lower quotes soon."
+    ],
+    "answer": 1,
+    "coaching": "'We value our partnership' reinforces mutual trust for future negotiations, whereas the other closings sound abrupt or demanding.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "M-SAQ-01",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the function of a warehouse 'aisle' in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "aisle",
+      "pathway",
+      "racks"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "A warehouse aisle provides a clear pathway between racks so workers and forklifts move goods safely."
+  },
+  {
+    "id": "M-SAQ-02",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one polite sentence (10–20 words) reminding a warehouse visitor to wear a high-visibility vest.",
+    "coaching": "",
+    "keywords": [
+      "must",
+      "wear",
+      "vest"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "For your safety inside the storage zone, you must wear a high-visibility vest at all times."
+  },
+  {
+    "id": "M-SAQ-03",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Describe what happens during the 'picking' stage in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "picking",
+      "retrieve",
+      "storage"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "During the picking stage, warehouse staff retrieve ordered items from storage shelves for customer packing."
+  },
+  {
+    "id": "M-SAQ-04",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain what 'cut-off time' means for online orders in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "cut-off",
+      "deadline",
+      "processing"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Cut-off time is the daily deadline by which customers must order to qualify for same-day processing."
+  },
+  {
+    "id": "M-SAQ-05",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Define 'Advance Shipping Notice (ASN)' in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Advance",
+      "alert",
+      "arrival"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "An Advance Shipping Notice is a digital alert informing the receiver about incoming cargo before arrival."
+  },
+  {
+    "id": "M-SAQ-06",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one polite phone sentence (10–20 words) confirming a buyer's quantity and Friday delivery window.",
+    "coaching": "",
+    "keywords": [
+      "confirm",
+      "cartons",
+      "Friday"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Just to confirm, you ordered thirty cartons scheduled for Friday between nine and twelve, correct?"
+  },
+  {
+    "id": "M-SAQ-07",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the difference between 'ETD' and 'ETA' in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "depart",
+      "whereas",
+      "arrive"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "ETD shows when a shipment is expected to depart, whereas ETA shows when it should arrive."
+  },
+  {
+    "id": "M-SAQ-08",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one clear formal email subject line and opening sentence (10–20 words) confirming Order #608 dispatch.",
+    "coaching": "",
+    "keywords": [
+      "confirms",
+      "Order #608",
+      "dispatched"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "This email confirms that Order #608 was dispatched today via road freight toward your Dammam store."
+  },
+  {
+    "id": "M-SAQ-09",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Define 'dunnage' in cargo loading operations in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Dunnage",
+      "padding",
+      "shifting"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Dunnage is protective padding placed between crates to stop cargo shifting or breaking during transport."
+  },
+  {
+    "id": "M-SAQ-10",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the difference between 'FTL' and 'LTL' shipping in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "FTL",
+      "entire",
+      "LTL"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "FTL dedicates an entire truck to one shipper, whereas LTL combines smaller loads from multiple shippers."
+  },
+  {
+    "id": "M-SAQ-11",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Rewrite in the passive voice in one complete sentence (10–20 words): 'Drivers deliver chilled medicines every morning.'",
+    "coaching": "",
+    "keywords": [
+      "are",
+      "delivered",
+      "morning"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Chilled medicines are delivered every morning to clinics across Riyadh by our temperature-controlled vans."
+  },
+  {
+    "id": "M-SAQ-12",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Define 'inventory shrinkage' in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "shrinkage",
+      "loss",
+      "damage"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Inventory shrinkage is the loss of stock caused by theft, physical damage, or counting errors."
+  },
+  {
+    "id": "M-SAQ-13",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain why food warehouses keep 'safety stock' in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "safety stock",
+      "buffer",
+      "stock-outs"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Warehouses hold extra safety stock as a buffer to prevent sudden stock-outs during demand spikes."
+  },
+  {
+    "id": "M-SAQ-14",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Define 'Request for Quotation (RFQ)' in procurement using one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Request",
+      "suppliers",
+      "price"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "A Request for Quotation is a formal document asking suppliers to submit price bids for goods."
+  },
+  {
+    "id": "M-SAQ-15",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one formal sentence (10–20 words) reporting a short delivery on PO #419 to a supplier.",
+    "coaching": "",
+    "keywords": [
+      "mistake",
+      "Purchase Order",
+      "delivered"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Please note that there is a five-pallet mistake on Purchase Order #419 delivered this morning."
+  },
+  {
+    "id": "M-LAQ-01",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word summary of a warehouse receiving-to-packing workflow covering: [1] receiving and put-away on racks, [2] picking by SKU code, and [3] protective packing.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "At our distribution hub, staff inspect incoming pallets during receiving before completing put-away onto steel racks. Next, workers use barcode scanners to complete accurate picking by SKU code, and finally protective packing prepares every box for safe dispatch."
+  },
+  {
+    "id": "M-LAQ-02",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word safety memo for new warehouse trainees covering: [1] mandatory PPE gear, [2] staying inside marked aisles, and [3] checking forklift zones.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "All warehouse trainees must wear approved PPE, including safety boots and high-visibility vests, before entering storage zones. Please walk strictly inside marked pedestrian aisles and watch carefully for moving forklifts near loading bays at all times."
+  },
+  {
+    "id": "M-LAQ-03",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word customer message explaining e-commerce order processing covering: [1] missing the 4:00 PM cut-off time, [2] next business day dispatch, and [3] tracking number and POD.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Because your online order arrived after our 4:00 PM cut-off time, processing begins on the next business day. Our fulfillment center will ship out your parcel tomorrow morning, send a tracking number, and capture digital Proof of Delivery."
+  },
+  {
+    "id": "M-LAQ-04",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word operations note explaining fulfillment documents covering: [1] buyer Purchase Order (PO), [2] Advance Shipping Notice (ASN), and [3] signed Proof of Delivery (POD).",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Every smooth B2B shipment begins when the buyer issues an approved Purchase Order confirming item quantities. Before the van arrives, EDI sends an Advance Shipping Notice, and upon final handover the driver collects a signed Proof of Delivery."
+  },
+  {
+    "id": "M-LAQ-05",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Draft a 30–40 word airway dispatch confirmation message for a buyer covering: [1] Order #812 departure notice, [2] Air Waybill reference number, and [3] Wednesday ETA with polite closing.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "We are writing to confirm that Order #812 has been dispatched today from Riyadh Airport. Your Air Waybill tracking number is AWB-9921, with an estimated time of arrival on Wednesday afternoon. Please contact us with any questions."
+  },
+  {
+    "id": "M-LAQ-06",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word transport justification comparing air freight and sea freight covering: [1] speed comparison for urgent electronics, [2] cost difference, and [3] recommended choice.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Although sea freight is significantly cheaper than air transport for heavy containers, ocean vessels travel too slowly for urgent microchips. Air freight is the fastest and safest option, so we recommend booking an Air Waybill flight tonight."
+  },
+  {
+    "id": "M-LAQ-07",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word loading dock SOP explaining cargo protection covering: [1] placing wheel chocks at the dock, [2] adding dunnage between crates, and [3] securing pallets with lashing.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Before forklift loading begins at the loading dock, drivers must place wheel chocks firmly against rear tires. Inside the container, fragile crates are padded with dunnage and secured tightly with heavy lashing straps to prevent transit damage."
+  },
+  {
+    "id": "M-LAQ-08",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word inventory audit paragraph covering: [1] causes of recent shrinkage or stock-outs, [2] introducing weekly cycle counting, and [3] keeping safety stock under FIFO.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Inaccurate shelf records and damaged cartons caused costly inventory shrinkage and frustrating customer stock-outs last quarter. To restore WMS accuracy, our team will run weekly cycle counting while maintaining buffer safety stock rotated strictly under FIFO rules."
+  },
+  {
+    "id": "M-LAQ-09",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word supplier inquiry email covering: [1] Request for Quotation (RFQ) for 300 pallets, [2] asking about volume discounts and lead time, and [3] Service Level Agreement standards.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "We are sourcing packaging vendors and would like to submit an RFQ for three hundred plastic pallets. Could you please provide your best volume discount and delivery lead time? All shipments must meet our Service Level Agreement standards."
+  },
+  {
+    "id": "M-LAQ-10",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6&7",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word procurement financial justification for electric forklifts covering: [1] upfront purchase price, [2] lower Total Cost of Ownership (TCO) from energy savings, and [3] two-year ROI.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Although electric forklifts carry a higher initial purchase price than diesel units, they deliver a lower Total Cost of Ownership through reduced maintenance and energy expenditure. Consequently, our warehouse achieves a positive Return on Investment within two years."
+  },
+  {
+    "id": "F-MCQ-01",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which score measures how happy buyers feel about delivery speed and parcel condition?",
+    "options": [
+      "On-time delivery percentage",
+      "Order accuracy percentage",
+      "Customer satisfaction score",
+      "First-call resolution rate"
+    ],
+    "answer": 2,
+    "coaching": "Customer satisfaction score directly captures how pleased buyers feel with the delivery experience.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-02",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why do Riyadh delivery hubs send short rating surveys after each parcel arrives?",
+    "options": [
+      "To update driver pay rates",
+      "To confirm warehouse stock",
+      "To spot weak service areas",
+      "To close old buyer accounts"
+    ],
+    "answer": 2,
+    "coaching": "Post-delivery surveys collect buyer feedback so hubs can find and fix weak service points.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-03",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which service phrase means calling a buyer again later to confirm the issue ended?",
+    "options": [
+      "Put through to billing",
+      "Follow up on the case",
+      "Hold on for the agent",
+      "Call back with a quote"
+    ],
+    "answer": 1,
+    "coaching": "To follow up means checking back later to make sure the customer's problem is fully solved.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-04",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "A buyer asks where Order #640 is right now. Which support task should you run first?",
+    "options": [
+      "Log a billing note",
+      "Send a refund form",
+      "Open a damage claim",
+      "Check live tracking"
+    ],
+    "answer": 3,
+    "coaching": "Checking live tracking immediately tells you the parcel's current location and expected arrival.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-05",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "An upset client reports a short delivery in Dammam. Which polite question gathers key facts?",
+    "options": [
+      "Should I note your next order?",
+      "Which cartons failed to arrive?",
+      "Could we send a weekly catalog?",
+      "Would you prefer a price quote?"
+    ],
+    "answer": 1,
+    "coaching": "Asking which cartons failed to arrive politely collects the exact details needed to fix a short shipment.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-06",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "A scan shows a parcel left the Jeddah hub and is heading to Riyadh. What is its status?",
+    "options": [
+      "Still in transit",
+      "Held at customs",
+      "Pending dispatch",
+      "Out for delivery"
+    ],
+    "answer": 0,
+    "coaching": "In transit means the parcel is actively moving between hubs before final local delivery.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-07",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which formal phone phrase best replaces the casual line: \"Yeah, wait while I look.\"?",
+    "options": [
+      "Hang on while I check it.",
+      "Stay put for a quick sec.",
+      "Wait a sec, I am checking.",
+      "Please hold while I check."
+    ],
+    "answer": 3,
+    "coaching": "Please hold while I check sounds polite, calm, and professional on a business call.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-08",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct first-conditional promise for a client address check call.",
+    "options": [
+      "If you will confirm, vans leave.",
+      "If you confirm, vans will leave.",
+      "If you confirm, vans would leave.",
+      "If you confirmed, vans will go."
+    ],
+    "answer": 1,
+    "coaching": "The first conditional uses present simple after if and will plus the base verb in the result clause.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-09",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Complete the promise: \"If the scanner ___ faulty, our team ___ replace it today.\"",
+    "options": [
+      "is / will",
+      "was / will",
+      "is / would",
+      "will be / will"
+    ],
+    "answer": 0,
+    "coaching": "A real future promise pairs the present simple verb is with will before the base verb replace.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-10",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which formal question checks if a caller needs more help before you end the call?",
+    "options": [
+      "May I help with anything else?",
+      "Will you email the signed form?",
+      "Should I call back next week?",
+      "Could you repeat your zip code?"
+    ],
+    "answer": 0,
+    "coaching": "May I help with anything else is the standard polite closing check for customer service calls.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-11",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct preposition after \"apologize\" in a formal delay message.",
+    "options": [
+      "We apologize to the delay.",
+      "We apologize for the delay.",
+      "We apologize on the delay.",
+      "We apologize at the delay."
+    ],
+    "answer": 1,
+    "coaching": "English uses apologize for before a problem or delay, and apologize to before a person.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-12",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "A buyer refuses a replacement because the trade show already ended. What should you offer?",
+    "options": [
+      "Offer a full refund",
+      "Hold stock for later",
+      "Send a second box",
+      "Book a faster truck"
+    ],
+    "answer": 0,
+    "coaching": "When a replacement arrives too late to be useful, a full refund resolves the order fairly.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-13",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which tone fits best when speaking with a new corporate client in Riyadh?",
+    "options": [
+      "Short and informal",
+      "Polite and formal",
+      "Casual and playful",
+      "Blunt and rushed"
+    ],
+    "answer": 1,
+    "coaching": "A polite and formal tone builds trust and respect with first-time corporate partners.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-14",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which front page of a formal report lists the document name, writer, and reader?",
+    "options": [
+      "Conclusion",
+      "Appendix A",
+      "References",
+      "Title Page"
+    ],
+    "answer": 3,
+    "coaching": "The Title Page identifies the report's name, author, target reader, and submission date.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-15",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which report page lists every main heading beside its exact starting page number?",
+    "options": [
+      "Table of Contents",
+      "Appendix Overview",
+      "Executive Summary",
+      "Reference Section"
+    ],
+    "answer": 0,
+    "coaching": "The Table of Contents maps each report heading to its page number for quick navigation.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-16",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "In which report section does a writer study data trends and explain why delays grew?",
+    "options": [
+      "Analysis and Discussion",
+      "Sources and References",
+      "Tables and Appendices",
+      "Summary and Highlights"
+    ],
+    "answer": 0,
+    "coaching": "Analysis and Discussion interprets the findings and explains the reasons behind the data trends.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-17",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Where should writers place long raw warehouse logs that would crowd the main report?",
+    "options": [
+      "In the Conclusion",
+      "In the Appendices",
+      "In the References",
+      "On the Title Page"
+    ],
+    "answer": 1,
+    "coaching": "Appendices hold extra raw tables and supporting logs at the end so the main text stays readable.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-18",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Read: \"This report studies Q2 cold-chain delays in Yanbu.\" Which section starts this way?",
+    "options": [
+      "The Methodology",
+      "The Bibliography",
+      "The Introduction",
+      "The Recommendations"
+    ],
+    "answer": 2,
+    "coaching": "The Introduction states the report's purpose and scope so readers know what the document covers.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-19",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which phrase properly opens a formal complaint email about repeated late pallets?",
+    "options": [
+      "I am writing to complain.",
+      "I attach our new price list.",
+      "Thank you for your quote.",
+      "I am pleased to confirm."
+    ],
+    "answer": 0,
+    "coaching": "I am writing to complain clearly and professionally states the purpose of a formal B2B complaint.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-20",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "A glass display arrives with a sharp split line across the front. How do you log it?",
+    "options": [
+      "Expired product",
+      "Cracked surface",
+      "Dented container",
+      "Leaking package"
+    ],
+    "answer": 1,
+    "coaching": "Cracked describes a sharp fracture line in hard or fragile surfaces like glass displays.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-21",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "In cargo insurance, what regular fee keeps a shipment policy active each year?",
+    "options": [
+      "The policy premium",
+      "The claim payout",
+      "The liability cap",
+      "The deductible fee"
+    ],
+    "answer": 0,
+    "coaching": "The premium is the regular payment a company makes to keep its insurance protection active.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-22",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What amount must the insured shipper pay first before cargo insurance covers the rest?",
+    "options": [
+      "Insurance rebate",
+      "Coverage maximum",
+      "Policy deductible",
+      "Insurance premium"
+    ],
+    "answer": 2,
+    "coaching": "The deductible is the shipper's out-of-pocket share paid before the insurer covers remaining losses.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-23",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which email line belongs in the \"Reassuring\" step after an urgent cold-chain delay?",
+    "options": [
+      "Please confirm the drop-off.",
+      "Thank you for your inquiry.",
+      "Please attach the port scan.",
+      "Rest assured, we are acting."
+    ],
+    "answer": 3,
+    "coaching": "Rest assured, we are acting calms the client by confirming that your team is fixing the crisis.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-24",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which noun in a polite apology means a small unplanned mistake or missed detail?",
+    "options": [
+      "An exemption",
+      "An objection",
+      "An extension",
+      "An oversight"
+    ],
+    "answer": 3,
+    "coaching": "An oversight means an accidental miss or error, making it polite and honest in formal apologies.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-25",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct verb form after \"propose\" when offering a customer fix.",
+    "options": [
+      "We propose sent fresh goods.",
+      "We propose for sending goods.",
+      "We propose sending fresh goods.",
+      "We propose to sending goods."
+    ],
+    "answer": 2,
+    "coaching": "After propose, use the -ing gerund form when suggesting an action to the other party.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-26",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why must dock staff photograph wet cartons before moving damaged pallets at a warehouse?",
+    "options": [
+      "To support insurance claims",
+      "To update staff shift logs",
+      "To schedule forklift checks",
+      "To print new pallet labels"
+    ],
+    "answer": 0,
+    "coaching": "Photos taken before moving cargo provide clear visual proof for an insurance claim.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-27",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which economic figure compares a country's total export value with its total import value?",
+    "options": [
+      "Customs tariff cap",
+      "Balance of trade",
+      "Currency exchange",
+      "Import duty rate"
+    ],
+    "answer": 1,
+    "coaching": "Balance of trade measures the gap between the value of what a country exports and imports.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-28",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which formal treaty lowers tariffs and makes border trade easier between partner states?",
+    "options": [
+      "A Free Trade Agreement",
+      "A port storage tariff",
+      "A strict trade embargo",
+      "A yearly import quota"
+    ],
+    "answer": 0,
+    "coaching": "A Free Trade Agreement reduces tariffs and removes rules that slow trade between partner nations.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-29",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What general term covers tariffs, quotas, and rules that slow cross-border commerce?",
+    "options": [
+      "Global freight routes",
+      "Export packing guides",
+      "Customs port schedules",
+      "Global trade barriers"
+    ],
+    "answer": 3,
+    "coaching": "Trade barriers is the umbrella term for taxes, limits, and rules that restrict imports or exports.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-30",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What official government document is needed before importing restricted medical chemicals?",
+    "options": [
+      "A commercial invoice",
+      "A packing checklist",
+      "An import license",
+      "A bill of lading"
+    ],
+    "answer": 2,
+    "coaching": "Restricted goods require an import license showing government approval before entering the country.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-31",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Complete the sentence: \"Local date farms ___ gift boxes ___ European grocery chains.\"",
+    "options": [
+      "buy / into",
+      "buy / from",
+      "sell / to",
+      "order / to"
+    ],
+    "answer": 2,
+    "coaching": "Farms are the producers moving goods outward to buyers, so sell pairs correctly with to.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-32",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Complete the sentence: \"Our Riyadh bakery hubs ___ organic flour ___ local grain mills.\"",
+    "options": [
+      "buy / from",
+      "send / for",
+      "sell / to",
+      "ship / to"
+    ],
+    "answer": 0,
+    "coaching": "Bakeries are sourcing ingredients from suppliers, so buy pairs correctly with from.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-33",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which verb phrase means swapping crude oil directly for industrial machinery between states?",
+    "options": [
+      "Insure oil in transit",
+      "Trade oil for machines",
+      "Clear oil at customs",
+      "Store oil in tankers"
+    ],
+    "answer": 1,
+    "coaching": "Trade X for Y expresses direct exchange of one product or resource for another.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-34",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why do ZATCA officers check the Packing List against physical cartons at Jeddah Port?",
+    "options": [
+      "To insure sea damage",
+      "To prove cargo title",
+      "To match actual contents",
+      "To set the duty rate"
+    ],
+    "answer": 2,
+    "coaching": "A Packing List details each box's items, counts, and weights so officers can verify the real cargo.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-35",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What happens at the border if an exporter puts the wrong Harmonized System code on papers?",
+    "options": [
+      "Cargo clears with ease",
+      "Duties are waived fast",
+      "Customs holds the load",
+      "Port fees drop sharply"
+    ],
+    "answer": 2,
+    "coaching": "A wrong HS code mismatches tariff classification and causes customs to hold the shipment for review.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-36",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct time word: \"___ signing the Bill of Lading, check all carton counts.\"",
+    "options": [
+      "Unless",
+      "While",
+      "Since",
+      "Before"
+    ],
+    "answer": 3,
+    "coaching": "Before marks the right sequence because counts must be verified prior to signing the carrier receipt.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-37",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct verb: \"As soon as the ship ___, unloading teams will start work.\"",
+    "options": [
+      "had docked",
+      "will dock",
+      "docked",
+      "docks"
+    ],
+    "answer": 3,
+    "coaching": "Future time clauses after as soon as take the present simple tense, not will.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-38",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which trade specialist combines shared ocean cargo and arranges port-to-door bookings?",
+    "options": [
+      "A vessel captain",
+      "A freight forwarder",
+      "A customs inspector",
+      "A warehouse picker"
+    ],
+    "answer": 1,
+    "coaching": "A freight forwarder consolidates shipments and coordinates multimodal transport bookings across borders.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-39",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "How does Machine Learning improve delivery routes after months of real road data?",
+    "options": [
+      "It locks shared invoices",
+      "It learns traffic patterns",
+      "It stores records online",
+      "It tracks cold-room heat"
+    ],
+    "answer": 1,
+    "coaching": "Machine Learning analyzes past road data to spot patterns and predict faster future routes.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-40",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "How does an Automated Guided Vehicle (AGV) differ from an Autonomous Mobile Robot (AMR)?",
+    "options": [
+      "AGVs build live maps",
+      "AGVs dodge live hazards",
+      "AGVs follow fixed paths",
+      "AGVs choose free routes"
+    ],
+    "answer": 2,
+    "coaching": "AGVs travel along fixed floor tracks or wires, while AMRs map rooms and reroute freely.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-41",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which tool is tested for fast last-mile medical drops to remote desert clinics?",
+    "options": [
+      "Autonomous delivery drone",
+      "Automated storage crane",
+      "Digital twin port model",
+      "Guided pallet floor robot"
+    ],
+    "answer": 0,
+    "coaching": "Delivery drones fly over rough terrain to drop urgent light medical parcels in remote sites.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-42",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which software handles charging and task order for fifty warehouse robots at once?",
+    "options": [
+      "Fleet Management System",
+      "Order Tracking Portal",
+      "Customs Filing System",
+      "Supplier Billing System"
+    ],
+    "answer": 0,
+    "coaching": "A Fleet Management System assigns routes, avoids jams, and schedules charging for robot teams.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-43",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which term names huge streams of GPS, scan, and weather records studied for trends?",
+    "options": [
+      "Cloud server rack",
+      "Blockchain ledger",
+      "Big Data analytics",
+      "Digital Twin model"
+    ],
+    "answer": 2,
+    "coaching": "Big Data analytics processes massive fast-moving operational records to uncover useful patterns.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-44",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "What main benefit does Cloud Computing give growing Saudi 3PL logistics firms?",
+    "options": [
+      "Fixed storage capacity",
+      "Slower remote updates",
+      "Higher local server cost",
+      "Flexible online access"
+    ],
+    "answer": 3,
+    "coaching": "Cloud Computing lets growing firms scale storage and reach shared live data from anywhere online.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-45",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Why might smaller Saudi warehouses wait before buying a full fleet of floor robots?",
+    "options": [
+      "Higher bin density",
+      "Faster order picks",
+      "Fewer shelf errors",
+      "High upfront costs"
+    ],
+    "answer": 3,
+    "coaching": "High initial purchase and setup costs are the main barrier delaying automation at smaller hubs.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-46",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct purpose phrase: \"NEOM warehouses use cobots ___ reduce worker strain.\"",
+    "options": [
+      "so that to",
+      "in order to",
+      "in order for",
+      "because of"
+    ],
+    "answer": 1,
+    "coaching": "In order to connects directly to a base verb like reduce to state the purpose of an action.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-47",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Choose the correct sentence describing a past manual habit with \"used to\".",
+    "options": [
+      "Clerks are used to type.",
+      "Clerks used to typing logs.",
+      "Clerks used to type logs.",
+      "Clerks use to type logs."
+    ],
+    "answer": 2,
+    "coaching": "Used to followed by a base verb describes a past habit that has stopped today.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-48",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "In a technical pitch, which signpost cleanly introduces your opening main point?",
+    "options": [
+      "As a result, costs drop.",
+      "For instance, costs drop.",
+      "In conclusion, costs drop.",
+      "First of all, costs drop."
+    ],
+    "answer": 3,
+    "coaching": "First of all clearly signals the beginning of the speaker's first main point.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-49",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which signpost introduces a real Jeddah port example in the middle of a pitch?",
+    "options": [
+      "First of all, waits fell.",
+      "For instance, waits fell.",
+      "To conclude, waits fell.",
+      "In contrast, waits fell."
+    ],
+    "answer": 1,
+    "coaching": "For instance introduces a concrete real-world example that supports a claim.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-MCQ-50",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Which closing part of a pitch tells managers the exact next step to approve?",
+    "options": [
+      "A slide title cover",
+      "A full data appendix",
+      "An opening hook quote",
+      "A clear call to action"
+    ],
+    "answer": 3,
+    "coaching": "A clear call to action tells decision-makers exactly what step to approve after the pitch.",
+    "modelAnswer": ""
+  },
+  {
+    "id": "F-SAQ-01",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain what 'order tracking' accomplishes for logistics customers in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "tracking",
+      "monitors",
+      "updates"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Order tracking monitors live parcel movement so customer service agents give callers accurate delivery updates."
+  },
+  {
+    "id": "F-SAQ-02",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one formal phone sentence (10–20 words) asking a caller to confirm their tracking number.",
+    "coaching": "",
+    "keywords": [
+      "tracking",
+      "number",
+      "status"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Could you please share your ten-digit tracking number so I can check your shipment status?"
+  },
+  {
+    "id": "F-SAQ-03",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one first-conditional sentence (10–20 words) explaining what happens if a delivery van faces heavy traffic.",
+    "coaching": "",
+    "keywords": [
+      "If",
+      "traffic",
+      "will"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "If our delivery van encounters heavy highway traffic, our dispatch system will send an updated ETA."
+  },
+  {
+    "id": "F-SAQ-04",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain what it means to 'escalate' a customer complaint in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "referring",
+      "supervisor",
+      "action"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Escalating a complaint means referring a complex unresolved issue to a senior supervisor for urgent action."
+  },
+  {
+    "id": "F-SAQ-05",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the difference between 'Findings' and 'Recommendations' in a report in one sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Findings",
+      "data",
+      "Recommendations"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Findings present objective workplace data, whereas Recommendations propose practical future actions to solve identified problems."
+  },
+  {
+    "id": "F-SAQ-06",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Describe the difference between 'dented' and 'leaking' cargo containers in one sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "dented",
+      "whereas",
+      "leaking"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "A dented drum has an inward surface hollow, whereas a leaking drum allows liquid to escape."
+  },
+  {
+    "id": "F-SAQ-07",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one formal sentence (10–20 words) apologizing and promising immediate investigation for damaged tiles.",
+    "coaching": "",
+    "keywords": [
+      "apologies",
+      "cracked",
+      "investigation"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Please accept our sincere apologies for the cracked tiles; we will open a carrier investigation immediately."
+  },
+  {
+    "id": "F-SAQ-08",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain why an 'insurance deductible' matters during a cargo claim in one sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "deductible",
+      "pay",
+      "insurer"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "The deductible is the initial loss amount the policyholder must pay before the insurer covers damages."
+  },
+  {
+    "id": "F-SAQ-09",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Define 'import quota' in international trade using one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "quota",
+      "limit",
+      "goods"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "An import quota is a government limit restricting the quantity or value of goods entering annually."
+  },
+  {
+    "id": "F-SAQ-10",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the role of an 'HS Code' during customs clearance in one sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Harmonized",
+      "classifies",
+      "duties"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "A Harmonized System code classifies traded products numerically so customs officers calculate accurate import duties."
+  },
+  {
+    "id": "F-SAQ-11",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one complete sentence (10–20 words) using 'bring in' or 'send out' to describe Saudi trade.",
+    "coaching": "",
+    "keywords": [
+      "send out",
+      "bring in",
+      "ports"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Saudi petrochemical hubs send out industrial polymers to global ports while retailers bring in consumer electronics."
+  },
+  {
+    "id": "F-SAQ-12",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain what a 'Packing List' shows customs officers in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "Packing List",
+      "weight",
+      "counts"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "A Packing List details carton numbers, dimensions, gross weight, and item counts without showing commercial prices."
+  },
+  {
+    "id": "F-SAQ-13",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain the difference between 'AMR' floor robots and 'RPA' software in one sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "AMRs",
+      "floors",
+      "RPA"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "AMRs physically move goods across warehouse floors, whereas RPA software automates repetitive digital office tasks."
+  },
+  {
+    "id": "F-SAQ-14",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Explain how 'IoT sensors' protect cold-chain medicine shipments in one complete sentence (10–20 words).",
+    "coaching": "",
+    "keywords": [
+      "IoT",
+      "sensors",
+      "temperatures"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "Connected IoT sensors monitor live container temperatures and alert managers immediately if cooling units fail."
+  },
+  {
+    "id": "F-SAQ-15",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write one signposted closing sentence (10–20 words) summarizing a warehouse automation presentation.",
+    "coaching": "",
+    "keywords": [
+      "In conclusion",
+      "AI",
+      "robotics"
+    ],
+    "minWords": 6,
+    "targetRange": "1 complete sentence",
+    "modelAnswer": "In conclusion, combining AI demand forecasting with smart robotics reduces picking errors and accelerates daily fulfillment."
+  },
+  {
+    "id": "F-LAQ-01",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word customer service call response for a delayed parcel covering: [1] polite empathy and apology, [2] live tracking explanation, and [3] first-conditional promise if delayed past tonight.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "I understand your frustration and sincerely apologize for this unexpected delivery delay. Our tracking indicates your parcel is currently in transit near Riyadh. If the driver does not arrive by eight tonight, we will refund your shipping fee."
+  },
+  {
+    "id": "F-LAQ-02",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word coaching note contrasting formal and informal phone tones covering: [1] avoiding casual slang with clients, [2] verifying tracking numbers politely, and [3] confirming final resolution.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "On external logistics calls, representatives must maintain a formal tone and avoid casual slang that weakens customer trust. Agents should politely ask callers to confirm tracking numbers, offer clear solutions, and verify that the agreed resolution restores satisfaction."
+  },
+  {
+    "id": "F-LAQ-03",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word Executive Summary for a warehouse delay report covering: [1] WMS data methodology, [2] key 15% delay finding, and [3] recommendation to adopt route optimization software.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Based on three months of WMS dispatch logs, this report analyzes recurring last-mile delays across Jeddah. Our findings show average delivery times rose fifteen percent due to traffic, so we recommend implementing cloud route optimization software immediately."
+  },
+  {
+    "id": "F-LAQ-04",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word formal B2B complaint email to a carrier covering: [1] Shipment #730 arriving with torn and crushed cartons, [2] production delay impact, and [3] request for urgent investigation or replacement.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "We wish to complain formally regarding Shipment #730, which arrived yesterday with six cartons severely crushed and torn. This damage halted our assembly line and caused extra costs, so we request an urgent carrier investigation and full replacement."
+  },
+  {
+    "id": "F-LAQ-05",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word cargo insurance claim notification covering: [1] Policy #CG-208 and leaking chemical drums, [2] attached inspection photos, and [3] request for surveyor review under the deductible.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Under Cargo Policy #CG-208, we are reporting four industrial drums that arrived leaking on Dock 3 today. Please see the attached inspection photos documenting the spill, and advise on next claim steps after applying our policy deductible."
+  },
+  {
+    "id": "F-LAQ-06",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word customs export checklist briefing covering: [1] matching Packing List weights with the Commercial Invoice, [2] attaching the Certificate of Origin, and [3] entering accurate HS Codes.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Before sending out cargo overseas, exporters must confirm that gross weights on the Packing List match the Commercial Invoice. Attaching a signed Certificate of Origin and entering accurate Harmonized System codes ensures fast customs clearance without port holds."
+  },
+  {
+    "id": "F-LAQ-07",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 10",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word international trade briefing explaining barriers and forwarding covering: [1] difference between import quotas and embargoes, [2] Free Trade Agreement benefits, and [3] hiring a freight forwarder.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "While an import quota limits annual cargo volume and an embargo bans trade completely, a Free Trade Agreement reduces customs duties between partner nations. Hiring an experienced freight forwarder helps importers prepare compliant documents and avoid border delays."
+  },
+  {
+    "id": "F-LAQ-08",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word warehouse robotics comparison covering: [1] fixed-path AGVs versus sensor-guided AMRs, [2] robotic arms with end effectors for palletizing, and [3] Fleet Management System coordination.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "Unlike track-bound AGVs, Autonomous Mobile Robots use onboard sensors to navigate busy warehouse aisles independently. Meanwhile, robotic arms equipped with precision end effectors stack heavy cartons, while a central Fleet Management System coordinates charging and picking tasks."
+  },
+  {
+    "id": "F-LAQ-09",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word digital supply chain pitch covering: [1] RPA automating repetitive invoice entry, [2] IoT sensors feeding cloud SaaS dashboards, and [3] blockchain or Digital Twin visibility.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "To begin with, Robotic Process Automation eliminates repetitive invoice typing across back-office teams. Connected IoT sensors stream live cold-chain alerts into cloud SaaS dashboards, while Digital Twins and blockchain ledgers give partners secure end-to-end supply chain visibility."
+  },
+  {
+    "id": "F-LAQ-10",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 11",
+    "page": "",
+    "clo": "",
+    "inference": "L1",
+    "stem": "Write a 30–40 word signposted presentation conclusion on logistics AI covering: [1] AI predictive analytics benefit, [2] addressing installation cost and cybersecurity, and [3] a clear pilot call to action.",
+    "coaching": "",
+    "minWords": 20,
+    "targetRange": "30–40 words (2–3 sentences)",
+    "modelAnswer": "In conclusion, AI predictive analytics cuts stock-outs and speeds up route planning across Saudi hubs. By budgeting for staff training and strong cybersecurity, we reduce adoption risks, so we urge leadership to approve our thirty-day Riyadh pilot."
+  }
+];
