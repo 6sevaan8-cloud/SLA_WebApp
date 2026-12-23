@@ -835,381 +835,381 @@ export const CURRICULUM = {
     "stopWorkCards": [
       {
         "s": "L01",
-        "stmt": "An uncontrolled physical workplace hazard",
+        "stmt": "Workers log every near miss so the supervisor can fix loose straps before anyone gets hurt.",
         "isSafe": true,
-        "why": "Any condition with the potential to cause harm is a Hazard."
+        "why": "Reporting near misses openly without blame lets teams remove hazards before an actual injury happens."
       },
       {
         "s": "L01",
-        "stmt": "A completed medical claim payout",
+        "stmt": "The supervisor tells a new loader to buy his own safety boots at a local shop.",
         "isSafe": false,
-        "why": "STOP WORK — safer: An uncontrolled physical workplace hazard"
+        "why": "Under Saudi HRSD law, employers must supply required PPE free of charge to workers on site."
       },
       {
         "s": "L02",
-        "stmt": "Stop the saw under Red Prohibition rules",
+        "stmt": "The depot lead files signed forklift inspection sheets inside the bay audit binder before shift start.",
         "isSafe": true,
-        "why": "Imminent risk of losing a hand or finger triggers immediate Prohibition stop-work."
+        "why": "Written, signed inspection logs prove legal due diligence during HRSD visits and ISO 45001 audits."
       },
       {
         "s": "L02",
-        "stmt": "Wait fourteen days while staff cut meat",
+        "stmt": "A manager lets a crane keep lifting heavy steel loads after an inspector spots a frayed cable.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Stop the saw under Red Prohibition rules"
+        "why": "Imminent deadly danger requires an immediate stop-work Prohibition Notice, never continued lifting."
       },
       {
         "s": "L03",
-        "stmt": "Psychosocial stress and harassment hazard",
+        "stmt": "The packing crew clears plastic wrap and broken wood slats from walkways right after unloading.",
         "isSafe": true,
-        "why": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
+        "why": "Clean-As-You-Go housekeeping removes slip and trip hazards from busy aisles immediately."
       },
       {
         "s": "L03",
-        "stmt": "Biological mold spore respiratory hazard",
+        "stmt": "Foot traffic shares a narrow blind-corner aisle with reversing forklifts separated only by faded paint.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Psychosocial stress and harassment hazard"
+        "why": "Paint alone cannot stop a vehicle collision; pedestrians need bolted steel barriers and separate routes."
       },
       {
         "s": "L04",
-        "stmt": "Steps One and Two of Risk Assessment",
+        "stmt": "The site trainer pairs each first-week intern with an experienced mentor during floor tours.",
         "isSafe": true,
-        "why": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+        "why": "New trainees are a vulnerable group who need induction, clear limits, and close supervision."
       },
       {
         "s": "L04",
-        "stmt": "Optional marketing steps for ISO logos",
+        "stmt": "A team keeps working on a task scored 20 on the risk matrix until next month's meeting.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Steps One and Two of Risk Assessment"
+        "why": "A score from 15 to 25 is a Critical risk that demands immediate stop-work action before continuing."
       },
       {
         "s": "L05",
-        "stmt": "Score twenty requiring immediate stop-work action",
+        "stmt": "Engineers swap toxic solvent spray glue for a water-based tape sealer on the packing line.",
         "isSafe": true,
-        "why": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+        "why": "Substitution replaces a dangerous chemical with a safer option at the source, beating PPE alone."
       },
       {
         "s": "L05",
-        "stmt": "Score one representing tiny scratch risk",
+        "stmt": "A supervisor removes a broken machine guard and tells staff to wear thicker gloves instead.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Score twenty requiring immediate stop-work action"
+        "why": "PPE is the weakest tier and must never replace a missing engineering guard on moving machinery."
       },
       {
         "s": "R01",
-        "stmt": "Conducting a proactive Job Safety Analysis",
+        "stmt": "The maintenance lead moves steel grinding outdoors away from open chemical drums inside the bay.",
         "isSafe": true,
-        "why": "Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
+        "why": "Relocating hot work removes the ignition source from flammable drums using top-tier elimination."
       },
       {
         "s": "R01",
-        "stmt": "Filing a reactive hospital compensation claim",
+        "stmt": "A shift lead hides a near-miss report so the weekly dashboard shows zero safety alerts.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Conducting a proactive Job Safety Analysis"
+        "why": "Hiding warning events breaks proactive safety culture and leaves serious hazards unfixed."
       },
       {
         "s": "L06",
-        "stmt": "Biological germ and pest workplace hazard",
+        "stmt": "A technician checks his cartridge seal and face-fit record before spraying chemical primer.",
         "isSafe": true,
-        "why": "Rodents, insects, bacteria, and mold are Biological hazards."
+        "why": "Vapour work needs the right cartridge respirator verified with a proper tight face-fit check."
       },
       {
         "s": "L06",
-        "stmt": "Ergonomic bad bending posture hazard",
+        "stmt": "A loader grabs a red water extinguisher to cool sparks inside a burning diesel spill.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Biological germ and pest workplace hazard"
+        "why": "Water sinks under burning fuel and spreads flames fast; fuel fires need foam or CO2."
       },
       {
         "s": "L07",
-        "stmt": "Clean-As-You-Go breach causing trip hazards",
+        "stmt": "The night warden keeps every outward panic-bar exit unlocked and clear of empty pallets.",
         "isSafe": true,
-        "why": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+        "why": "Unblocked outward escape doors let crews leave smoke-filled bays fast during an emergency."
       },
       {
         "s": "L07",
-        "stmt": "Engineering interlock isolating power lines",
+        "stmt": "Cleaners sweep shattered crates away from a forklift crash before anyone photographs the aisle.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Clean-As-You-Go breach causing trip hazards"
+        "why": "Disturbing a crash bay early destroys Position and Parts evidence needed for the 4 P's audit."
       },
       {
         "s": "L08",
-        "stmt": "Multiplies proactive prevention across the entire network",
+        "stmt": "The safety officer speaks with each witness privately and asks what happened step by step.",
         "isSafe": true,
-        "why": "Sharing root-cause fixes prevents sibling warehouses from repeating the accident."
+        "why": "Private open questions gather honest facts without pressure from coworkers or blame."
       },
       {
         "s": "L08",
-        "stmt": "Violates ISO 45001 confidentiality clauses today",
+        "stmt": "A manager closes an accident file with a note telling staff to be more careful next time.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Multiplies proactive prevention across the entire network"
+        "why": "Vague advice ignores the root cause and fails SMART action rules with no owner or deadline."
       },
       {
         "s": "L09",
-        "stmt": "Mandatory sign—Foot and Head PPE Required",
+        "stmt": "The yard lead rotates workers off vibrating grinders every hour and checks shade water breaks.",
         "isSafe": true,
-        "why": "Blue circles mandate required protective behavior/PPE."
+        "why": "Task rotation limits HAVS nerve damage while shade and water reduce summer heat stress."
       },
       {
         "s": "L09",
-        "stmt": "Prohibition sign—No Boots Allowed Indoors",
+        "stmt": "A worker lifts a heavy crate alone with locked knees while twisting toward the side shelf.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Mandatory sign—Foot and Head PPE Required"
+        "why": "Twisting with straight legs puts severe strain on the lower back instead of following LITE lifting."
       },
       {
         "s": "R02",
-        "stmt": "Proactive administrative & welfare heat-stress control",
+        "stmt": "A first aider checks for bay danger first and calls 997 when a colleague stops sweating in heat.",
         "isSafe": true,
-        "why": "Work-rest cycles, shade/AC, and hydration prevent heat illness."
+        "why": "Dry hot skin with confusion signals heat stroke, so checking danger and calling 997 saves lives."
       },
       {
         "s": "R02",
-        "stmt": "HAVS power-tool vibration damping fix",
+        "stmt": "A warehouse clerk props a self-closing fire door open with a pallet wedge during summer shifts.",
         "isSafe": false,
-        "why": "STOP WORK — safer: Proactive administrative & welfare heat-stress control"
+        "why": "Wedge-propped fire doors cannot stop deadly smoke from spreading along escape corridors."
       }
     ],
     "emergencyDrills": [
       {
         "s": "L01",
-        "crisis": "A falling carton brushes past a picker's helmet without causing injury or damage. Log this immediately as:",
+        "crisis": "A broken crate misses a clerk's steel toe boot by inches at Jeddah Port. How should the team log it?",
         "options": [
-          "A high-priority warehouse Near Miss",
-          "A fatal reportable lost-time injury",
-          "An insured direct hospital cost"
+          "Log a Near Miss alert now",
+          "File a lost-time injury claim",
+          "Record a direct hospital bill"
         ],
         "best": 0,
-        "why": "No injury occurred, but high harm potential existed—making it a Near Miss warning."
+        "why": "No injury occurred yet, but the close call warns the team to fix the hazard before harm strikes."
       },
       {
         "s": "L02",
-        "crisis": "At Tabuk Depot, verbal claims that brakes were tested without any logbook entry. What is the right safety answ",
+        "crisis": "An auditor sees a frayed hoist wire scheduled to lift cargo in ten minutes. What notice applies?",
         "options": [
-          "Verbal promises satisfy every ISO auditor",
-          "Unwritten checks fail legal HRSD audit proof",
-          "Written logs are optional for electric trucks"
+          "Send an email reminder next week",
+          "Grant a fourteen-day grace note",
+          "Issue a Prohibition Notice now"
         ],
-        "best": 1,
-        "why": "Without signed written records, legal compliance cannot be proven."
+        "best": 2,
+        "why": "Immediate danger of fatal falling loads triggers a Red Prohibition Notice stopping work at once."
       },
       {
         "s": "L03",
-        "crisis": "At Unpacking Lane 2, discarded cardboard cores and plastic bands left scattered across walkways. What is the r",
+        "crisis": "Loud compressor hum in Riyadh Dry Port drowns out forklift reverse beeps. Which fix stops collisions?",
         "options": [
-          "Substitution upgrade reducing toxic fumes",
-          "Engineering interlock isolating power lines",
-          "Clean-As-You-Go breach causing trip hazards"
+          "Repaint faded yellow floor stripes",
+          "Fit steel guardrails on walkways",
+          "Post louder daily safety reminders"
         ],
-        "best": 2,
-        "why": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
+        "best": 1,
+        "why": "Physical steel barriers separate people from reversing trucks even when noise hides alarms."
       },
       {
         "s": "L04",
-        "crisis": "At Hail Cross-Dock, onboarding eighteen teenage summer interns onto an active sorting floor. What is the right",
+        "crisis": "Two new summer trainees are asked to inspect a high rack without harness gear. What is the first step?",
         "options": [
-          "Treat young interns as a vulnerable group",
-          "Assign interns solo roof skylight repairs",
-          "Skip inductions so interns learn faster"
+          "Stop work and score the risk",
+          "Assign faster buddies next hour",
+          "Ask trainees to climb up slowly"
         ],
         "best": 0,
-        "why": "Young/new trainees lack hazard awareness and need extra supervision."
+        "why": "A high-fall risk involving new workers must be halted immediately and assessed on the 5x5 matrix."
       },
       {
         "s": "L05",
-        "crisis": "At Makkah Fulfillment, writing down significant hazards and controls and sharing them with crews. What is the ",
+        "crisis": "Drivers twice pulled out of Yanbu Dock early while staff were still loading. Which control ranks highest?",
         "options": [
-          "Step One ignoring minor electrical sparks",
-          "Step Four recording significant assessment findings",
-          "Reactive hiding of near-miss reports"
+          "Post larger painted dock warnings",
+          "Hand out orange safety hard hats",
+          "Fit automatic steel wheel locks"
         ],
-        "best": 1,
-        "why": "Step 4 legally records significant findings and controls."
+        "best": 2,
+        "why": "Automatic dock locks are an engineering control that physically stops early truck pull-away."
       },
       {
         "s": "R01",
-        "crisis": "At Sudair Warehouse, high-speed reversing reach trucks sharing narrow corridors. What is the right safety answ",
+        "crisis": "During a Dammam audit, contractors spark steel blades beside open drum lids. Which action comes first?",
         "options": [
-          "Biological bacterial contamination hazard",
-          "Psychosocial overtime burnout hazard",
-          "Physical moving-vehicle workplace hazard"
+          "Schedule toolbox talks next shift",
+          "Halt work and grind outside now",
+          "Give contractors thicker gloves now"
         ],
-        "best": 2,
-        "why": "Moving vehicles, machinery, noise, and electricity are Physical hazards."
+        "best": 1,
+        "why": "Stopping hot work immediately and relocating it outside eliminates the indoor ignition hazard."
       },
       {
         "s": "L06",
-        "crisis": "At E-Commerce Mezzanine, scanners mounted twenty centimeters too high forcing constant shoulder elevation. Wha",
+        "crisis": "A small flame erupts inside a Yanbu pump room electric panel. What must the responder confirm first?",
         "options": [
-          "Ergonomic workstation design hazard",
-          "Chemical acid mist inhalation hazard",
-          "Biological viral infection hazard"
+          "Cut power and check exit",
+          "Open dock doors for fresh air",
+          "Spray water onto live panel"
         ],
         "best": 0,
-        "why": "Poor workstation height causing muscle strain is an Ergonomic hazard."
+        "why": "Isolating power and ensuring an open escape path behind you protects responders before using CO2."
       },
       {
         "s": "L07",
-        "crisis": "At Loading Apron 5, building a raised steel-railed pedestrian bridge over truck lanes. What is the right safet",
+        "crisis": "Smoke fills Corridor B while the roll-call board shows one missing picker. What should the warden do?",
         "options": [
-          "Weakest personal protective footwear tier",
-          "Gold-standard physical vehicle-pedestrian segregation",
-          "Reactive post-crash witness questioning"
+          "Walk back inside to search aisles",
+          "Alert fire crew at roll-call",
+          "Wait quietly until alarms reset"
         ],
         "best": 1,
-        "why": "Physical bridges/barriers completely separate people from trucks."
+        "why": "Never re-enter smoke; report the missing worker's last known bay to trained emergency crews."
       },
       {
         "s": "L08",
-        "crisis": "Scenario (Rescuer Rule): refusing to enter a confined tank where a cleaner just collapsed from unknown fumes w",
+        "crisis": "A loader's glove snags in a belt roller during night shift. Which interview line uncovers real facts?",
         "options": [
-          "Violates employee teamwork duties under HRSD",
-          "Counts as fault-finding witness intimidation today",
-          "Follows Danger-first rule preventing a second fatality"
+          "You ignored the bell, didn't you?",
+          "Did you forget your check today?",
+          "What happened before the jam?"
         ],
         "best": 2,
-        "why": "Entering toxic confined spaces without BA turns rescuers into additional fatalities!"
+        "why": "Neutral open questions let witnesses share system gaps without fear of being blamed."
       },
       {
         "s": "L09",
-        "crisis": "Scenario (ISO Green Sign): green rectangle displaying a white running person arrow toward an exterior door. Wh",
+        "crisis": "A dock helper sweating hard in Dammam feels dizzy and weak, yet stays alert. What should you do?",
         "options": [
-          "Safe Condition sign—Emergency Escape Route",
-          "Prohibition sign—No Running Inside Offices",
-          "Mandatory sign—Sprint Training Required"
+          "Rest in AC and drink fluids",
+          "Finish one last pallet load now",
+          "Wait inside a parked hot truck"
         ],
         "best": 0,
-        "why": "Green signs mark safe escape routes, assembly points, and first aid."
+        "why": "Alert heavy sweating points to heat exhaustion, which improves with shade, rest, and cool fluids."
       },
       {
         "s": "R02",
-        "crisis": "Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slur",
+        "crisis": "A NEOM bay battery charger overheats after its fan seized. Which follow-up fix meets SMART rules?",
         "options": [
-          "Mild thirst—finish unloading two more trailers today",
-          "Medical emergency Heat Stroke—call 997 & cool fast",
-          "Minor wrist pain—apply wrist splint today"
+          "Remind shifts to check fans soon",
+          "Tech checks fans every Friday",
+          "Discuss batteries at next review"
         ],
         "best": 1,
-        "why": "Dry hot skin + confusion = life-threatening Heat Stroke."
+        "why": "A SMART CAPA names a specific task, a responsible owner, and a clear repeat deadline."
       }
     ],
     "gearMatches": [
       {
         "s": "L01",
-        "hazard": "Oil / Fuel fire in a generator bay",
+        "hazard": "New contractor entering a busy Jeddah Port cargo yard",
         "options": [
-          "💧 Water extinguisher",
-          "🧯 Foam / CO2 extinguisher",
-          "🪵 Wooden stick"
+          "🧪 Chemical splash face visor",
+          "🦺 Free hi-vis vest kit",
+          "🎧 Rated noise ear defenders"
         ],
         "best": 1,
-        "why": "NEVER use water on oil/fuel fires — use Foam or CO2!"
+        "why": "Under HRSD rules, employers must provide free site PPE such as hi-vis vests and helmets."
       },
       {
         "s": "L02",
-        "hazard": "Electrical panel sparking in Riyadh hub",
+        "hazard": "Red Prohibition Notice issued on a damaged dock crane",
         "options": [
-          "💧 Water hose",
-          "🧯 CO2 extinguisher",
-          "🧻 Wet cloth"
+          "🟢 Green first-aid bay sign",
+          "🔵 Blue earmuff rule sign",
+          "🔒 Red lockout padlock tag"
         ],
-        "best": 1,
-        "why": "CO2 is safe on live electrical fires (no water!)."
+        "best": 2,
+        "why": "A lockout padlock and tag physically isolate unsafe gear so nobody restarts it before repair."
       },
       {
         "s": "L03",
-        "hazard": "Loud grinding noise over 85 dB all shift",
+        "hazard": "Pedestrians crossing a heavy forklift lane in Riyadh",
         "options": [
-          "🦺 High-visibility safety vest",
-          "🎧 Hearing protection (earplugs)",
-          "🧤 Chemical safety work gloves"
+          "🚧 Bolted steel barrier rail",
+          "🧤 Heavy leather work gloves",
+          "😷 Disposable paper dust mask"
         ],
-        "best": 1,
-        "why": "Earplugs/muffs protect hearing from loud machines."
+        "best": 0,
+        "why": "Bolted steel guardrails provide real physical segregation between people and moving forklifts."
       },
       {
         "s": "L04",
-        "hazard": "Forklift traffic crossing a walkway",
+        "hazard": "Scoring urgent dock hazards before the morning shift",
         "options": [
-          "📋 Safety memo on board",
-          "🚧 Guardrail and marked crossing",
-          "🧤 Heavy grip work gloves"
+          "📢 Emergency deck warning horn",
+          "📊 Printed 5x5 risk matrix",
+          "🧹 Wide floor push broom"
         ],
         "best": 1,
-        "why": "Physical barriers separate people from moving forklifts!"
+        "why": "A 5x5 matrix pairs Likelihood and Severity so teams prioritize Critical 15-25 risks first."
       },
       {
         "s": "L05",
-        "hazard": "Worker lifting a 25 kg box off the floor",
+        "hazard": "Toxic spray fumes inside an enclosed Dammam packing bay",
         "options": [
-          "Bend knees, keep back straight",
-          "Twist fast with straight legs",
-          "Carry 2 boxes at once"
+          "💨 Local exhaust hood vent",
+          "🟡 Caution wet-floor cone sign",
+          "🪖 Hard impact safety helmet"
         ],
         "best": 0,
-        "why": "Safe lifting protects your lower back."
+        "why": "Engineering extraction removes fumes at the source, which is stronger than PPE or signs."
       },
       {
         "s": "R01",
-        "hazard": "Pallet stacked 4 boxes high leaning sideways",
+        "hazard": "Unmarked diesel leak spreading beside an active aisle",
         "options": [
-          "Leave it until tomorrow",
-          "🛑 Stop work & re-stack safely",
-          "Push it with your shoulder"
+          "🔵 Blue eye-gear wall sign",
+          "🎧 Noise-rated safety muffs",
+          "🧽 Spill kit with cones"
         ],
-        "best": 1,
-        "why": "A leaning pallet can fall and injure someone badly."
+        "best": 2,
+        "why": "Spill absorbents and barrier cones contain the hazard fast before a slip or fire occurs."
       },
       {
         "s": "L06",
-        "hazard": "Oil / Fuel fire in a generator bay",
+        "hazard": "Burning solvent oil drum inside an outdoor loading pad",
         "options": [
-          "💧 Water extinguisher",
-          "🧯 Foam / CO2 extinguisher",
-          "🪵 Wooden stick"
+          "💧 Red water fire extinguisher",
+          "🧯 Cream foam cylinder",
+          "🔌 High-voltage rubber mat"
         ],
         "best": 1,
-        "why": "NEVER use water on oil/fuel fires — use Foam or CO2!"
+        "why": "Cream-label foam smothers flammable liquid fires safely, whereas water spreads burning fuel."
       },
       {
         "s": "L07",
-        "hazard": "Electrical panel sparking in Riyadh hub",
+        "hazard": "Preserving skid marks and broken parts after a bay crash",
         "options": [
-          "💧 Water hose",
-          "🧯 CO2 extinguisher",
-          "🧻 Wet cloth"
+          "🚧 Barrier tape & camera",
+          "🧯 Dry powder fire extinguisher",
+          "🎧 Rated noise shield headset"
         ],
-        "best": 1,
-        "why": "CO2 is safe on live electrical fires (no water!)."
+        "best": 0,
+        "why": "Barrier tape cordons the bay while photos lock in Position evidence for the 4 P's review."
       },
       {
         "s": "L08",
-        "hazard": "Loud grinding noise over 85 dB all shift",
+        "hazard": "Documenting root causes during a post-incident debrief",
         "options": [
-          "🦺 High-visibility safety vest",
-          "🎧 Hearing protection (earplugs)",
-          "🧤 Chemical safety work gloves"
+          "🩹 Sterile wound dressing pack",
+          "📝 5-Whys CAPA log sheet",
+          "🦺 Orange mesh safety vest"
         ],
         "best": 1,
-        "why": "Earplugs/muffs protect hearing from loud machines."
+        "why": "A structured 5-Whys CAPA sheet traces system failures and tracks owner deadlines."
       },
       {
         "s": "L09",
-        "hazard": "Forklift traffic crossing a walkway",
+        "hazard": "Continuous 92 dB hammer-drill noise in Yanbu repair bay",
         "options": [
-          "📋 Safety memo on board",
-          "🚧 Guardrail and marked crossing",
-          "🧤 Heavy grip work gloves"
+          "🧪 Chemical splash goggles",
+          "🥾 Steel-toe safety work boots",
+          "🎧 Rated hearing muff set"
         ],
-        "best": 1,
-        "why": "Physical barriers separate people from moving forklifts!"
+        "best": 2,
+        "why": "Noise at or above 85 dB damages hearing permanently and requires rated ear protection."
       },
       {
         "s": "R02",
-        "hazard": "Worker lifting a 25 kg box off the floor",
+        "hazard": "Unconscious worker found not breathing at a cooling bay",
         "options": [
-          "Bend knees, keep back straight",
-          "Twist fast with straight legs",
-          "Carry 2 boxes at once"
+          "⚡ AED kit with pads",
+          "🧯 CO2 horn fire cylinder",
+          "😷 Organic vapor mask kit"
         ],
         "best": 0,
-        "why": "Safe lifting protects your lower back."
+        "why": "Absent normal breathing requires immediate CPR and an automated defibrillator under DRSABCD."
       }
     ]
   },
@@ -1308,29 +1308,29 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "An uncontrolled physical workplace hazard",
+              "text": "A forklift driver logs a loose rack bolt before it drops onto a lane.",
               "bin": 0,
-              "why": "Safe — Any condition with the potential to cause harm is a Hazard."
+              "why": "Safe — Reporting a Near Miss early fixes the hazard before anyone gets hurt."
             },
             {
-              "text": "An insured direct hospital cost",
+              "text": "A depot charges new loaders 250 SAR to buy their own steel-toe boots.",
               "bin": 1,
-              "why": "STOP WORK — No injury occurred, but high harm potential existed—making it a Near Miss warning."
+              "why": "STOP WORK — Saudi HRSD law requires employers to give all staff free safe PPE."
             },
             {
-              "text": "Staff report small near misses before injuries happen",
-              "bin": 0,
-              "why": "Safe — When workers aren't punished for honest reporting, near misses get fixed early."
-            },
-            {
-              "text": "The visitor buys helmets at retail shops",
+              "text": "A packer tapes down a safety button so the wrapping machine runs faster.",
               "bin": 1,
-              "why": "STOP WORK — Employers hold legal duty of care for staff, contractors, and visitors on site."
+              "why": "STOP WORK — Workers must never disable machine guards or safety switches on shift."
             },
             {
-              "text": "Emergency clinic stitches for the injured driver",
+              "text": "The manager tracks bay downtime and late penalties after a pallet crash.",
               "bin": 0,
-              "why": "Safe — Medical bills directly tied to the injury are visible insured Direct Costs."
+              "why": "Safe — Counting hidden Indirect Costs shows the real price under the Cost Iceberg."
+            },
+            {
+              "text": "A supervisor punishes a clerk who reported a spilled drum with no injury.",
+              "bin": 1,
+              "why": "STOP WORK — Blaming honest reports stops workers from sharing near misses on time."
             }
           ]
         }
@@ -1392,7 +1392,7 @@ export const CURRICULUM = {
               "Our client contract charges a 25,000 SAR penalty if cold-chain trucks depart more than 4 hours late.",
               "HRSD fined the depot 15,000 SAR because no pre-shift safety inspection was logged."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Here are the insured bills and hidden penalty fees from the Bay 2 crash.",
             "verifyPrompt": "A cracked pallet edge sticks out into Aisle 3 before any worker walks past it. How should a team classify it?",
             "verifyOptions": [
               "A physical workplace hazard",
@@ -1415,7 +1415,7 @@ export const CURRICULUM = {
               "Three workers saw the loose wheel nut two days earlier as a Near Miss, but feared being blamed.",
               "Hiring and training a temporary certified forklift driver will cost 8,000 SAR this week."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "On the floor, Bay 2 stopped for nine hours after that wheel nut warning.",
             "verifyPrompt": "A loose strap snaps near a loader's face at Yanbu Hub, leaving zero injury and zero damage. What is this event?",
             "verifyOptions": [
               "A direct insured clinic loss",
@@ -1432,12 +1432,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L01 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Check if that cost is Direct or Indirect, and spot any HRSD duty gap.",
             "verifyPrompt": "In a cold-store hub, management supplies safe racking while staff wear issued coats and report loose bolts. What HRSD principle fits?",
             "verifyOptions": [
               "Unpaid contractor shift rule",
@@ -1459,7 +1459,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us add up both cost lists and agree on three key lessons.",
             "verifyPrompt": "After a rack scrape halts loading at Jeddah Port, which expense sits below the Cost Iceberg waterline?",
             "verifyOptions": [
               "First-aid dressing for a cut",
@@ -1763,33 +1763,33 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Zone 1",
-              "text": "Wait fourteen days while staff cut meat",
+              "text": "Crane 3 has a torn steel cable, so the lead gives a 14-day repair note and keeps lifting.",
               "isError": true,
-              "fix": "Safe control: \"Stop the saw under Red Prohibition rules\""
+              "fix": "Safe control: Issue a Red Prohibition Notice and halt lifting right away for immediate danger."
             },
             {
               "label": "Zone 2",
-              "text": "Unwritten checks fail legal HRSD audit proof",
+              "text": "The Riyadh hub posts signed safety goals and reviews monthly KPI audits in PDCA meetings.",
               "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "fix": "Safe practice — Reviewing audits in the Check and Act stages drives steady ISO 45001 gains."
             },
             {
               "label": "Zone 3",
-              "text": "Guarantees zero hazards exist inside buildings",
+              "text": "Two new dock workers say they learned brake checks verbally, with nothing signed in the folder.",
               "isError": true,
-              "fix": "Safe control: \"Provides a structured global SMS framework\""
+              "fix": "Safe control: Log signed training sheets and inspection dates to prove due diligence to HRSD."
             },
             {
               "label": "Zone 4",
-              "text": "Maintains clear written ISO 45001 proof for audits",
+              "text": "An auditor puts an outdated binder label on a Yellow Improvement Notice with a ten-day fix date.",
               "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "fix": "Safe practice — Paperwork gaps with no instant physical danger fit a Yellow Improvement Notice."
             },
             {
               "label": "Zone 5",
-              "text": "Exempts depots from Saudi ministry visits",
+              "text": "The manager skips quarterly management reviews because zero injuries happened this spring.",
               "isError": true,
-              "fix": "Safe control: \"Strengthens workforce competence and local compliance\""
+              "fix": "Safe control: Run every PDCA Check and Act review to spot weak controls before injuries start."
             }
           ]
         }
@@ -1851,7 +1851,7 @@ export const CURRICULUM = {
               "Rule 2: Administrative paperwork gaps without immediate physical danger receive a 14-day Yellow Improvement Notice.",
               "Audit Finding: Crane #2 has no signed load-test certificate on file, and its steel hoist cable has 40% snapped wires."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Show me the signed load certificate and audit proof for Crane 2 today.",
             "verifyPrompt": "What main benefit does ISO 45001 give a warehouse network across Riyadh and Dammam?",
             "verifyOptions": [
               "Cancels national labor inspections",
@@ -1874,7 +1874,7 @@ export const CURRICULUM = {
               "Crane #1 passed its load test last week and its signed certificate sits in Desk Drawer B.",
               "Ten new night-shift loaders completed fire training yesterday, but the attendance sheet wasn't filed yet."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Crane 2 lifts in twenty minutes, and Crane 1 already passed its load test.",
             "verifyPrompt": "A safety lead compares monthly slip totals against last year's target. Which PDCA step is this task?",
             "verifyOptions": [
               "The Plan policy setting",
@@ -1891,12 +1891,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L02 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Match each finding to a Red Prohibition Notice or Yellow Improvement Notice.",
             "verifyPrompt": "An inspector notes two torn floor signs with low danger and gives twenty-one days to fix them. What notice fits?",
             "verifyOptions": [
               "Yellow improvement notice",
@@ -1918,7 +1918,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us list which crane stops right now and which records need filing.",
             "verifyPrompt": "During an audit, a supervisor claims weekly ladder checks happen, but no sheet is signed. What does the auditor conclude?",
             "verifyOptions": [
               "Oral claims prove safe work",
@@ -2217,14 +2217,14 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "order",
-          "title": "5-Step Risk Assessment Order (L03)",
+          "title": "Job Safety Analysis (JSA) 5-Step Order (L03)",
           "prompt": "Tap the 5 safety steps in exact order (1 to 5):",
           "steps": [
-            "1. Spot the hazard in the warehouse zone.",
-            "2. Check who could be hurt and how badly.",
-            "3. Score the risk (Likelihood x Severity).",
-            "4. Put the strongest safe control in place.",
-            "5. Review the control after work starts."
+            "1. Pick the warehouse job and break it into clear short tasks.",
+            "2. Spot every hazard hidden inside each task before work begins.",
+            "3. Check the hazard category and nearby forklift traffic risks.",
+            "4. Set clear safe controls such as barriers and Clean-As-You-Go rules.",
+            "5. Brief the shift crew and review the plan before starting work."
           ]
         }
       },
@@ -2285,7 +2285,7 @@ export const CURRICULUM = {
               "Drivers reverse with audible alarms, but packaging compressor noise reaches 86 dB so pedestrians rarely hear beeps.",
               "We have 24 meters of bolt-down steel guardrail available in Maintenance Bay C."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Eighteen forklifts cross North Aisle each morning, and we have steel guardrails ready.",
             "verifyPrompt": "A team lists each step of changing a forklift tire, spots pinch points, and picks controls before starting. What is this tool?",
             "verifyOptions": [
               "A reactive loss register",
@@ -2308,7 +2308,7 @@ export const CURRICULUM = {
               "Loose plastic pallet straps from unpacking regularly blow onto North Aisle, causing three trip near-misses last week.",
               "East Corridor connects the packing benches directly to the canteen without crossing any forklift bay, though boxes currently block it."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Forty packers cross North Aisle at 07:30, and straps often litter the floor.",
             "verifyPrompt": "Open drums of strong degreaser release stinging fumes inside a packing room at Khobar Depot. Which hazard class applies?",
             "verifyOptions": [
               "A chemical exposure hazard",
@@ -2325,12 +2325,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L03 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Check that our plan names the hazard class and separates people from trucks.",
             "verifyPrompt": "Pickers reach high above shoulder level four hundred times per shift to scan parcels. Which hazard class is this?",
             "verifyOptions": [
               "A biological germ hazard",
@@ -2352,7 +2352,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us map the safest walking route and agree on three JSA actions.",
             "verifyPrompt": "Stretch-film scraps and broken wood strips pile up next to Packing Table 4. Which habit prevents trips right away?",
             "verifyOptions": [
               "Waiting for Friday cleaners",
@@ -2655,29 +2655,29 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each site safety claim:",
           "cards": [
             {
-              "claim": "In L04: \"Steps One and Two of Risk Assessment\"",
+              "claim": "A first-day temp worker and a visiting supplier need extra care in Step 2 of a risk check.",
               "isFact": true,
-              "why": "FACT: Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
+              "why": "FACT: Vulnerable groups like new trainees and visitors do not know site hazards yet."
             },
             {
-              "claim": "In L04: \"Skip inductions so interns learn faster\"",
+              "claim": "A 5×5 matrix score of 16 can stay open until next quarter if staff promise to walk slowly.",
               "isFact": false,
-              "why": "MYTH: Safe rule is \"Treat young interns as a vulnerable group\". Young/new trainees lack hazard awareness and need extra supervision."
+              "why": "MYTH: Scores from 15 to 25 are Critical risks and need immediate stop-work action."
             },
             {
-              "claim": "In L04: \"Score four inside medium scheduled risk\"",
+              "claim": "After installing a new conveyor belt in Dammam, supervisors must repeat and update the risk assessment.",
               "isFact": true,
-              "why": "FACT: 2 × 2 = 4 (Medium/Low scheduled control band)."
+              "why": "FACT: Step 5 requires a fresh review whenever new machines or layout changes arrive."
             },
             {
-              "claim": "In L04: \"Score one representing tiny scratch risk\"",
+              "claim": "Risk assessments stay effective as spoken agreements without writing down controls for night shifts.",
               "isFact": false,
-              "why": "MYTH: Safe rule is \"Score twenty requiring immediate stop-work action\". 5 × 4 = 20 (Critical 15–25 Stop-Work band)."
+              "why": "MYTH: Step 4 requires written records so every shift follows the same safety controls."
             },
             {
-              "claim": "In L04: \"Step Four recording significant assessment findings\"",
+              "claim": "When Likelihood is 2 and Severity is 5, the final risk score sits in the High 8–12 band.",
               "isFact": true,
-              "why": "FACT: Step 4 legally records significant findings and controls."
+              "why": "FACT: Multiplying 2 by 5 gives 10, so crews must fix High risks before routine low scores."
             }
           ]
         }
@@ -2739,7 +2739,7 @@ export const CURRICULUM = {
               "Task Y (Label Printer Jam): Severity = 1 (Minor paper cut).",
               "Task Z (High-Bay Ladder Stock Check): Severity = 5 (Fatal 6-meter fall)."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I hold the Severity ratings from 1 to 5 for Tasks X, Y, and Z.",
             "verifyPrompt": "An assessor walks a fuel bay, lists every leak source, and names drivers, cleaners, and guests nearby. Which steps are complete?",
             "verifyOptions": [
               "Steps three and four",
@@ -2762,7 +2762,7 @@ export const CURRICULUM = {
               "Task Y happens daily at the desk, so Likelihood = 4.",
               "Task Z was just assigned to two first-day temporary trainees with no harness, making fall Likelihood = 4!"
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I can share how often each job runs and which trainees are exposed.",
             "verifyPrompt": "Which worker group requires closer checks during Step 2 because they often lack site experience?",
             "verifyOptions": [
               "Senior licensed riggers",
@@ -2779,12 +2779,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L04 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Multiply Likelihood by Severity carefully and flag any vulnerable worker risk.",
             "verifyPrompt": "An assessor rates a low step slip at Likelihood 2 and Severity 3 using the five-by-five chart. What result applies?",
             "verifyOptions": [
               "Score six, medium band",
@@ -2806,7 +2806,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us rank all three tasks from Critical to Low and act on the top one.",
             "verifyPrompt": "Why must a depot with five or more staff save signed copies of its main risk-assessment findings?",
             "verifyOptions": [
               "To skip future inspections",
@@ -3117,11 +3117,11 @@ export const CURRICULUM = {
           "title": "Hierarchy of Control: Strongest → Last (L05)",
           "prompt": "Tap the 5 safety steps in exact order (1 to 5):",
           "steps": [
-            "1. Eliminate — remove the hazard completely.",
-            "2. Substitute — swap to a safer material or tool.",
-            "3. Engineering — add guards, barriers, or rails.",
-            "4. Admin — add signs, training, and safe rules.",
-            "5. PPE — wear helmets, vests, gloves, or masks."
+            "1. Eliminate: Remove the dangerous job or chemical completely from the bay.",
+            "2. Substitute: Swap the toxic spray or diesel truck for a safer option.",
+            "3. Engineering: Install fixed guards, dock locks, or fresh air vents.",
+            "4. Admin: Use training, work permits, signs, and shift rotation rules.",
+            "5. PPE: Give helmets, gloves, or masks as the last line of protection."
           ]
         }
       },
@@ -3182,7 +3182,7 @@ export const CURRICULUM = {
               "Option 2: Install automatic magnetic dock-lock barriers that trap truck wheels until loading finishes (Cost: 9,000 SAR).",
               "Option 3: Buy 50 vapour respirators (Cost: 4,000 SAR, requires monthly cartridge & face-fit checks)."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Here are three control options and prices, from tape sealer to respirators.",
             "verifyPrompt": "A warehouse removes a manual high-shelf task by storing heavy drums only on ground pallets. Which tier is this?",
             "verifyOptions": [
               "Tier 1, hazard elimination",
@@ -3205,7 +3205,7 @@ export const CURRICULUM = {
               "In summer heat (44°C), half the loaders have full beards—meaning tight vapour respirators fail face-fit seals and get pulled down!",
               "Last month two highway drivers pulled away from the dock early while a pallet jack was still half-inside the trailer."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Our budget is 15,000 SAR, and masks fail quickly in 44°C summer heat.",
             "verifyPrompt": "At Abha Yard, painters stop using toxic lead primer and switch to low-fume water paint. Which control tier applies?",
             "verifyOptions": [
               "Tier 5, dust respirator PPE",
@@ -3222,12 +3222,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L05 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Check if we picked stronger Hierarchy tiers before settling for PPE masks.",
             "verifyPrompt": "Engineers mount fume-capture hoods right over battery-charging tables at Sudair Hub. Which tier is used?",
             "verifyOptions": [
               "Tier 4, admin poster rule",
@@ -3249,7 +3249,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us spend the 15,000 SAR wisely and state why each tier works.",
             "verifyPrompt": "A cold-store adds twenty-minute warm-up breaks and job rotation charts for order pickers. Which tier is this?",
             "verifyOptions": [
               "Tier 1, cold elimination",
@@ -3556,29 +3556,29 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Conducting a proactive Job Safety Analysis",
-              "bin": 0,
-              "why": "Safe — Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
-            },
-            {
-              "text": "Psychosocial overtime burnout hazard",
+              "text": "Workers cross a busy Yanbu forklift lane guarded only by faded yellow floor paint.",
               "bin": 1,
-              "why": "STOP WORK — Moving vehicles, machinery, noise, and electricity are Physical hazards."
+              "why": "STOP WORK — Paint alone fails; install bolted steel barriers to separate people and trucks."
             },
             {
-              "text": "Chemical flammable and toxic vapor hazard",
+              "text": "A safety team swaps a harsh floor cleaner for a mild water-based soap during weekly audits.",
               "bin": 0,
-              "why": "Safe — Flammable/toxic solvent vapors are Chemical hazards."
+              "why": "Safe — Substitution removes the toxic hazard near the top of the Hierarchy of Control."
             },
             {
-              "text": "Ergonomic bad bending posture hazard",
+              "text": "A crew hands out dust masks instead of fixing an unguarded metal saw blade.",
               "bin": 1,
-              "why": "STOP WORK — Rodents, insects, bacteria, and mold are Biological hazards."
+              "why": "STOP WORK — PPE is the last tier and never replaces an Engineering machine guard."
             },
             {
-              "text": "Ergonomic workstation design hazard",
+              "text": "An inspector stops a welder working above open fuel barrels with an immediate Red Notice.",
               "bin": 0,
-              "why": "Safe — Poor workstation height causing muscle strain is an Ergonomic hazard."
+              "why": "Safe — Deadly right-now danger calls for a Red Prohibition Notice right away."
+            },
+            {
+              "text": "A warehouse skips checking a night-shift newcomer on a task rated 4 times 5 on the matrix.",
+              "bin": 1,
+              "why": "STOP WORK — A score of 20 is Critical, and new staff are vulnerable and need close checks."
             }
           ]
         }
@@ -3640,7 +3640,7 @@ export const CURRICULUM = {
               "Breach 2: A maintenance contractor is grinding steel sparks right beside open cardboard chemical drums (L=4, S=5).",
               "Question: Ask the HSE Manager which notice applies to Breach 2 and which Hierarchy tier solves Breach 1."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I found faded lanes in Aisle 3 and hot sparks beside open chemical drums.",
             "verifyPrompt": "Three empty crates drop beside a loading bay at Al-Kharj without hurting staff. Why must managers still log it?",
             "verifyOptions": [
               "To raise direct medical bills",
@@ -3663,7 +3663,7 @@ export const CURRICULUM = {
               "You have a blank Permit-to-Work folder and fireproof welding screens, OR an empty outdoor maintenance yard 15m away.",
               "Remember: relocating grinding outdoors eliminates indoor drum ignition completely!"
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "We have bolted steel barriers in stock and an empty outdoor yard for grinding.",
             "verifyPrompt": "After a conveyor jam hurts an operator, which cost is an uninsured indirect loss for the depot?",
             "verifyOptions": [
               "Paid ambulance transport fee",
@@ -3680,12 +3680,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's R01 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Confirm the risk score, the exact HRSD notice, and the strongest control tier.",
             "verifyPrompt": "A site earns ISO 45001 approval in Medina. Does it still have to obey Saudi HRSD safety checks?",
             "verifyOptions": [
               "Yes, both duties apply daily",
@@ -3707,7 +3707,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us deliver a clear three-point defense covering both inspection breaches.",
             "verifyPrompt": "Quarterly audits show dock mirror blind spots cause bumps, so managers fit convex mirrors right away. Which PDCA link is this?",
             "verifyOptions": [
               "Plan goals into Do posters",
@@ -4016,33 +4016,33 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Zone 1",
-              "text": "Ergonomic bad bending posture hazard",
+              "text": "A painter in Jeddah sprays strong chemical primer while wearing a cheap paper dust mask.",
               "isError": true,
-              "fix": "Safe control: \"Biological germ and pest workplace hazard\""
+              "fix": "Safe control: Use an organic-vapour respirator matched to chemical fumes, not a dust mask."
             },
             {
               "label": "Zone 2",
-              "text": "Ergonomic workstation design hazard",
+              "text": "Workers store dry wood pallets beside a Red Water cylinder with a clear path behind it.",
               "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "fix": "Safe practice — Red Water suits Class A wood and paper solids with a safe escape route."
             },
             {
               "label": "Zone 3",
-              "text": "Biological mold spore respiratory hazard",
+              "text": "A dock crew places a Cream Foam unit next to a high-voltage transformer room for spark fires.",
               "isError": true,
-              "fix": "Safe control: \"Psychosocial stress and harassment hazard\""
+              "fix": "Safe control: Place a Black CO2 extinguisher for live electrical panels so no water conducts power."
             },
             {
               "label": "Zone 4",
-              "text": "Clean-As-You-Go breach causing trip hazards",
-              "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "text": "A bearded mechanic skips mask seal testing before entering a misty solvent paint booth.",
+              "isError": true,
+              "fix": "Safe control: Run an individual Face-Fit check so gaps or hair never let fumes leak inside."
             },
             {
               "label": "Zone 5",
-              "text": "Weakest personal protective footwear tier",
-              "isError": true,
-              "fix": "Safe control: \"Gold-standard physical vehicle-pedestrian segregation\""
+              "text": "A trainee fights a small bin fire using PASS: pull pin, aim low, squeeze, and sweep side to side.",
+              "isError": false,
+              "fix": "Safe practice — PASS controls small early fires while keeping your back toward a clear exit."
             }
           ]
         }
@@ -4104,7 +4104,7 @@ export const CURRICULUM = {
               "Warning 1: Black CO2 suffocates sparks on live electrical circuits with zero mess, but dissipates fast outdoors in wind.",
               "Warning 2: Paper N95 dust masks block wood dust, NOT solvent paint vapors (which require organic-vapor cartridges)."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I brought Red Water, Cream Foam, and Black CO2 cylinders plus filter specs.",
             "verifyPrompt": "A picker cuts steel straps under heavy snap tension at Hofuf Hub. Which targeted PPE matches this risk?",
             "verifyOptions": [
               "Light cotton parcel gloves",
@@ -4127,7 +4127,7 @@ export const CURRICULUM = {
               "Bay B houses the 400V automated sorter control panels and barcode servers.",
               "Bay C is an outdoor diesel refueling pad where two mechanics also spray solvent rust-primer wearing paper dust masks!"
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Bay A holds dry wood, Bay B has live 400V panels, and Bay C fuels diesel.",
             "verifyPrompt": "When must a tight-fitting respirator user complete a fresh Face-Fit test?",
             "verifyOptions": [
               "After weight shift or new mask",
@@ -4144,12 +4144,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L06 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Check every bay's fuel class and verify the masks match solvent vapors.",
             "verifyPrompt": "A thick fire blanket covers burning cooking grease in the canteen kitchen. Which triangle side does it remove?",
             "verifyOptions": [
               "Heat via cold water spray",
@@ -4171,7 +4171,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us assign each cylinder to its right bay and upgrade the Bay C masks.",
             "verifyPrompt": "Pressurized propane cylinders leak and ignite beside a repair shed. Which fire class describes flammable gas?",
             "verifyOptions": [
               "Class A solid wood fire",
@@ -4470,14 +4470,14 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "order",
-          "title": "Hierarchy of Control: Strongest → Last (L07)",
+          "title": "Fire Evacuation & Scene Control Order (L07)",
           "prompt": "Tap the 5 safety steps in exact order (1 to 5):",
           "steps": [
-            "1. Eliminate — remove the hazard completely.",
-            "2. Substitute — swap to a safer material or tool.",
-            "3. Engineering — add guards, barriers, or rails.",
-            "4. Admin — add signs, training, and safe rules.",
-            "5. PPE — wear helmets, vests, gloves, or masks."
+            "1. Sound the fire alarm and alert the emergency response team right away.",
+            "2. Evacuate through the nearest clear fire exit door without blocking stairs.",
+            "3. Meet at the green assembly point so wardens complete the shift roll-call.",
+            "4. Tape off the work zone once everyone is safe and paramedics finish care.",
+            "5. Record the 4 P's evidence across Position, Parts, People, and Paper before cleanup."
           ]
         }
       },
@@ -4538,7 +4538,7 @@ export const CURRICULUM = {
               "PARTS: The tilt-alarm buzzer wire underneath the chassis was unplugged and wrapped in black tape!",
               "Casualty status: Paramedics treated the operator's sprained wrist and cleared the bay for investigation."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "The scissor lift tipped on a 12-degree slope, and the tilt buzzer wire was taped off.",
             "verifyPrompt": "During an alarm evacuation, why must staff gather at the marked outdoor assembly point?",
             "verifyOptions": [
               "So wardens count every person",
@@ -4561,7 +4561,7 @@ export const CURRICULUM = {
               "PAPER: Equipment log shows the lift's weekly safety inspection is 5 weeks overdue, and the temporary operator has no scissor-lift license on file!",
               "Emergency exit check: One fire exit beside Aisle 9 was blocked by empty pallets, delaying paramedics by 3 minutes."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Logs are five weeks overdue, pallets blocked the exit, and staff heard alarm complaints.",
             "verifyPrompt": "While alarms ring, a trained Fire Warden checks toilets and break rooms before leaving. What is the goal?",
             "verifyOptions": [
               "Closing every active window",
@@ -4578,12 +4578,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L07 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Sort our clues cleanly into Position, Parts, People, and Paper before writing.",
             "verifyPrompt": "Why are lifts banned during a warehouse office fire evacuation?",
             "verifyOptions": [
               "Lifts drain sprinkler pressure",
@@ -4605,7 +4605,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us build one complete 4 P's briefing and flag the blocked fire exit.",
             "verifyPrompt": "Right after a bay incident, the investigator notes names of injured staff and nearby witnesses. Which of the 4 P's is this?",
             "verifyOptions": [
               "Position scene layout data",
@@ -4916,29 +4916,29 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Multiplies proactive prevention across the entire network",
+              "text": "An investigator chats privately with one witness and asks her to describe the morning steps.",
               "bin": 0,
-              "why": "Safe — Sharing root-cause fixes prevents sibling warehouses from repeating the accident."
+              "why": "Safe — Private open questions build trust and uncover real facts without fear."
             },
             {
-              "text": "Counts as fault-finding witness intimidation today",
+              "text": "A lead tells the team to sign a blame note calling the crash driver careless and closing the file.",
               "bin": 1,
-              "why": "STOP WORK — Entering toxic confined spaces without BA turns rescuers into additional fatalities!"
+              "why": "STOP WORK — Blaming the worker stops 5-Whys from finding deeper management failures."
             },
             {
-              "text": "Stop aisle traffic and give fast first aid",
-              "bin": 0,
-              "why": "Safe — Rescuer safety and first aid for the injured worker always come first."
-            },
-            {
-              "text": "Signals cleaners to mop hydraulic oil fast",
+              "text": "Cleaners mop up spilled machine oil before the investigator checks the scene or logs parts.",
               "bin": 1,
-              "why": "STOP WORK — Cordoning freezes Position and Parts evidence before disturbance."
+              "why": "STOP WORK — Keep the zone taped off until key physical clues are recorded first."
             },
             {
-              "text": "Preserves physical Parts hardware evidence",
+              "text": "The depot assigns the Maintenance Lead to replace worn seals on Bay 5 by Sunday 16:00.",
               "bin": 0,
-              "why": "Safe — Broken mechanical components belong to 'Parts' in the 4 P's."
+              "why": "Safe — A SMART CAPA states the exact fix, named owner, and firm due date."
+            },
+            {
+              "text": "A supervisor gathers three loaders together and asks if they saw Omar ignore the yellow light.",
+              "bin": 1,
+              "why": "STOP WORK — Group talks and leading questions pressure staff and twist what they recall."
             }
           ]
         }
@@ -5000,7 +5000,7 @@ export const CURRICULUM = {
               "Why #1 & #2: Sami reached in to free a jammed box because the wooden push-stick was broken, and the belt's plastic side-guard was missing.",
               "Sami also mentioned this was his 13th straight hour on shift covering an absent colleague."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Sami worked his thirteenth straight hour and reached in because the side-guard was gone.",
             "verifyPrompt": "Why should an incident investigator focus on system facts instead of punishing one driver?",
             "verifyOptions": [
               "Penalties prevent future hazards",
@@ -5023,7 +5023,7 @@ export const CURRICULUM = {
               "Why #4: No Lockout-Tagout (LOTO) tag was placed on Belt 2 because night mechanics never received LOTO padlocks or handoff checklists!",
               "Why #5 (HR Roster): Overtime software automatically approved 13-hour back-to-back shifts with zero fatigue cap."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Mechanics had no LOTO padlocks, and the roster app allowed thirteen-hour shifts.",
             "verifyPrompt": "Which interview prompt avoids pushing a witness toward one fixed answer?",
             "verifyOptions": [
               "Did Ali skip his brake check?",
@@ -5040,12 +5040,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L08 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Separate the Immediate Cause from the deeper Root Causes across all five Whys.",
             "verifyPrompt": "A worker slips on oil leaked from an overdue seal replacement. What is the oil puddle itself?",
             "verifyOptions": [
               "The immediate unsafe state",
@@ -5067,7 +5067,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us link Whys 1 to 5 and write one SMART CAPA with owner and date.",
             "verifyPrompt": "A team gets a surface answer like 'driver slipped,' then keeps asking 'Why?' four more times. What do they uncover?",
             "verifyOptions": [
               "Faster daily pick bonuses",
@@ -5380,33 +5380,33 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Zone 1",
-              "text": "Prohibition sign—No Boots Allowed Indoors",
+              "text": "A loader bends sharply at the waist with locked knees to yank a 28 kg carton from floor level.",
               "isError": true,
-              "fix": "Safe control: \"Mandatory sign—Foot and Head PPE Required\""
+              "fix": "Safe control: Apply LITE ergonomic checks, bend both knees, and hold the box close to your waist."
             },
             {
               "label": "Zone 2",
-              "text": "Safe Condition sign—Emergency Escape Route",
+              "text": "A tech swaps off a shaking grinder every twenty minutes to stop finger numbness and nerve pain.",
               "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "fix": "Safe practice — Rotating vibrating tools lowers hand-arm vibration exposure and prevents HAVS."
             },
             {
               "label": "Zone 3",
-              "text": "Interviewing witnesses using 5-Whys forms",
+              "text": "Workers hang a yellow warning triangle at the gate to tell crews that hard hats are required.",
               "isError": true,
-              "fix": "Safe control: \"Checking if the person responds after verifying Danger\""
+              "fix": "Safe control: Hang a blue circular Mandatory sign to show PPE rules crews must follow."
             },
             {
               "label": "Zone 4",
-              "text": "Opening the Airway before checking normal Breathing",
-              "isError": false,
-              "fix": "Safe practice! Keep this up."
+              "text": "A NEOM yard guard runs straight up to a fallen electrician before checking if live wires are down.",
+              "isError": true,
+              "fix": "Safe control: Check for Danger first in DRSABCD so rescuers never become a second casualty."
             },
             {
               "label": "Zone 5",
-              "text": "Requires a licensed hospital surgeon to unlock",
-              "isError": true,
-              "fix": "Safe control: \"Follows voice prompts to restore heart rhythm safely\""
+              "text": "During summer heat, a dizzy sweating worker rests inside a cool room and sips cold water slowly.",
+              "isError": false,
+              "fix": "Safe practice — Shade, rest, and steady water treat Heat Exhaustion before it worsens."
             }
           ]
         }
@@ -5468,7 +5468,7 @@ export const CURRICULUM = {
               "Clinical Rule 2: Hot DRY skin + confusion/stumbling = Heat Stroke (true 997 medical emergency—organ risk!).",
               "Clinical Rule 3: Continuous noise ≥ 85 dB damages hearing permanently; vibrating grinders cause HAVS numb fingers if unrotated."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Dry hot skin with confusion signals Heat Stroke, and noise at 85 dB needs ear gear.",
             "verifyPrompt": "Under the LITE manual-handling check, which detail belongs under the letter 'I' (Individual)?",
             "verifyOptions": [
               "Strength and prior back injury",
@@ -5491,7 +5491,7 @@ export const CURRICULUM = {
               "Worker 2 (Rami, Yard 7): Stopped sweating completely, confused about what day it is, hot dry skin!",
               "Bay 9 Maintenance: Sound meter reads 91 dB while one technician uses a vibrating hammer-drill for 4 straight hours under a Blue Circle earmuff sign without earmuffs."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Adel sweats heavily at Dock 3, while Rami feels hot, dry, and confused in Yard 7.",
             "verifyPrompt": "A carton is slick, off-balance, and twenty-four kilograms heavy. Which letter of LITE covers those traits?",
             "verifyOptions": [
               "Task posture and reach",
@@ -5508,12 +5508,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's L09 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Verify which worker needs 997 right now and check the Bay 9 blue sign rule.",
             "verifyPrompt": "At Rabigh Yard, a yellow triangle shows a black forklift icon. What does this ISO sign mean?",
             "verifyOptions": [
               "Mandatory rule to drive",
@@ -5535,7 +5535,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us order our response priorities from highest life threat to Bay 9 noise.",
             "verifyPrompt": "Cooling a small steam burn with clean water to stop deeper skin damage matches which First Aid aim?",
             "verifyOptions": [
               "Preserving paper evidence",
@@ -5843,29 +5843,29 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each site safety claim:",
           "cards": [
             {
-              "claim": "In R02: \"Proactive administrative & welfare heat-stress control\"",
-              "isFact": true,
-              "why": "FACT: Work-rest cycles, shade/AC, and hydration prevent heat illness."
-            },
-            {
-              "claim": "In R02: \"Mild thirst—finish unloading two more trailers today\"",
+              "claim": "Holding the bare horn of a CO2 cylinder gives better control during electrical panel fires.",
               "isFact": false,
-              "why": "MYTH: Safe rule is \"Medical emergency Heat Stroke—call 997 & cool fast\". Dry hot skin + confusion = life-threatening Heat Stroke."
+              "why": "MYTH: Very cold CO2 gas freezes skin fast; always grip only the insulated handle."
             },
             {
-              "claim": "In R02: \"Engineering noise reduction below 85 dB action threshold\"",
+              "claim": "Green rectangle signs guide staff safely toward escape doors, muster points, and first aid kits.",
               "isFact": true,
-              "why": "FACT: Engineering damping below 85 dB protects everyone's hearing permanently."
+              "why": "FACT: Green safe-condition signs mark emergency exits and rescue gear across the site."
             },
             {
-              "claim": "In R02: \"Extinguishes Class C propane gas leaks\"",
+              "claim": "A corrective action that says 'Drive more carefully next month' meets SMART safety rules.",
               "isFact": false,
-              "why": "MYTH: Safe rule is \"Controls Hand-Arm Vibration Syndrome (HAVS) risk\". Exposure caps + low-vibration tools prevent HAVS nerve and blood-flow damage."
+              "why": "MYTH: Every SMART fix needs a clear task, one named owner, and a firm finish date."
             },
             {
-              "claim": "In R02: \"Prohibition sign—No Smoking or Naked Flames\"",
+              "claim": "Propping open a self-closing fire door with wooden bricks helps cool down crowded loading bays.",
+              "isFact": false,
+              "why": "MYTH: Wedged fire doors let deadly smoke spread rapidly along escape corridors."
+            },
+            {
+              "claim": "Wet sweaty skin and dizziness mean Heat Exhaustion, while dry hot skin and confusion need 997.",
               "isFact": true,
-              "why": "FACT: Red circle with diagonal crossbar = Prohibition ('Do Not')."
+              "why": "FACT: Heat Stroke stops sweating and harms organs, so call 997 and cool the worker fast."
             }
           ]
         }
@@ -5927,7 +5927,7 @@ export const CURRICULUM = {
               "Problem during evacuation: East Fire Exit was blocked by shrink-wrapped pallets, adding 90 seconds to roll-call!",
               "One technician had mild smoke dizziness; First Aider ran DRSABCD, confirmed clear airway/breathing, and handed to 997."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "We isolated power in Bay 6, used Black CO2, and ran DRSABCD for the dizzy tech.",
             "verifyPrompt": "A sprayer at Jeddah Hub switches from a disposable mask to a new rubber half-mask before painting. What check must happen first?",
             "verifyOptions": [
               "One quick pass test run",
@@ -5950,7 +5950,7 @@ export const CURRICULUM = {
               "PEOPLE (Private Open Interview): Night clerk admitted stacking pallets in front of East Exit because overflow staging lanes were full.",
               "5-Whys Root Causes: (1) Unaudited electrical PM schedule, and (2) No physical floor bollards protecting fire-exit keep-clear zones."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Our 4 P's check found a dead fan, missed signatures, and pallets blocking East Exit.",
             "verifyPrompt": "A worker grabs a red plain-water unit for sparks near live cables. Why is that choice dangerous?",
             "verifyOptions": [
               "Water carries shock to user",
@@ -5967,12 +5967,12 @@ export const CURRICULUM = {
             "key": "role_c",
             "badge": "3 • Checker",
             "color": "#D97706",
-            "title": "Sentence Checker",
+            "title": "Safety Rule Checker",
             "facts": [
               "Check: Does each sentence use today's R02 rule?",
               "Fix: Help your partner say 1 clear full sentence."
             ],
-            "spokenStarter": "Good try! Say that sentence one more time clearly.",
+            "spokenStarter": "Check that our debrief links fire control, escape rules, and SMART CAPA fixes.",
             "verifyPrompt": "A warehouse keeps self-closing corridor fire doors free of wedges at all times. What do closed doors buy staff?",
             "verifyOptions": [
               "Extra floor space for boxes",
@@ -5994,7 +5994,7 @@ export const CURRICULUM = {
               "Lead: Keep your team talking (3 min).",
               "Write: 3 agreed sentences on paper."
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us combine both timelines and present three concrete fixes with owners.",
             "verifyPrompt": "Measuring the gap from a tipped pallet to the rack aisle before cleanup gathers which 4 P's evidence?",
             "verifyOptions": [
               "People witness statements",
