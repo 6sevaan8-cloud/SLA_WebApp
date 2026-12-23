@@ -8,7 +8,7 @@ export const CURRICULUM = {
   "courseName": "Health, Safety, and Environment",
   "cohortTag": "C16 HSE215 • Solo & Team Ready",
   "assessmentSplit": "Midterm 40% • Practical Project 20% (0T/20P) • Final 40% (or syllabus-aligned)",
-  "studyGuidePdf": "",
+  "studyGuidePdf": "assets/docs/HSE215_Student_Study_Guide.pdf",
   "simTabLabel": "2. HSE Control Room",
   "projectTools": [
     "5×5 Risk Matrix",
