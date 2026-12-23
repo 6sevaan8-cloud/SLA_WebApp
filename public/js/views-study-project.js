@@ -6,7 +6,7 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=43';
+} from './course-loader.js?v=44';
 
 function esc(s) {
   return String(s ?? '')
@@ -1425,27 +1425,27 @@ export function renderProjectStudioHtml(state) {
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <div>
           <div class="kicker" style="color:var(--warn);">PART 3 OF 4 &bull; 5 MARKS</div>
-          <h2 style="margin:2px 0 6px;">${isHse ? '3. 5-Slide Pitch Plan, CAPA Owner &amp; ISO 14001 / ESG Impact' : '3. Clear AI Prompt &amp; Human Manager Safety Rule'}</h2>
+          <h2 style="margin:2px 0 6px;">${isHse ? '3. 5-Slide Pitch Plan, CAPA Owner &amp; ISO 14001 / ESG Impact' : courseCode === 'AIS215' ? '3. Clear AI Prompt &amp; Human Manager Safety Rule' : `3. ${esc(courseCode)} Action Plan, KPI Owner &amp; Safety Escalation Rule`}</h2>
         </div>
         ${p3.lastEditedBy ? `<span class="badge badge-ok">Saved by ${esc(p3.lastEditedBy)}</span>` : ''}
       </div>
       <div class="grid-2">
         <div>
-          <label class="field-label">${isHse ? 'CAPA Action Owner &amp; Target Deadline' : 'AI Job Role (Who the AI acts as)'}</label>
-          <input id="p3_role" class="input" type="text" placeholder="${isHse ? 'e.g., Facilities Lead &amp; HSE Coordinator — Close High Risks within 7 days' : 'e.g., Act as a Riyadh Dry Port shipping helper'}" value="${esc(p3.role || '')}">
-          <label class="field-label" style="margin-top:8px;">${isHse ? 'ISO 14001 Environmental, AIE &amp; ESG Impact Summary' : 'Safe Details (No private IDs or passwords!)'}</label>
-          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="${isHse ? 'e.g., 110% bund + drain seal prevents corrosive soil/water AIE; MWAN waste manifest &amp; 46°C heat care strengthen ESG...' : 'e.g., Truck #JED-204 warmed to 6.2°C near Taif. Driver turned on backup cooling...'}">${esc(p3.context || '')}</textarea>
+          <label class="field-label">${isHse ? 'CAPA Action Owner &amp; Target Deadline' : courseCode === 'AIS215' ? 'AI Job Role (Who the AI acts as)' : 'Action Owner &amp; Target KPI'}</label>
+          <input id="p3_role" class="input" type="text" placeholder="${isHse ? 'e.g., Facilities Lead &amp; HSE Coordinator — Close High Risks within 7 days' : courseCode === 'AIS215' ? 'e.g., Act as a Riyadh Dry Port shipping helper' : 'e.g., Corridor Operations Lead — 98% On-Time SLA within 30 days'}" value="${esc(p3.role || '')}">
+          <label class="field-label" style="margin-top:8px;">${isHse ? 'ISO 14001 Environmental, AIE &amp; ESG Impact Summary' : courseCode === 'AIS215' ? 'Safe Details (No private IDs or passwords!)' : 'Key Corridor Evidence, Cost &amp; Risk Notes'}</label>
+          <textarea id="p3_context" class="textarea" style="min-height:68px;" placeholder="${isHse ? 'e.g., 110% bund + drain seal prevents corrosive soil/water AIE; MWAN waste manifest &amp; 46°C heat care strengthen ESG...' : 'e.g., Summarize key numbers, lane constraints, and verified controls...'}" >${esc(p3.context || '')}</textarea>
           <label class="field-label" style="margin-top:8px;">${isHse ? '5-Slide Executive Deck Outline' : 'Output Format (Short and clear)'}</label>
-          <input id="p3_format" class="input" type="text" placeholder="${isHse ? 'e.g., S1 Audit Scope → S2 5 Hazards → S3 5×5 Matrix → S4 Hierarchy CAPA → S5 ROI &amp; ESG' : 'e.g., Write 3 short bullet points under 40 words'}" value="${esc(p3.format || '')}">
+          <input id="p3_format" class="input" type="text" placeholder="${isHse ? 'e.g., S1 Audit Scope → S2 5 Hazards → S3 5×5 Matrix → S4 Hierarchy CAPA → S5 ROI &amp; ESG' : 'e.g., Write 3–5 clear executive bullet points with SAR numbers'}" value="${esc(p3.format || '')}">
         </div>
         <div>
-          <label class="field-label">🛡️ ${isHse ? 'Stop-Work &amp; PTW Revocation Rule' : 'Human Manager Safety Rule (When a person must check)'}</label>
-          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="${isHse ? 'e.g., IF L×S >= 15, gas alarm sounds, LOTO padlock is missing, or exit is blocked → Issue immediate Stop-Work &amp; revoke PTW.' : 'e.g., IF cost is over 25,000 SAR OR truck stays above 6°C for 20 min → Stop and ask the manager.'}">${esc(p3.hitlRule || '')}</textarea>
+          <label class="field-label">🛡️ ${isHse ? 'Stop-Work &amp; PTW Revocation Rule' : 'Human Manager Safety &amp; Escalation Rule'}</label>
+          <textarea id="p3_hitl" class="textarea" style="min-height:92px;" placeholder="${isHse ? 'e.g., IF L×S >= 15, gas alarm sounds, LOTO padlock is missing, or exit is blocked → Issue immediate Stop-Work &amp; revoke PTW.' : 'e.g., IF cost exceeds 25,000 SAR, safety sensor trips, or SLA drops → Pause and escalate to the manager.'}">${esc(p3.hitlRule || '')}</textarea>
           <div class="mini-card" style="margin-top:10px;background:#FFFBEB;border-color:#FDE68A;">
             <div style="font-size:0.8rem;font-weight:800;color:#92400E;">QUICK CHECK</div>
             <div style="font-size:0.85rem;margin-top:4px;">
-              ${roi.hasPrompt ? (isHse ? '✅ Owner + ESG Impact + 5-Slide Outline are ready!' : '✅ Job Role + Details + Format are ready!') : (isHse ? '⚠️ Fill Owner, ESG Impact, and 5-Slide Outline.' : '⚠️ Fill Job Role, Details, and Format.')}<br>
-              ${roi.hasHitl ? (isHse ? '✅ Stop-Work &amp; PTW Rule is ready!' : '✅ Human Manager Safety Rule is ready!') : (isHse ? '⚠️ Write your clear Stop-Work / PTW rule.' : '⚠️ Write WHEN a human manager must check.')}
+              ${roi.hasPrompt ? (isHse ? '✅ Owner + ESG Impact + 5-Slide Outline are ready!' : '✅ Owner/Role + Details + Format are ready!') : (isHse ? '⚠️ Fill Owner, ESG Impact, and 5-Slide Outline.' : '⚠️ Fill Owner/Role, Details, and Format.')}<br>
+              ${roi.hasHitl ? (isHse ? '✅ Stop-Work &amp; PTW Rule is ready!' : '✅ Manager Safety Rule is ready!') : (isHse ? '⚠️ Write your clear Stop-Work / PTW rule.' : '⚠️ Write WHEN a human manager must step in.')}
             </div>
           </div>
         </div>
@@ -1478,7 +1478,7 @@ export function renderProjectStudioHtml(state) {
             <p style="margin:4px 0;font-size:0.92rem;">
               Part 1 (${isHse ? '5 Hazards' : 'Old Job'}): <strong>${grade.p1}/5</strong> &bull;
               Part 2 (${isHse ? '5×5 &amp; Controls' : 'New Flow'}): <strong>${grade.p2}/${isHse ? 5 : 6}</strong> &bull;
-              Part 3 (${isHse ? '5-Slide Pitch &amp; ESG' : 'AI &amp; Safety'}): <strong>${grade.p3}/5</strong> &bull;
+              Part 3 (${isHse ? '5-Slide Pitch &amp; ESG' : courseCode === 'AIS215' ? 'AI &amp; Safety' : 'Plan &amp; Safety'}): <strong>${grade.p3}/5</strong> &bull;
               Part 4 (${isHse ? 'Defense &amp; Q&amp;A' : 'Team Talk'}): <strong>${grade.p4}/${isHse ? 5 : 4}</strong>
             </p>
             ${grade.feedback ? `<p style="margin:6px 0 0;"><strong>Teacher Comment:</strong> ${esc(grade.feedback)}</p>` : ''}
@@ -1494,7 +1494,7 @@ export function renderProjectStudioHtml(state) {
             <div class="grid-4">
               <div><label class="field-label">1. ${isHse ? '5 Hazards (0–5)' : 'Old Job &amp; Risk (0–5)'}</label><input id="gr_p1" class="input" type="number" min="0" max="5" value="${grade?.p1 ?? 5}"></div>
               <div><label class="field-label">2. ${isHse ? '5×5 &amp; Controls (0–5)' : 'New 4-Step Flow (0–6)'}</label><input id="gr_p2" class="input" type="number" min="0" max="${isHse ? 5 : 6}" value="${grade?.p2 ?? (isHse ? 5 : 6)}"></div>
-              <div><label class="field-label">3. ${isHse ? '5-Slide Pitch (0–5)' : 'AI Prompt &amp; Safety (0–5)'}</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
+              <div><label class="field-label">3. ${isHse ? '5-Slide Pitch (0–5)' : courseCode === 'AIS215' ? 'AI Prompt &amp; Safety (0–5)' : 'Action Plan &amp; Safety (0–5)'}</label><input id="gr_p3" class="input" type="number" min="0" max="5" value="${grade?.p3 ?? 5}"></div>
               <div><label class="field-label">4. ${isHse ? 'Defense &amp; Q&amp;A (0–5)' : 'Team Talk &amp; Q&amp;A (0–4)'}</label><input id="gr_p4" class="input" type="number" min="0" max="${isHse ? 5 : 4}" value="${grade?.p4 ?? (isHse ? 5 : 4)}"></div>
             </div>
             <label class="field-label" style="margin-top:8px;">Teacher Comment</label>

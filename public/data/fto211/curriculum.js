@@ -1,4 +1,8 @@
-// Auto-generated live FTO211 curriculum (zero PINs / zero confidential exams)
+/**
+ * FTO211 — Freight Transport Operations
+ * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
+ */
+
 export const CURRICULUM = {
   "courseCode": "FTO211",
   "courseName": "FTO211 — Freight Transport Operations",
@@ -1332,7 +1336,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Islamic Port Gate",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L01_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L01 Workplace Briefing — Jeddah Islamic Port Gate",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L01 priority at Jeddah Islamic Port Gate does Tariq raise first?",
+          "How does Noura balance Why Freight Matters with 5 Principal System Parts?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Islamic Port Gate around Why Freight Matters.",
+          "Noura pairs 5 Principal System Parts with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jeddah Islamic Port Gate today. Our team must apply Why Freight Matters before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking 5 Principal System Parts, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L01. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "2lichQyEvgs",
@@ -1813,7 +1850,40 @@ export const CURRICULUM = {
       "corridorHub": "Al-Qassim Cold Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L02_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L02 Workplace Briefing — Al-Qassim Cold Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L02 priority at Al-Qassim Cold Hub does Faisal raise first?",
+          "How does Sara balance 4 Core Cargo Types with Special Handling Rules?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Al-Qassim Cold Hub around 4 Core Cargo Types.",
+          "Sara pairs Special Handling Rules with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Al-Qassim Cold Hub today. Our team must apply 4 Core Cargo Types before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Special Handling Rules, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L02. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "6raX4ptZqsc",
@@ -2300,7 +2370,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh Season Surge Desk",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_L03_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L03 Workplace Briefing — Riyadh Season Surge Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L03 priority at Riyadh Season Surge Desk does Tariq raise first?",
+          "How does Noura balance Supply & Demand Mechanics with The Riyadh Season Effect?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Riyadh Season Surge Desk around Supply & Demand Mechanics.",
+          "Noura pairs The Riyadh Season Effect with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Riyadh Season Surge Desk today. Our team must apply Supply & Demand Mechanics before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking The Riyadh Season Effect, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L03. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "0Gx8wWzcDio",
@@ -2787,7 +2890,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Fuel & Policy Desk",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L04_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L04 Workplace Briefing — Dammam Fuel & Policy Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L04 priority at Dammam Fuel & Policy Desk does Faisal raise first?",
+          "How does Sara balance Fuel Price & Surcharges with Safety & Weight Regulations?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Fuel & Policy Desk around Fuel Price & Surcharges.",
+          "Sara pairs Safety & Weight Regulations with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Dammam Fuel & Policy Desk today. Our team must apply Fuel Price & Surcharges before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Safety & Weight Regulations, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L04. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "3E8BlAqIK3A",
@@ -3256,7 +3392,40 @@ export const CURRICULUM = {
       "corridorHub": "Jubail & Dammam Mode Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L05_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L05 Workplace Briefing — Jubail & Dammam Mode Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L05 priority at Jubail & Dammam Mode Hub does Tariq raise first?",
+          "How does Noura balance Road Freight (Truck) with Rail Freight (Train)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jubail & Dammam Mode Hub around Road Freight (Truck).",
+          "Noura pairs Rail Freight (Train) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jubail & Dammam Mode Hub today. Our team must apply Road Freight (Truck) before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Rail Freight (Train), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L05. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "Lk9tloMKoqc",
@@ -3737,7 +3906,40 @@ export const CURRICULUM = {
       "corridorHub": "Jubail Petrochemical Hub",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_L06_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L06 Workplace Briefing — Jubail Petrochemical Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L06 priority at Jubail Petrochemical Hub does Faisal raise first?",
+          "How does Sara balance 6 Mode Selection Factors with Intermodal Transport?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jubail Petrochemical Hub around 6 Mode Selection Factors.",
+          "Sara pairs Intermodal Transport with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Jubail Petrochemical Hub today. Our team must apply 6 Mode Selection Factors before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Intermodal Transport, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L06. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "sBD3j_x1AXo",
@@ -4206,7 +4408,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Supermarket Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L07_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L07 Workplace Briefing — Dammam Supermarket Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L07 priority at Dammam Supermarket Hub does Tariq raise first?",
+          "How does Noura balance Route Planning & Optimization with Scheduling & Time Windows?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Dammam Supermarket Hub around Route Planning & Optimization.",
+          "Noura pairs Scheduling & Time Windows with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Dammam Supermarket Hub today. Our team must apply Route Planning & Optimization before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Scheduling & Time Windows, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L07. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "1uT9WYn0W4U",
@@ -4693,7 +4928,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh Cross-Dock Terminal",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L08_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L08 Workplace Briefing — Riyadh Cross-Dock Terminal",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L08 priority at Riyadh Cross-Dock Terminal does Faisal raise first?",
+          "How does Sara balance How Cross-Docking Works with Best Cargo Fit?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh Cross-Dock Terminal around How Cross-Docking Works.",
+          "Sara pairs Best Cargo Fit with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Riyadh Cross-Dock Terminal today. Our team must apply How Cross-Docking Works before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Best Cargo Fit, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L08. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "pITW1nAq0U0",
@@ -5180,7 +5448,40 @@ export const CURRICULUM = {
       "corridorHub": "Arabian Sands Fleet Desk",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_L09_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L09 Workplace Briefing — Arabian Sands Fleet Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L09 priority at Arabian Sands Fleet Desk does Tariq raise first?",
+          "How does Noura balance GPS & Telematics Tracking with Transportation Management System (TMS)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Arabian Sands Fleet Desk around GPS & Telematics Tracking.",
+          "Noura pairs Transportation Management System (TMS) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Arabian Sands Fleet Desk today. Our team must apply GPS & Telematics Tracking before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Transportation Management System (TMS), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L09. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "XBIW6mb2IpQ",
@@ -5667,7 +5968,40 @@ export const CURRICULUM = {
       "corridorHub": "NEOM Control Tower",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L10_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L10 Workplace Briefing — NEOM Control Tower",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L10 priority at NEOM Control Tower does Faisal raise first?",
+          "How does Sara balance The Control Tower Concept with OTIF (On-Time In-Full)?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at NEOM Control Tower around The Control Tower Concept.",
+          "Sara pairs OTIF (On-Time In-Full) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at NEOM Control Tower today. Our team must apply The Control Tower Concept before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking OTIF (On-Time In-Full), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L10. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "5I9zg5udgwY",
@@ -6148,7 +6482,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah & Jubail Review Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_R01_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R01 Workplace Briefing — Jeddah & Jubail Review Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R01 priority at Jeddah & Jubail Review Hub does Tariq raise first?",
+          "How does Noura balance Unit 1 Quick Check with Unit 2 Quick Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah & Jubail Review Hub around Unit 1 Quick Check.",
+          "Noura pairs Unit 2 Quick Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jeddah & Jubail Review Hub today. Our team must apply Unit 1 Quick Check before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Unit 2 Quick Check, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for R01. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "NymMbN59cUA",
@@ -6635,7 +7002,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh & Dammam Review Hub",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_R02_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R02 Workplace Briefing — Riyadh & Dammam Review Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R02 priority at Riyadh & Dammam Review Hub does Faisal raise first?",
+          "How does Sara balance Route & LIFO Loading with Cross-Docking Rules?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh & Dammam Review Hub around Route & LIFO Loading.",
+          "Sara pairs Cross-Docking Rules with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Riyadh & Dammam Review Hub today. Our team must apply Route & LIFO Loading before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Cross-Docking Rules, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for R02. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "0bft9ff9bTk",
@@ -7122,7 +7522,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Customs Gate (ZATCA)",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L11_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L11 Workplace Briefing — Jeddah Customs Gate (ZATCA)",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L11 priority at Jeddah Customs Gate (ZATCA) does Tariq raise first?",
+          "How does Noura balance Bill of Lading (B/L) & AWB with Commercial Invoice?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Customs Gate (ZATCA) around Bill of Lading (B/L) & AWB.",
+          "Noura pairs Commercial Invoice with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jeddah Customs Gate (ZATCA) today. Our team must apply Bill of Lading (B/L) & AWB before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Commercial Invoice, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L11. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "sGFy1zJNoIU",
@@ -7609,7 +8042,40 @@ export const CURRICULUM = {
       "corridorHub": "King Abdulaziz Port Trade Desk",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L12_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L12 Workplace Briefing — King Abdulaziz Port Trade Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L12 priority at King Abdulaziz Port Trade Desk does Faisal raise first?",
+          "How does Sara balance Why Incoterms Exist with EXW vs. DDP (Two Extremes)?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at King Abdulaziz Port Trade Desk around Why Incoterms Exist.",
+          "Sara pairs EXW vs. DDP (Two Extremes) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at King Abdulaziz Port Trade Desk today. Our team must apply Why Incoterms Exist before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking EXW vs. DDP (Two Extremes), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L12. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "yijRI9eJPIM",
@@ -8078,7 +8544,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Swift Costing Desk",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_L13_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L13 Workplace Briefing — Jeddah Swift Costing Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L13 priority at Jeddah Swift Costing Desk does Tariq raise first?",
+          "How does Noura balance Fixed Costs (Do Not Move with Km) with Variable Costs (Move with Every Km)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Swift Costing Desk around Fixed Costs (Do Not Move with Km).",
+          "Noura pairs Variable Costs (Move with Every Km) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jeddah Swift Costing Desk today. Our team must apply Fixed Costs (Do Not Move with Km) before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Variable Costs (Move with Every Km), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L13. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "0K123UmnBx0",
@@ -8565,7 +9064,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh Pricing Desk",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L14_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L14 Workplace Briefing — Riyadh Pricing Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L14 priority at Riyadh Pricing Desk does Faisal raise first?",
+          "How does Sara balance Cost-Plus Pricing with Market / Competitive Pricing?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh Pricing Desk around Cost-Plus Pricing.",
+          "Sara pairs Market / Competitive Pricing with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Riyadh Pricing Desk today. Our team must apply Cost-Plus Pricing before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Market / Competitive Pricing, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L14. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "9QQnmzlv764",
@@ -9052,7 +9584,40 @@ export const CURRICULUM = {
       "corridorHub": "Hijaz Pharma Logistics Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L15_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L15 Workplace Briefing — Hijaz Pharma Logistics Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L15 priority at Hijaz Pharma Logistics Hub does Tariq raise first?",
+          "How does Noura balance 4 Freight Risk Categories with What a Contingency Plan Does?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Hijaz Pharma Logistics Hub around 4 Freight Risk Categories.",
+          "Noura pairs What a Contingency Plan Does with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Hijaz Pharma Logistics Hub today. Our team must apply 4 Freight Risk Categories before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking What a Contingency Plan Does, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L15. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "3dGAQ_GegxU",
@@ -9521,7 +10086,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Marine Claims Desk",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_L16_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L16 Workplace Briefing — Jeddah Marine Claims Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L16 priority at Jeddah Marine Claims Desk does Faisal raise first?",
+          "How does Sara balance Why Carrier Liability Is Not Enough with All-Risk vs. Basic Cover?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jeddah Marine Claims Desk around Why Carrier Liability Is Not Enough.",
+          "Sara pairs All-Risk vs. Basic Cover with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at Jeddah Marine Claims Desk today. Our team must apply Why Carrier Liability Is Not Enough before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking All-Risk vs. Basic Cover, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L16. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "JLjFxOJZ9T8",
@@ -10008,7 +10606,40 @@ export const CURRICULUM = {
       "corridorHub": "Saudi Green Logistics Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_L17_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L17 Workplace Briefing — Saudi Green Logistics Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L17 priority at Saudi Green Logistics Hub does Tariq raise first?",
+          "How does Noura balance Freight Carbon Footprint with Easy Zero-Waste Wins?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Saudi Green Logistics Hub around Freight Carbon Footprint.",
+          "Noura pairs Easy Zero-Waste Wins with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Saudi Green Logistics Hub today. Our team must apply Freight Carbon Footprint before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Easy Zero-Waste Wins, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for L17. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "JPt9JDPlF6s",
@@ -10489,7 +11120,40 @@ export const CURRICULUM = {
       "corridorHub": "NEOM Future Logistics Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/FTO211_L18_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L18 Workplace Briefing — NEOM Future Logistics Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L18 priority at NEOM Future Logistics Hub does Faisal raise first?",
+          "How does Sara balance Robotics & Automated Freight Yards with Autonomous Vehicles (AVs)?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at NEOM Future Logistics Hub around Robotics & Automated Freight Yards.",
+          "Sara pairs Autonomous Vehicles (AVs) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at NEOM Future Logistics Hub today. Our team must apply Robotics & Automated Freight Yards before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Autonomous Vehicles (AVs), we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for L18. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "zU8guQddAQo",
@@ -10976,7 +11640,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Final Review Hub",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/FTO211_R03_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R03 Workplace Briefing — Jeddah Final Review Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R03 priority at Jeddah Final Review Hub does Tariq raise first?",
+          "How does Noura balance Unit 6 Docs Check with Unit 6 Incoterms Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Final Review Hub around Unit 6 Docs Check.",
+          "Noura pairs Unit 6 Incoterms Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we have a freight decision at Jeddah Final Review Hub today. Our team must apply Unit 6 Docs Check before dispatch closes."
+          },
+          {
+            "s": "Noura",
+            "t": "Good catch, Tariq. If we rush without checking Unit 6 Incoterms Check, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Noura",
+            "t": "Everything is verified for R03. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "hMJNGezDc88",
@@ -11008,19 +11705,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 6 Docs Check",
-            "body": "B/L (title), Invoice (value + HS Code), Packing List (counts, NO price). 3-way match stops ZATCA holds."
+            "body": "B/L (title), Invoice (value + HS Code), Packing List (counts, NO price). 3-way match stops ZATCA holds. Example: Applied daily at Jeddah Final Review Hub (R03)."
           },
           {
             "title": "Unit 6 Incoterms Check",
-            "body": "EXW (buyer max), DDP (seller max), FOB & CIF (sea only — CIF risk shifts at origin port!)."
+            "body": "EXW (buyer max), DDP (seller max), FOB & CIF (sea only — CIF risk shifts at origin port!). Example: Applied daily at Jeddah Final Review Hub (R03)."
           },
           {
             "title": "Unit 7 Cost Math",
-            "body": "Fixed + Variable = Break-even. Charge HIGHER of actual vs. volumetric weight."
+            "body": "Fixed + Variable = Break-even. Charge HIGHER of actual vs. volumetric weight. Example: Applied daily at Jeddah Final Review Hub (R03)."
           },
           {
             "title": "Unit 7 Pricing Models",
-            "body": "Cost-Plus (× margin), Market-Based (rivals), Value-Based (urgent uptime). Never bid below cost."
+            "body": "Cost-Plus (× margin), Market-Based (rivals), Value-Based (urgent uptime). Never bid below cost. Example: Applied daily at Jeddah Final Review Hub (R03)."
           }
         ],
         "lab": {
@@ -11445,7 +12142,40 @@ export const CURRICULUM = {
       "corridorHub": "NEOM Final Review Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/FTO211_R04_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R04 Workplace Briefing — NEOM Final Review Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R04 priority at NEOM Final Review Hub does Faisal raise first?",
+          "How does Sara balance Unit 8 Contingency with Unit 8 Insurance & Claims?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at NEOM Final Review Hub around Unit 8 Contingency.",
+          "Sara pairs Unit 8 Insurance & Claims with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we have a freight decision at NEOM Final Review Hub today. Our team must apply Unit 8 Contingency before dispatch closes."
+          },
+          {
+            "s": "Sara",
+            "t": "Good catch, Faisal. If we rush without checking Unit 8 Insurance & Claims, we risk extra delay, damage, or higher SAR cost."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the cargo rule, update the dispatch plan, and confirm our schedule with the buyer."
+          },
+          {
+            "s": "Sara",
+            "t": "Everything is verified for R04. The shipment stays on time, safe, and clear for Saudi customs."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "nCZWe6fXFyY",
@@ -11477,19 +12207,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 8 Contingency",
-            "body": "Avoid Single Points of Failure; pre-approve backup carriers, routes, and clear delay triggers."
+            "body": "Avoid Single Points of Failure; pre-approve backup carriers, routes, and clear delay triggers. Example: Applied daily at NEOM Final Review Hub (R04)."
           },
           {
             "title": "Unit 8 Insurance & Claims",
-            "body": "Carrier caps fail high-value cargo; buy All-Risk 110% CIF. NEVER sign Clean POD on damage!"
+            "body": "Carrier caps fail high-value cargo; buy All-Risk 110% CIF. NEVER sign Clean POD on damage! Example: Applied daily at NEOM Final Review Hub (R04)."
           },
           {
             "title": "Unit 9 Green Logistics",
-            "body": "CO2/ton-km: Air highest, Rail/Sea lowest. Backhauls, EV vans, and dock slots save CO2 AND SAR."
+            "body": "CO2/ton-km: Air highest, Rail/Sea lowest. Backhauls, EV vans, and dock slots save CO2 AND SAR. Example: Applied daily at NEOM Final Review Hub (R04)."
           },
           {
             "title": "Unit 9 Future Freight",
-            "body": "Start AV shuttles in fenced yards, use predictive AI + paperless e-B/L, keep humans in the loop."
+            "body": "Start AV shuttles in fenced yards, use predictive AI + paperless e-B/L, keep humans in the loop. Example: Applied daily at NEOM Final Review Hub (R04)."
           }
         ],
         "lab": {

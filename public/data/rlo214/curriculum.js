@@ -1,4 +1,8 @@
-// Auto-generated live RLO214 curriculum (zero PINs / zero confidential exams)
+/**
+ * RLO214 — Robotics and Logistics Operations
+ * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
+ */
+
 export const CURRICULUM = {
   "courseCode": "RLO214",
   "courseName": "RLO214 — Robotics and Logistics Operations",
@@ -1244,7 +1248,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Smart Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L01_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L01 Workplace Briefing — Jeddah Smart Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L01 priority at Jeddah Smart Hub does Tariq raise first?",
+          "How does Noura balance Why Automation Grew with Evolution Stages?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Smart Hub around Why Automation Grew.",
+          "Noura pairs Evolution Stages with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Smart Hub today. Our crew must apply Why Automation Grew before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Evolution Stages, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L01. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "6h8RvU4gvRQ",
@@ -1718,7 +1755,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh Logistics Park",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L02_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L02 Workplace Briefing — Riyadh Logistics Park",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L02 priority at Riyadh Logistics Park does Faisal raise first?",
+          "How does Sara balance Top 4 Benefits with Top 4 Real Challenges?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh Logistics Park around Top 4 Benefits.",
+          "Sara pairs Top 4 Real Challenges with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Riyadh Logistics Park today. Our crew must apply Top 4 Benefits before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Top 4 Real Challenges, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L02. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "TbWAZr8Xylw",
@@ -2185,7 +2255,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Distribution Center",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_L03_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L03 Workplace Briefing — Dammam Distribution Center",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L03 priority at Dammam Distribution Center does Tariq raise first?",
+          "How does Noura balance 5 Core Warehouse Zones with U-Flow vs. I-Flow Layout?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Dammam Distribution Center around 5 Core Warehouse Zones.",
+          "Noura pairs U-Flow vs. I-Flow Layout with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Dammam Distribution Center today. Our crew must apply 5 Core Warehouse Zones before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips U-Flow vs. I-Flow Layout, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L03. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "OxIwIMgUJCE",
@@ -2885,7 +2988,40 @@ export const CURRICULUM = {
       "corridorHub": "Jubail Parts Depot",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L04_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L04 Workplace Briefing — Jubail Parts Depot",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L04 priority at Jubail Parts Depot does Faisal raise first?",
+          "How does Sara balance Pallet Jack vs. Forklift with Counterbalance Forklift?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jubail Parts Depot around Pallet Jack vs. Forklift.",
+          "Sara pairs Counterbalance Forklift with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Jubail Parts Depot today. Our crew must apply Pallet Jack vs. Forklift before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Counterbalance Forklift, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L04. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "rp50l-4Fgcs",
@@ -3359,7 +3495,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Forklift Yard",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L05_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L05 Workplace Briefing — Jeddah Forklift Yard",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L05 priority at Jeddah Forklift Yard does Tariq raise first?",
+          "How does Noura balance The Stability Triangle with Load Center Rule?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Forklift Yard around The Stability Triangle.",
+          "Noura pairs Load Center Rule with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Forklift Yard today. Our crew must apply The Stability Triangle before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Load Center Rule, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L05. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "aD_rxJu1k8o",
@@ -3916,7 +4085,40 @@ export const CURRICULUM = {
       "corridorHub": "SLA Forklift Simulator Lab",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_L06_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L06 Workplace Briefing — SLA Forklift Simulator Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L06 priority at SLA Forklift Simulator Lab does Faisal raise first?",
+          "How does Sara balance Mandatory Pre-Shift Inspection with Hydraulic & Fork Crack Checks?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at SLA Forklift Simulator Lab around Mandatory Pre-Shift Inspection.",
+          "Sara pairs Hydraulic & Fork Crack Checks with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at SLA Forklift Simulator Lab today. Our crew must apply Mandatory Pre-Shift Inspection before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Hydraulic & Fork Crack Checks, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L06. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "1wAO50pNLF8",
@@ -4615,7 +4817,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Container Terminal",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L07_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L07 Workplace Briefing — Jeddah Container Terminal",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L07 priority at Jeddah Container Terminal does Tariq raise first?",
+          "How does Noura balance STS Crane (Ship-to-Shore) with RTG Crane (Rubber-Tired Gantry)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Container Terminal around STS Crane (Ship-to-Shore).",
+          "Noura pairs RTG Crane (Rubber-Tired Gantry) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Container Terminal today. Our crew must apply STS Crane (Ship-to-Shore) before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips RTG Crane (Rubber-Tired Gantry), we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L07. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "GZQPxl9zssk",
@@ -5089,7 +5324,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Port Crane Yard",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L08_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L08 Workplace Briefing — Dammam Port Crane Yard",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L08 priority at Dammam Port Crane Yard does Faisal raise first?",
+          "How does Sara balance Zero Humans in Drop Zone with Wind Speed Shutdown Limits?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Port Crane Yard around Zero Humans in Drop Zone.",
+          "Sara pairs Wind Speed Shutdown Limits with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Dammam Port Crane Yard today. Our crew must apply Zero Humans in Drop Zone before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Wind Speed Shutdown Limits, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L08. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "5yBHWgVucjw",
@@ -5129,7 +5397,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Taglines & One Signalman",
-            "body": "Use long rope taglines to steady swinging cargo from a safe distance — NEVER touch suspended steel by hand! Assign ONE designated signalman."
+            "body": "Use long rope taglines to steady swinging cargo from a safe distance — NEVER touch suspended steel by hand! Assign ONE designated signalman. Example: Applied daily at Dammam Port Crane Yard (L08)."
           },
           {
             "title": "Maintenance & Wire Rope Checks",
@@ -5642,7 +5910,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh High-Bay Center",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_L09_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L09 Workplace Briefing — Riyadh High-Bay Center",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L09 priority at Riyadh High-Bay Center does Tariq raise first?",
+          "How does Noura balance Auto-Replenishment Policies with Drone Inventory Benefits?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Riyadh High-Bay Center around Auto-Replenishment Policies.",
+          "Noura pairs Drone Inventory Benefits with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Riyadh High-Bay Center today. Our crew must apply Auto-Replenishment Policies before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Drone Inventory Benefits, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L09. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "v5AO2A9PLZw",
@@ -6109,7 +6410,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Fulfillment Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L10_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L10 Workplace Briefing — Dammam Fulfillment Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L10 priority at Dammam Fulfillment Hub does Faisal raise first?",
+          "How does Sara balance Why Kill Paper Clipboards with Barcode vs. RFID Speed?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Fulfillment Hub around Why Kill Paper Clipboards.",
+          "Sara pairs Barcode vs. RFID Speed with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Dammam Fulfillment Hub today. Our crew must apply Why Kill Paper Clipboards before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Barcode vs. RFID Speed, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L10. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "R57qwShC0x0",
@@ -6662,7 +6996,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Review Lab",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_R01_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R01 Workplace Briefing — Jeddah Review Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R01 priority at Jeddah Review Lab does Tariq raise first?",
+          "How does Noura balance Unit 1 Quick Check with Unit 2 Layout Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Review Lab around Unit 1 Quick Check.",
+          "Noura pairs Unit 2 Layout Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Review Lab today. Our crew must apply Unit 1 Quick Check before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Unit 2 Layout Check, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for R01. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "50pQKpPc24E",
@@ -6694,19 +7061,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 1 Quick Check",
-            "body": "AGV (fixed), AMR (dynamic LiDAR), AS/RS (tall dense), Pilot first before scaling messy floors."
+            "body": "AGV (fixed), AMR (dynamic LiDAR), AS/RS (tall dense), Pilot first before scaling messy floors. Example: Applied daily at Jeddah Review Lab (R01)."
           },
           {
             "title": "Unit 2 Layout Check",
-            "body": "U-Flow vs. I-Flow; A-Items near shipping; fix honeycombing; steel barriers > floor paint."
+            "body": "U-Flow vs. I-Flow; A-Items near shipping; fix honeycombing; steel barriers > floor paint. Example: Applied daily at Jeddah Review Lab (R01)."
           },
           {
             "title": "Unit 2 Equipment Check",
-            "body": "Pallet Jack (flat short), Counterbalance (outdoor ramp), Reach Truck (2.7m indoor high), Conveyor (steady flow)."
+            "body": "Pallet Jack (flat short), Counterbalance (outdoor ramp), Reach Truck (2.7m indoor high), Conveyor (steady flow). Example: Applied daily at Jeddah Review Lab (R01)."
           },
           {
             "title": "Exam Answering Habit",
-            "body": "Always verify Aisle Width + Indoor/Outdoor + Safety first before tapping an option."
+            "body": "Always verify Aisle Width + Indoor/Outdoor + Safety first before tapping an option. Example: Applied daily at Jeddah Review Lab (R01)."
           }
         ],
         "lab": {
@@ -7136,7 +7503,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Safety Simulator",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_R02_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R02 Workplace Briefing — Dammam Safety Simulator",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R02 priority at Dammam Safety Simulator does Faisal raise first?",
+          "How does Sara balance Forklift Stability Check with Pre-Shift & Parking Check?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Safety Simulator around Forklift Stability Check.",
+          "Sara pairs Pre-Shift & Parking Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Dammam Safety Simulator today. Our crew must apply Forklift Stability Check before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Pre-Shift & Parking Check, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for R02. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "bg6qrx6U7DI",
@@ -7168,19 +7568,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Forklift Stability Check",
-            "body": "CG inside 3-point triangle; longer Load Center cuts capacity; 15 cm travel height; load UPHILL on slopes."
+            "body": "CG inside 3-point triangle; longer Load Center cuts capacity; 15 cm travel height; load UPHILL on slopes. Example: Applied daily at Dammam Safety Simulator (R02)."
           },
           {
             "title": "Pre-Shift & Parking Check",
-            "body": "Daily check BEFORE driving; Tag-Out leaks/broken alarms; park flat, neutral, brake ON, key OFF."
+            "body": "Daily check BEFORE driving; Tag-Out leaks/broken alarms; park flat, neutral, brake ON, key OFF. Example: Applied daily at Dammam Safety Simulator (R02)."
           },
           {
             "title": "STS & RTG Check",
-            "body": "STS = quay rails ship-to-shore; RTG = rubber-tired yard stacking; Spreader needs 4/4 Twist-Locks GREEN."
+            "body": "STS = quay rails ship-to-shore; RTG = rubber-tired yard stacking; Spreader needs 4/4 Twist-Locks GREEN. Example: Applied daily at Dammam Safety Simulator (R02)."
           },
           {
             "title": "Drop Zone & Wind Check",
-            "body": "Zero humans under suspended loads; lock storm pins above wind limit; taglines instead of bare hands; 1 signalman."
+            "body": "Zero humans under suspended loads; lock storm pins above wind limit; taglines instead of bare hands; 1 signalman. Example: Applied daily at Dammam Safety Simulator (R02)."
           }
         ],
         "lab": {
@@ -7689,7 +8089,40 @@ export const CURRICULUM = {
       "corridorHub": "Al-Kharj Automated Freezer",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L11_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L11 Workplace Briefing — Al-Kharj Automated Freezer",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L11 priority at Al-Kharj Automated Freezer does Tariq raise first?",
+          "How does Noura balance AGV Industrial Use Cases with AMR Collaborative Picking?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Al-Kharj Automated Freezer around AGV Industrial Use Cases.",
+          "Noura pairs AMR Collaborative Picking with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Al-Kharj Automated Freezer today. Our crew must apply AGV Industrial Use Cases before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips AMR Collaborative Picking, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L11. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "ienmTXSGaHw",
@@ -8163,7 +8596,40 @@ export const CURRICULUM = {
       "corridorHub": "NEOM & Riyadh Parcel Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L12_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L12 Workplace Briefing — NEOM & Riyadh Parcel Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L12 priority at NEOM & Riyadh Parcel Hub does Faisal raise first?",
+          "How does Sara balance Kitting & Fulfillment Optimization with End-of-Line Wrapping Robots?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at NEOM & Riyadh Parcel Hub around Kitting & Fulfillment Optimization.",
+          "Sara pairs End-of-Line Wrapping Robots with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at NEOM & Riyadh Parcel Hub today. Our crew must apply Kitting & Fulfillment Optimization before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips End-of-Line Wrapping Robots, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L12. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "1ADjG7Xq7yc",
@@ -8862,7 +9328,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah RFID Portal Lab",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_L13_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L13 Workplace Briefing — Jeddah RFID Portal Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L13 priority at Jeddah RFID Portal Lab does Tariq raise first?",
+          "How does Noura balance 3 Parts of an RFID System with Passive Tags (No Battery)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah RFID Portal Lab around 3 Parts of an RFID System.",
+          "Noura pairs Passive Tags (No Battery) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah RFID Portal Lab today. Our crew must apply 3 Parts of an RFID System before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Passive Tags (No Battery), we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L13. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "z6v67BgcVy4",
@@ -9411,7 +9910,40 @@ export const CURRICULUM = {
       "corridorHub": "Jubail Metal & Drum Yard",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L14_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L14 Workplace Briefing — Jubail Metal & Drum Yard",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L14 priority at Jubail Metal & Drum Yard does Faisal raise first?",
+          "How does Sara balance Big Operational Benefits with Challenge #1: Metal Reflects Waves?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jubail Metal & Drum Yard around Big Operational Benefits.",
+          "Sara pairs Challenge #1: Metal Reflects Waves with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at Jubail Metal & Drum Yard today. Our crew must apply Big Operational Benefits before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Challenge #1: Metal Reflects Waves, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L14. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "xKVtwYe1XsM",
@@ -9447,15 +9979,15 @@ export const CURRICULUM = {
           },
           {
             "title": "Challenge #1: Metal Reflects Waves",
-            "body": "Bare tags stuck directly onto steel drums or foil bounce RF signals away (null reads). Fix: Use foam-spacer On-Metal tags!"
+            "body": "Bare tags stuck directly onto steel drums or foil bounce RF signals away (null reads). Fix: Use foam-spacer On-Metal tags! Example: Applied daily at Jubail Metal & Drum Yard (L14)."
           },
           {
             "title": "Challenge #2: Liquids Absorb Waves",
-            "body": "Water, juice, and oil absorb UHF waves, cutting read distance sharply. Fix: Place tags on outer dry carton flaps away from liquid walls."
+            "body": "Water, juice, and oil absorb UHF waves, cutting read distance sharply. Fix: Place tags on outer dry carton flaps away from liquid walls. Example: Applied daily at Jubail Metal & Drum Yard (L14)."
           },
           {
             "title": "Stray Cross-Lane Reads & Shielding",
-            "body": "Over-powered readers accidentally scan neighboring dock lanes (false receipts). Fix: Lower RF power and hang grounded metal shielding curtains."
+            "body": "Over-powered readers accidentally scan neighboring dock lanes (false receipts). Fix: Lower RF power and hang grounded metal shielding curtains. Example: Applied daily at Jubail Metal & Drum Yard (L14)."
           }
         ],
         "lab": {
@@ -9966,7 +10498,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh CFO Boardroom",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L15_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L15 Workplace Briefing — Riyadh CFO Boardroom",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L15 priority at Riyadh CFO Boardroom does Tariq raise first?",
+          "How does Noura balance CapEx vs. OpEx (TCO) with Simple Payback Period Formula?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Riyadh CFO Boardroom around CapEx vs. OpEx (TCO).",
+          "Noura pairs Simple Payback Period Formula with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Riyadh CFO Boardroom today. Our crew must apply CapEx vs. OpEx (TCO) before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Simple Payback Period Formula, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L15. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "tA_2VmBHVa0",
@@ -10433,7 +10998,40 @@ export const CURRICULUM = {
       "corridorHub": "NEOM Automation PMO",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_L16_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L16 Workplace Briefing — NEOM Automation PMO",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L16 priority at NEOM Automation PMO does Faisal raise first?",
+          "How does Sara balance True Productivity KPIs with 4 Automation Risks?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at NEOM Automation PMO around True Productivity KPIs.",
+          "Sara pairs 4 Automation Risks with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at NEOM Automation PMO today. Our crew must apply True Productivity KPIs before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips 4 Automation Risks, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L16. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "CqSNa8vO1YY",
@@ -10900,7 +11498,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Control Desk",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_L17_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L17 Workplace Briefing — Jeddah Control Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L17 priority at Jeddah Control Desk does Tariq raise first?",
+          "How does Noura balance Why Automate Incident Reports with 5 Mandatory Incident Fields?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Control Desk around Why Automate Incident Reports.",
+          "Noura pairs 5 Mandatory Incident Fields with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Control Desk today. Our crew must apply Why Automate Incident Reports before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips 5 Mandatory Incident Fields, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for L17. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "b2LEdkm6Dl8",
@@ -10936,7 +11567,7 @@ export const CURRICULUM = {
           },
           {
             "title": "5 Mandatory Incident Fields",
-            "body": "Every clear event report states: 1) WHEN (time/date), 2) WHERE (zone/aisle), 3) WHAT happened (fact, no blame), 4) SEVERITY (near miss/injury/downtime), 5) IMMEDIATE ACTION taken."
+            "body": "Every clear event report states: 1) WHEN (time/date), 2) WHERE (zone/aisle), 3) WHAT happened (fact, no blame), 4) SEVERITY (near miss/injury/downtime), 5) IMMEDIATE ACTION taken. Example: Applied daily at Jeddah Control Desk (L17)."
           },
           {
             "title": "Blame-Free Near-Miss Logging",
@@ -11452,7 +12083,40 @@ export const CURRICULUM = {
       "corridorHub": "SLA Operations Tower",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/RLO214_L18_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L18 Workplace Briefing — SLA Operations Tower",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L18 priority at SLA Operations Tower does Faisal raise first?",
+          "How does Sara balance 3-Tier Escalation Hierarchy with Match Channel to Urgency?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at SLA Operations Tower around 3-Tier Escalation Hierarchy.",
+          "Sara pairs Match Channel to Urgency with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at SLA Operations Tower today. Our crew must apply 3-Tier Escalation Hierarchy before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Match Channel to Urgency, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for L18. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "IDI4WtljdAY",
@@ -11484,19 +12148,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "3-Tier Escalation Hierarchy",
-            "body": "Tier 1 Minor (local fix/log by Shift Lead), Tier 2 Moderate (ops delay >30m / repeat fault → Ops Manager + Maint.), Tier 3 Critical (injury, fire, structural danger → Instant Stop + Site Director + Emergency)."
+            "body": "Tier 1 Minor (local fix/log by Shift Lead), Tier 2 Moderate (ops delay >30m / repeat fault → Ops Manager + Maint.), Tier 3 Critical (injury, fire, structural danger → Instant Stop + Site Director + Emergency). Example: Applied daily at SLA Operations Tower (L18)."
           },
           {
             "title": "Match Channel to Urgency",
-            "body": "Never email a raging fire or wait till Monday for a snapped crane cable! Critical = Radio/Call NOW; Routine = Shift log/Email."
+            "body": "Never email a raging fire or wait till Monday for a snapped crane cable! Critical = Radio/Call NOW; Routine = Shift log/Email. Example: Applied daily at SLA Operations Tower (L18)."
           },
           {
             "title": "Structured Shift Handover",
-            "body": "Every handover summarizes: 1) Active green KPIs, 2) Open red/amber tickets, 3) Tagged-out unsafe gear, 4) Next-shift top priority."
+            "body": "Every handover summarizes: 1) Active green KPIs, 2) Open red/amber tickets, 3) Tagged-out unsafe gear, 4) Next-shift top priority. Example: Applied daily at SLA Operations Tower (L18)."
           },
           {
             "title": "Lead With Impact (Bottom Line First)",
-            "body": "Managers need the key fact in 10 seconds: \"Bay 3 halted, zero injuries, repair ETA 45 min, backup Bay 4 active.\""
+            "body": "Managers need the key fact in 10 seconds: \"Bay 3 halted, zero injuries, repair ETA 45 min, backup Bay 4 active.\" Example: Applied daily at SLA Operations Tower (L18)."
           }
         ],
         "lab": {
@@ -11926,7 +12590,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Final Tech Lab",
       "recommendedArena": "RAID",
       "audioFile": "assets/audio/RLO214_R03_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R03 Workplace Briefing — Jeddah Final Tech Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R03 priority at Jeddah Final Tech Lab does Tariq raise first?",
+          "How does Noura balance Unit 5 Inventory Check with Unit 6 Fleet Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jeddah Final Tech Lab around Unit 5 Inventory Check.",
+          "Noura pairs Unit 6 Fleet Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, we are checking Zone B at Jeddah Final Tech Lab today. Our crew must apply Unit 5 Inventory Check before robots restart."
+          },
+          {
+            "s": "Noura",
+            "t": "Good check, Tariq. If anyone skips Unit 6 Fleet Check, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Noura",
+            "t": "Verified for R03. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "u6vxWCkN_HI",
@@ -11958,19 +12655,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 5 Inventory Check",
-            "body": "Auto-replenishment stops empty bins; Drones fly off-shift (line-of-sight only, 25% RTB); Barcode cheap vs. RFID bulk."
+            "body": "Auto-replenishment stops empty bins; Drones fly off-shift (line-of-sight only, 25% RTB); Barcode cheap vs. RFID bulk. Example: Applied daily at Jeddah Final Tech Lab (R03)."
           },
           {
             "title": "Unit 6 Fleet Check",
-            "body": "AGV (fixed heavy), AMR (dynamic LiDAR, one-way lanes), AS/RS (−25°C dense), Wrapper Bots & Right-size boxes."
+            "body": "AGV (fixed heavy), AMR (dynamic LiDAR, one-way lanes), AS/RS (−25°C dense), Wrapper Bots & Right-size boxes. Example: Applied daily at Jeddah Final Tech Lab (R03)."
           },
           {
             "title": "Unit 7 RFID Check",
-            "body": "Passive (no battery, boxes) vs. Active (battery, yard trailers); Metal = On-Metal spacer; Liquid = dry outer flap; Ghost reads = lower power + shield."
+            "body": "Passive (no battery, boxes) vs. Active (battery, yard trailers); Metal = On-Metal spacer; Liquid = dry outer flap; Ghost reads = lower power + shield. Example: Applied daily at Jeddah Final Tech Lab (R03)."
           },
           {
             "title": "Non-Cumulative Focus",
-            "body": "Units 5–9 only on Final! Read every constraint (metal, −25°C, line-of-sight) first."
+            "body": "Units 5–9 only on Final! Read every constraint (metal, −25°C, line-of-sight) first. Example: Applied daily at Jeddah Final Tech Lab (R03)."
           }
         ],
         "lab": {
@@ -12400,7 +13097,40 @@ export const CURRICULUM = {
       "corridorHub": "SLA Final Command Lab",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/RLO214_R04_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R04 Workplace Briefing — SLA Final Command Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R04 priority at SLA Final Command Lab does Faisal raise first?",
+          "How does Sara balance Unit 8 Honest ROI Math with Unit 8 Outage Defense?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at SLA Final Command Lab around Unit 8 Honest ROI Math.",
+          "Sara pairs Unit 8 Outage Defense with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, we are checking Zone B at SLA Final Command Lab today. Our crew must apply Unit 8 Honest ROI Math before robots restart."
+          },
+          {
+            "s": "Sara",
+            "t": "Good check, Faisal. If anyone skips Unit 8 Outage Defense, we risk a near miss, damaged racks, or costly downtime."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. Let us verify the sensor status, test the E-Stop, and log our pre-shift readout cleanly."
+          },
+          {
+            "s": "Sara",
+            "t": "Verified for R04. The automated floor stays safe, fast, and ready for the next shift."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "-KDpbLT8dM8",
@@ -12432,19 +13162,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 8 Honest ROI Math",
-            "body": "Net Save = Gross − OpEx; Payback = CapEx ÷ Net Save. Must stay shorter than remaining building lease!"
+            "body": "Net Save = Gross − OpEx; Payback = CapEx ÷ Net Save. Must stay shorter than remaining building lease! Example: Applied daily at SLA Final Command Lab (R04)."
           },
           {
             "title": "Unit 8 Outage Defense",
-            "body": "Baseline KPIs BEFORE launch, local Saudi spare kit + SLA, manual bypass lane, and early staff training."
+            "body": "Baseline KPIs BEFORE launch, local Saudi spare kit + SLA, manual bypass lane, and early staff training. Example: Applied daily at SLA Final Command Lab (R04)."
           },
           {
             "title": "Unit 9 Incident Reports",
-            "body": "5 fields (When/Where/Fact/Severity/Owner); blame-free near-miss logs; flag repeat errors."
+            "body": "5 fields (When/Where/Fact/Severity/Owner); blame-free near-miss logs; flag repeat errors. Example: Applied daily at SLA Final Command Lab (R04)."
           },
           {
             "title": "Unit 9 Escalation Tiers",
-            "body": "T1 Minor = Log; T2 >30m delay = Call Ops Mgr; T3 Injury/Gas/Fire = E-Stop + Emergency + Director. Bottom line FIRST!"
+            "body": "T1 Minor = Log; T2 >30m delay = Call Ops Mgr; T3 Injury/Gas/Fire = E-Stop + Emergency + Director. Bottom line FIRST! Example: Applied daily at SLA Final Command Lab (R04)."
           }
         ],
         "lab": {

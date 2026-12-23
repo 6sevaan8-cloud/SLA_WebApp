@@ -76,9 +76,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Smart Hub",
       "simTitle": "First Smart Zone Choice — Jeddah Hub",
       "simWinningSwitches": [
-        "1. 1. Mobile Transport Choice: \"Flexible LiDAR AMR fleet\"",
-        "2. 2. High-Bay Inventory Checks: \"Schedule off-shift drone/RFID checks\"",
-        "3. 3. Human Role Shift: \"Train staff as robot techs & QC leads\""
+        "1. Mobile Transport Choice: \"Flexible LiDAR AMR fleet\"",
+        "2. High-Bay Inventory Checks: \"Schedule off-shift drone/RFID checks\"",
+        "3. Human Role Shift: \"Train staff as robot techs & QC leads\""
       ],
       "simTrapDebrief": "Fixed buried wires hate changing layouts — match the robot type to the floor reality.",
       "simGoodOutcome": "AMR flexibility + smart scanning + trained supervisors doubled throughput safely!",
@@ -307,9 +307,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Logistics Park",
       "simTitle": "Readiness Gate — Riyadh Logistics Park",
       "simWinningSwitches": [
-        "1. 1. Before Buying Robots: \"Clean SKU labels, Wi-Fi & 5S floor first\"",
-        "2. 2. Rollout Strategy: \"Launch 1-zone pilot first\"",
-        "3. 3. Downtime Backup Plan: \"Preventive PM + manual bypass lane\""
+        "1. Before Buying Robots: \"Clean SKU labels, Wi-Fi & 5S floor first\"",
+        "2. Rollout Strategy: \"Launch 1-zone pilot first\"",
+        "3. Downtime Backup Plan: \"Preventive PM + manual bypass lane\""
       ],
       "simTrapDebrief": "Never skip clean data, Wi-Fi checks, or a 1-zone pilot!",
       "simGoodOutcome": "Smart phased readiness prevented costly chaos and locked reliable 99.7% accuracy!",
@@ -538,9 +538,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Distribution Center",
       "simTitle": "Layout Redesign — Dammam Hub",
       "simWinningSwitches": [
-        "1. 1. Fast-Mover (A-Item) Placement: \"Right beside Packing/Outbound dock\"",
-        "2. 2. Pedestrian vs. Forklift Safety: \"Bolted steel guardrails + safe crossing\"",
-        "3. 3. Flow Shape Choice: \"Clear U-Flow or I-Flow one-way lanes\""
+        "1. Fast-Mover (A-Item) Placement: \"Right beside Packing/Outbound dock\"",
+        "2. Pedestrian vs. Forklift Safety: \"Bolted steel guardrails + safe crossing\"",
+        "3. Flow Shape Choice: \"Clear U-Flow or I-Flow one-way lanes\""
       ],
       "simTrapDebrief": "Painted lines do NOT stop a 3-ton forklift — use physical steel segregation!",
       "simGoodOutcome": "Clear one-way flow cut forklift travel 35% and bolted guardrails eliminated blind crossings!",
@@ -769,9 +769,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Parts Depot",
       "simTitle": "Equipment Mix Audit — Jubail Parts Depot",
       "simWinningSwitches": [
-        "1. 1. Outdoor Container Ramp: \"Counterbalance forklift\"",
-        "2. 2. Narrow 2.7m Indoor High-Bay: \"Indoor Reach Truck\"",
-        "3. 3. Steady Parcel Stream to Packing: \"Motorized roller conveyor\""
+        "1. Outdoor Container Ramp: \"Counterbalance forklift\"",
+        "2. Narrow 2.7m Indoor High-Bay: \"Indoor Reach Truck\"",
+        "3. Steady Parcel Stream to Packing: \"Motorized roller conveyor\""
       ],
       "simTrapDebrief": "Indoor reach trucks have tiny wheels — keep them on smooth indoor floors, never rough outdoor ramps!",
       "simGoodOutcome": "Every zone matched its ideal machine — zero narrow-aisle scrapes and smooth 1,500 box/hr flow!",
@@ -1000,9 +1000,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Forklift Yard",
       "simTitle": "Safe Forklift Run — Jeddah Dock Ramp",
       "simWinningSwitches": [
-        "1. 1. Travel Fork Posture: \"15 cm low tilted slightly back\"",
-        "2. 2. Driving Down the Ramp: \"Reverse down keeping load UPHILL\"",
-        "3. 3. Tall Stack Blocks Forward View: \"Drive reverse + sound horn at corners\""
+        "1. Travel Fork Posture: \"15 cm low tilted slightly back\"",
+        "2. Driving Down the Ramp: \"Reverse down keeping load UPHILL\"",
+        "3. Tall Stack Blocks Forward View: \"Drive reverse + sound horn at corners\""
       ],
       "simTrapDebrief": "High forks, forward tilt, or downhill loads immediately trigger tip-overs!",
       "simGoodOutcome": "Zero tip risk! Load stayed inside the stability triangle all the way down the ramp.",
@@ -1231,9 +1231,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Forklift Simulator Lab",
       "simTitle": "Pre-Shift Tag-Out Decision — Simulator Lab",
       "simWinningSwitches": [
-        "1. 1. Dispatch Decision on Truck #2: \"Tag-Out OUT OF SERVICE & log report\"",
-        "2. 2. Safe Parking End-of-Shift: \"Forks flat + Neutral + Brake + Key OFF\"",
-        "3. 3. New Trainee Onboarding: \"Simulator checks + supervised floor runs\""
+        "1. Dispatch Decision on Truck #2: \"Tag-Out OUT OF SERVICE & log report\"",
+        "2. Safe Parking End-of-Shift: \"Forks flat + Neutral + Brake + Key OFF\"",
+        "3. New Trainee Onboarding: \"Simulator checks + supervised floor runs\""
       ],
       "simTrapDebrief": "Never wipe away leaks to \"finish the shift\" — report and Tag-Out immediately!",
       "simGoodOutcome": "Unsafe Truck #2 tagged out immediately — zero hydraulic drop or blind reverse collision!",
@@ -1462,9 +1462,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Container Terminal",
       "simTitle": "Container Unload Cycle — Jeddah Berth 12",
       "simWinningSwitches": [
-        "1. 1. Ship-to-Dock Crane: \"STS Ship-to-Shore Crane\"",
-        "2. 2. Twist-Lock Check Before Hoist: \"Verify ALL 4 twist-locks green locked\"",
-        "3. 3. Yard Stacking Crane: \"RTG Rubber-Tired Gantry\""
+        "1. Ship-to-Dock Crane: \"STS Ship-to-Shore Crane\"",
+        "2. Twist-Lock Check Before Hoist: \"Verify ALL 4 twist-locks green locked\"",
+        "3. Yard Stacking Crane: \"RTG Rubber-Tired Gantry\""
       ],
       "simTrapDebrief": "Never hoist a container if even 1 twist-lock fails to turn green!",
       "simGoodOutcome": "4/4 twist-locks confirmed — box moved ship → quay → Block C seamlessly with zero sway!",
@@ -1693,9 +1693,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Port Crane Yard",
       "simTitle": "High-Wind Crane Hold — Dammam Terminal",
       "simWinningSwitches": [
-        "1. 1. Crane Wind Decision: \"Halt lifts & engage storm lock pins\"",
-        "2. 2. Ground Crew Guidance: \"Keep drop zone empty & use taglines once safe\"",
-        "3. 3. Signal Authority: \"1 single authorized signalman (+ any E-Stop)\""
+        "1. Crane Wind Decision: \"Halt lifts & engage storm lock pins\"",
+        "2. Ground Crew Guidance: \"Keep drop zone empty & use taglines once safe\"",
+        "3. Signal Authority: \"1 single authorized signalman (+ any E-Stop)\""
       ],
       "simTrapDebrief": "Wind above limit = automatic stop. ANY worker can call Emergency Stop!",
       "simGoodOutcome": "Storm pins held safely — zero wind swing crash, zero injured ground crew!",
@@ -1924,9 +1924,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh High-Bay Center",
       "simTitle": "Night Cycle Count — Riyadh High-Bay",
       "simWinningSwitches": [
-        "1. 1. Best Counting Schedule: \"Schedule autonomous night off-shift flight\"",
-        "2. 2. Battery Safety Threshold: \"Auto-return to dock at 25% battery\"",
-        "3. 3. Deep Back-Row Visibility: \"Pair camera drone with WMS/RFID audit\""
+        "1. Best Counting Schedule: \"Schedule autonomous night off-shift flight\"",
+        "2. Battery Safety Threshold: \"Auto-return to dock at 25% battery\"",
+        "3. Deep Back-Row Visibility: \"Pair camera drone with WMS/RFID audit\""
       ],
       "simTrapDebrief": "Drones only scan visible front faces — always pair with deep-rack WMS or RFID checks!",
       "simGoodOutcome": "All 8,000 high-bay slots audited in 3.5 hrs overnight with zero ladder risk and 99.6% accuracy!",
@@ -2155,9 +2155,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Fulfillment Hub",
       "simTitle": "Accuracy Upgrade — Dammam Fulfillment",
       "simWinningSwitches": [
-        "1. 1. Replacing Paper Pick Lists: \"Deploy live WMS mobile/wearable scanners\"",
-        "2. 2. High-Volume Box Receiving: \"RFID portal gate for full pallet reads\"",
-        "3. 3. Handling Mismatched Bin Counts: \"Freeze bin, recount, adjust WMS & trace cause\""
+        "1. Replacing Paper Pick Lists: \"Deploy live WMS mobile/wearable scanners\"",
+        "2. High-Volume Box Receiving: \"RFID portal gate for full pallet reads\"",
+        "3. Handling Mismatched Bin Counts: \"Freeze bin, recount, adjust WMS & trace cause\""
       ],
       "simTrapDebrief": "Even 1 skipped scan creates phantom stock that breaks online customer promises!",
       "simGoodOutcome": "Live mobile + RFID scanning pushed accuracy to 99.6% and cut phantom stockouts by 90%!",
@@ -2386,9 +2386,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Review Lab",
       "simTitle": "Midterm Rehearsal — Units 1–2",
       "simWinningSwitches": [
-        "1. 1. Mobile Bot for Shifting Aisles: \"LiDAR AMR\"",
-        "2. 2. Pedestrian Lane Safety: \"Bolted steel guardrails\"",
-        "3. 3. Fast-Mover A-Item Spot: \"Closest to shipping dock\""
+        "1. Mobile Bot for Shifting Aisles: \"LiDAR AMR\"",
+        "2. Pedestrian Lane Safety: \"Bolted steel guardrails\"",
+        "3. Fast-Mover A-Item Spot: \"Closest to shipping dock\""
       ],
       "simTrapDebrief": "Re-check AGV vs. AMR and Reach Truck vs. Counterbalance.",
       "simGoodOutcome": "Strong Units 1–2 mastery — ready for Forklifts & Cranes revision!",
@@ -2617,9 +2617,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Safety Simulator",
       "simTitle": "Midterm Final Check — Units 3–4",
       "simWinningSwitches": [
-        "1. 1. Forklift Starts Tipping Sideways: \"Stay buckled, brace & lean away\"",
-        "2. 2. Crane Lock Status = 3/4 Green: \"Stop & verify 4/4 locked green\"",
-        "3. 3. Signal Authority: \"1 certified signalman + universal E-Stop\""
+        "1. Forklift Starts Tipping Sideways: \"Stay buckled, brace & lean away\"",
+        "2. Crane Lock Status = 3/4 Green: \"Stop & verify 4/4 locked green\"",
+        "3. Signal Authority: \"1 certified signalman + universal E-Stop\""
       ],
       "simTrapDebrief": "Review seat-belt tip rule and 4/4 twist-lock rule before Midterm!",
       "simGoodOutcome": "All Midterm Units 1–4 locked cleanly! Ready for Week 7 Midterm.",
@@ -2848,9 +2848,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Al-Kharj Automated Freezer",
       "simTitle": "Al-Kharj −25°C Freezer Automation",
       "simWinningSwitches": [
-        "1. 1. High-Bay Freezer Storage: \"Sealed lights-out AS/RS system\"",
-        "2. 2. Battery Cold-Weather Choice: \"Cold-rated lithium cells + warm charge bay\"",
-        "3. 3. Shared Dock Robot Speed: \"1.0 m/s capped speed + one-way lanes\""
+        "1. High-Bay Freezer Storage: \"Sealed lights-out AS/RS system\"",
+        "2. Battery Cold-Weather Choice: \"Cold-rated lithium cells + warm charge bay\"",
+        "3. Shared Dock Robot Speed: \"1.0 m/s capped speed + one-way lanes\""
       ],
       "simTrapDebrief": "Standard batteries die fast at −25°C — always specify cold-rated packs and capped dock speeds!",
       "simGoodOutcome": "AS/RS cut energy bills 35%, stopped cold injuries, and kept high accuracy 24/7!",
@@ -3079,9 +3079,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM & Riyadh Parcel Hub",
       "simTitle": "End-of-Line Speedup — Riyadh Parcel Hub",
       "simWinningSwitches": [
-        "1. 1. Pallet Stretch Wrapping: \"Automated Pallet Wrapper Bot\"",
-        "2. 2. Oversized Air-Filled Boxes: \"Right-size auto-boxer + kitting\"",
-        "3. 3. First Last-Mile Bot Zone: \"Mapped gated campus / NEOM loop\""
+        "1. Pallet Stretch Wrapping: \"Automated Pallet Wrapper Bot\"",
+        "2. Oversized Air-Filled Boxes: \"Right-size auto-boxer + kitting\"",
+        "3. First Last-Mile Bot Zone: \"Mapped gated campus / NEOM loop\""
       ],
       "simTrapDebrief": "Oversized boxes trigger higher volumetric freight fees — right-size at the packing station!",
       "simGoodOutcome": "Film waste fell 30%, volumetric shipping dropped sharply, and campus pods delivered 99% on time!",
@@ -3310,9 +3310,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah RFID Portal Lab",
       "simTitle": "RFID Portal Rollout — Jeddah Hub",
       "simWinningSwitches": [
-        "1. 1. Indoor Pallet & Carton Tags: \"Passive UHF tags (low cost)\"",
-        "2. 2. Outdoor Trailer Yard Tracking: \"Active long-range RFID tags\"",
-        "3. 3. Automatic Night Floor Count: \"AMR + UHF RFID reader loop\""
+        "1. Indoor Pallet & Carton Tags: \"Passive UHF tags (low cost)\"",
+        "2. Outdoor Trailer Yard Tracking: \"Active long-range RFID tags\"",
+        "3. Automatic Night Floor Count: \"AMR + UHF RFID reader loop\""
       ],
       "simTrapDebrief": "Never put pricey active battery tags on low-cost boxes — match tag type to range and value!",
       "simGoodOutcome": "Dock portals cleared pallets in 2 sec, yard trailers stayed 100% visible, and AMR+RFID kept 99.8% accuracy!",
@@ -3541,9 +3541,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Metal & Drum Yard",
       "simTitle": "RF Tuning Lab — Jubail Mixed Cargo Gate",
       "simWinningSwitches": [
-        "1. 1. Steel Drum Tag Fix: \"Insulated On-Metal spacer tag\"",
-        "2. 2. Water Pallet Read Fix: \"Stick tag on outer dry air-gap flap\"",
-        "3. 3. Cross-Lane Ghost Reads: \"Tune power down + hang RF shield curtain\""
+        "1. Steel Drum Tag Fix: \"Insulated On-Metal spacer tag\"",
+        "2. Water Pallet Read Fix: \"Stick tag on outer dry air-gap flap\"",
+        "3. Cross-Lane Ghost Reads: \"Tune power down + hang RF shield curtain\""
       ],
       "simTrapDebrief": "Remember the physics: Metal REFLECTS RF, Liquid ABSORBS RF — test real cargo before scaling!",
       "simGoodOutcome": "Tuned power, On-Metal tags, and RF curtains lifted mixed-dock accuracy from 52% to 99.6%!",
@@ -3772,9 +3772,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh CFO Boardroom",
       "simTitle": "CFO Investment Gate — Riyadh Boardroom",
       "simWinningSwitches": [
-        "1. 1. True Net Annual Savings (750k − 150k): \"600k SAR net savings\"",
-        "2. 2. Exact Payback Period (1.5M ÷ 600k): \"2.5 years\"",
-        "3. 3. Smart Risk Check (If Building Lease = 3 yrs): \"Start with modular AMRs / RaaS pilot\""
+        "1. True Net Annual Savings (750k − 150k): \"600k SAR net savings\"",
+        "2. Exact Payback Period (1.5M ÷ 600k): \"2.5 years\"",
+        "3. Smart Risk Check (If Building Lease = 3 yrs): \"Start with modular AMRs / RaaS pilot\""
       ],
       "simTrapDebrief": "Always subtract annual OpEx FIRST before computing Payback Period!",
       "simGoodOutcome": "Honest Net Savings (600k/yr) = 2.5-yr payback — strong case approved cleanly by CFO!",
@@ -4003,9 +4003,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Automation PMO",
       "simTitle": "Scale-Up Risk Gate — NEOM PMO",
       "simWinningSwitches": [
-        "1. 1. Proving True Productivity Gain: \"Compare Before vs. After KPI numbers\"",
-        "2. 2. Outage & Spare-Parts Defense: \"Local spare kit + UPS + manual bypass\"",
-        "3. 3. Winning Staff Support: \"Involve operators early + certify skills\""
+        "1. Proving True Productivity Gain: \"Compare Before vs. After KPI numbers\"",
+        "2. Outage & Spare-Parts Defense: \"Local spare kit + UPS + manual bypass\"",
+        "3. Winning Staff Support: \"Involve operators early + certify skills\""
       ],
       "simTrapDebrief": "Without local spares, a manual bypass, and trained staff, one glitch freezes the whole warehouse!",
       "simGoodOutcome": "Baseline KPIs proved ROI, local spares cut downtime risk, and trained staff embraced the fleet!",
@@ -4234,9 +4234,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Control Desk",
       "simTitle": "Incident Logging Desk — Jeddah Control",
       "simWinningSwitches": [
-        "1. 1. Event Wording Style: \"Objective facts: Time, Zone, Asset, Cause\"",
-        "2. 2. Zero-Injury Near-Miss Rule: \"Log it honestly to fix hazard early\"",
-        "3. 3. Repeat Fault Pattern (3× Same Error): \"Escalate repeat ERR-402 to Maintenance\""
+        "1. Event Wording Style: \"Objective facts: Time, Zone, Asset, Cause\"",
+        "2. Zero-Injury Near-Miss Rule: \"Log it honestly to fix hazard early\"",
+        "3. Repeat Fault Pattern (3× Same Error): \"Escalate repeat ERR-402 to Maintenance\""
       ],
       "simTrapDebrief": "Never blame or hide near misses — objective data fixes systems!",
       "simGoodOutcome": "Clear 5-field factual log spotted the aisle bottleneck and fixed it before day shift arrived!",
@@ -4465,9 +4465,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Operations Tower",
       "simTitle": "Hierarchy Escalation Drill — SLA Tower",
       "simWinningSwitches": [
-        "1. 1. Worker Injury + Electrical Spark: \"E-Stop + Emergency call + Site Director NOW\"",
-        "2. 2. Main Conveyor Down 40 Min: \"Phone call to Ops Manager + Maint. Lead\"",
-        "3. 3. Shift Handover Summary Style: \"Lead with key status, tagged gear & open actions\""
+        "1. Worker Injury + Electrical Spark: \"E-Stop + Emergency call + Site Director NOW\"",
+        "2. Main Conveyor Down 40 Min: \"Phone call to Ops Manager + Maint. Lead\"",
+        "3. Shift Handover Summary Style: \"Lead with key status, tagged gear & open actions\""
       ],
       "simTrapDebrief": "Never email an emergency — match channel speed directly to event severity!",
       "simGoodOutcome": "Every tier hit the exact right person and channel within seconds — zero confusion!",
@@ -4696,9 +4696,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Final Tech Lab",
       "simTitle": "Final Tech Rehearsal — Units 5–7",
       "simWinningSwitches": [
-        "1. 1. Deep Cold −25°C High-Bay: \"Sealed AS/RS + cold-rated battery\"",
-        "2. 2. Steel Drum RFID 0% Reads: \"On-Metal spacer tag\"",
-        "3. 3. Door 1 Ghost-Reading Door 2: \"Lower RF power + shield curtain\""
+        "1. Deep Cold −25°C High-Bay: \"Sealed AS/RS + cold-rated battery\"",
+        "2. Steel Drum RFID 0% Reads: \"On-Metal spacer tag\"",
+        "3. Door 1 Ghost-Reading Door 2: \"Lower RF power + shield curtain\""
       ],
       "simTrapDebrief": "Remember: Metal reflects, Liquid absorbs, Drones = front row only!",
       "simGoodOutcome": "Units 5–7 nailed cleanly! Ready for ROI & Reporting review.",
@@ -4927,9 +4927,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Final Command Lab",
       "simTitle": "Final Readiness Check — Units 8–9",
       "simWinningSwitches": [
-        "1. 1. 800k CapEx, 300k gross, 100k OpEx → Payback: \"4.0 years (subtract OpEx!)\"",
-        "2. 2. Blame-Free Near-Miss Note: \"Objective time, zone, fact, action, owner\"",
-        "3. 3. Worker Injury Escalation Channel: \"Instant E-Stop + Call 997 + Director\""
+        "1. 800k CapEx, 300k gross, 100k OpEx → Payback: \"4.0 years (subtract OpEx!)\"",
+        "2. Blame-Free Near-Miss Note: \"Objective time, zone, fact, action, owner\"",
+        "3. Worker Injury Escalation Channel: \"Instant E-Stop + Call 997 + Director\""
       ],
       "simTrapDebrief": "Always subtract OpEx in ROI and match channel urgency in reports!",
       "simGoodOutcome": "RLO214 Units 5–9 locked! Ready for the Final Exam & Floor Upgrade Pitch.",

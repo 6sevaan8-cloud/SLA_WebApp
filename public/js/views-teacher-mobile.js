@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=43';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=44';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=43';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=43';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=43';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=44';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=44';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=44';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -233,7 +233,7 @@ export function renderMobileRemoteHtml(state, ses) {
               const win = ctrl.opts?.[ctrl.best] || '';
               return `<div style="margin-bottom:4px;"><strong>${idx + 1}.</strong> ${esc(stem)}<br><span style="color:#065F46;font-weight:800;">→ ✅ ${esc(win)}</span></div>`;
             }).join('')
-          : (lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>') || 'Check Lesson tab for full key.';
+          : (lk.simWinningSwitches || []).map((sw) => `• ${esc(String(sw).replace(/^(\d+\.\s+)\1+/, '$1'))}`).join('<br>') || 'Check Lesson tab for full key.';
 
         activeStepPanelHtml = `
           <div class="card accent-cyan" style="padding:14px;">
@@ -690,7 +690,7 @@ export function renderMobileRemoteHtml(state, ses) {
         <div class="kicker" style="color:var(--purple);">${isAis ? '2. LIVE PLATFORM ANSWER KEYS (SIM + JIGSAW + ROGUE AI)' : '2. LIVE ANSWER KEYS (STEP 2 + TEAM CARDS + GAME)'}</div>
         <div style="font-size:0.86rem;margin-top:6px;">
           <strong>${isAis ? '🚀 100-Ship Sim Winning Switches:' : '✅ Step 2 Answer Key:'}</strong><br>
-          ${(lk.simWinningSwitches || []).map((sw) => `• ${esc(sw)}`).join('<br>')}
+          ${(lk.simWinningSwitches || []).map((sw) => `• ${esc(String(sw).replace(/^(\d+\.\s+)\1+/, '$1'))}`).join('<br>')}
           <div style="color:var(--err);margin-top:4px;"><strong>${isAis ? 'Naive AI Trap:' : 'Common Trap:'}</strong> ${esc(lk.simTrapDebrief || '')}</div>
         </div>
         <hr style="border:none;border-top:1px dashed var(--bdr);margin:10px 0;">

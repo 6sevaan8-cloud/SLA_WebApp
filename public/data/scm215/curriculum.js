@@ -1,4 +1,8 @@
-// Auto-generated live SCM215 curriculum (zero PINs / zero confidential exams)
+/**
+ * SCM215 — Logistics Supply Chain Management
+ * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
+ */
+
 export const CURRICULUM = {
   "courseCode": "SCM215",
   "courseName": "SCM215 — Logistics Supply Chain Management",
@@ -1398,7 +1402,40 @@ export const CURRICULUM = {
       "corridorHub": "Saudi National Chain Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "assets/audio/SCM215_L01_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L01 Workplace Briefing — Saudi National Chain Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L01 priority at Saudi National Chain Hub does Tariq raise first?",
+          "How does Noura balance SCM as Business Enabler with The 5 SCOR Processes?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Saudi National Chain Hub around SCM as Business Enabler.",
+          "Noura pairs The 5 SCOR Processes with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Saudi National Chain Hub asked for a clear Vision 2030 update. We should lead with SCM as Business Enabler."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with The 5 SCOR Processes so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L01. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "5EMnMnlXhMQ",
@@ -1850,7 +1887,40 @@ export const CURRICULUM = {
       "corridorHub": "Vision 2030 Gateway Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "assets/audio/SCM215_L02_Audio.wav",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L02 Workplace Briefing — Vision 2030 Gateway Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L02 priority at Vision 2030 Gateway Hub does Faisal raise first?",
+          "How does Sara balance Competitive Advantage via SCM with Saudi Geographic Power?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Vision 2030 Gateway Hub around Competitive Advantage via SCM.",
+          "Sara pairs Saudi Geographic Power with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Vision 2030 Gateway Hub asked for a clear Vision 2030 update. We should lead with Competitive Advantage via SCM."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Saudi Geographic Power so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L02. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "KbilM8ik4N8",
@@ -2308,7 +2378,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Partnership Desk",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L03 Workplace Briefing — Dammam Partnership Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L03 priority at Dammam Partnership Desk does Tariq raise first?",
+          "How does Noura balance SRM (Upstream Suppliers) with CRM (Downstream Customers)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Dammam Partnership Desk around SRM (Upstream Suppliers).",
+          "Noura pairs CRM (Downstream Customers) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Dammam Partnership Desk asked for a clear Vision 2030 update. We should lead with SRM (Upstream Suppliers)."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with CRM (Downstream Customers) so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L03. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "01fC4x2vguM",
@@ -2759,7 +2862,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Project Office",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L04 Workplace Briefing — Jeddah Project Office",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L04 priority at Jeddah Project Office does Faisal raise first?",
+          "How does Sara balance Who Is a Stakeholder? with Power × Interest Matrix?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jeddah Project Office around Who Is a Stakeholder?.",
+          "Sara pairs Power × Interest Matrix with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Jeddah Project Office asked for a clear Vision 2030 update. We should lead with Who Is a Stakeholder?."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Power × Interest Matrix so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L04. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "HP2MZscvFl8",
@@ -2795,7 +2931,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Power × Interest Matrix",
-            "body": "4 quadrants: Manage Closely (High P / High I), Keep Satisfied (High P / Low I), Keep Informed (Low P / High I), Monitor (Low P / Low I)."
+            "body": "4 quadrants: Manage Closely (High P / High I), Keep Satisfied (High P / Low I), Keep Informed (Low P / High I), Monitor (Low P / Low I). Example: Applied daily at Jeddah Project Office (L04)."
           },
           {
             "title": "Tailor the Message",
@@ -3217,7 +3353,40 @@ export const CURRICULUM = {
       "corridorHub": "Global Red Sea Desk",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L05 Workplace Briefing — Global Red Sea Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L05 priority at Global Red Sea Desk does Tariq raise first?",
+          "How does Noura balance Why Global Trade Exists with Global Chokepoints?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Global Red Sea Desk around Why Global Trade Exists.",
+          "Noura pairs Global Chokepoints with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Global Red Sea Desk asked for a clear Vision 2030 update. We should lead with Why Global Trade Exists."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Global Chokepoints so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L05. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "RZKX-0SK41U",
@@ -3249,15 +3418,15 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Why Global Trade Exists",
-            "body": "Countries specialize where they hold natural resources, tech, or cost edge — Saudi exports petrochemicals/dates and imports cars/electronics."
+            "body": "Countries specialize where they hold natural resources, tech, or cost edge — Saudi exports petrochemicals/dates and imports cars/electronics. Example: Applied daily at Global Red Sea Desk (L05)."
           },
           {
             "title": "Global Chokepoints",
-            "body": "Major sea trade narrows through vital gates (Suez Canal, Bab al-Mandab, Strait of Malacca, Hormuz). One blockage ripples worldwide!"
+            "body": "Major sea trade narrows through vital gates (Suez Canal, Bab al-Mandab, Strait of Malacca, Hormuz). One blockage ripples worldwide! Example: Applied daily at Global Red Sea Desk (L05)."
           },
           {
             "title": "Economic Interdependence",
-            "body": "One smartphone uses chips from Taiwan, screens from Korea, minerals from Africa, and assembly in Asia before landing in Jeddah."
+            "body": "One smartphone uses chips from Taiwan, screens from Korea, minerals from Africa, and assembly in Asia before landing in Jeddah. Example: Applied daily at Global Red Sea Desk (L05)."
           },
           {
             "title": "Nearshoring & Regional Shifts",
@@ -3669,7 +3838,40 @@ export const CURRICULUM = {
       "corridorHub": "GCC Cross-Border Desk",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L06 Workplace Briefing — GCC Cross-Border Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L06 priority at GCC Cross-Border Desk does Faisal raise first?",
+          "How does Sara balance True Total Landed Cost with FX & Geopolitical Swings?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at GCC Cross-Border Desk around True Total Landed Cost.",
+          "Sara pairs FX & Geopolitical Swings with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at GCC Cross-Border Desk asked for a clear Vision 2030 update. We should lead with True Total Landed Cost."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with FX & Geopolitical Swings so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L06. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "kO9mqnGbcW8",
@@ -3713,7 +3915,7 @@ export const CURRICULUM = {
           },
           {
             "title": "The China+1 / Hybrid Rule",
-            "body": "Keep low-cost global volume on predictable base items while qualifying a second regional supplier for peak or shock protection."
+            "body": "Keep low-cost global volume on predictable base items while qualifying a second regional supplier for peak or shock protection. Example: Applied daily at GCC Cross-Border Desk (L06)."
           }
         ],
         "lab": {
@@ -4127,7 +4329,40 @@ export const CURRICULUM = {
       "corridorHub": "KSA Footprint Lab",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L07 Workplace Briefing — KSA Footprint Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L07 priority at KSA Footprint Lab does Tariq raise first?",
+          "How does Noura balance Centralized vs. Decentralized with Facility Allocation Factors?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at KSA Footprint Lab around Centralized vs. Decentralized.",
+          "Noura pairs Facility Allocation Factors with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at KSA Footprint Lab asked for a clear Vision 2030 update. We should lead with Centralized vs. Decentralized."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Facility Allocation Factors so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L07. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "6MST0oMsAs0",
@@ -4585,7 +4820,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh 3PL Strategy Desk",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L08 Workplace Briefing — Riyadh 3PL Strategy Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L08 priority at Riyadh 3PL Strategy Desk does Faisal raise first?",
+          "How does Sara balance Private (Owned/Leased) Warehouse with Public (Pay-per-Pallet) Warehouse?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh 3PL Strategy Desk around Private (Owned/Leased) Warehouse.",
+          "Sara pairs Public (Pay-per-Pallet) Warehouse with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Riyadh 3PL Strategy Desk asked for a clear Vision 2030 update. We should lead with Private (Owned/Leased) Warehouse."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Public (Pay-per-Pallet) Warehouse so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L08. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "u8BPxYmLeo0",
@@ -5036,7 +5304,40 @@ export const CURRICULUM = {
       "corridorHub": "GCC Operations Desk",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L09 Workplace Briefing — GCC Operations Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L09 priority at GCC Operations Desk does Tariq raise first?",
+          "How does Noura balance Cost vs. Service Sweet Spot with Extreme Heat & Cold-Chain Strain?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at GCC Operations Desk around Cost vs. Service Sweet Spot.",
+          "Noura pairs Extreme Heat & Cold-Chain Strain with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at GCC Operations Desk asked for a clear Vision 2030 update. We should lead with Cost vs. Service Sweet Spot."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Extreme Heat & Cold-Chain Strain so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L09. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "WjxoCE_qpXo",
@@ -5068,7 +5369,7 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Cost vs. Service Sweet Spot",
-            "body": "Moving from 95% to 99.9% service often doubles inventory & freight cost! Find the exact level customers actually pay for."
+            "body": "Moving from 95% to 99.9% service often doubles inventory & freight cost! Find the exact level customers actually pay for. Example: Applied daily at GCC Operations Desk (L09)."
           },
           {
             "title": "Extreme Heat & Cold-Chain Strain",
@@ -5076,7 +5377,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Vast Intercity Distances",
-            "body": "Jeddah → Riyadh (950 km) and Jeddah → Dammam (1,350 km) demand strong line-haul relays, rest bays, and regional buffers."
+            "body": "Jeddah → Riyadh (950 km) and Jeddah → Dammam (1,350 km) demand strong line-haul relays, rest bays, and regional buffers. Example: Applied daily at GCC Operations Desk (L09)."
           },
           {
             "title": "GCC Peak & Border Dynamics",
@@ -5494,7 +5795,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Inventory Hub",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L10 Workplace Briefing — Dammam Inventory Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L10 priority at Dammam Inventory Hub does Faisal raise first?",
+          "How does Sara balance ABC Classification (80/20 Rule) with Cycle Count vs. Annual Shutdown?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Inventory Hub around ABC Classification (80/20 Rule).",
+          "Sara pairs Cycle Count vs. Annual Shutdown with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Dammam Inventory Hub asked for a clear Vision 2030 update. We should lead with ABC Classification (80/20 Rule)."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Cycle Count vs. Annual Shutdown so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L10. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "tZxS7uCmIcU",
@@ -5526,11 +5860,11 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "ABC Classification (80/20 Rule)",
-            "body": "A-Items (~20% of SKUs, ~80% of value) get tightest control & frequent checks; B-Items moderate; C-Items (~50% SKUs, ~5% value) get simple light checks."
+            "body": "A-Items (~20% of SKUs, ~80% of value) get tightest control & frequent checks; B-Items moderate; C-Items (~50% SKUs, ~5% value) get simple light checks. Example: Applied daily at Dammam Inventory Hub (L10)."
           },
           {
             "title": "Cycle Count vs. Annual Shutdown",
-            "body": "Cycle counting checks small groups of SKUs every day/week while business stays OPEN — zero stressful 3-day yearly shutdowns!"
+            "body": "Cycle counting checks small groups of SKUs every day/week while business stays OPEN — zero stressful 3-day yearly shutdowns! Example: Applied daily at Dammam Inventory Hub (L10)."
           },
           {
             "title": "Matching Count Frequency",
@@ -5538,7 +5872,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Fixing Root Variance",
-            "body": "When counts miss WMS numbers, fix the CAUSE (bad label, skipped scan, theft) — do not just overwrite the number blindly!"
+            "body": "When counts miss WMS numbers, fix the CAUSE (bad label, skipped scan, theft) — do not just overwrite the number blindly! Example: Applied daily at Dammam Inventory Hub (L10)."
           }
         ],
         "lab": {
@@ -5953,7 +6287,40 @@ export const CURRICULUM = {
       "corridorHub": "Jubail Lean Factory Lab",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L11 Workplace Briefing — Jubail Lean Factory Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L11 priority at Jubail Lean Factory Lab does Tariq raise first?",
+          "How does Noura balance Core Lean Rule: Value vs. Waste with TIMWOODS — First 4 Wastes?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Jubail Lean Factory Lab around Core Lean Rule: Value vs. Waste.",
+          "Noura pairs TIMWOODS — First 4 Wastes with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Jubail Lean Factory Lab asked for a clear Vision 2030 update. We should lead with Core Lean Rule: Value vs. Waste."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with TIMWOODS — First 4 Wastes so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L11. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "55yqPovAcZk",
@@ -5993,11 +6360,11 @@ export const CURRICULUM = {
           },
           {
             "title": "TIMWOODS — Last 4 Wastes",
-            "body": "Overproduction (making too early — WORST!), Overprocessing (extra unneeded stamps), Defects (wrong picks/scrap), Skills (ignoring staff ideas)."
+            "body": "Overproduction (making too early — WORST!), Overprocessing (extra unneeded stamps), Defects (wrong picks/scrap), Skills (ignoring staff ideas). Example: Applied daily at Jubail Lean Factory Lab (L11)."
           },
           {
             "title": "Push vs. Pull Mindset",
-            "body": "Push builds extra stock guessing forecasts; Pull replaces ONLY what real customer demand just took — slashing excess inventory waste."
+            "body": "Push builds extra stock guessing forecasts; Pull replaces ONLY what real customer demand just took — slashing excess inventory waste. Example: Applied daily at Jubail Lean Factory Lab (L11)."
           }
         ],
         "lab": {
@@ -6414,7 +6781,40 @@ export const CURRICULUM = {
       "corridorHub": "Dammam Lean Workstation",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L12 Workplace Briefing — Dammam Lean Workstation",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L12 priority at Dammam Lean Workstation does Faisal raise first?",
+          "How does Sara balance The 5S Workplace Method with Kanban Visual Pull Signal?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Dammam Lean Workstation around The 5S Workplace Method.",
+          "Sara pairs Kanban Visual Pull Signal with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Dammam Lean Workstation asked for a clear Vision 2030 update. We should lead with The 5S Workplace Method."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Kanban Visual Pull Signal so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L12. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "8gKJ3_Hm3dM",
@@ -6446,7 +6846,7 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "The 5S Workplace Method",
-            "body": "1) Sort (remove junk), 2) Set in order (shadow boards/labels), 3) Shine (clean & inspect), 4) Standardize (same rule every bay), 5) Sustain (daily habit audit)."
+            "body": "1) Sort (remove junk), 2) Set in order (shadow boards/labels), 3) Shine (clean & inspect), 4) Standardize (same rule every bay), 5) Sustain (daily habit audit). Example: Applied daily at Dammam Lean Workstation (L12)."
           },
           {
             "title": "Kanban Visual Pull Signal",
@@ -6458,7 +6858,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Why \"Sustain\" Is Hardest",
-            "body": "Any crew cleans up on Day 1 for a visitor; winning teams keep 5S alive on Month 12 via 2-min shift-end checks and visible pride."
+            "body": "Any crew cleans up on Day 1 for a visitor; winning teams keep 5S alive on Month 12 via 2-min shift-end checks and visible pride. Example: Applied daily at Dammam Lean Workstation (L12)."
           }
         ],
         "lab": {
@@ -6873,7 +7273,40 @@ export const CURRICULUM = {
       "corridorHub": "Midterm Seminar Review 1",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R01 Workplace Briefing — Midterm Seminar Review 1",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R01 priority at Midterm Seminar Review 1 does Tariq raise first?",
+          "How does Noura balance Unit 1 SCOR Check with Unit 2 SRM/CRM Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Midterm Seminar Review 1 around Unit 1 SCOR Check.",
+          "Noura pairs Unit 2 SRM/CRM Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Midterm Seminar Review 1 asked for a clear Vision 2030 update. We should lead with Unit 1 SCOR Check."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Unit 2 SRM/CRM Check so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for R01. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "obTwj00NPK8",
@@ -6905,19 +7338,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 1 SCOR Check",
-            "body": "Plan/Source/Make/Deliver/Return + Goods/Cash/2-way Info + Saudi 3-continent Vision 2030 edge."
+            "body": "Plan/Source/Make/Deliver/Return + Goods/Cash/2-way Info + Saudi 3-continent Vision 2030 edge. Example: Applied daily at Midterm Seminar Review 1 (R01)."
           },
           {
             "title": "Unit 2 SRM/CRM Check",
-            "body": "SRM (upstream trusted vendors), CRM (downstream loyal buyers), Power × Interest stakeholder tailoring."
+            "body": "SRM (upstream trusted vendors), CRM (downstream loyal buyers), Power × Interest stakeholder tailoring. Example: Applied daily at Midterm Seminar Review 1 (R01)."
           },
           {
             "title": "Unit 3 Global Check",
-            "body": "Chokepoints, Interdependence, Nearshoring, and Total Landed Cost (Product + Freight + Duty + Ins + Risk)."
+            "body": "Chokepoints, Interdependence, Nearshoring, and Total Landed Cost (Product + Freight + Duty + Ins + Risk). Example: Applied daily at Midterm Seminar Review 1 (R01)."
           },
           {
             "title": "Seminar Exam Mindset",
-            "body": "Explain WHY a trade-off fits the exact Saudi business promise!"
+            "body": "Explain WHY a trade-off fits the exact Saudi business promise! Example: Applied daily at Midterm Seminar Review 1 (R01)."
           }
         ],
         "lab": {
@@ -7325,7 +7758,40 @@ export const CURRICULUM = {
       "corridorHub": "Midterm Seminar Review 2",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R02 Workplace Briefing — Midterm Seminar Review 2",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R02 priority at Midterm Seminar Review 2 does Faisal raise first?",
+          "How does Sara balance Unit 4 Network Check with Unit 5 Ops & ABC Check?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Midterm Seminar Review 2 around Unit 4 Network Check.",
+          "Sara pairs Unit 5 Ops & ABC Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Midterm Seminar Review 2 asked for a clear Vision 2030 update. We should lead with Unit 4 Network Check."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Unit 5 Ops & ABC Check so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for R02. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "PIHZK-1CR3g",
@@ -7357,19 +7823,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 4 Network Check",
-            "body": "1 Central (pooling) vs. 3 Regional (JED/RYD/DMM speed); Private vs. Public vs. 3PL; Consolidation vs. Break-Bulk."
+            "body": "1 Central (pooling) vs. 3 Regional (JED/RYD/DMM speed); Private vs. Public vs. 3PL; Consolidation vs. Break-Bulk. Example: Applied daily at Midterm Seminar Review 2 (R02)."
           },
           {
             "title": "Unit 5 Ops & ABC Check",
-            "body": "97% sweet spot > blind 99.99%; KSA heat/night loading; ABC 80/20 value; Cycle count stays open."
+            "body": "97% sweet spot > blind 99.99%; KSA heat/night loading; ABC 80/20 value; Cycle count stays open. Example: Applied daily at Midterm Seminar Review 2 (R02)."
           },
           {
             "title": "Unit 6 Lean Check",
-            "body": "TIMWOODS (Overproduction worst; Transport = cargo, Motion = human); 5S (Sustain hardest); Kanban pull; Kaizen small wins."
+            "body": "TIMWOODS (Overproduction worst; Transport = cargo, Motion = human); 5S (Sustain hardest); Kanban pull; Kaizen small wins. Example: Applied daily at Midterm Seminar Review 2 (R02)."
           },
           {
             "title": "Ready for Week 7 Midterm",
-            "body": "Combine real Saudi cases with crisp trade-off explanations on every essay/SAQ!"
+            "body": "Combine real Saudi cases with crisp trade-off explanations on every essay/SAQ! Example: Applied daily at Midterm Seminar Review 2 (R02)."
           }
         ],
         "lab": {
@@ -7784,7 +8250,40 @@ export const CURRICULUM = {
       "corridorHub": "SABIC Quality Desk",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L13 Workplace Briefing — SABIC Quality Desk",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L13 priority at SABIC Quality Desk does Tariq raise first?",
+          "How does Noura balance Why Averages Hide Variation with Six Sigma Target?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at SABIC Quality Desk around Why Averages Hide Variation.",
+          "Noura pairs Six Sigma Target with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at SABIC Quality Desk asked for a clear Vision 2030 update. We should lead with Why Averages Hide Variation."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Six Sigma Target so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L13. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "cngit0ww9-8",
@@ -7816,7 +8315,7 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Why Averages Hide Variation",
-            "body": "If deliveries average 3 days — arriving anywhere from 1 to 7 days — customers are STILL angry! Lower variation delivers predictable 3±0.2 days."
+            "body": "If deliveries average 3 days — arriving anywhere from 1 to 7 days — customers are STILL angry! Lower variation delivers predictable 3±0.2 days. Example: Applied daily at SABIC Quality Desk (L13)."
           },
           {
             "title": "Six Sigma Target",
@@ -7824,11 +8323,11 @@ export const CURRICULUM = {
           },
           {
             "title": "The 5 DMAIC Phases",
-            "body": "Define (problem/goal) → Measure (baseline data) → Analyze (root cause) → Improve (test fix) → Control (lock habit & monitor)."
+            "body": "Define (problem/goal) → Measure (baseline data) → Analyze (root cause) → Improve (test fix) → Control (lock habit & monitor). Example: Applied daily at SABIC Quality Desk (L13)."
           },
           {
             "title": "Don’t Jump Straight to \"Improve\"",
-            "body": "Teams that guess solutions before Measuring and Analyzing fix the WRONG problem and waste cash."
+            "body": "Teams that guess solutions before Measuring and Analyzing fix the WRONG problem and waste cash. Example: Applied daily at SABIC Quality Desk (L13)."
           }
         ],
         "lab": {
@@ -8243,7 +8742,40 @@ export const CURRICULUM = {
       "corridorHub": "Jeddah Quality Lab",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L14 Workplace Briefing — Jeddah Quality Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L14 priority at Jeddah Quality Lab does Faisal raise first?",
+          "How does Sara balance Pareto Chart (80/20 Priorities) with Fishbone (Ishikawa) Diagram?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Jeddah Quality Lab around Pareto Chart (80/20 Priorities).",
+          "Sara pairs Fishbone (Ishikawa) Diagram with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Jeddah Quality Lab asked for a clear Vision 2030 update. We should lead with Pareto Chart (80/20 Priorities)."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Fishbone (Ishikawa) Diagram so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L14. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "lsGwqk_agcQ",
@@ -8279,15 +8811,15 @@ export const CURRICULUM = {
           },
           {
             "title": "Fishbone (Ishikawa) Diagram",
-            "body": "Team brainstorming map branching off the problem head into categories: People, Process/Method, Machine, Material, Environment, Measurement."
+            "body": "Team brainstorming map branching off the problem head into categories: People, Process/Method, Machine, Material, Environment, Measurement. Example: Applied daily at Jeddah Quality Lab (L14)."
           },
           {
             "title": "Control Chart (UCL / LCL)",
-            "body": "Time-series line tracking output against Upper and Lower Control Limits. Any point outside limits signals an abnormal \"special cause\" to fix NOW."
+            "body": "Time-series line tracking output against Upper and Lower Control Limits. Any point outside limits signals an abnormal \"special cause\" to fix NOW. Example: Applied daily at Jeddah Quality Lab (L14)."
           },
           {
             "title": "Using the 3 Tools Together",
-            "body": "Pareto picks WHAT problem to fix → Fishbone maps WHY it happens → Control Chart watches it stay fixed over time!"
+            "body": "Pareto picks WHAT problem to fix → Fishbone maps WHY it happens → Control Chart watches it stay fixed over time! Example: Applied daily at Jeddah Quality Lab (L14)."
           }
         ],
         "lab": {
@@ -8702,7 +9234,40 @@ export const CURRICULUM = {
       "corridorHub": "Saudi Digital Backbone Hub",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L15 Workplace Briefing — Saudi Digital Backbone Hub",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L15 priority at Saudi Digital Backbone Hub does Tariq raise first?",
+          "How does Noura balance ERP (The Company Brain) with WMS & TMS (Execution Arms)?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Saudi Digital Backbone Hub around ERP (The Company Brain).",
+          "Noura pairs WMS & TMS (Execution Arms) with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Saudi Digital Backbone Hub asked for a clear Vision 2030 update. We should lead with ERP (The Company Brain)."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with WMS & TMS (Execution Arms) so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L15. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "BH9si9kKaI4",
@@ -9154,7 +9719,40 @@ export const CURRICULUM = {
       "corridorHub": "Riyadh KPI War Room",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L16 Workplace Briefing — Riyadh KPI War Room",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L16 priority at Riyadh KPI War Room does Faisal raise first?",
+          "How does Sara balance Cost-to-Serve with Order Cycle Time?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Riyadh KPI War Room around Cost-to-Serve.",
+          "Sara pairs Order Cycle Time with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Riyadh KPI War Room asked for a clear Vision 2030 update. We should lead with Cost-to-Serve."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Order Cycle Time so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L16. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "8TC6KjQb68c",
@@ -9190,7 +9788,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Order Cycle Time",
-            "body": "Total time from order click to customer door delivery. Shorter, tighter cycle times boost loyalty and cut needed safety stock."
+            "body": "Total time from order click to customer door delivery. Shorter, tighter cycle times boost loyalty and cut needed safety stock. Example: Applied daily at Riyadh KPI War Room (L16)."
           },
           {
             "title": "Fill Rate %",
@@ -9198,7 +9796,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Dashboards & Benchmarking",
-            "body": "Clean visual dashboards highlight ONLY red targets needing fast action; Benchmarking compares your KPIs fairly against industry leaders to find real gaps."
+            "body": "Clean visual dashboards highlight ONLY red targets needing fast action; Benchmarking compares your KPIs fairly against industry leaders to find real gaps. Example: Applied daily at Riyadh KPI War Room (L16)."
           }
         ],
         "lab": {
@@ -9612,7 +10210,40 @@ export const CURRICULUM = {
       "corridorHub": "Resilience Command Center",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L17 Workplace Briefing — Resilience Command Center",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which L17 priority at Resilience Command Center does Tariq raise first?",
+          "How does Noura balance 4 SCRM Risk Categories with Single Point of Failure?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Resilience Command Center around 4 SCRM Risk Categories.",
+          "Noura pairs Single Point of Failure with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Resilience Command Center asked for a clear Vision 2030 update. We should lead with 4 SCRM Risk Categories."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Single Point of Failure so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for L17. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "a1tC9GHQkuk",
@@ -9644,7 +10275,7 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "4 SCRM Risk Categories",
-            "body": "Supply (vendor halt), Demand (panic surge), Operational (fire/IT outage), and External/Macro (pandemic, war, canal block, flood)."
+            "body": "Supply (vendor halt), Demand (panic surge), Operational (fire/IT outage), and External/Macro (pandemic, war, canal block, flood). Example: Applied daily at Resilience Command Center (L17)."
           },
           {
             "title": "Single Point of Failure",
@@ -9652,11 +10283,11 @@ export const CURRICULUM = {
           },
           {
             "title": "3 Resilience Pillars",
-            "body": "1) Visibility (see Tier-1 & Tier-2 risks early), 2) Redundancy/Multi-Sourcing (backup vendors + smart buffer), 3) Agility (pivot fast)."
+            "body": "1) Visibility (see Tier-1 & Tier-2 risks early), 2) Redundancy/Multi-Sourcing (backup vendors + smart buffer), 3) Agility (pivot fast). Example: Applied daily at Resilience Command Center (L17)."
           },
           {
             "title": "Core COVID-19 Lesson",
-            "body": "Ultra-thin pure Just-in-Time broke worldwide during lockdowns; smart firms now balance Lean efficiency with targeted resilience buffers."
+            "body": "Ultra-thin pure Just-in-Time broke worldwide during lockdowns; smart firms now balance Lean efficiency with targeted resilience buffers. Example: Applied daily at Resilience Command Center (L17)."
           }
         ],
         "lab": {
@@ -10070,7 +10701,40 @@ export const CURRICULUM = {
       "corridorHub": "Saudi Green 2030 Capstone",
       "recommendedArena": "ROGUE_AI",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "L18 Workplace Briefing — Saudi Green 2030 Capstone",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which L18 priority at Saudi Green 2030 Capstone does Faisal raise first?",
+          "How does Sara balance Triple Bottom Line (3 Ps) with ESG Standards Explained?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Saudi Green 2030 Capstone around Triple Bottom Line (3 Ps).",
+          "Sara pairs ESG Standards Explained with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Saudi Green 2030 Capstone asked for a clear Vision 2030 update. We should lead with Triple Bottom Line (3 Ps)."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with ESG Standards Explained so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for L18. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "JcgDvVFbW9s",
@@ -10106,7 +10770,7 @@ export const CURRICULUM = {
           },
           {
             "title": "ESG Standards Explained",
-            "body": "E = Environmental (carbon/water/waste), S = Social (worker safety/training/fairness), G = Governance (honest ethics, transparent audits, zero corruption)."
+            "body": "E = Environmental (carbon/water/waste), S = Social (worker safety/training/fairness), G = Governance (honest ethics, transparent audits, zero corruption). Example: Applied daily at Saudi Green 2030 Capstone (L18)."
           },
           {
             "title": "Circular Economy vs. Take-Make-Trash",
@@ -10114,7 +10778,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Saudi Capstone Focus (Unit 11)",
-            "body": "Design a resilient AND sustainable supply chain for 1 real Saudi firm balancing KPIs, multi-sourcing, and Vision 2030 Green goals."
+            "body": "Design a resilient AND sustainable supply chain for 1 real Saudi firm balancing KPIs, multi-sourcing, and Vision 2030 Green goals. Example: Applied daily at Saudi Green 2030 Capstone (L18)."
           }
         ],
         "lab": {
@@ -10542,7 +11206,40 @@ export const CURRICULUM = {
       "corridorHub": "Final Seminar Review 1",
       "recommendedArena": "RAID",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R03 Workplace Briefing — Final Seminar Review 1",
+        "durationHint": "0:55",
+        "speakers": [
+          "Tariq (Orus)",
+          "Noura (Kore)"
+        ],
+        "hunt": [
+          "Which R03 priority at Final Seminar Review 1 does Tariq raise first?",
+          "How does Noura balance Unit 7 Quality Check with Unit 8 Digital Check?"
+        ],
+        "clues": [
+          "Tariq anchors the decision at Final Seminar Review 1 around Unit 7 Quality Check.",
+          "Noura pairs Unit 8 Digital Check with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Tariq",
+            "t": "Noura, leadership at Final Seminar Review 1 asked for a clear Vision 2030 update. We should lead with Unit 7 Quality Check."
+          },
+          {
+            "s": "Noura",
+            "t": "Good plan, Tariq. Let us balance that trade-off with Unit 8 Digital Check so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Tariq",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Noura",
+            "t": "Ready for R03. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "3zHZKZfjf1o",
@@ -10574,19 +11271,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Unit 7 Quality Check",
-            "body": "Shrink variation (3.4/M target); DMAIC order; Pareto (80/20), Fishbone (6M), Control Chart (UCL/LCL)."
+            "body": "Shrink variation (3.4/M target); DMAIC order; Pareto (80/20), Fishbone (6M), Control Chart (UCL/LCL). Example: Applied daily at Final Seminar Review 1 (R03)."
           },
           {
             "title": "Unit 8 Digital Check",
-            "body": "ERP (brain), WMS (inside 4 walls), TMS (outside road), AI (predict), Blockchain (multi-party origin)."
+            "body": "ERP (brain), WMS (inside 4 walls), TMS (outside road), AI (predict), Blockchain (multi-party origin). Example: Applied daily at Final Seminar Review 1 (R03)."
           },
           {
             "title": "Unit 9 KPI Check",
-            "body": "Cost-to-Serve (hidden rush loss), Order Cycle Time (speed), Fill Rate (stock %), Benchmarks & clean 5-KPI boards."
+            "body": "Cost-to-Serve (hidden rush loss), Order Cycle Time (speed), Fill Rate (stock %), Benchmarks & clean 5-KPI boards. Example: Applied daily at Final Seminar Review 1 (R03)."
           },
           {
             "title": "Non-Cumulative Focus",
-            "body": "Units 7–12 ONLY on Final Exam! Check every tool distinction sharply."
+            "body": "Units 7–12 ONLY on Final Exam! Check every tool distinction sharply. Example: Applied daily at Final Seminar Review 1 (R03)."
           }
         ],
         "lab": {
@@ -11001,7 +11698,40 @@ export const CURRICULUM = {
       "corridorHub": "Boardroom Strategic Fit Lab",
       "recommendedArena": "BLITZ",
       "audioFile": "",
-      "audioMeta": null,
+      "audioMeta": {
+        "title": "R04 Workplace Briefing — Boardroom Strategic Fit Lab",
+        "durationHint": "0:55",
+        "speakers": [
+          "Faisal (Iapetus)",
+          "Sara (Aoede)"
+        ],
+        "hunt": [
+          "Which R04 priority at Boardroom Strategic Fit Lab does Faisal raise first?",
+          "How does Sara balance Value Proposition vs. Design with Efficient (Lean) Supply Chain?"
+        ],
+        "clues": [
+          "Faisal anchors the decision at Boardroom Strategic Fit Lab around Value Proposition vs. Design.",
+          "Sara pairs Efficient (Lean) Supply Chain with measurable KPI tracking and risk mitigation."
+        ],
+        "turns": [
+          {
+            "s": "Faisal",
+            "t": "Sara, leadership at Boardroom Strategic Fit Lab asked for a clear Vision 2030 update. We should lead with Value Proposition vs. Design."
+          },
+          {
+            "s": "Sara",
+            "t": "Good plan, Faisal. Let us balance that trade-off with Efficient (Lean) Supply Chain so cost, service, and ESG stay aligned."
+          },
+          {
+            "s": "Faisal",
+            "t": "Agreed. I will pull our weekly dashboard KPIs and add a backup supplier mitigation note."
+          },
+          {
+            "s": "Sara",
+            "t": "Ready for R04. Our supply chain plan is resilient, lean, and aligned with strategic fit."
+          }
+        ]
+      },
       "videos": [
         {
           "id": "Jakk2wSY8h8",
@@ -11033,19 +11763,19 @@ export const CURRICULUM = {
         "pillars": [
           {
             "title": "Value Proposition vs. Design",
-            "body": "Unit 12 rule: First define your unique customer promise (low price vs. fast trend/care), THEN design inventory, hubs, and transport to match!"
+            "body": "Unit 12 rule: First define your unique customer promise (low price vs. fast trend/care), THEN design inventory, hubs, and transport to match! Example: Applied daily at Boardroom Strategic Fit Lab (R04)."
           },
           {
             "title": "Efficient (Lean) Supply Chain",
-            "body": "Best for predictable functional staples (rice, salt, cement, basic water). Focus: lowest cost, full loads, steady high utilization."
+            "body": "Best for predictable functional staples (rice, salt, cement, basic water). Focus: lowest cost, full loads, steady high utilization. Example: Applied daily at Boardroom Strategic Fit Lab (R04)."
           },
           {
             "title": "Responsive (Agile) Supply Chain",
-            "body": "Best for unpredictable innovative products (Eid fashion, new smartphones, seasonal spikes). Focus: speed, flexibility, buffers, rapid reaction."
+            "body": "Best for unpredictable innovative products (Eid fashion, new smartphones, seasonal spikes). Focus: speed, flexibility, buffers, rapid reaction. Example: Applied daily at Boardroom Strategic Fit Lab (R04)."
           },
           {
             "title": "Final Units 10–12 Integration",
-            "body": "Combine Resilience (multi-source + Tier-2 map) + TBL/ESG (Profit/Planet/People) + Strategic Fit for full executive mastery!"
+            "body": "Combine Resilience (multi-source + Tier-2 map) + TBL/ESG (Profit/Planet/People) + Strategic Fit for full executive mastery! Example: Applied daily at Boardroom Strategic Fit Lab (R04)."
           }
         ],
         "lab": {
