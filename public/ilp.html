@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLA — Individual Learning Plan (ILP) Portal</title>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    .ar {
+      font-family: Tahoma, Arial, sans-serif;
+      direction: rtl;
+    }
+    /* Isolated Print Stylesheet for Individual Student PIN Cut-Out Slips */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+      }
+      body * {
+        visibility: hidden !important;
+      }
+      #printSlipsContainer,
+      #printSlipsContainer * {
+        visibility: visible !important;
+      }
+      #printSlipsContainer {
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 12pt !important;
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        box-shadow: none !important;
+        border: none !important;
+        display: block !important;
+      }
+      #printSlipsGrid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12pt !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .pin-slip {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        border: 1.5pt dashed #0F172A !important;
+        font-size: 12pt !important;
+        line-height: 1.35 !important;
+        padding: 12pt !important;
+      }
+      .pin-slip * {
+        background: transparent !important;
+        color: #0F172A !important;
+        font-size: 12pt !important;
+      }
+      .pin-slip .pin-code-print {
+        font-size: 15pt !important;
+        letter-spacing: 0.14em !important;
+      }
+      .pin-slip .pin-box-print {
+        border: 1pt solid #0F172A !important;
+        background: #FFFFFF !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-14">
+
+  <!-- TOP NAVIGATION HEADER -->
+  <header class="bg-slate-900 text-white shadow-sm sticky top-0 z-30 no-print">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="/" title="Back to SLA Home" class="w-9 h-9 rounded-lg bg-blue-600 hover:bg-blue-500 transition flex items-center justify-center font-extrabold text-sm tracking-tight">
+          SLA
+        </a>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-sm sm:text-base font-bold leading-tight">Saudi Logistics Academy — ILP Portal</h1>
+            <a href="/" class="hidden sm:inline-block text-[11px] text-slate-400 hover:text-white transition underline underline-offset-2">← Home</a>
+          </div>
+          <p class="text-xs text-slate-400">Individual Learning Plan • خطة التعلم الفردية</p>
+        </div>
+      </div>
+
+      <!-- Mode Switcher -->
+      <div class="flex items-center bg-slate-800 p-1 rounded-lg text-xs font-semibold">
+        <button id="tabStudentBtn" type="button" onclick="switchTab('student')" class="px-3 py-1.5 rounded-md bg-blue-600 text-white transition">
+          Trainee Form
+        </button>
+        <button id="tabTrainerBtn" type="button" onclick="switchTab('trainer')" class="px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition">
+          Trainer Dashboard 🔒
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SETUP WARNING BANNER (Only visible until GAS_WEB_APP_URL is configured) -->
+  <div id="apiSetupWarning" class="hidden max-w-3xl mx-auto px-4 mt-4 no-print">
+    <div class="bg-amber-50 border border-amber-300 text-amber-950 rounded-xl p-4 text-xs space-y-1 shadow-sm">
+      <div class="font-bold text-sm">⚙️ Backend URL Not Configured Yet</div>
+      <p>Replace <code class="bg-amber-100 px-1.5 py-0.5 rounded font-mono">PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE</code> inside <code class="font-mono">ilp.html</code> with your Google Apps Script Web App <code class="font-mono">/exec</code> URL.</p>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm px-4 py-3 rounded-xl shadow-lg text-sm font-medium text-white bg-slate-900 no-print"></div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: TRAINEE ILP FORM (PROTECTED BY TRAINEE ID + 6-CHAR PIN)       -->
+  <!-- ===================================================================== -->
+  <main id="studentView" class="max-w-3xl mx-auto px-4 mt-6 no-print">
+
+    <!-- Submission Confirmation Card -->
+    <div id="successCard" class="hidden bg-white border border-emerald-200 rounded-2xl p-8 text-center shadow-sm">
+      <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto text-xl font-bold mb-3">✓</div>
+      <h2 class="text-lg font-bold text-slate-900">ILP Submitted Successfully! / تم إرسال خطة التعلم بنجاح</h2>
+      <p id="successSub" class="text-sm text-slate-600 mt-1"></p>
+      <button type="button" onclick="resetStudentForm()" class="mt-5 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-lg transition">
+        Submit Another / العودة
+      </button>
+    </div>
+
+    <form id="ilpForm" onsubmit="handleStudentSubmit(event)" class="space-y-4">
+      <!-- COLLAPSIBLE BILINGUAL QUICK PREP GUIDE (SLA Bilingual Trainee ILP Prep Sheet) -->
+      <details class="bg-white rounded-xl border border-blue-200 shadow-sm no-print">
+        <summary class="px-4 py-3 cursor-pointer flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-bold text-blue-800 hover:bg-blue-50/60 rounded-xl transition">
+          <span>📖 Quick Prep Guide — How to Fill This Form</span>
+          <span class="ar text-slate-600 font-semibold">دليل التحضير السريع لنموذج خطة التعلم الفردية</span>
+        </summary>
+        <div class="px-4 pb-4 pt-2 border-t border-blue-100 text-xs space-y-3 text-slate-700">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="bg-blue-50/60 border border-blue-100 rounded-lg p-3 space-y-1">
+              <div class="font-bold text-blue-900">1. First Meeting (Weeks 1–2)</div>
+              <div class="ar font-bold text-blue-900">الاجتماع الأول (الأسبوع 1–2)</div>
+              <p>Complete <b>Section 1 (S.M.A.R.T. Goal Setting)</b> only. Make your goal:</p>
+              <ul class="list-disc list-inside space-y-0.5 text-[11px]">
+                <li><b>S</b>pecific — Clear and focused (<span class="ar">محدد</span>)</li>
+                <li><b>M</b>easurable — Track with grades/numbers (<span class="ar">قابل للقياس</span>)</li>
+                <li><b>A</b>chievable — Realistic for you (<span class="ar">قابل للتحقيق</span>)</li>
+                <li><b>R</b>elevant — Linked to your studies/career (<span class="ar">ذو صلة</span>)</li>
+                <li><b>T</b>ime-Bound — Clear target date (<span class="ar">محدد بوقت</span>)</li>
+              </ul>
+              <p class="ar text-[11px] text-slate-600 pt-1">تُعبأ خطة الأهداف الذكية (3 خطوات + التحديات + الموارد) مرة واحدة في الاجتماع الأول.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-lg p-3 space-y-1">
+              <div class="font-bold text-slate-900">2. Future Meetings (M2, M3, Conclusion, Follow-Up)</div>
+              <div class="ar font-bold text-slate-900">الاجتماعات القادمة (الثاني، الثالث، الختامي، المتابعة)</div>
+              <p>Select your meeting type above, then complete <b>Section 2 (Progress Review)</b> only.</p>
+              <ul class="list-disc list-inside space-y-0.5 text-[11px]">
+                <li>Choose status: On track / Behind schedule (<span class="ar">في المسار / متأخر</span>)</li>
+                <li>Review grades &amp; attendance honestly (<span class="ar">قيّم أداءك وحضورك</span>)</li>
+                <li>Share what works, what doesn't &amp; your next step (<span class="ar">الإيجابيات، التحديات، والحل</span>)</li>
+                <li>Finish all 3 reflection sentences (<span class="ar">أكمل الجمل الثلاث</span>)</li>
+              </ul>
+              <p class="ar text-[11px] text-slate-600 pt-1">ستستخدم نفس الرابط في كل مرة مع إدخال الرقم التدريبي والرمز السري لعرض خطتك السابقة.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- CARD 1: IDENTITY & 6-CHAR PIN VERIFICATION -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-4">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-blue-700">1. Trainee Verification &amp; Meeting Details</h2>
+          <span class="text-xs text-slate-500 ar">التحقق من الرقم التدريبي والرمز السري</span>
+        </div>
+
+        <!-- Trainee ID + 6-Char PIN Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200 mb-4">
+          <div class="sm:col-span-5">
+            <label for="f_id" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Trainee ID *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الرقم التدريبي</span>
+            </label>
+            <input id="f_id" required class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white font-semibold uppercase focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="e.g. JD2600001">
+          </div>
+
+          <div class="sm:col-span-4">
+            <label for="f_pin" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>6-Char PIN *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الرمز السري</span>
+            </label>
+            <input id="f_pin" required maxlength="6" onkeydown="if(event.key==='Enter'){event.preventDefault();lookupStudentILP(false);}" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white font-mono font-bold tracking-widest uppercase text-center focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="XXXXXX">
+          </div>
+
+          <div class="sm:col-span-3 flex items-end">
+            <button type="button" id="lookupBtn" onclick="lookupStudentILP(false)" class="w-full py-2.5 px-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-bold shadow-sm transition">
+              🔓 Load My ILP
+            </button>
+          </div>
+
+          <div class="sm:col-span-12 text-[11px] text-slate-500 flex justify-between flex-wrap gap-1">
+            <span>Enter your Trainee ID + personal 6-character PIN from your printed slip, then click <b>Load My ILP</b>.</span>
+            <span class="ar">أدخل رقمك التدريبي والرمز السري المطبوع لعرض بياناتك السابقة</span>
+          </div>
+        </div>
+
+        <!-- Name & Counsellor -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f_name" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Full Name *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الاسم الكامل</span>
+            </label>
+            <input id="f_name" required class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="e.g. Trainee Full Name">
+          </div>
+
+          <div>
+            <label for="f_counsellor" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Counsellor Name *</span>
+              <span class="font-medium text-slate-500 text-xs ar">اسم المرشد التدريبي</span>
+            </label>
+            <input id="f_counsellor" required class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="e.g. Counsellor Name">
+          </div>
+        </div>
+
+        <!-- Meeting Selector -->
+        <div class="mt-4">
+          <label for="f_meeting" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+            <span>Which meeting are you preparing for? *</span>
+            <span class="font-medium text-slate-500 text-xs ar">اختر نوع الاجتماع</span>
+          </label>
+          <select id="f_meeting" required onchange="toggleMeetingSection()" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600">
+            <option value="Trimester 1 – First Meeting (Goal Setting)">Trimester 1 – First Meeting (S.M.A.R.T. Goal Setting) • الاجتماع الأول</option>
+            <option value="Trimester 1 – Second Meeting (Progress Review)">Trimester 1 – Second Meeting (Progress Review) • الاجتماع الثاني</option>
+            <option value="Trimester 2 – Third Meeting (Progress Review)">Trimester 2 – Third Meeting (Progress Review) • الاجتماع الثالث</option>
+            <option value="Trimester 2 – Conclusion Meeting (Final Review)">Trimester 2 – Conclusion Meeting (Final Review) • الاجتماع الختامي</option>
+            <option value="Follow-Up Meeting">Follow-Up Meeting • اجتماع متابعة</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- PREVIOUS ILP SUMMARY BANNER (UNLOCKED BY VALID ID + PIN) -->
+      <div id="historyBanner" class="hidden bg-blue-50/90 border border-blue-200 rounded-xl p-4 shadow-sm space-y-2.5 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-blue-200/70 pb-2">
+          <div class="font-bold text-blue-900 text-sm">📌 My Previous ILP Record • ملخص خطتي السابقة</div>
+          <div id="histBadges" class="flex items-center gap-1.5"></div>
+        </div>
+        <div id="histBody" class="space-y-2 text-slate-700"></div>
+      </div>
+
+      <!-- CARD 2A: FIRST MEETING (S.M.A.R.T. GOAL SETTING) -->
+      <div id="secFirstMeeting" class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-blue-700">2. S.M.A.R.T. Goal &amp; Action Plan</h2>
+          <span class="text-xs text-slate-500 ar">تحديد الهدف الذكي وخطة العمل</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f_goal" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>1. Target S.M.A.R.T. Goal *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الهدف المرجو</span>
+            </label>
+            <textarea id="f_goal" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="What specific academic or professional goal do you want to achieve?"></textarea>
+          </div>
+          <div>
+            <label for="f_measurement" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>2. How Will You Measure Success? *</span>
+              <span class="font-medium text-slate-500 text-xs ar">قياس النجاح</span>
+            </label>
+            <textarea id="f_measurement" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="e.g. Track weekly quiz scores on Manarah (85%+)"></textarea>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1.5">
+            <span>3. Three Action Steps *</span>
+            <span class="font-medium text-slate-500 text-xs ar">ثلاث خطوات عمل لتحقيق الهدف</span>
+          </div>
+          <div class="space-y-2 bg-slate-50 p-3 rounded-xl border border-slate-200">
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <input id="f_s1d" class="sm:col-span-6 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Step 1: Action description">
+              <input id="f_s1t" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Time (e.g. 1 hr/day)">
+              <input id="f_s1c" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Target Date (e.g. Week 4)">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <input id="f_s2d" class="sm:col-span-6 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Step 2: Action description">
+              <input id="f_s2t" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Time (e.g. 2 hrs/wk)">
+              <input id="f_s2c" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Target Date (e.g. Week 8)">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <input id="f_s3d" class="sm:col-span-6 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Step 3: Action description">
+              <input id="f_s3t" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Time (e.g. Weekly)">
+              <input id="f_s3c" class="sm:col-span-3 w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Target Date (e.g. End of Term)">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f_challenges" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>4. Obstacles &amp; How I Will Respond *</span>
+              <span class="font-medium text-slate-500 text-xs ar">التحديات المتوقعة</span>
+            </label>
+            <textarea id="f_challenges" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Main obstacle and how you will overcome it"></textarea>
+          </div>
+          <div>
+            <label for="f_resources" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>5. Helpful Tools &amp; Resources *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الأدوات والموارد</span>
+            </label>
+            <textarea id="f_resources" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Manarah, recorded lectures, study groups, etc."></textarea>
+          </div>
+        </div>
+
+        <div>
+          <label for="f_comm_m1" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+            <span>Additional Comments (Optional)</span>
+            <span class="font-medium text-slate-500 text-xs ar">ملاحظات إضافية</span>
+          </label>
+          <input id="f_comm_m1" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Optional trainee notes">
+        </div>
+      </div>
+
+      <!-- CARD 2B: TRIMESTER PROGRESS REVIEW (MEETINGS 2, 3, CONC, FOLLOW-UP) -->
+      <div id="secProgressReview" class="hidden bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-blue-700">2. Trimester Progress Review</h2>
+          <span class="text-xs text-slate-500 ar">مراجعة التقدم الفصلي</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+          <div>
+            <label for="f_pstatus" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Progress Status *</span>
+              <span class="font-medium text-slate-500 text-xs ar">حالة التقدم</span>
+            </label>
+            <select id="f_pstatus" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white">
+              <option value="On track">On track • في المسار الصحيح</option>
+              <option value="Behind schedule">Behind schedule • متأخر عن الجدول</option>
+              <option value="Not applicable">Not applicable • غير منطبق</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="f_distance" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>How far did you get towards your goal? *</span>
+              <span class="font-medium text-slate-500 text-xs ar">مدى الاقتراب من الهدف</span>
+            </label>
+            <input id="f_distance" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Briefly describe your progress so far">
+          </div>
+        </div>
+
+        <div>
+          <label for="f_selfeval" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+            <span>Academic Performance &amp; Attendance Self-Evaluation *</span>
+            <span class="font-medium text-slate-500 text-xs ar">تقييم الأداء والحضور</span>
+          </label>
+          <textarea id="f_selfeval" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="How are your grades and attendance so far?"></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="f_pos" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>What is going well? *</span>
+              <span class="font-medium text-slate-500 text-xs ar">الإيجابيات</span>
+            </label>
+            <textarea id="f_pos" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white"></textarea>
+          </div>
+          <div>
+            <label for="f_neg" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>What is not working? *</span>
+              <span class="font-medium text-slate-500 text-xs ar">السلبيات</span>
+            </label>
+            <textarea id="f_neg" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white"></textarea>
+          </div>
+          <div>
+            <label for="f_diff" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>What to do differently? *</span>
+              <span class="font-medium text-slate-500 text-xs ar">التحسين</span>
+            </label>
+            <textarea id="f_diff" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white"></textarea>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f_res" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Challenge &amp; How You Solved It *</span>
+              <span class="font-medium text-slate-500 text-xs ar">التحدي والحل</span>
+            </label>
+            <textarea id="f_res" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white"></textarea>
+          </div>
+          <div>
+            <label for="f_outlook" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+              <span>Future Concerns / Outlook *</span>
+              <span class="font-medium text-slate-500 text-xs ar">التطلعات القادمة</span>
+            </label>
+            <textarea id="f_outlook" rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white"></textarea>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-2.5">
+          <div class="text-xs font-bold text-slate-700 uppercase">Finish the Sentences • أكمل الجمل التالية</div>
+          <input id="f_sen1" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="This term, I made progress by... (هذا الفصل، حققت تقدماً من خلال...)">
+          <input id="f_sen2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="One thing I learned is... (شيء واحد تعلمته هو...)">
+          <input id="f_sen3" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Going forward, I will... (للمضي قدماً، سأقوم بـ...)">
+        </div>
+
+        <div>
+          <label for="f_comm_prog" class="flex justify-between items-baseline text-[13px] font-semibold text-slate-800 mb-1">
+            <span>Additional Comments (Optional)</span>
+            <span class="font-medium text-slate-500 text-xs ar">ملاحظات إضافية</span>
+          </label>
+          <input id="f_comm_prog" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Optional trainee notes">
+        </div>
+      </div>
+
+      <button id="submitBtn" type="submit" class="w-full py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-sm transition text-sm">
+        Submit ILP Form • إرسال النموذج
+      </button>
+    </form>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: TRAINER DASHBOARD, PIN SLIP PRINTER & GOOGLE DOCS GENERATOR   -->
+  <!-- ===================================================================== -->
+  <section id="trainerView" class="hidden max-w-5xl mx-auto px-4 mt-6 no-print">
+
+    <!-- Trainer Passcode Login Card -->
+    <div id="pinCard" class="max-w-sm mx-auto bg-white rounded-2xl border border-slate-200 p-6 shadow-sm text-center mt-10">
+      <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center mx-auto mb-3 text-lg">🔒</div>
+      <h2 class="text-base font-bold text-slate-900">Trainer Portal Access</h2>
+      <p class="text-xs text-slate-500 mt-1 mb-4">Enter your 6-character Counsellor Passcode to manage student PIN slips, statuses, and Form 016 &amp; 017 documents.</p>
+      <input id="pinInput" type="password" maxlength="16" onkeydown="if(event.key==='Enter') unlockTrainer()" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-center text-lg tracking-widest font-bold mb-3 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600" placeholder="••••••">
+      <button type="button" onclick="unlockTrainer()" id="unlockBtn" class="w-full py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold rounded-lg transition">
+        Unlock Dashboard
+      </button>
+      <p id="pinErr" class="text-xs text-red-600 mt-2.5 hidden"></p>
+    </div>
+
+    <!-- Unlocked Workspace -->
+    <div id="trainerWorkspace" class="hidden space-y-4">
+
+      <!-- Top Action Toolbar -->
+      <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-4">
+          <div>
+            <div class="text-xs text-slate-500 font-medium">Total Students</div>
+            <div id="statTotal" class="text-xl font-bold text-slate-900">0</div>
+          </div>
+          <div class="h-8 w-px bg-slate-200"></div>
+          <div>
+            <div class="text-xs text-slate-500 font-medium">Pending Doc Update</div>
+            <div id="statPending" class="text-xl font-bold text-amber-600">0</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="toggleAddPanel()" class="px-3 py-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold rounded-lg transition">
+            ➕ Add New Students
+          </button>
+          <button type="button" onclick="openPrintSlipsPreview()" class="px-3 py-2 bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold rounded-lg transition">
+            🖨️ Print Student PIN Slips
+          </button>
+          <button type="button" onclick="copyShareLink()" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-lg transition">
+            🔗 Copy Link
+          </button>
+          <a id="driveFolderBtn" href="#" target="_blank" rel="noopener" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-lg transition">
+            📁 Drive
+          </a>
+          <a id="sheetLinkBtn" href="#" target="_blank" rel="noopener" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-lg transition">
+            📊 Sheet
+          </a>
+          <button type="button" id="restoreBtn" onclick="restore21Students()" class="hidden px-3 py-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold rounded-lg transition">
+            🛟 Load 22 Saved Responses
+          </button>
+          <button type="button" id="genAllBtn" onclick="generateAllPending(false)" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-lg shadow-sm transition">
+            ⚡ Generate All Pending Docs
+          </button>
+          <button type="button" onclick="signOutTrainer()" class="px-3 py-2 bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold rounded-lg transition">
+            🚪 Sign Out
+          </button>
+        </div>
+      </div>
+
+      <!-- Bulk Pre-Register New Students & Generate PINs Panel -->
+      <div id="addStudentsPanel" class="hidden bg-white rounded-xl border border-emerald-200 p-4 shadow-sm space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">➕ Pre-Register New Students &amp; Generate 6-Character PINs</h3>
+            <p class="text-xs text-slate-500">Enter one student per line (<b>Trainee ID, Full Name</b>) to generate PIN slips before Meeting 1.</p>
+          </div>
+          <button type="button" onclick="toggleAddPanel()" class="text-xs text-slate-400 hover:text-slate-700 font-bold px-2">✕</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="sm:col-span-2">
+            <textarea id="bulkStudentsInput" rows="3" class="w-full border border-slate-300 rounded-lg px-3 py-2 font-mono text-xs bg-white" placeholder="JD2600001, Trainee Name One&#10;JD2600002, Trainee Name Two"></textarea>
+          </div>
+          <div class="flex flex-col justify-between gap-2">
+            <div>
+              <label for="bulkCounsellorInput" class="text-xs font-semibold text-slate-700 block mb-1">Default Counsellor Name</label>
+              <input id="bulkCounsellorInput" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-xs bg-white" placeholder="e.g. Counsellor Name">
+            </div>
+            <button type="button" id="saveBulkPinsBtn" onclick="submitNewStudents()" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg transition">
+              Generate PINs Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Print Preview Banner -->
+      <div id="printPreviewCard" class="hidden bg-amber-50 border border-amber-300 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="text-sm font-bold text-amber-950">🖨️ Individual Student PIN Slips Ready to Print</div>
+          <div class="text-xs text-amber-800">Click "Print / Save PDF Now" — only the individual cut-out student PIN cards will print on paper!</div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="window.print()" class="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold rounded-lg shadow-sm transition">
+            🖨️ Print / Save PDF Now
+          </button>
+          <button type="button" onclick="closePrintSlipsPreview()" class="px-3 py-2 bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-semibold rounded-lg transition">
+            Close Preview
+          </button>
+        </div>
+      </div>
+
+      <!-- Batch Doc Generation Progress Bar -->
+      <div id="batchProgressWrap" class="hidden bg-blue-50 border border-blue-200 rounded-xl p-3.5 flex items-center justify-between gap-4">
+        <div class="text-xs font-semibold text-blue-900" id="batchProgressText">Generating documents...</div>
+        <div class="w-48 bg-blue-200 rounded-full h-2 overflow-hidden">
+          <div id="batchProgressBar" class="bg-blue-600 h-2 transition-all" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Official SLA-TA-PR-01 Status Criteria Reference (Collapsible) -->
+      <details class="bg-white rounded-xl border border-slate-200 shadow-sm no-print">
+        <summary class="px-4 py-2.5 cursor-pointer flex items-center justify-between gap-2 text-xs font-bold text-slate-800 hover:bg-slate-50 rounded-xl transition">
+          <span>📋 Official SLA-TA-PR-01 Status Criteria Reference (Ed. 2)</span>
+          <span class="text-[11px] font-medium text-slate-500">Click to expand / collapse</span>
+        </summary>
+        <div class="px-4 pb-4 pt-2 border-t border-slate-100 text-xs space-y-2.5">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+            <div class="rounded-lg border border-emerald-200 bg-emerald-50/70 p-3 space-y-1">
+              <div class="font-bold text-emerald-900">🟢 Stable (1 meeting/trimester)</div>
+              <ul class="list-disc list-inside text-[11px] text-emerald-950 space-y-0.5">
+                <li><b>Academic:</b> All assessments passed (&ge; 60% in all courses).</li>
+                <li><b>Attendance:</b> 95%–100% (&lt; 24 hrs absence / No Warning).</li>
+                <li><b>Behavior:</b> Positive record, no disciplinary actions or negative feedback.</li>
+              </ul>
+            </div>
+            <div class="rounded-lg border border-amber-200 bg-amber-50/70 p-3 space-y-1">
+              <div class="font-bold text-amber-900">🟠 Monitor (2 meetings/trimester)</div>
+              <ul class="list-disc list-inside text-[11px] text-amber-950 space-y-0.5">
+                <li><b>Academic:</b> Failed 1 assessment or 50%–59% in 1+ course.</li>
+                <li><b>Attendance:</b> 83%–94.99% (Warning 1: 24 hrs; Warning 2: 36 hrs).</li>
+                <li><b>Behavior:</b> 1 negative feedback or 1 disciplinary record.</li>
+              </ul>
+            </div>
+            <div class="rounded-lg border border-red-200 bg-red-50/70 p-3 space-y-1">
+              <div class="font-bold text-red-900">🔴 High Risk (3 meetings/trimester — Escalate to General Counsellor)</div>
+              <ul class="list-disc list-inside text-[11px] text-red-950 space-y-0.5">
+                <li><b>Academic:</b> Failed &gt; 1 assessment or &lt; 50% in 1+ course.</li>
+                <li><b>Attendance:</b> &lt; 83% (Warning 3: 60–83 hrs parent meeting; Conduct Committee: 84 hrs / &ge; 20% auto-fail).</li>
+                <li><b>Behavior:</b> Major/repeated negative records or missed ILP meetings.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-500">
+            Reminder: Max 15 trainees per Training Counsellor. For excuses linked to recent absences, valid evidence must be submitted within 72 hours. Warning 3 &amp; 4 meetings are handled by the General Counsellor / Academic &amp; Trainee Affairs Managers.
+          </p>
+        </div>
+      </details>
+
+      <!-- Search & Force Rebuild -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <input id="searchBox" oninput="renderStudentList()" class="w-full max-w-xs border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white" placeholder="Search by name, ID, or PIN...">
+        <button type="button" onclick="generateAllPending(true)" class="text-xs text-slate-500 hover:text-slate-800 underline">
+          Force rebuild all students
+        </button>
+      </div>
+
+      <!-- Student Accordion Cards -->
+      <div id="studentList" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PRINTABLE 2-COLUMN STUDENT PIN SLIPS (ONLY SECTION PRINTED ON PAPER)  -->
+  <!-- ===================================================================== -->
+  <div id="printSlipsContainer" class="hidden max-w-4xl mx-auto p-6 bg-white my-6 rounded-xl shadow-sm">
+    <div class="text-center border-b border-slate-300 pb-3 mb-4 no-print">
+      <h2 class="text-base font-bold text-slate-900">Printable Student PIN Slips Preview (Cut Along Dashed Lines ✂️)</h2>
+    </div>
+    <div id="printSlipsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURATION — PASTE YOUR DEPLOYED APPS SCRIPT WEB APP (/exec) URL HERE
+    // =========================================================================
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbw0I4GUwRV6x7gAwmad3RMUjxjsXwfT3tnYmyV_5Xrs19vDVEO9k3uA1bsoglyngEJb/exec";
+
+    // Display setup reminder if placeholder URL hasn't been replaced yet
+    if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.indexOf("PASTE_YOUR_") === 0) {
+      document.getElementById("apiSetupWarning").classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // CORS-SAFE FETCH BRIDGE TO GOOGLE APPS SCRIPT `doPost(e)`
+    // =========================================================================
+    async function callIlpApi(action, params) {
+      if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.indexOf("PASTE_YOUR_") === 0) {
+        throw new Error("Please configure GAS_WEB_APP_URL in ilp.html first.");
+      }
+
+      const bodyPayload = Object.assign({ action: action }, params || {});
+      const response = await fetch(GAS_WEB_APP_URL, {
+        method: "POST",
+        // IMPORTANT: Keep text/plain so browsers do not send a CORS OPTIONS preflight to script.google.com
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(bodyPayload)
+      });
+
+      if (!response.ok) {
+        throw new Error("Network error (" + response.status + "). Check your Apps Script deployment.");
+      }
+      return await response.json();
+    }
+
+    // =========================================================================
+    // SESSION STATE & UTILITIES
+    // =========================================================================
+    function safeGetStoredPin() {
+      try { return sessionStorage.getItem("sla_trainer_pin") || ""; } catch (e) { return ""; }
+    }
+    function safeSetStoredPin(val) {
+      try {
+        if (val) sessionStorage.setItem("sla_trainer_pin", val);
+        else sessionStorage.removeItem("sla_trainer_pin");
+      } catch (e) {}
+    }
+
+    let CURRENT_PIN = safeGetStoredPin();
+    let STUDENTS = [];
+    let OPEN_STUDENT_KEY = null;
+
+    function esc(s) {
+      if (s === null || s === undefined) return "";
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function showToast(msg, isErr) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.className = "fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl shadow-lg text-sm font-medium text-white no-print " +
+        (isErr ? "bg-red-600" : "bg-slate-900");
+      t.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(function () {
+        t.classList.add("hidden");
+      }, 4200);
+    }
+
+    function copyTextToClipboard(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(ta);
+      return copied;
+    }
+
+    // =========================================================================
+    // TAB NAVIGATION & FORM SECTION TOGGLING
+    // =========================================================================
+    function switchTab(tab) {
+      closePrintSlipsPreview();
+      const isStud = (tab === "student");
+      document.getElementById("studentView").classList.toggle("hidden", !isStud);
+      document.getElementById("trainerView").classList.toggle("hidden", isStud);
+
+      document.getElementById("tabStudentBtn").className = isStud
+        ? "px-3 py-1.5 rounded-md bg-blue-600 text-white transition"
+        : "px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition";
+      document.getElementById("tabTrainerBtn").className = !isStud
+        ? "px-3 py-1.5 rounded-md bg-blue-600 text-white transition"
+        : "px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition";
+
+      if (!isStud) {
+        if (CURRENT_PIN) {
+          document.getElementById("pinInput").value = CURRENT_PIN;
+          unlockTrainer();
+        } else {
+          setTimeout(function () {
+            document.getElementById("pinInput").focus();
+          }, 50);
+        }
+      }
+    }
+
+    function toggleMeetingSection() {
+      const m = document.getElementById("f_meeting").value;
+      const isFirst = m.indexOf("First Meeting") !== -1;
+      document.getElementById("secFirstMeeting").classList.toggle("hidden", !isFirst);
+      document.getElementById("secProgressReview").classList.toggle("hidden", isFirst);
+
+      const m1Ids = ["f_goal", "f_measurement", "f_s1d", "f_s1t", "f_s1c", "f_s2d", "f_s2t", "f_s2c", "f_s3d", "f_s3t", "f_s3c", "f_challenges", "f_resources"];
+      m1Ids.forEach(function (id) { document.getElementById(id).required = isFirst; });
+
+      const prIds = ["f_distance", "f_selfeval", "f_pos", "f_neg", "f_diff", "f_res", "f_outlook", "f_sen1", "f_sen2", "f_sen3"];
+      prIds.forEach(function (id) { document.getElementById(id).required = !isFirst; });
+    }
+    toggleMeetingSection();
+
+    // =========================================================================
+    // STUDENT ACTIONS (LOAD ILP WITH ID + PIN, SUBMIT ILP)
+    // =========================================================================
+    async function lookupStudentILP(silent) {
+      const rawId = document.getElementById("f_id").value.trim();
+      const rawPin = document.getElementById("f_pin").value.trim();
+      if (!rawId || !rawPin) {
+        if (!silent) showToast("Please enter both your Trainee ID and 6-character PIN.", true);
+        return;
+      }
+
+      const btn = document.getElementById("lookupBtn");
+      const banner = document.getElementById("historyBanner");
+      btn.disabled = true;
+      btn.textContent = "Checking...";
+
+      try {
+        const res = await callIlpApi("lookupStudentHistory", { traineeId: rawId, studentPin: rawPin });
+        if (!res || !res.ok) {
+          banner.classList.add("hidden");
+          showToast((res && res.message) ? res.message : "Invalid Trainee ID or PIN.", true);
+          return;
+        }
+
+        if (res.fullName) document.getElementById("f_name").value = res.fullName;
+        if (res.counsellor) document.getElementById("f_counsellor").value = res.counsellor;
+        if (res.nextMeeting) {
+          document.getElementById("f_meeting").value = res.nextMeeting;
+          toggleMeetingSection();
+        }
+
+        if (!res.hasHistory) {
+          banner.classList.remove("hidden");
+          document.getElementById("histBadges").innerHTML = "<span class='px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold'>PIN Verified ✓</span>";
+          document.getElementById("histBody").innerHTML = "<p>Welcome! Your PIN is verified. Please complete your <b>First Meeting (S.M.A.R.T. Goal Setting)</b> below.</p>";
+          showToast("PIN verified! Ready for your First Meeting.");
+          return;
+        }
+
+        document.getElementById("histBadges").innerHTML = res.completedCodes.map(function (c) {
+          return "<span class='px-2 py-0.5 rounded-full bg-blue-200/80 text-blue-900 font-bold'>" + esc(c) + " ✓</span>";
+        }).join("");
+
+        let bodyHtml = "";
+        if (res.m1) {
+          bodyHtml += "<div class='bg-white/90 rounded-lg p-3 border border-blue-100 space-y-1.5'>" +
+            "<div><span class='font-bold text-slate-900'>My S.M.A.R.T. Goal:</span> " + esc(res.m1.goal) + "</div>" +
+            "<div><span class='font-bold text-slate-900'>How I Measure Success:</span> " + esc(res.m1.measurement) + "</div>" +
+            "<div class='grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-[11px]'>" +
+              "<div class='bg-slate-50 p-2 rounded border border-slate-200'><b>Step 1:</b> " + esc(res.m1.step1) + "</div>" +
+              "<div class='bg-slate-50 p-2 rounded border border-slate-200'><b>Step 2:</b> " + esc(res.m1.step2) + "</div>" +
+              "<div class='bg-slate-50 p-2 rounded border border-slate-200'><b>Step 3:</b> " + esc(res.m1.step3) + "</div>" +
+            "</div>" +
+          "</div>";
+        }
+        if (res.reviews && res.reviews.length > 0) {
+          res.reviews.forEach(function (rv) {
+            bodyHtml += "<div class='bg-white/80 rounded-lg px-3 py-2 border border-blue-100'>" +
+              "<b>" + esc(rv.meeting) + " (" + esc(rv.status) + "):</b> " + esc(rv.distance) +
+            "</div>";
+          });
+        }
+
+        document.getElementById("histBody").innerHTML = bodyHtml;
+        banner.classList.remove("hidden");
+        showToast("Loaded your previous ILP record!");
+      } catch (err) {
+        showToast(err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🔓 Load My ILP";
+      }
+    }
+
+    async function handleStudentSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitBtn");
+      btn.disabled = true;
+      btn.textContent = "Verifying PIN & Submitting... جاري الإرسال";
+
+      const payload = {
+        fullName: document.getElementById("f_name").value,
+        traineeId: document.getElementById("f_id").value,
+        studentPin: document.getElementById("f_pin").value,
+        counsellor: document.getElementById("f_counsellor").value,
+        meetingType: document.getElementById("f_meeting").value,
+        goal: document.getElementById("f_goal").value,
+        measurement: document.getElementById("f_measurement").value,
+        step1Desc: document.getElementById("f_s1d").value,
+        step1Time: document.getElementById("f_s1t").value,
+        step1Date: document.getElementById("f_s1c").value,
+        step2Desc: document.getElementById("f_s2d").value,
+        step2Time: document.getElementById("f_s2t").value,
+        step2Date: document.getElementById("f_s2c").value,
+        step3Desc: document.getElementById("f_s3d").value,
+        step3Time: document.getElementById("f_s3t").value,
+        step3Date: document.getElementById("f_s3c").value,
+        challenges: document.getElementById("f_challenges").value,
+        resources: document.getElementById("f_resources").value,
+        commentsM1: document.getElementById("f_comm_m1").value,
+        progStatus: document.getElementById("f_pstatus").value,
+        distance: document.getElementById("f_distance").value,
+        selfEval: document.getElementById("f_selfeval").value,
+        positives: document.getElementById("f_pos").value,
+        negatives: document.getElementById("f_neg").value,
+        different: document.getElementById("f_diff").value,
+        resolution: document.getElementById("f_res").value,
+        outlook: document.getElementById("f_outlook").value,
+        sentence1: document.getElementById("f_sen1").value,
+        sentence2: document.getElementById("f_sen2").value,
+        sentence3: document.getElementById("f_sen3").value,
+        commentsProg: document.getElementById("f_comm_prog").value
+      };
+
+      try {
+        const res = await callIlpApi("submitStudentILP", { payload: payload });
+        if (!res || !res.ok) {
+          showToast((res && res.message) ? res.message : "Submission failed.", true);
+          return;
+        }
+        document.getElementById("ilpForm").classList.add("hidden");
+        document.getElementById("successSub").textContent = res.studentName + " (" + res.formattedId + ") — Recorded for your Training Counsellor.";
+        document.getElementById("successCard").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } catch (err) {
+        showToast("Submission error: " + err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Submit ILP Form • إرسال النموذج";
+      }
+    }
+
+    function resetStudentForm() {
+      document.getElementById("ilpForm").reset();
+      document.getElementById("historyBanner").classList.add("hidden");
+      toggleMeetingSection();
+      document.getElementById("successCard").classList.add("hidden");
+      document.getElementById("ilpForm").classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // TRAINER DASHBOARD ACTIONS
+    // =========================================================================
+    async function unlockTrainer() {
+      const pin = document.getElementById("pinInput").value.trim();
+      const btn = document.getElementById("unlockBtn");
+      const err = document.getElementById("pinErr");
+      if (!pin) {
+        err.textContent = "Please enter your 6-character Counsellor Passcode.";
+        err.classList.remove("hidden");
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = "Loading...";
+      err.classList.add("hidden");
+
+      try {
+        const res = await callIlpApi("verifyAndLoadTrainerData", { pin: pin });
+        if (!res || !res.ok) {
+          safeSetStoredPin("");
+          CURRENT_PIN = "";
+          err.textContent = (res && res.message) ? res.message : "Invalid passcode.";
+          err.classList.remove("hidden");
+          return;
+        }
+
+        CURRENT_PIN = pin;
+        safeSetStoredPin(pin);
+        STUDENTS = res.students || [];
+        document.getElementById("sheetLinkBtn").href = res.sheetUrl;
+        document.getElementById("driveFolderBtn").href = res.folderUrl;
+        document.getElementById("pinCard").classList.add("hidden");
+        document.getElementById("trainerWorkspace").classList.remove("hidden");
+        document.getElementById("restoreBtn").classList.toggle("hidden", STUDENTS.length > 0);
+        renderStudentList();
+      } catch (e) {
+        err.textContent = e.message;
+        err.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Unlock Dashboard";
+      }
+    }
+
+    function signOutTrainer() {
+      CURRENT_PIN = "";
+      STUDENTS = [];
+      OPEN_STUDENT_KEY = null;
+      safeSetStoredPin("");
+      document.getElementById("pinInput").value = "";
+      document.getElementById("studentList").innerHTML = "";
+      document.getElementById("trainerWorkspace").classList.add("hidden");
+      document.getElementById("pinCard").classList.remove("hidden");
+      closePrintSlipsPreview();
+      switchTab("student");
+      showToast("Signed out of Trainer Dashboard.");
+    }
+
+    function toggleAddPanel() {
+      document.getElementById("addStudentsPanel").classList.toggle("hidden");
+    }
+
+    async function submitNewStudents() {
+      const lines = document.getElementById("bulkStudentsInput").value.trim();
+      const couns = document.getElementById("bulkCounsellorInput").value.trim();
+      if (!lines) {
+        showToast("Enter at least one student ID and Name.", true);
+        return;
+      }
+
+      const btn = document.getElementById("saveBulkPinsBtn");
+      btn.disabled = true;
+      btn.textContent = "Generating...";
+      try {
+        const res = await callIlpApi("addStudentsAndGeneratePins", {
+          pin: CURRENT_PIN,
+          rawLines: lines,
+          defaultCounsellor: couns
+        });
+        if (!res || !res.ok) {
+          showToast((res && res.message) ? res.message : "Failed to generate PINs.", true);
+          return;
+        }
+        document.getElementById("bulkStudentsInput").value = "";
+        showToast(res.message);
+        await unlockTrainer();
+      } catch (err) {
+        showToast(err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Generate PINs Now";
+      }
+    }
+
+    async function resetSingleStudentPin(idKey, ev) {
+      if (ev) ev.stopPropagation();
+      try {
+        const res = await callIlpApi("resetStudentPin", { pin: CURRENT_PIN, targetIdKey: idKey });
+        if (!res || !res.ok) {
+          showToast((res && res.message) ? res.message : "Could not reset PIN.", true);
+          return;
+        }
+        STUDENTS.forEach(function (s) {
+          if (s.idKey === idKey) s.studentPin = res.newPin;
+        });
+        renderStudentList();
+        showToast("Generated replacement PIN: " + res.newPin);
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    function openPrintSlipsPreview() {
+      if (STUDENTS.length === 0) {
+        showToast("No students yet! Load saved students or click Add New Students first.", true);
+        return;
+      }
+      const portalDisplayUrl = window.location.host
+        ? (window.location.host + window.location.pathname.replace(/\.html$/, ""))
+        : "slaksa.web.app/ilp";
+
+      const grid = document.getElementById("printSlipsGrid");
+      grid.innerHTML = STUDENTS.map(function (s) {
+        return "<div class='pin-slip border-2 border-dashed border-slate-400 rounded-xl p-4 bg-white flex flex-col justify-between gap-2'>" +
+          "<div class='flex items-center justify-between border-b border-slate-200 pb-2'>" +
+            "<span class='text-xs font-extrabold uppercase tracking-wider text-blue-800'>SLA — ILP Access Slip</span>" +
+            "<span class='text-[11px] text-slate-500 ar'>بطاقة الدخول لخطة التعلم</span>" +
+          "</div>" +
+          "<div class='py-1 space-y-1'>" +
+            "<div class='text-sm font-bold text-slate-900'>" + esc(s.name) + "</div>" +
+            "<div class='text-xs text-slate-600'>Trainee ID / الرقم التدريبي: <b class='text-slate-900 font-mono text-sm'>" + esc(s.displayId) + "</b></div>" +
+          "</div>" +
+          "<div class='pin-box-print bg-slate-100 border border-slate-300 rounded-lg py-2 px-3 flex items-center justify-between'>" +
+            "<span class='text-xs font-semibold text-slate-700'>6-Character PIN / الرمز السري:</span>" +
+            "<span class='pin-code-print font-mono text-lg font-extrabold tracking-widest text-slate-950'>" + esc(s.studentPin) + "</span>" +
+          "</div>" +
+          "<div class='text-[10px] text-slate-500 leading-snug flex items-center justify-between gap-2 flex-wrap'>" +
+            "<span>Portal: <b class='text-slate-800 font-mono'>" + esc(portalDisplayUrl) + "</b></span>" +
+            "<span>Keep this PIN private • احتفظ بالرمز</span>" +
+          "</div>" +
+        "</div>";
+      }).join("");
+
+      document.getElementById("printPreviewCard").classList.remove("hidden");
+      document.getElementById("printSlipsContainer").classList.remove("hidden");
+      document.getElementById("printPreviewCard").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function closePrintSlipsPreview() {
+      document.getElementById("printPreviewCard").classList.add("hidden");
+      document.getElementById("printSlipsContainer").classList.add("hidden");
+    }
+
+    function copyShareLink() {
+      const url = window.location.href.split("?")[0];
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast("Portal URL copied: " + url);
+        }).catch(function () {
+          if (copyTextToClipboard(url)) {
+            showToast("Portal URL copied: " + url);
+          } else {
+            showToast("Copy the URL from your browser address bar.");
+          }
+        });
+        return;
+      }
+      if (copyTextToClipboard(url)) {
+        showToast("Portal URL copied: " + url);
+      } else {
+        showToast("Copy the URL from your browser address bar.");
+      }
+    }
+
+    async function restore21Students() {
+      const btn = document.getElementById("restoreBtn");
+      btn.disabled = true;
+      btn.textContent = "Restoring...";
+      try {
+        const res = await callIlpApi("restoreSavedStudents", { pin: CURRENT_PIN });
+        showToast(res.message || "Restored saved students!");
+        await unlockTrainer();
+      } catch (err) {
+        showToast(err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🛟 Load 22 Saved Responses";
+      }
+    }
+
+    function toggleStudentCard(idKey) {
+      OPEN_STUDENT_KEY = (OPEN_STUDENT_KEY === idKey) ? null : idKey;
+      renderStudentList();
+    }
+
+    function renderStudentList() {
+      const q = (document.getElementById("searchBox").value || "").toLowerCase().trim();
+      let pendingCount = 0;
+      STUDENTS.forEach(function (s) {
+        if (s.needsDocs && s.meetings.length > 0) pendingCount++;
+      });
+      document.getElementById("statTotal").textContent = STUDENTS.length;
+      document.getElementById("statPending").textContent = pendingCount;
+
+      const listEl = document.getElementById("studentList");
+      const filtered = STUDENTS.filter(function (s) {
+        if (!q) return true;
+        return s.name.toLowerCase().indexOf(q) !== -1 ||
+          s.displayId.toLowerCase().indexOf(q) !== -1 ||
+          (s.studentPin || "").toLowerCase().indexOf(q) !== -1;
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = "<div class='bg-white rounded-xl border border-slate-200 p-8 text-center text-sm text-slate-500'>No students found. Click <b>➕ Add New Students</b> or <b>🛟 Load 22 Saved Responses</b> above.</div>";
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(function (s) {
+        const isOpen = (OPEN_STUDENT_KEY === s.idKey);
+        const badges = s.meetings.length > 0
+          ? s.meetings.map(function (m) {
+              return "<span class='px-2 py-0.5 text-[11px] font-bold rounded-md bg-blue-50 text-blue-700 border border-blue-200'>" + esc(m.shortCode) + "</span>";
+            }).join("")
+          : "<span class='px-2 py-0.5 text-[11px] font-medium rounded-md bg-slate-100 text-slate-500'>Awaiting M1</span>";
+
+        let docBtns = "";
+        if (s.link016 && s.link017 && !s.needsDocs) {
+          docBtns = "<a href='" + esc(s.link016) + "' target='_blank' rel='noopener' onclick='event.stopPropagation()' class='px-2.5 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-lg text-xs font-bold'>📄 Form 016</a>" +
+                    "<a href='" + esc(s.link017) + "' target='_blank' rel='noopener' onclick='event.stopPropagation()' class='px-2.5 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-lg text-xs font-bold'>📋 Form 017</a>";
+        } else if (s.meetings.length > 0) {
+          docBtns = "<span class='text-[11px] font-semibold text-amber-600 bg-amber-50 px-2 py-1 rounded-md border border-amber-200'>Needs Generate</span>";
+        }
+
+        const genBtn = s.meetings.length > 0
+          ? "<button type='button' data-id='" + esc(s.idKey) + "' onclick='generateOneStudent(this.dataset.id, event)' id='genbtn_" + esc(s.idKey) + "' class='px-3 py-1.5 bg-slate-900 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold'>⚡ Build Docs</button>"
+          : "";
+
+        let detailsHtml = "";
+        if (isOpen) {
+          if (s.meetings.length === 0) {
+            detailsHtml = "<div class='border-t border-slate-100 p-4 text-xs text-slate-500 bg-slate-50 rounded-b-xl'>This student has not submitted their First Meeting form yet. Print and hand them PIN <b>" + esc(s.studentPin) + "</b> so they can sign in and submit!</div>";
+          } else {
+            detailsHtml = "<div class='border-t border-slate-200 bg-slate-50/70 p-4 space-y-3 rounded-b-xl'>" +
+              s.meetings.map(function (m) {
+                const r = m.sheetRow;
+                let extraMeetingFields = "";
+                if (m.shortCode === "M1") {
+                  const concVal = m.concerns || "No";
+                  extraMeetingFields =
+                    "<div class='grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs'>" +
+                      "<div><label for='conc_yn_" + r + "' class='font-semibold text-slate-700 block mb-1'>Trainee Course Concerns?</label>" +
+                        "<select id='conc_yn_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white'>" +
+                          ["No", "Yes"].map(function (opt) { return "<option value='" + opt + "'" + (concVal === opt ? " selected" : "") + ">" + opt + "</option>"; }).join("") +
+                        "</select></div>" +
+                      "<div class='sm:col-span-2'><label for='conc_exp_" + r + "' class='font-semibold text-slate-700 block mb-1'>Concerns Explanation</label>" +
+                        "<input id='conc_exp_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.concernsExp || "") + "' placeholder='If Yes, explain briefly'></div>" +
+                    "</div>";
+                } else if (m.shortCode === "Conc") {
+                  extraMeetingFields =
+                    "<div class='text-xs'>" +
+                      "<label for='final_conc_" + r + "' class='font-semibold text-slate-700 block mb-1'>Trainee Conclusion (Final)</label>" +
+                      "<input id='final_conc_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.conclusion || "") + "' placeholder='Final conclusion summary'>" +
+                    "</div>";
+                }
+                return "<div class='bg-white rounded-lg border border-slate-200 p-3.5 space-y-3'>" +
+                  "<div class='flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2'>" +
+                    "<div class='text-xs font-bold text-blue-800'>" + esc(m.meetingType) + " <span class='text-slate-400 font-normal'>(" + esc(m.date) + ")</span></div>" +
+                    "<button type='button' data-id='" + esc(s.idKey) + "' onclick='saveRowEdits(" + r + ", this.dataset.id)' id='savebtn_" + r + "' class='px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-md'>💾 Save Meeting Notes</button>" +
+                  "</div>" +
+                  "<div class='grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs bg-slate-50 p-2.5 rounded-lg border border-slate-100'>" +
+                    "<div><b class='text-slate-700'>Student Goal / Progress:</b><div class='text-slate-600 whitespace-pre-line mt-0.5'>" + esc(m.goalProgress) + "</div></div>" +
+                    "<div><b class='text-slate-700'>Student Challenges:</b><div class='text-slate-600 whitespace-pre-line mt-0.5'>" + esc(m.studentChallenges) + "</div></div>" +
+                  "</div>" +
+                  "<div class='grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs'>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Previous Status</label>" +
+                      "<select id='prev_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white'>" +
+                        ["N/A", "Stable", "Monitor", "High Risk"].map(function (opt) { return "<option value='" + opt + "'" + (m.prevStatus === opt ? " selected" : "") + ">" + opt + "</option>"; }).join("") +
+                      "</select></div>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Current Status</label>" +
+                      "<select id='curr_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white'>" +
+                        ["Stable", "Monitor", "High Risk", "N/A"].map(function (opt) { return "<option value='" + opt + "'" + (m.currStatus === opt ? " selected" : "") + ">" + opt + "</option>"; }).join("") +
+                      "</select></div>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Recommended Support</label>" +
+                      "<select id='supp_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white'>" +
+                        ["None Required", "Academic Support", "Extra Formative Assignment", "Coordinate with Trainer", "Adjust Learning Style", "Refer to General Counsellor"].map(function (opt) { return "<option value='" + opt + "'" + (m.support === opt ? " selected" : "") + ">" + opt + "</option>"; }).join("") +
+                      "</select></div>" +
+                  "</div>" +
+                  "<div class='grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs'>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Meeting Agenda</label><input id='ag_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.agenda) + "'></div>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Agreed Actions</label><input id='act_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.actions) + "'></div>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Trainer Challenges Identified</label><input id='tchal_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.trainerChallenges) + "'></div>" +
+                    "<div><label class='font-semibold text-slate-700 block mb-1'>Trainer Comments</label><input id='tcom_" + r + "' class='w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white' value='" + esc(m.trainerComments) + "'></div>" +
+                  "</div>" +
+                  extraMeetingFields +
+                "</div>";
+              }).join("") +
+            "</div>";
+          }
+        }
+
+        return "<div class='bg-white rounded-xl border border-slate-200 shadow-sm'>" +
+          "<div data-id='" + esc(s.idKey) + "' onclick='toggleStudentCard(this.dataset.id)' class='p-4 flex flex-wrap items-center justify-between gap-3 cursor-pointer hover:bg-slate-50/80 transition rounded-xl'>" +
+            "<div class='flex items-center gap-3'>" +
+              "<div class='text-xs font-bold text-slate-400 w-4'>" + (isOpen ? "▼" : "▶") + "</div>" +
+              "<div>" +
+                "<div class='text-sm font-bold text-slate-900 flex items-center gap-2 flex-wrap'>" +
+                  esc(s.name) +
+                  "<span class='text-xs font-mono font-semibold text-slate-500'>(" + esc(s.displayId) + ")</span>" +
+                  "<span class='px-2 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 font-mono text-xs font-bold' title='Student 6-Character PIN'>🔑 PIN: " + esc(s.studentPin) + "</span>" +
+                  "<button type='button' data-id='" + esc(s.idKey) + "' onclick='resetSingleStudentPin(this.dataset.id, event)' title='Generate replacement PIN' class='text-[11px] text-slate-400 hover:text-blue-600 px-1'>🔄</button>" +
+                "</div>" +
+                "<div class='text-xs text-slate-500 mt-0.5 flex items-center gap-2'><span>Counsellor: " + esc(s.counsellor || "—") + "</span> • <div class='inline-flex gap-1'>" + badges + "</div></div>" +
+              "</div>" +
+            "</div>" +
+            "<div class='flex items-center gap-2'>" + docBtns + genBtn + "</div>" +
+          "</div>" +
+          detailsHtml +
+        "</div>";
+      }).join("");
+    }
+
+    async function saveRowEdits(sheetRow) {
+      const btn = document.getElementById("savebtn_" + sheetRow);
+      btn.disabled = true;
+      btn.textContent = "Saving...";
+
+      let existing = null;
+      for (let i = 0; i < STUDENTS.length; i++) {
+        const ms = STUDENTS[i].meetings || [];
+        for (let j = 0; j < ms.length; j++) {
+          if (ms[j].sheetRow === sheetRow) {
+            existing = ms[j];
+            break;
+          }
+        }
+        if (existing) break;
+      }
+
+      const concYnEl = document.getElementById("conc_yn_" + sheetRow);
+      const concExpEl = document.getElementById("conc_exp_" + sheetRow);
+      const finalConcEl = document.getElementById("final_conc_" + sheetRow);
+
+      const upd = {
+        sheetRow: sheetRow,
+        prevStatus: document.getElementById("prev_" + sheetRow).value,
+        currStatus: document.getElementById("curr_" + sheetRow).value,
+        support: document.getElementById("supp_" + sheetRow).value,
+        agenda: document.getElementById("ag_" + sheetRow).value,
+        actions: document.getElementById("act_" + sheetRow).value,
+        trainerChallenges: document.getElementById("tchal_" + sheetRow).value,
+        trainerComments: document.getElementById("tcom_" + sheetRow).value,
+        concerns: concYnEl ? concYnEl.value : ((existing && existing.concerns) || "No"),
+        concernsExp: concExpEl ? concExpEl.value : ((existing && existing.concernsExp) || ""),
+        conclusion: finalConcEl ? finalConcEl.value : ((existing && existing.conclusion) || "")
+      };
+
+      try {
+        const res = await callIlpApi("saveTrainerRow", { pin: CURRENT_PIN, update: upd });
+        if (!res || !res.ok) {
+          showToast((res && res.message) ? res.message : "Save failed.", true);
+          return;
+        }
+        showToast("Saved! Click Build Docs to refresh Form 016 & 017.");
+        await unlockTrainer();
+      } catch (err) {
+        showToast(err.message, true);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "💾 Save Meeting Notes";
+      }
+    }
+
+    async function generateOneStudent(idKey, ev) {
+      if (ev) ev.stopPropagation();
+      const btn = document.getElementById("genbtn_" + idKey);
+      if (btn) { btn.disabled = true; btn.textContent = "Building..."; }
+
+      try {
+        const res = await callIlpApi("generateDocsForStudent", { pin: CURRENT_PIN, targetIdKey: idKey });
+        if (!res || !res.ok) {
+          showToast((res && res.message) ? res.message : "Doc build failed.", true);
+          return;
+        }
+        STUDENTS.forEach(function (s) {
+          if (s.idKey === idKey) {
+            s.link016 = res.link016;
+            s.link017 = res.link017;
+            s.needsDocs = false;
+          }
+        });
+        renderStudentList();
+        showToast("Form 016 & 017 ready!");
+      } catch (err) {
+        showToast(err.message, true);
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = "⚡ Build Docs"; }
+      }
+    }
+
+    async function generateAllPending(forceAll) {
+      const queue = STUDENTS.filter(function (s) {
+        return s.meetings.length > 0 && (forceAll || s.needsDocs);
+      });
+      if (queue.length === 0) {
+        showToast("All student documents are already up to date!");
+        return;
+      }
+
+      const wrap = document.getElementById("batchProgressWrap");
+      const txt = document.getElementById("batchProgressText");
+      const bar = document.getElementById("batchProgressBar");
+      wrap.classList.remove("hidden");
+
+      for (let i = 0; i < queue.length; i++) {
+        const st = queue[i];
+        txt.textContent = "Building Form 016 & 017 for " + st.name + " (" + (i + 1) + " of " + queue.length + ")...";
+        bar.style.width = Math.round((i / queue.length) * 100) + "%";
+        try {
+          const res = await callIlpApi("generateDocsForStudent", { pin: CURRENT_PIN, targetIdKey: st.idKey });
+          if (res && res.ok) {
+            st.link016 = res.link016;
+            st.link017 = res.link017;
+            st.needsDocs = false;
+          }
+        } catch (err) {}
+      }
+
+      bar.style.width = "100%";
+      txt.textContent = "Completed all " + queue.length + " student(s)!";
+      setTimeout(function () { wrap.classList.add("hidden"); }, 2500);
+      renderStudentList();
+      showToast("Generated documents for " + queue.length + " student(s)!");
+    }
+  </script>
+</body>
+</html>

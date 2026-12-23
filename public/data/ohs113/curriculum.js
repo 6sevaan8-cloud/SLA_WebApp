@@ -2010,10 +2010,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–45) • CLOs 1.1, 2.2 • ROUND #4",
           "stem": "At Dammam Bonded, keeping checked gas-alarm records in an indexed digital/paper binder. What is the right safety answer?",
           "options": [
-            "Replaces physical ventilation fans indoors",
+            "Replaces monthly physical gas-detector bump checks",
             "Maintains clear written ISO 45001 proof for audits",
-            "Guarantees toxic gases cannot evaporate",
-            "Violates employee privacy under HRSD"
+            "Serves as a Tier 3 engineering control barrier",
+            "Removes the need for local exhaust ventilation fans"
           ],
           "ans": 1,
           "rationale": "Organized tool-check and training records prove SMS compliance."
@@ -2930,10 +2930,10 @@ export const CURRICULUM = {
           "tag": "Unit 3B (pp. 55–58) • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
           "options": [
-            "Step Five updating the risk assessment right away",
-            "Fault-finding punishment of honest drivers",
-            "Illegal alteration of old safety logbooks",
-            "Cancellation of fire assembly points"
+            "Step Five: reviewing and updating risk controls",
+            "Step One: spotting hazards for the first time",
+            "Step Two: counting workers inside the rack zone",
+            "Step Three: scoring likelihood on the 5×5 chart"
           ],
           "ans": 0,
           "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
@@ -3327,10 +3327,10 @@ export const CURRICULUM = {
           "tag": "Unit 3C (pp. 59–65) • CLOs 2.1, 2.2 • ROUND #3",
           "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
           "options": [
-            "Step Five updating the risk assessment right away",
-            "Fault-finding punishment of honest drivers",
-            "Illegal alteration of old safety logbooks",
-            "Cancellation of fire assembly points"
+            "Step Five: reviewing and updating risk controls",
+            "Step One: spotting hazards for the first time",
+            "Step Two: counting workers inside the rack zone",
+            "Step Three: scoring likelihood on the 5×5 chart"
           ],
           "ans": 0,
           "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
@@ -4757,10 +4757,10 @@ export const CURRICULUM = {
           "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #8",
           "stem": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
           "options": [
-            "Step Five updating the risk assessment right away",
-            "Fault-finding punishment of honest drivers",
-            "Illegal alteration of old safety logbooks",
-            "Cancellation of fire assembly points"
+            "Step Five: reviewing and updating risk controls",
+            "Step One: spotting hazards for the first time",
+            "Step Two: counting workers inside the rack zone",
+            "Step Three: scoring likelihood on the 5×5 chart"
           ],
           "ans": 0,
           "rationale": "Incidents, near misses, or layout changes trigger Step 5 Review."
@@ -5613,10 +5613,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #3",
           "stem": "Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
           "options": [
-            "Delivering thirty chest compressions immediately",
-            "Shocking a conscious worker with an AED",
-            "Checking if the person responds after verifying Danger",
-            "Interviewing witnesses using 5-Whys forms"
+            "Starting thirty chest compressions for Step C",
+            "Clearing the blocked mouth airway for Step A",
+            "Checking if the person responds after Danger",
+            "Calling emergency ambulance support for Step S"
           ],
           "ans": 2,
           "rationale": "R = Response check (voice & gentle shoulder tap) right after Danger."
@@ -6062,10 +6062,10 @@ export const CURRICULUM = {
           "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #2",
           "stem": "Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slurs. What is the right safety rule?",
           "options": [
-            "Mild thirst—finish unloading two more trailers today",
-            "Minor wrist pain—apply wrist splint today",
-            "Normal winter getting used to the heat—put on jacket today",
-            "Medical emergency Heat Stroke—call 997 & cool fast"
+            "Heat cramps—stretch legs and drink salted water",
+            "Heat exhaustion—rest in shade and sip water",
+            "Mild dehydration—move inside and take ten minutes",
+            "Heat stroke emergency—call 997 and cool fast"
           ],
           "ans": 3,
           "rationale": "Dry hot skin + confusion = life-threatening Heat Stroke."

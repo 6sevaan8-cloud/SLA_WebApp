@@ -1,4 +1,2735 @@
 // Auto-generated live RLO214 150Q study hub (zero confidential exams)
 export const STUDY_UNITS = [{"unit":"Unit 1","exam":"Midterm","sessions":"L01–R01","title":"Introduction to Robotics & Logistics Automation","keyTerms":["Automation","Robotics","AGV","AMR","CapEx","Downtime"],"summary":"Covers automation evolution, robotics scope in warehousing, benefits, and challenges."},{"unit":"Unit 2","exam":"Midterm","sessions":"L03–R01","title":"Introduction to Warehousing","keyTerms":["Warehouse Layout","Segregation","Honeycombing","Counterbalance","Reach Truck","Forklift"],"summary":"Covers warehouse layout, safety segregation, and major material handling equipment."},{"unit":"Unit 3","exam":"Midterm","sessions":"L05–R02","title":"Forklift Operations & Safety","keyTerms":["Forklift","Stability Triangle","Load Center","Mast Tilt","Pre-Shift Check","Deadman Switch"],"summary":"Covers forklift types, stability triangle, pre-shift checks, driving controls, and simulator scenarios."},{"unit":"Unit 4","exam":"Midterm","sessions":"L07–R02","title":"Crane Operations (STS & RTG)","keyTerms":["STS Crane","RTG Crane","Spreader","Twist-Lock","Drop Zone","Tagline"],"summary":"Covers port STS and RTG cranes, rigging/load zones, wind limits, and safe lifting rules."},{"unit":"Unit 5","exam":"Final","sessions":"L09–R03","title":"Automation in Inventory Management","keyTerms":["Replenishment","Drone Inventory","Barcode","CapEx","RFID","Throughput"],"summary":"Covers auto-replenishment, drone cycle counts, mobile barcode/RFID scanning, and accuracy."},{"unit":"Unit 6","exam":"Final","sessions":"L11–R03","title":"Automated Vehicles Application (AGV, AMR, AS/RS)","keyTerms":["AGV","AMR","AS/RS","G2P","Last-Mile Bot","Kitting"],"summary":"Covers AGV, AMR, G2P, AS/RS in cold storage, last-mile bots, and end-of-line wrapping robots."},{"unit":"Unit 7","exam":"Final","sessions":"L13–R03","title":"RFID Applications in Warehousing","keyTerms":["RFID","Passive Tag","Active Tag","UHF Reader","Multipath Interference","Drone Inventory"],"summary":"Covers passive/active RFID tags, readers, robotics+RFID tracking, benefits, and metal/liquid challenges."},{"unit":"Unit 8","exam":"Final","sessions":"L15–R04","title":"Cost-Benefit Analysis of Robotics (ROI)","keyTerms":["CapEx","OpEx","ROI","Payback Period","Throughput","Downtime"],"summary":"Covers CapEx, OpEx, payback period, productivity gains, and automation risk management."},{"unit":"Unit 9","exam":"Final","sessions":"L17–R04","title":"Automated Warehouse Incident Reporting","keyTerms":["Near Miss","Downtime","Escalation","E-Stop","CapEx","OpEx"],"summary":"Covers automated incident logs, escalation hierarchy, and clear shift report communication."}];
 export const OFFLINE_UNIT_AR = {"Unit 1":"الوحدة 1: مقدمة في الروبوتات والأتمتة وتطور المستودعات الحديثة وفوائدها وتحدياتها.","Unit 2":"الوحدة 2: تخطيط المستودع والسلامة والمعدات الرئيسية لمناولة المواد.","Unit 3":"الوحدة 3: أنواع الرافعات الشوكية ومثلث الاتزان وفحوصات ما قبل الوردية والقيادة الآمنة.","Unit 4":"الوحدة 4: رافعات الموانئ STS وRTG وقواعد الرفع الآمن وحدود الرياح.","Unit 5":"الوحدة 5: أتمتة المخزون وطائرات الدرون والماسحات الضوئية ودقة الجرد.","Unit 6":"الوحدة 6: مركبات AGV وAMR وأنظمة AS/RS والتوصيل الآلي وروبوتات التغليف.","Unit 7":"الوحدة 7: تقنية RFID في المستودعات وآلية عملها وتحديات المعادن والسوائل.","Unit 8":"الوحدة 8: تحليل التكلفة والعائد ROI وفترة الاسترداد ومخاطر الأتمتة.","Unit 9":"الوحدة 9: تقارير الحوادث الآلية والتصعيد حسب التسلسل الوظيفي والتواصل الواضح."};
-export const PRACTICE_150Q = [{"id":"RLO214-M-MCQ-001","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Which robot navigates freely around obstacles using LiDAR?","options":["AMR (Autonomous Mobile Robot)","Fixed wire AGV","Manual hand truck","Wooden pallet"],"answer":0,"coaching":"AMRs map aisles dynamically without floor tracks."},{"id":"RLO214-M-MCQ-002","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Which is a MAJOR challenge of warehouse automation?","options":["Too few boxes to ship","High upfront CapEx & IT integration","Free electricity","Lower pick accuracy"],"answer":1,"coaching":"Initial capital, maintenance, and software links require care."},{"id":"RLO214-M-MCQ-003","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Where should fast-moving \"A-Items\" sit inside a warehouse?","options":["Farthest back corner","High roof mezzanine","Closest to packing & shipping doors","Outside parking gate"],"answer":2,"coaching":"Short travel slashes labor and robot battery drain."},{"id":"RLO214-M-MCQ-004","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Which truck fits NARROW 2.7m indoor aisles reaching 10m high?","options":["Wide Counterbalance","Road tractor","STS crane","Reach Truck"],"answer":3,"coaching":"Reach trucks specialize in tight indoor cube density."},{"id":"RLO214-M-MCQ-005","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"Safe fork height while traveling loaded on flat floor:","options":["About 15 cm (6 inches) low & tilted back","2 meters high","Overhead eye level","Dragging flat"],"answer":0,"coaching":"Low back-tilted loads keep the stability triangle centered."},{"id":"RLO214-M-MCQ-006","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"If you spot a hydraulic oil puddle during pre-shift check:","options":["Wipe puddle and drive","Tag-Out truck & report immediately","Ignore until Friday","Tape over puddle"],"answer":1,"coaching":"Hydraulic failure can drop heavy loads instantly."},{"id":"RLO214-M-MCQ-007","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"Which crane lifts containers directly between ship deck and dock?","options":["RTG yard crane","Indoor reach truck","STS (Ship-to-Shore) crane","Pallet jack"],"answer":2,"coaching":"STS cranes straddle quay rails beside ships."},{"id":"RLO214-M-MCQ-008","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"What MUST happen when wind speed crosses the crane limit?","options":["Lift twice as fast","Ignore anemometer","Switch to empty boxes","Stop hoisting and lock storm pins"],"answer":3,"coaching":"High wind turns flat containers into deadly sails."},{"id":"RLO214-M-MCQ-009","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"What is a key LIMITATION of camera-based inventory drones?","options":["Cannot see boxes hidden behind front pallets","Too heavy for steel roofs","Never use barcodes","Must fly underwater"],"answer":0,"coaching":"Optical cameras require clear line-of-sight."},{"id":"RLO214-M-MCQ-010","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Which scanning tech reads 300 tags inside a closed carton at once?","options":["Standard barcode","RFID","Handwritten paper","Sticker note"],"answer":1,"coaching":"RFID radio waves bypass cardboard line-of-sight."},{"id":"RLO214-M-MCQ-011","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO","inference":"L1","stem":"Which robot adapts when aisles change weekly?","options":["Fixed-wire AGV","Buried rail","AMR","None"],"answer":2,"coaching":"LiDAR AMRs update maps dynamically."},{"id":"RLO214-M-MCQ-012","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLO","inference":"L1","stem":"Down a slope with a heavy pallet, drive:","options":["Forward fast","In neutral","Forks raised 2m","In reverse (load uphill)"],"answer":3,"coaching":"Keeps center of gravity safe."},{"id":"RLO214-M-MCQ-013","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"What drove the rapid rise of warehouse automation?","options":["E-commerce speed, accuracy, and labor demands","Slower customer patience","Cheaper paper notebooks","Less trade volume"],"answer":0,"coaching":"Fast global fulfillment demands robotic precision."},{"id":"RLO214-M-MCQ-014","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Which benefit protects workers directly in −25°C freezers?","options":["Louder warehouse noise","Less human cold exposure & lifting strain","Slower daily picks","More paper slips"],"answer":1,"coaching":"Bots absorb harsh repetitive environments safely."},{"id":"RLO214-M-MCQ-015","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Best defense separating walking staff from reversing forklifts:","options":["Thin yellow paint only","Small wall sticker","Bolted steel guardrails + safe gates","Faster horn honks"],"answer":2,"coaching":"Physical steel barriers absorb impacts paint never can."},{"id":"RLO214-M-MCQ-016","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Which forklift handles rough outdoor ramps and heavy dock loading?","options":["Indoor mini pallet jack","Tiny scissor cart","Drone","Counterbalance forklift"],"answer":3,"coaching":"Large tires and rear weight fit outdoor dock duty."},{"id":"RLO214-M-MCQ-017","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"When driving DOWN a ramp with a heavy pallet:","options":["Drive in REVERSE so load stays uphill","Drive forward fast","Coast in neutral","Raise forks 3m"],"answer":0,"coaching":"Uphill load placement stops pallet slide and forward tip."},{"id":"RLO214-M-MCQ-018","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"Correct safe parking sequence at shift end:","options":["Leave forks 1m high","Lower forks flat, neutral, handbrake ON, key OFF","Keep motor running","Park in fire exit"],"answer":1,"coaching":"Prevents trip injuries and runaway starts."},{"id":"RLO214-M-MCQ-019","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"Which crane stacks containers in lanes on large rubber tires?","options":["STS berth crane","Hand cart","RTG (Rubber-Tired Gantry) crane","Conveyor belt"],"answer":2,"coaching":"RTGs turn between yard storage blocks freely."},{"id":"RLO214-M-MCQ-020","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"Who is allowed to call an Emergency STOP during a crane lift?","options":["Only the port CEO","No one until shift end","External insurer","ANY person who spots danger"],"answer":3,"coaching":"Universal stop-work authority saves lives."},{"id":"RLO214-M-MCQ-021","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Best safety rule for indoor drone battery management:","options":["Auto-return to charge pad at 25% battery","Fly until 0% over aisles","Charge near fuel drums","Disable battery meter"],"answer":0,"coaching":"Prevents mid-air drops above staff or cargo."},{"id":"RLO214-M-MCQ-022","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Why do cheap 1 SAR items normally use Barcodes instead of RFID?","options":["RFID fails on plastic","Barcode labels cost far less per unit","Barcodes fly faster","No scanner needed"],"answer":1,"coaching":"Tag cost must fit item margin."},{"id":"RLO214-M-MCQ-023","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO","inference":"L1","stem":"Best protection between pedestrians and forklifts?","options":["Floor paint only","Paper sign","Bolted steel guardrails","Whistle"],"answer":2,"coaching":"Physical barriers stop trucks."},{"id":"RLO214-M-MCQ-024","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLO","inference":"L1","stem":"If tipping sideways, operator MUST:","options":["Jump out fast","Grab the pallet","Close eyes","Stay buckled inside cage"],"answer":3,"coaching":"Jumping puts you under the steel frame."},{"id":"RLO214-M-MCQ-025","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Which automation cuts worker walking in half by bringing shelves to them?","options":["Goods-to-Person (G2P)","Paper clipboards","Manual ladders","Bigger boots"],"answer":0,"coaching":"G2P stations keep pickers safely in one ergonomic spot."},{"id":"RLO214-M-MCQ-026","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Before buying robots for a messy depot, you MUST:","options":["Turn off Wi-Fi","Clean SKU data, labels, and floor layout","Buy 20 more forklifts","Delete WMS stock"],"answer":1,"coaching":"Organizing first stops automating chaos."},{"id":"RLO214-M-MCQ-027","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Which layout runs straight from Receiving door to opposite Shipping door?","options":["Circular maze","Random stack","I-Flow (Through-Flow)","Dead-end alley"],"answer":2,"coaching":"I-Flow excels in high-volume cross-dock warehouses."},{"id":"RLO214-M-MCQ-028","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Cheapest tool to slide one pallet 12 meters across flat ground:","options":["AS/RS crane","STS gantry","Cargo jet","Pallet jack"],"answer":3,"coaching":"Pallet jacks avoid tying up expensive lift trucks."},{"id":"RLO214-M-MCQ-029","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"If a tall pallet blocks forward vision, you should:","options":["Drive in reverse or use a trained spotter","Peek far outside cage","Speed past quickly","Drive blind"],"answer":0,"coaching":"Clear line-of-sight prevents fatal pedestrian strikes."},{"id":"RLO214-M-MCQ-030","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"What stops an electric forklift if the driver leaves the seat?","options":["Horn sticker","Deadman seat/pedal interlock","Tire tread","Paint color"],"answer":1,"coaching":"Automatic safety cut-off prevents uncontrolled motion."},{"id":"RLO214-M-MCQ-031","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"What locks onto all 4 top corners of a sea container before lifting?","options":["Duct tape strips","Rope loops","Twist-locks inside the Spreader","Wooden wedges"],"answer":2,"coaching":"Mechanical twist-locks secure 40-ton steel loads."},{"id":"RLO214-M-MCQ-032","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"How should workers guide a swaying suspended steel beam?","options":["Push hard with bare hands","Stand underneath it","Grab the hook","With a long tagline rope from a safe distance"],"answer":3,"coaching":"Taglines keep bodies outside the crush zone."},{"id":"RLO214-M-MCQ-033","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Auto-replenishment triggers a refill task:","options":["BEFORE the picking bin hits zero stock","2 days after stockout","Once every 5 years","Only when boss shouts"],"answer":0,"coaching":"Proactive Min/Max rules keep picking nonstop."},{"id":"RLO214-M-MCQ-034","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"What does \"phantom stock\" mean?","options":["Ghost stories in depot","WMS says in stock, shelf is actually empty","Overfilled racks","Extra free trucks"],"answer":1,"coaching":"Caused by unlogged theft, damage, or skipped scans."},{"id":"RLO214-M-MCQ-035","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO","inference":"L1","stem":"Narrow 2.7m indoor high-bay needs:","options":["Wide Counterbalance","Road trailer","Reach Truck","STS crane"],"answer":2,"coaching":"Designed for tight smooth indoor aisles."},{"id":"RLO214-M-MCQ-036","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLO","inference":"L1","stem":"Spreader shows 3 green, 1 red lock:","options":["Lift gently","Lift quickly","Ignore light","Stop & re-seat until 4/4 green"],"answer":3,"coaching":"All 4 pins must lock before hoist."},{"id":"RLO214-M-MCQ-037","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Under smart automation, human staff shift mainly toward:","options":["Supervising bots, quality checks, and maintenance","Leaving safety disabled","Typing labels twice","Ignoring KPIs"],"answer":0,"coaching":"Skilled operators remain vital for oversight."},{"id":"RLO214-M-MCQ-038","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Why run a 1-zone Pilot before buying a full fleet?","options":["Wastes 2 years","Proves real speed and uncovers bugs cheaply","Hides cost data","Prevents training"],"answer":1,"coaching":"Pilots cut financial and operational risk dramatically."},{"id":"RLO214-M-MCQ-039","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Wasted empty air left inside partially filled racks is:","options":["Backhauling","Kitting","Honeycombing","Rigging"],"answer":2,"coaching":"Matching SKU size to rack height cuts honeycombing."},{"id":"RLO214-M-MCQ-040","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Best equipment for 2,000 identical cartons/hr along a straight path:","options":["30 hand trucks","Counterbalance fleet","RTG crane","Motorized Conveyor"],"answer":3,"coaching":"Fixed conveyors shine on steady high-volume paths."},{"id":"RLO214-M-MCQ-041","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"If a forklift starts tipping sideways, operator MUST:","options":["Stay buckled, grip wheel, brace, lean away","Jump out toward ground","Stand on seat","Let go of wheel"],"answer":0,"coaching":"The overhead guard crushes jumpers — stay inside!"},{"id":"RLO214-M-MCQ-042","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"Main advantage of VR/Edge forklift simulator training:","options":["Replaces brakes","Safe mistake-free muscle memory before real floor","Skips written logs","Works without electricity"],"answer":1,"coaching":"Simulators eliminate costly rookie rack crashes."},{"id":"RLO214-M-MCQ-043","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"Crane cab shows 3 green locks + 1 red lock. Operator MUST:","options":["Lift slowly","Swing fast","STOP — do not lift until 4/4 green","Ignore red light"],"answer":2,"coaching":"One unlocked corner drops a 40-ton box sideways!"},{"id":"RLO214-M-MCQ-044","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"Why is ONLY ONE signalman allowed to direct the crane operator?","options":["Saves vest fabric","Makes cab warmer","Slows radio check","Prevents deadly conflicting hand signals"],"answer":3,"coaching":"Two voices create instant fatal error risk."},{"id":"RLO214-M-MCQ-045","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Biggest safety benefit of drones over manual high-bay counting:","options":["Eliminates risky ladder & scissor-lift climbing","Carries 3-ton pallets","Replaces forklifts","Cleans oil puddles"],"answer":0,"coaching":"Keeps workers safely on the floor."},{"id":"RLO214-M-MCQ-046","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"If 94 of 100 audited bins match WMS, Inventory Accuracy =","options":["6%","94%","100%","194%"],"answer":1,"coaching":"94 ÷ 100 = 94%."},{"id":"RLO214-M-MCQ-047","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO","inference":"L1","stem":"Fast A-Items belong:","options":["Far back corner","Outside gate","Nearest packing & shipping","Near trash"],"answer":2,"coaching":"Minimizes travel waste."},{"id":"RLO214-M-MCQ-048","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLO","inference":"L1","stem":"Crane limit is 65 km/h; wind reads 72 km/h:","options":["Continue slowly","Lift empty only","Ignore sensor","Stop lifts & lock storm pins"],"answer":3,"coaching":"Gusts turn boxes into dangerous sails."},{"id":"RLO214-M-MCQ-049","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"Which machine wraps finished pallets with stretch film automatically?","options":["Pallet Wrapper Bot","STS Port Crane","Drone camera","Hand scanner"],"answer":0,"coaching":"End-of-line wrapping robots stabilize loads consistently."},{"id":"RLO214-M-MCQ-050","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO 1.1","inference":"L1","stem":"What happens if an AMR warehouse loses Wi-Fi dead zones?","options":["Bots fly faster","Bots stall and throughput drops (downtime)","Labels print themselves","Zero effect"],"answer":1,"coaching":"Connected fleets depend on rock-solid wireless networks."},{"id":"RLO214-M-MCQ-051","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Which area MUST stay 100% clear of pallets at all times?","options":["Empty shipping bays","Pallet wrap shelf","Fire exits and marked pedestrian lanes","Rack top beams"],"answer":2,"coaching":"Blocked fire exits trap workers during emergencies."},{"id":"RLO214-M-MCQ-052","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 2","page":"","clo":"CLOs 1.1, 2.1","inference":"L1","stem":"Taking a small-wheel electric Reach Truck onto wet cracked asphalt risks:","options":["Double lift speed","Zero safety risk","Extra traction","Tipping, jammed wheels, and motor damage"],"answer":3,"coaching":"Always match tires and clearance to floor surface."},{"id":"RLO214-M-MCQ-053","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"What happens to rated capacity when load center extends farther forward?","options":["Safe lifting capacity DROPS sharply","Capacity doubles","No change ever","Truck gets wider"],"answer":0,"coaching":"Leverage acts like holding a brick far away from your chest."},{"id":"RLO214-M-MCQ-054","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"When is a pre-shift check legally signed?","options":["End of the month","BEFORE driving the shift’s first load","Only after a crash","During vacation"],"answer":1,"coaching":"Proof must exist prior to operation."},{"id":"RLO214-M-MCQ-055","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 1.1, 2.1, 3.1","inference":"L1","stem":"Which frame adjusts automatically between 20ft and 40ft containers?","options":["Forklift tine","Flatbed ramp","Telescopic Spreader","Wheel chock"],"answer":2,"coaching":"Spreaders speed mixed container vessel unloads."},{"id":"RLO214-M-MCQ-056","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 4","page":"","clo":"CLOs 2.1, 3.1","inference":"L1","stem":"Who may stand directly beneath a suspended 40-ton load?","options":["Foreman only","Fast runners","Visitors in helmets","NOBODY — strictly forbidden drop zone"],"answer":3,"coaching":"Even hard hats cannot stop 40 tons!"},{"id":"RLO214-M-MCQ-057","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Best time to run indoor warehouse drone counts:","options":["Quiet off-shift hours with clear aisles","Peak forklift traffic rush","During fire drills","While fans blow hard"],"answer":0,"coaching":"Avoids air-draft and reach-truck collisions."},{"id":"RLO214-M-MCQ-058","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Main win of wearable wrist/ring scanners over heavy gun scanners:","options":["Longer paper sheets","Both hands stay free & cuts seconds per pick","Slower scanning","Higher drop risk"],"answer":1,"coaching":"Ergonomic boost speeds picking safely."},{"id":"RLO214-M-MCQ-059","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 1","page":"","clo":"CLO","inference":"L1","stem":"Before automating a messy warehouse, you MUST:","options":["Buy 30 bots first","Skip training","Clean labels, layout & Wi-Fi","Disable WMS"],"answer":2,"coaching":"Never automate chaos."},{"id":"RLO214-M-MCQ-060","exam":"Midterm","type":"MCQ","marks":1,"unit":"Unit 3","page":"","clo":"CLO","inference":"L1","stem":"Morning hydraulic oil leak means:","options":["Wipe floor & drive","Shift to neutral","Use tape","Tag-Out & report before driving"],"answer":3,"coaching":"Leaks risk sudden dropped loads."},{"id":"RLO214-M-WR-001","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(L01) Draw 4 evolution boxes on blank A4 paper (Manual → Barcode → Fixed AGV/AS-RS → Smart AMR/AI) and write 1 Saudi warehouse task for today’s bots.","options":[],"answer":null,"modelAnswer":"Warehouses evolved from paper to barcode, fixed AGVs, and smart LiDAR AMRs. Today robots carry heavy loads cleanly while trained humans supervise quality, safety, and exceptions.","coaching":"Use key words: automation, robotics, AGV, AMR, LiDAR, human"},{"id":"RLO214-M-WR-002","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(L02) Draw a T-chart on blank A4 paper listing 3 Benefits and 3 Challenges of warehouse robotics, plus 1 rule for launching safely.","options":[],"answer":null,"modelAnswer":"Benefits: 99.8% accuracy, 24/7 throughput, fewer injuries. Challenges: high CapEx, Wi-Fi/IT integration, downtime risk. Rule: clean labels and run a 1-zone pilot before scaling.","coaching":"Use key words: accuracy, CapEx, downtime, Wi-Fi, pilot"},{"id":"RLO214-M-WR-003","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 2","page":"","clo":"","inference":"L2","stem":"(L03) Draw a clean U-Flow OR I-Flow warehouse on blank A4 paper showing: Receiving, Storage (A near front), Packing, Shipping, and a Steel Pedestrian Walkway.","options":[],"answer":null,"modelAnswer":"One-way U-Flow moves cargo smoothly from Receiving → Storage → Packing → Shipping. Fast A-Items sit near Shipping to save travel. Bolted steel guardrails protect walking staff.","coaching":"Use key words: U-Flow, I-Flow, ABC, segregation, guardrail"},{"id":"RLO214-M-WR-004","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 2","page":"","clo":"","inference":"L2","stem":"(L04) Draw a 4-box equipment guide (Pallet Jack | Counterbalance | Reach Truck | Conveyor) on blank A4 paper listing Indoor/Outdoor + Max Aisle Fit.","options":[],"answer":null,"modelAnswer":"Pallet jack: short flat floor moves. Counterbalance: outdoor ramps & heavy loads (wide aisle). Reach truck: smooth indoor high racks (narrow 2.7m aisle). Conveyor: continuous straight carton flow.","coaching":"Use key words: pallet jack, counterbalance, reach truck, conveyor"},{"id":"RLO214-M-WR-005","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 3","page":"","clo":"","inference":"L2","stem":"(L05) Draw the 3-wheel Stability Triangle on blank A4 paper and write 3 golden forklift driving rules around it (height, ramps, seat belt).","options":[],"answer":null,"modelAnswer":"Keep the center of gravity inside the 3-point Stability Triangle. Travel 15 cm low tilted back, reverse down ramps with load uphill, and stay buckled inside the cage if tipping.","coaching":"Use key words: stability triangle, load center, 15 cm, reverse, seat belt"},{"id":"RLO214-M-WR-006","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 3","page":"","clo":"","inference":"L2","stem":"(L06) Create a mini daily checklist on blank A4 paper covering: 2 Visual Checks, 2 Control Tests, and 1 Safe Parking step.","options":[],"answer":null,"modelAnswer":"Visual: check hydraulic leaks and fork cracks/tires. Operational: test brakes and reverse beep/horn. Shutdown: lower forks flat, neutral, handbrake ON, remove key. Tag-out any defect.","coaching":"Use key words: pre-shift, tag-out, leak, horn, parking, deadman"},{"id":"RLO214-M-WR-007","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 4","page":"","clo":"","inference":"L2","stem":"(L07) Draw the 4-step port flow on blank A4 paper (Ship → STS Crane → Yard Tractor → RTG Stack) and note the 4/4 Twist-Lock safety check.","options":[],"answer":null,"modelAnswer":"STS cranes lift containers from ship to yard chassis using a telescopic Spreader. Verify ALL 4 Twist-Locks show green before hoisting, keep people out of drop zones, and stack cleanly with RTG cranes.","coaching":"Use key words: STS, RTG, spreader, twist-lock, drop zone"},{"id":"RLO214-M-WR-008","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 4","page":"","clo":"","inference":"L2","stem":"(L08) Design a crisp 4-box Crane Safety sign on blank A4 paper: Drop Zone, Wind Limit, Tagline, and One Signalman.","options":[],"answer":null,"modelAnswer":"1. Stay out of Drop Zones. 2. Stop lifting & lock storm pins above wind limit. 3. Guide loads with taglines — never hands. 4. Follow 1 signalman; anyone calls E-Stop.","coaching":"Use key words: drop zone, wind limit, tagline, signalman, E-Stop"},{"id":"RLO214-M-WR-009","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 5","page":"","clo":"","inference":"L2","stem":"(L09) Draw a 2-column box (Drone Benefits | Drone Limits) on blank A4 paper, plus write 1 Min/Max auto-replenishment example.","options":[],"answer":null,"modelAnswer":"Drones scan high bays fast with zero fall risk, but face short battery life, dust glare, and line-of-sight limits. Auto-replenishment refills fast pick bins when stock drops to 20 units.","coaching":"Use key words: replenishment, drone, line-of-sight, battery, cycle count"},{"id":"RLO214-M-WR-010","exam":"Midterm","type":"SAQ","marks":2,"unit":"Unit 5","page":"","clo":"","inference":"L2","stem":"(L10) Draw a 2-column comparison (Barcode | RFID) on blank A4 paper listing Cost, Line-of-Sight, Speed, and 1 best Saudi item for each.","options":[],"answer":null,"modelAnswer":"Barcodes cost pennies and suit cheap single SKUs (water bottles) using 1-by-1 line-of-sight scans. RFID costs more but reads closed bulk pallets in seconds (apparel, pharma, assets).","coaching":"Use key words: barcode, RFID, accuracy, wearable, WMS, line-of-sight"},{"id":"RLO214-M-WR-011","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(R01) Write 1 line each for: AGV vs. AMR, A-Item slotting, Steel Segregation, and Reach vs. Counterbalance.","options":[],"answer":null,"modelAnswer":"AGV follows fixed tracks; AMR navigates freely with LiDAR. Put fast A-Items near shipping behind steel-guarded walkways. Use Reach Trucks indoors (narrow) and Counterbalance outdoors (wide ramps).","coaching":"Use key words: AGV, AMR, U-Flow, guardrail, Reach Truck"},{"id":"RLO214-M-WR-012","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 3","page":"","clo":"","inference":"L2","stem":"(R02) Write 4 bold golden safety rules on blank A4 paper: 2 for Forklifts and 2 for Port Cranes.","options":[],"answer":null,"modelAnswer":"Forklifts: 1) Travel 15 cm low with load uphill on ramps. 2) Stay buckled inside if tipping. Cranes: 3) Verify 4/4 Twist-Locks green before hoisting. 4) Keep Drop Zones empty & stop above wind limit.","coaching":"Use key words: 15 cm, uphill, seat belt, twist-lock, drop zone, wind"},{"id":"RLO214-M-WR-013","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(L01) Compare fixed AGV vs. flexible AMR when shelves move quarterly.","options":[],"answer":null,"modelAnswer":"AMR adapts in software; AGV needs floor tape/wire rebuilt.","coaching":"Redirect: Check installation flexibility."},{"id":"RLO214-M-WR-014","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(L01) What happens to error rates when pickers stop walking 14 km?","options":[],"answer":null,"modelAnswer":"Lower fatigue produces cleaner picks and fewer injuries.","coaching":"Redirect: Link energy to accuracy."},{"id":"RLO214-M-WR-015","exam":"Midterm","type":"LAQ","marks":5,"unit":"Unit 1","page":"","clo":"","inference":"L2","stem":"(L01) Fix: \"Robots eliminate all warehouse jobs and training.\"","options":[],"answer":null,"modelAnswer":"Robots replace repetitive lifting and create tech/supervision jobs.","coaching":"Redirect: Who repairs the LiDAR?"},{"id":"RLO214-F-MCQ-001","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Which system excels inside a sealed −25°C tall freezer vault?","options":["AS/RS","Open pushcarts","Manual ladders","Bike couriers"],"answer":0,"coaching":"Keeps cold air locked and humans out of extreme frost."},{"id":"RLO214-F-MCQ-002","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"What does \"kitting\" mean inside fulfillment?","options":["Throwing boxes away","Grouping related items into one ready bundle","Washing wooden pallets","Stopping conveyors"],"answer":1,"coaching":"Pre-assembled kits speed shipping and cut missing parts."},{"id":"RLO214-F-MCQ-003","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"How is a Passive RFID tag powered?","options":["Internal diesel engine","Replaceable AA battery","By radio energy from the Reader antenna","Wall plug"],"answer":2,"coaching":"No battery needed keeps passive tags ultra cheap."},{"id":"RLO214-F-MCQ-004","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Why do bare flat RFID stickers fail on steel oil drums?","options":["Drums are too heavy","Oil stops lasers","Chips melt cold","Metal reflects radio waves (interference)"],"answer":3,"coaching":"Use foam-spacer On-Metal tags to insulate the antenna."},{"id":"RLO214-F-MCQ-005","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Which expense belongs to annual OpEx (not CapEx)?","options":["Cloud software license & maintenance","One-time robot purchase","Concrete dock build","Initial crane install"],"answer":0,"coaching":"OpEx recurs every year to keep robots running."},{"id":"RLO214-F-MCQ-006","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Why measure baseline Picks/Hr BEFORE launching robots?","options":["To waste Tuesday","To prove real Before-vs-After ROI honestly","To hide cost","To delay shipping"],"answer":1,"coaching":"No baseline = impossible to prove real gain."},{"id":"RLO214-F-MCQ-007","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Which wording belongs in a professional incident report?","options":["\"Lazy night crew ruined everything\"","\"Something broke somewhere\"","\"03:18 AM, Gate C2: flap jammed sensor (19 min)\"","\"Nobody cares\""],"answer":2,"coaching":"Objective facts help engineers fix root causes fast."},{"id":"RLO214-F-MCQ-008","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Which channel fits an active gas leak or crushed-hand injury?","options":["Next-day email","Weekly spreadsheet","Whiteboard note","Instant E-Stop + Voice Call to Emergency & Director"],"answer":3,"coaching":"Critical life risks demand zero-delay voice escalation."},{"id":"RLO214-F-MCQ-009","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Metal surface reflects RFID waves — fix with:","options":["Foam-spacer On-Metal tag","Flat paper sticker","Higher heat","Zero shield"],"answer":0,"coaching":"Insulates antenna off steel."},{"id":"RLO214-F-MCQ-010","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"Before dividing CapEx to get Payback, subtract:","options":["Truck paint","Annual OpEx (licenses/PM/power)","Driver lunches","Nothing"],"answer":1,"coaching":"Honest net savings reflect real bills."},{"id":"RLO214-F-MCQ-011","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Best software fix for 2 AMRs deadlocking in a narrow lane?","options":["Disable LiDAR stop","Drive at 5 m/s","Switch narrow lane to one-way routing","Remove wheels"],"answer":2,"coaching":"Eliminates nose-to-nose stalls cleanly."},{"id":"RLO214-F-MCQ-012","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Biggest benefit of an automated Pallet Wrapper Bot:","options":["Zero power usage","Carries containers off ship","Replaces WMS","Consistent tension, stable loads & 30% less film"],"answer":3,"coaching":"Eliminates loose leaning loads and worker dizziness."},{"id":"RLO214-F-MCQ-013","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Best use for an Active battery-powered RFID tag:","options":["Tracking yard trailers & containers 100m away","Tagging 1 SAR napkins","Short 2 cm tap","Disposable tape"],"answer":0,"coaching":"High cost + long range fits expensive reusable assets."},{"id":"RLO214-F-MCQ-014","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"How do liquids like water or juice affect UHF RFID signals?","options":["Boost range 10×","Absorb RF energy, shrinking read range","Turn tags active","Print barcodes"],"answer":1,"coaching":"Mount tags away from liquid walls on outer dry flaps."},{"id":"RLO214-F-MCQ-015","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Formula for honest Simple Payback Period:","options":["CapEx × Gross Savings","Gross Savings only","CapEx ÷ (Gross Annual Savings − Annual OpEx)","Tax + Paint"],"answer":2,"coaching":"Subtract recurring OpEx first to avoid fake rosy math!"},{"id":"RLO214-F-MCQ-016","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"A tiny 400 SAR sensor halts shipping 10 days because:","options":["Robots dislike Tuesday","Box too shiny","Wi-Fi too strong","Zero local spare-parts kit or SLA stocked"],"answer":3,"coaching":"Critical spares belong on-site in KSA."},{"id":"RLO214-F-MCQ-017","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"A heavy roll falls 20 cm past a worker head (no injury). You:","options":["Log immediately as high-potential Near Miss","Ignore since zero blood","Hide the roll","Joke about luck"],"answer":0,"coaching":"Near misses warn before fatal injuries happen."},{"id":"RLO214-F-MCQ-018","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"A routine 2-minute label roll change belongs at:","options":["Tier 3 — call CEO at midnight","Tier 1 — simple shift log","Civil Defense siren","Close port"],"answer":1,"coaching":"Avoid cry-wolf over-escalation of tiny items."},{"id":"RLO214-F-MCQ-019","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Water/liquid absorbs UHF waves — fix with:","options":["Wet tape","Lower label","Outer dry flap placement","Soak carton"],"answer":2,"coaching":"Reduces direct liquid absorption."},{"id":"RLO214-F-MCQ-020","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"1.2M CapEx, 500k gross, 100k OpEx. Payback =","options":["2.4 years","1.0 year","6.0 years","3.0 years"],"answer":3,"coaching":"1.2M ÷ 400k net = 3.0 years."},{"id":"RLO214-F-MCQ-021","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"What protects an AS/RS crane from a leaning overhanging carton?","options":["Inbound optical profile-check gate","Pray for luck","Turn off lights","Skip wrap"],"answer":0,"coaching":"Catches bad pallets before they jam tall aisles."},{"id":"RLO214-F-MCQ-022","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Why do right-size packing machines save shipping money?","options":["Add extra box weight","Cut wasted air & volumetric freight fees","Require more trucks","Slow down packing"],"answer":1,"coaching":"Smaller cartons pack tighter onto every trailer."},{"id":"RLO214-F-MCQ-023","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"The 3 essential parts of every RFID setup:","options":["Paper, ink, and pen","Forklift, tire, and horn","Tag, Reader/Antenna, and WMS software","Box, tape, and knife"],"answer":2,"coaching":"Readers push tag IDs into usable WMS records."},{"id":"RLO214-F-MCQ-024","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Reader at Door 1 accidentally counts pallets parked at Door 2. Fix:","options":["Turn power up MAX","Throw away WMS","Paint floor red","Lower RF power & add RF shielding curtain"],"answer":3,"coaching":"Prevents stray ghost cross-lane reads."},{"id":"RLO214-F-MCQ-025","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"CapEx = 1.0M, Gross Save = 400k, OpEx = 150k. Net Save/yr =","options":["250k SAR","550k SAR","400k SAR","1.0M SAR"],"answer":0,"coaching":"400k − 150k = 250k SAR true annual gain."},{"id":"RLO214-F-MCQ-026","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Best defense when a central automated conveyor dies mid-peak:","options":["Send everyone home","Pre-tested manual bypass lane","Turn off lights","Delete orders"],"answer":1,"coaching":"Keeps priority customer trucks rolling."},{"id":"RLO214-F-MCQ-027","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"The 5 mandatory fields of a clean event report:","options":["Color, Snack, Song, Mood, Date","Guess, Blame, Hide, Reset, Go","When, Where, What (fact), Severity, Action/Owner","None needed"],"answer":2,"coaching":"Complete fields stop slow follow-up emails."},{"id":"RLO214-F-MCQ-028","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Best opening style for reporting an urgent delay to your Manager:","options":["10-minute background story","Emoji text only","Blaming coworkers","Bottom-line first: Impact, Safety, Action, ETA"],"answer":3,"coaching":"Gives leaders fast clarity to unlock help."},{"id":"RLO214-F-MCQ-029","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Drones cannot count:","options":["Hidden back-row pallets","High front faces","Top empty bays","Roof leaks"],"answer":0,"coaching":"Line-of-sight limit."},{"id":"RLO214-F-MCQ-030","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"Professional incident report wording uses:","options":["Emotional blame","Measured facts, time, zone, owner","Vague guesses","Zero dates"],"answer":1,"coaching":"Facts drive engineering fixes."},{"id":"RLO214-F-MCQ-031","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"How does extreme cold (−20°C) affect standard robot batteries?","options":["Doubles power free","No effect ever","Cuts runtime sharply unless cold-rated","Freezes wireless"],"answer":2,"coaching":"Use cold-rated lithium packs + warm charge rooms."},{"id":"RLO214-F-MCQ-032","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Best first environment for autonomous last-mile delivery pods:","options":["Unpaved mountain trails","6-floor stair walkups","Fast highways","Flat mapped gated campuses / NEOM loops"],"answer":3,"coaching":"Controlled smooth loops cut risk and delays."},{"id":"RLO214-F-MCQ-033","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Mounting a UHF RFID reader onto an AMR enables:","options":["Automatic overnight hands-free inventory sweeps","Heavy crane lifting","Manual paper writing","Free air freight"],"answer":0,"coaching":"Finds misplaced bins fast while saving labor."},{"id":"RLO214-F-MCQ-034","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Best step BEFORE ordering 40 RFID portals for a mixed warehouse?","options":["Order blind from catalog","Test pilot real metal/liquid cargo mixes on site","Ask office clerks only","Skip power tuning"],"answer":1,"coaching":"RF physics depends heavily on actual floor layout."},{"id":"RLO214-F-MCQ-035","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"True Payback for 1.0M CapEx & 250k net save/yr =","options":["2.5 years","1.0 year","4.0 years","10 years"],"answer":2,"coaching":"1,000,000 ÷ 250,000 = 4.0 years."},{"id":"RLO214-F-MCQ-036","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"What reduces warehouse staff fear and resistance during rollout?","options":["Surprise launch with no info","Skipping manuals","Removing breaks","Early involvement + paid upskilling training"],"answer":3,"coaching":"Growing skills turns staff into fleet champions."},{"id":"RLO214-F-MCQ-037","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Key win of automated telemetry incident logs vs. paper:","options":["Exact timestamps, fault codes & fast escalation","Slower handwriting","Easier to lose sheets","More typos"],"answer":0,"coaching":"System captures exact data the second a stop happens."},{"id":"RLO214-F-MCQ-038","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"A main conveyor stopped > 30 minutes blocking trucks escalates to:","options":["Nobody","Tier 2 — Ops Manager & Maintenance call","Parking attendant","Next year audit"],"answer":1,"coaching":"Significant operational stops require management coordination."},{"id":"RLO214-F-MCQ-039","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Sealed −25°C high-bay storage fits:","options":["Open pushcarts","Manual ladders","AS/RS","Bike vans"],"answer":2,"coaching":"Saves energy and protects workers."},{"id":"RLO214-F-MCQ-040","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"Gas leak or injury escalates via:","options":["Monday email","Quarterly PDF","Noticeboard","Instant E-Stop + Voice call + Director"],"answer":3,"coaching":"Channel speed must match danger."},{"id":"RLO214-F-MCQ-041","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Typical heavy factory job where AGVs still beat small AMRs:","options":["Towing 4-ton raw frames on fixed paths","Dodging changing crowds","Scanning top racks","Home pizza drop"],"answer":0,"coaching":"Fixed heavy loops maximize AGV reliability."},{"id":"RLO214-F-MCQ-042","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Practical limitation facing sidewalk last-mile bots today:","options":["Too much battery","Stairs, steep curbs, harsh storms & theft","Too big for roads","Zero cameras"],"answer":1,"coaching":"Human couriers still handle complex access points."},{"id":"RLO214-F-MCQ-043","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Dock portal reads 0 tags even though power light is ON. Check FIRST:","options":["Delete entire WMS","Close dock forever","RF antenna cable connection + test tag","Buy new roof"],"answer":2,"coaching":"Simple physical cable faults cause most zero-read alerts."},{"id":"RLO214-F-MCQ-044","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"What is \"multipath interference\"?","options":["Too many forklifts","Slow typing speed","Empty pallet slots","Radio waves bouncing off metal racks causing errors"],"answer":3,"coaching":"Tuning angles and shielding minimize multipath bounces."},{"id":"RLO214-F-MCQ-045","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Should you buy bolted 5-yr-payback AS/RS in a 2-yr leased site?","options":["NO — payback exceeds lease length","YES — always buy big","YES — skip math","YES — lose cash"],"answer":0,"coaching":"Moving bolted cranes costs almost as much as buying new."},{"id":"RLO214-F-MCQ-046","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"KPI tracking unplanned hours when robots sit stopped:","options":["Pallet height","Downtime %","Label color","Driver age"],"answer":1,"coaching":"High downtime silently erases planned ROI."},{"id":"RLO214-F-MCQ-047","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Seeing the exact same ERR-402 three times in 1 shift means:","options":["Hit reset quietly 4th time","Tape over red light","Log & escalate repeat pattern to maintenance","Ignore it"],"answer":2,"coaching":"Repeats signal worn parts needing real repair."},{"id":"RLO214-F-MCQ-048","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"MUST-have item inside every shift handover note:","options":["Lunch menu","Weekend weather","Personal gossip","All open faults & tagged-out unsafe machines"],"answer":3,"coaching":"Stops next shift from powering up unsafe gear."},{"id":"RLO214-F-MCQ-049","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Tag with NO battery powered by reader:","options":["Passive RFID","Active RFID","Car battery","Solar tag"],"answer":0,"coaching":"Low cost for carton volume."},{"id":"RLO214-F-MCQ-050","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"Key purpose of logging near misses blame-free:","options":["Punish staff","Fix hazards BEFORE injuries occur","Boost paper pile","Hide downtime"],"answer":1,"coaching":"Early honesty prevents disasters."},{"id":"RLO214-F-MCQ-051","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Key ergonomic benefit of G2P pods in high-SKU e-commerce:","options":["Adds stair climbing","Removes scanning","Cuts worker walking dramatically","More cold exposure"],"answer":2,"coaching":"Stations bring shelves straight to pickers."},{"id":"RLO214-F-MCQ-052","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 6","page":"","clo":"CLOs 2.1, 2.2, 3.1","inference":"L1","stem":"Why check a wooden pallet for sticking nails BEFORE wrapping?","options":["Nails stop Wi-Fi","Film turns blue","Adds barcode ink","Sharp nails tear film and destabilize loads"],"answer":3,"coaching":"Clean intact pallets keep loads tight in transit."},{"id":"RLO214-F-MCQ-053","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Why is Passive UHF cheaper than Active RFID over 100,000 boxes?","options":["No battery means cents per tag vs. dollars","Active tags vanish","UHF uses paper only","No reader required"],"answer":0,"coaching":"Massive volume amplifies per-tag cost difference."},{"id":"RLO214-F-MCQ-054","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 7","page":"","clo":"CLOs 2.1, 2.2","inference":"L1","stem":"Dual-side portal antennas help solve:","options":["High diesel price","Tags facing away or blocked inside mixed pallets","Missing driver badge","Forklift speed"],"answer":1,"coaching":"Multiple angles raise first-pass read rates near 100%."},{"id":"RLO214-F-MCQ-055","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Key benefit of RaaS (Robots-as-a-Service) subscription:","options":["Guarantees zero power use","Eliminates Wi-Fi","Avoids huge upfront CapEx & scales for peaks","Replaces managers"],"answer":2,"coaching":"Turns big CapEx risk into flexible monthly OpEx."},{"id":"RLO214-F-MCQ-056","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Before trusting a foreign vendor, always verify:","options":["Coolest website video","Brightest logo","Shortest brochure","Local Saudi support SLA & spare-parts availability"],"answer":3,"coaching":"Uptime depends on fast local service!"},{"id":"RLO214-F-MCQ-057","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Why MUST near-miss reporting stay blame-free?","options":["Encourages honest early warning instead of hiding risks","Stops safety rules","Hides injuries","Punishes heroes"],"answer":0,"coaching":"Fear makes staff hide dangerous problems until someone gets hurt."},{"id":"RLO214-F-MCQ-058","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 9","page":"","clo":"CLOs 2.2, 3.1","inference":"L1","stem":"Over-escalating tiny routine jams straight to the CEO causes:","options":["Faster repairs","Alert fatigue & slows real emergencies","Safer cranes","Higher pay"],"answer":1,"coaching":"Respecting hierarchy keeps critical channels clear."},{"id":"RLO214-F-MCQ-059","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 5","page":"","clo":"CLO","inference":"L1","stem":"Cross-door ghost reads are stopped by:","options":["Max power","Removing doors","Lower RF power + shielding","Deleting WMS"],"answer":2,"coaching":"Keeps reads strictly inside the target lane."},{"id":"RLO214-F-MCQ-060","exam":"Final","type":"MCQ","marks":1,"unit":"Unit 8","page":"","clo":"CLO","inference":"L1","stem":"Always highlight during shift handover:","options":["Lunch order","Phone wallpaper","Movie news","Tagged-out unsafe equipment & open tickets"],"answer":3,"coaching":"Protects incoming shift safety."},{"id":"RLO214-F-WR-001","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L11) Draw 3 labeled boxes on blank A4 paper (AGV | AMR | AS/RS) with 1 best industrial use case and 1 key rule inside each.","options":[],"answer":null,"modelAnswer":"AGV: heavy fixed towing on tracks. AMR: flexible shared-aisle picking with LiDAR (use one-way narrow lanes). AS/RS: dense −25°C lights-out vaults saving energy (check pallet overhang first).","coaching":"Use key words: AGV, AMR, AS/RS, cold storage, one-way lane"},{"id":"RLO214-F-WR-002","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L12) Draw 4 boxes on blank A4 paper: Kitting → Right-Size Box → Wrapper Bot → Last-Mile Delivery. Add 1 benefit under each box.","options":[],"answer":null,"modelAnswer":"Kitting stops missing bundle items. Right-size boxes cut cardboard and volumetric freight cost. Wrapper Bots lock stable pallets using 30% less film. Last-mile bots serve flat gated campuses.","coaching":"Use key words: kitting, wrapper bot, right-size, last-mile, volumetric"},{"id":"RLO214-F-WR-003","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 7","page":"","clo":"","inference":"L2","stem":"(L13) Draw Tag → Reader/Antenna → WMS on blank A4 paper, then add a 2-row comparison of Passive vs. Active RFID (Battery, Range, Best Use).","options":[],"answer":null,"modelAnswer":"RFID links Tag → Reader/Antenna → WMS. Passive tags lack batteries (cheap, ~8m, boxes/pallets). Active tags have batteries (costly, 30–100m, containers/trailers).","coaching":"Use key words: RFID, passive, active, UHF, reader, WMS"},{"id":"RLO214-F-WR-004","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 7","page":"","clo":"","inference":"L2","stem":"(L14) Draw a 3-row troubleshooting table on blank A4 paper: Problem (Metal | Liquid | Cross-Lane Ghost Read) → Physics → Fix.","options":[],"answer":null,"modelAnswer":"Metal reflects RF (fix: On-Metal spacer tag). Liquid absorbs RF (fix: outer dry flap gap). Ghost reads bleed across lanes (fix: lower RF power + RF shield curtain).","coaching":"Use key words: metal, liquid, multipath, shield, on-metal, tune"},{"id":"RLO214-F-WR-005","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L2","stem":"(L15) Solve on blank A4 paper: CapEx 800k SAR, Gross Savings 300k/yr, Annual OpEx 100k/yr. Show Net Savings, Payback Years, and Buy/Wait decision if lease is 3 years.","options":[],"answer":null,"modelAnswer":"Net savings = 300k − 100k = 200k SAR/yr. Payback = 800k ÷ 200k = 4.0 years. Since the lease ends in 3 years, do NOT buy — rent RaaS or pilot flexible AMRs instead.","coaching":"Use key words: CapEx, OpEx, net savings, payback, ROI, lease"},{"id":"RLO214-F-WR-006","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L2","stem":"(L16) Draw a 3-row Risk Plan on blank A4 paper covering: Hardware Outage, No Local Spares, and Staff Resistance — with 1 clear fix each.","options":[],"answer":null,"modelAnswer":"Hardware outage: keep tested manual bypass lane + UPS. No spares: stock critical sensors locally + 24-hr vendor SLA. Staff resistance: involve supervisors early with paid tech training.","coaching":"Use key words: throughput, downtime, bypass, spares, upskilling, SLA"},{"id":"RLO214-F-WR-007","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L2","stem":"(L17) Rewrite this bad note on blank A4 paper using all 5 fields (Time, Zone, Fact, Severity, Action/Owner): \"AMR hit something in the back again, so mad!\"","options":[],"answer":null,"modelAnswer":"Time: 02:14 AM. Zone: Aisle 4B. Fact: AMR #07 halted safely 0.3m from a dropped carton. Severity: Near Miss (0 injury). Action: Cleared carton & assigned Shift Lead to check aisle housekeeping.","coaching":"Use key words: near miss, objective fact, timestamp, zone, owner"},{"id":"RLO214-F-WR-008","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 9","page":"","clo":"","inference":"L2","stem":"(L18) Draw the 3-Tier Escalation Pyramid on blank A4 paper (T1 Log | T2 Ops Call | T3 Emergency/Director) and write 1 crisp 15-word call script for a 45-min conveyor halt.","options":[],"answer":null,"modelAnswer":"T1 Minor = Log; T2 >30m delay = Call Ops Mgr; T3 Injury/Fire = E-Stop + Emergency + Director. Script: \"Main sorter halted 45 min, zero injuries, maintenance on site, manual bypass active, ETA 20 min.\"","coaching":"Use key words: escalation, hierarchy, handover, tagged-out, emergency"},{"id":"RLO214-F-WR-009","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 5","page":"","clo":"","inference":"L2","stem":"(R03) Write 1 line each for: Drone limit, AS/RS cold win, Passive vs. Active RFID, and Metal vs. Liquid fix.","options":[],"answer":null,"modelAnswer":"Drones only scan front visible faces (25% RTB). AS/RS keeps −25°C sealed. Passive tags fit boxes; Active tracks yard trailers. Fix metal with On-Metal tags and liquids with outer air-gap.","coaching":"Use key words: drone, AS/RS, passive, active, on-metal, shield"},{"id":"RLO214-F-WR-010","exam":"Final","type":"SAQ","marks":2,"unit":"Unit 8","page":"","clo":"","inference":"L2","stem":"(R04) Write 3 short Final Exam reminders on blank A4 paper: (1) Honest Payback formula, (2) 5 Report Fields, (3) 3 Escalation Tiers.","options":[],"answer":null,"modelAnswer":"Payback = CapEx ÷ (Gross − OpEx). Report: Time, Zone, Fact, Severity, Action/Owner. Tiers: T1 Log (minor), T2 Call Ops Mgr (>30m stop), T3 E-Stop + Emergency + Director (life safety).","coaching":"Use key words: CapEx, OpEx, payback, near miss, escalation"},{"id":"RLO214-F-WR-011","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L11) Tugger AGV vs. AMR Cart — compare towing 4 tons vs. parcel picking.","options":[],"answer":null,"modelAnswer":"AGV pulls heavy repeatable trains; AMR weaves flexibly.","coaching":"Redirect: Heavy fixed vs. light dynamic!"},{"id":"RLO214-F-WR-012","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L11) What happens when 1 crooked pallet enters a 25m AS/RS crane lane?","options":[],"answer":null,"modelAnswer":"Total aisle shutdown requiring risky high rescue.","coaching":"Redirect: Catch it at the inbound gate!"},{"id":"RLO214-F-WR-013","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L11) Fix: \"Double AMR speed in narrow lanes to clear jams.\"","options":[],"answer":null,"modelAnswer":"Speed increases collisions — one-way lanes solve deadlocks.","coaching":"Redirect: Flow design > raw speed."},{"id":"RLO214-F-WR-014","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L11) Recommend 1 system for Almarai frozen dairy vaults.","options":[],"answer":null,"modelAnswer":"High-density AS/RS + cold-rated batteries + profile gate.","coaching":"Redirect: Saves energy + protects staff."},{"id":"RLO214-F-WR-015","exam":"Final","type":"LAQ","marks":5,"unit":"Unit 6","page":"","clo":"","inference":"L2","stem":"(L12) Last-mile bot vs. human van — which handles a 4th-floor apartment?","options":[],"answer":null,"modelAnswer":"Human courier (stairs/doors/signature); bot serves flat gated drops.","coaching":"Redirect: Check obstacles!"}];
+export const PRACTICE_150Q = [
+  {
+    "id": "RLO214-M-MCQ-001",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Which robot navigates freely around obstacles using LiDAR?",
+    "options": [
+      "Autonomous mobile robot (AMR)",
+      "Fixed wire-guided AGV",
+      "Rail-bound AS/RS crane",
+      "Fixed roller conveyor"
+    ],
+    "answer": 0,
+    "coaching": "AMRs map aisles dynamically without floor tracks."
+  },
+  {
+    "id": "RLO214-M-MCQ-002",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Which is a MAJOR challenge of warehouse automation?",
+    "options": [
+      "Low shift throughput per hour",
+      "High upfront CapEx and IT links",
+      "Limited floor layout options",
+      "Higher manual walking time"
+    ],
+    "answer": 1,
+    "coaching": "Initial capital, maintenance, and software links require care."
+  },
+  {
+    "id": "RLO214-M-MCQ-003",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Where should fast-moving \"A-Items\" sit inside a warehouse?",
+    "options": [
+      "Inside deep reserve storage",
+      "Near high-bay rear corners",
+      "Near packing and shipping bays",
+      "Beside empty pallet staging"
+    ],
+    "answer": 2,
+    "coaching": "Short travel slashes labor and robot battery drain."
+  },
+  {
+    "id": "RLO214-M-MCQ-004",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Which truck fits NARROW 2.7m indoor aisles reaching 10m high?",
+    "options": [
+      "Wide counterbalance truck",
+      "Low-lift pallet jack",
+      "Yard terminal tractor",
+      "Narrow-aisle reach truck"
+    ],
+    "answer": 3,
+    "coaching": "Reach trucks specialize in tight indoor cube density."
+  },
+  {
+    "id": "RLO214-M-MCQ-005",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Safe fork height while traveling loaded on flat floor:",
+    "options": [
+      "15 cm low and tilted back",
+      "60 cm raised and level",
+      "1.2 m high and tilted forward",
+      "5 cm scraping flat floor"
+    ],
+    "answer": 0,
+    "coaching": "Low back-tilted loads keep the stability triangle centered."
+  },
+  {
+    "id": "RLO214-M-MCQ-006",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "If you spot a hydraulic oil puddle during pre-shift check:",
+    "options": [
+      "Top up oil and finish shift",
+      "Tag out truck and report leak",
+      "Move load slowly to dry bay",
+      "Check puddle at shift end"
+    ],
+    "answer": 1,
+    "coaching": "Hydraulic failure can drop heavy loads instantly."
+  },
+  {
+    "id": "RLO214-M-MCQ-007",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Which crane lifts containers directly between ship deck and dock?",
+    "options": [
+      "Rubber-tired gantry crane",
+      "Straddle carrier yard unit",
+      "Ship-to-shore quay crane",
+      "Indoor high-bay reach truck"
+    ],
+    "answer": 2,
+    "coaching": "STS cranes straddle quay rails beside ships."
+  },
+  {
+    "id": "RLO214-M-MCQ-008",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "What MUST happen when wind speed crosses the crane limit?",
+    "options": [
+      "Hoist faster to finish berth",
+      "Handle empty containers only",
+      "Lower speed to half travel",
+      "Stop hoisting and lock pins"
+    ],
+    "answer": 3,
+    "coaching": "High wind turns flat containers into deadly sails."
+  },
+  {
+    "id": "RLO214-M-MCQ-009",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "What is a key LIMITATION of camera-based inventory drones?",
+    "options": [
+      "Misses boxes behind front racks",
+      "Cannot fly above 3 m height",
+      "Requires manual barcode aim",
+      "Fails inside cold-chain aisles"
+    ],
+    "answer": 0,
+    "coaching": "Optical cameras require clear line-of-sight."
+  },
+  {
+    "id": "RLO214-M-MCQ-010",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Which scanning tech reads 300 tags inside a closed carton at once?",
+    "options": [
+      "Linear laser barcode",
+      "UHF RFID tag reader",
+      "2D QR camera scanner",
+      "Voice-picking headset"
+    ],
+    "answer": 1,
+    "coaching": "RFID radio waves bypass cardboard line-of-sight."
+  },
+  {
+    "id": "RLO214-M-MCQ-011",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Which robot adapts when aisles change weekly?",
+    "options": [
+      "Floor-wire guided AGV",
+      "Buried-rail tugger cart",
+      "Autonomous mobile robot (AMR)",
+      "Fixed belt conveyor"
+    ],
+    "answer": 2,
+    "coaching": "LiDAR AMRs update maps dynamically."
+  },
+  {
+    "id": "RLO214-M-MCQ-012",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Down a slope with a heavy pallet, drive:",
+    "options": [
+      "Forward with load downhill",
+      "Neutral down mild slope",
+      "Forks raised for clearance",
+      "Reverse with load uphill"
+    ],
+    "answer": 3,
+    "coaching": "Keeps center of gravity safe."
+  },
+  {
+    "id": "RLO214-M-MCQ-013",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "What drove the rapid rise of warehouse automation?",
+    "options": [
+      "Fast e-commerce orders and accuracy",
+      "Longer annual storage cycles",
+      "Fewer daily parcel deliveries",
+      "Lower rack height standards"
+    ],
+    "answer": 0,
+    "coaching": "Fast global fulfillment demands robotic precision."
+  },
+  {
+    "id": "RLO214-M-MCQ-014",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Which benefit protects workers directly in −25°C freezers?",
+    "options": [
+      "Higher manual lift force",
+      "Less human cold exposure",
+      "Longer aisle travel paths",
+      "More shift door openings"
+    ],
+    "answer": 1,
+    "coaching": "Bots absorb harsh repetitive environments safely."
+  },
+  {
+    "id": "RLO214-M-MCQ-015",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Best defense separating walking staff from reversing forklifts:",
+    "options": [
+      "Floor tape lines and chevrons",
+      "Hanging aisle caution banners",
+      "Bolted steel guardrails and gates",
+      "Forklift reverse chime volume"
+    ],
+    "answer": 2,
+    "coaching": "Physical steel barriers absorb impacts paint never can."
+  },
+  {
+    "id": "RLO214-M-MCQ-016",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Which forklift handles rough outdoor ramps and heavy dock loading?",
+    "options": [
+      "Narrow-aisle reach truck",
+      "Manual low-lift pallet jack",
+      "Turret very-narrow-aisle truck",
+      "Counterbalance forklift truck"
+    ],
+    "answer": 3,
+    "coaching": "Large tires and rear weight fit outdoor dock duty."
+  },
+  {
+    "id": "RLO214-M-MCQ-017",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "When driving DOWN a ramp with a heavy pallet:",
+    "options": [
+      "Reverse so load stays uphill",
+      "Forward so load leads down",
+      "Neutral to save brake pads",
+      "Sideways across ramp slope"
+    ],
+    "answer": 0,
+    "coaching": "Uphill load placement stops pallet slide and forward tip."
+  },
+  {
+    "id": "RLO214-M-MCQ-018",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Correct safe parking sequence at shift end:",
+    "options": [
+      "Forks raised, drive, brake, off",
+      "Forks flat, neutral, brake, off",
+      "Forks flat, reverse, idle, on",
+      "Forks tilted, neutral, idle, on"
+    ],
+    "answer": 1,
+    "coaching": "Prevents trip injuries and runaway starts."
+  },
+  {
+    "id": "RLO214-M-MCQ-019",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Which crane stacks containers in lanes on large rubber tires?",
+    "options": [
+      "Ship-to-shore quay crane",
+      "Overhead bridge shop crane",
+      "Rubber-tired gantry crane",
+      "Fixed jib dockyard crane"
+    ],
+    "answer": 2,
+    "coaching": "RTGs turn between yard storage blocks freely."
+  },
+  {
+    "id": "RLO214-M-MCQ-020",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Who is allowed to call an Emergency STOP during a crane lift?",
+    "options": [
+      "Senior berth manager only",
+      "Port safety director only",
+      "Licensed signalman only",
+      "Any worker spotting danger"
+    ],
+    "answer": 3,
+    "coaching": "Universal stop-work authority saves lives."
+  },
+  {
+    "id": "RLO214-M-MCQ-021",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Best safety rule for indoor drone battery management:",
+    "options": [
+      "Auto-return at 25% battery",
+      "Land on floor at 2% battery",
+      "Swap cells near dock fuel bay",
+      "Turn off low-voltage alerts"
+    ],
+    "answer": 0,
+    "coaching": "Prevents mid-air drops above staff or cargo."
+  },
+  {
+    "id": "RLO214-M-MCQ-022",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Why do cheap 1 SAR items normally use Barcodes instead of RFID?",
+    "options": [
+      "RFID tags fail on dry paper",
+      "Barcode labels cost far less",
+      "Barcodes scan through walls",
+      "RFID needs manual lens aim"
+    ],
+    "answer": 1,
+    "coaching": "Tag cost must fit item margin."
+  },
+  {
+    "id": "RLO214-M-MCQ-023",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Best protection between pedestrians and forklifts?",
+    "options": [
+      "Painted walkway stripes",
+      "Overhead warning beacons",
+      "Bolted steel guardrails",
+      "Floor safety decals"
+    ],
+    "answer": 2,
+    "coaching": "Physical barriers stop trucks."
+  },
+  {
+    "id": "RLO214-M-MCQ-024",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "If tipping sideways, operator MUST:",
+    "options": [
+      "Jump clear toward floor",
+      "Stand on operator seat",
+      "Brace load through mast",
+      "Stay buckled inside cab"
+    ],
+    "answer": 3,
+    "coaching": "Jumping puts you under the steel frame."
+  },
+  {
+    "id": "RLO214-M-MCQ-025",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Which automation cuts worker walking in half by bringing shelves to them?",
+    "options": [
+      "Goods-to-person pods",
+      "Manual zone carts",
+      "Voice-directed pallets",
+      "Gravity flow racks"
+    ],
+    "answer": 0,
+    "coaching": "G2P stations keep pickers safely in one ergonomic spot."
+  },
+  {
+    "id": "RLO214-M-MCQ-026",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Before buying robots for a messy depot, you MUST:",
+    "options": [
+      "Order extra spare battery packs",
+      "Clean SKU data and floor layout",
+      "Switch WMS to manual backup",
+      "Expand dock door width first"
+    ],
+    "answer": 1,
+    "coaching": "Organizing first stops automating chaos."
+  },
+  {
+    "id": "RLO214-M-MCQ-027",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Which layout runs straight from Receiving door to opposite Shipping door?",
+    "options": [
+      "U-Flow single-wall layout",
+      "L-Flow corner-bay layout",
+      "I-Flow through-dock layout",
+      "Comb-Flow mixed-bay layout"
+    ],
+    "answer": 2,
+    "coaching": "I-Flow excels in high-volume cross-dock warehouses."
+  },
+  {
+    "id": "RLO214-M-MCQ-028",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Cheapest tool to slide one pallet 12 meters across flat ground:",
+    "options": [
+      "High-bay turret truck",
+      "Automated AS/RS crane",
+      "Outdoor yard tractor",
+      "Electric pallet jack"
+    ],
+    "answer": 3,
+    "coaching": "Pallet jacks avoid tying up expensive lift trucks."
+  },
+  {
+    "id": "RLO214-M-MCQ-029",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "If a tall pallet blocks forward vision, you should:",
+    "options": [
+      "Reverse or use a spotter",
+      "Lean sideways past frame",
+      "Drive forward at half speed",
+      "Raise forks above eye level"
+    ],
+    "answer": 0,
+    "coaching": "Clear line-of-sight prevents fatal pedestrian strikes."
+  },
+  {
+    "id": "RLO214-M-MCQ-030",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "What stops an electric forklift if the driver leaves the seat?",
+    "options": [
+      "Manual parking lever cable",
+      "Deadman seat and pedal interlock",
+      "Hydraulic mast tilt limiter",
+      "Overhead guard frame switch"
+    ],
+    "answer": 1,
+    "coaching": "Automatic safety cut-off prevents uncontrolled motion."
+  },
+  {
+    "id": "RLO214-M-MCQ-031",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "What locks onto all 4 top corners of a sea container before lifting?",
+    "options": [
+      "Side hydraulic clamp arms",
+      "Overhead nylon lifting slings",
+      "Four spreader twist-locks",
+      "Bottom forklift pocket pins"
+    ],
+    "answer": 2,
+    "coaching": "Mechanical twist-locks secure 40-ton steel loads."
+  },
+  {
+    "id": "RLO214-M-MCQ-032",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "How should workers guide a swaying suspended steel beam?",
+    "options": [
+      "Direct hand push near corner",
+      "Short steel bar under beam",
+      "Shoulder guide beside load",
+      "Long tagline rope far back"
+    ],
+    "answer": 3,
+    "coaching": "Taglines keep bodies outside the crush zone."
+  },
+  {
+    "id": "RLO214-M-MCQ-033",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Auto-replenishment triggers a refill task:",
+    "options": [
+      "Before picking bin hits zero",
+      "After customer backorder hits",
+      "During annual full stocktake",
+      "When dock trucks wait outside"
+    ],
+    "answer": 0,
+    "coaching": "Proactive Min/Max rules keep picking nonstop."
+  },
+  {
+    "id": "RLO214-M-MCQ-034",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "What does \"phantom stock\" mean?",
+    "options": [
+      "Shelf full, WMS says ordered",
+      "WMS shows stock, shelf empty",
+      "Stock moved to overflow zone",
+      "Units held for quality check"
+    ],
+    "answer": 1,
+    "coaching": "Caused by unlogged theft, damage, or skipped scans."
+  },
+  {
+    "id": "RLO214-M-MCQ-035",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Narrow 2.7m indoor high-bay needs:",
+    "options": [
+      "Wide counterbalance truck",
+      "Dock yard tractor unit",
+      "Narrow-aisle reach truck",
+      "Walkie pallet jack"
+    ],
+    "answer": 2,
+    "coaching": "Designed for tight smooth indoor aisles."
+  },
+  {
+    "id": "RLO214-M-MCQ-036",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Spreader shows 3 green, 1 red lock:",
+    "options": [
+      "Lift slowly past cab height",
+      "Raise 1 m to verify balance",
+      "Complete lift and log alert",
+      "Stop and lock 4 of 4 pins"
+    ],
+    "answer": 3,
+    "coaching": "All 4 pins must lock before hoist."
+  },
+  {
+    "id": "RLO214-M-MCQ-037",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Under smart automation, human staff shift mainly toward:",
+    "options": [
+      "Fleet monitoring and quality checks",
+      "Manual order sheet filing",
+      "Single-carton shelf walking",
+      "Paper manifest re-typing"
+    ],
+    "answer": 0,
+    "coaching": "Skilled operators remain vital for oversight."
+  },
+  {
+    "id": "RLO214-M-MCQ-038",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Why run a 1-zone Pilot before buying a full fleet?",
+    "options": [
+      "Replaces vendor SLA agreements",
+      "Tests real speed and cuts risk",
+      "Removes staff training schedules",
+      "Delays final WMS integration"
+    ],
+    "answer": 1,
+    "coaching": "Pilots cut financial and operational risk dramatically."
+  },
+  {
+    "id": "RLO214-M-MCQ-039",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Wasted empty air left inside partially filled racks is:",
+    "options": [
+      "Backhauling",
+      "Kitting",
+      "Honeycombing",
+      "Rigging"
+    ],
+    "answer": 2,
+    "coaching": "Matching SKU size to rack height cuts honeycombing."
+  },
+  {
+    "id": "RLO214-M-MCQ-040",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Best equipment for 2,000 identical cartons/hr along a straight path:",
+    "options": [
+      "Counterbalance lift fleet",
+      "Walkie rider pallet jacks",
+      "Narrow-aisle reach trucks",
+      "Motorized roller conveyor"
+    ],
+    "answer": 3,
+    "coaching": "Fixed conveyors shine on steady high-volume paths."
+  },
+  {
+    "id": "RLO214-M-MCQ-041",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "If a forklift starts tipping sideways, operator MUST:",
+    "options": [
+      "Stay buckled and lean away",
+      "Unbuckle and jump off clear",
+      "Stand up near rear guard",
+      "Push against overhead bar"
+    ],
+    "answer": 0,
+    "coaching": "The overhead guard crushes jumpers — stay inside!"
+  },
+  {
+    "id": "RLO214-M-MCQ-042",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Main advantage of VR/Edge forklift simulator training:",
+    "options": [
+      "Replaces daily brake checks",
+      "Safe practice with zero crashes",
+      "Skips pre-shift inspection logs",
+      "Removes floor safety rules"
+    ],
+    "answer": 1,
+    "coaching": "Simulators eliminate costly rookie rack crashes."
+  },
+  {
+    "id": "RLO214-M-MCQ-043",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Crane cab shows 3 green locks + 1 red lock. Operator MUST:",
+    "options": [
+      "Hoist slowly to test balance",
+      "Lift box 1 m and re-check",
+      "Stop and reseat all 4 locks",
+      "Finish lift then tag crane"
+    ],
+    "answer": 2,
+    "coaching": "One unlocked corner drops a 40-ton box sideways!"
+  },
+  {
+    "id": "RLO214-M-MCQ-044",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Why is ONLY ONE signalman allowed to direct the crane operator?",
+    "options": [
+      "Reduces radio battery load",
+      "Speeds twist-lock coupling",
+      "Lowers wind sensor drift",
+      "Prevents conflicting signals"
+    ],
+    "answer": 3,
+    "coaching": "Two voices create instant fatal error risk."
+  },
+  {
+    "id": "RLO214-M-MCQ-045",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Biggest safety benefit of drones over manual high-bay counting:",
+    "options": [
+      "Stops risky ladder climbing",
+      "Moves heavy 2-ton pallets",
+      "Replaces floor reach trucks",
+      "Fixes damaged rack uprights"
+    ],
+    "answer": 0,
+    "coaching": "Keeps workers safely on the floor."
+  },
+  {
+    "id": "RLO214-M-MCQ-046",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "If 94 of 100 audited bins match WMS, Inventory Accuracy =",
+    "options": [
+      "6%",
+      "94%",
+      "100%",
+      "194%"
+    ],
+    "answer": 1,
+    "coaching": "94 ÷ 100 = 94%."
+  },
+  {
+    "id": "RLO214-M-MCQ-047",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Fast A-Items belong:",
+    "options": [
+      "At rear reserve racks",
+      "Inside overflow storage",
+      "Near packing and shipping",
+      "Above dock mezzanine"
+    ],
+    "answer": 2,
+    "coaching": "Minimizes travel waste."
+  },
+  {
+    "id": "RLO214-M-MCQ-048",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Crane limit is 65 km/h; wind reads 72 km/h:",
+    "options": [
+      "Continue at reduced speed",
+      "Move empty boxes only",
+      "Switch to lower boom gear",
+      "Stop lifts and lock pins"
+    ],
+    "answer": 3,
+    "coaching": "Gusts turn boxes into dangerous sails."
+  },
+  {
+    "id": "RLO214-M-MCQ-049",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "Which machine wraps finished pallets with stretch film automatically?",
+    "options": [
+      "Pallet wrapper robot",
+      "Case erector machine",
+      "Print-and-apply labeler",
+      "Stretch-band bundler"
+    ],
+    "answer": 0,
+    "coaching": "End-of-line wrapping robots stabilize loads consistently."
+  },
+  {
+    "id": "RLO214-M-MCQ-050",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO 1.1",
+    "inference": "L1",
+    "stem": "What happens if an AMR warehouse loses Wi-Fi dead zones?",
+    "options": [
+      "Robots switch to faster speed",
+      "Robots stop and uptime drops",
+      "WMS doubles pick rate output",
+      "Tasks print on dock labels"
+    ],
+    "answer": 1,
+    "coaching": "Connected fleets depend on rock-solid wireless networks."
+  },
+  {
+    "id": "RLO214-M-MCQ-051",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Which area MUST stay 100% clear of pallets at all times?",
+    "options": [
+      "Overflow buffer lanes",
+      "Empty return rack bays",
+      "Fire exits and walkways",
+      "Dock staging box zones"
+    ],
+    "answer": 2,
+    "coaching": "Blocked fire exits trap workers during emergencies."
+  },
+  {
+    "id": "RLO214-M-MCQ-052",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1",
+    "inference": "L1",
+    "stem": "Taking a small-wheel electric Reach Truck onto wet cracked asphalt risks:",
+    "options": [
+      "Higher battery recharge rate",
+      "Extra load-center stability",
+      "Faster ramp braking control",
+      "Tipping, jammed wheels, damage"
+    ],
+    "answer": 3,
+    "coaching": "Always match tires and clearance to floor surface."
+  },
+  {
+    "id": "RLO214-M-MCQ-053",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "What happens to rated capacity when load center extends farther forward?",
+    "options": [
+      "Safe lifting capacity drops",
+      "Safe lifting capacity rises",
+      "Rated lift weight stays same",
+      "Rear axle width expands"
+    ],
+    "answer": 0,
+    "coaching": "Leverage acts like holding a brick far away from your chest."
+  },
+  {
+    "id": "RLO214-M-MCQ-054",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "When is a pre-shift check legally signed?",
+    "options": [
+      "After the last shift task",
+      "Before the first shift lift",
+      "During weekly fleet review",
+      "Only after a minor incident"
+    ],
+    "answer": 1,
+    "coaching": "Proof must exist prior to operation."
+  },
+  {
+    "id": "RLO214-M-MCQ-055",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 1.1, 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Which frame adjusts automatically between 20ft and 40ft containers?",
+    "options": [
+      "Forklift tine",
+      "Flatbed ramp",
+      "Telescopic Spreader",
+      "Wheel chock"
+    ],
+    "answer": 2,
+    "coaching": "Spreaders speed mixed container vessel unloads."
+  },
+  {
+    "id": "RLO214-M-MCQ-056",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "CLOs 2.1, 3.1",
+    "inference": "L1",
+    "stem": "Who may stand directly beneath a suspended 40-ton load?",
+    "options": [
+      "Licensed signalman during lift",
+      "Shift foreman inside drop zone",
+      "Inspector wearing hard hat",
+      "Nobody under a suspended load"
+    ],
+    "answer": 3,
+    "coaching": "Even hard hats cannot stop 40 tons!"
+  },
+  {
+    "id": "RLO214-M-MCQ-057",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Best time to run indoor warehouse drone counts:",
+    "options": [
+      "Quiet off-shift clear aisles",
+      "Peak forklift loading rush",
+      "Active inbound dock offload",
+      "Heavy HVAC fan purge cycle"
+    ],
+    "answer": 0,
+    "coaching": "Avoids air-draft and reach-truck collisions."
+  },
+  {
+    "id": "RLO214-M-MCQ-058",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Main win of wearable wrist/ring scanners over heavy gun scanners:",
+    "options": [
+      "Longer wireless signal range",
+      "Both hands stay free to pick",
+      "Higher battery pack capacity",
+      "Reads closed steel containers"
+    ],
+    "answer": 1,
+    "coaching": "Ergonomic boost speeds picking safely."
+  },
+  {
+    "id": "RLO214-M-MCQ-059",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Before automating a messy warehouse, you MUST:",
+    "options": [
+      "Order extra AMR units",
+      "Remove manual scanners",
+      "Clean data, layout, Wi-Fi",
+      "Freeze WMS stock logs"
+    ],
+    "answer": 2,
+    "coaching": "Never automate chaos."
+  },
+  {
+    "id": "RLO214-M-MCQ-060",
+    "exam": "Midterm",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Morning hydraulic oil leak means:",
+    "options": [
+      "Wipe oil and run shift",
+      "Lower forks and keep idle",
+      "Check drip again at noon",
+      "Tag out truck and report"
+    ],
+    "answer": 3,
+    "coaching": "Leaks risk sudden dropped loads."
+  },
+  {
+    "id": "RLO214-M-WR-001",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L01) Draw 4 evolution boxes on blank A4 paper (Manual → Barcode → Fixed AGV/AS-RS → Smart AMR/AI) and write 1 Saudi warehouse task for today’s bots.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Warehouses evolved from paper to barcode, fixed AGVs, and smart LiDAR AMRs. Today robots carry heavy loads cleanly while trained humans supervise quality, safety, and exceptions.",
+    "coaching": "Use key words: automation, robotics, AGV, AMR, LiDAR, human"
+  },
+  {
+    "id": "RLO214-M-WR-002",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L02) Draw a T-chart on blank A4 paper listing 3 Benefits and 3 Challenges of warehouse robotics, plus 1 rule for launching safely.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Benefits: 99.8% accuracy, 24/7 throughput, fewer injuries. Challenges: high CapEx, Wi-Fi/IT integration, downtime risk. Rule: clean labels and run a 1-zone pilot before scaling.",
+    "coaching": "Use key words: accuracy, CapEx, downtime, Wi-Fi, pilot"
+  },
+  {
+    "id": "RLO214-M-WR-003",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L03) Draw a clean U-Flow OR I-Flow warehouse on blank A4 paper showing: Receiving, Storage (A near front), Packing, Shipping, and a Steel Pedestrian Walkway.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "One-way U-Flow moves cargo smoothly from Receiving → Storage → Packing → Shipping. Fast A-Items sit near Shipping to save travel. Bolted steel guardrails protect walking staff.",
+    "coaching": "Use key words: U-Flow, I-Flow, ABC, segregation, guardrail"
+  },
+  {
+    "id": "RLO214-M-WR-004",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 2",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L04) Draw a 4-box equipment guide (Pallet Jack | Counterbalance | Reach Truck | Conveyor) on blank A4 paper listing Indoor/Outdoor + Max Aisle Fit.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Pallet jack: short flat floor moves. Counterbalance: outdoor ramps & heavy loads (wide aisle). Reach truck: smooth indoor high racks (narrow 2.7m aisle). Conveyor: continuous straight carton flow.",
+    "coaching": "Use key words: pallet jack, counterbalance, reach truck, conveyor"
+  },
+  {
+    "id": "RLO214-M-WR-005",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L05) Draw the 3-wheel Stability Triangle on blank A4 paper and write 3 golden forklift driving rules around it (height, ramps, seat belt).",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Keep the center of gravity inside the 3-point Stability Triangle. Travel 15 cm low tilted back, reverse down ramps with load uphill, and stay buckled inside the cage if tipping.",
+    "coaching": "Use key words: stability triangle, load center, 15 cm, reverse, seat belt"
+  },
+  {
+    "id": "RLO214-M-WR-006",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L06) Create a mini daily checklist on blank A4 paper covering: 2 Visual Checks, 2 Control Tests, and 1 Safe Parking step.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Visual: check hydraulic leaks and fork cracks/tires. Operational: test brakes and reverse beep/horn. Shutdown: lower forks flat, neutral, handbrake ON, remove key. Tag-out any defect.",
+    "coaching": "Use key words: pre-shift, tag-out, leak, horn, parking, deadman"
+  },
+  {
+    "id": "RLO214-M-WR-007",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L07) Draw the 4-step port flow on blank A4 paper (Ship → STS Crane → Yard Tractor → RTG Stack) and note the 4/4 Twist-Lock safety check.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "STS cranes lift containers from ship to yard chassis using a telescopic Spreader. Verify ALL 4 Twist-Locks show green before hoisting, keep people out of drop zones, and stack cleanly with RTG cranes.",
+    "coaching": "Use key words: STS, RTG, spreader, twist-lock, drop zone"
+  },
+  {
+    "id": "RLO214-M-WR-008",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 4",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L08) Design a crisp 4-box Crane Safety sign on blank A4 paper: Drop Zone, Wind Limit, Tagline, and One Signalman.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "1. Stay out of Drop Zones. 2. Stop lifting & lock storm pins above wind limit. 3. Guide loads with taglines — never hands. 4. Follow 1 signalman; anyone calls E-Stop.",
+    "coaching": "Use key words: drop zone, wind limit, tagline, signalman, E-Stop"
+  },
+  {
+    "id": "RLO214-M-WR-009",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L09) Draw a 2-column box (Drone Benefits | Drone Limits) on blank A4 paper, plus write 1 Min/Max auto-replenishment example.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Drones scan high bays fast with zero fall risk, but face short battery life, dust glare, and line-of-sight limits. Auto-replenishment refills fast pick bins when stock drops to 20 units.",
+    "coaching": "Use key words: replenishment, drone, line-of-sight, battery, cycle count"
+  },
+  {
+    "id": "RLO214-M-WR-010",
+    "exam": "Midterm",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L10) Draw a 2-column comparison (Barcode | RFID) on blank A4 paper listing Cost, Line-of-Sight, Speed, and 1 best Saudi item for each.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Barcodes cost pennies and suit cheap single SKUs (water bottles) using 1-by-1 line-of-sight scans. RFID costs more but reads closed bulk pallets in seconds (apparel, pharma, assets).",
+    "coaching": "Use key words: barcode, RFID, accuracy, wearable, WMS, line-of-sight"
+  },
+  {
+    "id": "RLO214-M-WR-011",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(R01) Write 1 line each for: AGV vs. AMR, A-Item slotting, Steel Segregation, and Reach vs. Counterbalance.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "AGV follows fixed tracks; AMR navigates freely with LiDAR. Put fast A-Items near shipping behind steel-guarded walkways. Use Reach Trucks indoors (narrow) and Counterbalance outdoors (wide ramps).",
+    "coaching": "Use key words: AGV, AMR, U-Flow, guardrail, Reach Truck"
+  },
+  {
+    "id": "RLO214-M-WR-012",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 3",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(R02) Write 4 bold golden safety rules on blank A4 paper: 2 for Forklifts and 2 for Port Cranes.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Forklifts: 1) Travel 15 cm low with load uphill on ramps. 2) Stay buckled inside if tipping. Cranes: 3) Verify 4/4 Twist-Locks green before hoisting. 4) Keep Drop Zones empty & stop above wind limit.",
+    "coaching": "Use key words: 15 cm, uphill, seat belt, twist-lock, drop zone, wind"
+  },
+  {
+    "id": "RLO214-M-WR-013",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L01) Compare fixed AGV vs. flexible AMR when shelves move quarterly.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "AMR adapts in software; AGV needs floor tape/wire rebuilt.",
+    "coaching": "Redirect: Check installation flexibility."
+  },
+  {
+    "id": "RLO214-M-WR-014",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L01) What happens to error rates when pickers stop walking 14 km?",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Lower fatigue produces cleaner picks and fewer injuries.",
+    "coaching": "Redirect: Link energy to accuracy."
+  },
+  {
+    "id": "RLO214-M-WR-015",
+    "exam": "Midterm",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 1",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L01) Fix: \"Robots eliminate all warehouse jobs and training.\"",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Robots replace repetitive lifting and create tech/supervision jobs.",
+    "coaching": "Redirect: Who repairs the LiDAR?"
+  },
+  {
+    "id": "RLO214-F-MCQ-001",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Which system excels inside a sealed −25°C tall freezer vault?",
+    "options": [
+      "Automated AS/RS crane",
+      "Open manual rack cart",
+      "Electric reach truck",
+      "Counterbalance forklift"
+    ],
+    "answer": 0,
+    "coaching": "Keeps cold air locked and humans out of extreme frost."
+  },
+  {
+    "id": "RLO214-F-MCQ-002",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "What does \"kitting\" mean inside fulfillment?",
+    "options": [
+      "Splitting pallets into singles",
+      "Grouping parts into one bundle",
+      "Wrapping finished dock loads",
+      "Sorting parcels by city code"
+    ],
+    "answer": 1,
+    "coaching": "Pre-assembled kits speed shipping and cut missing parts."
+  },
+  {
+    "id": "RLO214-F-MCQ-003",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "How is a Passive RFID tag powered?",
+    "options": [
+      "Small coin lithium battery",
+      "Solar strip on carton face",
+      "Radio energy from reader",
+      "Direct 24V conveyor rail"
+    ],
+    "answer": 2,
+    "coaching": "No battery needed keeps passive tags ultra cheap."
+  },
+  {
+    "id": "RLO214-F-MCQ-004",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Why do bare flat RFID stickers fail on steel oil drums?",
+    "options": [
+      "Oil cools the chip antenna",
+      "Steel absorbs laser beams",
+      "Drums exceed reader weight",
+      "Metal reflects radio waves"
+    ],
+    "answer": 3,
+    "coaching": "Use foam-spacer On-Metal tags to insulate the antenna."
+  },
+  {
+    "id": "RLO214-F-MCQ-005",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Which expense belongs to annual OpEx (not CapEx)?",
+    "options": [
+      "Software license and upkeep",
+      "Upfront robot fleet purchase",
+      "Initial steel rack install",
+      "New concrete dock expansion"
+    ],
+    "answer": 0,
+    "coaching": "OpEx recurs every year to keep robots running."
+  },
+  {
+    "id": "RLO214-F-MCQ-006",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Why measure baseline Picks/Hr BEFORE launching robots?",
+    "options": [
+      "Adjust robot speed limits",
+      "Prove before-vs-after ROI",
+      "Replace annual stocktakes",
+      "Lower vendor license fees"
+    ],
+    "answer": 1,
+    "coaching": "No baseline = impossible to prove real gain."
+  },
+  {
+    "id": "RLO214-F-MCQ-007",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Which wording belongs in a professional incident report?",
+    "options": [
+      "Night crew was slow on Gate C2",
+      "Sensor seemed broken all week",
+      "03:18 Gate C2: sensor jam 19m",
+      "Someone missed Gate C2 checks"
+    ],
+    "answer": 2,
+    "coaching": "Objective facts help engineers fix root causes fast."
+  },
+  {
+    "id": "RLO214-F-MCQ-008",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Which channel fits an active gas leak or crushed-hand injury?",
+    "options": [
+      "Next-morning shift email log",
+      "Weekly KPI spreadsheet note",
+      "End-of-month safety report",
+      "E-Stop and urgent voice call"
+    ],
+    "answer": 3,
+    "coaching": "Critical life risks demand zero-delay voice escalation."
+  },
+  {
+    "id": "RLO214-F-MCQ-009",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Metal surface reflects RFID waves — fix with:",
+    "options": [
+      "Foam-spacer on-metal tag",
+      "Standard flat paper tag",
+      "Lower reader RF power",
+      "Extra stretch-wrap layer"
+    ],
+    "answer": 0,
+    "coaching": "Insulates antenna off steel."
+  },
+  {
+    "id": "RLO214-F-MCQ-010",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Before dividing CapEx to get Payback, subtract:",
+    "options": [
+      "Initial concrete dock build",
+      "Annual OpEx licenses and power",
+      "One-time AMR fleet purchase",
+      "First-year rack installation"
+    ],
+    "answer": 1,
+    "coaching": "Honest net savings reflect real bills."
+  },
+  {
+    "id": "RLO214-F-MCQ-011",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Best software fix for 2 AMRs deadlocking in a narrow lane?",
+    "options": [
+      "Disable LiDAR stop field",
+      "Raise fleet top speed limit",
+      "Set lane to one-way routing",
+      "Lock bots in manual mode"
+    ],
+    "answer": 2,
+    "coaching": "Eliminates nose-to-nose stalls cleanly."
+  },
+  {
+    "id": "RLO214-F-MCQ-012",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Biggest benefit of an automated Pallet Wrapper Bot:",
+    "options": [
+      "Lower forklift dock cycle time",
+      "Automatic WMS bin slotting",
+      "Zero power draw on standby",
+      "Even tension, less plastic film"
+    ],
+    "answer": 3,
+    "coaching": "Eliminates loose leaning loads and worker dizziness."
+  },
+  {
+    "id": "RLO214-F-MCQ-013",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Best use for an Active battery-powered RFID tag:",
+    "options": [
+      "Yard trailers 100 m away",
+      "Low-cost retail cartons",
+      "Single-use parcel labels",
+      "Short 5 cm tap badges"
+    ],
+    "answer": 0,
+    "coaching": "High cost + long range fits expensive reusable assets."
+  },
+  {
+    "id": "RLO214-F-MCQ-014",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "How do liquids like water or juice affect UHF RFID signals?",
+    "options": [
+      "Reflect RF, double read range",
+      "Absorb RF, shrink read range",
+      "Turn passive tags into active",
+      "Block barcode camera lighting"
+    ],
+    "answer": 1,
+    "coaching": "Mount tags away from liquid walls on outer dry flaps."
+  },
+  {
+    "id": "RLO214-F-MCQ-015",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Formula for honest Simple Payback Period:",
+    "options": [
+      "CapEx x (Gross Savings - OpEx)",
+      "CapEx / Gross Annual Savings",
+      "CapEx / (Gross Savings - OpEx)",
+      "(Gross Savings - OpEx) / CapEx"
+    ],
+    "answer": 2,
+    "coaching": "Subtract recurring OpEx first to avoid fake rosy math!"
+  },
+  {
+    "id": "RLO214-F-MCQ-016",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "A tiny 400 SAR sensor halts shipping 10 days because:",
+    "options": [
+      "Strong floor Wi-Fi signal",
+      "Active WMS backup mode",
+      "High forklift charge rate",
+      "No local spare kit stocked"
+    ],
+    "answer": 3,
+    "coaching": "Critical spares belong on-site in KSA."
+  },
+  {
+    "id": "RLO214-F-MCQ-017",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "A heavy roll falls 20 cm past a worker head (no injury). You:",
+    "options": [
+      "Log as high-risk near miss",
+      "Skip report since no injury",
+      "Wait until weekly safety meet",
+      "Clear aisle and leave no note"
+    ],
+    "answer": 0,
+    "coaching": "Near misses warn before fatal injuries happen."
+  },
+  {
+    "id": "RLO214-F-MCQ-018",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "A routine 2-minute label roll change belongs at:",
+    "options": [
+      "Tier 2 ops manager call",
+      "Tier 1 local shift log",
+      "Tier 3 emergency stop",
+      "Full site shutdown alert"
+    ],
+    "answer": 1,
+    "coaching": "Avoid cry-wolf over-escalation of tiny items."
+  },
+  {
+    "id": "RLO214-F-MCQ-019",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Water/liquid absorbs UHF waves — fix with:",
+    "options": [
+      "Inner wet wall tag placement",
+      "Maximum portal power boost",
+      "Outer dry flap tag placement",
+      "Direct steel drum mounting"
+    ],
+    "answer": 2,
+    "coaching": "Reduces direct liquid absorption."
+  },
+  {
+    "id": "RLO214-F-MCQ-020",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "1.2M CapEx, 500k gross, 100k OpEx. Payback =",
+    "options": [
+      "2.4 years",
+      "1.0 year",
+      "6.0 years",
+      "3.0 years"
+    ],
+    "answer": 3,
+    "coaching": "1.2M ÷ 400k net = 3.0 years."
+  },
+  {
+    "id": "RLO214-F-MCQ-021",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "What protects an AS/RS crane from a leaning overhanging carton?",
+    "options": [
+      "Inbound profile-check gate",
+      "Faster crane hoist motor",
+      "Manual dock tape measure",
+      "Higher rack bay spacing"
+    ],
+    "answer": 0,
+    "coaching": "Catches bad pallets before they jam tall aisles."
+  },
+  {
+    "id": "RLO214-F-MCQ-022",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Why do right-size packing machines save shipping money?",
+    "options": [
+      "Raise carton weight per truck",
+      "Cut empty air and freight cost",
+      "Add extra filler wrap inside",
+      "Bypass dock weight verification"
+    ],
+    "answer": 1,
+    "coaching": "Smaller cartons pack tighter onto every trailer."
+  },
+  {
+    "id": "RLO214-F-MCQ-023",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "The 3 essential parts of every RFID setup:",
+    "options": [
+      "Tag, scanner, and barcode",
+      "Chip, printer, and forklift",
+      "Tag, reader, and WMS link",
+      "Label, Wi-Fi, and conveyor"
+    ],
+    "answer": 2,
+    "coaching": "Readers push tag IDs into usable WMS records."
+  },
+  {
+    "id": "RLO214-F-MCQ-024",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Reader at Door 1 accidentally counts pallets parked at Door 2. Fix:",
+    "options": [
+      "Raise RF power to max output",
+      "Move tags inside steel drums",
+      "Disable dock portal alerts",
+      "Lower RF power and add shield"
+    ],
+    "answer": 3,
+    "coaching": "Prevents stray ghost cross-lane reads."
+  },
+  {
+    "id": "RLO214-F-MCQ-025",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "CapEx = 1.0M, Gross Save = 400k, OpEx = 150k. Net Save/yr =",
+    "options": [
+      "250k SAR",
+      "550k SAR",
+      "400k SAR",
+      "1.0M SAR"
+    ],
+    "answer": 0,
+    "coaching": "400k − 150k = 250k SAR true annual gain."
+  },
+  {
+    "id": "RLO214-F-MCQ-026",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Best defense when a central automated conveyor dies mid-peak:",
+    "options": [
+      "Unplanned full shift pause",
+      "Tested manual bypass lane",
+      "Double conveyor motor power",
+      "Hold orders for next shift"
+    ],
+    "answer": 1,
+    "coaching": "Keeps priority customer trucks rolling."
+  },
+  {
+    "id": "RLO214-F-MCQ-027",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "The 5 mandatory fields of a clean event report:",
+    "options": [
+      "Zone, cost, photo, shift, close",
+      "Date, team, fault, quote, reset",
+      "When, where, what, level, owner",
+      "Time, dock, badge, email, delay"
+    ],
+    "answer": 2,
+    "coaching": "Complete fields stop slow follow-up emails."
+  },
+  {
+    "id": "RLO214-F-MCQ-028",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Best opening style for reporting an urgent delay to your Manager:",
+    "options": [
+      "Long background story first",
+      "Only raw sensor hex codes",
+      "Blame on previous shift team",
+      "Impact, safety, action, ETA"
+    ],
+    "answer": 3,
+    "coaching": "Gives leaders fast clarity to unlock help."
+  },
+  {
+    "id": "RLO214-F-MCQ-029",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Drones cannot count:",
+    "options": [
+      "Hidden back-row pallets",
+      "High front-row barcodes",
+      "Open top storage slots",
+      "Outer aisle bay labels"
+    ],
+    "answer": 0,
+    "coaching": "Line-of-sight limit."
+  },
+  {
+    "id": "RLO214-F-MCQ-030",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Professional incident report wording uses:",
+    "options": [
+      "Opinions, rumors, and blame",
+      "Facts, time, zone, and owner",
+      "Rough guesses without dates",
+      "Short notes with no location"
+    ],
+    "answer": 1,
+    "coaching": "Facts drive engineering fixes."
+  },
+  {
+    "id": "RLO214-F-MCQ-031",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "How does extreme cold (−20°C) affect standard robot batteries?",
+    "options": [
+      "Boosts peak discharge output",
+      "Leaves charge cycles unchanged",
+      "Cuts runtime unless cold-rated",
+      "Blocks Wi-Fi fleet telemetry"
+    ],
+    "answer": 2,
+    "coaching": "Use cold-rated lithium packs + warm charge rooms."
+  },
+  {
+    "id": "RLO214-F-MCQ-032",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Best first environment for autonomous last-mile delivery pods:",
+    "options": [
+      "Steep unpaved desert hills",
+      "Multi-floor walkup buildings",
+      "High-speed public highways",
+      "Flat mapped gated campuses"
+    ],
+    "answer": 3,
+    "coaching": "Controlled smooth loops cut risk and delays."
+  },
+  {
+    "id": "RLO214-F-MCQ-033",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Mounting a UHF RFID reader onto an AMR enables:",
+    "options": [
+      "Hands-free night stock sweeps",
+      "Heavy pallet high-bay lifts",
+      "Automatic dock door sealing",
+      "Direct parcel box wrapping"
+    ],
+    "answer": 0,
+    "coaching": "Finds misplaced bins fast while saving labor."
+  },
+  {
+    "id": "RLO214-F-MCQ-034",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Best step BEFORE ordering 40 RFID portals for a mixed warehouse?",
+    "options": [
+      "Order portals from catalog spec",
+      "Pilot real cargo mixes on site",
+      "Copy settings from dry depot",
+      "Skip antenna power tuning first"
+    ],
+    "answer": 1,
+    "coaching": "RF physics depends heavily on actual floor layout."
+  },
+  {
+    "id": "RLO214-F-MCQ-035",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "True Payback for 1.0M CapEx & 250k net save/yr =",
+    "options": [
+      "2.5 years",
+      "1.0 year",
+      "4.0 years",
+      "10 years"
+    ],
+    "answer": 2,
+    "coaching": "1,000,000 ÷ 250,000 = 4.0 years."
+  },
+  {
+    "id": "RLO214-F-MCQ-036",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "What reduces warehouse staff fear and resistance during rollout?",
+    "options": [
+      "Unannounced weekend cutover",
+      "Shorter operator shift breaks",
+      "Manual-only fallback rules",
+      "Early input and paid training"
+    ],
+    "answer": 3,
+    "coaching": "Growing skills turns staff into fleet champions."
+  },
+  {
+    "id": "RLO214-F-MCQ-037",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Key win of automated telemetry incident logs vs. paper:",
+    "options": [
+      "Exact timestamps and fault codes",
+      "Zero need for corrective actions",
+      "No safety review after downtime",
+      "Removes root-cause maintenance"
+    ],
+    "answer": 0,
+    "coaching": "System captures exact data the second a stop happens."
+  },
+  {
+    "id": "RLO214-F-MCQ-038",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "A main conveyor stopped > 30 minutes blocking trucks escalates to:",
+    "options": [
+      "Tier 1 note left for morning",
+      "Tier 2 ops manager and tech",
+      "Quarterly vendor audit log",
+      "Next-week safety team review"
+    ],
+    "answer": 1,
+    "coaching": "Significant operational stops require management coordination."
+  },
+  {
+    "id": "RLO214-F-MCQ-039",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Sealed −25°C high-bay storage fits:",
+    "options": [
+      "Manual pushcart fleet",
+      "Electric pallet jacks",
+      "Automated AS/RS crane",
+      "Open-cab reach trucks"
+    ],
+    "answer": 2,
+    "coaching": "Saves energy and protects workers."
+  },
+  {
+    "id": "RLO214-F-MCQ-040",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Gas leak or injury escalates via:",
+    "options": [
+      "Next-morning shift email log",
+      "Weekly KPI spreadsheet note",
+      "Quarterly safety audit memo",
+      "E-Stop, voice call, director"
+    ],
+    "answer": 3,
+    "coaching": "Channel speed must match danger."
+  },
+  {
+    "id": "RLO214-F-MCQ-041",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Typical heavy factory job where AGVs still beat small AMRs:",
+    "options": [
+      "Towing 4-ton loads fixed loops",
+      "Dodging shifting floor crowds",
+      "Counting high-bay rack labels",
+      "Small parcel home drop-offs"
+    ],
+    "answer": 0,
+    "coaching": "Fixed heavy loops maximize AGV reliability."
+  },
+  {
+    "id": "RLO214-F-MCQ-042",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Practical limitation facing sidewalk last-mile bots today:",
+    "options": [
+      "Excess onboard battery weight",
+      "Steep curbs, storms, and theft",
+      "Oversized chassis for sidewalks",
+      "Lack of basic camera sensors"
+    ],
+    "answer": 1,
+    "coaching": "Human couriers still handle complex access points."
+  },
+  {
+    "id": "RLO214-F-MCQ-043",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Dock portal reads 0 tags even though power light is ON. Check FIRST:",
+    "options": [
+      "Pallet wood moisture level",
+      "Forklift tire rubber wear",
+      "Antenna cable and test tag",
+      "Full WMS database rebuild"
+    ],
+    "answer": 2,
+    "coaching": "Simple physical cable faults cause most zero-read alerts."
+  },
+  {
+    "id": "RLO214-F-MCQ-044",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "What is \"multipath interference\"?",
+    "options": [
+      "Dual forklift lane congestion",
+      "WMS batch update lag spikes",
+      "Low tag battery voltage drop",
+      "RF waves bouncing off steel"
+    ],
+    "answer": 3,
+    "coaching": "Tuning angles and shielding minimize multipath bounces."
+  },
+  {
+    "id": "RLO214-F-MCQ-045",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Should you buy bolted 5-yr-payback AS/RS in a 2-yr leased site?",
+    "options": [
+      "No, payback exceeds lease",
+      "Yes, AS/RS lowers rent cost",
+      "Yes, cranes relocate cheaply",
+      "Yes, payback ignores lease"
+    ],
+    "answer": 0,
+    "coaching": "Moving bolted cranes costs almost as much as buying new."
+  },
+  {
+    "id": "RLO214-F-MCQ-046",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "KPI tracking unplanned hours when robots sit stopped:",
+    "options": [
+      "Order fill rate",
+      "Downtime percent",
+      "Pick rate per hour",
+      "On-time ship rate"
+    ],
+    "answer": 1,
+    "coaching": "High downtime silently erases planned ROI."
+  },
+  {
+    "id": "RLO214-F-MCQ-047",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Seeing the exact same ERR-402 three times in 1 shift means:",
+    "options": [
+      "Reset fault quietly each time",
+      "Lower conveyor speed and ignore",
+      "Escalate pattern to maintenance",
+      "Disable error code on dashboard"
+    ],
+    "answer": 2,
+    "coaching": "Repeats signal worn parts needing real repair."
+  },
+  {
+    "id": "RLO214-F-MCQ-048",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "MUST-have item inside every shift handover note:",
+    "options": [
+      "Last month pick volume",
+      "Completed training hours",
+      "Planned annual rack audit",
+      "Open faults and tag-outs"
+    ],
+    "answer": 3,
+    "coaching": "Stops next shift from powering up unsafe gear."
+  },
+  {
+    "id": "RLO214-F-MCQ-049",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Tag with NO battery powered by reader:",
+    "options": [
+      "Passive RFID tag",
+      "Active RFID tag",
+      "2D QR barcode",
+      "Linear barcode"
+    ],
+    "answer": 0,
+    "coaching": "Low cost for carton volume."
+  },
+  {
+    "id": "RLO214-F-MCQ-050",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Key purpose of logging near misses blame-free:",
+    "options": [
+      "Hide unplanned line stops",
+      "Fix hazards before injuries",
+      "Delay maintenance tickets",
+      "Replace daily safety checks"
+    ],
+    "answer": 1,
+    "coaching": "Early honesty prevents disasters."
+  },
+  {
+    "id": "RLO214-F-MCQ-051",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Key ergonomic benefit of G2P pods in high-SKU e-commerce:",
+    "options": [
+      "Removes barcode scan checks",
+      "Adds heavy manual lifting",
+      "Cuts worker walking distance",
+      "Raises aisle traffic speed"
+    ],
+    "answer": 2,
+    "coaching": "Stations bring shelves straight to pickers."
+  },
+  {
+    "id": "RLO214-F-MCQ-052",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Why check a wooden pallet for sticking nails BEFORE wrapping?",
+    "options": [
+      "Nails block floor Wi-Fi waves",
+      "Nails jam overhead photo eyes",
+      "Nails bend pallet wrap rollers",
+      "Nails tear film and loosen load"
+    ],
+    "answer": 3,
+    "coaching": "Clean intact pallets keep loads tight in transit."
+  },
+  {
+    "id": "RLO214-F-MCQ-053",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Why is Passive UHF cheaper than Active RFID over 100,000 boxes?",
+    "options": [
+      "No battery lowers tag cost",
+      "Active tags need no reader",
+      "Passive tags hold more data",
+      "Active tags work only indoors"
+    ],
+    "answer": 0,
+    "coaching": "Massive volume amplifies per-tag cost difference."
+  },
+  {
+    "id": "RLO214-F-MCQ-054",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "CLOs 2.1, 2.2",
+    "inference": "L1",
+    "stem": "Dual-side portal antennas help solve:",
+    "options": [
+      "Excess pallet wrap film waste",
+      "Tags blocked on mixed pallets",
+      "Longer dock truck wait times",
+      "Active tag battery depletion"
+    ],
+    "answer": 1,
+    "coaching": "Multiple angles raise first-pass read rates near 100%."
+  },
+  {
+    "id": "RLO214-F-MCQ-055",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Key benefit of RaaS (Robots-as-a-Service) subscription:",
+    "options": [
+      "Zero annual operating expense",
+      "Eliminates warehouse Wi-Fi use",
+      "Low upfront CapEx, peak scale",
+      "Removes need for WMS software"
+    ],
+    "answer": 2,
+    "coaching": "Turns big CapEx risk into flexible monthly OpEx."
+  },
+  {
+    "id": "RLO214-F-MCQ-056",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Before trusting a foreign vendor, always verify:",
+    "options": [
+      "Lowest unit purchase price",
+      "Newest model release year",
+      "Largest overseas showroom",
+      "Local SLA and spare parts"
+    ],
+    "answer": 3,
+    "coaching": "Uptime depends on fast local service!"
+  },
+  {
+    "id": "RLO214-F-MCQ-057",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Why MUST near-miss reporting stay blame-free?",
+    "options": [
+      "Encourages early risk warnings",
+      "Removes all safety inspection logs",
+      "Hides repeat equipment downtime",
+      "Shifts fault onto night drivers"
+    ],
+    "answer": 0,
+    "coaching": "Fear makes staff hide dangerous problems until someone gets hurt."
+  },
+  {
+    "id": "RLO214-F-MCQ-058",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "CLOs 2.2, 3.1",
+    "inference": "L1",
+    "stem": "Over-escalating tiny routine jams straight to the CEO causes:",
+    "options": [
+      "Faster spare parts restocking",
+      "Alert fatigue delays real crises",
+      "Higher sensor read accuracy",
+      "Lower robot battery drainage"
+    ],
+    "answer": 1,
+    "coaching": "Respecting hierarchy keeps critical channels clear."
+  },
+  {
+    "id": "RLO214-F-MCQ-059",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Cross-door ghost reads are stopped by:",
+    "options": [
+      "Raise RF power to max",
+      "Switch to barcode tags",
+      "Lower RF power and shield",
+      "Move reader closer to door"
+    ],
+    "answer": 2,
+    "coaching": "Keeps reads strictly inside the target lane."
+  },
+  {
+    "id": "RLO214-F-MCQ-060",
+    "exam": "Final",
+    "type": "MCQ",
+    "marks": 1,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "CLO",
+    "inference": "L1",
+    "stem": "Always highlight during shift handover:",
+    "options": [
+      "Closed orders from last week",
+      "Annual lease renewal dates",
+      "Vendor catalog price updates",
+      "Tag-outs and open fault logs"
+    ],
+    "answer": 3,
+    "coaching": "Protects incoming shift safety."
+  },
+  {
+    "id": "RLO214-F-WR-001",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L11) Draw 3 labeled boxes on blank A4 paper (AGV | AMR | AS/RS) with 1 best industrial use case and 1 key rule inside each.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "AGV: heavy fixed towing on tracks. AMR: flexible shared-aisle picking with LiDAR (use one-way narrow lanes). AS/RS: dense −25°C lights-out vaults saving energy (check pallet overhang first).",
+    "coaching": "Use key words: AGV, AMR, AS/RS, cold storage, one-way lane"
+  },
+  {
+    "id": "RLO214-F-WR-002",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L12) Draw 4 boxes on blank A4 paper: Kitting → Right-Size Box → Wrapper Bot → Last-Mile Delivery. Add 1 benefit under each box.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Kitting stops missing bundle items. Right-size boxes cut cardboard and volumetric freight cost. Wrapper Bots lock stable pallets using 30% less film. Last-mile bots serve flat gated campuses.",
+    "coaching": "Use key words: kitting, wrapper bot, right-size, last-mile, volumetric"
+  },
+  {
+    "id": "RLO214-F-WR-003",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L13) Draw Tag → Reader/Antenna → WMS on blank A4 paper, then add a 2-row comparison of Passive vs. Active RFID (Battery, Range, Best Use).",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "RFID links Tag → Reader/Antenna → WMS. Passive tags lack batteries (cheap, ~8m, boxes/pallets). Active tags have batteries (costly, 30–100m, containers/trailers).",
+    "coaching": "Use key words: RFID, passive, active, UHF, reader, WMS"
+  },
+  {
+    "id": "RLO214-F-WR-004",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 7",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L14) Draw a 3-row troubleshooting table on blank A4 paper: Problem (Metal | Liquid | Cross-Lane Ghost Read) → Physics → Fix.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Metal reflects RF (fix: On-Metal spacer tag). Liquid absorbs RF (fix: outer dry flap gap). Ghost reads bleed across lanes (fix: lower RF power + RF shield curtain).",
+    "coaching": "Use key words: metal, liquid, multipath, shield, on-metal, tune"
+  },
+  {
+    "id": "RLO214-F-WR-005",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L15) Solve on blank A4 paper: CapEx 800k SAR, Gross Savings 300k/yr, Annual OpEx 100k/yr. Show Net Savings, Payback Years, and Buy/Wait decision if lease is 3 years.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Net savings = 300k − 100k = 200k SAR/yr. Payback = 800k ÷ 200k = 4.0 years. Since the lease ends in 3 years, do NOT buy — rent RaaS or pilot flexible AMRs instead.",
+    "coaching": "Use key words: CapEx, OpEx, net savings, payback, ROI, lease"
+  },
+  {
+    "id": "RLO214-F-WR-006",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L16) Draw a 3-row Risk Plan on blank A4 paper covering: Hardware Outage, No Local Spares, and Staff Resistance — with 1 clear fix each.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Hardware outage: keep tested manual bypass lane + UPS. No spares: stock critical sensors locally + 24-hr vendor SLA. Staff resistance: involve supervisors early with paid tech training.",
+    "coaching": "Use key words: throughput, downtime, bypass, spares, upskilling, SLA"
+  },
+  {
+    "id": "RLO214-F-WR-007",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L17) Rewrite this bad note on blank A4 paper using all 5 fields (Time, Zone, Fact, Severity, Action/Owner): \"AMR hit something in the back again, so mad!\"",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Time: 02:14 AM. Zone: Aisle 4B. Fact: AMR #07 halted safely 0.3m from a dropped carton. Severity: Near Miss (0 injury). Action: Cleared carton & assigned Shift Lead to check aisle housekeeping.",
+    "coaching": "Use key words: near miss, objective fact, timestamp, zone, owner"
+  },
+  {
+    "id": "RLO214-F-WR-008",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 9",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L18) Draw the 3-Tier Escalation Pyramid on blank A4 paper (T1 Log | T2 Ops Call | T3 Emergency/Director) and write 1 crisp 15-word call script for a 45-min conveyor halt.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "T1 Minor = Log; T2 >30m delay = Call Ops Mgr; T3 Injury/Fire = E-Stop + Emergency + Director. Script: \"Main sorter halted 45 min, zero injuries, maintenance on site, manual bypass active, ETA 20 min.\"",
+    "coaching": "Use key words: escalation, hierarchy, handover, tagged-out, emergency"
+  },
+  {
+    "id": "RLO214-F-WR-009",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 5",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(R03) Write 1 line each for: Drone limit, AS/RS cold win, Passive vs. Active RFID, and Metal vs. Liquid fix.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Drones only scan front visible faces (25% RTB). AS/RS keeps −25°C sealed. Passive tags fit boxes; Active tracks yard trailers. Fix metal with On-Metal tags and liquids with outer air-gap.",
+    "coaching": "Use key words: drone, AS/RS, passive, active, on-metal, shield"
+  },
+  {
+    "id": "RLO214-F-WR-010",
+    "exam": "Final",
+    "type": "SAQ",
+    "marks": 2,
+    "unit": "Unit 8",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(R04) Write 3 short Final Exam reminders on blank A4 paper: (1) Honest Payback formula, (2) 5 Report Fields, (3) 3 Escalation Tiers.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Payback = CapEx ÷ (Gross − OpEx). Report: Time, Zone, Fact, Severity, Action/Owner. Tiers: T1 Log (minor), T2 Call Ops Mgr (>30m stop), T3 E-Stop + Emergency + Director (life safety).",
+    "coaching": "Use key words: CapEx, OpEx, payback, near miss, escalation"
+  },
+  {
+    "id": "RLO214-F-WR-011",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L11) Tugger AGV vs. AMR Cart — compare towing 4 tons vs. parcel picking.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "AGV pulls heavy repeatable trains; AMR weaves flexibly.",
+    "coaching": "Redirect: Heavy fixed vs. light dynamic!"
+  },
+  {
+    "id": "RLO214-F-WR-012",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L11) What happens when 1 crooked pallet enters a 25m AS/RS crane lane?",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Total aisle shutdown requiring risky high rescue.",
+    "coaching": "Redirect: Catch it at the inbound gate!"
+  },
+  {
+    "id": "RLO214-F-WR-013",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L11) Fix: \"Double AMR speed in narrow lanes to clear jams.\"",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Speed increases collisions — one-way lanes solve deadlocks.",
+    "coaching": "Redirect: Flow design > raw speed."
+  },
+  {
+    "id": "RLO214-F-WR-014",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L11) Recommend 1 system for Almarai frozen dairy vaults.",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "High-density AS/RS + cold-rated batteries + profile gate.",
+    "coaching": "Redirect: Saves energy + protects staff."
+  },
+  {
+    "id": "RLO214-F-WR-015",
+    "exam": "Final",
+    "type": "LAQ",
+    "marks": 5,
+    "unit": "Unit 6",
+    "page": "",
+    "clo": "",
+    "inference": "L2",
+    "stem": "(L12) Last-mile bot vs. human van — which handles a 4th-floor apartment?",
+    "options": [],
+    "answer": null,
+    "modelAnswer": "Human courier (stairs/doors/signature); bot serves flat gated drops.",
+    "coaching": "Redirect: Check obstacles!"
+  }
+];

@@ -1521,10 +1521,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #1",
           "stem": "Which robot navigates freely around obstacles using LiDAR?",
           "options": [
-            "AMR (Autonomous Mobile Robot)",
-            "Fixed wire AGV",
-            "Manual hand truck",
-            "Wooden pallet"
+            "Autonomous mobile robot (AMR)",
+            "Fixed wire-guided AGV",
+            "Rail-bound AS/RS crane",
+            "Fixed roller conveyor"
           ],
           "ans": 0,
           "rationale": "AMRs map aisles dynamically without floor tracks."
@@ -1535,10 +1535,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #2",
           "stem": "What drove the rapid rise of warehouse automation?",
           "options": [
-            "Slower customer patience",
-            "E-commerce speed, accuracy, and labor demands",
-            "Cheaper paper notebooks",
-            "Less trade volume"
+            "Longer annual storage cycles",
+            "Fast e-commerce orders and accuracy",
+            "Fewer daily parcel deliveries",
+            "Lower rack height standards"
           ],
           "ans": 1,
           "rationale": "Fast global fulfillment demands robotic precision."
@@ -1549,10 +1549,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #3",
           "stem": "Which automation cuts worker walking in half by bringing shelves to them?",
           "options": [
-            "Paper clipboards",
-            "Manual ladders",
-            "Goods-to-Person (G2P)",
-            "Bigger boots"
+            "Manual zone carts",
+            "Voice-directed pallets",
+            "Goods-to-person pods",
+            "Gravity flow racks"
           ],
           "ans": 2,
           "rationale": "G2P stations keep pickers safely in one ergonomic spot."
@@ -1563,10 +1563,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #4",
           "stem": "Under smart automation, human staff shift mainly toward:",
           "options": [
-            "Leaving safety disabled",
-            "Typing labels twice",
-            "Ignoring KPIs",
-            "Supervising bots, quality checks, and maintenance"
+            "Manual order sheet filing",
+            "Single-carton shelf walking",
+            "Paper manifest re-typing",
+            "Fleet monitoring and quality checks"
           ],
           "ans": 3,
           "rationale": "Skilled operators remain vital for oversight."
@@ -1577,10 +1577,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #5",
           "stem": "Which machine wraps finished pallets with stretch film automatically?",
           "options": [
-            "Pallet Wrapper Bot",
-            "STS Port Crane",
-            "Drone camera",
-            "Hand scanner"
+            "Pallet wrapper robot",
+            "Case erector machine",
+            "Print-and-apply labeler",
+            "Stretch-band bundler"
           ],
           "ans": 0,
           "rationale": "End-of-line wrapping robots stabilize loads consistently."
@@ -1591,10 +1591,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 12–17) • CLO 1.1 • ROUND #6",
           "stem": "AGVs work BEST inside environments that are:",
           "options": [
-            "Changing every morning",
-            "Predictable, fixed-path, and repeatable",
-            "Unmapped dirt yards",
-            "Crowded public markets"
+            "Dynamic mixed picking aisles",
+            "Fixed-path repeatable floor loops",
+            "Changing temporary yard lanes",
+            "Crowded outdoor loading zones"
           ],
           "ans": 1,
           "rationale": "Fixed loops match track-guided AGV strengths."
@@ -1988,10 +1988,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #1",
           "stem": "Which is a MAJOR challenge of warehouse automation?",
           "options": [
-            "Too few boxes to ship",
-            "High upfront CapEx & IT integration",
-            "Free electricity",
-            "Lower pick accuracy"
+            "Low shift throughput per hour",
+            "High upfront CapEx and IT links",
+            "Limited floor layout options",
+            "Higher manual walking time"
           ],
           "ans": 1,
           "rationale": "Initial capital, maintenance, and software links require care."
@@ -2002,10 +2002,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #2",
           "stem": "Which benefit protects workers directly in −25°C freezers?",
           "options": [
-            "Louder warehouse noise",
-            "Slower daily picks",
-            "Less human cold exposure & lifting strain",
-            "More paper slips"
+            "Higher manual lift force",
+            "Longer aisle travel paths",
+            "Less human cold exposure",
+            "More shift door openings"
           ],
           "ans": 2,
           "rationale": "Bots absorb harsh repetitive environments safely."
@@ -2016,10 +2016,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #3",
           "stem": "Before buying robots for a messy depot, you MUST:",
           "options": [
-            "Turn off Wi-Fi",
-            "Buy 20 more forklifts",
-            "Delete WMS stock",
-            "Clean SKU data, labels, and floor layout"
+            "Order extra spare battery packs",
+            "Switch WMS to manual backup",
+            "Expand dock door width first",
+            "Clean SKU data and floor layout"
           ],
           "ans": 3,
           "rationale": "Organizing first stops automating chaos."
@@ -2030,10 +2030,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #4",
           "stem": "Why run a 1-zone Pilot before buying a full fleet?",
           "options": [
-            "Proves real speed and uncovers bugs cheaply",
-            "Wastes 2 years",
-            "Hides cost data",
-            "Prevents training"
+            "Tests real speed and cuts risk",
+            "Replaces vendor SLA agreements",
+            "Removes staff training schedules",
+            "Delays final WMS integration"
           ],
           "ans": 0,
           "rationale": "Pilots cut financial and operational risk dramatically."
@@ -2044,10 +2044,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #5",
           "stem": "What happens if an AMR warehouse loses Wi-Fi dead zones?",
           "options": [
-            "Bots fly faster",
-            "Bots stall and throughput drops (downtime)",
-            "Labels print themselves",
-            "Zero effect"
+            "Robots switch to faster speed",
+            "Robots stop and uptime drops",
+            "WMS doubles pick rate output",
+            "Tasks print on dock labels"
           ],
           "ans": 1,
           "rationale": "Connected fleets depend on rock-solid wireless networks."
@@ -2058,10 +2058,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 18–23) • CLO 1.1 • ROUND #6",
           "stem": "Which KPI improves fastest after fixing tired manual picking?",
           "options": [
-            "Office rent bill",
-            "Highway fuel tax",
-            "Order pick accuracy %",
-            "Truck paint gloss"
+            "Inbound dock wait fee",
+            "Lease renewal rent rate",
+            "Order pick accuracy rate",
+            "Fleet tire wear cycle"
           ],
           "ans": 2,
           "rationale": "Guided robotics slash wrong-item mis-picks."
@@ -2688,10 +2688,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 2.1 • ROUND #1",
           "stem": "Where should fast-moving \"A-Items\" sit inside a warehouse?",
           "options": [
-            "Farthest back corner",
-            "High roof mezzanine",
-            "Closest to packing & shipping doors",
-            "Outside parking gate"
+            "Inside deep reserve storage",
+            "Near high-bay rear corners",
+            "Near packing and shipping bays",
+            "Beside empty pallet staging"
           ],
           "ans": 2,
           "rationale": "Short travel slashes labor and robot battery drain."
@@ -2702,10 +2702,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 2.1 • ROUND #2",
           "stem": "Best defense separating walking staff from reversing forklifts:",
           "options": [
-            "Thin yellow paint only",
-            "Small wall sticker",
-            "Faster horn honks",
-            "Bolted steel guardrails + safe gates"
+            "Floor tape lines and chevrons",
+            "Hanging aisle caution banners",
+            "Forklift reverse chime volume",
+            "Bolted steel guardrails and gates"
           ],
           "ans": 3,
           "rationale": "Physical steel barriers absorb impacts paint never can."
@@ -2716,10 +2716,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 2.1 • ROUND #3",
           "stem": "Which layout runs straight from Receiving door to opposite Shipping door?",
           "options": [
-            "I-Flow (Through-Flow)",
-            "Circular maze",
-            "Random stack",
-            "Dead-end alley"
+            "I-Flow through-dock layout",
+            "U-Flow single-wall layout",
+            "L-Flow corner-bay layout",
+            "Comb-Flow mixed-bay layout"
           ],
           "ans": 0,
           "rationale": "I-Flow excels in high-volume cross-dock warehouses."
@@ -2744,10 +2744,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 2.1 • ROUND #5",
           "stem": "Which area MUST stay 100% clear of pallets at all times?",
           "options": [
-            "Empty shipping bays",
-            "Pallet wrap shelf",
-            "Fire exits and marked pedestrian lanes",
-            "Rack top beams"
+            "Overflow buffer lanes",
+            "Empty return rack bays",
+            "Fire exits and walkways",
+            "Dock staging box zones"
           ],
           "ans": 2,
           "rationale": "Blocked fire exits trap workers during emergencies."
@@ -2758,10 +2758,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 24–29) • CLOs 1.1, 2.1 • ROUND #6",
           "stem": "Correct order of core warehouse material flow:",
           "options": [
-            "Shipping → Storage → Receiving",
-            "Packing → Receiving → Trash",
-            "Pick → Delete → Receive",
-            "Receiving → Storage → Picking → Packing → Shipping"
+            "Store, receive, pack, pick, ship",
+            "Receive, pick, store, ship, pack",
+            "Pack, store, receive, pick, ship",
+            "Receive, store, pick, pack, ship"
           ],
           "ans": 3,
           "rationale": "One-way forward flow avoids bottlenecks."
@@ -3162,10 +3162,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #1",
           "stem": "Which truck fits NARROW 2.7m indoor aisles reaching 10m high?",
           "options": [
-            "Wide Counterbalance",
-            "Road tractor",
-            "STS crane",
-            "Reach Truck"
+            "Wide counterbalance truck",
+            "Low-lift pallet jack",
+            "Yard terminal tractor",
+            "Narrow-aisle reach truck"
           ],
           "ans": 3,
           "rationale": "Reach trucks specialize in tight indoor cube density."
@@ -3176,10 +3176,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #2",
           "stem": "Which forklift handles rough outdoor ramps and heavy dock loading?",
           "options": [
-            "Counterbalance forklift",
-            "Indoor mini pallet jack",
-            "Tiny scissor cart",
-            "Drone"
+            "Counterbalance forklift truck",
+            "Narrow-aisle reach truck",
+            "Manual low-lift pallet jack",
+            "Turret very-narrow-aisle truck"
           ],
           "ans": 0,
           "rationale": "Large tires and rear weight fit outdoor dock duty."
@@ -3190,10 +3190,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #3",
           "stem": "Cheapest tool to slide one pallet 12 meters across flat ground:",
           "options": [
-            "AS/RS crane",
-            "Pallet jack",
-            "STS gantry",
-            "Cargo jet"
+            "High-bay turret truck",
+            "Electric pallet jack",
+            "Automated AS/RS crane",
+            "Outdoor yard tractor"
           ],
           "ans": 1,
           "rationale": "Pallet jacks avoid tying up expensive lift trucks."
@@ -3204,10 +3204,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #4",
           "stem": "Best equipment for 2,000 identical cartons/hr along a straight path:",
           "options": [
-            "30 hand trucks",
-            "Counterbalance fleet",
-            "Motorized Conveyor",
-            "RTG crane"
+            "Counterbalance lift fleet",
+            "Walkie rider pallet jacks",
+            "Motorized roller conveyor",
+            "Narrow-aisle reach trucks"
           ],
           "ans": 2,
           "rationale": "Fixed conveyors shine on steady high-volume paths."
@@ -3218,10 +3218,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #5",
           "stem": "Taking a small-wheel electric Reach Truck onto wet cracked asphalt risks:",
           "options": [
-            "Double lift speed",
-            "Zero safety risk",
-            "Extra traction",
-            "Tipping, jammed wheels, and motor damage"
+            "Higher battery recharge rate",
+            "Extra load-center stability",
+            "Faster ramp braking control",
+            "Tipping, jammed wheels, damage"
           ],
           "ans": 3,
           "rationale": "Always match tires and clearance to floor surface."
@@ -3232,10 +3232,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #6",
           "stem": "Rack uprights keep getting scraped because the aisle is too narrow for:",
           "options": [
-            "Wide-turn Counterbalance trucks",
-            "Manual clipboards",
-            "Overhead lights",
-            "Small drones"
+            "Wide-turn counterbalance trucks",
+            "Walkie low-lift pallet jacks",
+            "Narrow-aisle reach trucks",
+            "Compact aisle picker AMRs"
           ],
           "ans": 0,
           "rationale": "Switch to narrow-aisle reach trucks or widen aisles."
@@ -3719,10 +3719,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #1",
           "stem": "Safe fork height while traveling loaded on flat floor:",
           "options": [
-            "About 15 cm (6 inches) low & tilted back",
-            "2 meters high",
-            "Overhead eye level",
-            "Dragging flat"
+            "15 cm low and tilted back",
+            "60 cm raised and level",
+            "1.2 m high and tilted forward",
+            "5 cm scraping flat floor"
           ],
           "ans": 0,
           "rationale": "Low back-tilted loads keep the stability triangle centered."
@@ -3733,10 +3733,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #2",
           "stem": "When driving DOWN a ramp with a heavy pallet:",
           "options": [
-            "Drive forward fast",
-            "Drive in REVERSE so load stays uphill",
-            "Coast in neutral",
-            "Raise forks 3m"
+            "Forward so load leads down",
+            "Reverse so load stays uphill",
+            "Neutral to save brake pads",
+            "Sideways across ramp slope"
           ],
           "ans": 1,
           "rationale": "Uphill load placement stops pallet slide and forward tip."
@@ -3747,10 +3747,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #3",
           "stem": "If a tall pallet blocks forward vision, you should:",
           "options": [
-            "Peek far outside cage",
-            "Speed past quickly",
-            "Drive in reverse or use a trained spotter",
-            "Drive blind"
+            "Lean sideways past frame",
+            "Drive forward at half speed",
+            "Reverse or use a spotter",
+            "Raise forks above eye level"
           ],
           "ans": 2,
           "rationale": "Clear line-of-sight prevents fatal pedestrian strikes."
@@ -3761,10 +3761,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #4",
           "stem": "If a forklift starts tipping sideways, operator MUST:",
           "options": [
-            "Jump out toward ground",
-            "Stand on seat",
-            "Let go of wheel",
-            "Stay buckled, grip wheel, brace, lean away"
+            "Unbuckle and jump off clear",
+            "Stand up near rear guard",
+            "Push against overhead bar",
+            "Stay buckled and lean away"
           ],
           "ans": 3,
           "rationale": "The overhead guard crushes jumpers — stay inside!"
@@ -3775,10 +3775,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #5",
           "stem": "What happens to rated capacity when load center extends farther forward?",
           "options": [
-            "Safe lifting capacity DROPS sharply",
-            "Capacity doubles",
-            "No change ever",
-            "Truck gets wider"
+            "Safe lifting capacity drops",
+            "Safe lifting capacity rises",
+            "Rated lift weight stays same",
+            "Rear axle width expands"
           ],
           "ans": 0,
           "rationale": "Leverage acts like holding a brick far away from your chest."
@@ -3789,10 +3789,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 34–41) • CLOs 1.1, 2.1, 3.1 • ROUND #6",
           "stem": "Standing a coworker on the back bumper to balance extra weight is:",
           "options": [
-            "Smart fast trick",
-            "Strictly forbidden deadly hazard",
-            "Approved by ISO",
-            "Required on ramps"
+            "Approved heavy-load method",
+            "Forbidden deadly tip hazard",
+            "Standard ramp balance rule",
+            "Temporary peak-shift option"
           ],
           "ans": 1,
           "rationale": "Never use human counterweights — get a bigger forklift."
@@ -4418,10 +4418,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #1",
           "stem": "If you spot a hydraulic oil puddle during pre-shift check:",
           "options": [
-            "Wipe puddle and drive",
-            "Tag-Out truck & report immediately",
-            "Ignore until Friday",
-            "Tape over puddle"
+            "Top up oil and finish shift",
+            "Tag out truck and report leak",
+            "Move load slowly to dry bay",
+            "Check puddle at shift end"
           ],
           "ans": 1,
           "rationale": "Hydraulic failure can drop heavy loads instantly."
@@ -4432,10 +4432,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #2",
           "stem": "Correct safe parking sequence at shift end:",
           "options": [
-            "Leave forks 1m high",
-            "Keep motor running",
-            "Lower forks flat, neutral, handbrake ON, key OFF",
-            "Park in fire exit"
+            "Forks raised, drive, brake, off",
+            "Forks flat, reverse, idle, on",
+            "Forks flat, neutral, brake, off",
+            "Forks tilted, neutral, idle, on"
           ],
           "ans": 2,
           "rationale": "Prevents trip injuries and runaway starts."
@@ -4446,10 +4446,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #3",
           "stem": "What stops an electric forklift if the driver leaves the seat?",
           "options": [
-            "Horn sticker",
-            "Tire tread",
-            "Paint color",
-            "Deadman seat/pedal interlock"
+            "Manual parking lever cable",
+            "Hydraulic mast tilt limiter",
+            "Overhead guard frame switch",
+            "Deadman seat and pedal interlock"
           ],
           "ans": 3,
           "rationale": "Automatic safety cut-off prevents uncontrolled motion."
@@ -4460,10 +4460,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #4",
           "stem": "Main advantage of VR/Edge forklift simulator training:",
           "options": [
-            "Safe mistake-free muscle memory before real floor",
-            "Replaces brakes",
-            "Skips written logs",
-            "Works without electricity"
+            "Safe practice with zero crashes",
+            "Replaces daily brake checks",
+            "Skips pre-shift inspection logs",
+            "Removes floor safety rules"
           ],
           "ans": 0,
           "rationale": "Simulators eliminate costly rookie rack crashes."
@@ -4474,10 +4474,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #5",
           "stem": "When is a pre-shift check legally signed?",
           "options": [
-            "End of the month",
-            "BEFORE driving the shift’s first load",
-            "Only after a crash",
-            "During vacation"
+            "After the last shift task",
+            "Before the first shift lift",
+            "During weekly fleet review",
+            "Only after a minor incident"
           ],
           "ans": 1,
           "rationale": "Proof must exist prior to operation."
@@ -4488,10 +4488,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 42–57) • CLOs 2.1, 3.1 • ROUND #6",
           "stem": "Broken reverse beeper in a noisy warehouse creates:",
           "options": [
-            "Better fuel savings",
-            "Quieter safe floor",
-            "High pedestrian strike risk in blind spots",
-            "Faster load speed"
+            "Lower forklift battery voltage",
+            "Slower mast lifting cylinder",
+            "Pedestrian strike aisle risk",
+            "Higher hydraulic pump noise"
           ],
           "ans": 2,
           "rationale": "Audible alerts warn nearby staff immediately."
@@ -4892,10 +4892,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–66) • CLOs 1.1, 2.1, 3.1 • ROUND #1",
           "stem": "Which crane lifts containers directly between ship deck and dock?",
           "options": [
-            "RTG yard crane",
-            "Indoor reach truck",
-            "STS (Ship-to-Shore) crane",
-            "Pallet jack"
+            "Rubber-tired gantry crane",
+            "Straddle carrier yard unit",
+            "Ship-to-shore quay crane",
+            "Indoor high-bay reach truck"
           ],
           "ans": 2,
           "rationale": "STS cranes straddle quay rails beside ships."
@@ -4906,10 +4906,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–66) • CLOs 1.1, 2.1, 3.1 • ROUND #2",
           "stem": "Which crane stacks containers in lanes on large rubber tires?",
           "options": [
-            "STS berth crane",
-            "Hand cart",
-            "Conveyor belt",
-            "RTG (Rubber-Tired Gantry) crane"
+            "Ship-to-shore quay crane",
+            "Overhead bridge shop crane",
+            "Fixed jib dockyard crane",
+            "Rubber-tired gantry crane"
           ],
           "ans": 3,
           "rationale": "RTGs turn between yard storage blocks freely."
@@ -4920,10 +4920,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–66) • CLOs 1.1, 2.1, 3.1 • ROUND #3",
           "stem": "What locks onto all 4 top corners of a sea container before lifting?",
           "options": [
-            "Twist-locks inside the Spreader",
-            "Duct tape strips",
-            "Rope loops",
-            "Wooden wedges"
+            "Four spreader twist-locks",
+            "Side hydraulic clamp arms",
+            "Overhead nylon lifting slings",
+            "Bottom forklift pocket pins"
           ],
           "ans": 0,
           "rationale": "Mechanical twist-locks secure 40-ton steel loads."
@@ -4934,10 +4934,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–66) • CLOs 1.1, 2.1, 3.1 • ROUND #4",
           "stem": "Crane cab shows 3 green locks + 1 red lock. Operator MUST:",
           "options": [
-            "Lift slowly",
-            "STOP — do not lift until 4/4 green",
-            "Swing fast",
-            "Ignore red light"
+            "Hoist slowly to test balance",
+            "Stop and reseat all 4 locks",
+            "Lift box 1 m and re-check",
+            "Finish lift then tag crane"
           ],
           "ans": 1,
           "rationale": "One unlocked corner drops a 40-ton box sideways!"
@@ -4962,10 +4962,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–66) • CLOs 1.1, 2.1, 3.1 • ROUND #6",
           "stem": "Moving a box once directly to its TOS-assigned slot prevents:",
           "options": [
-            "Green safety checks",
-            "Valid B/L docs",
-            "Twist-lock speed",
-            "Costly double handling (re-shuffling)"
+            "Routine spreader twist checks",
+            "Standard customs gate scans",
+            "Planned berth mooring fees",
+            "Costly container double handling"
           ],
           "ans": 3,
           "rationale": "Exact slotting keeps yard moves lean."
@@ -5445,10 +5445,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #1",
           "stem": "What MUST happen when wind speed crosses the crane limit?",
           "options": [
-            "Lift twice as fast",
-            "Ignore anemometer",
-            "Switch to empty boxes",
-            "Stop hoisting and lock storm pins"
+            "Hoist faster to finish berth",
+            "Handle empty containers only",
+            "Lower speed to half travel",
+            "Stop hoisting and lock pins"
           ],
           "ans": 3,
           "rationale": "High wind turns flat containers into deadly sails."
@@ -5459,10 +5459,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #2",
           "stem": "Who is allowed to call an Emergency STOP during a crane lift?",
           "options": [
-            "ANY person who spots danger",
-            "Only the port CEO",
-            "No one until shift end",
-            "External insurer"
+            "Any worker spotting danger",
+            "Senior berth manager only",
+            "Port safety director only",
+            "Licensed signalman only"
           ],
           "ans": 0,
           "rationale": "Universal stop-work authority saves lives."
@@ -5473,10 +5473,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #3",
           "stem": "How should workers guide a swaying suspended steel beam?",
           "options": [
-            "Push hard with bare hands",
-            "With a long tagline rope from a safe distance",
-            "Stand underneath it",
-            "Grab the hook"
+            "Direct hand push near corner",
+            "Long tagline rope far back",
+            "Short steel bar under beam",
+            "Shoulder guide beside load"
           ],
           "ans": 1,
           "rationale": "Taglines keep bodies outside the crush zone."
@@ -5487,10 +5487,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #4",
           "stem": "Why is ONLY ONE signalman allowed to direct the crane operator?",
           "options": [
-            "Saves vest fabric",
-            "Makes cab warmer",
-            "Prevents deadly conflicting hand signals",
-            "Slows radio check"
+            "Reduces radio battery load",
+            "Speeds twist-lock coupling",
+            "Prevents conflicting signals",
+            "Lowers wind sensor drift"
           ],
           "ans": 2,
           "rationale": "Two voices create instant fatal error risk."
@@ -5501,10 +5501,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #5",
           "stem": "Who may stand directly beneath a suspended 40-ton load?",
           "options": [
-            "Foreman only",
-            "Fast runners",
-            "Visitors in helmets",
-            "NOBODY — strictly forbidden drop zone"
+            "Licensed signalman during lift",
+            "Shift foreman inside drop zone",
+            "Inspector wearing hard hat",
+            "Nobody under a suspended load"
           ],
           "ans": 3,
           "rationale": "Even hard hats cannot stop 40 tons!"
@@ -5515,10 +5515,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #6",
           "stem": "Frayed broken strands found on crane hoist wire rope mean:",
           "options": [
-            "Tag-Out & replace rope before lifting",
-            "Coat with wet paint",
-            "Add extra oil",
-            "Ignore if 2 hrs late"
+            "Tag out and replace wire rope",
+            "Reduce max lift weight by 10%",
+            "Apply heavy grease and finish",
+            "Log note for next month audit"
           ],
           "ans": 0,
           "rationale": "Broken wires snap suddenly under peak tension."
@@ -5912,10 +5912,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #1",
           "stem": "What is a key LIMITATION of camera-based inventory drones?",
           "options": [
-            "Cannot see boxes hidden behind front pallets",
-            "Too heavy for steel roofs",
-            "Never use barcodes",
-            "Must fly underwater"
+            "Misses boxes behind front racks",
+            "Cannot fly above 3 m height",
+            "Requires manual barcode aim",
+            "Fails inside cold-chain aisles"
           ],
           "ans": 0,
           "rationale": "Optical cameras require clear line-of-sight."
@@ -5926,10 +5926,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #2",
           "stem": "Best safety rule for indoor drone battery management:",
           "options": [
-            "Fly until 0% over aisles",
-            "Auto-return to charge pad at 25% battery",
-            "Charge near fuel drums",
-            "Disable battery meter"
+            "Land on floor at 2% battery",
+            "Auto-return at 25% battery",
+            "Swap cells near dock fuel bay",
+            "Turn off low-voltage alerts"
           ],
           "ans": 1,
           "rationale": "Prevents mid-air drops above staff or cargo."
@@ -5940,10 +5940,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #3",
           "stem": "Auto-replenishment triggers a refill task:",
           "options": [
-            "2 days after stockout",
-            "Once every 5 years",
-            "BEFORE the picking bin hits zero stock",
-            "Only when boss shouts"
+            "After customer backorder hits",
+            "During annual full stocktake",
+            "Before picking bin hits zero",
+            "When dock trucks wait outside"
           ],
           "ans": 2,
           "rationale": "Proactive Min/Max rules keep picking nonstop."
@@ -5954,10 +5954,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #4",
           "stem": "Biggest safety benefit of drones over manual high-bay counting:",
           "options": [
-            "Carries 3-ton pallets",
-            "Replaces forklifts",
-            "Cleans oil puddles",
-            "Eliminates risky ladder & scissor-lift climbing"
+            "Moves heavy 2-ton pallets",
+            "Replaces floor reach trucks",
+            "Fixes damaged rack uprights",
+            "Stops risky ladder climbing"
           ],
           "ans": 3,
           "rationale": "Keeps workers safely on the floor."
@@ -5968,10 +5968,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "Best time to run indoor warehouse drone counts:",
           "options": [
-            "Quiet off-shift hours with clear aisles",
-            "Peak forklift traffic rush",
-            "During fire drills",
-            "While fans blow hard"
+            "Quiet off-shift clear aisles",
+            "Peak forklift loading rush",
+            "Active inbound dock offload",
+            "Heavy HVAC fan purge cycle"
           ],
           "ans": 0,
           "rationale": "Avoids air-draft and reach-truck collisions."
@@ -5982,10 +5982,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "Saudi indoor warehouse factor requiring weekly drone lens wiping:",
           "options": [
-            "Snow ice sheets",
+            "High indoor humidity fog",
             "Fine desert dust buildup",
-            "Ocean seaweed",
-            "Volcanic ash"
+            "Battery acid vapor residue",
+            "Heavy cold-room frost glaze"
           ],
           "ans": 1,
           "rationale": "Dust blinds cameras and degrades barcode reads."
@@ -5996,10 +5996,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #7",
           "stem": "(L09) Which key lesson point covers: \"When shelf stock drops below a set reorder trigger (e.\"?",
           "options": [
-            "Drone Inventory Benefits",
-            "Drone Limitations to Plan For",
-            "Auto-Replenishment Policies",
-            "Safe Off-Shift Flight Rules"
+            "Drone Flight Benefits",
+            "Key Drone Limitations",
+            "Auto-Replenishment Rules",
+            "Off-Shift Safety Rules"
           ],
           "ans": 2,
           "rationale": "When shelf stock drops below a set reorder trigger (e.g., 20 units), WMS automatically sends a restock task BEFORE stockouts hit. Example: Min/Max e-commerce bins."
@@ -6010,10 +6010,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #8",
           "stem": "(L09) Which key lesson point covers: \"Indoor autonomous drones fly rack faces at night scanning hundreds of barcodes/hr with zero scissor-lift falls.\"?",
           "options": [
-            "Auto-Replenishment Policies",
-            "Drone Limitations to Plan For",
-            "Safe Off-Shift Flight Rules",
-            "Drone Inventory Benefits"
+            "Auto-Replenishment Rules",
+            "Key Drone Limitations",
+            "Off-Shift Safety Rules",
+            "Drone Flight Benefits"
           ],
           "ans": 3,
           "rationale": "Indoor autonomous drones fly rack faces at night scanning hundreds of barcodes/hr with zero scissor-lift falls. Example: Cut annual cycle count from 4 days to 4 hours."
@@ -6024,10 +6024,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #9",
           "stem": "(L09) Which key lesson point covers: \"Short 20–30 min battery life, hidden back-row boxes behind front pallets, dust on lenses, and air draft limits.\"?",
           "options": [
-            "Drone Limitations to Plan For",
-            "Auto-Replenishment Policies",
-            "Drone Inventory Benefits",
-            "Safe Off-Shift Flight Rules"
+            "Key Drone Limitations",
+            "Auto-Replenishment Rules",
+            "Drone Flight Benefits",
+            "Off-Shift Safety Rules"
           ],
           "ans": 0,
           "rationale": "Short 20–30 min battery life, hidden back-row boxes behind front pallets, dust on lenses, and air draft limits. Example: Drones see front faces only."
@@ -6038,10 +6038,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 76–83) • CLOs 2.1, 2.2 • ROUND #10",
           "stem": "(L09) Which key lesson point covers: \"Fly during quiet off-peak hours with clear aisles and auto-return-to-base at 25% battery.\"?",
           "options": [
-            "Auto-Replenishment Policies",
-            "Safe Off-Shift Flight Rules",
-            "Drone Inventory Benefits",
-            "Drone Limitations to Plan For"
+            "Auto-Replenishment Rules",
+            "Off-Shift Safety Rules",
+            "Drone Flight Benefits",
+            "Key Drone Limitations"
           ],
           "ans": 1,
           "rationale": "Fly during quiet off-peak hours with clear aisles and auto-return-to-base at 25% battery. Example: Never launch beside active reach trucks."
@@ -6465,10 +6465,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 84–91) • CLOs 2.1, 2.2 • ROUND #1",
           "stem": "Which scanning tech reads 300 tags inside a closed carton at once?",
           "options": [
-            "Standard barcode",
-            "RFID",
-            "Handwritten paper",
-            "Sticker note"
+            "Linear laser barcode",
+            "UHF RFID tag reader",
+            "2D QR camera scanner",
+            "Voice-picking headset"
           ],
           "ans": 1,
           "rationale": "RFID radio waves bypass cardboard line-of-sight."
@@ -6479,10 +6479,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 84–91) • CLOs 2.1, 2.2 • ROUND #2",
           "stem": "Why do cheap 1 SAR items normally use Barcodes instead of RFID?",
           "options": [
-            "RFID fails on plastic",
-            "Barcodes fly faster",
-            "Barcode labels cost far less per unit",
-            "No scanner needed"
+            "RFID tags fail on dry paper",
+            "Barcodes scan through walls",
+            "Barcode labels cost far less",
+            "RFID needs manual lens aim"
           ],
           "ans": 2,
           "rationale": "Tag cost must fit item margin."
@@ -6493,10 +6493,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 84–91) • CLOs 2.1, 2.2 • ROUND #3",
           "stem": "What does \"phantom stock\" mean?",
           "options": [
-            "Ghost stories in depot",
-            "Overfilled racks",
-            "Extra free trucks",
-            "WMS says in stock, shelf is actually empty"
+            "Shelf full, WMS says ordered",
+            "Stock moved to overflow zone",
+            "Units held for quality check",
+            "WMS shows stock, shelf empty"
           ],
           "ans": 3,
           "rationale": "Caused by unlogged theft, damage, or skipped scans."
@@ -6521,10 +6521,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 84–91) • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "Main win of wearable wrist/ring scanners over heavy gun scanners:",
           "options": [
-            "Longer paper sheets",
-            "Both hands stay free & cuts seconds per pick",
-            "Slower scanning",
-            "Higher drop risk"
+            "Longer wireless signal range",
+            "Both hands stay free to pick",
+            "Higher battery pack capacity",
+            "Reads closed steel containers"
           ],
           "ans": 1,
           "rationale": "Ergonomic boost speeds picking safely."
@@ -6535,10 +6535,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 84–91) • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "Fastest way to fix a scratched unreadable barcode during rush:",
           "options": [
-            "Skip scanning completely",
-            "Guess by box color",
-            "Reprint clean label after verifying WMS SKU",
-            "Toss carton out"
+            "Skip scan until packing dock",
+            "Guess SKU from carton color",
+            "Verify SKU and reprint label",
+            "Hold carton for manual audit"
           ],
           "ans": 2,
           "rationale": "Never skip scans — keeps WMS trustworthy."
@@ -6939,10 +6939,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #1",
           "stem": "Which robot adapts when aisles change weekly?",
           "options": [
-            "Fixed-wire AGV",
-            "Buried rail",
-            "AMR",
-            "None"
+            "Floor-wire guided AGV",
+            "Buried-rail tugger cart",
+            "Autonomous mobile robot (AMR)",
+            "Fixed belt conveyor"
           ],
           "ans": 2,
           "rationale": "LiDAR AMRs update maps dynamically."
@@ -6953,9 +6953,9 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #2",
           "stem": "Best protection between pedestrians and forklifts?",
           "options": [
-            "Floor paint only",
-            "Paper sign",
-            "Whistle",
+            "Painted walkway stripes",
+            "Overhead warning beacons",
+            "Floor safety decals",
             "Bolted steel guardrails"
           ],
           "ans": 3,
@@ -6967,10 +6967,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #3",
           "stem": "Narrow 2.7m indoor high-bay needs:",
           "options": [
-            "Reach Truck",
-            "Wide Counterbalance",
-            "Road trailer",
-            "STS crane"
+            "Narrow-aisle reach truck",
+            "Wide counterbalance truck",
+            "Dock yard tractor unit",
+            "Walkie pallet jack"
           ],
           "ans": 0,
           "rationale": "Designed for tight smooth indoor aisles."
@@ -6981,10 +6981,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #4",
           "stem": "Fast A-Items belong:",
           "options": [
-            "Far back corner",
-            "Nearest packing & shipping",
-            "Outside gate",
-            "Near trash"
+            "At rear reserve racks",
+            "Near packing and shipping",
+            "Inside overflow storage",
+            "Above dock mezzanine"
           ],
           "ans": 1,
           "rationale": "Minimizes travel waste."
@@ -6995,10 +6995,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #5",
           "stem": "Before automating a messy warehouse, you MUST:",
           "options": [
-            "Buy 30 bots first",
-            "Skip training",
-            "Clean labels, layout & Wi-Fi",
-            "Disable WMS"
+            "Order extra AMR units",
+            "Remove manual scanners",
+            "Clean data, layout, Wi-Fi",
+            "Freeze WMS stock logs"
           ],
           "ans": 2,
           "rationale": "Never automate chaos."
@@ -7492,10 +7492,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #1",
           "stem": "Down a slope with a heavy pallet, drive:",
           "options": [
-            "Forward fast",
-            "In neutral",
-            "Forks raised 2m",
-            "In reverse (load uphill)"
+            "Forward with load downhill",
+            "Neutral down mild slope",
+            "Forks raised for clearance",
+            "Reverse with load uphill"
           ],
           "ans": 3,
           "rationale": "Keeps center of gravity safe."
@@ -7506,10 +7506,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #2",
           "stem": "If tipping sideways, operator MUST:",
           "options": [
-            "Stay buckled inside cage",
-            "Jump out fast",
-            "Grab the pallet",
-            "Close eyes"
+            "Stay buckled inside cab",
+            "Jump clear toward floor",
+            "Stand on operator seat",
+            "Brace load through mast"
           ],
           "ans": 0,
           "rationale": "Jumping puts you under the steel frame."
@@ -7520,10 +7520,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #3",
           "stem": "Spreader shows 3 green, 1 red lock:",
           "options": [
-            "Lift gently",
-            "Stop & re-seat until 4/4 green",
-            "Lift quickly",
-            "Ignore light"
+            "Lift slowly past cab height",
+            "Stop and lock 4 of 4 pins",
+            "Raise 1 m to verify balance",
+            "Complete lift and log alert"
           ],
           "ans": 1,
           "rationale": "All 4 pins must lock before hoist."
@@ -7534,10 +7534,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #4",
           "stem": "Crane limit is 65 km/h; wind reads 72 km/h:",
           "options": [
-            "Continue slowly",
-            "Lift empty only",
-            "Stop lifts & lock storm pins",
-            "Ignore sensor"
+            "Continue at reduced speed",
+            "Move empty boxes only",
+            "Stop lifts and lock pins",
+            "Switch to lower boom gear"
           ],
           "ans": 2,
           "rationale": "Gusts turn boxes into dangerous sails."
@@ -7548,10 +7548,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #5",
           "stem": "Morning hydraulic oil leak means:",
           "options": [
-            "Wipe floor & drive",
-            "Shift to neutral",
-            "Use tape",
-            "Tag-Out & report before driving"
+            "Wipe oil and run shift",
+            "Lower forks and keep idle",
+            "Check drip again at noon",
+            "Tag out truck and report"
           ],
           "ans": 3,
           "rationale": "Leaks risk sudden dropped loads."
@@ -7562,10 +7562,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 3–4 (pp. 34–75) • ROUND #6",
           "stem": "Who can call E-Stop in a dangerous lift?",
           "options": [
-            "Anyone spotting danger",
-            "CEO only",
-            "Client only",
-            "No one"
+            "Any worker seeing risk",
+            "Only the shift foreman",
+            "Only the port director",
+            "Only the crane rigger"
           ],
           "ans": 0,
           "rationale": "Universal stop-work saves lives."
@@ -7966,10 +7966,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
           "stem": "Which system excels inside a sealed −25°C tall freezer vault?",
           "options": [
-            "AS/RS",
-            "Open pushcarts",
-            "Manual ladders",
-            "Bike couriers"
+            "Automated AS/RS crane",
+            "Open manual rack cart",
+            "Electric reach truck",
+            "Counterbalance forklift"
           ],
           "ans": 0,
           "rationale": "Keeps cold air locked and humans out of extreme frost."
@@ -7980,10 +7980,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
           "stem": "Best software fix for 2 AMRs deadlocking in a narrow lane?",
           "options": [
-            "Disable LiDAR stop",
-            "Switch narrow lane to one-way routing",
-            "Drive at 5 m/s",
-            "Remove wheels"
+            "Disable LiDAR stop field",
+            "Set lane to one-way routing",
+            "Raise fleet top speed limit",
+            "Lock bots in manual mode"
           ],
           "ans": 1,
           "rationale": "Eliminates nose-to-nose stalls cleanly."
@@ -7994,10 +7994,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
           "stem": "What protects an AS/RS crane from a leaning overhanging carton?",
           "options": [
-            "Pray for luck",
-            "Turn off lights",
-            "Inbound optical profile-check gate",
-            "Skip wrap"
+            "Faster crane hoist motor",
+            "Manual dock tape measure",
+            "Inbound profile-check gate",
+            "Higher rack bay spacing"
           ],
           "ans": 2,
           "rationale": "Catches bad pallets before they jam tall aisles."
@@ -8008,10 +8008,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
           "stem": "How does extreme cold (−20°C) affect standard robot batteries?",
           "options": [
-            "Doubles power free",
-            "No effect ever",
-            "Freezes wireless",
-            "Cuts runtime sharply unless cold-rated"
+            "Boosts peak discharge output",
+            "Leaves charge cycles unchanged",
+            "Blocks Wi-Fi fleet telemetry",
+            "Cuts runtime unless cold-rated"
           ],
           "ans": 3,
           "rationale": "Use cold-rated lithium packs + warm charge rooms."
@@ -8022,10 +8022,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
           "stem": "Typical heavy factory job where AGVs still beat small AMRs:",
           "options": [
-            "Towing 4-ton raw frames on fixed paths",
-            "Dodging changing crowds",
-            "Scanning top racks",
-            "Home pizza drop"
+            "Towing 4-ton loads fixed loops",
+            "Dodging shifting floor crowds",
+            "Counting high-bay rack labels",
+            "Small parcel home drop-offs"
           ],
           "ans": 0,
           "rationale": "Fixed heavy loops maximize AGV reliability."
@@ -8036,10 +8036,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–99) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
           "stem": "Key ergonomic benefit of G2P pods in high-SKU e-commerce:",
           "options": [
-            "Adds stair climbing",
-            "Cuts worker walking dramatically",
-            "Removes scanning",
-            "More cold exposure"
+            "Removes barcode scan checks",
+            "Cuts worker walking distance",
+            "Adds heavy manual lifting",
+            "Raises aisle traffic speed"
           ],
           "ans": 1,
           "rationale": "Stations bring shelves straight to pickers."
@@ -8665,10 +8665,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
           "stem": "What does \"kitting\" mean inside fulfillment?",
           "options": [
-            "Throwing boxes away",
-            "Grouping related items into one ready bundle",
-            "Washing wooden pallets",
-            "Stopping conveyors"
+            "Splitting pallets into singles",
+            "Grouping parts into one bundle",
+            "Wrapping finished dock loads",
+            "Sorting parcels by city code"
           ],
           "ans": 1,
           "rationale": "Pre-assembled kits speed shipping and cut missing parts."
@@ -8679,10 +8679,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
           "stem": "Biggest benefit of an automated Pallet Wrapper Bot:",
           "options": [
-            "Zero power usage",
-            "Carries containers off ship",
-            "Consistent tension, stable loads & 30% less film",
-            "Replaces WMS"
+            "Lower forklift dock cycle time",
+            "Automatic WMS bin slotting",
+            "Even tension, less plastic film",
+            "Zero power draw on standby"
           ],
           "ans": 2,
           "rationale": "Eliminates loose leaning loads and worker dizziness."
@@ -8693,10 +8693,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
           "stem": "Why do right-size packing machines save shipping money?",
           "options": [
-            "Add extra box weight",
-            "Require more trucks",
-            "Slow down packing",
-            "Cut wasted air & volumetric freight fees"
+            "Raise carton weight per truck",
+            "Add extra filler wrap inside",
+            "Bypass dock weight verification",
+            "Cut empty air and freight cost"
           ],
           "ans": 3,
           "rationale": "Smaller cartons pack tighter onto every trailer."
@@ -8707,10 +8707,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
           "stem": "Best first environment for autonomous last-mile delivery pods:",
           "options": [
-            "Flat mapped gated campuses / NEOM loops",
-            "Unpaved mountain trails",
-            "6-floor stair walkups",
-            "Fast highways"
+            "Flat mapped gated campuses",
+            "Steep unpaved desert hills",
+            "Multi-floor walkup buildings",
+            "High-speed public highways"
           ],
           "ans": 0,
           "rationale": "Controlled smooth loops cut risk and delays."
@@ -8721,10 +8721,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #5",
           "stem": "Practical limitation facing sidewalk last-mile bots today:",
           "options": [
-            "Too much battery",
-            "Stairs, steep curbs, harsh storms & theft",
-            "Too big for roads",
-            "Zero cameras"
+            "Excess onboard battery weight",
+            "Steep curbs, storms, and theft",
+            "Oversized chassis for sidewalks",
+            "Lack of basic camera sensors"
           ],
           "ans": 1,
           "rationale": "Human couriers still handle complex access points."
@@ -8735,10 +8735,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 99–109) • CLOs 2.1, 2.2, 3.1 • ROUND #6",
           "stem": "Why check a wooden pallet for sticking nails BEFORE wrapping?",
           "options": [
-            "Nails stop Wi-Fi",
-            "Film turns blue",
-            "Sharp nails tear film and destabilize loads",
-            "Adds barcode ink"
+            "Nails block floor Wi-Fi waves",
+            "Nails jam overhead photo eyes",
+            "Nails tear film and loosen load",
+            "Nails bend pallet wrap rollers"
           ],
           "ans": 2,
           "rationale": "Clean intact pallets keep loads tight in transit."
@@ -9214,10 +9214,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #1",
           "stem": "How is a Passive RFID tag powered?",
           "options": [
-            "Internal diesel engine",
-            "Replaceable AA battery",
-            "By radio energy from the Reader antenna",
-            "Wall plug"
+            "Small coin lithium battery",
+            "Solar strip on carton face",
+            "Radio energy from reader",
+            "Direct 24V conveyor rail"
           ],
           "ans": 2,
           "rationale": "No battery needed keeps passive tags ultra cheap."
@@ -9228,10 +9228,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #2",
           "stem": "Best use for an Active battery-powered RFID tag:",
           "options": [
-            "Tagging 1 SAR napkins",
-            "Short 2 cm tap",
-            "Disposable tape",
-            "Tracking yard trailers & containers 100m away"
+            "Low-cost retail cartons",
+            "Single-use parcel labels",
+            "Short 5 cm tap badges",
+            "Yard trailers 100 m away"
           ],
           "ans": 3,
           "rationale": "High cost + long range fits expensive reusable assets."
@@ -9242,10 +9242,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #3",
           "stem": "The 3 essential parts of every RFID setup:",
           "options": [
-            "Tag, Reader/Antenna, and WMS software",
-            "Paper, ink, and pen",
-            "Forklift, tire, and horn",
-            "Box, tape, and knife"
+            "Tag, reader, and WMS link",
+            "Tag, scanner, and barcode",
+            "Chip, printer, and forklift",
+            "Label, Wi-Fi, and conveyor"
           ],
           "ans": 0,
           "rationale": "Readers push tag IDs into usable WMS records."
@@ -9256,10 +9256,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #4",
           "stem": "Mounting a UHF RFID reader onto an AMR enables:",
           "options": [
-            "Heavy crane lifting",
-            "Automatic overnight hands-free inventory sweeps",
-            "Manual paper writing",
-            "Free air freight"
+            "Heavy pallet high-bay lifts",
+            "Hands-free night stock sweeps",
+            "Automatic dock door sealing",
+            "Direct parcel box wrapping"
           ],
           "ans": 1,
           "rationale": "Finds misplaced bins fast while saving labor."
@@ -9270,10 +9270,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "Dock portal reads 0 tags even though power light is ON. Check FIRST:",
           "options": [
-            "Delete entire WMS",
-            "Close dock forever",
-            "RF antenna cable connection + test tag",
-            "Buy new roof"
+            "Pallet wood moisture level",
+            "Forklift tire rubber wear",
+            "Antenna cable and test tag",
+            "Full WMS database rebuild"
           ],
           "ans": 2,
           "rationale": "Simple physical cable faults cause most zero-read alerts."
@@ -9284,10 +9284,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 110–117) • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "Why is Passive UHF cheaper than Active RFID over 100,000 boxes?",
           "options": [
-            "Active tags vanish",
-            "UHF uses paper only",
-            "No reader required",
-            "No battery means cents per tag vs. dollars"
+            "Active tags need no reader",
+            "Passive tags hold more data",
+            "Active tags work only indoors",
+            "No battery lowers tag cost"
           ],
           "ans": 3,
           "rationale": "Massive volume amplifies per-tag cost difference."
@@ -9769,10 +9769,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #1",
           "stem": "Why do bare flat RFID stickers fail on steel oil drums?",
           "options": [
-            "Drums are too heavy",
-            "Oil stops lasers",
-            "Chips melt cold",
-            "Metal reflects radio waves (interference)"
+            "Oil cools the chip antenna",
+            "Steel absorbs laser beams",
+            "Drums exceed reader weight",
+            "Metal reflects radio waves"
           ],
           "ans": 3,
           "rationale": "Use foam-spacer On-Metal tags to insulate the antenna."
@@ -9783,10 +9783,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #2",
           "stem": "How do liquids like water or juice affect UHF RFID signals?",
           "options": [
-            "Absorb RF energy, shrinking read range",
-            "Boost range 10×",
-            "Turn tags active",
-            "Print barcodes"
+            "Absorb RF, shrink read range",
+            "Reflect RF, double read range",
+            "Turn passive tags into active",
+            "Block barcode camera lighting"
           ],
           "ans": 0,
           "rationale": "Mount tags away from liquid walls on outer dry flaps."
@@ -9797,10 +9797,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #3",
           "stem": "Reader at Door 1 accidentally counts pallets parked at Door 2. Fix:",
           "options": [
-            "Turn power up MAX",
-            "Lower RF power & add RF shielding curtain",
-            "Throw away WMS",
-            "Paint floor red"
+            "Raise RF power to max output",
+            "Lower RF power and add shield",
+            "Move tags inside steel drums",
+            "Disable dock portal alerts"
           ],
           "ans": 1,
           "rationale": "Prevents stray ghost cross-lane reads."
@@ -9811,10 +9811,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #4",
           "stem": "Best step BEFORE ordering 40 RFID portals for a mixed warehouse?",
           "options": [
-            "Order blind from catalog",
-            "Ask office clerks only",
-            "Test pilot real metal/liquid cargo mixes on site",
-            "Skip power tuning"
+            "Order portals from catalog spec",
+            "Copy settings from dry depot",
+            "Pilot real cargo mixes on site",
+            "Skip antenna power tuning first"
           ],
           "ans": 2,
           "rationale": "RF physics depends heavily on actual floor layout."
@@ -9825,10 +9825,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #5",
           "stem": "What is \"multipath interference\"?",
           "options": [
-            "Too many forklifts",
-            "Slow typing speed",
-            "Empty pallet slots",
-            "Radio waves bouncing off metal racks causing errors"
+            "Dual forklift lane congestion",
+            "WMS batch update lag spikes",
+            "Low tag battery voltage drop",
+            "RF waves bouncing off steel"
           ],
           "ans": 3,
           "rationale": "Tuning angles and shielding minimize multipath bounces."
@@ -9839,10 +9839,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 118–127) • CLOs 2.1, 2.2 • ROUND #6",
           "stem": "Dual-side portal antennas help solve:",
           "options": [
-            "Tags facing away or blocked inside mixed pallets",
-            "High diesel price",
-            "Missing driver badge",
-            "Forklift speed"
+            "Tags blocked on mixed pallets",
+            "Excess pallet wrap film waste",
+            "Longer dock truck wait times",
+            "Active tag battery depletion"
           ],
           "ans": 0,
           "rationale": "Multiple angles raise first-pass read rates near 100%."
@@ -10236,10 +10236,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Which expense belongs to annual OpEx (not CapEx)?",
           "options": [
-            "Cloud software license & maintenance",
-            "One-time robot purchase",
-            "Concrete dock build",
-            "Initial crane install"
+            "Software license and upkeep",
+            "Upfront robot fleet purchase",
+            "Initial steel rack install",
+            "New concrete dock expansion"
           ],
           "ans": 0,
           "rationale": "OpEx recurs every year to keep robots running."
@@ -10250,10 +10250,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "Formula for honest Simple Payback Period:",
           "options": [
-            "CapEx × Gross Savings",
-            "CapEx ÷ (Gross Annual Savings − Annual OpEx)",
-            "Gross Savings only",
-            "Tax + Paint"
+            "CapEx x (Gross Savings - OpEx)",
+            "CapEx / (Gross Savings - OpEx)",
+            "CapEx / Gross Annual Savings",
+            "(Gross Savings - OpEx) / CapEx"
           ],
           "ans": 1,
           "rationale": "Subtract recurring OpEx first to avoid fake rosy math!"
@@ -10292,10 +10292,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "Should you buy bolted 5-yr-payback AS/RS in a 2-yr leased site?",
           "options": [
-            "NO — payback exceeds lease length",
-            "YES — always buy big",
-            "YES — skip math",
-            "YES — lose cash"
+            "No, payback exceeds lease",
+            "Yes, AS/RS lowers rent cost",
+            "Yes, cranes relocate cheaply",
+            "Yes, payback ignores lease"
           ],
           "ans": 0,
           "rationale": "Moving bolted cranes costs almost as much as buying new."
@@ -10306,10 +10306,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Key benefit of RaaS (Robots-as-a-Service) subscription:",
           "options": [
-            "Guarantees zero power use",
-            "Avoids huge upfront CapEx & scales for peaks",
-            "Eliminates Wi-Fi",
-            "Replaces managers"
+            "Zero annual operating expense",
+            "Low upfront CapEx, peak scale",
+            "Eliminates warehouse Wi-Fi use",
+            "Removes need for WMS software"
           ],
           "ans": 1,
           "rationale": "Turns big CapEx risk into flexible monthly OpEx."
@@ -10320,10 +10320,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "(L15) Which key lesson point covers: \"CapEx is upfront purchase (bots, racks, install); OpEx is recurring annual bills (power, software license, spare belts, tech support).\"?",
           "options": [
-            "Simple Payback Period Formula",
-            "ROI % Formula",
-            "CapEx vs. OpEx (TCO)",
-            "Lease-Length Alignment"
+            "Simple Payback Rule",
+            "Annual ROI Formula",
+            "CapEx vs OpEx (TCO)",
+            "Lease Length Check"
           ],
           "ans": 2,
           "rationale": "CapEx is upfront purchase (bots, racks, install); OpEx is recurring annual bills (power, software license, spare belts, tech support). Example: Never count CapEx alone!"
@@ -10334,10 +10334,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "(L15) Which key lesson point covers: \"Payback (years) = Upfront CapEx ÷ Net Annual Savings.\"?",
           "options": [
-            "CapEx vs. OpEx (TCO)",
-            "ROI % Formula",
-            "Lease-Length Alignment",
-            "Simple Payback Period Formula"
+            "CapEx vs OpEx (TCO)",
+            "Annual ROI Formula",
+            "Lease Length Check",
+            "Simple Payback Rule"
           ],
           "ans": 3,
           "rationale": "Payback (years) = Upfront CapEx ÷ Net Annual Savings. Example: 1,000,000 SAR ÷ 500,000 SAR/yr = 2.0 years payback."
@@ -10348,10 +10348,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #9",
           "stem": "(L15) Which key lesson point covers: \"ROI % = (Net Annual Savings ÷ Total Investment) × 100.\"?",
           "options": [
-            "ROI % Formula",
-            "CapEx vs. OpEx (TCO)",
-            "Simple Payback Period Formula",
-            "Lease-Length Alignment"
+            "Annual ROI Formula",
+            "CapEx vs OpEx (TCO)",
+            "Simple Payback Rule",
+            "Lease Length Check"
           ],
           "ans": 0,
           "rationale": "ROI % = (Net Annual Savings ÷ Total Investment) × 100. Example: 300k net ÷ 1,000k = 30% annual ROI."
@@ -10362,10 +10362,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 128–134) • CLOs 2.2, 3.1 • ROUND #10",
           "stem": "(L15) Which key lesson point covers: \"NEVER buy permanent 6-year-payback automation inside a building with only 3 years left on its lease! Example: Pick flexible AMRs or RaaS rental instead.\"?",
           "options": [
-            "CapEx vs. OpEx (TCO)",
-            "Lease-Length Alignment",
-            "Simple Payback Period Formula",
-            "ROI % Formula"
+            "CapEx vs OpEx (TCO)",
+            "Lease Length Check",
+            "Simple Payback Rule",
+            "Annual ROI Formula"
           ],
           "ans": 1,
           "rationale": "NEVER buy permanent 6-year-payback automation inside a building with only 3 years left on its lease! Example: Pick flexible AMRs or RaaS rental instead."
@@ -10703,10 +10703,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Why measure baseline Picks/Hr BEFORE launching robots?",
           "options": [
-            "To waste Tuesday",
-            "To prove real Before-vs-After ROI honestly",
-            "To hide cost",
-            "To delay shipping"
+            "Adjust robot speed limits",
+            "Prove before-vs-after ROI",
+            "Replace annual stocktakes",
+            "Lower vendor license fees"
           ],
           "ans": 1,
           "rationale": "No baseline = impossible to prove real gain."
@@ -10717,10 +10717,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "A tiny 400 SAR sensor halts shipping 10 days because:",
           "options": [
-            "Robots dislike Tuesday",
-            "Box too shiny",
-            "Zero local spare-parts kit or SLA stocked",
-            "Wi-Fi too strong"
+            "Strong floor Wi-Fi signal",
+            "Active WMS backup mode",
+            "No local spare kit stocked",
+            "High forklift charge rate"
           ],
           "ans": 2,
           "rationale": "Critical spares belong on-site in KSA."
@@ -10731,10 +10731,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #3",
           "stem": "Best defense when a central automated conveyor dies mid-peak:",
           "options": [
-            "Send everyone home",
-            "Turn off lights",
-            "Delete orders",
-            "Pre-tested manual bypass lane"
+            "Unplanned full shift pause",
+            "Double conveyor motor power",
+            "Hold orders for next shift",
+            "Tested manual bypass lane"
           ],
           "ans": 3,
           "rationale": "Keeps priority customer trucks rolling."
@@ -10745,10 +10745,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #4",
           "stem": "What reduces warehouse staff fear and resistance during rollout?",
           "options": [
-            "Early involvement + paid upskilling training",
-            "Surprise launch with no info",
-            "Skipping manuals",
-            "Removing breaks"
+            "Early input and paid training",
+            "Unannounced weekend cutover",
+            "Shorter operator shift breaks",
+            "Manual-only fallback rules"
           ],
           "ans": 0,
           "rationale": "Growing skills turns staff into fleet champions."
@@ -10759,10 +10759,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "KPI tracking unplanned hours when robots sit stopped:",
           "options": [
-            "Pallet height",
-            "Downtime %",
-            "Label color",
-            "Driver age"
+            "Order fill rate",
+            "Downtime percent",
+            "Pick rate per hour",
+            "On-time ship rate"
           ],
           "ans": 1,
           "rationale": "High downtime silently erases planned ROI."
@@ -10773,10 +10773,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Before trusting a foreign vendor, always verify:",
           "options": [
-            "Coolest website video",
-            "Brightest logo",
-            "Local Saudi support SLA & spare-parts availability",
-            "Shortest brochure"
+            "Lowest unit purchase price",
+            "Newest model release year",
+            "Local SLA and spare parts",
+            "Largest overseas showroom"
           ],
           "ans": 2,
           "rationale": "Uptime depends on fast local service!"
@@ -11255,10 +11255,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Which wording belongs in a professional incident report?",
           "options": [
-            "\"Lazy night crew ruined everything\"",
-            "\"Something broke somewhere\"",
-            "\"03:18 AM, Gate C2: flap jammed sensor (19 min)\"",
-            "\"Nobody cares\""
+            "Night crew was slow on Gate C2",
+            "Sensor seemed broken all week",
+            "03:18 Gate C2: sensor jam 19m",
+            "Someone missed Gate C2 checks"
           ],
           "ans": 2,
           "rationale": "Objective facts help engineers fix root causes fast."
@@ -11269,10 +11269,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "A heavy roll falls 20 cm past a worker head (no injury). You:",
           "options": [
-            "Ignore since zero blood",
-            "Hide the roll",
-            "Joke about luck",
-            "Log immediately as high-potential Near Miss"
+            "Skip report since no injury",
+            "Wait until weekly safety meet",
+            "Clear aisle and leave no note",
+            "Log as high-risk near miss"
           ],
           "ans": 3,
           "rationale": "Near misses warn before fatal injuries happen."
@@ -11283,10 +11283,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #3",
           "stem": "The 5 mandatory fields of a clean event report:",
           "options": [
-            "When, Where, What (fact), Severity, Action/Owner",
-            "Color, Snack, Song, Mood, Date",
-            "Guess, Blame, Hide, Reset, Go",
-            "None needed"
+            "When, where, what, level, owner",
+            "Zone, cost, photo, shift, close",
+            "Date, team, fault, quote, reset",
+            "Time, dock, badge, email, delay"
           ],
           "ans": 0,
           "rationale": "Complete fields stop slow follow-up emails."
@@ -11297,10 +11297,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #4",
           "stem": "Key win of automated telemetry incident logs vs. paper:",
           "options": [
-            "Slower handwriting",
-            "Exact timestamps, fault codes & fast escalation",
-            "Easier to lose sheets",
-            "More typos"
+            "Zero need for corrective actions",
+            "Exact timestamps and fault codes",
+            "No safety review after downtime",
+            "Removes root-cause maintenance"
           ],
           "ans": 1,
           "rationale": "System captures exact data the second a stop happens."
@@ -11311,10 +11311,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "Seeing the exact same ERR-402 three times in 1 shift means:",
           "options": [
-            "Hit reset quietly 4th time",
-            "Tape over red light",
-            "Log & escalate repeat pattern to maintenance",
-            "Ignore it"
+            "Reset fault quietly each time",
+            "Lower conveyor speed and ignore",
+            "Escalate pattern to maintenance",
+            "Disable error code on dashboard"
           ],
           "ans": 2,
           "rationale": "Repeats signal worn parts needing real repair."
@@ -11325,10 +11325,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Why MUST near-miss reporting stay blame-free?",
           "options": [
-            "Stops safety rules",
-            "Hides injuries",
-            "Punishes heroes",
-            "Encourages honest early warning instead of hiding risks"
+            "Removes all safety inspection logs",
+            "Hides repeat equipment downtime",
+            "Shifts fault onto night drivers",
+            "Encourages early risk warnings"
           ],
           "ans": 3,
           "rationale": "Fear makes staff hide dangerous problems until someone gets hurt."
@@ -11729,10 +11729,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Which channel fits an active gas leak or crushed-hand injury?",
           "options": [
-            "Next-day email",
-            "Weekly spreadsheet",
-            "Whiteboard note",
-            "Instant E-Stop + Voice Call to Emergency & Director"
+            "Next-morning shift email log",
+            "Weekly KPI spreadsheet note",
+            "End-of-month safety report",
+            "E-Stop and urgent voice call"
           ],
           "ans": 3,
           "rationale": "Critical life risks demand zero-delay voice escalation."
@@ -11743,10 +11743,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "A routine 2-minute label roll change belongs at:",
           "options": [
-            "Tier 1 — simple shift log",
-            "Tier 3 — call CEO at midnight",
-            "Civil Defense siren",
-            "Close port"
+            "Tier 1 local shift log",
+            "Tier 2 ops manager call",
+            "Tier 3 emergency stop",
+            "Full site shutdown alert"
           ],
           "ans": 0,
           "rationale": "Avoid cry-wolf over-escalation of tiny items."
@@ -11757,10 +11757,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #3",
           "stem": "Best opening style for reporting an urgent delay to your Manager:",
           "options": [
-            "10-minute background story",
-            "Bottom-line first: Impact, Safety, Action, ETA",
-            "Emoji text only",
-            "Blaming coworkers"
+            "Long background story first",
+            "Impact, safety, action, ETA",
+            "Only raw sensor hex codes",
+            "Blame on previous shift team"
           ],
           "ans": 1,
           "rationale": "Gives leaders fast clarity to unlock help."
@@ -11771,10 +11771,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #4",
           "stem": "A main conveyor stopped > 30 minutes blocking trucks escalates to:",
           "options": [
-            "Nobody",
-            "Parking attendant",
-            "Tier 2 — Ops Manager & Maintenance call",
-            "Next year audit"
+            "Tier 1 note left for morning",
+            "Quarterly vendor audit log",
+            "Tier 2 ops manager and tech",
+            "Next-week safety team review"
           ],
           "ans": 2,
           "rationale": "Significant operational stops require management coordination."
@@ -11785,10 +11785,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "MUST-have item inside every shift handover note:",
           "options": [
-            "Lunch menu",
-            "Weekend weather",
-            "Personal gossip",
-            "All open faults & tagged-out unsafe machines"
+            "Last month pick volume",
+            "Completed training hours",
+            "Planned annual rack audit",
+            "Open faults and tag-outs"
           ],
           "ans": 3,
           "rationale": "Stops next shift from powering up unsafe gear."
@@ -11799,10 +11799,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "Over-escalating tiny routine jams straight to the CEO causes:",
           "options": [
-            "Alert fatigue & slows real emergencies",
-            "Faster repairs",
-            "Safer cranes",
-            "Higher pay"
+            "Alert fatigue delays real crises",
+            "Faster spare parts restocking",
+            "Higher sensor read accuracy",
+            "Lower robot battery drainage"
           ],
           "ans": 0,
           "rationale": "Respecting hierarchy keeps critical channels clear."
@@ -11813,10 +11813,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "(L18) Which key lesson point covers: \"Tier 1 Minor (local fix/log by Shift Lead), Tier 2 Moderate (ops delay >30m / repeat fault → Ops Manager + Maint.\"?",
           "options": [
-            "Match Channel to Urgency",
-            "3-Tier Escalation Hierarchy",
-            "Structured Shift Handover",
-            "Lead With Impact (Bottom Line First)"
+            "Channel Urgency Match",
+            "3-Tier Escalation Model",
+            "Shift Handover Format",
+            "Lead With Key Impact"
           ],
           "ans": 1,
           "rationale": "Tier 1 Minor (local fix/log by Shift Lead), Tier 2 Moderate (ops delay >30m / repeat fault → Ops Manager + Maint.), Tier 3 Critical (injury, fire, structural danger → Instant Stop + Site Director + Emergency)."
@@ -11827,10 +11827,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "(L18) Which key lesson point covers: \"Never email a raging fire or wait till Monday for a snapped crane cable! Critical = Radio/Call NOW; Routine = Shift log/Email.\"?",
           "options": [
-            "3-Tier Escalation Hierarchy",
-            "Structured Shift Handover",
-            "Match Channel to Urgency",
-            "Lead With Impact (Bottom Line First)"
+            "3-Tier Escalation Model",
+            "Shift Handover Format",
+            "Channel Urgency Match",
+            "Lead With Key Impact"
           ],
           "ans": 2,
           "rationale": "Never email a raging fire or wait till Monday for a snapped crane cable! Critical = Radio/Call NOW; Routine = Shift log/Email."
@@ -11841,10 +11841,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #9",
           "stem": "(L18) Which key lesson point covers: \"Every handover summarizes: 1) Active green KPIs, 2) Open red/amber tickets, 3) Tagged-out unsafe gear, 4) Next-shift top priority.\"?",
           "options": [
-            "3-Tier Escalation Hierarchy",
-            "Match Channel to Urgency",
-            "Lead With Impact (Bottom Line First)",
-            "Structured Shift Handover"
+            "3-Tier Escalation Model",
+            "Channel Urgency Match",
+            "Lead With Key Impact",
+            "Shift Handover Format"
           ],
           "ans": 3,
           "rationale": "Every handover summarizes: 1) Active green KPIs, 2) Open red/amber tickets, 3) Tagged-out unsafe gear, 4) Next-shift top priority."
@@ -11855,10 +11855,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #10",
           "stem": "(L18) Which key lesson point covers: \"Managers need the key fact in 10 seconds: \"Bay 3 halted, zero injuries, repair ETA 45 min, backup Bay 4 active.\"?",
           "options": [
-            "Lead With Impact (Bottom Line First)",
-            "3-Tier Escalation Hierarchy",
-            "Match Channel to Urgency",
-            "Structured Shift Handover"
+            "Lead With Key Impact",
+            "3-Tier Escalation Model",
+            "Channel Urgency Match",
+            "Shift Handover Format"
           ],
           "ans": 0,
           "rationale": "Managers need the key fact in 10 seconds: \"Bay 3 halted, zero injuries, repair ETA 45 min, backup Bay 4 active.\""
@@ -12203,10 +12203,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #1",
           "stem": "Metal surface reflects RFID waves — fix with:",
           "options": [
-            "Foam-spacer On-Metal tag",
-            "Flat paper sticker",
-            "Higher heat",
-            "Zero shield"
+            "Foam-spacer on-metal tag",
+            "Standard flat paper tag",
+            "Lower reader RF power",
+            "Extra stretch-wrap layer"
           ],
           "ans": 0,
           "rationale": "Insulates antenna off steel."
@@ -12217,10 +12217,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #2",
           "stem": "Water/liquid absorbs UHF waves — fix with:",
           "options": [
-            "Wet tape",
-            "Outer dry flap placement",
-            "Lower label",
-            "Soak carton"
+            "Inner wet wall tag placement",
+            "Outer dry flap tag placement",
+            "Maximum portal power boost",
+            "Direct steel drum mounting"
           ],
           "ans": 1,
           "rationale": "Reduces direct liquid absorption."
@@ -12231,10 +12231,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #3",
           "stem": "Drones cannot count:",
           "options": [
-            "High front faces",
-            "Top empty bays",
+            "High front-row barcodes",
+            "Open top storage slots",
             "Hidden back-row pallets",
-            "Roof leaks"
+            "Outer aisle bay labels"
           ],
           "ans": 2,
           "rationale": "Line-of-sight limit."
@@ -12245,10 +12245,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #4",
           "stem": "Sealed −25°C high-bay storage fits:",
           "options": [
-            "Open pushcarts",
-            "Manual ladders",
-            "Bike vans",
-            "AS/RS"
+            "Manual pushcart fleet",
+            "Electric pallet jacks",
+            "Open-cab reach trucks",
+            "Automated AS/RS crane"
           ],
           "ans": 3,
           "rationale": "Saves energy and protects workers."
@@ -12259,10 +12259,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #5",
           "stem": "Tag with NO battery powered by reader:",
           "options": [
-            "Passive RFID",
-            "Active RFID",
-            "Car battery",
-            "Solar tag"
+            "Passive RFID tag",
+            "Active RFID tag",
+            "2D QR barcode",
+            "Linear barcode"
           ],
           "ans": 0,
           "rationale": "Low cost for carton volume."
@@ -12273,10 +12273,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–7 (pp. 76–127) • ROUND #6",
           "stem": "Cross-door ghost reads are stopped by:",
           "options": [
-            "Max power",
-            "Lower RF power + shielding",
-            "Removing doors",
-            "Deleting WMS"
+            "Raise RF power to max",
+            "Lower RF power and shield",
+            "Switch to barcode tags",
+            "Move reader closer to door"
           ],
           "ans": 1,
           "rationale": "Keeps reads strictly inside the target lane."
@@ -12670,10 +12670,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 128–152) • ROUND #1",
           "stem": "Before dividing CapEx to get Payback, subtract:",
           "options": [
-            "Truck paint",
-            "Annual OpEx (licenses/PM/power)",
-            "Driver lunches",
-            "Nothing"
+            "Initial concrete dock build",
+            "Annual OpEx licenses and power",
+            "One-time AMR fleet purchase",
+            "First-year rack installation"
           ],
           "ans": 1,
           "rationale": "Honest net savings reflect real bills."
@@ -12698,10 +12698,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 128–152) • ROUND #3",
           "stem": "Professional incident report wording uses:",
           "options": [
-            "Emotional blame",
-            "Vague guesses",
-            "Zero dates",
-            "Measured facts, time, zone, owner"
+            "Opinions, rumors, and blame",
+            "Rough guesses without dates",
+            "Short notes with no location",
+            "Facts, time, zone, and owner"
           ],
           "ans": 3,
           "rationale": "Facts drive engineering fixes."
@@ -12712,10 +12712,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 128–152) • ROUND #4",
           "stem": "Gas leak or injury escalates via:",
           "options": [
-            "Instant E-Stop + Voice call + Director",
-            "Monday email",
-            "Quarterly PDF",
-            "Noticeboard"
+            "E-Stop, voice call, director",
+            "Next-morning shift email log",
+            "Weekly KPI spreadsheet note",
+            "Quarterly safety audit memo"
           ],
           "ans": 0,
           "rationale": "Channel speed must match danger."
@@ -12726,10 +12726,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 128–152) • ROUND #5",
           "stem": "Key purpose of logging near misses blame-free:",
           "options": [
-            "Punish staff",
-            "Fix hazards BEFORE injuries occur",
-            "Boost paper pile",
-            "Hide downtime"
+            "Hide unplanned line stops",
+            "Fix hazards before injuries",
+            "Delay maintenance tickets",
+            "Replace daily safety checks"
           ],
           "ans": 1,
           "rationale": "Early honesty prevents disasters."
@@ -12740,10 +12740,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 128–152) • ROUND #6",
           "stem": "Always highlight during shift handover:",
           "options": [
-            "Lunch order",
-            "Phone wallpaper",
-            "Tagged-out unsafe equipment & open tickets",
-            "Movie news"
+            "Closed orders from last week",
+            "Annual lease renewal dates",
+            "Tag-outs and open fault logs",
+            "Vendor catalog price updates"
           ],
           "ans": 2,
           "rationale": "Protects incoming shift safety."

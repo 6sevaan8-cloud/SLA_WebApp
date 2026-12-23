@@ -4315,10 +4315,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 48–57) • CLOs 1.1–3.1 • ROUND #5",
           "stem": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
           "options": [
-            "Using hard work words to confuse her manager.",
-            "Avoiding owning your work for her own weekly duties.",
-            "Pausing before reacting to maintain self-regulation.",
-            "Spreading negative attitude across the project room."
+            "Giving up her view to avoid conflict.",
+            "Reading others' feelings to build empathy.",
+            "Pausing before replying to practice self-regulation.",
+            "Noticing early fatigue through daily reflection."
           ],
           "ans": 2,
           "rationale": "Correct answer matches the L05 lesson rule."
@@ -4769,10 +4769,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 58–69) • CLOs 1.1–3.1 • ROUND #2",
           "stem": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
           "options": [
-            "Using hard work words to confuse her manager.",
-            "Avoiding owning your work for her own weekly duties.",
-            "Pausing before reacting to maintain self-regulation.",
-            "Spreading negative attitude across the project room."
+            "Giving up her view to avoid conflict.",
+            "Reading others' feelings to build empathy.",
+            "Pausing before replying to practice self-regulation.",
+            "Noticing early fatigue through daily reflection."
           ],
           "ans": 2,
           "rationale": "Correct answer matches the L06 lesson rule."
@@ -8247,10 +8247,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 122–130) • CLOs 1.1–3.1 • ROUND #1",
           "stem": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
           "options": [
-            "Practicing lack of owning your work toward daily duties.",
-            "Setting clear work-life boundaries to prevent fatigue.",
-            "Creating word-meaning barriers across shift handovers.",
-            "Showing fixed-mindset avoidance of career growth."
+            "Grouping similar office messages into one block.",
+            "Setting clear work boundaries to prevent burnout.",
+            "Delegating urgent evening alerts to junior peers.",
+            "Pausing briefly with slow mindful breathing steps."
           ],
           "ans": 1,
           "rationale": "Correct answer matches the L11 lesson rule."
@@ -12243,10 +12243,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 5–6 (pp. 122–157) • CLOs 1.1–3.1 • ROUND #1",
           "stem": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
           "options": [
-            "Practicing lack of owning your work toward daily duties.",
-            "Setting clear work-life boundaries to prevent fatigue.",
-            "Creating word-meaning barriers across shift handovers.",
-            "Showing fixed-mindset avoidance of career growth."
+            "Grouping similar office messages into one block.",
+            "Setting clear work boundaries to prevent burnout.",
+            "Delegating urgent evening alerts to junior peers.",
+            "Pausing briefly with slow mindful breathing steps."
           ],
           "ans": 1,
           "rationale": "Correct answer matches the R03 lesson rule."

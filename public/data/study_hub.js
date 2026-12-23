@@ -1496,10 +1496,10 @@ export const PRACTICE_150Q = [
     "inference": "L2",
     "stem": "In an automated leave-and-shift workflow, requests under 2 days auto-approve, while requests over 2 days route to a supervisor. What is this rule?",
     "options": [
-      "A conditional branching rule (If / Else)",
-      "Typing vague two-word prompts without format limits",
-      "A random lottery draw for drivers",
-      "Skipping hands-on floor training during system rollout"
+      "A conditional If/Else branching rule",
+      "An automatic repeating batch loop",
+      "A scheduled daily time trigger",
+      "A fixed database field mapping"
     ],
     "answer": 0,
     "coaching": "Conditions (If / Else branches) split workflow paths automatically based on business rules like duration or cost."

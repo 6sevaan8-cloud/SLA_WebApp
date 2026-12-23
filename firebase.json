@@ -33,6 +33,14 @@
       "trailingSlash": false,
       "rewrites": [
         {
+          "source": "/ilp",
+          "destination": "/ilp.html"
+        },
+        {
+          "source": "/ilp/**",
+          "destination": "/ilp.html"
+        },
+        {
           "source": "**",
           "destination": "/index.html"
         }
@@ -40,6 +48,24 @@
       "headers": [
         {
           "source": "/index.html",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "/ilp",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "/ilp.html",
           "headers": [
             {
               "key": "Cache-Control",

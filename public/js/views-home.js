@@ -74,6 +74,15 @@ export function renderRootLoginHtml(state) {
               </form>`
         }
       </div>
+      <div class="card" style="margin-top:14px;text-align:center;padding:16px 18px;">
+        <div style="font-weight:800;font-size:1.02rem;color:var(--navy);">📋 ILP Portal (خطة التعلم الفردية)</div>
+        <div style="font-size:0.84rem;color:var(--muted);margin-top:4px;">
+          Individual Learning Plan — Trainee Form &amp; Counsellor Dashboard
+        </div>
+        <a href="/ilp" class="btn purple" style="width:100%;margin-top:10px;text-decoration:none;display:inline-flex;justify-content:center;">
+          Open ILP Portal →
+        </a>
+      </div>
     </div>
   `;
 }
@@ -195,6 +204,27 @@ export function renderHomeLandingHtml(state) {
           <button type="button" class="btn cyan lg" onclick="window.AIS.openExtraStudy()">
             ${state.isTeacher ? 'Open Extra Study & Tracker →' : 'Open Extra Study →'}
           </button>
+        </div>
+      </section>
+
+      <section style="margin-top:14px;">
+        <div class="card accent-purple" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding:16px 18px;">
+          <div style="min-width:220px;flex:1;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <span style="font-size:1.35rem;">📋</span>
+              <strong style="font-size:1.08rem;color:var(--navy);">ILP Portal (خطة التعلم الفردية)</strong>
+              <span class="badge badge-purple">SLA-TA-F-016 &amp; 017</span>
+            </div>
+            <div style="font-size:0.86rem;color:var(--muted);">
+              Individual Learning Plan — S.M.A.R.T. Goal Setting, Trimester Progress Reviews &amp; Counsellor Dashboard
+            </div>
+            <div dir="rtl" style="font-size:0.85rem;color:var(--purple);font-weight:700;margin-top:3px;">
+              خطة التعلم الفردية — تحديد الأهداف الذكية ومراجعة التقدم الفصلي
+            </div>
+          </div>
+          <a href="/ilp" class="btn purple lg" style="text-decoration:none;">
+            Open ILP Portal →
+          </a>
         </div>
       </section>
     </div>

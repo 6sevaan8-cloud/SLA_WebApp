@@ -14,7 +14,7 @@ import {
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=28';
+} from './views-home.js?v=29';
 import {
   makeCohortId,
   parseBulkRosterText,
@@ -5286,6 +5286,7 @@ function render() {
       if (topNav) {
         topNav.innerHTML = `
           <div class="top-actions">
+            <a href="/ilp" class="icon-btn" style="text-decoration:none;background:#2563EB;border-color:#2563EB;">📋 ILP</a>
             <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
             <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>
           </div>
@@ -5300,6 +5301,7 @@ function render() {
         <div class="top-actions">
           ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
           <button class="icon-btn" style="background:var(--cyan);border-color:var(--cyan);" onclick="window.AIS.openExtraStudy()">📚 Extra Study</button>
+          <a href="/ilp" class="icon-btn" style="text-decoration:none;background:#2563EB;border-color:#2563EB;">📋 ILP</a>
           <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${state.isAdmin ? '🛡️ Admin' : state.isTeacher ? '👨‍🏫 Teacher' : `👤 ${esc(shortName)}`}</span>
           <button class="icon-btn" onclick="window.AIS.adjustScale(-0.07)">A-</button>
           <button class="icon-btn" onclick="window.AIS.adjustScale(0.07)">A+</button>

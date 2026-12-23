@@ -2434,10 +2434,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Forklift #4 motor is shaking hard. Mute the sensor warning until next month.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Fix Early!)",
-            "📦 Buy More Boxes",
-            "🔌 Turn Off Wi-Fi"
+            "✅ Approve muting alert",
+            "🛑 Pause; check motor now",
+            "🧪 Raise shake alert limit",
+            "📋 Log issue next month"
           ],
           "ans": 1,
           "rationale": "Muting early shaking stops Predictive Maintenance and causes a breakdown."
@@ -2490,10 +2490,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Smart shelf weight dropped to zero at Riyadh depot. Buy 300 sensors only and skip any mobile network plan.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Need Network + App!)",
-            "📦 Close the Depot",
-            "🖨️ Print Blank Sheet"
+            "✅ Approve sensors only",
+            "🛑 Hold; add network plan",
+            "🧪 Pilot offline battery pack",
+            "🔧 Buy wider shelf trays"
           ],
           "ans": 1,
           "rationale": "Sensors alone cannot warn anyone without connectivity and analytics software."
@@ -2910,10 +2910,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Ramadan starts Monday. Move 40 heavy steel racks tonight with zero Digital Twin test.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Test in Twin First!)",
-            "📋 Print Paper List",
-            "🔒 Lock All Doors"
+            "✅ Approve tonight's move",
+            "🛑 Pause; test Twin first",
+            "🧪 Move half racks now",
+            "📋 Update map next week"
           ],
           "ans": 1,
           "rationale": "Always test costly floor changes in a safe virtual Digital Twin before moving real racks."
@@ -2980,10 +2980,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Port, warehouse, and truck teams still keep separate Excel files. Buy a 3D Digital Twin without connecting their data.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Break Data Silos First!)",
-            "🗑️ Delete All Orders",
-            "🔒 Hide Ship Dates"
+            "✅ Approve 3D Twin buy",
+            "🛑 Hold; connect silos first",
+            "🧪 Add larger wall screens",
+            "🔧 Export weekly PDF copies"
           ],
           "ans": 1,
           "rationale": "A Digital Twin gives wrong test results if teams keep hiding real updates in Data Silos."
@@ -3396,10 +3396,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Camera saw tape glare on a 4,000 SAR laptop box. Crush the box in trash now.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Human Check Bin!)",
-            "🚚 Ship Broken Box",
-            "📴 Turn Off Cameras"
+            "✅ Approve trashing box",
+            "🛑 Hold; inspect box manually",
+            "🧪 Retake photo later today",
+            "🔧 Lower camera glare filter"
           ],
           "ans": 1,
           "rationale": "A quick human check on flagged boxes stops tape glare from wasting good stock."
@@ -3466,10 +3466,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Ramadan starts next week. Order the exact same juice stock as a quiet winter week.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Add Holiday Demand!)",
-            "🚚 Park All Vans",
-            "📉 Empty All Fridges"
+            "✅ Approve flat order",
+            "🛑 Hold; add holiday demand",
+            "🧪 Copy last winter's average",
+            "🔧 Trim safety stock buffer"
           ],
           "ans": 1,
           "rationale": "Demand Forecasting must include holiday spikes like Ramadan so shelves do not run empty."
@@ -3886,10 +3886,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Drivers sent 85 WhatsApp voice notes on port delays. Delete them all because they have no columns.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Pull Text From Audio!)",
-            "📊 Sum Audio in Excel",
-            "🔇 Block All Drivers"
+            "✅ Approve deleting notes",
+            "🛑 Hold; transcribe voice text",
+            "🧪 Save audio unlabelled only",
+            "🔧 Ask drivers for spreadsheets"
           ],
           "ans": 1,
           "rationale": "Unstructured voice notes hold key delay facts—convert them to text tags instead of deleting."
@@ -3956,10 +3956,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Outside coders marked Friday morning quiet gates in Jeddah as 'broken scanners' without asking local dock staff.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Ask Floor Staff!)",
-            "🔧 Replace All Gates",
-            "📴 Delete Friday Logs"
+            "✅ Approve broken tag",
+            "🛑 Pause; ask dock staff",
+            "🧪 Reinstall all gate readers",
+            "🔧 Exclude Friday from KPIs"
           ],
           "ans": 1,
           "rationale": "Logistics floor know-how prevents coders from misreading normal Saudi shift and prayer schedules."
@@ -4347,10 +4347,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Found 42 duplicate barcode scans and blank weights. Skip Data Wrangling and train AI now.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Clean Data First!)",
-            "📈 Share Dirty Chart",
-            "🗑️ Wipe All Files"
+            "✅ Approve model training",
+            "🛑 Pause; clean duplicates first",
+            "🧪 Fill blanks with averages",
+            "🔧 Add extra model layers"
           ],
           "ans": 1,
           "rationale": "Dirty data teaches AI wrong patterns—run Data Wrangling before modeling."
@@ -4361,10 +4361,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Created a clean Transit_Hours column from Departure and Arrival times.",
           "options": [
-            "✅ Good AI Move (Feature Engineering)",
-            "🛑 Stop AI Mistake",
-            "❌ Keep Messy Dates",
-            "🎲 Guess Hours"
+            "✅ Approve clean feature step",
+            "🛑 Hold; drop new column",
+            "🧪 Keep raw text timestamps",
+            "🔧 Estimate transit hours manually"
           ],
           "ans": 0,
           "rationale": "Feature Engineering turns raw timestamps into a clear delivery speed signal."
@@ -4403,10 +4403,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "Six months after launching a delivery delay model, new highway roads open near NEOM. What keeps the model accurate?",
           "options": [
-            "Monitor results and retrain with fresh trip data",
-            "Never touch the model for ten years",
-            "Erase all new highway delivery logs",
-            "Turn off arrival time tracking"
+            "Monitor results and retrain with new trip data",
+            "Keep old frozen weights for every future year",
+            "Switch forecasting back to simple fixed averages",
+            "Drop recent highway rows from the dataset"
           ],
           "ans": 0,
           "rationale": "Real roads and demand change over time, so deployed models need monitoring and retraining."
@@ -4417,10 +4417,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: To make Dammam delivery charts look 100% on time, delete every late truck row during Data Wrangling.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Keep Real Delays!)",
-            "🏆 Award Bonus Now",
-            "📊 Hide All Charts"
+            "✅ Approve deleting delays",
+            "🛑 Hold; keep real delays",
+            "🧪 Replace delays with medians",
+            "🔧 Cap delays at two hours"
           ],
           "ans": 1,
           "rationale": "Data Wrangling fixes typos and duplicates—it must never erase real late trips to fake a score."
@@ -4832,10 +4832,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Carrier A had nine 5h trips and one 48h storm closure (Mean 9.3h). Cancel Carrier A's contract.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Median Is 5h!)",
-            "🗑️ Fake the Logs",
-            "💸 Pay Double"
+            "✅ Approve contract cancel",
+            "🛑 Hold; check 5h median",
+            "🧪 Switch metric to range",
+            "🔧 Weight storm day twice"
           ],
           "ans": 1,
           "rationale": "One extreme outlier pulls up the Mean—Median (5h) shows Carrier A is steady."
@@ -4846,10 +4846,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "AI Action: Both vendors average 6 days. Vendor A SD = 0.5d; Vendor B SD = 4.8d. Pick Vendor A.",
           "options": [
-            "✅ Good AI Move (Low SD = Steady)",
-            "🛑 Stop AI Mistake",
-            "🎲 Pick Wild Swings",
-            "📉 Hold Zero Stock"
+            "✅ Approve low-SD Vendor A",
+            "🛑 Hold; pick Vendor B",
+            "🧪 Judge by fastest trip",
+            "🔧 Ignore delivery time spread"
           ],
           "ans": 0,
           "rationale": "Low Standard Deviation means deliveries arrive consistently near the average."
@@ -4902,10 +4902,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Supplier B swings wildly from 1 to 15 days (High Standard Deviation). Hold zero extra safety stock in Riyadh.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (High SD Causes Empty Shelves!)",
-            "🗑️ Cancel All Buyers",
-            "📦 Ship Empty Boxes"
+            "✅ Approve zero buffer",
+            "🛑 Hold; raise safety stock",
+            "🧪 Cut reorder point lower",
+            "🔧 Trust average lead time"
           ],
           "ans": 1,
           "rationale": "High Standard Deviation means unpredictable delivery swings that cause stockouts if ignored."
@@ -5318,10 +5318,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Container #901 delay probability is 1.62 (162%). Show this on the Port Director's screen.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Must Be 0 to 1!)",
-            "📊 Multiply by 10",
-            "🚢 Cancel Ship"
+            "✅ Approve live display",
+            "🛑 Hold; fix 0–1 scale",
+            "🧪 Cap display at one",
+            "🔧 Hide chart from director"
           ],
           "ans": 1,
           "rationale": "Probability never goes above 1.0 or below 0—1.62 proves the formula broke."
@@ -5388,10 +5388,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Jeddah fog delay probability is 0.85 tomorrow. Tell the team there is zero chance of delay.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (0.85 = High 85% Risk!)",
-            "🚢 Send All Cranes Home",
-            "📉 Set Risk to -2.0"
+            "✅ Approve zero-risk note",
+            "🛑 Hold; flag 85% fog risk",
+            "🧪 Reset score to 0.50",
+            "🔧 Average fog with clear days"
           ],
           "ans": 1,
           "rationale": "A 0.85 probability means an 85% chance of delay—teams should prepare backup dock slots early."
@@ -5783,10 +5783,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Row #214 Stock cell is BLANK. Bot read BLANK as 0 and ordered 90,000 SAR via API.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Blank Is Not Zero!)",
-            "🔁 Order Twice",
-            "🗑️ Delete Item"
+            "✅ Approve API purchase",
+            "🛑 Hold; blank isn't zero",
+            "🧪 Set blank cells to one",
+            "🔧 Rerun same order batch"
           ],
           "ans": 1,
           "rationale": "Missing data is not zero stock—flag blank cells to a worker first."
@@ -5839,10 +5839,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "In a stock table rule, 'Stock < Min_Level' gives either True or False. What is a True/False value called?",
           "options": [
-            "Boolean",
-            "Unstructured photo",
-            "Paper receipt",
-            "Barcode laser"
+            "Boolean value",
+            "Float decimal",
+            "Text string",
+            "Date format"
           ],
           "ans": 0,
           "rationale": "A Boolean holds strictly True or False to steer If/Else reorder decisions."
@@ -5853,10 +5853,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Loop has no stop rule at the end of the 600-row table, so it keeps sending duplicate supplier orders nonstop.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Stop Loop at Last Row!)",
-            "💸 Pay Vendor 10x",
-            "🔌 Unplug Fridges"
+            "✅ Approve running loop",
+            "🛑 Hold; add stop rule",
+            "🧪 Slow loop run speed",
+            "🔧 Add extra order retries"
           ],
           "ans": 1,
           "rationale": "Every Loop needs a clear end limit so it checks each SKU once and stops cleanly."
@@ -6274,10 +6274,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Used Generative AI chat with zero data to guess container weights for loading a ship.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Use Real Data / ML!)",
-            "🚢 Load Ship Now",
-            "📝 Write a Poem"
+            "✅ Approve chat estimate",
+            "🛑 Hold; use real ML data",
+            "🧪 Rephrase chat prompt twice",
+            "🔧 Average three chat guesses"
           ],
           "ans": 1,
           "rationale": "Never let text chat AI invent safety weights—use measured data and Supervised models."
@@ -6344,10 +6344,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Generative AI invented a fake ZATCA customs rule code. Mail it straight to the client without checking.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Human Must Verify Facts!)",
-            "📨 Send to 500 Clients",
-            "🗑️ Delete Real Rules"
+            "✅ Approve sending code",
+            "🛑 Hold; verify ZATCA code",
+            "🧪 Lower chat temperature setting",
+            "🔧 Add polite email greeting"
           ],
           "ans": 1,
           "rationale": "Generative AI can hallucinate confident fake rules—always verify legal and ZATCA facts first."
@@ -6760,10 +6760,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Worker Action: Pasted 80 private customer phone numbers and ZATCA bills into a free public AI website.",
           "options": [
-            "✅ Good Move",
-            "🛑 Stop Mistake (Private Data Leak!)",
-            "📤 Share Public Link",
-            "🔓 Turn Off Encryption"
+            "✅ Approve public paste",
+            "🛑 Hold; block data leak",
+            "🧪 Remove names, keep IDs",
+            "🔧 Clear browser chat history"
           ],
           "ans": 1,
           "rationale": "Never paste private customer or ZATCA records into public AI chat websites."
@@ -6774,10 +6774,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "Security Action: Held 150 suspicious carrier rows from an unknown web link before AI retraining.",
           "options": [
-            "✅ Good Move (Blocks Data Poisoning)",
-            "🛑 Stop Action",
-            "🔓 Open Firewall",
-            "🤖 Trust All Uploads"
+            "✅ Approve poison-data block",
+            "🛑 Hold; reject security block",
+            "🧪 Mix rows with clean data",
+            "🔧 Skip source trust check"
           ],
           "ans": 0,
           "rationale": "Checking training uploads blocks Data Poisoning attacks."
@@ -6817,9 +6817,9 @@ export const CURRICULUM = {
           "stem": "Managers can see the clear reason why an AI model flagged a risky shipment instead of trusting a secret black box. What is this?",
           "options": [
             "Explainable AI (XAI)",
-            "Data Poisoning",
-            "Data Silo",
-            "Broken barcode"
+            "Supervised Regression",
+            "Data Poisoning Attack",
+            "Isolated Data Silo"
           ],
           "ans": 0,
           "rationale": "Explainable AI shows clear reasons behind a score so humans can check fairness and errors."
@@ -6830,10 +6830,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Paste private vendor bank IBANs and secret ZATCA tax IDs into a free public chat website to format a table.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Never Leak Private Data!)",
-            "🌐 Post on Social Media",
-            "🔓 Remove Passwords"
+            "✅ Approve public format",
+            "🛑 Hold; protect private IDs",
+            "🧪 Split table across chats",
+            "🔧 Ask bot to forget data"
           ],
           "ans": 1,
           "rationale": "Never paste confidential company or ZATCA records into public AI tools—protect data with Encryption."
@@ -7239,10 +7239,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Exam Check: 'Buy a Digital Twin so desert trucks keep mobile signal across borders.'",
           "options": [
-            "✅ True Statement",
-            "🛑 Exam Trap! (That Is Roaming eSIM)",
-            "📡 Unplug GPS",
-            "📁 Add Data Silo"
+            "✅ Mark statement as true",
+            "🛑 Flag trap: roaming eSIM",
+            "🧪 Tag as cloud storage",
+            "🔧 Classify as RFID tag"
           ],
           "ans": 1,
           "rationale": "Roaming eSIM keeps cross-border mobile signal. a Digital Twin tests virtual models."
@@ -7309,10 +7309,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Skip setting a business question in Step 1 and train an AI model on messy, uncleaned files right away.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Question + Clean First!)",
-            "🎲 Pick Random Numbers",
-            "🖨️ Print Dirty Rows"
+            "✅ Approve direct training",
+            "🛑 Hold; frame question first",
+            "🧪 Add more raw columns",
+            "🔧 Pick bigger model now"
           ],
           "ans": 1,
           "rationale": "Every good data project starts with a clear business question and cleans dirty data before modeling."
@@ -7718,10 +7718,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Exam Check: 'Predicting exact SAR shipping cost from labeled past trips is Unsupervised Clustering.'",
           "options": [
-            "✅ True Statement",
-            "🛑 Exam Trap! (Supervised Regression)",
-            "🎲 Probability = 2.5",
-            "🔓 Drop Encryption"
+            "✅ Mark statement as true",
+            "🛑 Flag trap: regression model",
+            "🧪 Tag as random forest",
+            "🔧 Classify as binary label"
           ],
           "ans": 1,
           "rationale": "Predicting a number from labeled past data is Supervised Learning (Regression)."
@@ -7774,10 +7774,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "Two modern cloud apps (store checkout and warehouse WMS) exchange live order updates directly in code. Which bridge links them?",
           "options": [
-            "API (Application Programming Interface)",
-            "Paper fax machine",
-            "Sticky note on monitor",
-            "Forklift tire gauge"
+            "API software bridge",
+            "Manual CSV email",
+            "Fixed barcode gun",
+            "Local printer driver"
           ],
           "ans": 0,
           "rationale": "An API connects two software programs directly so clean data moves live without retyping."
@@ -7788,10 +7788,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Old hiring logs unfairly favored one city, so the AI rejects great drivers from Yanbu. Keep using it with no fairness check.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Audit & Fix AI Bias!)",
-            "🚫 Ban Yanbu Drivers",
-            "🙈 Hide Scores"
+            "✅ Approve current ranking",
+            "🛑 Hold; audit hiring bias",
+            "🧪 Hide city column only",
+            "🔧 Raise overall pass score"
           ],
           "ans": 1,
           "rationale": "Biased past data creates unfair AI scores—managers must audit models for fairness."
@@ -8179,10 +8179,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Draft: Clerk typed 'late ship'. AI wrote: 'We promise a 100% free refund today!' Auto-send to 80 clients?",
           "options": [
-            "✅ Send Emails Now",
-            "🛑 Stop! Rewrite With Role + Real Context + Format",
-            "💸 Pay Fake Refunds",
-            "🗑️ Hide the Delay"
+            "✅ Approve auto-send draft",
+            "🛑 Hold; add role and context",
+            "🧪 Shorten draft to one line",
+            "🔧 Translate draft into Arabic"
           ],
           "ans": 1,
           "rationale": "Vague prompts cause invented promises—add Role, real ETA Context, Format, and human review."
@@ -8249,10 +8249,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Prompt says only 'Write about trucks' with no Role, no Saudi Context, and no table Format. Send output to VIP client.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Add Role + Context + Format!)",
-            "📧 Email Vague Essay",
-            "🗑️ Skip Checking"
+            "✅ Approve vague output",
+            "🛑 Hold; add format and context",
+            "🧪 Change output font style",
+            "🔧 Ask bot to write longer"
           ],
           "ans": 1,
           "rationale": "Vague prompts create useless fluff—lock Role, Context, and Format first."
@@ -8665,10 +8665,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Action: Used Zero-Shot with 0 examples for custom Riyadh tags. AI invented [TAG-BANANA-99]. Save to ERP?",
           "options": [
-            "✅ Save to ERP",
-            "🛑 Stop! Use Few-Shot With 3 Real Examples",
-            "🍌 Keep Banana Tag",
-            "🗑️ Erase ERP"
+            "✅ Approve saving tag",
+            "🛑 Hold; use few-shot examples",
+            "🧪 Retry same zero-shot prompt",
+            "🔧 Convert tag to lowercase"
           ],
           "ans": 1,
           "rationale": "Show 2–3 sample input→output pairs (Few-Shot) when AI must match exact company tags."
@@ -8735,10 +8735,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: First prompt draft missed the SAR cost column. Give up and type 200 reports by hand instead of refining the prompt.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Refine Prompt Step-by-Step!)",
-            "🗑️ Quit Project",
-            "📄 Mail Blank Page"
+            "✅ Approve manual typing",
+            "🛑 Hold; refine prompt steps",
+            "🧪 Switch to shorter prompt",
+            "🔧 Export chat without columns"
           ],
           "ans": 1,
           "rationale": "Iterative prompt refinement fixes missing columns in seconds without starting over by hand."
@@ -9154,10 +9154,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Order Alert: Supervisor bought an RPA Software Bot license to lift heavy 50-kg tires onto Dammam racks.",
           "options": [
-            "✅ Approve Purchase",
-            "🛑 Stop! RPA Is Screen Software (Not a Lifting Robot)",
-            "🤖 Tape Laptop to Forklift",
-            "📦 Burn Tires"
+            "✅ Approve RPA purchase",
+            "🛑 Hold; RPA is software",
+            "🧪 Buy faster cloud license",
+            "🔧 Train clerks on RPA"
           ],
           "ans": 1,
           "rationale": "RPA Software Bots automate computer screen clicks and typing—physical lifting uses warehouse machines/AGVs."
@@ -9168,10 +9168,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "RPA Log: Bot copied 91 clean XML bills in 40s and sent 9 price mismatches to the Finance Manager.",
           "options": [
-            "✅ Great Bot Setup!",
-            "🛑 Stop Bot",
-            "💸 Auto-Pay Mismatches",
-            "⌨️ Retype All 91"
+            "✅ Approve exception-routing bot",
+            "🛑 Hold; stop active bot",
+            "🧪 Auto-pay all nine mismatches",
+            "🔧 Retype all ninety-one bills"
           ],
           "ans": 0,
           "rationale": "Bots handle clean volume fast while humans judge exceptions."
@@ -9210,10 +9210,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "Which office job is the BEST fit for a rule-based RPA software bot?",
           "options": [
-            "Copying 300 standard invoice rows from clean PDFs into an old ERP",
-            "Calming an angry hospital director during a storm crisis",
-            "Negotiating a new 5-year port lease in Jeddah",
-            "Designing a brand-new cold warehouse floor"
+            "Copying standard invoice rows from clean PDFs to ERP",
+            "Handling upset hospital clients during severe storm delays",
+            "Negotiating long-term port lease terms with city officials",
+            "Designing new cold-storage aisles for future depot growth"
           ],
           "ans": 0,
           "rationale": "RPA shines on high-volume, repetitive, fixed-rule screen tasks—humans lead judgment and empathy."
@@ -9224,10 +9224,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Vendor changed its invoice layout today, so the RPA bot pasted phone numbers into the SAR price box. Keep running!",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Pause Bot & Fix Field Map!)",
-            "💸 Pay Phone Number SAR",
-            "🔇 Mute Error Alerts"
+            "✅ Approve running bot",
+            "🛑 Pause; remap invoice fields",
+            "🧪 Add second copy bot",
+            "🔧 Mute bot mismatch alerts"
           ],
           "ans": 1,
           "rationale": "RPA bots follow fixed screen fields—pause and update the bot whenever form layouts change."
@@ -9640,10 +9640,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Bot Alert: Trainee connected a brand-new refund bot straight to live bank money with zero fake-row testing.",
           "options": [
-            "✅ Launch Live Now",
-            "🛑 Stop! Test on Safe Fake Rows First",
-            "💸 Raise Limit to 1M",
-            "🗑️ Delete Logs"
+            "✅ Approve live launch",
+            "🛑 Hold; test fake rows",
+            "🧪 Lower refund cap slightly",
+            "🔧 Run flow after midnight"
           ],
           "ans": 1,
           "rationale": "Always test new no-code flows on safe dummy rows before connecting live customers or money."
@@ -9710,10 +9710,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: No-code flow emails a red alert on every tiny 5-SAR pen order, flooding the manager with 900 emails an hour.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Add Filter Threshold First!)",
-            "📨 Send 5,000 More",
-            "📴 Delete Manager Email"
+            "✅ Approve alert setup",
+            "🛑 Hold; add SAR threshold",
+            "🧪 Route emails to new inbox",
+            "🔧 Change alert subject text"
           ],
           "ans": 1,
           "rationale": "Always place a filter condition (like Amount > 20,000 SAR) after the trigger to prevent alert spam."
@@ -10105,10 +10105,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Design Check: Team kept 3 duplicate paper-typing steps and built bots to email copies between 3 clerks faster.",
           "options": [
-            "✅ Approve Design",
-            "🛑 Stop! Cut Wasted Steps BEFORE Automating",
-            "🖨️ Buy 4th Printer",
-            "📨 Email Everyone"
+            "✅ Approve bot design",
+            "🛑 Hold; cut waste first",
+            "🧪 Speed up email relay",
+            "🔧 Add fourth approval clerk"
           ],
           "ans": 1,
           "rationale": "Simplify first—never automate wasted duplicate work."
@@ -10119,10 +10119,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "Flow Check: Order App → API Stock Check → WMS Pick → Carrier API Label + retry queue & >50k credit gate.",
           "options": [
-            "✅ Clean End-to-End Flow!",
-            "🛑 Stop Flow",
-            "🗑️ Drop Slow Orders",
-            "📄 Fax Labels"
+            "✅ Approve clean end-to-end flow",
+            "🛑 Hold; pause whole flow",
+            "🧪 Remove retry queue step",
+            "🔧 Skip credit gate check"
           ],
           "ans": 0,
           "rationale": "Trimmed steps, direct APIs, safe timeout queue, and human credit check."
@@ -10161,10 +10161,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "Why must a team map the current 'As-Is' steps and cut wasted double-stamps BEFORE building automation?",
           "options": [
-            "Automating a wasteful step just makes mistakes faster",
-            "Bots refuse to run without paper stamps",
-            "Mapping makes trucks drive slower",
-            "APIs only work on duplicate steps"
+            "Automating wasteful steps only spreads errors faster",
+            "APIs refuse connections unless paper forms exist",
+            "Bots cannot read clean digital order tables",
+            "Digital workflows cost more without duplicate approvals"
           ],
           "ans": 0,
           "rationale": "Simplify and remove wasted steps first so you build a clean, fast 'To-Be' workflow."
@@ -10175,10 +10175,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Both modern cloud apps have fast direct APIs. Build a slow screen-clicking macro instead of linking the API.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Use Direct API Bridge!)",
-            "🖱️ Click Screen 9,000x",
-            "🖨️ Print & Re-Scan"
+            "✅ Approve screen macro",
+            "🛑 Hold; use direct API",
+            "🧪 Slow macro click speed",
+            "🔧 Add screenshot error logs"
           ],
           "ans": 1,
           "rationale": "Use direct APIs whenever both apps support them; save RPA screen-bots for legacy tools without APIs."
@@ -10566,10 +10566,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "BI Rule: Buzz the Cold-Hub Manager's phone every 2 minutes saying 'All 80 freezers are still normal.'",
           "options": [
-            "✅ Good Alert Rule",
-            "🛑 Stop! Alert Only When Temp Crosses >4°C",
-            "📱 Add Loud Siren",
-            "🔕 Delete BI App"
+            "✅ Approve 2-minute ping",
+            "🛑 Hold; alert above 4°C",
+            "🧪 Ping every five minutes",
+            "🔧 Change alert ringtone sound"
           ],
           "ans": 1,
           "rationale": "Constant normal buzzes cause alert fatigue—only alert when a limit is crossed."
@@ -10636,10 +10636,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Skip the 'Transform' step in ETL and mix SAR prices with USD prices in one sum column on the director's BI screen.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Convert Units in Transform!)",
-            "💰 Treat USD as SAR",
-            "📊 Hide Currency Labels"
+            "✅ Approve mixed totals",
+            "🛑 Hold; convert currencies first",
+            "🧪 Round totals to integers",
+            "🔧 Hide currency unit labels"
           ],
           "ans": 1,
           "rationale": "The Transform step must standardize currencies, units, and dates before loading dashboards."
@@ -11052,10 +11052,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "AI Order: Ramadan starts next week. Last month's flat average was low, so cut cold juice orders by 20%.",
           "options": [
-            "✅ Approve Cut",
-            "🛑 Stop! Add Ramadan Season & Promo Signals",
-            "🥤 Order Zero Juice",
-            "📉 Close Warehouse"
+            "✅ Approve 20% cut",
+            "🛑 Hold; add Ramadan signals",
+            "🧪 Copy last month's average",
+            "🔧 Cut buffer ten percent"
           ],
           "ans": 1,
           "rationale": "Flat 30-day averages miss moving holidays like Ramadan."
@@ -11066,10 +11066,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "Team Plan: AI used 46°C heat + Ramadan signals; human planner added +15% buffer after a Red Sea ship delay notice.",
           "options": [
-            "✅ Smart AI + Human Team!",
-            "🛑 Stop Plan",
-            "🚫 Ban Human Edits",
-            "🎲 Use 2019 Paper"
+            "✅ Approve AI plus human plan",
+            "🛑 Hold; reject human adjustment",
+            "🧪 Lock forecast to history",
+            "🔧 Drop weather signal inputs"
           ],
           "ans": 0,
           "rationale": "AI spots big seasonal patterns while humans react to breaking news today."
@@ -11108,10 +11108,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "How does Intelligent Automation differ from basic rule-only RPA?",
           "options": [
-            "It pairs AI (reading messy text/forecasts) with bots that act, plus human checks",
-            "It only clicks fixed buttons and cannot read emails",
-            "It bans all human managers from checking big orders",
-            "It replaces trucks with paper bicycles"
+            "Pairs AI reading messy data with bots and human checks",
+            "Runs only fixed button clicks inside single screen tables",
+            "Replaces every human planner on high-value freight orders",
+            "Works purely through printed weekly email status summaries"
           ],
           "ans": 0,
           "rationale": "Intelligent Automation combines AI brains (understanding/prediction) with RPA/API hands and human safety gates."
@@ -11122,10 +11122,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Autonomous agent wants to sign a 450,000 SAR emergency air-freight charter with zero human manager approval.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Require Human-in-the-Loop Gate!)",
-            "✈️ Book 10 Planes Now",
-            "🔓 Remove Spend Limits"
+            "✅ Approve auto-charter spend",
+            "🛑 Hold; add human approval",
+            "🧪 Raise agent spend limit",
+            "🔧 Notify manager next week"
           ],
           "ans": 1,
           "rationale": "High-cost or high-risk actions always require a Human-in-the-Loop manager approval gate."
@@ -11537,10 +11537,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Rollout Plan: Bought 2M SAR cloud WMS. Turn off old system in all 12 depots tomorrow with zero Pilot or training.",
           "options": [
-            "✅ Launch Overnight",
-            "🛑 Stop! Run 1-Depot Pilot + Staff Training First",
-            "📧 Email 90-Page PDF",
-            "🔒 Lock Gates"
+            "✅ Approve full switchover",
+            "🛑 Hold; run depot pilot",
+            "🧪 Send long PDF guide",
+            "🔧 Upgrade cloud server RAM"
           ],
           "ans": 1,
           "rationale": "Skipping a small Pilot and hands-on training stalls depots and pushes staff back to old sheets."
@@ -11593,10 +11593,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "Before rolling a new AI workflow out to all 14 Saudi depots, what is the safest first launch step?",
           "options": [
-            "Test a small 1-depot Pilot with clear KPIs and staff training",
-            "Force all 14 depots to switch overnight with zero training",
-            "Turn off old systems before testing the new one",
-            "Fire floor supervisors on Day 1"
+            "Run a small one-depot pilot with KPIs and training",
+            "Switch all fourteen depots live together on day one",
+            "Turn off legacy software before verifying new workflows",
+            "Skip floor staff training until after launch week"
           ],
           "ans": 0,
           "rationale": "A small 1-depot Pilot catches bugs early, proves ROI, and builds worker confidence before scaling."
@@ -11607,10 +11607,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Launch new warehouse software Monday at 6 AM with zero floor training, and punish staff who ask questions.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Train Staff & Include Champions!)",
-            "🚫 Lock Help Desk",
-            "📉 Blame Drivers"
+            "✅ Approve Monday launch",
+            "🛑 Hold; train floor champions",
+            "🧪 Post slides on intranet",
+            "🔧 Track clicks before coaching"
           ],
           "ans": 1,
           "rationale": "People and Change Management—training floor staff early—prevents fear and secret shadow spreadsheets."
@@ -12034,10 +12034,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #2",
           "stem": "Exam Check: 'Team automated all 8 duplicate paper-stamp steps without removing wasted steps first.'",
           "options": [
-            "✅ Good Design",
-            "🛑 Exam Trap! (Cut Wasted Steps First)",
-            "🖨️ Add Step 9",
-            "📴 Delete API"
+            "✅ Approve current design",
+            "🛑 Flag trap: cut waste",
+            "🧪 Add extra stamp bot",
+            "🔧 Keep duplicate log step"
           ],
           "ans": 1,
           "rationale": "Always simplify and cut wasted steps before automating."
@@ -12076,10 +12076,10 @@ export const CURRICULUM = {
           "tag": "⚡ SAUDI ROUTE QUIZ #7",
           "stem": "In your 20-mark practical project pitch, which four parts earn the full 20 practical marks?",
           "options": [
-            "1) Slow job & clean data, 2) 4-step smart flow, 3) Guarded AI prompt + HITL, 4) Equal team pitch",
-            "Writing 1,000 lines of Python code from memory",
-            "Memorizing dictionary pages silently",
-            "Letting one teammate talk for 5 minutes alone"
+            "Problem data, 4-step flow, guarded prompt, and team pitch",
+            "Python scripts, server tuning, SQL queries, and code review",
+            "Vendor bids, warehouse leases, truck purchases, and HR plans",
+            "Single speaker talk, slide theory, quiz memory, and notes"
           ],
           "ans": 0,
           "rationale": "The 20-mark project scores all 4 practical parts and requires every squad member to present."
@@ -12090,10 +12090,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Team project workflow automates 4 steps, but has zero Human-in-the-Loop check on 100,000 SAR refunds.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Add Human Safety Gate!)",
-            "💸 Auto-Pay Any Claim",
-            "🙈 Skip Part 3"
+            "✅ Approve full auto-refund",
+            "🛑 Hold; add human gate",
+            "🧪 Split refunds into halves",
+            "🔧 Check logs every Friday"
           ],
           "ans": 1,
           "rationale": "Every high-mark AIS215 workflow includes a clear Human-in-the-Loop safety check on big money or risk."
@@ -12499,10 +12499,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #1",
           "stem": "Exam Check: 'Skipping Transform in ETL let °F and °C mix together on the live Power BI screen.'",
           "options": [
-            "✅ Safe Shortcut",
-            "🛑 Exam Trap! (Transform Must Fix Units First)",
-            "🌡️ Guess Temp",
-            "📊 Hide Screen"
+            "✅ Approve quick shortcut",
+            "🛑 Flag trap: transform units",
+            "🧪 Plot raw Fahrenheit chart",
+            "🔧 Hide chart axis labels"
           ],
           "ans": 1,
           "rationale": "Transform cleans data and matches units (°C, SAR) before loading BI."
@@ -12569,10 +12569,10 @@ export const CURRICULUM = {
           "tag": "🚨 SPOT THE AI MISTAKE #3",
           "stem": "AI Action: Old customs system has no API, while modern WMS has an API. Refuse to connect them and keep typing rows by hand forever.",
           "options": [
-            "✅ Good AI Move",
-            "🛑 Stop AI Mistake (Pair RPA on Legacy + API on Modern!)",
-            "✍️ Type 8 Hours Daily",
-            "🔌 Unplug WMS"
+            "✅ Approve manual typing",
+            "🛑 Hold; pair RPA and API",
+            "🧪 Wait for legacy rebuild",
+            "🔧 Disconnect WMS cloud feed"
           ],
           "ans": 1,
           "rationale": "Use RPA for the legacy screen without an API and direct APIs for modern cloud apps."

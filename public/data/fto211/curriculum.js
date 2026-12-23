@@ -1617,9 +1617,9 @@ export const CURRICULUM = {
           "stem": "What does \"freight\" mean in logistics?",
           "options": [
             "Commercial goods moved for business",
-            "A passenger bus ticket",
-            "A warehouse office desk",
-            "A factory staff lunch"
+            "Paid passenger travel across cities",
+            "Empty containers stored at depots",
+            "Staff commutes inside port gates"
           ],
           "ans": 0,
           "rationale": "Freight refers strictly to goods transported commercially."
@@ -1630,10 +1630,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 14–20) • CLOs 1.1 • ROUND #2",
           "stem": "Which item is part of freight infrastructure?",
           "options": [
-            "Printed sales brochures",
+            "Reefer trailers and cargo vans",
             "Highways, ports, and rail tracks",
-            "Driver break room chairs",
-            "Company logo stickers"
+            "TMS dashboards and GPS trackers",
+            "Dock supervisors and truck drivers"
           ],
           "ans": 1,
           "rationale": "Infrastructure covers the fixed paths and terminals used by vehicles."
@@ -1644,10 +1644,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 14–20) • CLOs 1.1 • ROUND #3",
           "stem": "Why do freight systems need IT control systems like TMS?",
           "options": [
-            "To repaint truck doors weekly",
-            "To replace highway asphalt",
+            "To replace customs duty rules online",
+            "To waive axle weight limits on roads",
             "To track loads and spot delays early",
-            "To print employee birthday cards"
+            "To skip physical cargo checks at docks"
           ],
           "ans": 2,
           "rationale": "IT systems give visibility and coordination across the trip."
@@ -1658,9 +1658,9 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 14–20) • CLOs 1.1 • ROUND #4",
           "stem": "Najd Dates spoiling during a 5-hour gate wait shows:",
           "options": [
-            "Dates never need cooling",
-            "Trucks should skip bookings",
-            "Ports do not affect food quality",
+            "Reefer trucks need no port bookings",
+            "Fast driving fixes all gate delays",
+            "Cold cargo stays safe in dock queues",
             "One weak link breaks the whole system"
           ],
           "ans": 3,
@@ -1673,9 +1673,9 @@ export const CURRICULUM = {
           "stem": "Which vision plan grows Saudi Arabia as a global freight hub?",
           "options": [
             "Saudi Vision 2030",
-            "Old paper filing plan",
-            "Zero-export rule",
-            "Manual ledger system"
+            "GCC Customs Union",
+            "Local Port Tariff",
+            "Inland Rail Quota"
           ],
           "ans": 0,
           "rationale": "Vision 2030 invests heavily in ports, rail, and logistics zones."
@@ -1686,10 +1686,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 14–20) • CLOs 1.1 • ROUND #6",
           "stem": "Who operates the vehicles and handles cargo at terminals?",
           "options": [
-            "Unrelated office guests",
+            "External customs duty auditors",
             "Trained drivers and operations staff",
-            "Retail shop shoppers",
-            "External bank tellers"
+            "Retail buyers at destination shops",
+            "Insurance brokers at head offices"
           ],
           "ans": 1,
           "rationale": "People are the fifth vital component of every freight system."
@@ -2117,10 +2117,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3 • ROUND #2",
           "stem": "Which document MUST ride with hazmat chemicals?",
           "options": [
-            "Supermarket coupon",
-            "Hotel booking slip",
+            "Certificate of Origin (COO)",
+            "Standard Delivery Slip (POD)",
             "Safety Data Sheet (SDS)",
-            "Bus timetable"
+            "Commercial Price List (INV)"
           ],
           "ans": 2,
           "rationale": "SDS sheets instruct responders on chemical hazards."
@@ -2131,9 +2131,9 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3 • ROUND #3",
           "stem": "When should you choose LTL instead of FTL?",
           "options": [
-            "When filling a whole 26-pallet truck",
-            "When moving 10,000 tons of ore",
-            "When renting a cargo ship",
+            "When filling a 26-pallet trailer",
+            "When booking a whole 40ft container",
+            "When moving bulk ore by rail car",
             "When shipping only 2–4 pallets"
           ],
           "ans": 3,
@@ -2146,9 +2146,9 @@ export const CURRICULUM = {
           "stem": "What is a \"reefer\" container?",
           "options": [
             "A temperature-controlled refrigerated box",
-            "An open steel flat rack",
-            "A wooden fruit crate",
-            "A passenger bus roof box"
+            "An open steel flat-rack platform",
+            "A sealed dry cargo steel container",
+            "A bulk hopper container for grain"
           ],
           "ans": 0,
           "rationale": "Reefers maintain exact cold or frozen temperatures."
@@ -2173,10 +2173,10 @@ export const CURRICULUM = {
           "tag": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3 • ROUND #6",
           "stem": "Why must hazmat NEVER travel beside food pallets?",
           "options": [
-            "Food melts metal drums",
-            "Trucks drive slower with bread",
+            "Food weight damages steel chemical drums",
+            "Hazmat pallets need cooler reefer airflow",
             "Toxic leaks contaminate food and break law",
-            "It uses more GPS battery"
+            "Mixed loads cancel commercial invoice codes"
           ],
           "ans": 2,
           "rationale": "Food safety laws strictly forbid chemical cross-contamination."
@@ -2590,10 +2590,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3 • ROUND #1",
           "stem": "When cargo demand rises above available trucks, freight rates:",
           "options": [
-            "Drop to zero",
-            "Stay frozen forever",
+            "Drop slowly",
+            "Stay unchanged",
             "Increase sharply",
-            "Become tax refunds"
+            "Convert to demurrage"
           ],
           "ans": 2,
           "rationale": "Scarce capacity pushes market prices upward."
@@ -2604,9 +2604,9 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3 • ROUND #2",
           "stem": "A truck driving goods from Jeddah to Riyadh is a:",
           "options": [
-            "International sea flow",
-            "Air export flow",
-            "Free trade zone tariff",
+            "Ocean import",
+            "Air export",
+            "Bonded transit",
             "Domestic flow"
           ],
           "ans": 3,
@@ -2632,10 +2632,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3 • ROUND #4",
           "stem": "What is a \"backhaul\" trip?",
           "options": [
-            "An empty trailer waiting idle",
-            "Paid cargo carried on a truck returning home",
-            "A broken truck tow fee",
-            "An ocean import tax"
+            "Empty trailer parked at a depot",
+            "Paid cargo moved on the return trip",
+            "Extra fee charged for dock waiting",
+            "Short local hop inside one city"
           ],
           "ans": 1,
           "rationale": "Backhauls turn empty return miles into revenue."
@@ -2646,10 +2646,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3 • ROUND #5",
           "stem": "Why does the \"Riyadh Season\" tighten truck supply?",
           "options": [
-            "Highways close permanently",
-            "Ships dock in central Riyadh",
-            "Many event loads arrive in one city at once",
-            "Buyers stop ordering food"
+            "Major highways close for three months",
+            "Sea imports shift to inland air hubs",
+            "Many event loads arrive in one city",
+            "Truckers drop annual contract rates"
           ],
           "ans": 2,
           "rationale": "Event surges spike inbound demand rapidly."
@@ -3059,9 +3059,9 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3 • ROUND #1",
           "stem": "Why do carriers add a Fuel Surcharge to freight bills?",
           "options": [
-            "To reward late deliveries",
-            "To cancel cargo insurance",
-            "To avoid weighing pallets",
+            "To pay driver overtime on peak routes",
+            "To cover port storage past free days",
+            "To fund annual truck lease insurance",
             "To cover sudden fuel price rises fairly"
           ],
           "ans": 3,
@@ -3074,9 +3074,9 @@ export const CURRICULUM = {
           "stem": "Stricter driver rest-hour laws usually cause:",
           "options": [
             "Safer roads but tighter daily truck supply",
-            "Unlimited 20-hour drives",
-            "Zero need for planning",
-            "Lower safety standards"
+            "Faster transit times and lower spot rates",
+            "Longer non-stop legs across Saudi highways",
+            "Higher pallet weights on standard trailers"
           ],
           "ans": 0,
           "rationale": "Rest rules protect lives while limiting hours per driver."
@@ -3087,10 +3087,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3 • ROUND #3",
           "stem": "A new import tariff on foreign goods often pushes buyers to:",
           "options": [
-            "Ban all local factories",
+            "Switch from sea to express air",
             "Check local domestic suppliers too",
-            "Skip commercial invoices",
-            "Destroy existing ports"
+            "Ship cargo under an EXW invoice",
+            "Drop all safety checks on imports"
           ],
           "ans": 1,
           "rationale": "Tariffs raise foreign landed cost, making local supply attractive."
@@ -3101,10 +3101,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3 • ROUND #4",
           "stem": "What penalty hits an overloaded truck at highway scales?",
           "options": [
-            "Free fuel voucher",
-            "Priority fast lane",
+            "Small fuel rebate and express clearance",
+            "Higher contract rate and faster routing",
             "Heavy fines and mandatory offload delay",
-            "Tax exemption card"
+            "Extra port free days and duty waiver"
           ],
           "ans": 2,
           "rationale": "Weight compliance prevents road damage and brake failures."
@@ -3115,9 +3115,9 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3 • ROUND #5",
           "stem": "Which shock happens at a closed canal or storm-hit port?",
           "options": [
-            "Instant next-hour air speed",
-            "Free ocean containers",
-            "Lower demand everywhere",
+            "Shorter lead times and lower fuel charges",
+            "Stable weekly schedules and excess capacity",
+            "Lower port fees and relaxed customs checks",
             "Longer transit times and higher global rates"
           ],
           "ans": 3,
@@ -3129,10 +3129,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3 • ROUND #6",
           "stem": "Why does fuel matter even more in road freight than sea freight?",
           "options": [
-            "Ships carry far more tons per liter of fuel",
-            "Trucks never burn fuel",
-            "Ships fly above clouds",
-            "Roads have zero friction"
+            "Ships carry far more tons per liter",
+            "Trucks haul heavier loads per trip leg",
+            "Ships avoid all port fuel surcharges",
+            "Roads cost less per container moved"
           ],
           "ans": 0,
           "rationale": "Ocean ships achieve huge fuel efficiency per ton-km."
@@ -3556,8 +3556,8 @@ export const CURRICULUM = {
           "options": [
             "Air freight",
             "Sea freight",
-            "Road vans",
-            "Motorbikes"
+            "Road trucks",
+            "Rail wagons"
           ],
           "ans": 1,
           "rationale": "Ocean ships unlock unmatched economies of scale."
@@ -3568,10 +3568,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3 • ROUND #3",
           "stem": "Why is Air freight rarely used for sand, gravel, or cement?",
           "options": [
-            "Planes are too fast for sand",
-            "Airports forbid building work",
-            "Price per kg is far higher than the cargo value",
-            "Gravity stops flying"
+            "Airports cannot store loose bulk loads",
+            "Air transit is too slow for cement",
+            "Price per kg exceeds the cargo value",
+            "Cargo planes lack customs clearance"
           ],
           "ans": 2,
           "rationale": "High air rates only fit urgent or high-value cargo."
@@ -3582,9 +3582,9 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3 • ROUND #4",
           "stem": "What is a key advantage of Rail over Road for heavy bulk?",
           "options": [
-            "Reaches every house garage",
-            "Faster than jet aircraft",
-            "Needs zero tracks",
+            "Direct door-to-door urban truck drop",
+            "Faster speed than express air cargo",
+            "Zero loading needed at port yards",
             "Lower fuel cost and CO2 per ton-km"
           ],
           "ans": 3,
@@ -3596,10 +3596,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3 • ROUND #5",
           "stem": "A major weakness of Sea freight is:",
           "options": [
-            "Slow transit time and port weather delays",
-            "Tiny cargo capacity",
-            "Highest cost per kg",
-            "No container support"
+            "Slow transit time and port delays",
+            "Tiny volume capacity per vessel",
+            "Highest freight price per kilogram",
+            "Limited access to standard containers"
           ],
           "ans": 0,
           "rationale": "Ocean voyages take weeks and face congestion risks."
@@ -4009,10 +4009,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #1",
           "stem": "What is the MAIN difference between Intermodal and Multimodal?",
           "options": [
-            "Color of the steel container",
+            "Type of steel container used on board",
             "Number of transport contracts (many vs. one)",
-            "Only air uses multimodal",
-            "Sea cannot carry containers"
+            "Kind of customs duty paid at borders",
+            "Maximum pallet weight allowed per truck"
           ],
           "ans": 1,
           "rationale": "Intermodal = separate contracts; Multimodal = one single contract."
@@ -4023,10 +4023,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #2",
           "stem": "Who takes end-to-end responsibility under Multimodal transport?",
           "options": [
-            "No one",
-            "Only the port security guard",
+            "Each separate road and sea carrier",
+            "The origin factory packing supervisor",
             "One Multimodal Transport Operator (MTO)",
-            "Final retail shopper"
+            "The destination customs tariff officer"
           ],
           "ans": 2,
           "rationale": "One MTO simplifies claims, billing, and tracking."
@@ -4037,9 +4037,9 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #3",
           "stem": "Why do sealed containers cut damage during mode switches?",
           "options": [
-            "Cardboard gets harder on ships",
-            "Rain stops over ports",
-            "Boxes vanish in transit",
+            "Shippers unpack goods at every terminal",
+            "Drivers inspect every carton on highways",
+            "Customs opens seals before each leg",
             "Cargo stays untouched inside the steel box"
           ],
           "ans": 3,
@@ -4053,8 +4053,8 @@ export const CURRICULUM = {
           "options": [
             "Rail to port + Sea ship",
             "Air to port + Small vans",
-            "Bikes to dock + Jet",
-            "Helicopter + Dump truck"
+            "Road to port + Air jet",
+            "Vans to hub + Charter air"
           ],
           "ans": 0,
           "rationale": "Rail + Sea delivers massive volume at low cost and emissions."
@@ -4065,10 +4065,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #5",
           "stem": "An advantage of Intermodal for a large experienced shipper is:",
           "options": [
-            "Zero coordination needed",
-            "Ability to negotiate the best carrier rate on each leg",
-            "No port cranes required",
-            "Instant customs waiver"
+            "Use one single invoice for every carrier",
+            "Pick the best carrier rate on each leg",
+            "Skip container seals at rail transfers",
+            "Shift full transit risk to the port"
           ],
           "ans": 1,
           "rationale": "Experienced teams can optimize price carrier by carrier."
@@ -4079,10 +4079,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #6",
           "stem": "Which factor is MOST critical when shipping fragile medical scanners?",
           "options": [
-            "Slowest possible speed",
-            "Open flatbed rain exposure",
+            "Lowest unit rate per cubic meter",
+            "Longest free storage days at port",
             "Reliability and low handling damage",
-            "Zero packaging"
+            "Largest bulk vessel cargo capacity"
           ],
           "ans": 2,
           "rationale": "High-value fragile tech needs safe, predictable handling."
@@ -4093,9 +4093,9 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #7",
           "stem": "(L06) Which key lesson point covers: \"Weigh Cost, Speed, Reliability, Cargo Value, Fragility/Hazmat, and Environmental Impact.\"?",
           "options": [
-            "Intermodal Transport",
-            "Multimodal Transport",
-            "Why Sealed Boxes Save Time",
+            "Intermodal Transport Rules",
+            "Multimodal Transport Rules",
+            "Sealed Container Benefits",
             "6 Mode Selection Factors"
           ],
           "ans": 3,
@@ -4107,10 +4107,10 @@ export const CURRICULUM = {
           "tag": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3 • ROUND #8",
           "stem": "(L06) Which key lesson point covers: \"One sealed container moves across ship → rail → truck WITHOUT unpacking goods, using separate contracts per carrier.\"?",
           "options": [
-            "Intermodal Transport",
+            "Intermodal Transport Rules",
             "6 Mode Selection Factors",
-            "Multimodal Transport",
-            "Why Sealed Boxes Save Time"
+            "Multimodal Transport Rules",
+            "Sealed Container Benefits"
           ],
           "ans": 0,
           "rationale": "One sealed container moves across ship → rail → truck WITHOUT unpacking goods, using separate contracts per carrier. Example: Buyer signs ocean + rail + truck deals separately."
@@ -4122,9 +4122,9 @@ export const CURRICULUM = {
           "stem": "(L06) Which key lesson point covers: \"Multiple modes move under ONE single contract (Single B/L) and ONE responsible operator (MTO).\"?",
           "options": [
             "6 Mode Selection Factors",
-            "Multimodal Transport",
-            "Intermodal Transport",
-            "Why Sealed Boxes Save Time"
+            "Multimodal Transport Rules",
+            "Intermodal Transport Rules",
+            "Sealed Container Benefits"
           ],
           "ans": 1,
           "rationale": "Multiple modes move under ONE single contract (Single B/L) and ONE responsible operator (MTO). Example: One freight forwarder owns Jeddah-to-Riyadh end-to-end."
@@ -4136,9 +4136,9 @@ export const CURRICULUM = {
           "stem": "(L06) Which key lesson point covers: \"Moving the container instead of loose cartons slashes damage, theft, and port transfer hours.\"?",
           "options": [
             "6 Mode Selection Factors",
-            "Intermodal Transport",
-            "Why Sealed Boxes Save Time",
-            "Multimodal Transport"
+            "Intermodal Transport Rules",
+            "Sealed Container Benefits",
+            "Multimodal Transport Rules"
           ],
           "ans": 2,
           "rationale": "Moving the container instead of loose cartons slashes damage, theft, and port transfer hours. Example: Jubail pellets stay sealed door-to-door."
@@ -4496,10 +4496,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3 • ROUND #1",
           "stem": "What is the main goal of route optimization?",
           "options": [
-            "Add extra random turns",
-            "Avoid using pallets",
-            "Minimize distance, fuel, and late deliveries",
-            "Deliver after shops close"
+            "Max out idle waiting at dock doors",
+            "Ship every order by express air jet",
+            "Cut distance, fuel, and late deliveries",
+            "Hold extra stock inside every trailer"
           ],
           "ans": 2,
           "rationale": "Smart routing saves time, money, and emissions."
@@ -4510,9 +4510,9 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3 • ROUND #2",
           "stem": "Grouping 40 loose boxes onto 1 wrapped base is called:",
           "options": [
-            "Customs valuation",
-            "Spot quoting",
-            "Fuel surcharging",
+            "Cross-docking (direct transfer)",
+            "Customs clearance (duty filing)",
+            "Spot pricing (daily rate quote)",
             "Load unitization (palletizing)"
           ],
           "ans": 3,
@@ -4525,9 +4525,9 @@ export const CURRICULUM = {
           "stem": "Which stop should be loaded LAST near the truck rear door?",
           "options": [
             "Stop #1 (first delivery)",
-            "Last delivery of the day",
-            "Tomorrow morning load",
-            "Broken damaged cartons"
+            "Stop #4 (final delivery)",
+            "Stop #3 (third delivery)",
+            "Stop #2 (second delivery)"
           ],
           "ans": 0,
           "rationale": "LIFO loading cuts re-handling at every stop."
@@ -4538,10 +4538,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3 • ROUND #4",
           "stem": "When should cargo ship as break-bulk instead of in a container?",
           "options": [
-            "When it fits in a shoebox",
-            "When it is too huge/awkward for a 40ft box",
-            "When shipping 10 shirts",
-            "When using bike couriers"
+            "Cargo fitting inside 20ft dry boxes",
+            "Cargo too huge for a 40ft container",
+            "Twenty stacked standard Euro pallets",
+            "Small urgent parcels for city vans"
           ],
           "ans": 1,
           "rationale": "Oversized turbines and beams move as break-bulk."
@@ -4552,10 +4552,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3 • ROUND #5",
           "stem": "A supermarket delivery window of 06:00–08:00 AM means:",
           "options": [
-            "Driver chooses any midnight hour",
-            "Store closes for 2 days",
-            "Truck must arrive and unload inside that slot",
-            "Pallet wrap is optional"
+            "Truck loads cargo at origin before 08:00",
+            "Customs clears papers during those hours",
+            "Truck arrives and unloads in that slot",
+            "Driver takes mandatory rest at the dock"
           ],
           "ans": 2,
           "rationale": "Missed windows trigger rejection or re-delivery fees."
@@ -4566,9 +4566,9 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3 • ROUND #6",
           "stem": "Which container holds roughly 20–21 Euro pallets?",
           "options": [
-            "5ft office box",
-            "Small suitcase",
-            "20ft holds ~10 only",
+            "20ft standard container",
+            "Small 3-ton city van",
+            "Standard 10ft mini box",
             "40ft standard container"
           ],
           "ans": 3,
@@ -4983,10 +4983,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #1",
           "stem": "What is the key hallmark of cross-docking?",
           "options": [
-            "Holding goods 9 months in racks",
-            "Selling goods on the dock",
-            "Repainting pallets",
-            "Zero or minimal storage between inbound and outbound"
+            "Long-term storage in high-bay racking",
+            "Final retail packing inside port offices",
+            "Weekly customs audits on parked trailers",
+            "Little or no storage between dock doors"
           ],
           "ans": 3,
           "rationale": "Cross-docking transfers cargo directly across the terminal."
@@ -4998,9 +4998,9 @@ export const CURRICULUM = {
           "stem": "Which product fits cross-docking BEST?",
           "options": [
             "Fresh daily supermarket milk & bread",
-            "Slow-selling antique furniture",
-            "5-year reserve spare motors",
-            "Next-winter snow coats"
+            "Slow-selling antique home furniture",
+            "Reserve spare motors held two years",
+            "Seasonal winter coats stored off-peak"
           ],
           "ans": 0,
           "rationale": "Perishable fast-movers gain most from zero storage delay."
@@ -5011,10 +5011,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #3",
           "stem": "What IT tool keeps inbound and outbound cross-docking synced?",
           "options": [
-            "Paper sticky notes in wind",
+            "Monthly sales charts + paper ledgers",
             "ASN barcode labels + WMS/GPS ETA",
-            "Guessing arrival hours",
-            "Unlabeled cardboard"
+            "Spot quote sheets + fuel invoices",
+            "Customs tariffs + HS code tables"
           ],
           "ans": 1,
           "rationale": "Advance shipping notices allow instant sorting on arrival."
@@ -5025,10 +5025,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #4",
           "stem": "Which cost drops MOST under cross-docking?",
           "options": [
-            "Highway fuel price",
-            "Air ticket tax",
+            "Highway diesel and toll charges",
+            "Ocean freight and marine duty",
             "Storage rent and put-away labor",
-            "Truck tire rubber"
+            "Truck lease and driver insurance"
           ],
           "ans": 2,
           "rationale": "Skipping racks eliminates double handling and huge floor space."
@@ -5039,10 +5039,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #5",
           "stem": "A major risk if an inbound cross-dock truck runs 3 hours late is:",
           "options": [
-            "Extra free warehouse space",
-            "Faster unloading speed",
-            "Zero customer impact",
-            "Outbound trucks wait idle and miss store windows"
+            "Pallet wrap loses strength on cold floors",
+            "Customs cancels the domestic invoice code",
+            "WMS deletes all barcode label records",
+            "Outbound trucks wait idle and miss slots"
           ],
           "ans": 3,
           "rationale": "Tight sync means late arrivals cascade to outbound vans."
@@ -5054,9 +5054,9 @@ export const CURRICULUM = {
           "stem": "Where should slow-moving seasonal stock go instead?",
           "options": [
             "Standard racked storage warehouse",
-            "Cross-dock fast lane",
-            "Open parking lot",
-            "Loading ramp edge"
+            "High-speed cross-dock sort lane",
+            "Port quay gate holding zone",
+            "Inbound truck unloading apron"
           ],
           "ans": 0,
           "rationale": "Long-term slow stock clogs fast cross-dock doors."
@@ -5067,10 +5067,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #7",
           "stem": "(L08) Which key lesson point covers: \"Inbound trucks unload onto one side, staff sort by store, and outbound trucks leave hours later with ZERO rack storage.\"?",
           "options": [
-            "Best Cargo Fit",
+            "Best Cargo Fit Rules",
             "How Cross-Docking Works",
-            "Poor Cargo Fit",
-            "Timing & IT Synchronization"
+            "Poor Cargo Fit Rules",
+            "Timing & IT Syncing"
           ],
           "ans": 1,
           "rationale": "Inbound trucks unload onto one side, staff sort by store, and outbound trucks leave hours later with ZERO rack storage. Example: Fresh produce cleared in 3 hours."
@@ -5082,9 +5082,9 @@ export const CURRICULUM = {
           "stem": "(L08) Which key lesson point covers: \"Works best for fast-moving, high-volume, predictable, or perishable goods.\"?",
           "options": [
             "How Cross-Docking Works",
-            "Poor Cargo Fit",
-            "Best Cargo Fit",
-            "Timing & IT Synchronization"
+            "Poor Cargo Fit Rules",
+            "Best Cargo Fit Rules",
+            "Timing & IT Syncing"
           ],
           "ans": 2,
           "rationale": "Works best for fast-moving, high-volume, predictable, or perishable goods. Example: Supermarket milk, bread, and e-commerce parcels."
@@ -5096,9 +5096,9 @@ export const CURRICULUM = {
           "stem": "(L08) Which key lesson point covers: \"Slow-selling seasonal items needing months of storage belong in normal racking — NOT cross-docking.\"?",
           "options": [
             "How Cross-Docking Works",
-            "Best Cargo Fit",
-            "Timing & IT Synchronization",
-            "Poor Cargo Fit"
+            "Best Cargo Fit Rules",
+            "Timing & IT Syncing",
+            "Poor Cargo Fit Rules"
           ],
           "ans": 3,
           "rationale": "Slow-selling seasonal items needing months of storage belong in normal racking — NOT cross-docking. Example: Winter jackets in July."
@@ -5109,10 +5109,10 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3 • ROUND #10",
           "stem": "(L08) Which key lesson point covers: \"Cross-docking fails if inbound trucks run 4 hours late without WMS/ASN barcode labels.\"?",
           "options": [
-            "Timing & IT Synchronization",
+            "Timing & IT Syncing",
             "How Cross-Docking Works",
-            "Best Cargo Fit",
-            "Poor Cargo Fit"
+            "Best Cargo Fit Rules",
+            "Poor Cargo Fit Rules"
           ],
           "ans": 0,
           "rationale": "Cross-docking fails if inbound trucks run 4 hours late without WMS/ASN barcode labels. Example: Pre-labeled pallets move dock-to-dock nonstop."
@@ -5470,10 +5470,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1 • ROUND #1",
           "stem": "What is the PRIMARY job of GPS tracking in freight?",
           "options": [
-            "Show live vehicle location, speed, and route",
-            "Replace truck engines",
-            "Clear customs duty",
-            "Print cardboard labels"
+            "Show live vehicle location and route",
+            "Calculate import duty and VAT totals",
+            "Issue signed Bills of Lading online",
+            "Schedule annual truck lease renewals"
           ],
           "ans": 0,
           "rationale": "GPS provides real-time geographic visibility."
@@ -5484,10 +5484,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1 • ROUND #2",
           "stem": "Which software plans loads, picks carriers, and audits freight bills?",
           "options": [
-            "Photo editor app",
-            "TMS (Transportation Management System)",
-            "Music player",
-            "Basic calculator only"
+            "WMS (Warehouse Bin Software)",
+            "TMS (Transport Management App)",
+            "ERP (Payroll & HR Software)",
+            "GPS (Map Location Receiver)"
           ],
           "ans": 1,
           "rationale": "TMS connects planning, execution, and billing."
@@ -5498,10 +5498,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1 • ROUND #3",
           "stem": "Preventive fleet maintenance mainly aims to:",
           "options": [
-            "Wait until engines explode",
-            "Cancel driver breaks",
-            "Fix wear BEFORE highway breakdowns hit",
-            "Lower container walls"
+            "Repair trucks only after road failures",
+            "Extend driver hours past legal limits",
+            "Fix wear before highway breakdowns hit",
+            "Replace GPS trackers on every journey"
           ],
           "ans": 2,
           "rationale": "Scheduled servicing cuts emergency downtime and risk."
@@ -5527,9 +5527,9 @@ export const CURRICULUM = {
           "stem": "What does \"line haul\" describe?",
           "options": [
             "Long intercity trip between major hubs",
-            "Walking inside an office",
-            "Last 50m hand carry",
-            "Loading a ship crane"
+            "Final urban drop to a buyer doorstep",
+            "Short forklift move inside one depot",
+            "Port crane lift from ship to quay"
           ],
           "ans": 0,
           "rationale": "Line haul moves bulk volume between hub cities."
@@ -5540,10 +5540,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1 • ROUND #6",
           "stem": "Why is calling drivers constantly worse than GPS tracking?",
           "options": [
-            "GPS costs more per call",
+            "Higher diesel burn and heavy tire wear",
             "Unsafe distraction and slow manual updates",
-            "Phones measure tire tread",
-            "Drivers prefer zero breaks"
+            "Missed customs codes on export forms",
+            "Lower pallet count on each trailer"
           ],
           "ans": 1,
           "rationale": "Automated GPS gives accurate data hands-free."
@@ -5554,10 +5554,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1 • ROUND #7",
           "stem": "(L09) Which key lesson point covers: \"Live GPS shows truck location, speed, harsh braking, and reefer temperature every minute.\"?",
           "options": [
-            "Transportation Management System (TMS)",
+            "TMS Load & Cost Software",
             "Fleet Maintenance & Safety",
             "GPS & Telematics Tracking",
-            "Line Haul Visibility"
+            "Line Haul Hub Visibility"
           ],
           "ans": 2,
           "rationale": "Live GPS shows truck location, speed, harsh braking, and reefer temperature every minute. Example: Instant alert if a truck leaves its route."
@@ -5570,8 +5570,8 @@ export const CURRICULUM = {
           "options": [
             "GPS & Telematics Tracking",
             "Fleet Maintenance & Safety",
-            "Line Haul Visibility",
-            "Transportation Management System (TMS)"
+            "Line Haul Hub Visibility",
+            "TMS Load & Cost Software"
           ],
           "ans": 3,
           "rationale": "TMS software plans loads, picks carriers, tracks milestones, and audits invoices in one screen. Example: Cuts manual Excel errors by 80%."
@@ -5584,8 +5584,8 @@ export const CURRICULUM = {
           "options": [
             "Fleet Maintenance & Safety",
             "GPS & Telematics Tracking",
-            "Transportation Management System (TMS)",
-            "Line Haul Visibility"
+            "TMS Load & Cost Software",
+            "Line Haul Hub Visibility"
           ],
           "ans": 0,
           "rationale": "Preventive service schedules keep brakes, tires, and oil fresh BEFORE breakdowns strand cargo. Example: Tire checks every 10,000 km."
@@ -5597,8 +5597,8 @@ export const CURRICULUM = {
           "stem": "(L09) Which key lesson point covers: \"Long intercity legs (e.\"?",
           "options": [
             "GPS & Telematics Tracking",
-            "Line Haul Visibility",
-            "Transportation Management System (TMS)",
+            "Line Haul Hub Visibility",
+            "TMS Load & Cost Software",
             "Fleet Maintenance & Safety"
           ],
           "ans": 1,
@@ -5951,10 +5951,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #1",
           "stem": "What does \"Management by Exception\" mean in a Control Tower?",
           "options": [
-            "Check zero trucks all day",
-            "Focus fast on red delays/faults while normal loads run green",
-            "Ignore temp alarms",
-            "Call every green driver hourly"
+            "Call every on-time truck each half hour",
+            "Act fast on red delays while green runs",
+            "Pause normal orders until all delays clear",
+            "Review only monthly paper summary logs"
           ],
           "ans": 1,
           "rationale": "Attention goes strictly where risk or delay appears."
@@ -5965,10 +5965,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #2",
           "stem": "An order arrives ON TIME but missing 3 cartons. OTIF = ?",
           "options": [
-            "YES (100% OTIF)",
-            "Double OTIF",
+            "YES (passes OTIF)",
+            "NO (fails On-Time)",
             "NO (fails In-Full)",
-            "Bonus score"
+            "HOLD (needs audit)"
           ],
           "ans": 2,
           "rationale": "OTIF requires BOTH On-Time AND In-Full."
@@ -5979,10 +5979,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #3",
           "stem": "What makes a Logistics Control Tower better than isolated Excel sheets?",
           "options": [
-            "Pretty printed wallpaper",
-            "Hides customer delays",
-            "Uses slower manual fax",
-            "Live end-to-end data from all carriers on one screen"
+            "Static weekly reports sent by email files",
+            "Separate carrier portals checked by phone",
+            "Manual paper logs kept at each warehouse",
+            "Live end-to-end carrier data on one screen"
           ],
           "ans": 3,
           "rationale": "Live integrated feeds enable instant action."
@@ -5993,10 +5993,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #4",
           "stem": "Which KPI set gives a balanced view of freight health?",
           "options": [
-            "OTIF + Cost/km + Damage % + CO2",
-            "Truck paint color only",
-            "Fastest speed only",
-            "Driver birthday count"
+            "OTIF + Cost/km + Damage + CO2",
+            "Truck speed + Fuel bill only",
+            "Empty trips + Dock age only",
+            "Driver count + Gate tax only"
           ],
           "ans": 0,
           "rationale": "Balanced KPIs stop winning one metric by breaking another."
@@ -6007,10 +6007,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #5",
           "stem": "If 90% arrive On-Time and 90% In-Full, estimated OTIF is around:",
           "options": [
-            "180%",
+            "90% (same rate)",
             "81% (0.90 × 0.90)",
-            "100%",
-            "99%"
+            "95% (avg score)",
+            "85% (low bound)"
           ],
           "ans": 1,
           "rationale": "Combined dual-condition probability multiplies both rates."
@@ -6021,10 +6021,10 @@ export const CURRICULUM = {
           "tag": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1 • ROUND #6",
           "stem": "Why is fixing red alerts BEFORE the buyer calls powerful?",
           "options": [
-            "Hides real data",
-            "Slows down warehouse",
+            "Eliminates the need for insurance",
+            "Replaces signed POD checks at docks",
             "Builds trust and prevents penalties",
-            "Raises claim cost"
+            "Lowers port tariff rates directly"
           ],
           "ans": 2,
           "rationale": "Proactive communication protects long-term contracts."
@@ -6452,10 +6452,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 14–57) • ROUND #2",
           "stem": "Which freight flow pays ZERO import customs duty?",
           "options": [
-            "China → Dammam",
-            "UK → Riyadh",
-            "USA → Jeddah",
-            "Domestic Jeddah → Riyadh"
+            "China → Dammam (sea)",
+            "UK → Riyadh (air)",
+            "USA → Jeddah (sea)",
+            "Jeddah → Riyadh (road)"
           ],
           "ans": 3,
           "rationale": "No border crossed = domestic flow."
@@ -6467,9 +6467,9 @@ export const CURRICULUM = {
           "stem": "Intermodal differs from Multimodal because Intermodal uses:",
           "options": [
             "Separate contracts per carrier",
-            "Only airplanes",
-            "No containers",
-            "Zero trucks"
+            "One single contract (MTO)",
+            "Loose bulk cargo only",
+            "Domestic road trips only"
           ],
           "ans": 0,
           "rationale": "Separate contracts define Intermodal."
@@ -6480,10 +6480,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 14–57) • ROUND #4",
           "stem": "Fuel surcharges help carriers manage:",
           "options": [
-            "Box tape colors",
+            "Monthly truck lease payments",
             "Unpredictable diesel price swings",
-            "Office rent",
-            "Holiday emails"
+            "Annual office rent invoices",
+            "Fixed port gate access fees"
           ],
           "ans": 1,
           "rationale": "Surcharges float with fuel cost."
@@ -6508,9 +6508,9 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 14–57) • ROUND #6",
           "stem": "Which tool tracks trucks live to prevent late surprises?",
           "options": [
-            "Paper postcard",
-            "Wall calendar",
-            "Fax sheet",
+            "Manual log",
+            "Paper POD",
+            "Spot sheet",
             "GPS + TMS"
           ],
           "ans": 3,
@@ -6925,9 +6925,9 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 4–5 (pp. 58–85) • ROUND #1",
           "stem": "Which pallets sit right at the trailer rear door under LIFO?",
           "options": [
+            "Stop #2",
+            "Stop #3",
             "Stop #4",
-            "Returned empties",
-            "Broken skids",
             "Stop #1"
           ],
           "ans": 3,
@@ -6940,9 +6940,9 @@ export const CURRICULUM = {
           "stem": "Best cargo for cross-docking?",
           "options": [
             "Fast daily perishables & parcels",
-            "Slow spare parts held 2 years",
-            "Heavy concrete slabs",
-            "Seasonal heaters in May"
+            "Slow spare parts held two years",
+            "Heavy concrete blocks for storage",
+            "Seasonal stock held for winter"
           ],
           "ans": 0,
           "rationale": "Cross-docking eliminates rack dwell time."
@@ -6953,10 +6953,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 4–5 (pp. 58–85) • ROUND #3",
           "stem": "Which tool tracks live reefer temperature on Highway 40?",
           "options": [
-            "Paper invoice",
+            "TMS invoice audit tool",
             "GPS + IoT sensor telematics",
-            "Wooden pallet",
-            "Wheel nut"
+            "ASN barcode dock scanner",
+            "Paper packing list sheet"
           ],
           "ans": 1,
           "rationale": "Telematics stream real-time location and temperature."
@@ -6981,9 +6981,9 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 2 — Units 4–5 (pp. 58–85) • ROUND #5",
           "stem": "Why do Control Towers use Management by Exception?",
           "options": [
-            "To ignore late shipments",
-            "To print more spreadsheets",
-            "To slow dock crews",
+            "To track every green truck hourly",
+            "To export extra daily Excel logs",
+            "To delay alerts until next week",
             "To act fast on the few red delays"
           ],
           "ans": 3,
@@ -6996,9 +6996,9 @@ export const CURRICULUM = {
           "stem": "Unitizing loose cartons onto pallets mainly saves:",
           "options": [
             "Forklift load/unload time & damage",
-            "Diesel pump price",
-            "Import tariff rate",
-            "Customs forms"
+            "Diesel cost per highway kilometer",
+            "Import customs duty at seaports",
+            "Container detention past free days"
           ],
           "ans": 0,
           "rationale": "One pallet replaces dozens of manual lifts."
@@ -7413,9 +7413,9 @@ export const CURRICULUM = {
           "stem": "Which document is contract, receipt, AND proof of ownership for sea freight?",
           "options": [
             "Bill of Lading (B/L)",
-            "Packing List",
-            "Fuel receipt",
-            "Gate pass"
+            "Packing List sheet",
+            "Commercial Invoice",
+            "Certificate of Origin"
           ],
           "ans": 0,
           "rationale": "An original Sea B/L conveys title to the cargo."
@@ -7426,10 +7426,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "Why is the HS Code critical on a Commercial Invoice?",
           "options": [
-            "It gives driver phone number",
-            "Customs uses it to set exact duty rates",
-            "It colors container doors",
-            "It counts truck tires"
+            "Carriers use it to book ship berths",
+            "Customs uses it to set exact duty",
+            "Drivers use it to pick road routes",
+            "Buyers use it to track live trucks"
           ],
           "ans": 1,
           "rationale": "HS Codes classify traded items globally."
@@ -7454,9 +7454,9 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #4",
           "stem": "What is the air cargo equivalent of a sea Bill of Lading?",
           "options": [
-            "Truck fuel ticket",
-            "Shelf barcode",
-            "Store receipt",
+            "Packing List (PL)",
+            "Dock Receipt (DR)",
+            "Delivery Note (POD)",
             "Air Waybill (AWB)"
           ],
           "ans": 3,
@@ -7469,9 +7469,9 @@ export const CURRICULUM = {
           "stem": "Port fees charged when a cleared or uncleared container sits past free days:",
           "options": [
             "Demurrage / storage fees",
-            "Backhaul bonus",
-            "Early rebate",
-            "Fuel discount"
+            "Backhaul discount credit",
+            "Fuel surcharge rebate",
+            "Contract volume bonus"
           ],
           "ans": 0,
           "rationale": "Slow docs trigger expensive daily port fees."
@@ -7482,10 +7482,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #6",
           "stem": "If Invoice says 100 boxes and Packing List says 80, customs will:",
           "options": [
-            "Ship 20 free boxes",
+            "Release cargo with zero duty fee",
             "Hold the container for inspection",
-            "Waive all duty",
-            "Approve in 1 minute"
+            "Apply a small backhaul discount",
+            "Shift risk back to the origin"
           ],
           "ans": 1,
           "rationale": "Mismatched documents always raise compliance flags."
@@ -7496,9 +7496,9 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "(L11) Which key lesson point covers: \"Sea B/L acts as contract, receipt, and proof of ownership; air uses a non-negotiable Air Waybill (AWB).\"?",
           "options": [
-            "Commercial Invoice",
-            "Packing List",
-            "Bill of Lading (B/L) & AWB",
+            "Commercial Invoice Form",
+            "Packing List Details",
+            "Bill of Lading & AWB",
             "3-Way Document Match"
           ],
           "ans": 2,
@@ -7510,10 +7510,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "(L11) Which key lesson point covers: \"Shows seller, buyer, item description, HS Code, quantity, currency, and total value for customs duty.\"?",
           "options": [
-            "Bill of Lading (B/L) & AWB",
-            "Packing List",
+            "Bill of Lading & AWB",
+            "Packing List Details",
             "3-Way Document Match",
-            "Commercial Invoice"
+            "Commercial Invoice Form"
           ],
           "ans": 3,
           "rationale": "Shows seller, buyer, item description, HS Code, quantity, currency, and total value for customs duty. Example: ZATCA calculates duty from this value."
@@ -7524,9 +7524,9 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #9",
           "stem": "(L11) Which key lesson point covers: \"Details carton count, gross/net weight, dimensions, and container seal — no prices.\"?",
           "options": [
-            "Packing List",
-            "Bill of Lading (B/L) & AWB",
-            "Commercial Invoice",
+            "Packing List Details",
+            "Bill of Lading & AWB",
+            "Commercial Invoice Form",
             "3-Way Document Match"
           ],
           "ans": 0,
@@ -7538,10 +7538,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1 • ROUND #10",
           "stem": "(L11) Which key lesson point covers: \"B/L, Invoice, and Packing List must match 100% on weight, SKU count, and container number before ship arrival.\"?",
           "options": [
-            "Bill of Lading (B/L) & AWB",
+            "Bill of Lading & AWB",
             "3-Way Document Match",
-            "Commercial Invoice",
-            "Packing List"
+            "Commercial Invoice Form",
+            "Packing List Details"
           ],
           "ans": 1,
           "rationale": "B/L, Invoice, and Packing List must match 100% on weight, SKU count, and container number before ship arrival. Example: Zero port demurrage delay."
@@ -7881,10 +7881,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Which Incoterm puts the MOST responsibility on the seller?",
           "options": [
-            "EXW (Ex Works)",
+            "EXW (Ex Works factory)",
             "DDP (Delivered Duty Paid)",
-            "FOB",
-            "FCA"
+            "FOB (Free On Board sea)",
+            "FCA (Free Carrier hub)"
           ],
           "ans": 1,
           "rationale": "Under DDP the seller handles freight, duties, and delivery."
@@ -7895,10 +7895,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1 • ROUND #2",
           "stem": "Which Incoterm puts the MOST responsibility on the buyer?",
           "options": [
-            "DDP",
-            "CIF",
+            "DDP (Duty Paid)",
+            "CIF (Sea Cover)",
             "EXW (Ex Works)",
-            "DAP"
+            "DAP (At Place)"
           ],
           "ans": 2,
           "rationale": "Buyer picks up at seller gate and handles export + import."
@@ -7909,10 +7909,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1 • ROUND #3",
           "stem": "Under CIF Jeddah, WHERE does cargo risk shift to the buyer?",
           "options": [
-            "At Jeddah warehouse door",
-            "Inside buyer shop",
-            "Never shifts",
-            "On board the ship at origin port"
+            "Inside buyer shop at Jeddah",
+            "At Jeddah port customs gate",
+            "At seller factory yard door",
+            "On board ship at origin port"
           ],
           "ans": 3,
           "rationale": "Cost goes to Jeddah, but risk transfers at origin loading."
@@ -7937,10 +7937,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1 • ROUND #5",
           "stem": "What unlocks lower/zero duty inside a Free Trade Area (e.g., GCC)?",
           "options": [
-            "Plain sticker",
+            "Signed clean Packing List",
             "Valid Certificate of Origin",
-            "High freight quote",
-            "Extra pallets"
+            "Basic All-Risk Cargo Policy",
+            "Prepaid ocean Bill of Lading"
           ],
           "ans": 1,
           "rationale": "Origin proof confirms qualifying member-country manufacture."
@@ -8397,9 +8397,9 @@ export const CURRICULUM = {
           "stem": "Carriers charge whichever is HIGHER between actual weight and:",
           "options": [
             "Volumetric (dimensional) weight",
-            "Box barcode count",
-            "Driver body weight",
-            "Pallet color code"
+            "Net product carton weight",
+            "Container empty tare weight",
+            "Average fleet pallet weight"
           ],
           "ans": 0,
           "rationale": "Bulky light cargo consumes scarce cargo space."
@@ -8424,10 +8424,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1 • ROUND #5",
           "stem": "Adding more paid trips per month lowers:",
           "options": [
-            "Fuel price per liter",
-            "Import tariff rate",
+            "Fuel cost per liter",
+            "Variable cost per km",
             "Fixed cost per trip",
-            "Highway length"
+            "Import tariff rate"
           ],
           "ans": 2,
           "rationale": "Fixed costs spread across more trips reduce unit cost."
@@ -8452,10 +8452,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1 • ROUND #7",
           "stem": "(L13) Which key lesson point covers: \"Truck lease, insurance, road permit, and office admin stay fixed whether a truck runs 0 or 5,000 km.\"?",
           "options": [
-            "Fixed Costs (Do Not Move with Km)",
-            "Variable Costs (Move with Every Km)",
+            "Fixed Costs (Stay Constant)",
+            "Variable Costs (Per Km)",
             "Overhead & Hidden Fees",
-            "Actual vs. Volumetric Weight"
+            "Actual vs. Volume Weight"
           ],
           "ans": 0,
           "rationale": "Truck lease, insurance, road permit, and office admin stay fixed whether a truck runs 0 or 5,000 km. Example: Monthly truck lease = 6,000 SAR."
@@ -8466,10 +8466,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1 • ROUND #8",
           "stem": "(L13) Which key lesson point covers: \"Diesel fuel, tires, highway tolls, and per-trip driver pay rise directly with distance.\"?",
           "options": [
-            "Fixed Costs (Do Not Move with Km)",
-            "Variable Costs (Move with Every Km)",
+            "Fixed Costs (Stay Constant)",
+            "Variable Costs (Per Km)",
             "Overhead & Hidden Fees",
-            "Actual vs. Volumetric Weight"
+            "Actual vs. Volume Weight"
           ],
           "ans": 1,
           "rationale": "Diesel fuel, tires, highway tolls, and per-trip driver pay rise directly with distance. Example: 4 SAR per km driven."
@@ -8480,10 +8480,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1 • ROUND #9",
           "stem": "(L13) Which key lesson point covers: \"Do not forget demurrage, detention, pallet wrap, loading labor, and idle wait fees.\"?",
           "options": [
-            "Fixed Costs (Do Not Move with Km)",
-            "Variable Costs (Move with Every Km)",
+            "Fixed Costs (Stay Constant)",
+            "Variable Costs (Per Km)",
             "Overhead & Hidden Fees",
-            "Actual vs. Volumetric Weight"
+            "Actual vs. Volume Weight"
           ],
           "ans": 2,
           "rationale": "Do not forget demurrage, detention, pallet wrap, loading labor, and idle wait fees. Example: 3 hrs gate wait adds hidden cost."
@@ -8494,10 +8494,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1 • ROUND #10",
           "stem": "(L13) Which key lesson point covers: \"Carriers charge whichever is HIGHER: actual kg or volumetric kg (L×W×H cm ÷ divisor).\"?",
           "options": [
-            "Fixed Costs (Do Not Move with Km)",
-            "Variable Costs (Move with Every Km)",
+            "Fixed Costs (Stay Constant)",
+            "Variable Costs (Per Km)",
             "Overhead & Hidden Fees",
-            "Actual vs. Volumetric Weight"
+            "Actual vs. Volume Weight"
           ],
           "ans": 3,
           "rationale": "Carriers charge whichever is HIGHER: actual kg or volumetric kg (L×W×H cm ÷ divisor). Example: Light pillows pay volumetric weight."
@@ -8855,9 +8855,9 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1 • ROUND #1",
           "stem": "Adding 15% profit on top of exact trip cost is:",
           "options": [
-            "Free giveaway",
-            "Demurrage billing",
-            "Quota fee",
+            "Value-Based pricing",
+            "Market-Rate pricing",
+            "Spot-Bid quoting",
             "Cost-Plus pricing"
           ],
           "ans": 3,
@@ -8870,9 +8870,9 @@ export const CURRICULUM = {
           "stem": "Which pricing fits an urgent 5 kg jet engine part saving millions?",
           "options": [
             "Value-Based pricing",
-            "Scrap discount rate",
-            "Zero margin",
-            "Bulk gravel tariff"
+            "Cost-Plus pricing",
+            "Market-Rate pricing",
+            "Volume-Tier pricing"
           ],
           "ans": 0,
           "rationale": "Value-Based captures the worth of speed and uptime."
@@ -8897,10 +8897,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1 • ROUND #4",
           "stem": "Why do carriers offer small volume discounts to big clients?",
           "options": [
-            "To lose money faster",
-            "To skip maintenance",
-            "Guaranteed steady loads cut empty idle costs",
-            "To ban contracts"
+            "Big clients pay higher spot rates",
+            "Volume deals remove driver rest limits",
+            "Guaranteed steady loads cut idle costs",
+            "Large orders cancel all fuel surcharges"
           ],
           "ans": 2,
           "rationale": "Predictable volume boosts fleet utilization."
@@ -8911,9 +8911,9 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1 • ROUND #5",
           "stem": "Matching rival rates on a standard crowded lane is:",
           "options": [
-            "Value-Based pricing",
-            "Tariff evasion",
-            "Flat random guess",
+            "Value-Based premium pricing",
+            "Cost-Plus fixed pricing",
+            "Peak-Season spot pricing",
             "Market / Competitive pricing"
           ],
           "ans": 3,
@@ -8925,10 +8925,10 @@ export const CURRICULUM = {
           "tag": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1 • ROUND #6",
           "stem": "What must EVERY freight quote stay above over the long run?",
           "options": [
-            "Total break-even cost (Fixed + Variable)",
-            "Zero SAR",
-            "Fuel price alone",
-            "Driver tips"
+            "Total break-even cost (Fixed + Var)",
+            "Monthly truck fuel cost alone",
+            "Average port demurrage charge",
+            "One-way highway toll fee total"
           ],
           "ans": 0,
           "rationale": "Quoting below total cost guarantees bankruptcy."
@@ -9324,10 +9324,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1 • ROUND #1",
           "stem": "What is a freight Contingency Plan?",
           "options": [
-            "A pre-built Plan B ready before disruption hits",
-            "Crossing fingers for good luck",
-            "Skipping vehicle checks",
-            "Deleting GPS alerts"
+            "A pre-built Plan B before disruption",
+            "A daily report sent after deliveries",
+            "A spot quote requested during storms",
+            "A claim form filed after cargo loss"
           ],
           "ans": 0,
           "rationale": "Preparation cuts panic and downtime when crises strike."
@@ -9338,10 +9338,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1 • ROUND #2",
           "stem": "Relying on ONE single carrier for 100% of hospital cargo creates:",
           "options": [
-            "Zero operational risk",
-            "A dangerous Single Point of Failure",
-            "Automatic lower duty",
-            "Infinite truck supply"
+            "A lower contract fuel surcharge",
+            "A risky Single Point of Failure",
+            "A faster customs release record",
+            "A stronger backup carrier network"
           ],
           "ans": 1,
           "rationale": "Multi-carrier backup prevents total shutdown."
@@ -9352,10 +9352,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1 • ROUND #3",
           "stem": "What comes FIRST during a zero-visibility desert sandstorm?",
           "options": [
-            "Driving faster to beat the wind",
-            "Turning off hazard lights",
-            "Driver safety — pull off and park safely",
-            "Opening reefer doors"
+            "Slow down in the left lane",
+            "Keep driving to beat the storm",
+            "Pull off road and park safely",
+            "Stop inside the active road lane"
           ],
           "ans": 2,
           "rationale": "Safety of human life always beats ETA targets."
@@ -9366,10 +9366,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1 • ROUND #4",
           "stem": "Why test backup routes BEFORE an emergency?",
           "options": [
-            "To waste Tuesday afternoon",
-            "To double fuel bills",
-            "To confuse drivers",
-            "To verify phone numbers, costs, and cold room limits"
+            "To double regular weekly diesel bills",
+            "To replace primary carrier contracts",
+            "To bypass customs inspections online",
+            "To verify contacts, costs, and limits"
           ],
           "ans": 3,
           "rationale": "Unverified plans often fail under real crisis pressure."
@@ -9381,9 +9381,9 @@ export const CURRICULUM = {
           "stem": "A backup diesel generator for a pharma depot mitigates:",
           "options": [
             "Power outage cold-chain failure",
-            "Missing HS Code error",
-            "High import quota",
-            "Wrong font on invoice"
+            "Highway tire blowout delay",
+            "Missing HS code customs hold",
+            "Sudden import quota restriction"
           ],
           "ans": 0,
           "rationale": "Generators protect temperature-sensitive stock."
@@ -9394,10 +9394,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1 • ROUND #6",
           "stem": "How fast should ops notify buyers when a major delay strikes?",
           "options": [
-            "Next month after invoice",
-            "Immediately with updated realistic ETA",
-            "Only if sued",
-            "Never"
+            "At end of the shift day",
+            "Immediately with realistic ETA",
+            "Only after the truck arrives",
+            "Next week with the invoice"
           ],
           "ans": 1,
           "rationale": "Early transparency lets buyers protect their own customers."
@@ -9811,10 +9811,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1 • ROUND #1",
           "stem": "Why is standard carrier liability NOT enough for electronics?",
           "options": [
-            "It pays triple value automatically",
-            "It caps payout by tiny weight limits, not true value",
-            "It covers every storm free",
-            "Insurers ban it"
+            "It only applies to domestic trucks",
+            "It caps payout by low weight limits",
+            "It pays double value after ten days",
+            "It covers only air express parcels"
           ],
           "ans": 1,
           "rationale": "Weight-based caps pay pennies for light expensive goods."
@@ -9825,10 +9825,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1 • ROUND #2",
           "stem": "Which policy covers theft, drops, and partial water damage?",
           "options": [
-            "No-cover basic receipt",
-            "Fuel surcharge",
+            "Total-Loss marine cover",
+            "Basic carrier liability",
             "All-Risk cargo insurance",
-            "Free trade form"
+            "Port demurrage waiver"
           ],
           "ans": 2,
           "rationale": "All-Risk offers the widest practical transit protection."
@@ -9839,10 +9839,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1 • ROUND #3",
           "stem": "Signing \"Clean Good Order\" on damaged cargo will:",
           "options": [
-            "Double your payout",
-            "Speed customs release",
-            "Upgrade coverage",
-            "Seriously weaken or block your claim"
+            "Double your marine insurance payout",
+            "Speed up your customs duty refund",
+            "Shift freight charges to the seller",
+            "Weaken or block your damage claim"
           ],
           "ans": 3,
           "rationale": "Clean POD claims cargo arrived undamaged."
@@ -9854,9 +9854,9 @@ export const CURRICULUM = {
           "stem": "Standard insured value on international CIF marine policies:",
           "options": [
             "110% of CIF value",
-            "10% of weight",
-            "0% until arrival",
-            "200% fixed tax"
+            "100% of EXW value",
+            "50% of FOB value",
+            "150% of DAP value"
           ],
           "ans": 0,
           "rationale": "110% protects goods plus handling and margin costs."
@@ -9867,10 +9867,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1 • ROUND #5",
           "stem": "After discovering crushed boxes, you should FIRST:",
           "options": [
-            "Throw broken boxes away",
-            "Log damage on POD and take timestamped photos",
-            "Repack and hide dents",
-            "Wait 3 weeks to email"
+            "Sign clean POD and file later",
+            "Log damage on POD and take photos",
+            "Repack broken boxes before review",
+            "Wait one month for insurer audit"
           ],
           "ans": 1,
           "rationale": "Immediate evidence preserves claim rights."
@@ -9881,10 +9881,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1 • ROUND #6",
           "stem": "Basic Total-Loss cover pays mainly when:",
           "options": [
-            "1 carton gets dented",
-            "Tape peels slightly",
-            "Whole ship/cargo is destroyed (e.g., sinking/fire)",
-            "Truck arrives 10 min late"
+            "A few outer cartons show wet corners",
+            "One pallet arrives four hours overdue",
+            "Whole ship or cargo is lost in fire",
+            "Outer stretch wrap tears at the dock"
           ],
           "ans": 2,
           "rationale": "Partial losses require All-Risk clauses."
@@ -10306,10 +10306,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1 • ROUND #2",
           "stem": "Why does Green Logistics often SAVE money too?",
           "options": [
-            "Trees pay cash directly",
-            "Air becomes cheaper",
-            "Boxes vanish",
-            "Cutting empty miles, fuel, and idle time lowers bills"
+            "Buying air slots cuts diesel use more",
+            "Holding extra safety stock lowers bills",
+            "Skipping route plans saves port fees",
+            "Cutting empty miles and idle time saves"
           ],
           "ans": 3,
           "rationale": "Efficiency and sustainability share the same fuel waste target."
@@ -10320,10 +10320,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1 • ROUND #3",
           "stem": "Best first move to green a crowded urban parcel fleet?",
           "options": [
-            "Pilot electric delivery vans on short loops",
-            "Buy huge diesel dump trucks",
-            "Triple-wrap all boxes",
-            "Ship parcels by air"
+            "Pilot electric vans on short city loops",
+            "Switch urban parcels to air express",
+            "Run heavy diesel trucks half-empty",
+            "Add double packaging to small boxes"
           ],
           "ans": 0,
           "rationale": "Short stop-start city loops maximize EV efficiency."
@@ -10334,10 +10334,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1 • ROUND #4",
           "stem": "Digital port dock-slot booking mainly reduces:",
           "options": [
-            "Ship ocean depth",
+            "Vessel fuel use across open seas",
             "Truck idling emissions & queue time",
-            "Import duty tax",
-            "Container length"
+            "Import customs duty at border gates",
+            "Average box weight on steel pallets"
           ],
           "ans": 1,
           "rationale": "Eliminating queues stops hours of stationary exhaust."
@@ -10348,10 +10348,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1 • ROUND #5",
           "stem": "Saudi Arabia program pushing cleaner logistics & sustainability:",
           "options": [
-            "Paper-only legacy rule",
-            "Zero-rail plan",
+            "GCC Paper-First Tariff Rule",
+            "Spot Rate Diesel Cap Plan",
             "Saudi Green Initiative / Vision 2030",
-            "Unrestricted idling"
+            "Open Highway Idle Policy"
           ],
           "ans": 2,
           "rationale": "Vision 2030 targets cleaner hubs and rail expansion."
@@ -10362,10 +10362,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1 • ROUND #6",
           "stem": "Replacing single-use cardboard with returnable plastic crates:",
           "options": [
-            "Increases landfill trash",
-            "Weakens pallets",
-            "Adds customs fines",
-            "Cuts waste and protects fragile food better"
+            "Raises annual pallet wrap expenses",
+            "Lowers container stack weight limits",
+            "Adds customs inspection hold delays",
+            "Cuts waste and protects fragile food"
           ],
           "ans": 3,
           "rationale": "Returnable loops cut both waste and damage."
@@ -10779,9 +10779,9 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1 • ROUND #1",
           "stem": "Where should autonomous freight vehicles launch FIRST?",
           "options": [
-            "Crowded unmarked city markets",
-            "Unpaved desert dunes",
-            "No-brake downhill roads",
+            "Busy unmarked urban market streets",
+            "Unpaved desert dunes during storms",
+            "Steep mountain highways in heavy fog",
             "Closed, predictable port or yard loops"
           ],
           "ans": 3,
@@ -10794,9 +10794,9 @@ export const CURRICULUM = {
           "stem": "How does predictive AI improve a TMS Control Tower?",
           "options": [
             "Spots delay risks hours or days early",
-            "Paints container roofs",
-            "Eliminates ships",
-            "Prints paper forms"
+            "Replaces every physical customs check",
+            "Cancels all weekly driver rest stops",
+            "Removes the need for GPS units"
           ],
           "ans": 0,
           "rationale": "Forecasting prevents penalties before delays hit."
@@ -10807,10 +10807,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1 • ROUND #3",
           "stem": "Moving from paper B/L to digital e-B/L platforms cuts:",
           "options": [
-            "Ship steel weight",
+            "Ocean transit days across seas",
             "Wait times, typos, and lost papers",
-            "Road asphalt width",
-            "Cargo demand"
+            "Container steel weight on ships",
+            "Diesel burn on intercity highways"
           ],
           "ans": 1,
           "rationale": "Digital platforms sync all parties instantaneously."
@@ -10821,10 +10821,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1 • ROUND #4",
           "stem": "What MUST stay in place even with advanced AI routing?",
           "options": [
-            "Zero backup plans",
-            "Deleted incident logs",
-            "Human oversight for safety & edge cases",
-            "Blind auto-cancels"
+            "Manual paper invoices at port gates",
+            "Phone-only driver tracking all day",
+            "Human oversight for safety & exceptions",
+            "Automatic order cancels without review"
           ],
           "ans": 2,
           "rationale": "Humans carry legal and ethical responsibility."
@@ -10835,10 +10835,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1 • ROUND #5",
           "stem": "Replacing 12-minute manual gates with 2-minute OCR gates cuts:",
           "options": [
-            "Cargo value",
-            "Container count",
-            "Safety compliance",
-            "Gate idling, fuel waste, and driver queues"
+            "Container weight and cargo value",
+            "Ocean freight and tariff rates",
+            "Annual truck lease and insurance",
+            "Gate idling, fuel waste, and queues"
           ],
           "ans": 3,
           "rationale": "Fast gates lower both cost and CO2."
@@ -10849,10 +10849,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1 • ROUND #6",
           "stem": "How do warehouse & freight jobs change under smart tech?",
           "options": [
-            "Shift from manual typing to supervising systems & KPIs",
-            "Zero training ever needed",
-            "No safety checks left",
-            "Back to paper ledgers"
+            "Shift from typing to running KPIs",
+            "Move from systems back to paper logs",
+            "Drop safety training for dock staff",
+            "Replace planners with zero oversight"
           ],
           "ans": 0,
           "rationale": "Skilled operators supervise automated fleets."
@@ -11250,8 +11250,8 @@ export const CURRICULUM = {
           "options": [
             "Bill of Lading",
             "Packing List",
-            "Gate ticket",
-            "Fuel slip"
+            "Export Invoice",
+            "Origin Sheet"
           ],
           "ans": 0,
           "rationale": "Original B/L conveys title."
@@ -11262,10 +11262,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 6–7 (pp. 86–113) • ROUND #2",
           "stem": "Under CIF Dammam, cargo risk shifts at:",
           "options": [
-            "Dammam store shelf",
+            "Dammam port gate exit",
             "Origin port on board ship",
-            "Buyer office",
-            "Factory parking"
+            "Buyer warehouse dock door",
+            "Seller factory gate yard"
           ],
           "ans": 1,
           "rationale": "Classic Incoterms rule!"
@@ -11305,9 +11305,9 @@ export const CURRICULUM = {
           "stem": "Bulky light cargo pays which weight?",
           "options": [
             "Volumetric weight (if higher)",
-            "Always 1 kg",
-            "Zero",
-            "Lower actual weight"
+            "Lower actual scale weight",
+            "Standard 100 kg flat rate",
+            "Empty container tare weight"
           ],
           "ans": 0,
           "rationale": "Space consumption governs billing."
@@ -11318,10 +11318,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 1 — Units 6–7 (pp. 86–113) • ROUND #6",
           "stem": "Free Trade zero duty requires:",
           "options": [
-            "No papers",
+            "Packing List sheet",
             "Certificate of Origin",
-            "Phone call",
-            "Green sticker"
+            "Signed Clean POD",
+            "Fuel Surcharge note"
           ],
           "ans": 1,
           "rationale": "Origin proves qualifying country."
@@ -11737,8 +11737,8 @@ export const CURRICULUM = {
           "options": [
             "Basic Total-Loss only",
             "All-Risk cargo insurance",
-            "No insurance",
-            "Driver cap"
+            "Standard carrier cap",
+            "Port storage waiver"
           ],
           "ans": 1,
           "rationale": "All-Risk covers partial transit losses."
@@ -11749,10 +11749,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 114–139) • ROUND #2",
           "stem": "Signing Clean POD on broken cargo:",
           "options": [
-            "Doubles payout",
-            "Clears duty",
+            "Doubles your insurance payout",
+            "Clears customs duty faster",
             "Blocks or weakens your claim",
-            "Fixes wet boxes"
+            "Extends free port storage"
           ],
           "ans": 2,
           "rationale": "Always record exact damage before signing."
@@ -11763,9 +11763,9 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 114–139) • ROUND #3",
           "stem": "Lowest CO2 per ton-km globally?",
           "options": [
-            "Air Express",
-            "Empty diesel vans",
-            "Helicopter",
+            "Air Express cargo",
+            "Long-haul diesel vans",
+            "Urban courier trucks",
             "Sea & Rail freight"
           ],
           "ans": 3,
@@ -11778,9 +11778,9 @@ export const CURRICULUM = {
           "stem": "Predictive AI in freight towers helps:",
           "options": [
             "Spot delays early & reroute",
-            "Print slower paper",
-            "Hide temp spikes",
-            "Stop dock work"
+            "Replace signed POD checks",
+            "Waive ocean customs duty",
+            "Stop all dock scheduling"
           ],
           "ans": 0,
           "rationale": "Early warning beats late firefighting."
@@ -11791,10 +11791,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 114–139) • ROUND #5",
           "stem": "Avoiding single-carrier reliance prevents:",
           "options": [
-            "Backhaul profit",
-            "Single Point of Failure shutdowns",
-            "Clean POD errors",
-            "HS Code tax"
+            "Volume discount savings",
+            "Single Point of Failure risk",
+            "Backhaul empty miles",
+            "Customs HS code fees"
           ],
           "ans": 1,
           "rationale": "Dual sourcing boosts resilience."
@@ -11805,10 +11805,10 @@ export const CURRICULUM = {
           "tag": "Final Revision 2 — Units 8–9 (pp. 114–139) • ROUND #6",
           "stem": "Safest first AV freight test site:",
           "options": [
-            "School pickup zone",
-            "Crowded souk",
+            "Busy urban market district",
+            "Unpaved highway work zone",
             "Closed fenced port corridor",
-            "Mountain cliff"
+            "Narrow old city intersection"
           ],
           "ans": 2,
           "rationale": "Predictability ensures safe rollout."
