@@ -30,12 +30,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
+    "stem": "What step does a receiver do when reading the words and tone of an email?",
     "options": [
-      "Decoding the message to understand intended meaning.",
-      "Postponing the shift without telling any peer.",
-      "Bypassing the team to avoid daily updates.",
-      "Archiving the laptop inside a locked cabinet."
+      "Reading meaning from the words and tone.",
+      "Sending a reply back to the team lead.",
+      "Choosing the best tool for the message.",
+      "Turning a new idea into clear words."
     ],
     "answer": 0,
     "coaching": ""
@@ -49,12 +49,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
+    "stem": "A dispatch note gives dates, gates, and driver names so nobody asks for missing facts. Which 7 C's rule is this?",
     "options": [
-      "Completeness by giving every required action detail.",
-      "Avoidance by skipping tough delivery time facts.",
-      "Dominance by forcing silent compliance from staff.",
-      "Ambiguity by leaving dock numbers open ended."
+      "Complete: gives all details staff need.",
+      "Short: keeps the message to one line.",
+      "Polite: uses kind and warm words.",
+      "Correct: checks names and times twice."
     ],
     "answer": 0,
     "coaching": ""
@@ -144,12 +144,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+    "stem": "Knowing the right reply speed and polite tone on work chat apps is called what?",
     "options": [
-      "Emotional contagion from negative corridor complaints.",
-      "Cognitive anchoring during supplier rate negotiations.",
-      "Social loafing across oversized warehouse project groups.",
-      "Digital etiquette across modern workplace messaging tools."
+      "Team mood spreading in work meetings.",
+      "First-number bias during price talks.",
+      "Less effort inside a very big group.",
+      "Digital manners for polite work chats."
     ],
     "answer": 3,
     "coaching": ""
@@ -733,12 +733,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+    "stem": "Which idea shows a team getting better results together than working alone?",
     "options": [
-      "Avoidance created through postponed conflict discussions.",
-      "Anchoring created through first-impression price bias.",
-      "Loafing created through vague unmonitored group roles.",
-      "Strong teamwork created through aligned collaborative team effort."
+      "Avoiding talks so small problems stay hidden.",
+      "First-number bias that shapes early choices.",
+      "Less effort when group roles stay unclear.",
+      "Strong teamwork where staff lift each other."
     ],
     "answer": 3,
     "coaching": ""
@@ -809,12 +809,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+    "stem": "After early clashes, a Riyadh team sets shared rules and works together with trust. Which Tuckman stage is this?",
     "options": [
-      "Forming as strangers meet with polite uncertainty.",
-      "Storming as heated style clashes first erupt.",
-      "Norming as shared habits and cohesion solidify.",
-      "Dissolving as contracts expire after final audits."
+      "Forming: new members meet with polite care.",
+      "Storming: style clashes show up in talks.",
+      "Norming: shared rules build smooth teamwork.",
+      "Performing: teams hit goals at top speed."
     ],
     "answer": 2,
     "coaching": ""
@@ -923,12 +923,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which pair combines one quantitative indicator and one qualitative indicator of strong team performance?",
+    "stem": "Which pair mixes one hard number and one people measure of strong team results?",
     "options": [
-      "Broken scanner count paired with staff burnout.",
-      "On-time milestone rate paired with team morale.",
-      "Daily gossip volume paired with late invoices.",
-      "Role confusion paired with budget overruns."
+      "Late truck count mixed with tired night staff.",
+      "On-time task rate mixed with good team mood.",
+      "Long chat threads mixed with unpaid vendor bills.",
+      "Slow dock scans mixed with unclear shift roles."
     ],
     "answer": 1,
     "coaching": ""
@@ -942,12 +942,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In a Peer Recognition Exercise at Friday wrap-up, teammates share specific examples of how peers helped them succeed. What does this build?",
+    "stem": "At Friday wrap-up, teammates name real ways their peers helped them win. What does this build?",
     "options": [
-      "Word-meaning barriers, anxiety, and role confusion.",
-      "Inner morale, cohesion, and positive behavior habits.",
-      "Fixed mindsets, blame, and rigid silos.",
-      "Ringelmann loafing, secrecy, and rivalry tension."
+      "Word barriers, nervous stress, and unclear roles.",
+      "Team spirit, strong trust, and good work habits.",
+      "Fixed mindsets, blaming habits, and weak sharing.",
+      "Less effort, hidden errors, and cold teamwork."
     ],
     "answer": 1,
     "coaching": ""
@@ -999,12 +999,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
+    "stem": "In the 4-box task grid, watching unrelated funny clips during morning rush goes in which box?",
     "options": [
-      "Critical client compliance, so escalate to directors.",
-      "Urgent and important, so tackle it first.",
-      "Important long-term strategy, so block two hours.",
-      "Not urgent and not important, so eliminate it."
+      "Urgent, not important: pass it to a peer.",
+      "Urgent and important: do it right now.",
+      "Not urgent, important: plan it for later.",
+      "Not urgent, not important: drop it now."
     ],
     "answer": 3,
     "coaching": ""
@@ -1246,12 +1246,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Asking 'Why did the label misprint?' five times in sequence until uncovering skipped sensor calibration uses which technique?",
+    "stem": "Asking 'Why did the label print wrong?' five times to find a skipped sensor check uses which tool?",
     "options": [
-      "LinkedIn self-branding for external job searches.",
-      "ABC time sorting for daily personal emails.",
-      "Empathy mapping for sensitive salary discussions.",
-      "Five-Whys root-cause analysis peeling past surface symptoms."
+      "SWOT grid checking personal strengths and gaps.",
+      "ABC sorting grouping daily work email lists.",
+      "Gantt chart planning key steps and dates.",
+      "Five Whys trace finding the real root cause."
     ],
     "answer": 3,
     "coaching": ""
@@ -1303,12 +1303,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Which component of critical thinking involves breaking complex information into smaller parts to see patterns and links?",
+    "stem": "Which part of sharp thinking breaks a big problem into smaller parts to spot clear links?",
     "options": [
-      "Analysis of components, relationships, and underlying structure.",
-      "Avoidance of numerical reports during busy weeks.",
-      "Conformity driven by fear of group disagreement.",
-      "Impulse selection based on personal gut mood."
+      "Analysis of parts, links, and the true pattern.",
+      "Ignoring key numbers when the week feels busy.",
+      "Agreeing fast to keep peace in the room.",
+      "Picking options based only on your first mood."
     ],
     "answer": 0,
     "coaching": ""
@@ -1550,12 +1550,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+    "stem": "Why should each person write a SWOT draft alone before group sharing?",
     "options": [
-      "Skipping personal thought saves useful follow-up action.",
-      "Silent writing blocks teammates from ever collaborating.",
-      "Group conformity produces more honest weakness lists.",
-      "Independent reflection prevents groupthink and protects honesty."
+      "Solo drafts save time by cutting team talks.",
+      "Silent writing stops staff from sharing ideas.",
+      "Group talks first bring more honest weak spots.",
+      "Solo drafts stop group bias and keep honesty."
     ],
     "answer": 3,
     "coaching": ""
@@ -1588,12 +1588,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "What is a 'stretch goal' in professional self-development, and how must it be balanced?",
+    "stem": "What is a 'stretch goal' in job growth, and how should you balance it?",
     "options": [
-      "A trivial daily chore requiring zero new learning.",
-      "A flexible wish lacking measurable completion signs.",
-      "An ambitious target balanced carefully to avoid burnout.",
-      "An impossible demand designed to break team morale."
+      "An easy daily task with no new skill.",
+      "A loose wish with no clear finish date.",
+      "A hard but fair goal that avoids stress.",
+      "A fast target with no plan for checks."
     ],
     "answer": 2,
     "coaching": ""
@@ -1854,12 +1854,12 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L1",
-    "stem": "Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
+    "stem": "You assume a quiet peer from another country cannot lead, without asking. Which barrier is this?",
     "options": [
-      "Active listening guided by the Iceberg Model.",
-      "Unconscious stereotyping twisting fair workplace judgment.",
-      "Reciprocal networking across cross-functional hub teams.",
-      "Evidence-based SWOT validation using clear metrics."
+      "Deep listening to find a person's real need.",
+      "Unfair label based on group, not real facts.",
+      "Fair network building across busy work teams.",
+      "Clear SWOT check built on true work proof."
     ],
     "answer": 1,
     "coaching": ""
@@ -1957,7 +1957,7 @@ export const PRACTICE_150Q = [
     ],
     "minWords": 6,
     "targetRange": "1 complete sentence (10–20 words)",
-    "modelAnswer": "Face-to-face talk lets both people read nonverbal cues, hear empathetic tone, and share instant clarifying feedback."
+    "modelAnswer": "Face-to-face talk lets both people read nonverbal cues, hear empathetic tone, and share instant clear feedback."
   },
   {
     "id": "MS04",
@@ -1968,7 +1968,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "State when the Collaborating conflict style works better than Compromising.",
+    "stem": "Say when win-win teamwork works better than meeting halfway in a conflict.",
     "keywords": [
       "high-stakes",
       "both needs",
@@ -1987,7 +1987,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "Describe how the Iceberg Model helps you listen to a defensive teammate.",
+    "stem": "Explain how deep listening helps you understand a worried teammate's real need.",
     "keywords": [
       "beneath surface",
       "hidden stress",
@@ -2511,7 +2511,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "Two logistics planners clash over sharing one rush-delivery truck on Thursday afternoon. Write a 30–40 word conflict resolution plan covering: (1) Iceberg active listening, (2) avoiding win-lose Competing, and (3) a Collaborating win-win route.",
+    "stem": "Two planners need one rush truck on Thursday. Write 30–40 words covering: (1) deep listening, (2) skipping win-lose fighting, and (3) a win-win route.",
     "keywords": [],
     "minWords": 20,
     "targetRange": "30–40 words (2–3 sentences)",
@@ -2556,7 +2556,7 @@ export const PRACTICE_150Q = [
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "Morale drops on a night shift after two exhausting peak weeks, and workers feel unheard. Write a 30–40 word high-EI leadership response covering: (1) an empathy check-in, (2) recognizing inner pride, and (3) supportive action.",
+    "stem": "Team energy drops on a night shift after two hard weeks. Write 30–40 words covering: (1) a caring check-in, (2) praising effort, and (3) one helpful action.",
     "keywords": [],
     "minWords": 20,
     "targetRange": "30–40 words (2–3 sentences)",

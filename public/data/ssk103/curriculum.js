@@ -1588,9 +1588,9 @@ export const CURRICULUM = {
         "s": "L01",
         "badQuote": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
         "options": [
-          "Decoding the message to understand intended meaning.",
-          "Postponing the shift without telling any peer.",
-          "Bypassing the team to avoid daily updates."
+          "Reading meaning from the words and tone.",
+          "Sending a reply back to the team lead.",
+          "Choosing the best tool for the message."
         ],
         "best": 0,
         "why": "Correct answer matches the L01 lesson rule."
@@ -1610,9 +1610,9 @@ export const CURRICULUM = {
         "s": "L03",
         "badQuote": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
         "options": [
-          "Emotional contagion from negative corridor complaints.",
-          "Cognitive anchoring during supplier rate negotiations.",
-          "Digital etiquette across modern workplace messaging tools."
+          "Team mood spreading in work meetings.",
+          "First-number bias during price talks.",
+          "Digital manners for polite work chats."
         ],
         "best": 2,
         "why": "Correct answer matches the L03 lesson rule."
@@ -1643,9 +1643,9 @@ export const CURRICULUM = {
         "s": "L06",
         "badQuote": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders.",
         "options": [
-          "Using hard work words to confuse her manager.",
-          "Avoiding owning your work for her own weekly duties.",
-          "Pausing before reacting to maintain self-regulation."
+          "Speaking quickly to win the argument.",
+          "Staying quiet to avoid all hard talks.",
+          "Pausing first to stay calm in a meeting."
         ],
         "best": 2,
         "why": "Correct answer matches the L06 lesson rule."
@@ -2005,21 +2005,21 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "Who starts a workplace message by turning an idea into spoken or written words?",
+              "situation": "Who starts a work message by turning an idea into spoken or written words?",
               "options": [
-                "The sender who initiates and encodes meaning.",
-                "The barrier that blocks warehouse radio waves.",
-                "The schedule that tracks driver lunch breaks."
+                "The sender turns an idea into words.",
+                "The receiver reads the words and tone.",
+                "The channel carries the message to staff."
               ],
               "best": 0,
               "reaction": "Correct answer matches the L01 lesson rule."
             },
             {
-              "situation": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
+              "situation": "What step does a receiver do when reading the words and tone of an email?",
               "options": [
-                "Postponing the shift without telling any peer.",
-                "Decoding the message to understand intended meaning.",
-                "Bypassing the team to avoid daily updates."
+                "Sending a reply back to the team lead.",
+                "Reading meaning from the words and tone.",
+                "Choosing the best tool for the message."
               ],
               "best": 1,
               "reaction": "Correct answer matches the L01 lesson rule."
@@ -2055,18 +2055,18 @@ export const CURRICULUM = {
           {
             "label": "1. Who starts a workplace message by turning an idea into spoken or written words?",
             "opts": [
-              "The barrier that blocks warehouse radio waves.",
-              "The sender who initiates and encodes meaning.",
-              "The schedule that tracks driver lunch breaks."
+              "The receiver reads the words and tone.",
+              "The sender turns an idea into words.",
+              "The channel carries the message to staff."
             ],
             "best": 1
           },
           {
             "label": "2. What step does a receiver perform when interpreting the words and tone of an incoming email?",
             "opts": [
-              "Postponing the shift without telling any peer.",
-              "Decoding the message to understand intended meaning.",
-              "Bypassing the team to avoid daily updates."
+              "Sending a reply back to the team lead.",
+              "Reading meaning from the words and tone.",
+              "Choosing the best tool for the message."
             ],
             "best": 1
           },
@@ -2100,17 +2100,17 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Outgoing Night Lead",
             "facts": [
-              "Your Role & Surface Goal: Outgoing Night Lead (60s): Deliver a clear, polite handover covering 120 cleared pallets, 4 delayed cold boxes at Bay 5, and a 09:30 recheck.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Good morning! First, thank you for arriving early—here is our concrete handover...\""
+              "Your Job (60s): Give a clear handover: 120 pallets ready, 4 cold boxes at Bay 5, 09:30 check.",
+              "Private Goal: Keep the 16:00 delivery on time and keep team mood positive.",
+              "Start Like This: \"Good morning! Thanks for coming early. Here is our clear shift handover.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Who starts a workplace message by turning an idea into spoken or written words?",
+            "spokenStarter": "Hi! Here is a quick update from the night shift.",
+            "verifyPrompt": "Who starts a work message by turning an idea into spoken or written words?",
             "verifyOptions": [
-              "The barrier that blocks warehouse radio waves.",
-              "The schedule that tracks driver lunch breaks.",
-              "The sender who initiates and encodes meaning.",
-              "The auditor who closes yearly tax files."
+              "The receiver reads the words and tone.",
+              "The channel carries the message to staff.",
+              "The sender turns an idea into words.",
+              "The feedback checks if staff understood."
             ],
             "verifyAns": 2,
             "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
@@ -2123,17 +2123,17 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Incoming Day Lead",
             "facts": [
-              "Your Role & Surface Goal: Incoming Day Lead (60s): Listen actively, paraphrase the exact numbers and bay back as feedback, and ask 1 clarifying question.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"To confirm your update, 120 pallets cleared and 4 boxes sit at Bay 5...\""
+              "Your Job (60s): Listen well, repeat the numbers and bay back, and ask 1 clear question.",
+              "Private Goal: Unclear handovers caused yesterday's delay, so you need clear priority rules.",
+              "Start Like This: \"Let me check that: 120 pallets cleared and 4 boxes wait at Bay 5.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "What step does a receiver perform when interpreting the words and tone of an incoming email?",
+            "spokenStarter": "Sure! Let me repeat those numbers to be safe.",
+            "verifyPrompt": "What step does a receiver do when reading the words and tone of an email?",
             "verifyOptions": [
-              "Decoding the message to understand intended meaning.",
-              "Postponing the shift without telling any peer.",
-              "Bypassing the team to avoid daily updates.",
-              "Archiving the laptop inside a locked cabinet."
+              "Reading meaning from the words and tone.",
+              "Sending a reply back to the team lead.",
+              "Choosing the best tool for the message.",
+              "Turning a new idea into clear words."
             ],
             "verifyAns": 0,
             "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
@@ -2146,16 +2146,17 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L01 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L01 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
+            "verifyPrompt": "A dispatch note gives dates, gates, and driver names so nobody asks for missing facts. Which 7 C's rule is this?",
             "verifyOptions": [
-              "Completeness by giving every required action detail.",
-              "Avoidance by skipping tough delivery time facts.",
-              "Dominance by forcing silent compliance from staff.",
-              "Ambiguity by leaving dock numbers open ended."
+              "Complete: gives all details staff need.",
+              "Short: keeps the message to one line.",
+              "Polite: uses kind and warm words.",
+              "Correct: checks names and times twice."
             ],
             "verifyAns": 0,
             "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
@@ -2168,10 +2169,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
             "verifyOptions": [
               "Loafing through minimal effort inside group tasks.",
@@ -2596,11 +2598,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Senior Buddy",
             "facts": [
-              "Your Role & Surface Goal: Senior Buddy (60s): Welcome the newcomer warmly (removing psychological barrier), replace 2 jargon acronyms with plain English, and point to a visual steps card.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Welcome aboard! Don't worry if Day One feels busy—let's walk through this calmly...\""
+              "Your Job (60s): Welcome the new trainee, turn 2 short codes into plain words, show the steps card.",
+              "Private Goal: Help the newcomer feel safe to ask questions on a noisy dock.",
+              "Start Like This: \"Welcome! Day One feels busy, so let us walk through this step by step.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Welcome aboard! Let me explain this rule in plain words.",
             "verifyPrompt": "Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
             "verifyOptions": [
               "Loafing through minimal effort inside group tasks.",
@@ -2617,13 +2619,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "New International Trainee",
+            "title": "New Trainee",
             "facts": [
-              "Your Role & Surface Goal: New International Trainee (60s): Express one honest concern, paraphrase the plain-English safety rule, and ask which channel to use for urgent help.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Thank you—I felt nervous with the dock noise, so just to check...\""
+              "Your Job (60s): Share 1 worry, repeat the safety rule in your own words, ask where to get urgent help.",
+              "Private Goal: You feel shy about dock noise and want to know the right chat or radio channel.",
+              "Start Like This: \"Thanks! The dock noise made me nervous, so let me check the safety rule.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Thank you! Which channel should I use for urgent help?",
             "verifyPrompt": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
             "verifyOptions": [
               "Clarity tailored to the audience knowledge level.",
@@ -2642,8 +2644,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L02 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L02 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
@@ -2664,10 +2667,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
             "verifyOptions": [
               "Nonverbal body language supporting spoken listening cues.",
@@ -3057,9 +3061,9 @@ export const CURRICULUM = {
           {
             "label": "2. Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
             "opts": [
-              "Emotional contagion from negative corridor complaints.",
-              "Digital etiquette across modern workplace messaging tools.",
-              "Cognitive anchoring during supplier rate negotiations."
+              "Team mood spreading in work meetings.",
+              "Digital manners for polite work chats.",
+              "First-number bias during price talks."
             ],
             "best": 1
           },
@@ -3091,13 +3095,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Dispatch Coordinator",
+            "title": "Dispatch Lead",
             "facts": [
-              "Your Role & Surface Goal: Dispatch Coordinator (60s): Pause calm tone, acknowledge Quality's accuracy value (Iceberg), explain the 16:00 hospital cutoff, and invite a Collaborating fix.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"I respect how carefully you protect cargo accuracy—help me understand your main concern...\""
+              "Your Job (60s): Stay calm, value accuracy, explain the 16:00 hospital cutoff, invite a win-win fix.",
+              "Private Goal: Protect the 16:00 clinic truck without rushing past safety checks.",
+              "Start Like This: \"I value how carefully you check cargo. What is your main worry right now?\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I respect your careful checks. Let us find a win-win plan.",
             "verifyPrompt": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
             "verifyOptions": [
               "Nonverbal body language supporting spoken listening cues.",
@@ -3114,19 +3118,19 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Quality Inspector",
+            "title": "Quality Checker",
             "facts": [
-              "Your Role & Surface Goal: Quality Inspector (60s): Share the hidden worry beneath your caution (two mislabeled boxes yesterday), paraphrase Dispatch's urgency, and co-create a 2-person 8-minute check.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Thank you for asking—after yesterday's label mix-up, I worried about cold-chain safety...\""
+              "Your Job (60s): Share your real worry (2 wrong labels yesterday), repeat the deadline, plan an 8-minute check.",
+              "Private Goal: You fear another cold-chain label mistake, not slow work.",
+              "Start Like This: \"Thanks for asking. After yesterday's mix-up, I worry about cold-chain safety.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+            "spokenStarter": "Let us run a quick two-person check so cargo stays safe.",
+            "verifyPrompt": "Knowing the right reply speed and polite tone on work chat apps is called what?",
             "verifyOptions": [
-              "Emotional contagion from negative corridor complaints.",
-              "Cognitive anchoring during supplier rate negotiations.",
-              "Social loafing across oversized warehouse project groups.",
-              "Digital etiquette across modern workplace messaging tools."
+              "Team mood spreading in work meetings.",
+              "First-number bias during price talks.",
+              "Less effort inside a very big group.",
+              "Digital manners for polite work chats."
             ],
             "verifyAns": 3,
             "arHint": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة ال",
@@ -3139,8 +3143,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L03 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L03 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
@@ -3161,10 +3166,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
             "verifyOptions": [
               "Blaming to push roster duties onto HR.",
@@ -3188,12 +3194,12 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Two department leads clash over how to redesign a core warehouse layout affecting fifty workers all year. Which conflict mode fits best?",
+          "stem": "Two leads disagree on a new warehouse layout that affects 50 staff all year. Which conflict style fits best?",
           "options": [
-            "Collaborating so both operational needs integrate fully.",
-            "Accommodating so safety rules disappear quietly.",
-            "Avoiding so nobody mentions layouts all year.",
-            "Competing so half the warehouse loses space."
+            "Working together so both team needs are met.",
+            "Giving in fast so one side sets rules.",
+            "Avoiding talks so the choice waits for months.",
+            "Competing hard so one side wins the floor."
           ],
           "ans": 0,
           "rationale": "High-stakes, long-term decisions benefit most from Collaborating win-win design."
@@ -3210,12 +3216,12 @@ export const CURRICULUM = {
           "rationale": "Temporary Avoiding prevents unnecessary heat on minor issues when timing is poor."
         },
         {
-          "stem": "Nasser notices a reliable engineer resisting a new checklist defensively. Guided by the Iceberg Model, what should Nasser explore?",
+          "stem": "Nasser sees a trusted engineer push back on a new checklist. Using deep listening, what should Nasser check?",
           "options": [
-            "Rumors about the engineer's weekend sports hobbies.",
-            "Underlying workload pressure or past rollout frustrations.",
-            "Ways to punish cautious questions in public.",
-            "Shortcuts to skip listening and force signatures."
+            "Which new desk tool the engineer wants next.",
+            "Heavy workload or past problems with new rollouts.",
+            "Who wrote the first draft of that checklist.",
+            "When the engineer took their last annual leave."
           ],
           "ans": 1,
           "rationale": "The Iceberg Model looks past surface resistance toward hidden stress, values, or past experiences."
@@ -3583,13 +3589,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Presenter",
+            "title": "Speaker",
             "facts": [
-              "Your Role & Surface Goal: Presenter (60s): Stand/sit tall, open with an upbeat solution attitude, use 1 everyday analogy for a workplace fix (e.g., cleaner shift board or water station), and end with 1 engaging question.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Imagine a highway without lane signs—that's our dock board before 8 AM! Here is a simple fix...\""
+              "Your Job (60s): Sit tall, keep a warm tone, use 1 simple comparison for a fix, end with 1 question.",
+              "Private Goal: Help listeners picture the fix quickly and leave them feeling hopeful.",
+              "Start Like This: \"Picture a road with no lane signs. That is our dock board before 8 AM!\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Picture this simple comparison for our morning dock board.",
             "verifyPrompt": "Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
             "verifyOptions": [
               "Blaming to push roster duties onto HR.",
@@ -3606,13 +3612,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Workplace Listener & Coach",
+            "title": "Listener & Coach",
             "facts": [
-              "Your Role & Surface Goal: Workplace Listener & Coach (60s): Answer the question, praise 1 strong vocal/non-verbal habit, and ask 1 polite follow-up question.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Your highway analogy made the delay point crystal clear, and your calm pacing built confidence...\""
+              "Your Job (60s): Answer the question, praise 1 strong voice or body habit, ask 1 polite follow-up.",
+              "Private Goal: Give kind, specific praise that builds your partner's speaking confidence.",
+              "Start Like This: \"Your road example was super clear, and your calm voice built trust.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Your calm voice helped me follow every step clearly.",
             "verifyPrompt": "During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
             "verifyOptions": [
               "Auditing to penalize minor style preferences harshly.",
@@ -3631,8 +3637,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L04 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L04 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
@@ -3653,10 +3660,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "After listening to a driver's route complaint, Lamia says, 'So gate three delayed you forty minutes—did I get that right?' What skill is this?",
             "verifyOptions": [
               "Interrupting to finish the conversation much faster.",
@@ -3680,12 +3688,12 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Veteran clerk Badr complains cynically every morning, and two enthusiastic interns start losing motivation. What workplace phenomenon is occurring?",
+          "stem": "Clerk Badr complains every morning, and two new interns quickly lose energy and hope. What is happening here?",
           "options": [
-            "Structured time-blocking protecting deep focus.",
-            "Negative attitude spreading across teammates through contagion.",
-            "Positive strong teamwork boosting daily output speed.",
-            "Active listening uncovering hidden safety ideas."
+            "Time blocks protecting quiet focus hours.",
+            "A bad mood spreading across the team.",
+            "Strong teamwork lifting daily shift speed.",
+            "Deep listening spotting hidden safety needs."
           ],
           "ans": 1,
           "rationale": "Workplace attitudes are contagious; persistent cynicism harms morale and productivity."
@@ -3713,12 +3721,12 @@ export const CURRICULUM = {
           "rationale": "Single-idea visual slides improve memory retention and prevent cognitive overload."
         },
         {
-          "stem": "Midway through her talk, Noura sees three managers frowning in confusion at a workflow term. What should she do?",
+          "stem": "During her talk, Noura sees three managers frown at a hard work term. What should she do next?",
           "options": [
-            "Scold the managers for not studying earlier.",
-            "Look at the ceiling and talk much faster.",
-            "Skip straight to her final thank-you slide.",
-            "Pause, simplify the term, and give an analogy."
+            "Keep talking fast so she ends on time.",
+            "Read the slide words again in a louder tone.",
+            "Skip that topic and move to the chart.",
+            "Pause, explain in plain words, give an example."
           ],
           "ans": 3,
           "rationale": "Monitoring facial cues and adapting explanations live is a hallmark of high-EI presenting."
@@ -4092,11 +4100,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Trainee A",
             "facts": [
-              "Your Role & Surface Goal: Trainee A (60s): Share 1 realistic workplace trigger (e.g., sudden rule change or being interrupted), name the exact emotion & physical cue, and state 1 calm response plan.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"One workplace trigger I notice is when instructions change at the last minute...\""
+              "Your Job (60s): Name 1 work trigger, name the feeling and body sign, share 1 calm reply plan.",
+              "Private Goal: Spot your stress sign early before it turns into a sharp reply.",
+              "Start Like This: \"One trigger for me is a sudden rule change near the end of my shift.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "When plans change suddenly, I notice my shoulders get tight.",
             "verifyPrompt": "How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
             "verifyOptions": [
               "EI remains permanently frozen after childhood ends.",
@@ -4115,11 +4123,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Coach Partner B",
             "facts": [
-              "Your Role & Surface Goal: Coach Partner B (60s): Paraphrase Partner A's trigger and precise emotion, share 1 observation or supportive tip, and swap!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"So sudden changes trigger worry about quality rather than anger—that's strong self-awareness...\""
+              "Your Job (60s): Repeat Partner A's trigger and feeling, share 1 helpful tip, then swap turns.",
+              "Private Goal: Help Partner A feel heard without judging their honest feeling.",
+              "Start Like This: \"So sudden changes make you worry about quality. That is great self-awareness.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good catch naming that feeling early! What helps you reset?",
             "verifyPrompt": "Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
             "verifyOptions": [
               "Social skills for managing productive workplace relationships.",
@@ -4138,8 +4146,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L05 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L05 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
@@ -4160,10 +4169,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
             "verifyOptions": [
               "Calm emotional check-ins make schedules too clear.",
@@ -4552,9 +4562,9 @@ export const CURRICULUM = {
           {
             "label": "2. Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
             "opts": [
-              "Using hard work words to confuse her manager.",
-              "Pausing before reacting to maintain self-regulation.",
-              "Avoiding owning your work for her own weekly duties."
+              "Speaking quickly to win the argument.",
+              "Pausing first to stay calm in a meeting.",
+              "Staying quiet to avoid all hard talks."
             ],
             "best": 1
           },
@@ -4586,13 +4596,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Frustrated Coordinator",
+            "title": "Upset Coordinator",
             "facts": [
-              "Your Role & Surface Goal: Frustrated Coordinator (60s): Explain how an angry caller blamed you unfairly for a weather delay; practice pausing and reframing instead of quitting in anger.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Honestly, that call really triggered me because the storm wasn't our fault...\""
+              "Your Job (60s): Tell how an angry caller blamed you for a storm delay. Pause and see the next step.",
+              "Private Goal: Stay calm and protect your energy instead of replying in anger.",
+              "Start Like This: \"That call upset me at first because the storm was not our fault.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I took five slow breaths before I answered that caller.",
             "verifyPrompt": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
             "verifyOptions": [
               "Calm emotional check-ins make schedules too clear.",
@@ -4609,19 +4619,19 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Empathetic Peer Coach",
+            "title": "Supportive Peer",
             "facts": [
-              "Your Role & Surface Goal: Empathetic Peer Coach (60s): Validate Partner A's feeling with genuine empathy, reinforce their smart cognitive reframe, and co-draft a calm 2-line client update.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Anyone would feel drained after being blamed unfairly—you handled the pause really well...\""
+              "Your Job (60s): Understand Partner A's feeling, praise their calm pause, write a short 2-line reply.",
+              "Private Goal: Help turn frustration into a polite, clear client update.",
+              "Start Like This: \"Anyone would feel tired after that call. Your calm pause worked really well.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
+            "spokenStarter": "That was tough. Let us draft a calm two-line update together.",
+            "verifyPrompt": "Before replying to an unfair claim in a meeting, Dalal counts to five and lowers her shoulders. What is she doing?",
             "verifyOptions": [
-              "Using hard work words to confuse her manager.",
-              "Avoiding owning your work for her own weekly duties.",
-              "Pausing before reacting to maintain self-regulation.",
-              "Spreading negative attitude across the project room."
+              "Speaking quickly to win the argument.",
+              "Staying quiet to avoid all hard talks.",
+              "Pausing first to stay calm in a meeting.",
+              "Sharing bad feelings with the whole team."
             ],
             "verifyAns": 2,
             "arHint": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التع",
@@ -4634,8 +4644,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L06 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L06 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
@@ -4656,10 +4667,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which workplace outcome does research link consistently to leaders who model calm emotional self-regulation?",
             "verifyOptions": [
               "Lower team burnout and stronger psychological stability.",
@@ -4694,12 +4706,12 @@ export const CURRICULUM = {
           "rationale": "Self-regulated leaders model composure that stabilizes team morale and sharpens focus."
         },
         {
-          "stem": "After her route proposal is rejected, Huda thinks, 'This feedback shows which cost table I must strengthen for next month.' What skill did Huda apply?",
+          "stem": "Her route plan is rejected. Huda thinks, 'This note shows which cost line to fix next month.' Which skill is this?",
           "options": [
-            "Lack of ownership blaming other planners.",
-            "Emotional contagion spreading cynicism across peers.",
-            "Confirmation bias rejecting all financial facts.",
-            "Cognitive reframing toward constructive skill growth."
+            "Blaming others for missing the cost goal.",
+            "Letting a bad mood spread to peers.",
+            "Only reading facts that match her view.",
+            "Reframing setbacks as steps to build skill."
           ],
           "ans": 3,
           "rationale": "Cognitive reframing converts disappointment into targeted, forward-looking improvement."
@@ -5085,11 +5097,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Coordinator",
             "facts": [
-              "Your Role & Surface Goal: Coordinator (60s): Inform your supervisor promptly that you booked 1 container onto tomorrow's vessel instead of today's; make zero excuses, state the immediate re-booking fix, and propose 1 checklist safeguard.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"I want to report a booking error right away—I take full ownership...\""
+              "Your Job (60s): Tell your lead you booked 1 container a day late. Give the fix and 1 checklist step.",
+              "Private Goal: Own your mistake early with zero excuses so the team trusts you.",
+              "Start Like This: \"I want to report a booking error right away. I own this mistake fully.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I made a booking error, and here is my fix plan.",
             "verifyPrompt": "Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
             "verifyOptions": [
               "Safe working conditions and clear hazard training.",
@@ -5108,11 +5120,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Supervisor",
             "facts": [
-              "Your Role & Surface Goal: Supervisor (60s): Acknowledge Partner A's honest integrity (reinforcing safe-to-speak trust), verify client notification timing, and approve the early-action safeguard.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Thank you for flagging this immediately with a solution—that honesty protects client trust...\""
+              "Your Job (60s): Thank Partner A for honesty, check client update timing, approve the checklist step.",
+              "Private Goal: Keep the team safe to speak up about mistakes early.",
+              "Start Like This: \"Thank you for telling me fast with a fix. Honesty protects client trust.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Thanks for owning that fast. When will we tell the client?",
             "verifyPrompt": "How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
             "verifyOptions": [
               "Ignore errors for friends while firing others.",
@@ -5131,8 +5143,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L07 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L07 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
@@ -5153,10 +5166,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "verifyOptions": [
               "Run a private side business using office printers.",
@@ -5213,12 +5227,12 @@ export const CURRICULUM = {
           "rationale": "Erratic performance undermines dependability and harms organizational reputation."
         },
         {
-          "stem": "Whenever her section misses a target, Supervisor Dalal blames IT, traffic, or new hires without examining her own unclear instructions. What is missing?",
+          "stem": "When her team misses a goal, Lead Dalal blames IT, traffic, or new staff—never her unclear notes. What is missing?",
           "options": [
-            "Unplanned multitasking across twelve chat groups.",
-            "Personal ownership that builds team trust and learning.",
-            "Word-meaning jargon that hides daily KPI numbers.",
-            "Emotional contagion that spreads cynicism faster."
+            "Clear task sorting during busy morning shifts.",
+            "Owning your work to build trust and learning.",
+            "Short chat updates across warehouse shift leads.",
+            "Positive team mood during hard peak weeks."
           ],
           "ans": 1,
           "rationale": "Blaming others harms respect, whereas accountable leaders examine their own clarity first."
@@ -5575,13 +5589,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Ethics Counsel A",
+            "title": "Ethics Reviewer A",
             "facts": [
-              "Your Role & Surface Goal: Ethics Counsel A (60s): Present Case #4 — A friend in another firm asks for 'just a rough hint' on your company's warehouse storage fees while offering a referral fee. Name the 2 ethical violations and state the exact refusal script.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"This case involves two clear violations: data privacy and conflict of interest...\""
+              "Your Job (60s): Case 4: a friend offers a gift for secret prices. Name 2 rule breaks and refuse.",
+              "Private Goal: Protect company privacy and fairness under Saudi Labor Law.",
+              "Start Like This: \"This breaks two rules: data privacy and unfair conflict of interest.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I must refuse this request to protect company privacy.",
             "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "verifyOptions": [
               "Run a private side business using office printers.",
@@ -5598,13 +5612,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Case Review Judge B",
+            "title": "Case Judge B",
             "facts": [
-              "Your Role & Surface Goal: Case Review Judge B (60s): Confirm the ruling, ask 1 test question ('What if your manager also pressured you to rush an unsafe dock load?'), and state the employer + employee duties under Saudi law.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"The Case Review upholds your ruling on data privacy—now consider one follow-up...\""
+              "Your Job (60s): Confirm the ruling, ask 1 test question about unsafe rushing, name worker and boss duties.",
+              "Private Goal: Show that both bosses and workers share clear safety and ethics duties.",
+              "Start Like This: \"I agree with your privacy ruling. Now, what if a boss rushed an unsafe load?\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good ruling! Now share one employer duty under Saudi law.",
             "verifyPrompt": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "verifyOptions": [
               "A physical barrier requiring quieter headset speakers.",
@@ -5623,8 +5637,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L08 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L08 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
@@ -5645,10 +5660,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Arriving five minutes early for every shift briefing and submitting logs on schedule demonstrates which positive work ethic?",
             "verifyOptions": [
               "Groupthink suppressing honest safety hazard alerts.",
@@ -5993,11 +6009,11 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+              "situation": "Which idea shows a team getting better results together than working alone?",
               "options": [
-                "Strong teamwork created through aligned collaborative team",
-                "Avoidance created through postponed conflict discussions.",
-                "Anchoring created through first-impression price bias."
+                "Strong teamwork where staff lift each other.",
+                "Avoiding talks so small problems stay hidden.",
+                "First-number bias that shapes early choices."
               ],
               "best": 0,
               "reaction": "Correct answer matches the L09 lesson rule."
@@ -6043,9 +6059,9 @@ export const CURRICULUM = {
           {
             "label": "1. What term describes combined team effort producing far stronger results than isolated individuals working alone?",
             "opts": [
-              "Avoidance created through postponed conflict discussions.",
-              "Anchoring created through first-impression price bias.",
-              "Strong teamwork created through aligned collaborative team effort."
+              "Avoiding talks so small problems stay hidden.",
+              "First-number bias that shapes early choices.",
+              "Strong teamwork where staff lift each other."
             ],
             "best": 2
           },
@@ -6088,17 +6104,17 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Team Leader",
             "facts": [
-              "Your Role & Surface Goal: Team Leader (60s): Set a crisp shared vision, assign explicit strength-matched duties (preventing Ringelmann effect), and explicitly invite honest risk flags (Safe-to-Speak Trust).",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Team, our shared mission by noon is clearing all 40 hospital crates safely...\""
+              "Your Job (60s): Share 1 clear goal, give each person a matched job, invite honest risk notes.",
+              "Private Goal: Stop group coasting by giving clear roles and safe-to-speak trust.",
+              "Start Like This: \"Team, our goal by noon is clearing all 40 hospital boxes safely.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+            "spokenStarter": "Everyone has one clear role today. Please flag any risk early.",
+            "verifyPrompt": "Which idea shows a team getting better results together than working alone?",
             "verifyOptions": [
-              "Avoidance created through postponed conflict discussions.",
-              "Anchoring created through first-impression price bias.",
-              "Loafing created through vague unmonitored group roles.",
-              "Strong teamwork created through aligned collaborative team effort."
+              "Avoiding talks so small problems stay hidden.",
+              "First-number bias that shapes early choices.",
+              "Less effort when group roles stay unclear.",
+              "Strong teamwork where staff lift each other."
             ],
             "verifyAns": 3,
             "arHint": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع به",
@@ -6111,11 +6127,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Team Member",
             "facts": [
-              "Your Role & Surface Goal: Team Member (60s): Confirm your individual role, raise 1 early practical concern safely (missing fragile stickers), and propose a collaborative peer handoff.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Understood—I own Bay 1 labels by 10:30, and since you invited honest flags...\""
+              "Your Job (60s): Confirm your own role, raise 1 early issue (missing fragile tags), suggest a peer check.",
+              "Private Goal: Speak up safely before small issues slow down the whole shift.",
+              "Start Like This: \"Got it! I own Bay 1 labels by 10:30, and I spotted missing fragile tags.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I own Bay 1 labels. Also, we need more fragile stickers.",
             "verifyPrompt": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
             "verifyOptions": [
               "Secrecy by hoarding schedule facts from teams.",
@@ -6134,8 +6150,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L09 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L09 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which duty belongs specifically to a team leader rather than an individual team member?",
@@ -6156,10 +6173,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which responsibility belongs directly to every effective team member during daily operations?",
             "verifyOptions": [
               "Changing project scope unilaterally without leader input.",
@@ -6175,9 +6193,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Express Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Strong teamwork created through aligned collaborative team effort.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Give each person a clear role and share facts together.",
+          "Wait until shift end and fix problems without written notes.",
+          "Let one lead decide alone without telling the four-person team."
         ],
         "bestDecision": 0
       },
@@ -6584,11 +6602,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Team Leader",
             "facts": [
-              "Your Role & Surface Goal: Team Leader (60s): Welcome Partner B privately, recognize 1 real strength (accurate pallet checks), describe 1 specific behavior gap objectively (skipping end-of-shift radio sign-off twice), and ask an open two-way question.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Thanks for stepping into Office B—first, your pallet accuracy hit 100% this week...\""
+              "Your Job (60s): Talk in private, praise 1 real strength, state 1 missed radio sign-off, ask an open question.",
+              "Private Goal: Give kind, fact-based feedback that helps growth without shame.",
+              "Start Like This: \"Thanks for meeting in private. Your pallet checks were 100% right this week.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Let us talk privately about one strength and one habit fix.",
             "verifyPrompt": "Which responsibility belongs directly to every effective team member during daily operations?",
             "verifyOptions": [
               "Changing project scope unilaterally without leader input.",
@@ -6607,17 +6625,17 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Team Member",
             "facts": [
-              "Your Role & Surface Goal: Team Member (60s): Receive the feedback non-defensively, explain the 4 PM rush delay point honestly, and agree a concrete daily 3:55 PM alarm + Thursday check-in.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"I appreciate you sharing that privately—at 4 PM Gate 2 vans arrive together so I forgot...\""
+              "Your Job (60s): Hear the feedback calmly, explain the 4 PM rush, agree on a 3:55 PM alarm and check-in.",
+              "Private Goal: Turn helpful feedback into one clear daily habit.",
+              "Start Like This: \"Thanks for telling me privately. At 4 PM, Gate 2 vans arrive all at once.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+            "spokenStarter": "Thanks for the tip. I will set a 3:55 PM alarm today.",
+            "verifyPrompt": "After early clashes, a Riyadh team sets shared rules and works together with trust. Which Tuckman stage is this?",
             "verifyOptions": [
-              "Forming as strangers meet with polite uncertainty.",
-              "Storming as heated style clashes first erupt.",
-              "Norming as shared habits and cohesion solidify.",
-              "Dissolving as contracts expire after final audits."
+              "Forming: new members meet with polite care.",
+              "Storming: style clashes show up in talks.",
+              "Norming: shared rules build smooth teamwork.",
+              "Performing: teams hit goals at top speed."
             ],
             "verifyAns": 2,
             "arHint": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الر",
@@ -6630,8 +6648,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L10 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L10 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
@@ -6652,10 +6671,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "According to Hackman and Katz, when do team members show the highest active involvement and ownership?",
             "verifyOptions": [
               "When they see their work serving meaningful purpose.",
@@ -6701,23 +6721,23 @@ export const CURRICULUM = {
           "rationale": "Mona combined every textbook hallmark of effective constructive feedback."
         },
         {
-          "stem": "Why can giving ONLY constant praise—while hiding every development gap—actually hurt an employee's career?",
+          "stem": "Why can giving ONLY praise—and hiding every real gap—hurt a worker's career over time?",
           "options": [
-            "Positive recognition destroys inner workplace motivation.",
-            "Celebrating wins triggers severe emotional contagion.",
-            "Imbalanced praise without honest guidance prevents skill growth.",
-            "Polite encouragement violates Saudi Labor Law contracts."
+            "Kind praise stops workers from liking their job.",
+            "Too much praise makes shift teams work slower.",
+            "Praise with no honest tips blocks skill growth.",
+            "Warm words hide daily numbers from the boss."
           ],
           "ans": 2,
           "rationale": "Unit 4 notes feedback imbalance works both ways: all criticism crushes confidence, while all praise without development areas stalls growth."
         },
         {
-          "stem": "A logistics manager tracks 99% on-time dispatch and low budget waste, yet ignores rising tension and exhaustion until three top clerks resign. Which KPI side did he miss?",
+          "stem": "A lead tracks 99% on-time trucks and low cost, yet ignores high stress until three top clerks quit. What did he miss?",
           "options": [
-            "Quantitative indicators of truck departure timestamps.",
-            "Qualitative indicators of morale, engagement, and cohesion.",
-            "External threats of global maritime fuel tariffs.",
-            "Physical barriers of broken warehouse headset wires."
+            "Hard numbers tracking truck arrival times.",
+            "People numbers tracking team mood and trust.",
+            "Outside risks tracking global fuel prices.",
+            "Safety tools checking worn headset wires."
           ],
           "ans": 1,
           "rationale": "Lasting team performance requires monitoring engagement, morale, and learning alongside hard output numbers."
@@ -7079,13 +7099,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Quizmaster A",
+            "title": "Quiz Partner A",
             "facts": [
-              "Your Role & Surface Goal: Quizmaster A (60s): Challenge Partner B with 2 scenarios: (1) noisy dock + heavy acronyms — name both barriers & fixes; (2) angry email arrives — walk through Self-Awareness -> Self-Regulation -> Reframe!",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Scenario One: Loud dock plus heavy acronyms—name both barriers and your fix!\""
+              "Your Job (60s): Ask 2 cases: (1) loud dock + hard codes (name barriers & fixes); (2) angry email steps.",
+              "Private Goal: Help Partner B review Midterm Units 1–6 using clear, simple examples.",
+              "Start Like This: \"Case one: loud dock plus hard codes. Name both barriers and your fix!\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Here is Case One: name both barriers and one clear fix.",
             "verifyPrompt": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
             "verifyOptions": [
               "Clarity tailored to the audience knowledge level.",
@@ -7102,13 +7122,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Challenger B -> Swap at Chime",
+            "title": "Challenger B",
             "facts": [
-              "Your Role & Surface Goal: Challenger B -> Swap at Chime (60s): Answer crisply in plain English, then quiz Partner A on: (1) Collaborating vs. Compromising; (2) Iceberg listening + 1 presentation rule!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Noise is physical and acronyms are word-meaning—I'd move quiet, use visuals, and speak plainly...\""
+              "Your Job (60s): Answer clearly, then quiz A on win-win vs. split-the-difference, plus deep listening.",
+              "Private Goal: Swap roles at the chime so both partners practice every core rule.",
+              "Start Like This: \"Noise is physical and codes are word barriers. I move quiet and speak plainly.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Great! Now explain win-win teamwork versus meeting halfway.",
             "verifyPrompt": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
             "verifyOptions": [
               "A three-page unformatted block of dense prose.",
@@ -7127,8 +7147,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's R01 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's R01 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
@@ -7149,16 +7170,17 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
+            "verifyPrompt": "Knowing the right reply speed and polite tone on work chat apps is called what?",
             "verifyOptions": [
-              "Emotional contagion from negative corridor complaints.",
-              "Cognitive anchoring during supplier rate negotiations.",
-              "Social loafing across oversized warehouse project groups.",
-              "Digital etiquette across modern workplace messaging tools."
+              "Team mood spreading in work meetings.",
+              "First-number bias during price talks.",
+              "Less effort inside a very big group.",
+              "Digital manners for polite work chats."
             ],
             "verifyAns": 3,
             "arHint": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، ",
@@ -7209,12 +7231,12 @@ export const CURRICULUM = {
           "rationale": "Splitting a moderate scheduling overlap fairly so both proceed is Compromising."
         },
         {
-          "stem": "Before walking onstage for a big logistics pitch, Mariam feels her hands shake, takes four slow breaths, and opens with a relatable port story. Which skills combined?",
+          "stem": "Before a big pitch, Mariam's hands shake. She takes four slow breaths and opens with a short port story. Which skills pair here?",
           "options": [
-            "Word-meaning jargon paired with rigid posture freeze.",
-            "Negative contagion paired with dense text overload.",
-            "Passive avoidance paired with skipped slide prep.",
-            "Anxiety breathing control paired with engaging storytelling."
+            "Clear slide layout paired with fast pacing.",
+            "Team mood control paired with long charts.",
+            "Conflict compromise paired with group polling.",
+            "Calm breath control paired with clear storytelling."
           ],
           "ans": 3,
           "rationale": "Deep breathing calms physiological nerves while storytelling captures audience engagement."
@@ -7571,13 +7593,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Examiner A",
+            "title": "Quiz Examiner A",
             "facts": [
-              "Your Role & Surface Goal: Examiner A (60s): Give Partner B two live prompts: (1) A supplier offers gifts + asks for rival prices — give the Saudi ethics ruling; (2) An 8-person team loafs and hides errors — give the 2-part leadership fix!",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Case One: A bidding vendor offers gifts and asks for rival rates—state your ruling!\""
+              "Your Job (60s): Ask 2 cases: (1) vendor gift for rival prices; (2) 8-person team hides errors.",
+              "Private Goal: Test clear ethics choices and team leadership fixes before the Midterm.",
+              "Start Like This: \"Case one: a vendor offers a gift for rival prices. What is your ruling?\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Case One: a vendor offers a gift for prices. What do you do?",
             "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "verifyOptions": [
               "Run a private side business using office printers.",
@@ -7594,13 +7616,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Candidate B -> Swap at Chime",
+            "title": "Candidate B",
             "facts": [
-              "Your Role & Surface Goal: Candidate B -> Swap at Chime (60s): Solve both cleanly, then test Partner A on: (1) Tuckman's 4 stages in order; (2) Turning 'You're careless!' in a corridor into 5/5 constructive feedback!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Decline the gift to avoid conflict of interest, protect data privacy, and disclose to compliance...\""
+              "Your Job (60s): Answer both, then test A on Tuckman's 4 stages and kind private feedback.",
+              "Private Goal: Give sharp, complete answers using plain A2–B1 words.",
+              "Start Like This: \"Refuse the gift, protect price data, and report the offer to your manager.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Now put Tuckman's four team stages in the right order.",
             "verifyPrompt": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "verifyOptions": [
               "A physical barrier requiring quieter headset speakers.",
@@ -7619,8 +7641,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's R02 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's R02 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
@@ -7641,16 +7664,17 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
+            "verifyPrompt": "Which idea shows a team getting better results together than working alone?",
             "verifyOptions": [
-              "Avoidance created through postponed conflict discussions.",
-              "Anchoring created through first-impression price bias.",
-              "Loafing created through vague unmonitored group roles.",
-              "Strong teamwork created through aligned collaborative team effort."
+              "Avoiding talks so small problems stay hidden.",
+              "First-number bias that shapes early choices.",
+              "Less effort when group roles stay unclear.",
+              "Strong teamwork where staff lift each other."
             ],
             "verifyAns": 3,
             "arHint": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام ا",
@@ -7985,11 +8009,11 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which str",
+              "situation": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
               "options": [
-                "Setting clear work-life boundaries to prevent fatigue.",
-                "Practicing lack of owning your work toward daily duties.",
-                "Creating word-meaning barriers across shift handovers."
+                "Setting clear work-life limits to rest well.",
+                "Checking work chats late to stay alert.",
+                "Doing small tasks now to skip big ones."
               ],
               "best": 0,
               "reaction": "Correct answer matches the L11 lesson rule."
@@ -8035,9 +8059,9 @@ export const CURRICULUM = {
           {
             "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
             "opts": [
-              "Practicing lack of owning your work toward daily duties.",
-              "Setting clear work-life boundaries to prevent fatigue.",
-              "Creating word-meaning barriers across shift handovers."
+              "Checking work chats late to stay alert.",
+              "Setting clear work-life limits to rest well.",
+              "Doing small tasks now to skip big ones."
             ],
             "best": 1
           },
@@ -8080,17 +8104,17 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Coordinator",
             "facts": [
-              "Your Role & Surface Goal: Coordinator (60s): Your supervisor just asked for a routine archive cleanup while you're finishing a critical 12:00 PM customs manifest. Respectfully propose an Eisenhower sorting + afternoon time-block or delegation.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"I want to make sure both tasks hit high quality—right now the 12:00 customs manifest is Quadrant 1...\""
+              "Your Job (60s): A boss asks to tidy old files during a 12:00 customs rush. Sort tasks and suggest a time.",
+              "Private Goal: Protect the urgent customs list while replying politely to your boss.",
+              "Start Like This: \"I want both tasks done well. Right now, the 12:00 customs list is Box 1.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+            "spokenStarter": "The customs list is due at 12:00. Can I file later today?",
+            "verifyPrompt": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
             "verifyOptions": [
-              "Practicing lack of owning your work toward daily duties.",
-              "Setting clear work-life boundaries to prevent fatigue.",
-              "Creating word-meaning barriers across shift handovers.",
-              "Showing fixed-mindset avoidance of career growth."
+              "Checking work chats late to stay alert.",
+              "Setting clear work-life limits to rest well.",
+              "Doing small tasks now to skip big ones.",
+              "Sharing team news through short daily notes."
             ],
             "verifyAns": 1,
             "arHint": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغ",
@@ -8103,11 +8127,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Supervisor",
             "facts": [
-              "Your Role & Surface Goal: Supervisor (60s): Appreciate the early-action prioritization (zero silent missed deadlines!), approve delegating the routine archive Q3 piece, and agree a quick 11:45 check.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Thank you for flagging priorities clearly instead of multitasking both poorly...\""
+              "Your Job (60s): Praise the early warning, pass the routine filing to a peer, set an 11:45 check.",
+              "Private Goal: Reward clear priority sorting instead of pushing weak multitasking.",
+              "Start Like This: \"Thank you for sorting tasks clearly instead of rushing both jobs at once.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good sorting! Let us check the customs list again at 11:45.",
             "verifyPrompt": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
             "verifyOptions": [
               "Single-tasking wastes memory and slows every brain.",
@@ -8126,8 +8150,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L11 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L11 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
@@ -8148,10 +8173,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "What is the central goal of effective workplace time management?",
             "verifyOptions": [
               "Prioritizing high-value work sustainably rather than rushing.",
@@ -8549,9 +8575,9 @@ export const CURRICULUM = {
           {
             "label": "3. In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
             "opts": [
-              "Not urgent and not important, so eliminate it.",
-              "Critical client compliance, so escalate to directors.",
-              "Urgent and important, so tackle it first."
+              "Not urgent, not important: drop it now.",
+              "Urgent, not important: pass it to a peer.",
+              "Urgent and important: do it right now."
             ],
             "best": 0
           }
@@ -8576,11 +8602,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Employee",
             "facts": [
-              "Your Role & Surface Goal: Employee (60s): A colleague asks you at 5:30 PM to reformat a non-urgent next-week slide deck tonight at home. Politely uphold your evening recovery boundary AND offer a clear tomorrow-morning time-block.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"I'd be glad to help make those slides shine, and since the talk is next week...\""
+              "Your Job (60s): At 5:30 PM, a peer wants non-urgent slides fixed tonight. Keep your evening limit kindly.",
+              "Private Goal: Protect rest time after work while offering a clear morning time block.",
+              "Start Like This: \"I am happy to help with those slides. Since next week is open, let us do 9 AM.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "I want to help well. Can we review those slides at 9:00 AM?",
             "verifyPrompt": "What is the central goal of effective workplace time management?",
             "verifyOptions": [
               "Prioritizing high-value work sustainably rather than rushing.",
@@ -8599,11 +8625,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Colleague / Lead",
             "facts": [
-              "Your Role & Surface Goal: Colleague / Lead (60s): Respect the healthy boundary warmly, confirm the task is Quadrant 2 (not a midnight emergency), and lock the 9:00 AM morning review.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"You're completely right—this is Quadrant 2, not a midnight crisis, and fresh morning eyes will be sharper...\""
+              "Your Job (60s): Respect the evening limit warmly, agree the task is Box 2 (not urgent), lock 9:00 AM.",
+              "Private Goal: Show healthy work limits protect team energy and work quality.",
+              "Start Like This: \"You are right. This task is Box 2, and fresh morning focus works better.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Fair point! Fresh eyes at 9:00 AM will make the deck sharper.",
             "verifyPrompt": "In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
             "verifyOptions": [
               "Urgent and important, requiring immediate focused action.",
@@ -8622,16 +8648,17 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L12 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L12 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
+            "verifyPrompt": "In the 4-box task grid, watching unrelated funny clips during morning rush goes in which box?",
             "verifyOptions": [
-              "Critical client compliance, so escalate to directors.",
-              "Urgent and important, so tackle it first.",
-              "Important long-term strategy, so block two hours.",
-              "Not urgent and not important, so eliminate it."
+              "Urgent, not important: pass it to a peer.",
+              "Urgent and important: do it right now.",
+              "Not urgent, important: plan it for later.",
+              "Not urgent, not important: drop it now."
             ],
             "verifyAns": 3,
             "arHint": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل",
@@ -8644,10 +8671,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "How should a supervisor treat tasks that feel urgent—like routine supply requests—but do not require leadership judgment?",
             "verifyOptions": [
               "Work until midnight daily doing every clerk job.",
@@ -9071,13 +9099,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Operations Analyst",
+            "title": "Ops Analyst",
             "facts": [
-              "Your Role & Surface Goal: Operations Analyst (60s): Present a recurring hub problem (every Wednesday 15 fragile parcels arrive cracked), trace 3 quick 'Whys' past driver blame to missing foam dividers on Packing Table 3, and propose Step 5–6 execution.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Instead of blaming Wednesday drivers, we defined the gap and traced three Whys...\""
+              "Your Job (60s): 15 fragile boxes crack every Wednesday. Ask 3 Whys past driver blame to missing foam.",
+              "Private Goal: Find the real root cause instead of blaming the wrong person.",
+              "Start Like This: \"Instead of blaming drivers, we checked the data and asked three Whys.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Three Whys showed missing foam dividers on Packing Table 3.",
             "verifyPrompt": "Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
             "verifyOptions": [
               "Stereotyping aimed at night-shift driver nationalities.",
@@ -9096,11 +9124,11 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Hub Manager",
             "facts": [
-              "Your Role & Surface Goal: Hub Manager (60s): Praise the root-cause detective work over symptom-patching, ask 1 Step 4 workability/cost question, and confirm the 2-week Step 6 monitoring check.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Great catch peeling past the surface symptom—how much will auto-restocking foam dividers cost?\""
+              "Your Job (60s): Praise root-cause thinking, ask 1 cost question, set a 2-week results check.",
+              "Private Goal: Make sure the fix is fair in cost and actually stops cracked boxes.",
+              "Start Like This: \"Great job finding the real cause. What will auto-restocking foam cost?\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good detective work! Let us check crack rates in two weeks.",
             "verifyPrompt": "Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
             "verifyOptions": [
               "Multitasking to finish three reports at once.",
@@ -9119,8 +9147,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L13 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L13 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
@@ -9141,10 +9170,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
             "verifyOptions": [
               "Ignoring long-term safety risks to save minutes.",
@@ -9179,12 +9209,12 @@ export const CURRICULUM = {
           "rationale": "Steps 1 and 2 require defining scope and gathering data to uncover root causes before spending budget."
         },
         {
-          "stem": "When reviewing 200 warehouse errors, Analyst Dalal discovers that 165 errors come from just two look-alike item codes on Shelf B. Which tool guided this insight?",
+          "stem": "In 200 picking errors, Dalal finds 165 come from just two look-alike codes on Shelf B. Which tool showed this?",
           "options": [
-            "Pareto analysis spotting the vital few causes driving most errors.",
-            "Accommodating conflict yielding on minor uniform rules promptly.",
-            "LinkedIn endorsements validating personal brand reach clearly.",
-            "Emotional check-ins measuring morning breakroom optimism consistently."
+            "Pareto chart showing the few causes driving errors.",
+            "Five Whys trace finding the root human habit.",
+            "Scored matrix comparing three new vendor bids.",
+            "Gantt chart listing project owners and dates."
           ],
           "ans": 0,
           "rationale": "Pareto analysis focuses effort on the small number of causes generating the majority of defects."
@@ -9567,13 +9597,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Critical-Thinking Analyst",
+            "title": "Decision Analyst",
             "facts": [
-              "Your Role & Surface Goal: Critical-Thinking Analyst (60s): Respectfully flag Anchoring/Confirmation bias on a rushed truck-leasing pick, share 1 overlooked maintenance risk, and walk through a 3-criteria Decision Matrix winner.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Before we lock Vendor One, let's guard against anchoring on their low headline rent...\""
+              "Your Job (60s): Flag first-number bias in a rushed truck lease. Share 1 risk and show a 3-point score.",
+              "Private Goal: Help the team pick on total facts, not just the lowest headline price.",
+              "Start Like This: \"Before we pick Vendor One, let us check past the low starting rent.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Let us score all three vendors using our fair points table.",
             "verifyPrompt": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
             "verifyOptions": [
               "Ignoring long-term safety risks to save minutes.",
@@ -9590,13 +9620,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Committee Chair",
+            "title": "Meeting Chair",
             "facts": [
-              "Your Role & Surface Goal: Committee Chair (60s): Welcome the constructive dissent (breaking Groupthink!), verify ethical/safety compliance on Vendor Two, and agree a 30-day Step 7 outcome review.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Thank you for challenging groupthink with objective matrix data—that maintenance gap is huge...\""
+              "Your Job (60s): Welcome the honest pushback, check safety rules on Vendor Two, set a 30-day review.",
+              "Private Goal: Break group-agreement bias so the team makes a safer decision.",
+              "Start Like This: \"Thanks for speaking up with clear scores. That repair risk matters a lot.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good catch! Let us review vendor results after 30 days.",
             "verifyPrompt": "Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
             "verifyOptions": [
               "Decision journaling to build owning your work and judgment.",
@@ -9615,8 +9645,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L14 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L14 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
@@ -9637,10 +9668,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
             "verifyOptions": [
               "Exact problem statements skip data gathering steps.",
@@ -10011,11 +10043,11 @@ export const CURRICULUM = {
               "reaction": "Correct answer matches the L15 lesson rule."
             },
             {
-              "situation": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+              "situation": "Why should each person write a SWOT draft alone before group sharing?",
               "options": [
-                "Independent reflection prevents groupthink and protects ho",
-                "Skipping personal thought saves useful follow-up action.",
-                "Silent writing blocks teammates from ever collaborating."
+                "Solo drafts stop group bias and keep honesty.",
+                "Solo drafts save time by cutting team talks.",
+                "Group talks first bring more honest weak spots."
               ],
               "best": 0,
               "reaction": "Correct answer matches the L15 lesson rule."
@@ -10076,11 +10108,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Career Planner A",
             "facts": [
-              "Your Role & Surface Goal: Career Planner A (60s): Share 1 evidence-backed Strength, 1 honest Weakness, and 1 external Vision 2030 logistics Opportunity—then state your 6-month TOWS SMART goal.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"For my 6-month CPD plan, one evidence-backed strength is..., while one honest gap is...\""
+              "Your Job (60s): Share 1 proven strength, 1 honest weak spot, 1 Vision 2030 chance, and 1 SMART goal.",
+              "Private Goal: Build a real 6-month growth goal backed by clear proof.",
+              "Start Like This: \"For my 6-month plan, one proven strength is accuracy, and one gap is pacing.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "My 6-month SMART goal uses one strength and one real gap.",
             "verifyPrompt": "When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
             "verifyOptions": [
               "Only positive compliments while hiding skill gaps.",
@@ -10097,13 +10129,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "CPD Validator B",
+            "title": "Goal Checker B",
             "facts": [
-              "Your Role & Surface Goal: CPD Validator B (60s): Check whether Partner A's Strength had concrete proof and verify all 5 S-M-A-R-T letters on their goal; suggest 1 small mastery step to boost self-belief!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Your evidence made that strength super trusted, and your deadline nailed the Time-bound check...\""
+              "Your Job (60s): Check for real proof, verify all 5 SMART letters, suggest 1 small next step.",
+              "Private Goal: Help Partner A make their goal clear, doable, and confidence-building.",
+              "Start Like This: \"Your proof makes that strength clear, and your date checks the Time box.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Your date is clear! What small step will you try this week?",
             "verifyPrompt": "In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
             "verifyOptions": [
               "Threats as an obstacle blocking career progress.",
@@ -10122,8 +10154,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L15 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L15 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
@@ -10144,16 +10177,17 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
+            "verifyPrompt": "Why should each person write a SWOT draft alone before group sharing?",
             "verifyOptions": [
-              "Skipping personal thought saves useful follow-up action.",
-              "Silent writing blocks teammates from ever collaborating.",
-              "Group conformity produces more honest weakness lists.",
-              "Independent reflection prevents groupthink and protects honesty."
+              "Solo drafts save time by cutting team talks.",
+              "Silent writing stops staff from sharing ideas.",
+              "Group talks first bring more honest weak spots.",
+              "Solo drafts stop group bias and keep honesty."
             ],
             "verifyAns": 3,
             "arHint": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMAR",
@@ -10531,9 +10565,9 @@ export const CURRICULUM = {
           {
             "label": "1. Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
             "opts": [
-              "Skipping personal thought saves useful follow-up action.",
-              "Silent writing blocks teammates from ever collaborating.",
-              "Independent reflection prevents groupthink and protects honesty."
+              "Solo drafts save time by cutting team talks.",
+              "Silent writing stops staff from sharing ideas.",
+              "Solo drafts stop group bias and keep honesty."
             ],
             "best": 2
           },
@@ -10576,17 +10610,17 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Project Lead A",
             "facts": [
-              "Your Role & Surface Goal: Project Lead A (60s): Pitch 1 creative warehouse improvement ('What if we color-code return bins to cut sorting errors 40%?'), explain how it honors fairness/safety values, and walk through 3 dependent Gantt milestones + owners.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Our creative 'What if?' upgrade is color-coded return bins—built from frontline crew ideas...\""
+              "Your Job (60s): Pitch color-coded return bins to cut errors 40%. Link to fairness and show 3 Gantt steps.",
+              "Private Goal: Turn a fresh crew idea into a clear, fair, step-by-step plan.",
+              "Start Like This: \"Our fresh idea is color-coded return bins, built from floor crew tips.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+            "spokenStarter": "Here are our three Gantt steps, owners, and target dates.",
+            "verifyPrompt": "Why should each person write a SWOT draft alone before group sharing?",
             "verifyOptions": [
-              "Skipping personal thought saves useful follow-up action.",
-              "Silent writing blocks teammates from ever collaborating.",
-              "Group conformity produces more honest weakness lists.",
-              "Independent reflection prevents groupthink and protects honesty."
+              "Solo drafts save time by cutting team talks.",
+              "Silent writing stops staff from sharing ideas.",
+              "Group talks first bring more honest weak spots.",
+              "Solo drafts stop group bias and keep honesty."
             ],
             "verifyAns": 3,
             "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
@@ -10597,13 +10631,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Operations Sponsor B",
+            "title": "Project Sponsor B",
             "facts": [
-              "Your Role & Surface Goal: Operations Sponsor B (60s): Praise the uncluttered Gantt dependencies and value alignment, throw 1 realistic curveball ('Supplier bins arrive 3 days late!'), and check how Partner A flexes the Gantt chart.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Love how clean your dependencies and named owners are—quick curveball: bin delivery slips three days...\""
+              "Your Job (60s): Praise clear steps and owners, add 1 delay (bins arrive 3 days late), check the plan flex.",
+              "Private Goal: Test whether the Gantt schedule bends smoothly when one step slips.",
+              "Start Like This: \"Your owners and steps are super clear. Quick test: bins arrive 3 days late.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Nice plan! If bins slip three days, which step moves next?",
             "verifyPrompt": "According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
             "verifyOptions": [
               "Specific, challenging goals paired with regular feedback.",
@@ -10622,16 +10656,17 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L16 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L16 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What is a 'stretch goal' in professional self-development, and how must it be balanced?",
+            "verifyPrompt": "What is a 'stretch goal' in job growth, and how should you balance it?",
             "verifyOptions": [
-              "A trivial daily chore requiring zero new learning.",
-              "A flexible wish lacking measurable completion signs.",
-              "An ambitious target balanced carefully to avoid burnout.",
-              "An impossible demand designed to break team morale."
+              "An easy daily task with no new skill.",
+              "A loose wish with no clear finish date.",
+              "A hard but fair goal that avoids stress.",
+              "A fast target with no plan for checks."
             ],
             "verifyAns": 2,
             "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
@@ -10644,10 +10679,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
             "verifyOptions": [
               "Safe-to-speak trust welcoming small pilot experiments.",
@@ -10693,12 +10729,12 @@ export const CURRICULUM = {
           "rationale": "Amabile's creativity model requires all three: expertise, creative-thinking skills, and inner drive."
         },
         {
-          "stem": "Two shift teams request the same training grant; Manager Adel publishes objective scoring criteria, listens to both teams' needs empathetically, and owns the final split openly. Which foundation is guiding Adel?",
+          "stem": "Two teams want one training grant. Adel shares clear scoring rules, listens to both needs, and owns the choice. What guides him?",
           "options": [
-            "Hidden favoritism rewarding whichever lead complains loudest.",
-            "Human values of fairness, empathy, transparency, and ownership.",
-            "Avoidant delay postponing training grants until budgets expire.",
-            "Groupthink conformity copying last year's unequal split."
+            "Quick compromise splitting the grant without scoring.",
+            "Core values of fairness, care, and owning choices.",
+            "Group agreement copying last year's grant split.",
+            "Quiet avoidance waiting for a senior director."
           ],
           "ans": 1,
           "rationale": "Value-driven leadership balances fairness, transparency, empathy, and responsibility."
@@ -11073,11 +11109,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "SLA Trainee A",
             "facts": [
-              "Your Role & Surface Goal: SLA Trainee A (60s): Deliver a warm, authentic 20-second introduction (your Capstone Part 4 LinkedIn headline + 1 verified strength), then ask 2 smart informational-interview questions about succeeding in Partner B's logistics specialty.",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Good afternoon! I'm an SLA Diploma trainee focusing on cold-chain and high-EQ warehouse ops...\""
+              "Your Job (60s): Give a warm 20-second intro (headline + 1 strength), then ask 2 smart career questions.",
+              "Private Goal: Sound honest, prepared, and curious when meeting a logistics leader.",
+              "Start Like This: \"Good afternoon! I am an SLA trainee focused on cold-chain warehouse work.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Hello! What daily habit helps junior staff grow fast here?",
             "verifyPrompt": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
             "verifyOptions": [
               "Safe-to-speak trust welcoming small pilot experiments.",
@@ -11094,13 +11130,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Industry Specialist B",
+            "title": "Industry Expert B",
             "facts": [
-              "Your Role & Surface Goal: Industry Specialist B (60s): Share 2 practical career tips (e.g., concrete 7 C's + Gantt reliability), suggest 1 skill-gap resource, and welcome a LinkedIn connection!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Great question—technical tools change fast, so reliable ownership and clear 7 C's briefings set top juniors apart...\""
+              "Your Job (60s): Share 2 job tips (clear 7 C's + Gantt care), name 1 skill link, welcome LinkedIn.",
+              "Private Goal: Give practical, honest advice a new graduate can use right away.",
+              "Start Like This: \"Great question! Tools change fast, so clear updates set strong staff apart.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Clear updates and steady ownership stand out on every shift.",
             "verifyPrompt": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
             "verifyOptions": [
               "A conflict of interest violating company ethics.",
@@ -11119,8 +11155,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L17 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L17 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "How do modern career paths typically differ from traditional twentieth-century career ladders?",
@@ -11141,10 +11178,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Comparing the skills required by your next target role against your current abilities is called what?",
             "verifyOptions": [
               "A Ringelmann audit shrinking oversized work groups.",
@@ -11179,12 +11217,12 @@ export const CURRICULUM = {
           "rationale": "Skill-gap analysis identifies exact competencies and certifications needed for your next step."
         },
         {
-          "stem": "Research by Labrecque et al. shows professionals who actively manage an authentic personal brand gain which workplace advantage?",
+          "stem": "Research shows staff who build an honest personal brand on work apps gain which main benefit?",
           "options": [
-            "Automatic promotion without earning real skill endorsements.",
-            "Higher perceived competence, reliability, and collaboration opportunities.",
-            "Exemption from delivering daily operational KPIs.",
-            "Permission to ignore company data privacy rules online."
+            "Higher pay raises with no extra work proof.",
+            "Stronger trust, respect, and more team chances.",
+            "Fewer daily targets on busy warehouse shifts.",
+            "Faster approval to skip team review meetings."
           ],
           "ans": 1,
           "rationale": "Consistent, authentic self-branding increases visibility, trust, and trust."
@@ -11520,9 +11558,9 @@ export const CURRICULUM = {
           {
             "label": "1. Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
             "opts": [
-              "Active listening guided by the Iceberg Model.",
-              "Reciprocal networking across cross-functional hub teams.",
-              "Unconscious stereotyping twisting fair workplace judgment."
+              "Deep listening to find a person's real need.",
+              "Fair network building across busy work teams.",
+              "Unfair label based on group, not real facts."
             ],
             "best": 2
           },
@@ -11563,19 +11601,19 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Hesitant Teammate A",
+            "title": "Hesitant Teammate",
             "facts": [
-              "Your Role & Surface Goal: Hesitant Teammate A (60s): Express frustration after a sudden cloud-dispatch update caused you two errors AND mention a cross-cultural worry ('In my old office, asking questions looked weak'). Pivot to a Growth Mindset once encouraged!",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Honestly, this new cloud screen tripped me up twice, and in my last firm asking for help looked bad...\""
+              "Your Job (60s): Share frustration over 2 errors on a new app and a worry that asking looks weak.",
+              "Private Goal: Shift from fear of mistakes to a growth mindset after kind support.",
+              "Start Like This: \"This new app tripped me up twice. In my old job, asking looked weak.\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
+            "spokenStarter": "I made two errors on the new app and felt nervous to ask.",
+            "verifyPrompt": "You assume a quiet peer from another country cannot lead, without asking. Which barrier is this?",
             "verifyOptions": [
-              "Active listening guided by the Iceberg Model.",
-              "Unconscious stereotyping twisting fair workplace judgment.",
-              "Reciprocal networking across cross-functional hub teams.",
-              "Evidence-based SWOT validation using clear metrics."
+              "Deep listening to find a person's real need.",
+              "Unfair label based on group, not real facts.",
+              "Fair network building across busy work teams.",
+              "Clear SWOT check built on true work proof."
             ],
             "verifyAns": 1,
             "arHint": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترا",
@@ -11586,13 +11624,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Resilient & Inclusive Lead B",
+            "title": "Supportive Lead",
             "facts": [
-              "Your Role & Surface Goal: Resilient & Inclusive Lead B (60s): Normalize Day-1 learning curveballs with Carol Dweck's Growth Mindset, affirm inclusive cultural safe-to-speak trust ('Here questions are respected!'), and agree a 10-minute buddy check.",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Day-One glitches happen to all of us—around here asking questions shows early-action ownership, never weakness!\""
+              "Your Job (60s): Show Day-1 errors are normal, say questions are respected here, plan a 10-minute buddy check.",
+              "Private Goal: Build a growth mindset and make mixed-culture teammates feel safe.",
+              "Start Like This: \"Day-One slips happen to everyone. Here, asking questions shows smart ownership!\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Questions are always welcome here. Let us check it together.",
             "verifyPrompt": "How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
             "verifyOptions": [
               "Varied life perspectives challenge blind spots creatively.",
@@ -11611,8 +11649,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's L18 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's L18 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
@@ -11633,10 +11672,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
             "verifyOptions": [
               "Insisting paper forms beat every new system.",
@@ -11671,12 +11711,12 @@ export const CURRICULUM = {
           "rationale": "Modifying workflows early and helping colleagues adjust exemplifies workplace flexibility."
         },
         {
-          "stem": "After an unexpected supplier bankruptcy ruins three weeks of planning, Team Lead Salma stays composed, runs a 15-minute 'lessons & pivot' huddle, and restores crew energy. What trait is Salma modeling?",
+          "stem": "A supplier closes and ruins three weeks of plans. Salma stays calm, holds a 15-minute pivot chat, and lifts the crew. Which trait is this?",
           "options": [
-            "Avoidance by shutting down operations for the quarter.",
-            "Bounce-Back Skill by recovering composure, purpose, and team morale.",
-            "Stereotyping by judging all suppliers without data.",
-            "Perfectionism by blaming herself endlessly without acting."
+            "Avoiding risk by pausing the project schedule.",
+            "Bounce-back skill restoring calm focus and energy.",
+            "Stereotyping by distrusting all new local vendors.",
+            "Fixed mindset blaming the team for bad luck."
           ],
           "ans": 1,
           "rationale": "Bounce-Back Skill enables individuals and leaders to bounce back from setbacks while sustaining performance."
@@ -11977,11 +12017,11 @@ export const CURRICULUM = {
           "prompt": "Pick the calm, smart reply for each workplace moment:",
           "items": [
             {
-              "situation": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which str",
+              "situation": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
               "options": [
-                "Setting clear work-life boundaries to prevent fatigue.",
-                "Practicing lack of owning your work toward daily duties.",
-                "Creating word-meaning barriers across shift handovers."
+                "Setting clear work-life limits to rest well.",
+                "Checking work chats late to stay alert.",
+                "Doing small tasks now to skip big ones."
               ],
               "best": 0,
               "reaction": "Correct answer matches the R03 lesson rule."
@@ -12027,9 +12067,9 @@ export const CURRICULUM = {
           {
             "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
             "opts": [
-              "Practicing lack of owning your work toward daily duties.",
-              "Creating word-meaning barriers across shift handovers.",
-              "Setting clear work-life boundaries to prevent fatigue."
+              "Checking work chats late to stay alert.",
+              "Doing small tasks now to skip big ones.",
+              "Setting clear work-life limits to rest well."
             ],
             "best": 2
           },
@@ -12070,19 +12110,19 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Quizmaster A",
+            "title": "Quiz Partner A",
             "facts": [
-              "Your Role & Surface Goal: Quizmaster A (60s): Test Partner B on 2 prompts: (1) Sort 3 items into Eisenhower (live cold alarm, next-month cert study, routine copy chore) + state 2 burnout shields; (2) Explain Symptom vs. Root Cause!",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Prompt One: Sort a live cold alarm, next-month study, and routine copying—plus name two burnout shields!\""
+              "Your Job (60s): Test B on sorting 3 tasks (cold alarm, exam study, copies), 2 stress shields, and root cause.",
+              "Private Goal: Help Partner B sharpen Final Units 11–14 before the mock exam.",
+              "Start Like This: \"Task sort: cold alarm, next-month study, and routine copies. Where do they go?\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+            "spokenStarter": "Sort these three tasks and name two ways to stop burnout.",
+            "verifyPrompt": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
             "verifyOptions": [
-              "Practicing lack of owning your work toward daily duties.",
-              "Setting clear work-life boundaries to prevent fatigue.",
-              "Creating word-meaning barriers across shift handovers.",
-              "Showing fixed-mindset avoidance of career growth."
+              "Checking work chats late to stay alert.",
+              "Setting clear work-life limits to rest well.",
+              "Doing small tasks now to skip big ones.",
+              "Sharing team news through short daily notes."
             ],
             "verifyAns": 1,
             "arHint": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (ل",
@@ -12093,13 +12133,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Challenger B -> Swap at Chime",
+            "title": "Challenger B",
             "facts": [
-              "Your Role & Surface Goal: Challenger B -> Swap at Chime (60s): Answer crisply, then test Partner A on: (1) Contrast Anchoring, Confirmation Bias & Groupthink; (2) How a Weighted Decision Matrix + Step 6/7 Review stops bad choices!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"Cold alarm is Do Now Q1, study is Schedule Q2, copying is Delegate Q3—backed by 6 PM boundaries and sleep...\""
+              "Your Job (60s): Answer clearly, then quiz A on 3 thinking traps plus how a scored table fixes choices.",
+              "Private Goal: Swap roles at the chime so both partners recall every key tool.",
+              "Start Like This: \"Cold alarm is Box 1, study is Box 2, and copying is Box 3 to pass on.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Now compare first-number bias, group bias, and proof bias.",
             "verifyPrompt": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
             "verifyOptions": [
               "Single-tasking wastes memory and slows every brain.",
@@ -12118,8 +12158,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's R03 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's R03 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
@@ -12140,10 +12181,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
             "verifyOptions": [
               "Exact problem statements skip data gathering steps.",
@@ -12572,11 +12614,11 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Hiring Manager A",
             "facts": [
-              "Your Role & Surface Goal: Hiring Manager A (60s): Ask Partner B two crisp interview/exam prompts: (1) 'How do you handle overlapping deadlines and a sudden software change without burning out?' (2) 'How are you planning your next 12 months of CPD?'",
-              "Hidden Underlying Pressure (Do not blurt out—let B uncover!): You must protect the 16:00 client SLA without losing team morale.",
-              "Opening High-EQ Move: \"Welcome! First, tell me how you manage overlapping deadlines and sudden tech changes sustainably...\""
+              "Your Job (60s): Ask 2 interview questions: (1) tight deadlines + new app; (2) your next 12-month growth plan.",
+              "Private Goal: Coach Partner B to give calm, structured, job-ready answers.",
+              "Start Like This: \"Welcome! How do you handle tight deadlines and a sudden new work app?\""
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Tell me how you stay calm when deadlines and tools change.",
             "verifyPrompt": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
             "verifyOptions": [
               "They allow exaggerating degrees you never earned.",
@@ -12593,13 +12635,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Vision 2030 Candidate B -> Swap at Chime",
+            "title": "Job Candidate B",
             "facts": [
-              "Your Role & Surface Goal: Vision 2030 Candidate B -> Swap at Chime (60s): Deliver a confident 60-second synthesis weaving Eisenhower/Pomodoro/Boundaries + Growth-Mindset Flexibility + SWOT/SMART/Gantt/LinkedIn—then swap roles!",
-              "Hidden Underlying Need (Under the Iceberg): Unclear handovers—not laziness—caused yesterday's delay, and you need clear priority rules.",
-              "Opening High-EQ Move: \"I sort tasks with the Eisenhower Matrix in muted Pomodoros, protect evening boundaries, and greet new tech with a Growth Mindset...\""
+              "Your Job (60s): Give a clear 60-second answer linking Eisenhower, limits, growth mindset, SWOT, and Gantt.",
+              "Private Goal: Sound confident and practical, then swap roles at the chime.",
+              "Start Like This: \"I sort tasks with the 4-box grid, protect evening rest, and learn fast.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I use clear task boxes, set evening limits, and stay open.",
             "verifyPrompt": "What is the key difference between a career mentor and a career sponsor?",
             "verifyOptions": [
               "Mentors work externally while sponsors avoid meetings.",
@@ -12618,8 +12660,9 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Sentence Checker",
             "facts": [
-              "Check: Does each sentence use today's R04 rule?",
-              "Fix: Help your partner say 1 clear full sentence."
+              "Your Job (60s): Check if each sentence uses today's R04 rule.",
+              "Private Goal: Help your partner fix 1 unclear phrase politely.",
+              "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
@@ -12640,10 +12683,11 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Team Lead",
             "facts": [
-              "Lead: Keep your team talking (3 min).",
-              "Write: 3 agreed sentences on paper."
+              "Your Job (60s): Keep your team speaking clearly for 3 minutes.",
+              "Private Goal: Pick and write down 3 agreed team sentences.",
+              "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
-            "spokenStarter": "Let's pick our 3 best sentences and write them down.",
+            "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which personal factors work together to strengthen an employee's bounce-back skill during prolonged organizational change?",
             "verifyOptions": [
               "Cynicism, avoidance, fixed beliefs, and solo silence.",

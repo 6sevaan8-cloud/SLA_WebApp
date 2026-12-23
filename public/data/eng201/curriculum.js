@@ -4351,9 +4351,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Logistics Zone: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"to / via\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use clear 'to / via' routing with calm delay updates.",
+          "Send the draft email first and confirm customs facts later.",
+          "Promise a firm delivery time before checking the port status."
         ],
         "bestDecision": 0
       },
@@ -7543,13 +7543,13 @@ export const CURRICULUM = {
             "key": "role_b",
             "badge": "2 • Partner B",
             "color": "#0D9488",
-            "title": "Partner B — Logistics Customer Service Specialist (60 Seconds after chime)",
+            "title": "Partner B — Logistics Customer Service Agent (60 Seconds after chime)",
             "facts": [
-              "Your Desk Brief: Walk through all 5 hotline steps smoothly: 1) Empathize & apologize FOR, 2) Confirm address, 3) Check tracking, 4) Dispatch/escalate TO, 5) Confirm resolution!",
-              "Your Record Note: Dammam B2B Freight Hotline: Clear escalation paths transfer high-value cargo claims directly to senior supervisors.",
-              "Required Starter: \"I completely understand your frustration and apologize for... Let me check...\""
+              "Your Desk Brief: Walk through 5 hotline steps: 1) Apologize FOR the delay, 2) Confirm address, 3) Check tracking, 4) Escalate TO supervisor if needed, 5) Confirm the fix.",
+              "Your Record Note: Dammam B2B Freight Hotline sends high-value cargo claims directly to senior supervisors.",
+              "Required Starter: \"I understand your concern and apologize for the delay. Let me check the tracking now.\""
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Sure! Let me repeat that time to confirm.",
             "verifyPrompt": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
             "verifyOptions": [
               "Block their phone number",
@@ -9919,12 +9919,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which trade verb describes two countries swapping crude oil directly for industrial machinery?",
+            "verifyPrompt": "Which trade phrase means two countries swap crude oil directly for machines?",
             "verifyOptions": [
-              "Escalate oil to customs",
-              "Lashing oil onto pallets",
-              "Indent oil with forklifts",
-              "Trade oil for machinery"
+              "Clear oil through customs",
+              "Strap oil onto pallets",
+              "Load oil with forklifts",
+              "Trade oil for machines"
             ],
             "verifyAns": 3,
             "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل ا",
@@ -10811,12 +10811,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which closing presentation element tells decision-makers the exact next step to approve?",
+            "verifyPrompt": "Which closing talk element tells managers the exact next step to approve?",
             "verifyOptions": [
-              "A random personal riddle",
-              "An unexplained silence break",
+              "A list of past delays",
+              "A short team background",
               "A clear call to action",
-              "A list of typos"
+              "A chart of old costs"
             ],
             "verifyAns": 2,
             "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني م",
@@ -11208,9 +11208,9 @@ export const CURRICULUM = {
           {
             "label": "2. Which polite closing question checks whether a phone caller needs any extra help?",
             "opts": [
-              "Are you done talking?",
+              "Is there any other detail?",
               "May I assist further today?",
-              "Can I hang up?"
+              "Do you have more orders?"
             ],
             "best": 1
           },
@@ -11272,11 +11272,11 @@ export const CURRICULUM = {
               "Required Starter: \"In our Executive Summary, data was collected from... Findings show..., so we recommend...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which polite closing question checks whether a phone caller needs any extra help?",
+            "verifyPrompt": "Which polite closing question checks if a caller needs extra help?",
             "verifyOptions": [
-              "Are you done talking?",
-              "Can I hang up?",
-              "Anything else or bye?",
+              "Should I send this email?",
+              "Have you called last week?",
+              "Did your truck leave yet?",
               "May I assist further today?"
             ],
             "verifyAns": 3,
@@ -11331,9 +11331,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Gulf Terminal: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"is / will\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'is / will' clearly and record damage photos fast.",
+          "Close the call first and log damage details after lunch.",
+          "Approve the full claim payment before checking insurance cover."
         ],
         "bestDecision": 0
       },

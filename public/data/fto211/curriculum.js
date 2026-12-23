@@ -1455,9 +1455,9 @@ export const CURRICULUM = {
           {
             "label": "1. Freight System Component Priority",
             "opts": [
-              "Send trucks with no booking",
-              "Match vehicle + terminal gate slot + GPS",
-              "Ignore driver license check"
+              "Dispatch trucks before booking a gate slot",
+              "Match truck, gate slot, and live GPS",
+              "Book gate slot with paper logs only"
             ],
             "best": 1
           },
@@ -1581,9 +1581,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ambient heat hit 42°C outside Gate 4! Re-check cargo safety!",
         "decisions": [
-          "Keep sending trucks early without gate booking.",
-          "Pre-book terminal gate slots and switch on live TMS alerts.",
-          "Wait for the buyer to call before checking delays."
+          "Send trucks early and book the terminal gate slot after arrival.",
+          "Pre-book terminal gate slots and switch on live TMS delay alerts.",
+          "Keep paper gate logs and check truck locations once every shift."
         ],
         "bestDecision": 1
       },
@@ -1894,9 +1894,9 @@ export const CURRICULUM = {
               "scenario": "A 20-ton truck carries 18 tons of acid drums. Can we add 2 tons of bread?",
               "formula": "Hazmat Segregation Rule",
               "options": [
-                "Yes, fills the last 2 tons",
-                "No — never mix food & hazmat",
-                "Only at night"
+                "Yes, pack hazmat inside sealed drums",
+                "No, food and hazmat must stay apart",
+                "Yes, load hazmat at the rear door"
               ],
               "best": 1,
               "why": "Food must never share space with hazardous chemicals."
@@ -2068,9 +2068,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Customer calls asking to throw the 2 acid drums next to the dates to save 300 SAR!",
         "decisions": [
-          "Load acid drums next to fresh dates to save 300 SAR.",
-          "Keep 3 matched lanes: Reefer for dates, Hazmat LTL for acid, Parcel for tools.",
-          "Send everything in an open dump truck."
+          "Combine dates and acid in one sealed reefer truck to save a trip.",
+          "Run three lanes: reefer for dates, hazmat for acid, parcel tools.",
+          "Load all three orders in one dry box truck with wooden dividers."
         ],
         "bestDecision": 1
       },
@@ -2555,9 +2555,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Fuel rises 12% next Monday — contract locks base rate except fuel surcharge!",
         "decisions": [
-          "Buy all 40 trucks on the spot market the day before launch.",
-          "Lock base capacity on contract 4 weeks early and sell return backhauls.",
-          "Refuse to move goods until November."
+          "Book all forty trucks on the spot market one day before launch.",
+          "Lock contract trucks four weeks early and sell paid return loads.",
+          "Hold half the event stock and ship it after peak prices drop."
         ],
         "bestDecision": 1
       },
@@ -2916,9 +2916,9 @@ export const CURRICULUM = {
           {
             "label": "3. Medium-Term Fuel Defense",
             "opts": [
-              "Remove GPS tracking",
-              "Test rail link + full load consolidation",
-              "Drive faster to burn more fuel"
+              "Keep half-full trucks on daily routes",
+              "Test rail links and full truckloads",
+              "Sign spot contracts for weekly trips"
             ],
             "best": 1
           }
@@ -3012,9 +3012,9 @@ export const CURRICULUM = {
             "spokenStarter": "Adjust trucks, index fuel, and review local suppliers.",
             "verifyPrompt": "Best response?",
             "verifyOptions": [
-              "Legal loads + fuel clause + local option",
-              "Ignore scales",
-              "Stop invoicing"
+              "Legal loads, fuel clause, local option",
+              "Overload trucks to cut trip costs",
+              "Lock fixed rates for two full years"
             ],
             "verifyAns": 0,
             "arHint": "حمولة قانونية وبند وقود وتوريد محلي.",
@@ -3024,9 +3024,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One competitor cheated the weight scale and got banned from Dammam Port for 30 days!",
         "decisions": [
-          "Overload trucks to match old 10-truck cost.",
-          "Run 11 legal trucks, add a fuel surcharge clause, and source part locally.",
-          "Double retail prices overnight with no notice."
+          "Load ten trucks above legal weight to keep last year's trip cost.",
+          "Run eleven legal trucks, add a fuel clause, and buy part locally.",
+          "Keep old flat rates and pause local sourcing until tariffs fall."
         ],
         "bestDecision": 1
       },
@@ -3379,9 +3379,9 @@ export const CURRICULUM = {
           {
             "label": "1. 800 tons Polymer Pellets → Europe (30 days ok)",
             "opts": [
-              "Air freight",
-              "Sea bulk/container vessel",
-              "Small parcel vans"
+              "Express air cargo charter",
+              "Sea bulk container vessel",
+              "Long-haul road truck fleet"
             ],
             "best": 1
           },
@@ -3397,9 +3397,9 @@ export const CURRICULUM = {
           {
             "label": "3. 180 tons Resin → Riyadh Dry Port",
             "opts": [
-              "Direct Saudi rail link",
-              "30 small courier bikes",
-              "Air charter"
+              "Direct Saudi rail freight link",
+              "Short-haul air cargo charter",
+              "Multiple regional delivery vans"
             ],
             "best": 0
           }
@@ -3472,9 +3472,9 @@ export const CURRICULUM = {
             "spokenStarter": "Road gives true door-to-door flexibility.",
             "verifyPrompt": "Most flexible mode?",
             "verifyOptions": [
-              "Road freight",
-              "Rail",
-              "Sea"
+              "Road freight trucks",
+              "Rail freight trains",
+              "Sea container ships"
             ],
             "verifyAns": 0,
             "arHint": "النقل البري الأكثر مرونة من الباب للباب.",
@@ -3505,9 +3505,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Customer cuts budget by 40% on a non-urgent furniture order — switch modes!",
         "decisions": [
-          "Use Air freight for cheap heavy cement bags.",
-          "Match mode to priority: Air for urgent light, Sea for big slow, Rail for land bulk, Road for door-to-door.",
-          "Use only road vans for every international shipment."
+          "Use fast air freight for heavy bulk orders to shorten lead times.",
+          "Match mode to need: air fast, sea big, rail inland, road door.",
+          "Use road trucking only for long sea lanes to avoid port steps."
         ],
         "bestDecision": 1
       },
@@ -3857,18 +3857,18 @@ export const CURRICULUM = {
           {
             "label": "2. Contract Choice (Simple Risk)",
             "opts": [
-              "4 separate contracts to chase if delayed",
-              "Multimodal: 1 contract + 1 responsible MTO",
-              "No written contract"
+              "Separate carrier contracts per leg",
+              "One multimodal contract with one MTO",
+              "Local spot bookings after each leg"
             ],
             "best": 1
           },
           {
             "label": "3. Inland Transfer Leg",
             "opts": [
-              "Rail link between port and inland hub",
-              "100 small pickup vans",
-              "Air shuttle"
+              "Rail link from port to inland hub",
+              "Fleet of small city delivery vans",
+              "Domestic air cargo shuttle service"
             ],
             "best": 0
           }
@@ -3941,9 +3941,9 @@ export const CURRICULUM = {
             "spokenStarter": "Intermodal can cut price if you manage each leg yourself.",
             "verifyPrompt": "When pick Intermodal?",
             "verifyOptions": [
-              "You have staff to bargain legs",
-              "Zero logistics staff",
-              "1 tiny parcel"
+              "When staff can manage each leg",
+              "When you want one MTO contract",
+              "When you have zero booking staff"
             ],
             "verifyAns": 0,
             "arHint": "مناسب إذا لديك فريق يفاوض كل مرحلة.",
@@ -3974,9 +3974,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One box got wet between ship and rail — with Intermodal, rail blames the ship and ship blames the crane!",
         "decisions": [
-          "Unpack cartons at every port and sign zero contracts.",
-          "Pick Multimodal (1 MTO) when you want simple accountability; pick Intermodal when you manage separate legs to save cost.",
-          "Never combine two modes on the same trip."
+          "Use separate spot contracts on every leg to avoid carrier fees.",
+          "Pick one MTO for simple control, or intermodal to cut leg costs.",
+          "Keep one mode only across every leg to avoid port handovers."
         ],
         "bestDecision": 1
       },
@@ -4344,9 +4344,9 @@ export const CURRICULUM = {
           {
             "label": "2. Stop Order Routing",
             "opts": [
-              "Zigzag randomly across town",
-              "Cluster nearest stores in 1 shortest loop",
-              "Send 4 separate half-empty vans"
+              "Visit stops in order of booking time",
+              "Group nearby stores in one short loop",
+              "Send separate vans to each store bay"
             ],
             "best": 1
           },
@@ -4461,9 +4461,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Roadwork blocks the highway near Stop C (+20 min) — swap Stop B and D!",
         "decisions": [
-          "Load loose cartons randomly and hit Stop D first.",
-          "Palletize all 18 loads, load Stop A at the rear door (LIFO), and run one shortest time-window loop.",
-          "Send 4 half-empty vans at 11:00 AM."
+          "Stack loose cartons by size and deliver the farthest store first.",
+          "Palletize loads, put Stop A at rear door, and run one short loop.",
+          "Send four half-full vans directly so each store gets early stock."
         ],
         "bestDecision": 1
       },
@@ -4822,27 +4822,27 @@ export const CURRICULUM = {
           {
             "label": "1. Inbound Pallet Prep",
             "opts": [
-              "Send unlabeled loose cartons",
-              "Pre-label store barcodes + send ASN early",
-              "Hide store names inside boxes"
+              "Label cartons after trucks reach the dock",
+              "Pre-label store barcodes and send ASN early",
+              "Send loose cartons with a paper manifest"
             ],
             "best": 1
           },
           {
             "label": "2. Floor Movement Rule",
             "opts": [
-              "Put pallets into 12m high racks first",
-              "Direct inbound dock → sort lane → outbound van",
-              "Leave milk outside in sun"
+              "Store pallets in high racks for one day",
+              "Move cargo straight from dock to outbound van",
+              "Hold cartons in staging area until next shift"
             ],
             "best": 1
           },
           {
             "label": "3. Late Inbound Delay Plan",
             "opts": [
-              "Sync live GPS ETA to shift outbound slot",
-              "Let 24 vans idle burning diesel",
-              "Cancel all stores immediately"
+              "Share live GPS ETA and shift outbound slot",
+              "Keep outbound vans parked at the loading bay",
+              "Send outbound vans early with partial stock"
             ],
             "best": 0
           }
@@ -4936,9 +4936,9 @@ export const CURRICULUM = {
             "spokenStarter": "Prioritize fresh cargo and enforce ASN labels next time.",
             "verifyPrompt": "Best recovery?",
             "verifyOptions": [
-              "Print labels + run fresh first",
-              "Store milk 3 days",
-              "Close terminal"
+              "Print ASN labels and move fresh first",
+              "Store fresh milk in racks for days",
+              "Hold all vans until labels arrive"
             ],
             "verifyAns": 0,
             "arHint": "اطبع الملصقات وشغّل الألبان الطازجة أولاً.",
@@ -4948,9 +4948,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One outbound van AC breaks — swap to standby van #25 in Bay 3!",
         "decisions": [
-          "Put all fresh milk into long-term pallet racks for a week.",
-          "Print labels from the ASN, move fresh milk dock-to-dock first, and require pre-labels on future trips.",
-          "Send unlabeled pallets randomly to any supermarket."
+          "Move fresh milk pallets into high racks until labels arrive.",
+          "Print ASN labels, move fresh milk first, and pre-label next loads.",
+          "Send unlabeled milk cartons now and sort them at each store."
         ],
         "bestDecision": 1
       },
@@ -5309,9 +5309,9 @@ export const CURRICULUM = {
           {
             "label": "1. Live Location & Cold Alerts",
             "opts": [
-              "Ask drivers to text once a day",
-              "Install GPS + live reefer temp sensor",
-              "Check odometer monthly"
+              "Ask drivers to send twice-daily phone updates",
+              "Use live GPS with a reefer temperature sensor",
+              "Check temperature logs at the final drop bay"
             ],
             "best": 1
           },
@@ -5327,9 +5327,9 @@ export const CURRICULUM = {
           {
             "label": "3. Breakdown Prevention",
             "opts": [
-              "Repair trucks only after road failure",
-              "Schedule preventive maintenance in fleet log",
-              "Skip tire checks in summer"
+              "Repair trucks right after a road failure",
+              "Log planned checks in the fleet schedule",
+              "Check tires and brakes only once a year"
             ],
             "best": 1
           }
@@ -5417,15 +5417,15 @@ export const CURRICULUM = {
             "color": "#D97706",
             "title": "Customer Update",
             "facts": [
-              "Send proactive ETA update (+45 min) to buyer.",
-              "Log repair in preventive fleet checklist."
+              "Send an early ETA update (+45 min) to the buyer.",
+              "Log the repair in the planned fleet service sheet."
             ],
-            "spokenStarter": "Swap load to #21 and notify buyer proactively.",
+            "spokenStarter": "Move the load to Truck #21 and tell the buyer early.",
             "verifyPrompt": "Smartest call?",
             "verifyOptions": [
-              "Swap to #21 + notify buyer",
-              "Wait 4 hrs silently",
-              "Ignore alert"
+              "Move load to #21 and tell buyer",
+              "Wait 4 hours for the road repair",
+              "Call buyer only after late drop"
             ],
             "verifyAns": 0,
             "arHint": "انقل الشحنة للشاحنة 21 وأبلغ المشتري فوراً.",
@@ -5435,9 +5435,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Buyer demands temperature proof log upon arrival — TMS exports PDF instantly!",
         "decisions": [
-          "Turn off GPS alerts because they interrupt lunch.",
-          "Keep doors sealed, dispatch rescue Truck #21, and send the buyer a proactive ETA update.",
-          "Wait for the driver to finish the 4-hour repair before telling anyone."
+          "Keep the truck parked and wait until the mechanic finishes repairs.",
+          "Keep doors sealed, send rescue Truck #21, and update ETA early.",
+          "Open the trailer to check boxes and call the buyer after repair."
         ],
         "bestDecision": 1
       },
@@ -5790,9 +5790,9 @@ export const CURRICULUM = {
           {
             "label": "1. Monitoring Focus",
             "opts": [
-              "Read all 95 green loads aloud",
-              "Focus strictly on the 3 red exceptions",
-              "Turn off screen notifications"
+              "Review every on-time truck each hour",
+              "Focus first on delayed problem loads",
+              "Read full weekly trip reports on Monday"
             ],
             "best": 1
           },
@@ -5808,9 +5808,9 @@ export const CURRICULUM = {
           {
             "label": "3. Balanced KPI Review",
             "opts": [
-              "Check speed only and ignore damage",
-              "Track OTIF + Cost/km + Damage + CO2",
-              "Hide late loads from boss"
+              "Track delivery speed and fuel spend only",
+              "Track OTIF, cost/km, damage, and CO2",
+              "Track monthly trip volume and price only"
             ],
             "best": 1
           }
@@ -5916,9 +5916,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Customer threatens to drop contract if OTIF stays under 90% next month!",
         "decisions": [
-          "Keep checking only once a week after complaints arrive.",
-          "Pre-book dock slots, add barcode door scans, and run hourly Control Tower exception checks.",
-          "Count late deliveries as OTIF to look better on slides."
+          "Check delivery reports once a week after buyers send complaints.",
+          "Pre-book dock slots, scan door barcodes, and check hourly alerts.",
+          "Count late drops arriving the same day as on-time OTIF loads."
         ],
         "bestDecision": 1
       },
@@ -6253,9 +6253,9 @@ export const CURRICULUM = {
               "scenario": "Max 22 tons. Cargo 17 tons + pallets 3 tons = ?",
               "formula": "17 + 3 = 20 tons",
               "options": [
-                "Legal (2 tons spare)",
-                "Overweight",
-                "Hazmat ban"
+                "Legal load with 2 tons spare",
+                "Overweight load past axle limit",
+                "Blocked load needing special permit"
               ],
               "best": 0,
               "why": "20 tons sits safely under 22 tons."
@@ -6277,9 +6277,9 @@ export const CURRICULUM = {
           {
             "label": "1. 200 tons Polymers (30 days ok)",
             "opts": [
-              "Air freight",
-              "Rail + Sea Multimodal (1 MTO)",
-              "Small parcel vans"
+              "Express air cargo service",
+              "Rail and sea multimodal",
+              "Dedicated road FTL convoy"
             ],
             "best": 1
           },
@@ -6403,9 +6403,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Bonus question — why is Road the only true door-to-door mode?",
         "decisions": [
-          "Pick Air for every shipment.",
-          "Match cargo, market timing, and contract type to each real case.",
-          "Guess modes without checking urgency."
+          "Pick the fastest mode for every load without checking cargo weight.",
+          "Match cargo type, market timing, and contract to each real case.",
+          "Use one standard contract term for both sea and road lanes."
         ],
         "bestDecision": 1
       },
@@ -6764,9 +6764,9 @@ export const CURRICULUM = {
           {
             "label": "1. Multi-Stop Loading Order",
             "opts": [
-              "Stop 1 at front wall",
+              "Stop 1 at front wall (FIFO)",
               "Stop 1 at rear door (LIFO)",
-              "Random mix"
+              "Heaviest box near rear door"
             ],
             "best": 1
           },
@@ -6782,9 +6782,9 @@ export const CURRICULUM = {
           {
             "label": "3. Alert Response Rule",
             "opts": [
-              "Fix red exceptions first with GPS+TMS",
-              "Ignore temp alarms",
-              "Mark short loads OTIF"
+              "Fix urgent delays first with GPS and TMS",
+              "Check delays at the end of each shift",
+              "Call the buyer after the truck arrives"
             ],
             "best": 0
           }
@@ -6830,10 +6830,10 @@ export const CURRICULUM = {
             "color": "#7C3AED",
             "title": "Fit Check",
             "facts": [
-              "Fresh milk & parcels fit cross-docking.",
-              "6-month seasonal stock goes in racks."
+              "Fresh milk and parcels fit cross-docking well.",
+              "6-month seasonal stock belongs in storage racks."
             ],
-            "spokenStarter": "Skip racks only for fast synchronized cargo.",
+            "spokenStarter": "Skip racks only for fast, timed cargo moving straight out.",
             "verifyPrompt": "Skip cross-dock for:",
             "verifyOptions": [
               "6-month slow stock",
@@ -6890,9 +6890,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Midterm mock check — give 1 reason unitization saves 75 min per truck!",
         "decisions": [
-          "Use loose boxes and mark short loads OTIF.",
-          "Apply LIFO, ASN cross-docking, GPS+TMS, and honest OTIF scoring.",
-          "Disable Control Tower alerts."
+          "Load Stop 1 first inside, then review OTIF scores monthly.",
+          "Use LIFO loading, ASN labels, live GPS, and honest OTIF.",
+          "Stack loose cartons by hand and count late drops OTIF."
         ],
         "bestDecision": 1
       },
@@ -7251,27 +7251,27 @@ export const CURRICULUM = {
           {
             "label": "1. Pre-Arrival Filing",
             "opts": [
-              "Wait 4 days after ship unloads",
-              "Pre-file B/L, Invoice & Packing List 48 hrs early",
-              "Send blank email"
+              "File customs docs after the ship docks",
+              "File B/L, invoice, and list 48 hrs early",
+              "Send invoice now and packing list later"
             ],
             "best": 1
           },
           {
             "label": "2. Duty Classification Check",
             "opts": [
-              "Verify exact 8-digit HS Code + Origin",
-              "Leave HS Code blank",
-              "Guess a random food code"
+              "Check exact 8-digit HS code and origin",
+              "Copy HS code from an older past order",
+              "Use one general duty code for all items"
             ],
             "best": 0
           },
           {
             "label": "3. 3-Way Match Check",
             "opts": [
-              "Confirm identical weight/qty across all 3 docs",
-              "Let Invoice show 80 and PL show 100",
-              "Skip Packing List"
+              "Match exact weight and count on all 3 docs",
+              "Match totals on invoice and packing list only",
+              "Fix weight mismatches after ZATCA clears cargo"
             ],
             "best": 0
           }
@@ -7377,9 +7377,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Free port days expire tomorrow — rush amended PDFs before 14:00!",
         "decisions": [
-          "Bribe the gate clerk to skip the check.",
-          "Obtain the corrected Invoice (with HS Code) and reconciled Packing List, then re-submit to ZATCA.",
-          "Ignore the mismatch until next month."
+          "Submit the invoice now and email the fixed packing list next week.",
+          "Get a fixed HS-code invoice, match the packing list, and re-file.",
+          "Use a general HS code so customs can release the truck faster."
         ],
         "bestDecision": 1
       },
@@ -7720,27 +7720,27 @@ export const CURRICULUM = {
           {
             "label": "1. Best Incoterm for Zero-Broker Buyer",
             "opts": [
-              "EXW Busan (buyer does everything)",
-              "DDP Riyadh (seller handles duties & delivery)",
-              "Blank missing term"
+              "EXW Busan where buyer manages all legs",
+              "DDP Riyadh where seller clears and delivers",
+              "FOB Busan where buyer clears Saudi import"
             ],
             "best": 1
           },
           {
             "label": "2. Required After Every 3-Letter Code",
             "opts": [
-              "Exact named port or place",
-              "Driver nickname",
-              "Favorite color"
+              "The exact named port or place",
+              "The total net weight in tons",
+              "The estimated ship sailing date"
             ],
             "best": 0
           },
           {
             "label": "3. Free Trade Area Duty Proof",
             "opts": [
-              "Valid Certificate of Origin",
-              "No documents needed",
-              "Verbal promise"
+              "A valid Certificate of Origin",
+              "A signed local delivery receipt",
+              "A commercial packing list copy"
             ],
             "best": 0
           }
@@ -7771,9 +7771,9 @@ export const CURRICULUM = {
             "spokenStarter": "We loaded safely on board and bought insurance.",
             "verifyPrompt": "Did seller honor CIF?",
             "verifyOptions": [
-              "Yes — paid freight + ins",
-              "No — forgot customs",
-              "Skipped loading"
+              "Yes, paid sea freight and cover",
+              "No, skipped import customs duty",
+              "No, skipped buyer truck delivery"
             ],
             "verifyAns": 0,
             "arHint": "البائع التزم بشرط CIF واشترى التأمين.",
@@ -7792,9 +7792,9 @@ export const CURRICULUM = {
             "spokenStarter": "I thought CIF meant seller carried ocean risk to Jeddah.",
             "verifyPrompt": "Why dispute?",
             "verifyOptions": [
-              "Confused cost vs. risk point",
-              "Wrong product color",
-              "Late invoice"
+              "Mixed up cost and risk handover",
+              "Forgot to list total carton count",
+              "Paid port fees two days late"
             ],
             "verifyAns": 0,
             "arHint": "خلط المشتري بين من يدفع التكلفة ومن يتحمل الخطر.",
@@ -7846,9 +7846,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Free Trade Area rule — intra-GCC cargo cuts duty to 0% ONLY with valid Origin Certificate!",
         "decisions": [
-          "Write \"FOB\" with no port name on the contract.",
-          "Match Incoterm to buyer skill, ALWAYS name the exact place, and remember CIF transfers risk at origin port.",
-          "Choose EXW for a buyer with zero export license."
+          "Write short codes like FOB with no port name to keep deals fast.",
+          "Pick a fitting Incoterm, name the place, and track CIF origin risk.",
+          "Use EXW for buyers with no export broker to lower seller work."
         ],
         "bestDecision": 1
       },
@@ -8207,27 +8207,27 @@ export const CURRICULUM = {
           {
             "label": "1. Quote Includes Return Fuel?",
             "opts": [
-              "Quote outbound fuel only",
-              "Include fixed + variable + return/wait fees",
-              "Guess a round number"
+              "Include outbound fuel and driver pay only",
+              "Include fixed, trip, return, and wait costs",
+              "Include last month average lane rate only"
             ],
             "best": 1
           },
           {
             "label": "2. Bulky Light Foam Boxes",
             "opts": [
-              "Charge actual tiny weight only",
-              "Charge higher of actual vs. volumetric weight",
-              "Ship free"
+              "Charge actual scale weight of boxes only",
+              "Charge higher of actual or volume weight",
+              "Charge flat fee per box ignoring size"
             ],
             "best": 1
           },
           {
             "label": "3. High Fixed Cost Utilization",
             "opts": [
-              "Park trucks idle 4 days/week",
-              "Spread fixed lease across more paid trips/week",
-              "Buy 10 extra idle trucks"
+              "Park leased trucks on slower market days",
+              "Spread lease cost across more paid trips",
+              "Cut driver pay to offset empty trips"
             ],
             "best": 1
           }
@@ -8333,9 +8333,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Customer keeps waiting 3 hrs to unload — add a Detention Fee clause!",
         "decisions": [
-          "Keep quoting 2,100 SAR to win volume.",
-          "Build quotes from Fixed + Variable + Return/Wait costs and bill bulky cargo volumetrically.",
-          "Skip tracking truck insurance."
+          "Keep the 2,100 SAR quote steady to hold current customer volume.",
+          "Add fixed, trip, return, and wait costs, plus charge by box size.",
+          "Raise outbound fuel cost only and ignore truck lease or wait fees."
         ],
         "bestDecision": 1
       },
@@ -8658,9 +8658,9 @@ export const CURRICULUM = {
               "scenario": "Plant loses 300,000 SAR/day waiting for a 5 kg spare part.",
               "formula": "Value of uptime >> transport cost",
               "options": [
-                "Use value-based urgent rate",
-                "Cut price to lowest gravel rate",
-                "Refuse urgent call"
+                "Charge a higher urgent value rate",
+                "Match a standard bulk lane rate",
+                "Offer a discounted return trip rate"
               ],
               "best": 0,
               "why": "Guaranteed overnight uptime delivers huge customer value."
@@ -8703,9 +8703,9 @@ export const CURRICULUM = {
           {
             "label": "2. Emergency Heart Valve Flight",
             "opts": [
-              "Value-based guaranteed express rate",
-              "Cheapest road rate (5 days)",
-              "Zero margin"
+              "Value-based urgent express air rate",
+              "Standard market land corridor rate",
+              "Discounted backhaul cargo rate"
             ],
             "best": 0
           },
@@ -8766,9 +8766,9 @@ export const CURRICULUM = {
             "spokenStarter": "On standard lanes, stay inside rival market range.",
             "verifyPrompt": "Standard lane key?",
             "verifyOptions": [
-              "Competitive benchmark",
-              "Triple the market",
-              "Guess"
+              "Match the local market rate",
+              "Charge high urgent air rates",
+              "Price below direct trip cost"
             ],
             "verifyAns": 0,
             "arHint": "التزم بسعر السوق التنافسي للمسارات المعتادة.",
@@ -8808,9 +8808,9 @@ export const CURRICULUM = {
             "spokenStarter": "Pair steady contracts with fuel index protection.",
             "verifyPrompt": "Smartest contract?",
             "verifyOptions": [
-              "Volume tier + fuel clause",
-              "Fixed 5-year blind price",
-              "Verbal promise"
+              "Volume tier with fuel clause",
+              "Fixed price for five years",
+              "Spot rates booked each morning"
             ],
             "verifyAns": 0,
             "arHint": "خصم حجم مع بند تعديل الوقود.",
@@ -8820,9 +8820,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Rival offers 2,100 SAR below cost — keep margin discipline instead of starting a loss war!",
         "decisions": [
-          "Match the rival below cost to win one losing month.",
-          "Use Cost-Plus floors, Market rates on standard lanes, and Value-Based premiums for urgent care.",
-          "Use one flat price for every cargo size and speed."
+          "Match the lowest rival quote below cost to keep big contracts.",
+          "Use cost floors, market lane rates, and value fees for urgency.",
+          "Charge one flat rate per kilometer for every cargo type and speed."
         ],
         "bestDecision": 1
       },
@@ -9163,9 +9163,9 @@ export const CURRICULUM = {
           {
             "label": "1. Driver Safety During Zero Visibility",
             "opts": [
-              "Force 110 km/h through storm",
-              "Pull safely into rest station & keep reefer on",
-              "Abandon truck unlocked"
+              "Drive slowly at 50 km/h with hazard lights",
+              "Stop at a rest area with reefer running",
+              "Park on the road shoulder until dust clears"
             ],
             "best": 1
           },
@@ -9181,9 +9181,9 @@ export const CURRICULUM = {
           {
             "label": "3. Receiver Coordination",
             "opts": [
-              "Notify hospital + trigger backup Riyadh stock",
-              "Say nothing until tomorrow",
-              "Cancel all future orders"
+              "Tell the hospital and ready Riyadh stock",
+              "Wait until the road opens before calling",
+              "Email the hospital after the truck arrives"
             ],
             "best": 0
           }
@@ -9277,9 +9277,9 @@ export const CURRICULUM = {
             "spokenStarter": "Hold 4 hrs safely; trigger air Plan B if > 6 hrs.",
             "verifyPrompt": "Trigger time?",
             "verifyOptions": [
-              "> 6 hrs closed",
-              "Immediately at min 1",
-              "Never"
+              "Road closed over 6 hours",
+              "First minute of any delay",
+              "After truck arrives at clinic"
             ],
             "verifyAns": 0,
             "arHint": "تفعيل الخطة البديلة الجوية إذا طال الإغلاق أكثر من 6 ساعات.",
@@ -9289,9 +9289,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Storm clears at hour 3.5 — truck resumes safely with 4.2°C unbroken log!",
         "decisions": [
-          "Force the truck into the dust storm to save 2 hours.",
-          "Hold safely at rest stop with backup battery, alert clinic early, and keep air shuttle ready at hour 6.",
-          "Wait silently until arrival."
+          "Drive carefully at 40 km/h through low dust to cut delivery lag.",
+          "Wait at rest stop on backup power, call clinic, ready air shuttle.",
+          "Park outside town and wait until the road opens before calling."
         ],
         "bestDecision": 1
       },
@@ -9650,9 +9650,9 @@ export const CURRICULUM = {
           {
             "label": "1. Signing the Driver POD",
             "opts": [
-              "Sign \"Clean Received\" quickly",
-              "Write \"14 cartons crushed/wet\" + photo count",
-              "Refuse to read POD"
+              "Sign clean POD and file a note later",
+              "Note 14 wet boxes and take dock photos",
+              "Keep POD unsigned and call insurer later"
             ],
             "best": 1
           },
@@ -9668,9 +9668,9 @@ export const CURRICULUM = {
           {
             "label": "3. Next-Trip Prevention",
             "opts": [
-              "Ensure All-Risk 110% CIF policy active",
-              "Drop insurance forever",
-              "Rely on $2/kg carrier cap"
+              "Keep All-Risk 110% CIF coverage active",
+              "Rely on the basic carrier weight limit",
+              "Insure cargo only on winter sea trips"
             ],
             "best": 0
           }
@@ -9701,9 +9701,9 @@ export const CURRICULUM = {
             "spokenStarter": "We spotted a roof leak and took 10 photos at once.",
             "verifyPrompt": "First photo step?",
             "verifyOptions": [
-              "Inside unopened dock view",
-              "2 weeks later",
-              "No photos"
+              "Unopened cargo inside the dock",
+              "Empty cartons after unpacking",
+              "Repacked boxes ready for resale"
             ],
             "verifyAns": 0,
             "arHint": "التقط الصور فور فتح باب الحاوية.",
@@ -9743,9 +9743,9 @@ export const CURRICULUM = {
             "spokenStarter": "All-Risk covers partial seawater damage cleanly.",
             "verifyPrompt": "Why All-Risk?",
             "verifyOptions": [
-              "Covers partial water damage",
-              "Costs 0 SAR",
-              "Blocks claims"
+              "Covers partial water damage too",
+              "Removes all claim photo checks",
+              "Replaces the need for packing"
             ],
             "verifyAns": 0,
             "arHint": "التأمين الشامل يغطي التلف الجزئي بمياه البحر.",
@@ -9764,9 +9764,9 @@ export const CURRICULUM = {
             "spokenStarter": "Full cargo insurance prevents huge uninsured loss.",
             "verifyPrompt": "Key takeaway?",
             "verifyOptions": [
-              "Buy cargo insurance for high value",
-              "Trust carrier cap",
-              "Toss wet boxes"
+              "Buy full cover for high-value cargo",
+              "Rely on basic carrier weight caps",
+              "File claims before taking dock photos"
             ],
             "verifyAns": 0,
             "arHint": "التأمين على البضائع يحمي القيمة الحقيقية.",
@@ -9776,9 +9776,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Surveyor arrives in 3 hours — keep wet cartons segregated in Bay 8!",
         "decisions": [
-          "Sign Clean POD and toss broken boxes.",
-          "Log exact damage on POD, photograph with seal visible, preserve boxes for surveyor, and file under All-Risk.",
-          "Skip buying insurance on high-value shipments."
+          "Sign a clean POD first, then email damage photos to the carrier.",
+          "Note POD damage, take seal photos, hold boxes, and claim All-Risk.",
+          "Rely on the basic carrier weight cap instead of All-Risk cover."
         ],
         "bestDecision": 1
       },
@@ -10131,18 +10131,18 @@ export const CURRICULUM = {
           {
             "label": "1. Long-Haul Mode Shift",
             "opts": [
-              "Fly non-urgent cartons",
-              "Shift non-urgent bulk to rail/full truck",
-              "Double half-empty vans"
+              "Use air cargo for standard dry goods",
+              "Move bulk loads to rail or full trucks",
+              "Run extra half-full vans on highway"
             ],
             "best": 1
           },
           {
             "label": "2. Return Trip & Idle Policy",
             "opts": [
-              "Keep trucks idling 2 hrs at gates",
-              "Book backhauls + digital dock slots",
-              "Run empty returns"
+              "Let trucks wait idling at port gates",
+              "Book backhauls and set gate time slots",
+              "Send trucks back empty to save time"
             ],
             "best": 1
           },
@@ -10224,9 +10224,9 @@ export const CURRICULUM = {
             "spokenStarter": "Cutting gate idling cuts smoke and driver waste.",
             "verifyPrompt": "Idle fix?",
             "verifyOptions": [
-              "Digital time slots",
-              "Keep engines revving",
-              "Add horns"
+              "Booked digital gate time slots",
+              "Larger open yard waiting queues",
+              "Earlier random truck arrivals"
             ],
             "verifyAns": 0,
             "arHint": "حجز المواعيد الرقمي يمنع توقف الشاحنات ومحركاتها تعمل.",
@@ -10257,9 +10257,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Major retail buyer announces +10 bonus points on tenders for CO2 tracking!",
         "decisions": [
-          "Use Air freight for cheap dry snacks and ignore idling.",
-          "Shift non-urgent loads off Air, fill backhauls, book gate slots to cut idling, and use reusable crates.",
-          "Say green logistics always loses money."
+          "Keep air freight for dry goods and buy carbon credits each year.",
+          "Shift slow air to rail, fill backhauls, and cut dock idling time.",
+          "Run extra small vans faster so trucks spend less time in traffic."
         ],
         "bestDecision": 1
       },
@@ -10594,9 +10594,9 @@ export const CURRICULUM = {
               "scenario": "AI suggests canceling a hospital delivery to save 500 SAR.",
               "formula": "Human-in-the-Loop Ethics Rule",
               "options": [
-                "Auto-cancel blindly",
-                "Human manager overrides safely",
-                "Turn off alerts"
+                "Let AI reroute the truck alone",
+                "Have a manager review and decide",
+                "Hold the alert for daily review"
               ],
               "best": 1,
               "why": "Humans always keep final say on safety and life-critical ethics."
@@ -10636,9 +10636,9 @@ export const CURRICULUM = {
           {
             "label": "3. AI Exception Governance",
             "opts": [
-              "Let AI override safety alarms silently",
-              "Predictive AI alerts + Human manager sign-off",
-              "Delete audit logs"
+              "Let AI close safety alerts automatically",
+              "Pair AI warnings with manager sign-off",
+              "Review AI safety logs once every month"
             ],
             "best": 1
           }
@@ -10688,11 +10688,11 @@ export const CURRICULUM = {
               "Reroutes loads cleanly before buyers panic."
             ],
             "spokenStarter": "AI shifts freight from fixing late fires to stopping them early.",
-            "verifyPrompt": "AI superpower?",
+            "verifyPrompt": "Main AI strength?",
             "verifyOptions": [
-              "Early delay prediction",
-              "Replacing ports",
-              "Manual fax"
+              "Spots likely delays hours early",
+              "Replaces all port customs officers",
+              "Removes need for truck maintenance"
             ],
             "verifyAns": 0,
             "arHint": "الذكاء الاصطناعي يتنبأ بالتأخير قبل حدوثه.",
@@ -10732,9 +10732,9 @@ export const CURRICULUM = {
             "spokenStarter": "Humans remain essential for judgment, safety, and care.",
             "verifyPrompt": "Human role?",
             "verifyOptions": [
-              "Oversee safety & exceptions",
-              "Disappear totally",
-              "Ignore alarms"
+              "Check safety and solve rare issues",
+              "Let software turn off safety stops",
+              "Enter every GPS ping manually"
             ],
             "verifyAns": 0,
             "arHint": "الإنسان يشرف على السلامة والاستثناءات وخدمة العملاء.",
@@ -10744,9 +10744,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Sensor fog warning reduces visibility — humans switch loop to slow supervised mode!",
         "decisions": [
-          "Deploy zero-oversight AV trucks on crowded public streets tomorrow.",
-          "Pilot electric AV shuttles inside controlled loops with digital OCR gates, predictive AI, and human safety oversight.",
-          "Keep 100% paper tickets forever."
+          "Run self-driving trucks on public roads right away with remote checks.",
+          "Pilot electric shuttles in fenced loops with OCR gates and staff watch.",
+          "Keep manual gate logs while testing electric vans on main highways."
         ],
         "bestDecision": 1
       },
@@ -11088,17 +11088,17 @@ export const CURRICULUM = {
             "label": "1. Incoterm for Zero-Broker Buyer",
             "opts": [
               "DDP with named destination",
-              "Blank FOB",
-              "EXW"
+              "CIF with named port city",
+              "EXW at seller factory door"
             ],
             "best": 0
           },
           {
             "label": "2. Trip Cost: 1,000 Fixed + 250 km × 4 SAR",
             "opts": [
-              "2,000 SAR cost floor",
-              "1,250 SAR",
-              "1,000 SAR"
+              "2,000 SAR total trip floor",
+              "1,250 SAR total trip floor",
+              "1,004 SAR total trip floor"
             ],
             "best": 0
           },
@@ -11159,9 +11159,9 @@ export const CURRICULUM = {
             "spokenStarter": "CIF cost ends at destination; risk ends at origin.",
             "verifyPrompt": "Risk point for CIF?",
             "verifyOptions": [
-              "Origin port on board",
-              "Buyer gate",
-              "Never"
+              "Loaded at origin port",
+              "Cleared at buyer port",
+              "Delivered at buyer gate"
             ],
             "verifyAns": 0,
             "arHint": "خطر CIF ينتقل بميناء التصدير.",
@@ -11180,9 +11180,9 @@ export const CURRICULUM = {
             "spokenStarter": "Bulky pillows pay volumetric weight.",
             "verifyPrompt": "Charge which?",
             "verifyOptions": [
-              "Higher weight",
-              "Lower weight",
-              "Zero"
+              "The higher billable weight",
+              "The lower actual weight",
+              "The average of both weights"
             ],
             "verifyAns": 0,
             "arHint": "نحسب الوزن الأعلى فعلياً أو حجمياً.",
@@ -11201,9 +11201,9 @@ export const CURRICULUM = {
             "spokenStarter": "Check 2,000 × 1.15 = 2,300 SAR.",
             "verifyPrompt": "Quote formula?",
             "verifyOptions": [
-              "Cost × (1 + margin)",
-              "Cost − fuel",
-              "Guess"
+              "Trip cost × (1 + margin)",
+              "Trip cost + return fuel only",
+              "Trip cost minus fixed lease"
             ],
             "verifyAns": 0,
             "arHint": "التكلفة الكلية مضروبة في معامل الهامش.",
@@ -11213,9 +11213,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Check Free Trade Area proof — Certificate of Origin mandatory!",
         "decisions": [
-          "Skip HS Code and quote below cost.",
-          "Verify 3-way docs, exact named Incoterms, volumetric math, and profitable Cost-Plus/Value pricing.",
-          "Use FOB for airplanes."
+          "Quote below cost now and fix HS code errors after arrival.",
+          "Check all 3-way docs, named Incoterms, box size, and full quotes.",
+          "Use sea FOB on air cargo and charge actual weight only."
         ],
         "bestDecision": 1
       },
@@ -11574,27 +11574,27 @@ export const CURRICULUM = {
           {
             "label": "1. Damaged Cargo Arrives at Dock",
             "opts": [
-              "Sign Clean POD",
-              "Log damage on POD + photo + hold box",
-              "Trash wet boxes"
+              "Sign clean POD and report damage tomorrow",
+              "Note damage, take photos, and hold boxes",
+              "Store wet boxes now and check next week"
             ],
             "best": 1
           },
           {
             "label": "2. Fastest CO2 & SAR Reduction",
             "opts": [
-              "Shift non-urgent Air to Rail + backhaul",
-              "Idle 2 hrs daily",
-              "Triple wrap boxes"
+              "Move slow air loads to rail and backhaul",
+              "Switch half-full trucks to faster air runs",
+              "Run empty return trips to beat deadlines"
             ],
             "best": 0
           },
           {
             "label": "3. Safe First Autonomous Rollout",
             "opts": [
-              "Fenced port loop + human supervisor",
-              "Crowded school road blind",
-              "Zero E-Stops"
+              "Fenced port loop with human safety watch",
+              "Open city road with remote weekly checks",
+              "Busy highway lane during peak rush hour"
             ],
             "best": 0
           }
@@ -11700,9 +11700,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 13 Final Exam + 5-min Team Dispatch Pitch!",
         "decisions": [
-          "Skip insurance and ignore CO2.",
-          "Combine Plan B, All-Risk claims proof, green fuel wins, and human-supervised smart freight.",
-          "Run unmonitored AV trucks on highways."
+          "Skip All-Risk cover on low-margin lanes and review CO2 once yearly.",
+          "Pair Plan B, All-Risk proof, fuel wins, and human-watched smart hubs.",
+          "Test self-driving trucks on open highways before fenced port loops."
         ],
         "bestDecision": 1
       },

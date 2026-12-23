@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=28';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=28';
+import { getCurriculum } from './course-loader.js?v=29';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=29';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -184,6 +184,7 @@ export function renderTeacherCommandPanelHtml(state, ses) {
             <strong style="font-size:1.02rem;">${activeCohort ? 'Students are in Free Study Mode' : 'Pick a cohort in the top bar or start live pacing'}</strong>
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <button class="btn ghost" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.resetLessonActivities('${esc(ses.code)}')" title="Reset your Step 1–4 practice for this lesson">↺ Reset Lesson</button>
             <button class="btn ghost" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>
             <button class="btn ${showLoginQr ? 'cyan' : 'ghost'}" style="padding:7px 11px;font-size:0.82rem;" onclick="window.AIS.toggleUiFlag('showLoginQr')">📱 Login QR</button>
             <button class="btn ok" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing${activeCohort ? ` (${esc(activeCohort.cohortName)})` : ''}</button>
@@ -1305,7 +1306,10 @@ export function renderPhase1BriefingHtml(state, ses) {
     ${isTeacherPushedFocus ? '' : `${labHtml}\n\n    ${extraStudyHtml}`}
 
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
-      <button type="button" class="btn ghost" onclick="window.AIS.openUnlimitedPractice()">🎲 +5 Extra Random Practice</button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn ghost" onclick="window.AIS.resetLab('${esc(sc)}')">↺ Reset Lab</button>
+        <button type="button" class="btn ghost" onclick="window.AIS.openUnlimitedPractice()">🎲 +5 Extra Random Practice</button>
+      </div>
       ${
         !state.isTeacher && state.roomDoc && state.roomDoc.strictLock !== false && Number(state.roomDoc.maxUnlockedPhase || 1) < 2
           ? '<div class="badge badge-warn" style="padding:10px 14px;font-size:0.86rem;">👀 Step 2 opens when your teacher unlocks it</div>'
@@ -1417,8 +1421,9 @@ export function renderPhase2SimulatorHtml(state, ses) {
             .join('')}
         </div>
 
-        <div style="margin-top:12px;">
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="${cfg.btnCls}" onclick="window.AIS.run100ShipmentSim('${sc}')">${cfg.btnText}</button>
+          <button type="button" class="btn ghost" onclick="window.AIS.resetSim('${esc(sc)}')">↺ Reset</button>
         </div>
 
         ${
@@ -1492,10 +1497,11 @@ export function renderPhase2SimulatorHtml(state, ses) {
           .join('')}
       </div>
 
-      <div style="margin-top:12px;">
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
         <button class="btn ok lg" onclick="window.AIS.run100ShipmentSim('${sc}')">
           ${isAis ? '▶ Test 100 Trucks Now' : '▶ Check My 3 Answers'}
         </button>
+        <button type="button" class="btn ghost" onclick="window.AIS.resetSim('${esc(sc)}')">↺ Reset</button>
       </div>
 
       ${
@@ -1810,9 +1816,12 @@ export function renderPhase3JigsawHtml(state, ses) {
           <div class="kicker">TEAM CARDS</div>
           <h2 style="margin:2px 0;font-size:1.18rem;">🤝 ${esc(jg.title)}</h2>
         </div>
-        <button class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('jg_rev_${ses.code}')">
-          ${state.localUi['jg_rev_' + ses.code] ? 'Hide Key' : 'Show Key'}
-        </button>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.resetJigsawLocal('${esc(sc)}')">↺ Reset</button>
+          <button class="btn ghost" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.toggleUiFlag('jg_rev_${ses.code}')">
+            ${state.localUi['jg_rev_' + ses.code] ? 'Hide Key' : 'Show Key'}
+          </button>
+        </div>
       </div>
       <div style="padding:8px 12px;background:#F0F9FF;border-left:4px solid var(--cyan);border-radius:8px;margin-bottom:10px;font-size:0.88rem;">
         <strong>🎯 Goal:</strong> ${esc(jg.mission)}<br>
@@ -1966,6 +1975,7 @@ export function renderPhase4DeliverableHtml(state, ses) {
         <button class="btn ok lg" onclick="window.AIS.submitWorkTicket('${sc}')">
           ${submitted ? '✅ Exit Check Saved (+50 XP)' : '✅ Finish Exit Check (+50 XP)'}
         </button>
+        <button type="button" class="btn ghost" onclick="window.AIS.resetTicket('${esc(sc)}')">↺ Reset Check</button>
         ${
           state.isTeacher || submitted
             ? `<button class="btn ghost" onclick="window.AIS.toggleUiFlag('bp_mod_${sc}')">

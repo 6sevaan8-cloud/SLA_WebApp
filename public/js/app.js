@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=28';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=29';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,7 +7,7 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=28';
+} from './course-loader.js?v=29';
 import {
   filterCourses,
   renderRootLoginHtml,
@@ -20,11 +20,11 @@ import {
   parseBulkRosterText,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=28';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=28';
-import { renderAdminPanelHtml } from './views-admin.js?v=28';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=28';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=28';
+} from './views-roster.js?v=29';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=29';
+import { renderAdminPanelHtml } from './views-admin.js?v=29';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=29';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=29';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -33,7 +33,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=28';
+} from './mixer-engine.js?v=29';
 import {
   auth,
   db,
@@ -65,7 +65,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=28';
+} from './firebase-config.js?v=29';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -81,15 +81,15 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=28';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=28';
+} from './views-shift.js?v=29';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=29';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=28';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=28';
+} from './views-extra-time.js?v=29';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=29';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 
@@ -3037,8 +3037,71 @@ window.AIS = {
   },
 
   resetLab(sc) {
-    delete state.labState['ord_' + sc];
+    const token = `_${sc}_`;
+    const suffix = `_${sc}`;
+    Object.keys(state.labState || {}).forEach((k) => {
+      if (k === `exit_chk_${sc}`) return;
+      if (k.includes(token) || k.endsWith(suffix)) {
+        delete state.labState[k];
+      }
+    });
     persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  resetSim(sc) {
+    delete state.simChoices[sc];
+    delete state.simResults[sc];
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  resetJigsawLocal(sc) {
+    Object.keys(state.localUi || {}).forEach((k) => {
+      if (k.startsWith(`jg`) && k.includes(sc)) {
+        delete state.localUi[k];
+      }
+    });
+    playTone('ok');
+    render();
+  },
+
+  resetTicket(sc) {
+    delete state.ticketSubmitted[sc];
+    delete state.ticketDrafts[sc];
+    delete state.ticketRulePick[sc];
+    delete state.labState[`exit_chk_${sc}`];
+    delete state.localUi[`opt_note_${sc}`];
+    delete state.localUi[`bp_mod_${sc}`];
+    persistLocal();
+    playTone('ok');
+    render();
+  },
+
+  resetLessonActivities(sc) {
+    if (!window.confirm(`Reset all Step 1–4 activities for ${sc}? Your private Study record stays safe.`)) return;
+    const token = `_${sc}_`;
+    const suffix = `_${sc}`;
+    Object.keys(state.labState || {}).forEach((k) => {
+      if (k.includes(token) || k.endsWith(suffix)) {
+        delete state.labState[k];
+      }
+    });
+    delete state.simChoices[sc];
+    delete state.simResults[sc];
+    delete state.ticketSubmitted[sc];
+    delete state.ticketDrafts[sc];
+    delete state.ticketRulePick[sc];
+    Object.keys(state.localUi || {}).forEach((k) => {
+      if ((k.startsWith('jg') || k.startsWith('opt_note_') || k.startsWith('bp_mod_')) && k.includes(sc)) {
+        delete state.localUi[k];
+      }
+    });
+    if (state.soloArena?.sessionCode === sc) state.soloArena = null;
+    persistLocal();
+    playTone('ok');
     render();
   },
 
@@ -5702,9 +5765,12 @@ function render() {
         : `<div class="card hero" style="padding:14px 18px;">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
               <h1 style="margin:0;font-size:1.3rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
-              <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:4px 9px;">
-                📍 ${esc(ses.corridorHub)}
-              </span>
+              <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <span class="badge badge-info" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);padding:4px 9px;">
+                  📍 ${esc(ses.corridorHub)}
+                </span>
+                <button type="button" class="icon-btn" style="padding:4px 9px;font-size:0.76rem;" title="Reset your Step 1–4 activities for this lesson" onclick="window.AIS.resetLessonActivities('${esc(ses.code)}')">↺ Reset Lesson</button>
+              </div>
             </div>
             <div class="phase-bar">${phaseNavHtml}</div>
           </div>`

@@ -1492,27 +1492,27 @@ export const CURRICULUM = {
           {
             "label": "1. Missing Flow Stopping Orders",
             "opts": [
-              "Share live order info both ways (ERP/WMS)",
-              "Move boxes silently with zero data",
-              "Delay invoices 6 months"
+              "Share live order data between ERP and WMS",
+              "Send daily summary sheets by email only",
+              "Track cash payments only after delivery"
             ],
             "best": 0
           },
           {
             "label": "2. Return / Expired Food Loop",
             "opts": [
-              "Ignore damaged returns",
-              "Build formal SCOR Return reverse step",
-              "Leave boxes on street"
+              "Write off damaged food at month end",
+              "Run a clear SCOR Return reverse flow",
+              "Hold spoiled pallets in receiving bays"
             ],
             "best": 1
           },
           {
             "label": "3. Competitive SCM Role",
             "opts": [
-              "Treat SCM as boring hidden cost",
-              "Use SCM as core business value enabler",
-              "Cut supplier talks"
+              "Manage SCM only to cut unit price",
+              "Use SCM to create real buyer value",
+              "Keep SCM separate from sales plans"
             ],
             "best": 1
           }
@@ -1618,9 +1618,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: CEO realizes cash stayed stuck 60 days — Information flow synced invoicing too!",
         "decisions": [
-          "Only track trucks and ignore Plan, Source, and Return.",
-          "Map end-to-end SCOR (Plan, Source, Make, Deliver, Return) linking Goods, Cash, and two-way Info flows.",
-          "Run zero forecasting."
+          "Track outbound trucks only and leave Plan, Source, and Return separate.",
+          "Link full SCOR stages across Goods, Cash, and two-way Info flows.",
+          "Build monthly forecasts inside sales without sharing plans with docks."
         ],
         "bestDecision": 1
       },
@@ -1950,27 +1950,27 @@ export const CURRICULUM = {
           {
             "label": "1. Core Value Promise Choice",
             "opts": [
-              "Promise cheapest + fastest + luxury free",
-              "Pick clear Cost OR Speed promise & align chain",
-              "No promise at all"
+              "Offer lowest price and fastest speed together",
+              "Pick clear cost or speed goal and align",
+              "Change the promise for each new buyer"
             ],
             "best": 1
           },
           {
             "label": "2. Geographic Hub Leverage",
             "opts": [
-              "Ignore ports & ship inland slowly",
-              "Connect plant directly to Jeddah Port & rail",
-              "Hide export options"
+              "Use inland trucks only from one city",
+              "Link plant straight to Jeddah Port rail",
+              "Ship only through small local couriers"
             ],
             "best": 1
           },
           {
             "label": "3. Talent & Diversification Goal",
             "opts": [
-              "Train Saudi logistics pros for digital hubs",
-              "Avoid all new tech skills",
-              "Stay 100% paper"
+              "Train Saudi staff for digital port hubs",
+              "Hire outside firms for every hub task",
+              "Keep old manual forms for daily tracking"
             ],
             "best": 0
           }
@@ -2022,9 +2022,9 @@ export const CURRICULUM = {
             "spokenStarter": "Geography gives Saudi exporters major speed edge.",
             "verifyPrompt": "KSA edge?",
             "verifyOptions": [
-              "Location + port links",
-              "No sea access",
-              "Zero trade"
+              "Central port links",
+              "High ocean costs",
+              "Limited rail space"
             ],
             "verifyAns": 0,
             "arHint": "الموقع الجغرافي بين 3 قارات ميزة استراتيجية.",
@@ -2076,9 +2076,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: New rail link cuts Dammam → Riyadh freight cost 22% and transit reliability rises!",
         "decisions": [
-          "Promise luxury 2-hour air delivery on cheap bulk resin.",
-          "Align bulk resin to low-cost Efficient sea/rail hubs leveraging KSA Vision 2030 ports and skilled talent.",
-          "Ignore global markets."
+          "Use fast 2-hour air cargo for low-cost heavy bulk resin loads.",
+          "Ship bulk resin via low-cost sea and rail using Saudi ports.",
+          "Limit sales to local buyers and skip export port rail links."
         ],
         "bestDecision": 1
       },
@@ -2410,18 +2410,18 @@ export const CURRICULUM = {
           {
             "label": "2. Handling Key Retail Buyer Delay",
             "opts": [
-              "Call early with honest ETA + Plan B (CRM)",
-              "Ignore phone until Friday",
-              "Blame truck driver"
+              "Call early with clear ETA and Plan B",
+              "Wait until the truck arrives to inform",
+              "Send a short invoice note next week"
             ],
             "best": 0
           },
           {
             "label": "3. Office Paperclips vs. Core Engine Vendor",
             "opts": [
-              "Same deep meeting for both",
-              "Transactional for clips; Strategic SRM for engine",
-              "Zero contracts"
+              "Hold deep weekly reviews for both items",
+              "Use simple buys for clips, SRM for engines",
+              "Switch both items to spot buying daily"
             ],
             "best": 1
           }
@@ -2453,8 +2453,8 @@ export const CURRICULUM = {
             "verifyPrompt": "SRM fix?",
             "verifyOptions": [
               "Share rolling forecasts",
-              "Shout louder",
-              "Hide sales"
+              "Switch to spot buying",
+              "Cut review meetings"
             ],
             "verifyAns": 0,
             "arHint": "مشاركة التوقعات تحمي المورد من الطلبات المفاجئة.",
@@ -2474,8 +2474,8 @@ export const CURRICULUM = {
             "verifyPrompt": "CRM fix?",
             "verifyOptions": [
               "Early honest updates",
-              "Silence",
-              "Blame port"
+              "Late arrival notice",
+              "Blaming the carrier"
             ],
             "verifyAns": 0,
             "arHint": "التحديث الصادق المبكر يحافظ على ولاء العميل.",
@@ -2494,9 +2494,9 @@ export const CURRICULUM = {
             "spokenStarter": "Segment partners so time hits highest value.",
             "verifyPrompt": "Strategic tier?",
             "verifyOptions": [
-              "Critical unique suppliers",
-              "Paper clips",
-              "Staples"
+              "Key unique engine vendors",
+              "Office supply clip shops",
+              "One-time spot sellers"
             ],
             "verifyAns": 0,
             "arHint": "ركّز شراكات SRM على الموردين الاستراتيجيين فقط.",
@@ -2516,8 +2516,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Best habit?",
             "verifyOptions": [
               "Joint quarterly review",
-              "Angry lawsuit",
-              "No tracking"
+              "Yearly price-only bid",
+              "Email-only late alerts"
             ],
             "verifyAns": 0,
             "arHint": "مراجعة المؤشرات المشتركة تعزز التعاون.",
@@ -2527,9 +2527,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Global shortage hits! Strategic SRM partner gives YOU priority stock over transactional rivals!",
         "decisions": [
-          "Keep squeezing strategic vendors and ignoring buyer updates.",
-          "Segment SRM/CRM partners, share rolling forecasts, review joint KPIs, and give buyers early honest updates.",
-          "Share zero data with anyone."
+          "Use strict price bidding on key vendors and delay buyer updates.",
+          "Group SRM/CRM tiers, share rolling forecasts, and update buyers early.",
+          "Keep sales forecasts private and send orders on short notice."
         ],
         "bestDecision": 1
       },
@@ -2859,27 +2859,27 @@ export const CURRICULUM = {
           {
             "label": "1. Major Key Buyer (High P / High I)",
             "opts": [
-              "Manage Closely with joint meetings",
-              "Never tell them",
-              "Send tiny footnote"
+              "Meet often and plan key steps together",
+              "Send one monthly summary email only",
+              "Keep them informed through general memos"
             ],
             "best": 0
           },
           {
             "label": "2. Message Format for Busy CEO",
             "opts": [
-              "3-line KPI & Risk summary",
-              "200-row raw scanner CSV",
-              "Voice rant"
+              "Short 3-line KPI and risk update",
+              "Full 200-row raw scanner export sheet",
+              "Long daily log of every dock move"
             ],
             "best": 0
           },
           {
             "label": "3. When to Engage Floor Crew",
             "opts": [
-              "Early BEFORE launch for feedback",
-              "Day after shift change",
-              "Never"
+              "Before launch to gather floor ideas",
+              "One week after the new rule starts",
+              "Only during the yearly audit check"
             ],
             "best": 0
           }
@@ -2985,9 +2985,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Switching city night vans to quiet electric drops wins BOTH neighbors AND municipality!",
         "decisions": [
-          "Launch silently and hope nobody notices night trucks.",
-          "Map Power/Interest quadrants, tailor concise updates, engage regulators early, and pilot quiet EV trucks.",
-          "Blast the exact same 30-page PDF to everyone daily."
+          "Start night trucks first and collect city feedback next quarter.",
+          "Map Power/Interest groups, tailor short updates, and involve regulators early.",
+          "Send the same 30-page operations report to every group daily."
         ],
         "bestDecision": 1
       },
@@ -3311,27 +3311,27 @@ export const CURRICULUM = {
           {
             "label": "1. Understanding Single-Region Risk",
             "opts": [
-              "Keep 100% in 1 distant port",
-              "Map Tier-1 & Tier-2 global interdependence",
-              "Ignore world news"
+              "Buy 100% from one low-cost port",
+              "Map Tier-1 and Tier-2 supplier links",
+              "Track only local warehouse stock levels"
             ],
             "best": 1
           },
           {
             "label": "2. Short-Term Bridge for Top 5% Urgent Parts",
             "opts": [
-              "Air-bridge critical parts only",
-              "Charter jets for bulky cheap pallets",
-              "Shut factory"
+              "Fly only urgent critical parts by air",
+              "Fly all heavy low-cost pallets by air",
+              "Wait for the next slow sea sailing"
             ],
             "best": 0
           },
           {
             "label": "3. Long-Term Localization Move",
             "opts": [
-              "Qualify a second regional/Saudi supplier",
-              "Cut safety stock to 0 days",
-              "Stop tracking ETAs"
+              "Approve a second Saudi regional supplier",
+              "Keep one distant plant with zero backup",
+              "Raise order size from the same vendor"
             ],
             "best": 0
           }
@@ -3360,11 +3360,11 @@ export const CURRICULUM = {
               "Downstream chip plants run low."
             ],
             "spokenStarter": "Upstream mineral delays ripple forward slowly.",
-            "verifyPrompt": "Term?",
+            "verifyPrompt": "Global link?",
             "verifyOptions": [
-              "Interdependence",
-              "5S",
-              "Kaizen"
+              "Shared trade links",
+              "5S floor sorting",
+              "Kaizen team huddle"
             ],
             "verifyAns": 0,
             "arHint": "الترابط الاقتصادي ينقل التأخير بين الدول.",
@@ -3381,11 +3381,11 @@ export const CURRICULUM = {
               "Container rates jump immediately."
             ],
             "spokenStarter": "Key sea chokepoints amplify global delays.",
-            "verifyPrompt": "Risk?",
+            "verifyPrompt": "Global risk?",
             "verifyOptions": [
-              "Longer lead time + cost",
-              "Free cargo",
-              "Instant rail"
+              "Longer lead times",
+              "Higher local output",
+              "Faster customs steps"
             ],
             "verifyAns": 0,
             "arHint": "إغلاق الممرات يرفع الزمن وتكلفة الشحن.",
@@ -3437,9 +3437,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: KSA industrial incentive lowers land cost for local assembly — boosting resilience!",
         "decisions": [
-          "Rely 100% on 1 distant country with zero safety stock.",
-          "Map global interdependence, air-bridge vital bottlenecks, and build regional/local backup sourcing.",
-          "Stop trading internationally."
+          "Buy 100% from one distant country to hold lower unit prices.",
+          "Map global links, fly urgent parts, and add local backup plants.",
+          "Stop overseas buying and rely only on small local stock."
         ],
         "bestDecision": 1
       },
@@ -3769,27 +3769,27 @@ export const CURRICULUM = {
           {
             "label": "1. True Cheaper Winner (Landed Cost)",
             "opts": [
-              "Factory A (100 SAR sticker)",
-              "Factory B Local (132 < 145 SAR)",
-              "Equal"
+              "Factory A at 100 SAR unit price",
+              "Factory B local at 132 SAR total",
+              "Factory A at 145 SAR landed cost"
             ],
             "best": 1
           },
           {
             "label": "2. Risk & Lead-Time Check",
             "opts": [
-              "Local B wins 3 days vs 35 days",
-              "Overseas A zero delay",
-              "Ignore lead time"
+              "Local B takes 3 days versus 35",
+              "Overseas A ships with fixed port fees",
+              "Both routes carry equal border delay"
             ],
             "best": 0
           },
           {
             "label": "3. Smartest Volume Split",
             "opts": [
-              "70% Local B + 30% Backup A",
-              "Blind 100% highest cost A",
-              "Stop buying"
+              "70% Local B plus 30% Backup A",
+              "100% Local B with no backup vendor",
+              "100% Overseas A at lowest unit price"
             ],
             "best": 0
           }
@@ -3818,11 +3818,11 @@ export const CURRICULUM = {
               "Local KSA quotes 108 SAR/unit."
             ],
             "spokenStarter": "Asia looks 28 SAR cheaper on sticker price!",
-            "verifyPrompt": "Sticker winner?",
+            "verifyPrompt": "Unit price winner?",
             "verifyOptions": [
-              "Asia (80 SAR)",
-              "Local (108 SAR)",
-              "Equal"
+              "Asia 80 SAR unit",
+              "Local 108 SAR unit",
+              "Asia 118 SAR total"
             ],
             "verifyAns": 0,
             "arHint": "يبدو السعر الأساسي في آسيا أرخص بـ 28 ريال.",
@@ -3860,11 +3860,11 @@ export const CURRICULUM = {
               "TRUE Landed Cost = 118 SAR!"
             ],
             "spokenStarter": "True Landed Cost hits 118 SAR — 10 SAR MORE than local!",
-            "verifyPrompt": "True winner?",
+            "verifyPrompt": "Total cost winner?",
             "verifyOptions": [
-              "Local KSA (108 SAR)",
-              "Asia (118 SAR)",
-              "Neither"
+              "Local 108 SAR total",
+              "Asia 118 SAR total",
+              "Asia 80 SAR unit"
             ],
             "verifyAns": 0,
             "arHint": "التكلفة الحقيقية عند الوصول تصبح 118 ريال (أغلى من المحلي!).",
@@ -3883,9 +3883,9 @@ export const CURRICULUM = {
             "spokenStarter": "Total Landed Cost flips bad deals into smart wins.",
             "verifyPrompt": "Best rule?",
             "verifyOptions": [
-              "Compare Landed Cost",
-              "Sticker only",
-              "Guess"
+              "Check landed cost",
+              "Check unit price",
+              "Check truck count"
             ],
             "verifyAns": 0,
             "arHint": "قارن دائماً التكلفة الكلية عند الوصول.",
@@ -3895,9 +3895,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Currency drops 5% making foreign orders slightly pricier — local option wins even wider!",
         "decisions": [
-          "Buy strictly from the lowest factory sticker price.",
-          "Calculate full Total Landed Cost (freight, duty, ins, delay) and balance regional dual-sourcing.",
-          "Never track import duties."
+          "Award every contract using the lowest overseas factory unit price.",
+          "Count full landed cost with duties, delays, and dual-source share.",
+          "Count freight fees only and review customs duties at year end."
         ],
         "bestDecision": 1
       },
@@ -4227,27 +4227,27 @@ export const CURRICULUM = {
           {
             "label": "1. Warehouse Footprint Choice",
             "opts": [
-              "Keep 1 hub only for whole country",
-              "Add West (Jeddah) + East (Dammam) hubs",
-              "Rent 25 micro-sheds"
+              "Run one central hub for all cities",
+              "Add Jeddah West and Dammam East hubs",
+              "Open small depots in every district"
             ],
             "best": 1
           },
           {
             "label": "2. Peak Season Overflow Strategy",
             "opts": [
-              "Contract flexible 3PL overflow space",
-              "Leave 50% hub empty 10 months/yr",
-              "Turn away Eid orders"
+              "Book flexible 3PL space for peak months",
+              "Build extra owned space kept mostly empty",
+              "Limit peak orders to normal dock output"
             ],
             "best": 0
           },
           {
             "label": "3. Site Selection Factor Priority",
             "opts": [
-              "Highway/port access + customer center",
-              "Cheapest remote desert plot",
-              "Friend’s street"
+              "Highway and port links near key buyers",
+              "Lowest land price far outside the city",
+              "Large empty lot near office parking"
             ],
             "best": 0
           }
@@ -4300,8 +4300,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Transport save?",
             "verifyOptions": [
               "3.5M SAR saved",
-              "0 SAR",
-              "Higher cost"
+              "3.5M SAR added",
+              "1.0M SAR lost"
             ],
             "verifyAns": 0,
             "arHint": "المستودعات الإقليمية تخفض تكلفة النقل للمستفيد.",
@@ -4320,9 +4320,9 @@ export const CURRICULUM = {
             "spokenStarter": "Splitting hubs raises safety stock cost.",
             "verifyPrompt": "Total math?",
             "verifyOptions": [
-              "3 hubs win net savings!",
-              "1 hub cheaper",
-              "Both fail"
+              "3 hubs save net cost",
+              "1 hub stays lowest",
+              "20 sheds save most"
             ],
             "verifyAns": 0,
             "arHint": "رغم زيادة الإيجار والمخزون، وفر النقل يرجح كفة 3 مستودعات.",
@@ -4353,9 +4353,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Peak Ramadan volume jumps +35% — add temporary 3PL overflow instead of building permanent concrete!",
         "decisions": [
-          "Keep 1 distant hub missing 36% of next-day orders.",
-          "Move to 3 balanced regional hubs (JED/RYD/DMM) + flexible 3PL overflow for peak months.",
-          "Build 20 permanent half-empty warehouses."
+          "Keep one distant central hub and absorb late next-day misses.",
+          "Use three balanced regional hubs plus flexible 3PL peak space.",
+          "Build twenty owned local sheds to stay close to every buyer."
         ],
         "bestDecision": 1
       },
@@ -4678,27 +4678,27 @@ export const CURRICULUM = {
           {
             "label": "1. Startup Testing Riyadh Market (6 months)",
             "opts": [
-              "Build 50M SAR private mega-hub",
-              "Short-term Public / Pay-per-pallet",
-              "Buy 30 trucks"
+              "Build a 50M SAR private owned hub",
+              "Rent public space and pay per pallet",
+              "Sign a 10-year fixed contract warehouse"
             ],
             "best": 1
           },
           {
             "label": "2. Fashion Brand Focusing on Design (No Ops Staff)",
             "opts": [
-              "Outsource to specialized 3PL partner",
-              "Manage WMS/forklifts blindly",
-              "Use apartment"
+              "Hire a skilled 3PL warehouse partner",
+              "Run owned racks with new office staff",
+              "Store cartons in retail shop backrooms"
             ],
             "best": 0
           },
           {
             "label": "3. Giant Steady 20-yr National Dairy Leader",
             "opts": [
-              "Private dedicated specialized cold hub",
-              "Random shared public shed",
-              "Zero cold storage"
+              "Run a private dedicated cold warehouse",
+              "Use short-term shared public shed space",
+              "Switch cold stock to monthly spot sites"
             ],
             "best": 0
           }
@@ -4729,9 +4729,9 @@ export const CURRICULUM = {
             "spokenStarter": "Private shines only on big steady predictable volume.",
             "verifyPrompt": "Private risk?",
             "verifyOptions": [
-              "High fixed cost if slow",
-              "Too flexible",
-              "Zero control"
+              "High fixed building cost",
+              "No control over staff",
+              "Shared space with rivals"
             ],
             "verifyAns": 0,
             "arHint": "المستودع الخاص تكلفته ثابتة عالية إذا تراجع الطلب.",
@@ -4750,9 +4750,9 @@ export const CURRICULUM = {
             "spokenStarter": "Public fits short seasonal peaks or new-city tests.",
             "verifyPrompt": "Public win?",
             "verifyOptions": [
-              "High flexibility, 0 CapEx",
-              "Custom robots",
-              "Full brand control"
+              "Flexible short-term space",
+              "Owned custom robots",
+              "Full brand building"
             ],
             "verifyAns": 0,
             "arHint": "العام يمنح مرونة عالية دون رأس مال كبير.",
@@ -4771,9 +4771,9 @@ export const CURRICULUM = {
             "spokenStarter": "3PL combines expertise with scalable growth.",
             "verifyPrompt": "3PL win?",
             "verifyOptions": [
-              "Instant tech & expertise",
-              "Zero contract",
-              "No KPIs"
+              "Ready tech and skills",
+              "Lowest fixed land cost",
+              "Full private ownership"
             ],
             "verifyAns": 0,
             "arHint": "3PL يوفر خبرة وتقنية جاهزة بسرعة.",
@@ -4784,17 +4784,17 @@ export const CURRICULUM = {
             "key": "D",
             "badge": "📦 Card 4 • Hub Flow",
             "color": "#D97706",
-            "title": "Consolidate",
+            "title": "Combine Loads",
             "facts": [
-              "Consolidation merges small LTL into full FTL.",
-              "Break-bulk splits large bulk into small store drops."
+              "Combining loads merges small LTL orders into full FTL.",
+              "Break-bulk splits one large load into small store drops."
             ],
-            "spokenStarter": "Smart hub design lowers total line-haul freight.",
-            "verifyPrompt": "Merge small→full?",
+            "spokenStarter": "Smart hub flow lowers total highway freight cost.",
+            "verifyPrompt": "Merge small to full?",
             "verifyOptions": [
-              "Consolidation",
+              "Combined load",
               "Break-bulk",
-              "Scrap"
+              "Cross-dock"
             ],
             "verifyAns": 0,
             "arHint": "الدمج يجمع الشحنات الصغيرة في شاحنة كاملة.",
@@ -4804,9 +4804,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Demand in Jeddah fluctuates 3× between Ramadan and summer — avoid fixed private overbuild!",
         "decisions": [
-          "Force every startup to build a giant private owned warehouse.",
-          "Match Private (steady huge), Public (short peak/test), and 3PL (expert scalable SLA).",
-          "Store perishable goods with no warehouse at all."
+          "Build a large private owned warehouse even for new test lines.",
+          "Match Private to steady volume, Public to tests, 3PL to skills.",
+          "Keep seasonal stock in fixed 10-year leases all year long."
         ],
         "bestDecision": 1
       },
@@ -5136,27 +5136,27 @@ export const CURRICULUM = {
           {
             "label": "1. Target Service Level",
             "opts": [
-              "99.99% via daily charter jets",
-              "97% via planned hubs + reefers",
-              "60% late whenever"
+              "99.99% using daily charter cargo jets",
+              "97% using planned hubs and reefers",
+              "85% using weekly slow road trips"
             ],
             "best": 1
           },
           {
             "label": "2. Summer Warehouse Shift Rule",
             "opts": [
-              "Peak noon sun loading",
-              "Shift heavy docks to cool night/dawn + shade",
-              "Turn off water coolers"
+              "Load heavy trailers during peak noon heat",
+              "Shift heavy loading to cool night hours",
+              "Run same noon schedule with short pauses"
             ],
             "best": 1
           },
           {
             "label": "3. Pre-Hajj / Ramadan Stock Move",
             "opts": [
-              "Pre-position buffer 3 weeks early",
-              "Order zero extra stock",
-              "Panic buy Day 1"
+              "Move extra stock three weeks early",
+              "Wait for rush orders in week one",
+              "Keep normal monthly reorder sizes"
             ],
             "best": 0
           }
@@ -5208,9 +5208,9 @@ export const CURRICULUM = {
             "spokenStarter": "Loading at night/dawn cuts heat loss and fuel.",
             "verifyPrompt": "Best window?",
             "verifyOptions": [
-              "Night / early dawn",
-              "12–3 PM sun",
-              "Open sun"
+              "Night or early dawn",
+              "Peak noon heat slot",
+              "Late afternoon peak"
             ],
             "verifyAns": 0,
             "arHint": "التحميل الليلي يحمي المبرد والعمال من الحرارة.",
@@ -5229,9 +5229,9 @@ export const CURRICULUM = {
             "spokenStarter": "Long distances require rest rules & regional buffers.",
             "verifyPrompt": "Distance fix?",
             "verifyOptions": [
-              "Buffers + safe relays",
-              "Nonstop rush",
-              "No breaks"
+              "Buffers and relay teams",
+              "Long single-driver runs",
+              "Fewer road rest stops"
             ],
             "verifyAns": 0,
             "arHint": "المخزون الإقليمي ونقاط الراحة تضمن السلامة.",
@@ -5262,9 +5262,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Retail client confirms 97% OTIF is gold-tier — saves 180k SAR/month in rush flights!",
         "decisions": [
-          "Chase 99.99% SLA with noon loading and zero peak buffer.",
-          "Target the profitable 97% sweet spot, shift summer loading to night/dawn, and pre-position seasonal stock.",
-          "Drop service to 65%."
+          "Target 99.99% speed using noon loading and daily urgent vans.",
+          "Target 97% balance, load at cool dawn, and stage peak stock.",
+          "Lower target service to 85% using weekly slow road runs."
         ],
         "bestDecision": 1
       },
@@ -5595,27 +5595,27 @@ export const CURRICULUM = {
           {
             "label": "1. Classifying the 4,000 SKUs",
             "opts": [
-              "Treat 1-SAR bolts = 50k-SAR motors",
-              "Sort by ABC value (80/20 rule)",
-              "Sort alphabetically only"
+              "Give equal focus to bolts and motors",
+              "Group SKUs by ABC value (80/20 rule)",
+              "Sort SKUs by supplier name order"
             ],
             "best": 1
           },
           {
             "label": "2. Counting Method",
             "opts": [
-              "Close hub 3 full days yearly",
-              "Continuous rotating Cycle Counting",
-              "Never count"
+              "Close warehouse three days every year",
+              "Run rotating cycle counts while open",
+              "Count only when buyers report gaps"
             ],
             "best": 1
           },
           {
             "label": "3. Variance Found (WMS 30 vs Shelf 25)",
             "opts": [
-              "Overwrite blindly to 25",
-              "Investigate why 5 missed & fix scan habit",
-              "Ignore it"
+              "Change WMS to 25 without checking",
+              "Find why 5 missed and fix scans",
+              "Leave WMS at 30 until year end"
             ],
             "best": 1
           }
@@ -5646,9 +5646,9 @@ export const CURRICULUM = {
             "spokenStarter": "Protect Class A with weekly/monthly cycle counts.",
             "verifyPrompt": "Class A count?",
             "verifyOptions": [
-              "Weekly / Monthly",
-              "Once in 5 years",
-              "Never"
+              "Weekly or monthly",
+              "Once every six months",
+              "Once every full year"
             ],
             "verifyAns": 0,
             "arHint": "الأصناف A عالية القيمة تُجرد أسبوعياً أو شهرياً.",
@@ -5721,9 +5721,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One Class A medical sensor disappeared twice — add locked cage + double scan!",
         "decisions": [
-          "Shut the hub 3 days yearly counting bolts and motors equally.",
-          "Classify ABC, run rotating cycle counts staying open, and fix root variance causes.",
-          "Never audit WMS numbers."
+          "Close the hub three days yearly counting bolts and motors alike.",
+          "Use ABC groups, rotate cycle counts open, and fix scan gaps.",
+          "Overwrite WMS gaps right away without checking missing shelf scans."
         ],
         "bestDecision": 1
       },
@@ -6056,27 +6056,27 @@ export const CURRICULUM = {
           {
             "label": "1. Worst Waste Creating Chain Reaction",
             "opts": [
-              "Overproduction (building unneeded stock)",
-              "Clean 5S bench",
-              "Kaizen talk"
+              "Making too much stock before orders",
+              "Waiting at docks for late trucks",
+              "Extra walking to fetch pack tape"
             ],
             "best": 0
           },
           {
             "label": "2. Fixing 3-Hr Dock Wait Queues",
             "opts": [
-              "Book digital gate slots + sync ASN",
-              "Add more chairs in sun",
-              "Ignore queues"
+              "Book gate slots and link ASN data",
+              "Add extra unloading staff at noon",
+              "Stack arriving pallets outside bay doors"
             ],
             "best": 0
           },
           {
             "label": "3. Listening to Floor Operators",
             "opts": [
-              "Run weekly Kaizen idea huddles",
-              "Never ask workers",
-              "Punish ideas"
+              "Hold weekly Kaizen team idea talks",
+              "Send top-down rules once each quarter",
+              "Collect idea forms once every year"
             ],
             "best": 0
           }
@@ -6170,9 +6170,9 @@ export const CURRICULUM = {
             "spokenStarter": "Ignoring frontline staff wastes huge free Kaizen wins.",
             "verifyPrompt": "Waste type?",
             "verifyOptions": [
-              "Unused Skills/Talent",
-              "Waiting",
-              "Inventory"
+              "Unused staff ideas",
+              "Long dock waiting",
+              "Excess extra stock"
             ],
             "verifyAns": 0,
             "arHint": "تجاهل أفكار الموظفين هدر للمهارات.",
@@ -6182,9 +6182,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Switching Hall B from Push forecasting to Kanban Pull immediately cut excess stock 40%!",
         "decisions": [
-          "Keep making 2× extra stock and ignore workers.",
-          "Kill Overproduction with Pull, book slots to kill Waiting, organize tools to kill Motion, and invite frontline ideas.",
-          "Hire double staff to walk faster."
+          "Make extra stock ahead of orders to keep lines running busy.",
+          "Cut overproduction with Pull, book dock slots, and hear staff ideas.",
+          "Add extra dock helpers to unload unscheduled trucks on arrival."
         ],
         "bestDecision": 1
       },
@@ -6515,27 +6515,27 @@ export const CURRICULUM = {
           {
             "label": "1. Clearing Junk & Fixing Tool Homes",
             "opts": [
-              "Hide junk in drawer",
-              "Apply 5S Sort + Set shadow board",
-              "Buy 10 extra desks"
+              "Move unused tools to back racks",
+              "Use 5S Sort and labeled tool board",
+              "Order extra tools for each shift"
             ],
             "best": 1
           },
           {
             "label": "2. Preventing Sudden Carton Stockouts",
             "opts": [
-              "Tape a visual Kanban refill line/card",
-              "Guess Friday orders",
-              "Stop packing"
+              "Mark a visual Kanban refill line",
+              "Order extra cartons every Friday night",
+              "Keep reserve cartons at another hub"
             ],
             "best": 0
           },
           {
             "label": "3. Keeping Improvements Alive Next Month",
             "opts": [
-              "2-min daily 5S Sustain check + Kaizen board",
-              "Clean once a year for VIP",
-              "Lock tool closet"
+              "Run quick daily 5S Sustain checks",
+              "Clean work zones before big visits",
+              "Do one deep clean every quarter"
             ],
             "best": 0
           }
@@ -6567,8 +6567,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Shadow board?",
             "verifyOptions": [
               "5S Set in order",
-              "Defects",
-              "Tariff"
+              "Kanban refill card",
+              "Pareto defect bar"
             ],
             "verifyAns": 0,
             "arHint": "لوحة تحديد مواقع الأدوات من خطوة الترتيب 5S.",
@@ -6608,9 +6608,9 @@ export const CURRICULUM = {
             "spokenStarter": "Red line Kanban signals replenishment automatically.",
             "verifyPrompt": "Kanban rule?",
             "verifyOptions": [
-              "Refill at visual trigger",
-              "Overfill ceiling",
-              "Wait till 0"
+              "Refill at visual mark",
+              "Fill racks to ceiling",
+              "Reorder once per month"
             ],
             "verifyAns": 0,
             "arHint": "خط كانبان الأحمر يطلب التعبئة قبل النفاد.",
@@ -6629,9 +6629,9 @@ export const CURRICULUM = {
             "spokenStarter": "Small daily ideas beat rare huge projects.",
             "verifyPrompt": "Kaizen spirit?",
             "verifyOptions": [
-              "Small continuous wins",
-              "Wait 5 yrs",
-              "Top boss only"
+              "Small daily team wins",
+              "Big yearly redesigns",
+              "Manager-only rule sets"
             ],
             "verifyAns": 0,
             "arHint": "كايزن تحسينات صغيرة يومية من الجميع.",
@@ -6641,9 +6641,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: A temp worker joins tomorrow — 5S labels let them pack accurately in 10 minutes!",
         "decisions": [
-          "Clean only once a year when directors visit.",
-          "Run all 5S steps with daily Sustain audits, add red-line Kanban refill triggers, and track weekly Kaizen ideas.",
-          "Keep tools unmarked inside locked drawers."
+          "Hold one big clean-up day right before major visitor tours.",
+          "Run 5S daily Sustain checks, Kanban lines, and weekly Kaizen boards.",
+          "Keep spare tools inside central cabinets with one shift key."
         ],
         "bestDecision": 1
       },
@@ -6976,18 +6976,18 @@ export const CURRICULUM = {
           {
             "label": "2. Overseas 85 (+35 Trip/Duty) vs Local 110 SAR",
             "opts": [
-              "Local 110 (lower Landed Cost!)",
-              "Overseas 85 sticker",
-              "Same"
+              "Local 110 SAR lower landed cost",
+              "Overseas 85 SAR lower unit price",
+              "Split both orders equally by weight"
             ],
             "best": 0
           },
           {
             "label": "3. Strategic SRM Shortage Protection",
             "opts": [
-              "Shared forecast & fair trust",
-              "Bully vendor price",
-              "Zero contract"
+              "Shared forecasts and clear trust",
+              "Short-term bidding for lowest price",
+              "Late order notices each Friday"
             ],
             "best": 0
           }
@@ -7039,9 +7039,9 @@ export const CURRICULUM = {
             "spokenStarter": "Trust beats bullying in shortages.",
             "verifyPrompt": "CRM focus?",
             "verifyOptions": [
-              "Downstream buyers",
-              "Raw ore",
-              "Trucks"
+              "Retail buyers",
+              "Raw suppliers",
+              "Port carriers"
             ],
             "verifyAns": 0,
             "arHint": "CRM للعملاء والولاء.",
@@ -7081,9 +7081,9 @@ export const CURRICULUM = {
             "spokenStarter": "Sticker price lies!",
             "verifyPrompt": "True winner?",
             "verifyOptions": [
-              "Lowest Landed Cost",
-              "Lowest sticker",
-              "Random"
+              "Lowest landed cost",
+              "Lowest unit price",
+              "Lowest freight bill"
             ],
             "verifyAns": 0,
             "arHint": "التكلفة الكلية عند الوصول هي المقياس الصادق.",
@@ -7093,9 +7093,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Quick drill — name 1 Saudi port benefiting from Vision 2030!",
         "decisions": [
-          "Use sticker price only and ignore stakeholders.",
-          "Apply full SCOR, segment SRM/CRM, tailor stakeholders, and judge by Total Landed Cost.",
-          "Hide forecasts from critical vendors."
+          "Check unit price only and send one notice to all groups.",
+          "Use full SCOR, group SRM/CRM, tailor updates, check landed cost.",
+          "Run spot bids with key vendors and keep forecasts internal."
         ],
         "bestDecision": 1
       },
@@ -7426,27 +7426,27 @@ export const CURRICULUM = {
           {
             "label": "1. Startup Entering New City (6-mo Test)",
             "opts": [
-              "Public pay-per-pallet warehouse",
-              "Build 40M private hub",
-              "No warehouse"
+              "Public pay-per-pallet storage space",
+              "Owned 40M SAR private mega hub",
+              "Long-term dedicated contract facility"
             ],
             "best": 0
           },
           {
             "label": "2. Counting Method Keeping Docks Open",
             "opts": [
-              "Rotating Cycle Counting (ABC)",
-              "3-day annual shutdown",
-              "Never count"
+              "Rotating ABC cycle counting checks",
+              "Three-day yearly full shutdown count",
+              "Random shelf checks after complaints"
             ],
             "best": 0
           },
           {
             "label": "3. Worst Lean Waste Spawning Others",
             "opts": [
-              "Overproduction",
-              "Kaizen",
-              "5S"
+              "Making too much stock",
+              "Extra worker walking",
+              "Long truck waiting time"
             ],
             "best": 0
           }
@@ -7478,8 +7478,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Peak overflow?",
             "verifyOptions": [
               "3PL flexible space",
-              "Empty 10-mo lease",
-              "No stock"
+              "New owned facility",
+              "Fixed 10-year lease"
             ],
             "verifyAns": 0,
             "arHint": "3PL المرن لمواسم الذروة.",
@@ -7500,7 +7500,7 @@ export const CURRICULUM = {
             "verifyOptions": [
               "Cycle counting",
               "Annual shutdown",
-              "Skip"
+              "Spot checking"
             ],
             "verifyAns": 0,
             "arHint": "الجرد الدوري يبقي المستودع مفتوحاً.",
@@ -7519,9 +7519,9 @@ export const CURRICULUM = {
             "spokenStarter": "Spot non-value steps first.",
             "verifyPrompt": "Worst waste?",
             "verifyOptions": [
-              "Overproduction",
-              "Kaizen",
-              "5S"
+              "Extra stock",
+              "Slow trucks",
+              "Long walks"
             ],
             "verifyAns": 0,
             "arHint": "الإنتاج الزائد أسوأ هدر.",
@@ -7552,9 +7552,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm (Units 1–6 only)!",
         "decisions": [
-          "Count bolts daily and build empty concrete hubs.",
-          "Use 3PL peak overflow, ABC cycle counting, kill Overproduction with Pull/Kanban, and lock 5S Sustain.",
-          "Ignore frontline Kaizen ideas."
+          "Count low-value bolts weekly and build extra permanent peak space.",
+          "Use 3PL peak space, ABC counts, Kanban Pull, and 5S Sustain.",
+          "Fix shelf count gaps quickly without asking frontline floor teams."
         ],
         "bestDecision": 1
       },
@@ -7885,27 +7885,27 @@ export const CURRICULUM = {
           {
             "label": "1. First Move Before Changing Printers",
             "opts": [
-              "Define problem & Measure baseline defect data",
-              "Buy 20 new printers blind",
-              "Blame night staff"
+              "Define problem and measure defect data",
+              "Replace twenty label printers right away",
+              "Add extra checks at packing tables"
             ],
             "best": 0
           },
           {
             "label": "2. Proving True Root Cause",
             "opts": [
-              "Analyze defect data by shift/machine/cause",
-              "Pick loudest opinion",
-              "Skip analysis"
+              "Check defect data by shift and unit",
+              "Follow the most senior staff opinion",
+              "Test a new label roll on Monday"
             ],
             "best": 0
           },
           {
             "label": "3. Keeping Fixes Alive After Project Ends",
             "opts": [
-              "Control phase SOP + live monitor chart",
-              "Close file and forget",
-              "Delete data"
+              "Use Control SOP and weekly chart",
+              "Archive project notes in shared drive",
+              "Check output once at quarter end"
             ],
             "best": 0
           }
@@ -7936,9 +7936,9 @@ export const CURRICULUM = {
             "spokenStarter": "Customers hate unpredictable 1–7 day variation.",
             "verifyPrompt": "Key problem?",
             "verifyOptions": [
-              "High variation (1–7d)",
-              "Fast average",
-              "No boxes"
+              "Wide 1-7 day swings",
+              "High average speed",
+              "Short order volume"
             ],
             "verifyAns": 0,
             "arHint": "التباين الكبير (1–7 أيام) يزعج العملاء.",
@@ -7957,9 +7957,9 @@ export const CURRICULUM = {
             "spokenStarter": "Measured clean baseline BEFORE touching process.",
             "verifyPrompt": "Baseline rule?",
             "verifyOptions": [
-              "Measure BEFORE fixing",
-              "Guess number",
-              "Skip data"
+              "Measure before fixing",
+              "Improve before counting",
+              "Estimate from last year"
             ],
             "verifyAns": 0,
             "arHint": "قس البيانات الأساسية قبل اقتراح الحلول.",
@@ -7976,11 +7976,11 @@ export const CURRICULUM = {
               "Not the highway drivers!"
             ],
             "spokenStarter": "Analyze stops blaming innocent drivers.",
-            "verifyPrompt": "Root culprit?",
+            "verifyPrompt": "Root cause?",
             "verifyOptions": [
               "Unstaffed port gate",
-              "Drivers",
-              "Paint"
+              "Slow highway speed",
+              "New pallet labels"
             ],
             "verifyAns": 0,
             "arHint": "التحليل أثبت أن السبب بوابة الميناء لا السائقين.",
@@ -8011,9 +8011,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One new manager wants to drop the Control chart after 2 good weeks — keep Control live!",
         "decisions": [
-          "Skip Measure and blame drivers on Day 1.",
-          "Follow full D-M-A-I-C sequence using real timestamps to cut variation and lock gains with Control.",
-          "Use averages only and ignore 7-day delays."
+          "Test quick dock fixes first before recording baseline trip times.",
+          "Follow full DMAIC order using trip data and Control phase checks.",
+          "Track monthly average speed only and skip late outlier trips."
         ],
         "bestDecision": 1
       },
@@ -8344,27 +8344,27 @@ export const CURRICULUM = {
           {
             "label": "1. Pick Top 2 Defect Causes (80/20)",
             "opts": [
-              "Pareto Chart (tallest bars first)",
-              "Pie chart guessing",
-              "Blank note"
+              "Pareto Chart tallest bars first",
+              "Pie chart of monthly sales mix",
+              "ABC list of highest value SKUs"
             ],
             "best": 0
           },
           {
             "label": "2. Brainstorm Root Causes of #1 Bar",
             "opts": [
-              "Fishbone (6M categories)",
-              "Throw dice",
-              "Skip team"
+              "Fishbone diagram with 6M groups",
+              "Control chart with limit lines",
+              "Pareto chart sorted by value"
             ],
             "best": 0
           },
           {
             "label": "3. Watch Fix Stay Stable Weekly",
             "opts": [
-              "Control Chart with UCL / LCL",
-              "One-time memo",
-              "Stop tracking"
+              "Control Chart with upper/lower limits",
+              "Fishbone diagram of staff ideas",
+              "Check sheet summary sent monthly"
             ],
             "best": 0
           }
@@ -8395,9 +8395,9 @@ export const CURRICULUM = {
             "spokenStarter": "85% comes from just 2 causes — ignore tiny 5% for now.",
             "verifyPrompt": "First fix?",
             "verifyOptions": [
-              "Crushed Box (65%)",
-              "Other (5%)",
-              "Random"
+              "Crushed box 65%",
+              "Wrong label 15%",
+              "Minor scuff 5%"
             ],
             "verifyAns": 0,
             "arHint": "ابدأ بالسبب الأكبر الذي يمثل 65% من الشكاوى.",
@@ -8414,11 +8414,11 @@ export const CURRICULUM = {
               "Structured brainstorming finds all root angles."
             ],
             "spokenStarter": "Fishbone stops jumping to blame just 1 person.",
-            "verifyPrompt": "Category list?",
+            "verifyPrompt": "Fishbone groups?",
             "verifyOptions": [
-              "People/Machine/Method/Mat",
-              "Colors only",
-              "Names"
+              "People, machine, method",
+              "Cost, price, revenue",
+              "North, south, east"
             ],
             "verifyAns": 0,
             "arHint": "صنف الأسباب عبر الأشخاص والآلات والطرق والمواد.",
@@ -8437,9 +8437,9 @@ export const CURRICULUM = {
             "spokenStarter": "Points outside UCL/LCL mean stop and investigate NOW.",
             "verifyPrompt": "Above UCL?",
             "verifyOptions": [
-              "Abnormal spike — investigate",
-              "Normal noise",
-              "Celebrate"
+              "Spike — check cause",
+              "Normal daily change",
+              "Target goal reached"
             ],
             "verifyAns": 0,
             "arHint": "أي نقطة خارج حد الضبط تعني خللاً يجب فحصه فوراً.",
@@ -8456,11 +8456,11 @@ export const CURRICULUM = {
               "Zero guesswork!"
             ],
             "spokenStarter": "Simple visual tools turn raw counts into smart wins.",
-            "verifyPrompt": "Chain order?",
+            "verifyPrompt": "Tool order?",
             "verifyOptions": [
-              "Pareto→Fishbone→Control",
-              "Control→Guess→Stop",
-              "Random"
+              "Pareto, Fishbone, Control",
+              "Control, Pareto, Fishbone",
+              "Fishbone, Control, Pareto"
             ],
             "verifyAns": 0,
             "arHint": "الترتيب: باريتو ثم عظم السمكة ثم خريطة الضبط.",
@@ -8470,9 +8470,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Week 10 shows a single red point above UCL — traced to wet monsoon cardboard batch!",
         "decisions": [
-          "Try fixing all 7 tiny issues equally at once.",
-          "Rank with Pareto (65% first), brainstorm with Fishbone, and monitor limits with a Control Chart.",
-          "Stop collecting hourly check sheets."
+          "Work on all seven defect types equally during the first week.",
+          "Rank with Pareto, map causes with Fishbone, track with Control.",
+          "Skip check sheets and discuss defects from weekly supervisor memory."
         ],
         "bestDecision": 1
       },
@@ -8796,9 +8796,9 @@ export const CURRICULUM = {
           {
             "label": "1. Inside-Warehouse Receiving & Picking",
             "opts": [
-              "WMS connected to scanners",
-              "TMS road router",
-              "Word document"
+              "WMS linked to handheld scanners",
+              "TMS planning highway truck routes",
+              "ERP tracking yearly finance ledgers"
             ],
             "best": 0
           },
@@ -8814,9 +8814,9 @@ export const CURRICULUM = {
           {
             "label": "3. Tamper-Proof Multi-Party Pharma Origin Trail",
             "opts": [
-              "Blockchain shared ledger",
-              "Editable shared Excel",
-              "Sticky note"
+              "Blockchain shared trust ledger",
+              "Cloud Excel sheet sent weekly",
+              "Internal ERP stock database"
             ],
             "best": 0
           }
@@ -8847,9 +8847,9 @@ export const CURRICULUM = {
             "spokenStarter": "ERP is the central single truth across the firm.",
             "verifyPrompt": "ERP role?",
             "verifyOptions": [
-              "Unites core business data",
-              "Drives forklift",
-              "Wraps pallets"
+              "Links core business data",
+              "Plans highway truck trips",
+              "Directs bin picking steps"
             ],
             "verifyAns": 0,
             "arHint": "نظام ERP يوحّد بيانات الشركة كلها.",
@@ -8910,9 +8910,9 @@ export const CURRICULUM = {
             "spokenStarter": "Right tool for the exact trust or prediction need.",
             "verifyPrompt": "Blockchain fit?",
             "verifyOptions": [
-              "Multi-party origin proof",
-              "Solo shopping list",
-              "Private note"
+              "Shared origin proof",
+              "Internal rack map",
+              "Daily driver route"
             ],
             "verifyAns": 0,
             "arHint": "البلوكتشين لمشاركة السجلات الموثوقة بين عدة أطراف.",
@@ -8922,9 +8922,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Sales forgets to sync ERP with WMS — 200 items double-sold! Turn ON live API bridge!",
         "decisions": [
-          "Keep 14 separate Excel sheets emailed Friday.",
-          "Connect ERP + WMS + TMS via live APIs, add AI forecasting, and use Blockchain only for multi-party origin trust.",
-          "Use Blockchain as a simple personal to-do list."
+          "Share fourteen separate spreadsheets across teams every Friday morning.",
+          "Link ERP, WMS, and TMS live, add AI, use Blockchain proof.",
+          "Store private office tasks on a shared Blockchain origin ledger."
         ],
         "bestDecision": 1
       },
@@ -9254,27 +9254,27 @@ export const CURRICULUM = {
           {
             "label": "1. Checking If Client X Is Profitable",
             "opts": [
-              "Compute Cost-to-Serve incl. rush/returns",
-              "Celebrate 2M sales blind",
-              "Ignore shipping bill"
+              "Count cost-to-serve including rush fees",
+              "Look at total yearly sales volume",
+              "Track average order size only"
             ],
             "best": 0
           },
           {
             "label": "2. Computing Fill Rate (910 of 1,000 units)",
             "opts": [
-              "91% Fill Rate (9% backorder)",
-              "100% Fill Rate",
-              "9% Fill Rate"
+              "91% fill rate with 9% short",
+              "9% fill rate with 91% short",
+              "100% fill rate after late ship"
             ],
             "best": 0
           },
           {
             "label": "3. How to Pick Next-Year Targets",
             "opts": [
-              "Benchmark top GCC peers",
-              "Guess easy low target",
-              "No targets"
+              "Compare with top GCC peers",
+              "Repeat last year actual score",
+              "Copy internal sales growth goals"
             ],
             "best": 0
           }
@@ -9303,11 +9303,11 @@ export const CURRICULUM = {
               "Extra vans + returns eat 100% of profit margin."
             ],
             "spokenStarter": "High Cost-to-Serve turned a VIP client unprofitable.",
-            "verifyPrompt": "Fix?",
+            "verifyPrompt": "Cost fix?",
             "verifyOptions": [
-              "Min order / delivery fee",
-              "Ignore cost",
-              "Send 2× more vans"
+              "Set minimum order fee",
+              "Double small van runs",
+              "Drop standard delivery"
             ],
             "verifyAns": 0,
             "arHint": "حد أدنى للطلب أو رسوم شحن يعيد الربحية.",
@@ -9326,9 +9326,9 @@ export const CURRICULUM = {
             "spokenStarter": "Cutting internal wait slashes Order Cycle Time.",
             "verifyPrompt": "Benchmark gap?",
             "verifyOptions": [
-              "24 hrs slower than rival",
-              "Already fastest",
-              "No data"
+              "24 hours slower",
+              "12 hours faster",
+              "Same peer speed"
             ],
             "verifyAns": 0,
             "arHint": "المقارنة المرجعية كشفت تأخرنا 24 ساعة عن المنافس.",
@@ -9368,9 +9368,9 @@ export const CURRICULUM = {
             "spokenStarter": "Simple visual dashboards drive fast decisions.",
             "verifyPrompt": "Good dashboard?",
             "verifyOptions": [
-              "5 crisp KPIs + owners",
-              "60 tiny tables",
-              "Hidden PDF"
+              "5 KPIs with owners",
+              "40 raw data tables",
+              "Yearly PDF summary"
             ],
             "verifyAns": 0,
             "arHint": "5 مؤشرات واضحة مع مسؤول لكل مؤشر أحمر.",
@@ -9380,9 +9380,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Client X agrees to 2 consolidated weekly drops — saving 45,000 SAR/month instantly!",
         "decisions": [
-          "Keep tracking sales revenue only on 60 noisy charts.",
-          "Build a clean 5-KPI dashboard tracking Cost-to-Serve, Cycle Time, Fill Rate, and GCC peer benchmarks.",
-          "Hide negative client margins."
+          "Report total sales revenue only across sixty detailed data tables.",
+          "Show five clear KPIs: cost-to-serve, cycle time, fill rate, peers.",
+          "Group all clients into one average without checking return costs."
         ],
         "bestDecision": 1
       },
@@ -9712,27 +9712,27 @@ export const CURRICULUM = {
           {
             "label": "1. Immediate Crisis Visibility",
             "opts": [
-              "Map Tier-1 + Tier-2 bottlenecks fast",
-              "Hide stock data",
-              "Turn off calls"
+              "Map Tier-1 and Tier-2 slow points",
+              "Track finished goods inside Riyadh only",
+              "Wait for weekly supplier status emails"
             ],
             "best": 0
           },
           {
             "label": "2. Stopping Single-Source Shutdown",
             "opts": [
-              "Activate pre-qualified local backup vendor",
-              "Wait 4 months silently",
-              "Pay zero buffer"
+              "Activate approved local backup supplier",
+              "Double order size from main vendor",
+              "Delay deliveries until plant restarts"
             ],
             "best": 0
           },
           {
             "label": "3. Long-Term Resilience Upgrade",
             "opts": [
-              "Multi-sourcing + targeted safety stock",
-              "Return to 100% zero-buffer JIT",
-              "Drop all KPIs"
+              "Use multi-sourcing plus key safety stock",
+              "Return to single-vendor zero buffer plan",
+              "Keep extra stock on every slow item"
             ],
             "best": 0
           }
@@ -9784,9 +9784,9 @@ export const CURRICULUM = {
             "spokenStarter": "Demand shocks hit just as hard as supply stops.",
             "verifyPrompt": "Buffer rule?",
             "verifyOptions": [
-              "Targeted buffer on A-items",
-              "Zero stock always",
-              "Overbuy junk"
+              "Buffer on key A-items",
+              "Zero stock on all items",
+              "Extra buffer on C-items"
             ],
             "verifyAns": 0,
             "arHint": "مخزون الأمان المستهدف يحمي الأصناف الحرجة.",
@@ -9805,9 +9805,9 @@ export const CURRICULUM = {
             "spokenStarter": "Active dual-sourcing scales far faster than cold search.",
             "verifyPrompt": "Best split?",
             "verifyOptions": [
-              "70% Global + 30% Local",
-              "100% 1 country",
-              "0 contracts"
+              "70% global, 30% local",
+              "100% single country",
+              "100% spot buying"
             ],
             "verifyAns": 0,
             "arHint": "تقسيم التوريد يتيح التوسع السريع وقت الأزمة.",
@@ -9826,9 +9826,9 @@ export const CURRICULUM = {
             "spokenStarter": "Turn crisis lessons into permanent strength.",
             "verifyPrompt": "True resilience?",
             "verifyOptions": [
-              "Recover fast & stronger",
-              "Never plan",
-              "Panic weekly"
+              "Recover fast after shocks",
+              "Cut all safety buffers",
+              "Keep one cheap vendor"
             ],
             "verifyAns": 0,
             "arHint": "المرونة الحقيقية تعني تعافياً أسرع وأقوى.",
@@ -9838,9 +9838,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Air cargo fees jump 5× — local Riyadh backup saves 1.2M SAR in emergency flights!",
         "decisions": [
-          "Cut back to 100% single-vendor zero-buffer JIT to save 2%.",
-          "Map Tier-1/2 visibility, run active 70/30 multi-sourcing, and hold targeted critical safety stock.",
-          "Wait for next pandemic before planning."
+          "Return to one low-cost vendor with zero stock to save 2%.",
+          "Map Tier-1/2 links, split 70/30 sources, hold key safety stock.",
+          "Keep full extra stock on every item without adding second sources."
         ],
         "bestDecision": 1
       },
@@ -10184,27 +10184,27 @@ export const CURRICULUM = {
           {
             "label": "1. Circular Packaging Upgrade",
             "opts": [
-              "Returnable crate loop + recycled mailers",
-              "Triple single-use plastic",
-              "Burn old boxes"
+              "Reusable crate loop and recycled mailers",
+              "Thicker one-way plastic stretch wrap",
+              "Double-wall single-use export boxes"
             ],
             "best": 0
           },
           {
             "label": "2. Social & Governance (\"S\" + \"G\")",
             "opts": [
-              "Safe shifts + transparent vendor audits",
-              "Skip rest breaks + secret deals",
-              "Hide safety logs"
+              "Safe shifts and open supplier audits",
+              "Higher bonus for faster noon loading",
+              "Private supplier reviews kept offline"
             ],
             "best": 0
           },
           {
             "label": "3. Profit + Planet Shared Win",
             "opts": [
-              "Rail shift + backhaul + solar roof",
-              "Half-empty diesel air runs",
-              "No KPIs"
+              "Rail shift, full backhauls, solar roof",
+              "Fast air freight for heavy pallets",
+              "One-way diesel trucks running half full"
             ],
             "best": 0
           }
@@ -10229,15 +10229,15 @@ export const CURRICULUM = {
             "color": "#0284C7",
             "title": "Economic Health",
             "facts": [
-              "Backhauls + consolidation save 180k SAR/yr.",
-              "Finances clean green upgrades sustainably."
+              "Backhauls and combined loads save 180k SAR per year.",
+              "Savings pay for clean solar and safety upgrades."
             ],
-            "spokenStarter": "Strong Profit funds Planet and People initiatives.",
+            "spokenStarter": "Strong profit pays for planet and people goals.",
             "verifyPrompt": "Shared win?",
             "verifyOptions": [
-              "Backhauls save SAR & CO2",
-              "Bankrupt charity",
-              "Zero KPI"
+              "Backhauls cut cost, CO2",
+              "Air drops raise speed",
+              "Extra plastic cuts loss"
             ],
             "verifyAns": 0,
             "arHint": "الرحلات العائدة تحقق ربحاً وخفضاً للانبعاثات معاً.",
@@ -10256,9 +10256,9 @@ export const CURRICULUM = {
             "spokenStarter": "Circular Economy replaces throwaway trash.",
             "verifyPrompt": "Circular move?",
             "verifyOptions": [
-              "Returnable crate loop",
-              "Double plastic",
-              "Open dump"
+              "Reusable crate loop",
+              "One-way export box",
+              "Extra shrink wrap"
             ],
             "verifyAns": 0,
             "arHint": "الاقتصاد الدائري يعتمد إعادة الاستخدام والتدوير.",
@@ -10277,9 +10277,9 @@ export const CURRICULUM = {
             "spokenStarter": "Safe skilled staff drive loyalty and quality.",
             "verifyPrompt": "Social win?",
             "verifyOptions": [
-              "Safety + upskilling",
-              "Skip breaks",
-              "No PPE"
+              "Safety and job skills",
+              "Longer noon shifts",
+              "Lower unit wages"
             ],
             "verifyAns": 0,
             "arHint": "سلامة الموظفين وتدريبهم محور أساسي في ESG.",
@@ -10298,9 +10298,9 @@ export const CURRICULUM = {
             "spokenStarter": "Governance builds investor & public trust.",
             "verifyPrompt": "G pillar?",
             "verifyOptions": [
-              "Transparent ethical audits",
-              "Secret deals",
-              "Fake logs"
+              "Open honest audits",
+              "Fast fuel savings",
+              "Low unit prices"
             ],
             "verifyAns": 0,
             "arHint": "الحوكمة الشفافة والأخلاقية تبني ثقة المستثمرين.",
@@ -10310,9 +10310,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Major global customer demands verified ESG report to sign 5-year export deal!",
         "decisions": [
-          "Cut worker safety and ignore emissions for quick cash.",
-          "Deliver all 3 TBL pillars (Profit, Planet, People) backed by honest ESG Governance aligned to Vision 2030.",
-          "Greenwash slides with zero real numbers."
+          "Focus on short-term profit margins and review green goals next year.",
+          "Balance Profit, Planet, and People with open honest ESG audits.",
+          "Publish general green goals without adding verified emissions numbers."
         ],
         "bestDecision": 1
       },
@@ -10643,18 +10643,18 @@ export const CURRICULUM = {
           {
             "label": "1. Before Jumping to DMAIC Improve",
             "opts": [
-              "Measure & Analyze real data",
-              "Guess fix blind",
-              "Blame crew"
+              "Measure and analyze real data",
+              "Change process steps on day one",
+              "Write control chart after launch"
             ],
             "best": 0
           },
           {
             "label": "2. Multi-Party Tamper-Proof Food Origin",
             "opts": [
-              "Blockchain shared ledger",
-              "Editable solo CSV",
-              "Paper slip"
+              "Blockchain shared origin ledger",
+              "Editable team CSV file weekly",
+              "Internal warehouse WMS notes"
             ],
             "best": 0
           },
@@ -10716,8 +10716,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Time chart?",
             "verifyOptions": [
               "Control Chart",
-              "Pareto",
-              "ABC"
+              "Pareto Chart",
+              "ABC Grouping"
             ],
             "verifyAns": 0,
             "arHint": "خريطة الضبط تتبع الأداء عبر الزمن.",
@@ -10769,9 +10769,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready to finish Unit 12 Strategic Fit & Final review!",
         "decisions": [
-          "Skip Measure, confuse WMS/TMS, and track sales only.",
-          "Follow DMAIC + 3 QC tools, integrate ERP/WMS/TMS, and manage Cost-to-Serve + Fill Rate.",
-          "Use Blockchain for solo memos."
+          "Start fixes before measuring, swap WMS/TMS, track sales totals only.",
+          "Use DMAIC, link ERP/WMS/TMS, track cost-to-serve and fill rate.",
+          "Put internal meeting notes inside a shared Blockchain ledger."
         ],
         "bestDecision": 1
       },
@@ -11115,27 +11115,27 @@ export const CURRICULUM = {
           {
             "label": "1. Basic Staple Rice / Cement Chain",
             "opts": [
-              "Efficient (Lean) low-cost rail/sea",
-              "Responsive air-express",
-              "No plan"
+              "Efficient low-cost sea and rail",
+              "Responsive fast air cargo routes",
+              "Small daily van drops from hubs"
             ],
             "best": 0
           },
           {
             "label": "2. Trendy Eid Fashion Launch Chain",
             "opts": [
-              "Responsive (Agile) fast local hubs",
-              "Slow 10-mo ocean push",
-              "Single factory"
+              "Responsive fast local city hubs",
+              "Slow 10-month ocean bulk orders",
+              "Fixed yearly overseas bulk runs"
             ],
             "best": 0
           },
           {
             "label": "3. Resilient Sustainable Capstone Rule",
             "opts": [
-              "Multi-source + Profit/Planet/People ESG",
-              "Zero buffer + greenwashing",
-              "Single source blind"
+              "Multi-sourcing plus honest ESG data",
+              "Zero safety stock plus green slogans",
+              "One cheap vendor plus fast flights"
             ],
             "best": 0
           }
@@ -11208,9 +11208,9 @@ export const CURRICULUM = {
             "spokenStarter": "Protect Strategic Fit against real-world shocks.",
             "verifyPrompt": "Crisis shield?",
             "verifyOptions": [
-              "Multi-source + buffer",
-              "1 distant factory",
-              "Zero stock"
+              "Multi-source plus buffer",
+              "Single overseas plant",
+              "Zero-stock JIT only"
             ],
             "verifyAns": 0,
             "arHint": "تعدد المصادر ومخزون الأمان يحميان الاستراتيجية.",
@@ -11229,9 +11229,9 @@ export const CURRICULUM = {
             "spokenStarter": "True leaders build resilient, green, fair chains.",
             "verifyPrompt": "Capstone win?",
             "verifyOptions": [
-              "TBL + Fit + Resilience",
-              "Greenwash",
-              "Speed blind"
+              "TBL, fit, and backup",
+              "Low cost only goal",
+              "Fast air only plan"
             ],
             "verifyAns": 0,
             "arHint": "النجاح الكامل يجمع المواءمة والمرونة والاستدامة.",
@@ -11241,9 +11241,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Hybrid decoupling — Efficient bulk up to Riyadh hub, Responsive agile last mile to customers!",
         "decisions": [
-          "Force cheap staples onto air freight and trendy fashion onto 10-month slow boats.",
-          "Match Efficient (staples) vs. Responsive (trends), lock multi-source resilience, and deliver honest TBL/ESG.",
-          "Skip Strategic Fit checks."
+          "Fly low-cost bulk staples and ship fast Eid trends by ocean.",
+          "Match Efficient staples and Responsive trends with backup and TBL.",
+          "Use one slow overseas supply plan for both staple and trend lines."
         ],
         "bestDecision": 1
       },

@@ -1115,9 +1115,9 @@ export const CURRICULUM = {
         "s": "L03",
         "hazard": "Loud grinding noise over 85 dB all shift",
         "options": [
-          "🧢 Baseball cap",
+          "🦺 High-visibility safety vest",
           "🎧 Hearing protection (earplugs)",
-          "🕶️ Sunglasses"
+          "🧤 Chemical safety work gloves"
         ],
         "best": 1,
         "why": "Earplugs/muffs protect hearing from loud machines."
@@ -1126,9 +1126,9 @@ export const CURRICULUM = {
         "s": "L04",
         "hazard": "Forklift traffic crossing a walkway",
         "options": [
-          "🚶 Walk faster",
-          "🚧 Guardrail + marked crossing",
-          "🎧 Wear music earbuds"
+          "📋 Safety memo on board",
+          "🚧 Guardrail and marked crossing",
+          "🧤 Heavy grip work gloves"
         ],
         "best": 1,
         "why": "Physical barriers separate people from moving forklifts!"
@@ -1181,9 +1181,9 @@ export const CURRICULUM = {
         "s": "L08",
         "hazard": "Loud grinding noise over 85 dB all shift",
         "options": [
-          "🧢 Baseball cap",
+          "🦺 High-visibility safety vest",
           "🎧 Hearing protection (earplugs)",
-          "🕶️ Sunglasses"
+          "🧤 Chemical safety work gloves"
         ],
         "best": 1,
         "why": "Earplugs/muffs protect hearing from loud machines."
@@ -1192,9 +1192,9 @@ export const CURRICULUM = {
         "s": "L09",
         "hazard": "Forklift traffic crossing a walkway",
         "options": [
-          "🚶 Walk faster",
-          "🚧 Guardrail + marked crossing",
-          "🎧 Wear music earbuds"
+          "📋 Safety memo on board",
+          "🚧 Guardrail and marked crossing",
+          "🧤 Heavy grip work gloves"
         ],
         "best": 1,
         "why": "Physical barriers separate people from moving forklifts!"
@@ -1918,12 +1918,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "At Dammam Bonded, keeping checked gas-alarm records in an indexed digital/paper binder. What is the right safety answer?",
+            "verifyPrompt": "At Dammam Bonded, keeping checked gas-alarm records in an indexed binder. Which safety rule fits?",
             "verifyOptions": [
-              "Replaces physical ventilation fans indoors",
-              "Maintains clear written ISO 45001 proof for audits",
-              "Guarantees toxic gases cannot evaporate",
-              "Violates employee privacy under HRSD"
+              "Replaces air vents inside storage rooms",
+              "Keeps clear ISO 45001 audit records",
+              "Prevents gas leaks inside storage rooms",
+              "Sets direct fines under labor law"
             ],
             "verifyAns": 1,
             "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
@@ -3151,8 +3151,8 @@ export const CURRICULUM = {
             "label": "3. At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
             "opts": [
               "Step Five updating the risk assessment right away",
-              "Fault-finding punishment of honest drivers",
-              "Illegal alteration of old safety logbooks"
+              "Waiting until next year for the routine review",
+              "Giving drivers a written warning with no review"
             ],
             "best": 0
           }
@@ -3227,12 +3227,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "At Jazan Port, re-opening the warehouse risk assessment right after a near-miss rack bump. What is the right safety answer?",
+            "verifyPrompt": "At Jazan Port, updating the risk assessment right after a near-miss rack bump. Which safety rule fits?",
             "verifyOptions": [
-              "Step Five updating the risk assessment right away",
-              "Fault-finding punishment of honest drivers",
-              "Illegal alteration of old safety logbooks",
-              "Cancellation of fire assembly points"
+              "Step Five updates the risk assessment",
+              "Driver warnings replace the risk review",
+              "Next year's check replaces early action",
+              "Closing the bay skips root checks"
             ],
             "verifyAns": 0,
             "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
@@ -5436,9 +5436,9 @@ export const CURRICULUM = {
           {
             "label": "3. Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
             "opts": [
-              "Checking if the person responds after verifying Danger",
-              "Delivering thirty chest compressions immediately",
-              "Shocking a conscious worker with an AED"
+              "Check response right after making the area safe",
+              "Start thirty chest pushes right away on arrival",
+              "Call a supervisor before checking the worker state"
             ],
             "best": 0
           }
@@ -5513,12 +5513,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Scenario (DRSABCD Step R): gently tapping a collapsed colleague's shoulders while asking loudly 'Can you hear me?'. What is the right safety rule?",
+            "verifyPrompt": "Scenario (DRSABCD Step R): gently tapping a fallen worker's shoulders and asking loudly 'Can you hear me?'. Which rule fits?",
             "verifyOptions": [
-              "Delivering thirty chest compressions immediately",
-              "Shocking a conscious worker with an AED",
-              "Checking if the person responds after verifying Danger",
-              "Interviewing witnesses using 5-Whys forms"
+              "Start thirty chest pushes right away",
+              "Bring an AED before checking danger",
+              "Check response after danger is cleared",
+              "Fill out witness forms on site"
             ],
             "verifyAns": 2,
             "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
@@ -5950,12 +5950,12 @@ export const CURRICULUM = {
               "5-Whys Root Causes: (1) Unaudited electrical PM schedule, and (2) No physical floor bollards protecting fire-exit keep-clear zones."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Scenario (Heat Triage): worker stops sweating completely, skin feels hot and dry, pulse races, and speech slurs. What is the right safety rule?",
+            "verifyPrompt": "Scenario (Heat Triage): worker stops sweating, skin feels hot and dry, pulse races, speech slurs. Which rule fits?",
             "verifyOptions": [
-              "Mild thirst—finish unloading two more trailers today",
-              "Minor wrist pain—apply wrist splint today",
-              "Normal winter getting used to the heat—put on jacket today",
-              "Medical emergency Heat Stroke—call 997 & cool fast"
+              "Mild thirst — finish unloading one more truck",
+              "Minor wrist strain — tape the sore wrist",
+              "Heat adjustment — rest five minutes indoors",
+              "Heat stroke — call 997 and cool fast"
             ],
             "verifyAns": 3,
             "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",

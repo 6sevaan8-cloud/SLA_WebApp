@@ -1378,9 +1378,9 @@ export const CURRICULUM = {
           {
             "label": "3. Human Role Shift",
             "opts": [
-              "Fire all staff blindly",
-              "Train staff as robot techs & QC leads",
-              "Remove safety rules"
+              "Cut shift staff without adding any technical roles",
+              "Train staff as robot techs and QC leads",
+              "Keep every worker on manual picking tasks only"
             ],
             "best": 1
           }
@@ -1412,8 +1412,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Main waste?",
             "verifyOptions": [
               "14 km walking fatigue",
-              "Fast robots",
-              "Zero orders"
+              "Extra charging time",
+              "Slow label printing"
             ],
             "verifyAns": 0,
             "arHint": "يمشي العمال 14 كم في الوردية مما يسبب أخطاء.",
@@ -1486,9 +1486,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Eid rush pushes daily orders +40% — AMRs scale cleanly by adding 4 more units!",
         "decisions": [
-          "Cut concrete to lay fixed tracks in a changing layout.",
-          "Deploy LiDAR AMRs in Zone B, cut walking fatigue, and upskill pickers as fleet supervisors.",
-          "Go back to paper pick lists."
+          "Lay fixed buried tracks across a layout that changes often.",
+          "Deploy LiDAR AMRs in Zone B and retrain pickers as leads.",
+          "Keep manual pick carts and add extra weekend night shifts."
         ],
         "bestDecision": 1
       },
@@ -1827,9 +1827,9 @@ export const CURRICULUM = {
           {
             "label": "1. Before Buying Robots",
             "opts": [
-              "Order 20 bots tonight blind",
-              "Clean SKU labels, Wi-Fi & 5S floor first",
-              "Remove barcodes"
+              "Order twenty robots first and fix layout later",
+              "Clean SKU labels, Wi-Fi, and 5S floor first",
+              "Upgrade WMS reports before checking aisle Wi-Fi"
             ],
             "best": 1
           },
@@ -1845,9 +1845,9 @@ export const CURRICULUM = {
           {
             "label": "3. Downtime Backup Plan",
             "opts": [
-              "No backup if Wi-Fi drops",
-              "Preventive PM + manual bypass lane",
-              "Delete logs"
+              "Pause all shipments until Wi-Fi service returns",
+              "Run preventive maintenance plus manual bypass lane",
+              "Order duplicate spare robots instead of bypass lanes"
             ],
             "best": 1
           }
@@ -1941,9 +1941,9 @@ export const CURRICULUM = {
             "spokenStarter": "Staff need training before full rollout.",
             "verifyPrompt": "Readiness rule?",
             "verifyOptions": [
-              "Train + fix Wi-Fi + pilot",
-              "Skip training",
-              "Force launch"
+              "Train, fix Wi-Fi, pilot",
+              "Buy full fleet first",
+              "Skip floor mapping test"
             ],
             "verifyAns": 0,
             "arHint": "أصلح الشبكة ودرب الفريق وابدأ بالتجربة.",
@@ -1953,9 +1953,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: IT quotes only 1 week to install 4 mesh Wi-Fi routers across the back aisles!",
         "decisions": [
-          "Buy the full 1.8M SAR fleet immediately with broken Wi-Fi.",
-          "Fix Wi-Fi, train staff, and run a 180k SAR 2-bot pilot first.",
-          "Ban all technology forever."
+          "Buy the full 1.8M SAR fleet before upgrading floor Wi-Fi.",
+          "Fix Wi-Fi, train staff, and run a two-bot pilot first.",
+          "Delay all automation plans until full ERP upgrade finishes."
         ],
         "bestDecision": 1
       },
@@ -2536,18 +2536,18 @@ export const CURRICULUM = {
           {
             "label": "2. Pedestrian vs. Forklift Safety",
             "opts": [
-              "Bolted steel guardrails + safe crossing",
-              "Faded yellow paint only",
-              "No walkway markings"
+              "Install bolted steel guardrails with safe crossings",
+              "Repaint faded floor lines every six months only",
+              "Add safety posters without physical aisle barriers"
             ],
             "best": 0
           },
           {
             "label": "3. Flow Shape Choice",
             "opts": [
-              "Random zigzag aisles",
-              "Clear U-Flow or I-Flow one-way lanes",
-              "Block dock doors with trash"
+              "Mix inbound and outbound pallets in narrow aisles",
+              "Set clear U-Flow or I-Flow one-way lanes",
+              "Allow two-way forklift traffic through main dock doors"
             ],
             "best": 1
           }
@@ -2653,9 +2653,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Fire Inspector flags a pallet blocking Exit Door #3 — keep fire exits 100% clear!",
         "decisions": [
-          "Keep fast items in the back and rely on paint lines.",
-          "Move A-Items near shipping, install steel pedestrian guardrails, separate flow lanes, and clear fire exits.",
-          "Store pallets in front of fire doors."
+          "Keep fast items in back racks using painted floor lines.",
+          "Move fast items near dock and install steel guardrails.",
+          "Mix two-way forklifts and pickers inside one main aisle."
         ],
         "bestDecision": 1
       },
@@ -3052,9 +3052,9 @@ export const CURRICULUM = {
             "spokenStarter": "Wide trucks are scraping narrow indoor racks.",
             "verifyPrompt": "Right indoor truck?",
             "verifyOptions": [
-              "Reach Truck",
-              "Huge dump truck",
-              "Crane"
+              "Narrow-aisle reach truck",
+              "Heavy outdoor yard loader",
+              "Wide dock pallet wrapper"
             ],
             "verifyAns": 0,
             "arHint": "رافعة Reach Truck مصممة للممرات الضيقة.",
@@ -3127,9 +3127,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One operator tries taking an indoor Reach Truck outside in the rain — STOP him!",
         "decisions": [
-          "Use wide Counterbalance trucks inside 2.7m aisles.",
-          "Match Pallet Jack (floor), Counterbalance (yard), Reach Truck (narrow high), and Conveyor (steady stream).",
-          "Use drones to lift 2-ton pallets."
+          "Run wide counterbalance trucks inside 2.7 m narrow aisles.",
+          "Match reach trucks, pallet jacks, and conveyors to each zone.",
+          "Replace every indoor dock conveyor with manual pallet jacks."
         ],
         "bestDecision": 1
       },
@@ -3430,9 +3430,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Keep driving fast to save time",
-                "STOP → Lower forks to 15 cm & tilt mast back",
-                "Turn sharp left immediately"
+                "Keep forks at 1 m to see pallets better",
+                "Lower forks to 15 cm and tilt mast back",
+                "Raise forks to 2 m and slow down slightly"
               ],
               "best": 1,
               "why": "High forward-tilted loads push gravity outside the stability triangle!"
@@ -3456,9 +3456,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Drive straight down load-first",
-                "STOP → Turn & reverse down (load stays uphill)",
-                "Speed up to finish ramp"
+                "Drive forward slowly with the load facing downhill",
+                "Reverse down slowly with the load facing uphill",
+                "Keep the mast tilted forward while moving down"
               ],
               "best": 1,
               "why": "Keep the load UPHILL on ramps to prevent tipping or sliding off!"
@@ -3482,9 +3482,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Lean head way out sideways",
-                "Drive in REVERSE looking over shoulder (or use spotter)",
-                "Guess straight ahead"
+                "Drive forward slowly while leaning to one side",
+                "Drive in reverse and check behind with spotter",
+                "Drive forward at half speed and sound horn"
               ],
               "best": 1,
               "why": "Never drive forward blind — reverse safely or get a spotter."
@@ -3508,9 +3508,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Lift quickly anyway",
-                "STOP — Over capacity at 900mm center! Use bigger truck",
-                "Add a worker to sit on back"
+                "Lift slowly to keep the rear wheels firmly grounded",
+                "Stop and use a higher-capacity truck for this load",
+                "Tilt the mast back fully to lift this load"
               ],
               "best": 1,
               "why": "Long load center reduces capacity — NEVER put humans on the back counterweight!"
@@ -3534,9 +3534,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Jump out toward fall side",
-                "Hold steering wheel tight, brace feet, lean AWAY from fall",
-                "Release brake"
+                "Release the seat belt and step toward open side",
+                "Hold the wheel, brace feet, lean away from fall",
+                "Release the parking brake and turn wheel downhill"
               ],
               "best": 1,
               "why": "Stay buckled inside the protective steel cage — jumping kills operators!"
@@ -3576,9 +3576,9 @@ export const CURRICULUM = {
           {
             "label": "3. Tall Stack Blocks Forward View",
             "opts": [
-              "Drive reverse + sound horn at corners",
-              "Drive blind hoping lane is empty",
-              "Lean outside cage"
+              "Drive in reverse and sound horn at corners",
+              "Drive forward slowly while checking the floor lines",
+              "Lean out past the cab guard while turning"
             ],
             "best": 0
           }
@@ -3672,9 +3672,9 @@ export const CURRICULUM = {
             "spokenStarter": "If tipping starts: stay buckled and brace!",
             "verifyPrompt": "Tip-over rule?",
             "verifyOptions": [
-              "Stay buckled + lean away",
-              "Jump out fast",
-              "Open cage"
+              "Stay buckled and lean away",
+              "Unbuckle and step out fast",
+              "Raise mast to counter tilt"
             ],
             "verifyAns": 0,
             "arHint": "ابق مربوطاً بالحزام ولا تقفز أبداً.",
@@ -3684,9 +3684,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One loader suggests sitting on the rear bumper to balance a heavy crate — STRICTLY FORBIDDEN!",
         "decisions": [
-          "Keep driving fast with raised loads and no seat belt.",
-          "Lower forks to 15 cm, tilt back, check load center, slow/horn at corners, and keep seat belt buckled.",
-          "Add coworkers as human counterweights."
+          "Drive fast with raised forks while skipping corner horn checks.",
+          "Lower forks to 15 cm, tilt back, and stay buckled.",
+          "Raise load height slightly to improve forward floor visibility."
         ],
         "bestDecision": 1
       },
@@ -4266,18 +4266,18 @@ export const CURRICULUM = {
           {
             "label": "2. Safe Parking End-of-Shift",
             "opts": [
-              "Leave forks 1m high with key in",
-              "Forks flat + Neutral + Brake + Key OFF",
-              "Park blocking Fire Exit"
+              "Park with forks slightly raised inside staging lane",
+              "Lower forks flat, neutral gear, brake, key off",
+              "Leave the key turned on near the main door"
             ],
             "best": 1
           },
           {
             "label": "3. New Trainee Onboarding",
             "opts": [
-              "Solo high-bay racks Day 1",
-              "Simulator checks + supervised floor runs",
-              "Zero license check"
+              "Assign solo high-bay rack runs on day one",
+              "Complete simulator checks plus supervised floor runs",
+              "Pair trainee with busy operators without skill tests"
             ],
             "best": 1
           }
@@ -4350,9 +4350,9 @@ export const CURRICULUM = {
             "spokenStarter": "Always park forks flat, brake ON, key out.",
             "verifyPrompt": "Parking rule?",
             "verifyOptions": [
-              "Flat + Neutral + Brake + Key off",
-              "Forks up + running",
-              "Key left in"
+              "Forks flat, neutral, brake, off",
+              "Forks slightly raised, brake on",
+              "Neutral gear with key inserted"
             ],
             "verifyAns": 0,
             "arHint": "أنزل الشوكة للأرض وأغلق المفتاح.",
@@ -4383,9 +4383,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Supervisor asks to \"borrow Truck #2 just for 1 pallet\" — politely refuse under Tag-Out rule!",
         "decisions": [
-          "Wipe up the oil and drive Truck #2 silently.",
-          "Tag-Out Truck #2, switch to backup verified truck, report repairs, and enforce safe flat parking.",
-          "Skip morning checklist on busy days."
+          "Wipe hydraulic oil and finish morning picks on Truck #2.",
+          "Tag out Truck #2, report leak, and use backup truck.",
+          "Top up oil fluid and delay safety checks until noon."
         ],
         "bestDecision": 1
       },
@@ -4731,27 +4731,27 @@ export const CURRICULUM = {
           {
             "label": "1. Ship-to-Dock Crane",
             "opts": [
-              "Small indoor Reach Truck",
-              "STS Ship-to-Shore Crane",
-              "Pallet Jack"
+              "Indoor high-bay reach truck",
+              "STS ship-to-shore quay crane",
+              "RTG yard stacking crane"
             ],
             "best": 1
           },
           {
             "label": "2. Twist-Lock Check Before Hoist",
             "opts": [
-              "Lift fast on 3 green lights",
-              "Verify ALL 4 twist-locks green locked",
-              "Skip indicator"
+              "Begin hoisting slowly on three green lights",
+              "Confirm all four twist-locks show green locked",
+              "Start lifting while crew checks corner locks"
             ],
             "best": 1
           },
           {
             "label": "3. Yard Stacking Crane",
             "opts": [
-              "RTG Rubber-Tired Gantry",
-              "Forklift pallet tine",
-              "Wooden ramp"
+              "RTG rubber-tired gantry crane",
+              "STS ship-to-shore quay crane",
+              "Heavy counterbalance yard forklift"
             ],
             "best": 0
           }
@@ -4782,9 +4782,9 @@ export const CURRICULUM = {
             "spokenStarter": "Only 3 of 4 twist-locks engaged on Box #44.",
             "verifyPrompt": "Can STS lift?",
             "verifyOptions": [
-              "NO — stop & re-seat",
-              "Lift slowly",
-              "Lift fast"
+              "No, stop and re-seat",
+              "Yes, lift at low speed",
+              "Yes, hoist with spotter"
             ],
             "verifyAns": 0,
             "arHint": "لا ترفع أبداً إذا لم تغلق الأقفال الأربعة كلها.",
@@ -4803,9 +4803,9 @@ export const CURRICULUM = {
             "spokenStarter": "Ground tech spotted dirt inside the corner casting.",
             "verifyPrompt": "Fix?",
             "verifyOptions": [
-              "Clear pin + re-test 4/4",
-              "Ignore pin",
-              "Use duct tape"
+              "Clear pin and test 4/4",
+              "Reset sensor and hoist",
+              "Continue on 3/4 lights"
             ],
             "verifyAns": 0,
             "arHint": "نظّف زاوية الحاوية وأعد القفل والتأكد.",
@@ -4825,8 +4825,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Drop zone rule?",
             "verifyOptions": [
               "Stay clear until green",
-              "Park under hook",
-              "Exit cab"
+              "Stage trailer under boom",
+              "Wait beside landing mat"
             ],
             "verifyAns": 0,
             "arHint": "ابق خارج منطقة السقوط حتى الإشارة الآمنة.",
@@ -4845,9 +4845,9 @@ export const CURRICULUM = {
             "spokenStarter": "TOS assigned exact slot C-04 to avoid double moves.",
             "verifyPrompt": "TOS benefit?",
             "verifyOptions": [
-              "Zero wasted re-handles",
-              "More guesses",
-              "Lost boxes"
+              "Fewer wasted container moves",
+              "Faster manual truck checks",
+              "Shorter yard fence lines"
             ],
             "verifyAns": 0,
             "arHint": "نظام TOS يمنع تحريك الحاوية مرتين.",
@@ -4857,9 +4857,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Wind gusts pick up to 50 km/h — check anemometer safety limit right now!",
         "decisions": [
-          "Lift Box #44 on 3 locks to keep schedule fast.",
-          "Re-seat spreader, verify 4/4 green locks, keep tractors out of drop zone, and check wind speed.",
-          "Have workers stand on top of the container to push pins."
+          "Lift container #44 on three green locks to hold schedule.",
+          "Re-seat spreader, verify 4/4 green locks, and check wind speed.",
+          "Stage yard tractors inside drop zone during spreader lowering."
         ],
         "bestDecision": 1
       },
@@ -5159,9 +5159,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Keep hoisting fast before rain",
-                "STOP — Park boom & lock storm pins!",
-                "Lift only empty boxes"
+                "Finish the current container before parking the boom",
+                "Stop all lifts, park boom, and lock storm pins",
+                "Keep lifting low-height empty boxes at half speed"
               ],
               "best": 1,
               "why": "Empty high-sided boxes swing even harder in high wind — lock down!"
@@ -5185,9 +5185,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Push beam directly by hand",
-                "STOP — Step back & control swing with long tagline rope",
-                "Swing faster to stop it"
+                "Steady the swinging beam firmly by hand up close",
+                "Step back and guide the load with a tagline",
+                "Swing the boom faster to cancel the side motion"
               ],
               "best": 1,
               "why": "Touching live swaying loads crushes fingers and bodies — use taglines!"
@@ -5211,9 +5211,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Follow whoever shouts louder",
-                "STOP IMMEDIATELY — Only 1 authorized signalman + clear zone",
-                "Close eyes and guess"
+                "Follow hand signals from the senior dock lead nearby",
+                "Stop lifting until one signalman gives clear hand signs",
+                "Continue lowering slowly while watching both crew members"
               ],
               "best": 1,
               "why": "Conflicting signals cause deadly drops — E-Stop works for ANYONE!"
@@ -5236,9 +5236,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Tape frayed spot and run shift",
-                "Tag-Out & replace steel cable before any lift",
-                "Oil it and hope"
+                "Wrap the frayed section and finish the current lift",
+                "Tag out the crane and replace the wire rope",
+                "Oil the worn strands and watch during slow lifts"
               ],
               "best": 1,
               "why": "A snapping steel cable kills ground crews — NEVER skip replacement."
@@ -5260,9 +5260,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Proceed smoothly following 1 signalman",
-                "Sound fake fire alarm",
-                "Run sideways fast"
+                "Continue lifting smoothly under the single assigned signalman",
+                "Pause the lift to switch the signalman mid-hoist",
+                "Raise the hoist faster to clear the lane early"
               ],
               "best": 0,
               "why": "All checks green — execute controlled smooth lift."
@@ -5284,27 +5284,27 @@ export const CURRICULUM = {
           {
             "label": "1. Crane Wind Decision",
             "opts": [
-              "Finish unloading through storm",
-              "Halt lifts & engage storm lock pins",
-              "Speed up hoisting"
+              "Continue unloading slowly through rising wind gusts",
+              "Stop all lifts and engage storm lock pins",
+              "Raise empty loads faster before wind speed peaks"
             ],
             "best": 1
           },
           {
             "label": "2. Ground Crew Guidance",
             "opts": [
-              "Hold containers steady with hands",
-              "Keep drop zone empty & use taglines once safe",
-              "Stand under boom for shade"
+              "Steady hanging containers directly using gloved hands",
+              "Clear drop zone and guide with tagline ropes",
+              "Stand beside the landing spot to signal early"
             ],
             "best": 1
           },
           {
             "label": "3. Signal Authority",
             "opts": [
-              "Everyone waves hands at once",
-              "1 single authorized signalman (+ any E-Stop)",
-              "Shout via WhatsApp"
+              "Accept hand cues from any nearby deck crew",
+              "One assigned signalman plus anyone may call E-Stop",
+              "Use group chat messages for live hoist cues"
             ],
             "best": 1
           }
@@ -5335,9 +5335,9 @@ export const CURRICULUM = {
             "spokenStarter": "Wind exceeded safe limit by 5 km/h.",
             "verifyPrompt": "Wind action?",
             "verifyOptions": [
-              "Halt + lock storm pins",
-              "Ignore alarm",
-              "Lift faster"
+              "Stop and lock storm pins",
+              "Slow down and keep lifting",
+              "Move light containers only"
             ],
             "verifyAns": 0,
             "arHint": "تجاوز حد الرياح يفرض الإيقاف وقفل العاصفة.",
@@ -5356,9 +5356,9 @@ export const CURRICULUM = {
             "spokenStarter": "Contractors entered the active drop zone.",
             "verifyPrompt": "Action?",
             "verifyOptions": [
-              "Freeze load + clear zone",
-              "Honk and keep moving",
-              "Wave fast"
+              "Freeze load and clear zone",
+              "Sound horn and keep lowering",
+              "Signal crew to hold corner"
             ],
             "verifyAns": 0,
             "arHint": "أوقف الرفع وأخلِ منطقة السقوط فوراً.",
@@ -5399,8 +5399,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Who gives E-Stop?",
             "verifyOptions": [
               "Anyone seeing danger",
-              "CEO only",
-              "No one"
+              "Assigned signalman only",
+              "Site manager only"
             ],
             "verifyAns": 0,
             "arHint": "أي شخص يرى خطراً يحق له طلب الإيقاف الفوري.",
@@ -5410,9 +5410,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Wind drops back to 22 km/h after 40 min — re-check wire ropes and area clear before resuming!",
         "decisions": [
-          "Rush lifts through 70 km/h gusts with 2 signalmen.",
-          "Halt above wind limit, clear drop zones, use taglines, and enforce 1 signalman (+ universal E-Stop).",
-          "Tape frayed cables to save downtime."
+          "Continue lifts in high wind gusts using two dock signalmen.",
+          "Stop above wind limit, use taglines, and keep one signalman.",
+          "Wrap frayed wire rope and monitor tension during slow lifts."
         ],
         "bestDecision": 1
       },
@@ -5760,9 +5760,9 @@ export const CURRICULUM = {
           {
             "label": "2. Battery Safety Threshold",
             "opts": [
-              "Fly until 0% dead over racks",
-              "Auto-return to dock at 25% battery",
-              "Tape spare wire"
+              "Keep flying until battery hits five percent reserve",
+              "Set auto-return to dock at twenty-five percent battery",
+              "Finish the full aisle scan before checking battery"
             ],
             "best": 1
           },
@@ -5877,9 +5877,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Air-con vent blows gusts inside Bay 4 — cap drone speed and map no-fly zones!",
         "decisions": [
-          "Rely on drones for hidden double-deep rows during busy shifts.",
-          "Run off-shift drone counts with 25% auto-RTB, clean lenses, and pair WMS/RFID for deep stock.",
-          "Climb wooden pallets manually."
+          "Fly drones in deep racks during busy daytime forklift shifts.",
+          "Run off-shift drone scans with 25% return plus RFID backup.",
+          "Lower battery return limit to 5% to extend flight time."
         ],
         "bestDecision": 1
       },
@@ -6180,9 +6180,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Guess SKU by box color",
-                "Reprint clean label / verify SKU code in WMS",
-                "Skip scanning & toss in van"
+                "Match the item manually using the shelf label color",
+                "Verify the SKU code in WMS and reprint label",
+                "Ship the carton now and update WMS after close"
               ],
               "best": 1,
               "why": "Skipping scans causes instant inventory drift!"
@@ -6205,9 +6205,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Hand-type every serial number",
-                "Roll pallet cleanly through RFID UHF portal",
-                "Count only every 10th box"
+                "Scan each carton barcode one by one by hand",
+                "Move the pallet through an RFID UHF dock portal",
+                "Sample ten cartons and estimate the full pallet count"
               ],
               "best": 1,
               "why": "Bulk reading saves massive dock receiving time!"
@@ -6231,9 +6231,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Leave WMS at 50 blindly",
-                "Lock bin, recount & log root cause adjustment",
-                "Order zero refills"
+                "Keep the WMS count unchanged until the monthly audit",
+                "Lock the bin, recount stock, and record the cause",
+                "Adjust the count quickly without checking recent pick logs"
               ],
               "best": 1,
               "why": "Fixing phantom stock stops promised-but-missing customer orders!"
@@ -6256,9 +6256,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Switch to wearable ring/wrist scanner",
-                "Tape heavy gun to box",
-                "Drop gun per pick"
+                "Switch to a hands-free ring or wrist scanner",
+                "Add a longer cable to the handheld gun",
+                "Keep handheld guns mounted at the aisle end"
               ],
               "best": 0,
               "why": "Wearable scanners keep both hands safe and save 3 sec/pick."
@@ -6280,9 +6280,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Approve release & reward shift",
-                "Erase database",
-                "Switch back to paper"
+                "Approve the batch release and share clean accuracy numbers",
+                "Hold the batch to re-scan every single carton manually",
+                "Reprint shipping labels for cartons that already passed scan"
               ],
               "best": 0,
               "why": "Clean real-time sync keeps fulfillment rock solid."
@@ -6304,27 +6304,27 @@ export const CURRICULUM = {
           {
             "label": "1. Replacing Paper Pick Lists",
             "opts": [
-              "Add thicker blue pens",
-              "Deploy live WMS mobile/wearable scanners",
-              "Count once a year"
+              "Print color-coded paper lists for each pick wave",
+              "Deploy live WMS mobile and wearable barcode scanners",
+              "Batch-enter paper counts into WMS after each shift"
             ],
             "best": 1
           },
           {
             "label": "2. High-Volume Box Receiving",
             "opts": [
-              "Read 1 barcode at a time by hand",
-              "RFID portal gate for full pallet reads",
-              "Skip counting trucks"
+              "Scan each carton barcode by hand one by one",
+              "Use an RFID portal gate for full pallets",
+              "Count pallet outer layers and enter batch totals"
             ],
             "best": 1
           },
           {
             "label": "3. Handling Mismatched Bin Counts",
             "opts": [
-              "Ignore drift till customer complains",
-              "Freeze bin, recount, adjust WMS & trace cause",
-              "Delete SKU forever"
+              "Leave the WMS figure until the monthly count",
+              "Freeze bin, recount stock, adjust WMS, trace cause",
+              "Overwrite the WMS balance without checking pick logs"
             ],
             "best": 1
           }
@@ -6355,9 +6355,9 @@ export const CURRICULUM = {
             "spokenStarter": "Paper typos cost 90,000 SAR every year.",
             "verifyPrompt": "Cost of paper?",
             "verifyOptions": [
-              "90k SAR/yr errors",
-              "0 SAR",
-              "Faster speed"
+              "90k SAR/yr pick errors",
+              "Extra printer ink cost",
+              "Longer dock wait time"
             ],
             "verifyAns": 0,
             "arHint": "الأخطاء الورقية تكلف 90 ألف ريال سنوياً.",
@@ -6376,9 +6376,9 @@ export const CURRICULUM = {
             "spokenStarter": "Barcodes are super cheap for standard 1-by-1 picks.",
             "verifyPrompt": "Barcode limit?",
             "verifyOptions": [
-              "Line-of-sight 1-by-1",
-              "Too expensive",
-              "No laser"
+              "Line-of-sight, one at once",
+              "Higher tag unit cost",
+              "Weak metal surface read"
             ],
             "verifyAns": 0,
             "arHint": "الباركود يحتاج رؤية مباشرة وصندوقاً بصندوق.",
@@ -6418,9 +6418,9 @@ export const CURRICULUM = {
             "spokenStarter": "Wearable scanners boost speed AND worker safety.",
             "verifyPrompt": "Ring benefit?",
             "verifyOptions": [
-              "Both hands free + faster",
-              "Heavier wrist",
-              "Slower work"
+              "Both hands free for picks",
+              "Longer RF read distance",
+              "No battery charging needed"
             ],
             "verifyAns": 0,
             "arHint": "الماسح الملبوس يبقي اليدين حرتين وأسرع.",
@@ -6430,9 +6430,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Client adds 500 tiny 2 SAR paper clips — keep cheap barcodes on low-margin items, RFID on pricey SKUs!",
         "decisions": [
-          "Keep paper clipboards forever.",
-          "Replace paper with live WMS scanners, use Barcode for cheap single items and RFID for bulk high-value pallets.",
-          "Put expensive active RFID tags on 1 SAR pencils."
+          "Use handheld barcode scans for full pallets at busy docks.",
+          "Use barcodes for single items and RFID for bulk pallets.",
+          "Put costly active RFID tags on every low-cost shipping carton."
         ],
         "bestDecision": 1
       },
@@ -6788,17 +6788,17 @@ export const CURRICULUM = {
             "label": "2. Pedestrian Lane Safety",
             "opts": [
               "Bolted steel guardrails",
-              "Faded yellow paint",
-              "No line"
+              "Fresh yellow floor paint",
+              "Wall warning signs only"
             ],
             "best": 0
           },
           {
             "label": "3. Fast-Mover A-Item Spot",
             "opts": [
-              "Closest to shipping dock",
-              "Far back corner",
-              "Outside gate"
+              "Closest bays to shipping dock",
+              "Back corner reserve racks",
+              "Upper third-level bulk racks"
             ],
             "best": 0
           }
@@ -6829,9 +6829,9 @@ export const CURRICULUM = {
             "spokenStarter": "Check if aisles change before picking AGV vs. AMR.",
             "verifyPrompt": "Changing aisle?",
             "verifyOptions": [
-              "AMR",
-              "Fixed AGV",
-              "Buried wire"
+              "Flexible LiDAR AMR",
+              "Fixed-path rail AGV",
+              "Buried-wire tow AGV"
             ],
             "verifyAns": 0,
             "arHint": "اختر AMR للممرات المتغيرة.",
@@ -6850,9 +6850,9 @@ export const CURRICULUM = {
             "spokenStarter": "Never rely on floor paint alone.",
             "verifyPrompt": "Stronger safety?",
             "verifyOptions": [
-              "Steel guardrail",
-              "Yellow paint",
-              "Poster"
+              "Bolted steel guardrail",
+              "Yellow painted walkway",
+              "Overhead warning sign"
             ],
             "verifyAns": 0,
             "arHint": "الحاجز الفولاذي أقوى من الطلاء.",
@@ -6904,9 +6904,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Name 1 cause of honeycombing rack waste!",
         "decisions": [
-          "Automate messy depots with zero training.",
-          "Clean data, pilot smart bots, separate walkways with steel, and match equipment to floor.",
-          "Put Reach Trucks outside in rain."
+          "Install robots in unmapped aisles before fixing Wi-Fi or training.",
+          "Clean data, run pilot bots, and add steel walkway guardrails.",
+          "Use wide outdoor yard forklifts inside narrow high-bay racks."
         ],
         "bestDecision": 1
       },
@@ -7207,9 +7207,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Keep driving down",
-                "STOP — Lower to 15 cm & reverse load UPHILL",
-                "Jump off"
+                "Drive forward down the ramp at steady speed",
+                "Lower forks to 15 cm and reverse load uphill",
+                "Raise forks slightly to avoid scraping the ramp"
               ],
               "best": 1,
               "why": "Keep loads uphill and low!"
@@ -7232,9 +7232,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Lift fast anyway",
-                "STOP — Re-seat until 4/4 green locks",
-                "Hit lock with boot"
+                "Lift slowly once three corner locks show green",
+                "Stop and re-seat spreader until four locks turn green",
+                "Lift briefly to test whether the container tilts"
               ],
               "best": 1,
               "why": "Never hoist on 3 locks!"
@@ -7257,9 +7257,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Continue unloading",
-                "STOP — Park boom & lock storm pins",
-                "Lift two at once"
+                "Continue unloading low-stack containers at slower speed",
+                "Stop lifting, park boom, and lock storm pins",
+                "Keep hoisting until the current ship bay finishes"
               ],
               "best": 1,
               "why": "Above wind limit = mandatory stop!"
@@ -7282,9 +7282,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Wipe & drive 1 pallet",
-                "Tag-Out OUT OF SERVICE & report",
-                "Ignore leak"
+                "Wipe the leak and complete one urgent pallet move",
+                "Tag out the truck immediately and report the leak",
+                "Top up the fluid tank and recheck next shift"
               ],
               "best": 1,
               "why": "Tag out all hydraulic defects!"
@@ -7307,9 +7307,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Grab swinging steel",
-                "Step back & steer with tagline rope",
-                "Run underneath"
+                "Steady the load corner directly using gloved hands",
+                "Step back and guide the load using a tagline",
+                "Lower quickly inside the drop zone to stop swing"
               ],
               "best": 1,
               "why": "Never touch swaying loads bare-handed!"
@@ -7331,27 +7331,27 @@ export const CURRICULUM = {
           {
             "label": "1. Forklift Starts Tipping Sideways",
             "opts": [
-              "Jump out fast",
-              "Stay buckled, brace & lean away",
-              "Stand up"
+              "Unbuckle quickly and step clear",
+              "Stay buckled, brace, lean away",
+              "Raise mast to rebalance truck"
             ],
             "best": 1
           },
           {
             "label": "2. Crane Lock Status = 3/4 Green",
             "opts": [
-              "Hoist slowly",
-              "Stop & verify 4/4 locked green",
-              "Skip check"
+              "Hoist slowly and recheck sensor",
+              "Stop and confirm 4/4 green",
+              "Proceed if load feels balanced"
             ],
             "best": 1
           },
           {
             "label": "3. Signal Authority",
             "opts": [
-              "1 certified signalman + universal E-Stop",
-              "Everyone waves",
-              "No signals"
+              "One assigned signalman plus universal E-Stop",
+              "Two rotating spotters giving hand signals",
+              "Any dock worker waving from ground"
             ],
             "best": 0
           }
@@ -7446,8 +7446,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Who calls Stop?",
             "verifyOptions": [
               "Anyone seeing danger",
-              "Boss only",
-              "No one"
+              "Lead signalman only",
+              "Shift supervisor only"
             ],
             "verifyAns": 0,
             "arHint": "أي عامل يحق له إيقاف العمل عند الخطر.",
@@ -7457,9 +7457,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm Exam!",
         "decisions": [
-          "Take quick shortcuts during peak hours.",
-          "Enforce 15 cm low, uphill load, stay buckled, Tag-Out leaks, 4/4 locks, wind stop, and taglines.",
-          "Walk inside drop zones."
+          "Raise travel speed and skip horn checks during peak shifts.",
+          "Keep forks 15 cm low, tag leaks, verify 4/4 locks.",
+          "Proceed under swinging loads whenever yard schedule runs behind."
         ],
         "bestDecision": 1
       },
@@ -7814,18 +7814,18 @@ export const CURRICULUM = {
           {
             "label": "2. Battery Cold-Weather Choice",
             "opts": [
-              "Standard fragile room-temp cells",
-              "Cold-rated lithium cells + warm charge bay",
-              "Leave uncharged outdoors"
+              "Standard room-temperature lithium battery packs",
+              "Cold-rated lithium packs with warm charge bay",
+              "Lead-acid packs charged inside cold storage zone"
             ],
             "best": 1
           },
           {
             "label": "3. Shared Dock Robot Speed",
             "opts": [
-              "4 m/s blind rush",
-              "1.0 m/s capped speed + one-way lanes",
-              "Disable LiDAR"
+              "Run at 2.5 m/s to hit peak dock orders",
+              "Cap speed at 1.0 m/s with one-way lanes",
+              "Shorten LiDAR stop zones for tighter passing gaps"
             ],
             "best": 1
           }
@@ -7898,9 +7898,9 @@ export const CURRICULUM = {
             "spokenStarter": "Extreme cold slashes battery runtime fast.",
             "verifyPrompt": "Battery fix?",
             "verifyOptions": [
-              "Cold-rated + warm charge",
-              "Keep outside",
-              "Ignore meter"
+              "Cold-rated pack, warm bay",
+              "Standard pack, cold dock",
+              "Extra spare lead-acid pack"
             ],
             "verifyAns": 0,
             "arHint": "البطاريات المخصصة للبرد تمنع التوقف المبكر.",
@@ -7919,9 +7919,9 @@ export const CURRICULUM = {
             "spokenStarter": "Robots absorb harsh cold & walking; humans verify QC.",
             "verifyPrompt": "Big human win?",
             "verifyOptions": [
-              "Zero frost + low fatigue",
-              "More walking",
-              "More cold"
+              "Less cold and less fatigue",
+              "Faster manual pallet wrap",
+              "More time inside freezers"
             ],
             "verifyAns": 0,
             "arHint": "حماية العمال من البرد والإرهاق.",
@@ -7931,9 +7931,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One oversized leaning pallet approaches AS/RS intake — install an optical profile gate!",
         "decisions": [
-          "Run 2-way fast narrow lanes and leave freezer doors open.",
-          "Use sealed AS/RS for −25°C storage, cold-rated batteries, one-way AMR lanes, and optical pallet profile gates.",
-          "Remove E-Stops to prevent pauses."
+          "Use two-way narrow AMR lanes with standard room-temp batteries.",
+          "Use sealed AS/RS, cold-rated packs, and one-way AMR lanes.",
+          "Shorten LiDAR stop buffers so AMRs pass docks faster."
         ],
         "bestDecision": 1
       },
@@ -8504,27 +8504,27 @@ export const CURRICULUM = {
           {
             "label": "1. Pallet Stretch Wrapping",
             "opts": [
-              "Walk backwards dizzy holding roll",
-              "Automated Pallet Wrapper Bot",
-              "No wrap at all"
+              "Manual hand-roll wrapping for every pallet",
+              "Automated pallet stretch wrapper machine",
+              "Light corner straps without full stretch wrap"
             ],
             "best": 1
           },
           {
             "label": "2. Oversized Air-Filled Boxes",
             "opts": [
-              "Right-size auto-boxer + kitting",
-              "Stuff 1 phone in huge TV box",
-              "Tape newspapers"
+              "Use right-size auto-boxer and pre-kitting",
+              "Pack oversized cartons with void filler",
+              "Reuse mixed inbound cartons for orders"
             ],
             "best": 0
           },
           {
             "label": "3. First Last-Mile Bot Zone",
             "opts": [
-              "Mapped gated campus / NEOM loop",
-              "Unpaved desert cliff",
-              "Busy 120 km/h highway"
+              "Mapped gated campus or planned NEOM loop",
+              "Dense mixed-traffic city center side streets",
+              "Long rural roads with rough dirt shoulder lanes"
             ],
             "best": 0
           }
@@ -8555,9 +8555,9 @@ export const CURRICULUM = {
             "spokenStarter": "Kitting + scale check kills missing-part complaints.",
             "verifyPrompt": "Missing item fix?",
             "verifyOptions": [
-              "Pre-kit + weight check",
-              "Skip box check",
-              "Guess"
+              "Pre-kit plus weight check",
+              "Manual end-line spot check",
+              "Extra void-fill packaging"
             ],
             "verifyAns": 0,
             "arHint": "التجميع المسبق مع فحص الوزن يمنع نقص القطع.",
@@ -8576,9 +8576,9 @@ export const CURRICULUM = {
             "spokenStarter": "Wrapper bots save 30% film and stabilize loads.",
             "verifyPrompt": "Wrapper win?",
             "verifyOptions": [
-              "30% less film + stable",
-              "Wobbly loads",
-              "More walking"
+              "30% less film, firm load",
+              "Higher pallet stacking cap",
+              "No dock door alignment"
             ],
             "verifyAns": 0,
             "arHint": "روبوت التغليف يوفر 30% من الفيلم ويثبت الطبلية.",
@@ -8618,9 +8618,9 @@ export const CURRICULUM = {
             "spokenStarter": "Use pods on flat mapped loops; humans for stairs.",
             "verifyPrompt": "Best pod zone?",
             "verifyOptions": [
-              "Flat gated campus",
-              "High-rise stairs",
-              "Highway"
+              "Flat gated campus loop",
+              "Busy downtown road lane",
+              "Rough dirt road shoulder"
             ],
             "verifyAns": 0,
             "arHint": "الروبوتات تناسب المجمعات المسطحة والمنظمة.",
@@ -8630,9 +8630,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Sharp nail sticking out of Pallet #8 tears film — inspect wooden pallets BEFORE wrapping!",
         "decisions": [
-          "Keep giant half-empty boxes and dizzy manual wrapping.",
-          "Pre-kit with scale check, inspect pallets, wrap with Wrapper Bot, right-size boxes, and pilot pods on flat campuses.",
-          "Run sidewalk pods on highways."
+          "Keep manual wrapping and oversized boxes with extra air filler.",
+          "Use pre-kitting, wrapper bot, right-size boxer, and campus pods.",
+          "Deploy delivery pods directly on busy city main roads first."
         ],
         "bestDecision": 1
       },
@@ -8931,9 +8931,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Passive UHF tag + dock portal",
-                "Expensive active GPS tag per shirt",
-                "Manual pen tally"
+                "Passive UHF tag with a dock portal reader",
+                "Active GPS tag attached to every single item",
+                "Manual barcode scan on each carton at receiving"
               ],
               "best": 0,
               "why": "Passive UHF is cheap and reads bulk pallets instantly!"
@@ -8979,9 +8979,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "AMR robot + mounted UHF RFID reader",
-                "Send 10 clerks with clipboards",
-                "Guess numbers"
+                "AMR robot carrying a mounted UHF RFID reader",
+                "Extra night shift scanning each shelf with handhelds",
+                "Fixed dock portals tracking only outbound shipping doors"
               ],
               "best": 0,
               "why": "Robot + RFID counts entire halls hands-free overnight!"
@@ -9003,9 +9003,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Auto-confirm goods receipt in WMS",
-                "Hand-type all 120 IDs again",
-                "Unplug reader"
+                "Confirm goods receipt automatically inside the WMS",
+                "Hold the pallet to re-scan every carton manually",
+                "Pause the portal to export a daily spreadsheet"
               ],
               "best": 0,
               "why": "Live WMS sync eliminates double typing."
@@ -9029,9 +9029,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Throw away all tags",
-                "Reconnect/test RF antenna cable & run test tag",
-                "Blame truck driver"
+                "Replace all pallet RFID tags across the shipment",
+                "Check the antenna cable and scan a test tag",
+                "Raise reader power to maximum before testing tags"
               ],
               "best": 1,
               "why": "Always check physical antenna cables first when reads hit zero!"
@@ -9071,9 +9071,9 @@ export const CURRICULUM = {
           {
             "label": "3. Automatic Night Floor Count",
             "opts": [
-              "AMR + UHF RFID reader loop",
-              "Close hub 2 days monthly",
-              "Skip counts"
+              "AMR robot with mounted UHF RFID reader",
+              "Weekend staff scanning each shelf by hand",
+              "Monthly full-day stop for manual counts"
             ],
             "best": 0
           }
@@ -9125,9 +9125,9 @@ export const CURRICULUM = {
             "spokenStarter": "Active tags track expensive yard assets far away.",
             "verifyPrompt": "Best active use?",
             "verifyOptions": [
-              "Trailers / containers",
-              "1 SAR pen",
-              "Milk cap"
+              "Yard trailers and containers",
+              "Fast-moving retail cartons",
+              "Single low-cost box labels"
             ],
             "verifyAns": 0,
             "arHint": "الشريحة النشطة للأصول الغالية والمسافات الطويلة.",
@@ -9167,9 +9167,9 @@ export const CURRICULUM = {
             "spokenStarter": "AMR+RFID slashes mis-placed lost stock to near zero.",
             "verifyPrompt": "Bonus win?",
             "verifyOptions": [
-              "Finds lost boxes fast",
-              "Cuts Wi-Fi",
-              "Breaks tags"
+              "Finds misplaced boxes fast",
+              "Replaces Wi-Fi access points",
+              "Stops all dock conveyor jams"
             ],
             "verifyAns": 0,
             "arHint": "تحدد الصناديق المفقودة في غير موقعها فوراً.",
@@ -9179,9 +9179,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One manager asks to stick 120 SAR active tags onto 10 SAR shirts — reject that waste!",
         "decisions": [
-          "Put expensive active tags on every shirt.",
-          "Use Passive UHF on cartons/pallets, Active on reusable yard trailers, and AMR+RFID for night counts.",
-          "Disconnect WMS from RFID portals."
+          "Attach active battery tags to every outbound retail carton.",
+          "Use passive tags on cartons and active tags on trailers.",
+          "Keep RFID dock portals disconnected from live WMS receipts."
         ],
         "bestDecision": 1
       },
@@ -9482,9 +9482,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Switch to foam-spacer On-Metal RFID tag",
-                "Stick 3 flat stickers together",
-                "Paint drum yellow"
+                "Use a foam-spacer On-Metal RFID tag on drums",
+                "Stack two standard flat labels on each drum",
+                "Increase reader power to pass through the steel surface"
               ],
               "best": 0,
               "why": "Metal bounces RF — insulated On-Metal tags restore clean reads!"
@@ -9508,9 +9508,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Mount tag outside on dry corner / add air gap",
-                "Pour water on reader",
-                "Stop using docks"
+                "Place tag on outer dry corner with air gap",
+                "Attach standard flat tag against wet bottle neck",
+                "Move the portal antenna closer to liquid cases"
               ],
               "best": 0,
               "why": "Liquids absorb RF energy — air gap + outer edge fixes read!"
@@ -9534,9 +9534,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Lower RF power & add RF shield curtain",
-                "Turn power up even higher",
-                "Delete Door 5"
+                "Lower RF power and add an RF shield curtain",
+                "Boost RF power so Door 5 reads overpower neighbors",
+                "Switch off Door 5 portal and scan by hand"
               ],
               "best": 0,
               "why": "Over-power causes stray cross-lane reads — tune and shield!"
@@ -9560,9 +9560,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Add dual-side antennas & slow read gate",
-                "Remove belt",
-                "Ignore misses"
+                "Add dual-side antennas and slow the read gate",
+                "Keep one side antenna and raise tag spacing",
+                "Speed up the belt to reduce tag overlap"
               ],
               "best": 0,
               "why": "Dual antennas cover all box angles cleanly."
@@ -9584,9 +9584,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Approve portal & lock settings log",
-                "Randomly tweak knobs",
-                "Unplug shields"
+                "Approve the portal and lock its settings log",
+                "Keep adjusting RF power levels after every shift",
+                "Remove the shield curtains to widen dock access"
               ],
               "best": 0,
               "why": "Field-tuned RF settings deliver rock-solid live reads."
@@ -9617,18 +9617,18 @@ export const CURRICULUM = {
           {
             "label": "2. Water Pallet Read Fix",
             "opts": [
-              "Stick tag on outer dry air-gap flap",
-              "Submerge tag in bottle",
-              "Skip water counts"
+              "Place tag on outer dry air-gap corner flap",
+              "Stick standard flat tag directly onto wet film",
+              "Raise reader power toward the inner bottle rows"
             ],
             "best": 0
           },
           {
             "label": "3. Cross-Lane Ghost Reads",
             "opts": [
-              "Boost RF power to MAX",
-              "Tune power down + hang RF shield curtain",
-              "Disable WMS checks"
+              "Raise RF power to capture weaker distant tags",
+              "Lower RF power and hang RF shield curtain",
+              "Move dock antennas closer to the neighboring door"
             ],
             "best": 1
           }
@@ -9659,9 +9659,9 @@ export const CURRICULUM = {
             "spokenStarter": "Metal reflects RF — use On-Metal spacer tags.",
             "verifyPrompt": "Metal fix?",
             "verifyOptions": [
-              "On-Metal spacer tag",
-              "Flat sticker",
-              "Paint"
+              "On-Metal foam spacer tag",
+              "Double flat adhesive tag",
+              "Higher reader power level"
             ],
             "verifyAns": 0,
             "arHint": "الشرائح المبطنة On-Metal تحل مشكلة انعكاس المعادن.",
@@ -9680,9 +9680,9 @@ export const CURRICULUM = {
             "spokenStarter": "Liquids soak up RF — add space outside carton.",
             "verifyPrompt": "Liquid fix?",
             "verifyOptions": [
-              "Outer dry flap / gap",
-              "Soak label",
-              "Inside bottle"
+              "Outer dry flap with gap",
+              "Wet bottle neck placement",
+              "Lower antenna mount height"
             ],
             "verifyAns": 0,
             "arHint": "ضع الشريحة على الحافة الخارجية الجافة بعيداً عن السائل.",
@@ -9701,9 +9701,9 @@ export const CURRICULUM = {
             "spokenStarter": "Lower power + shield stops cross-door ghost reads.",
             "verifyPrompt": "Ghost fix?",
             "verifyOptions": [
-              "Lower power + shield",
-              "Max power",
-              "Unplug door"
+              "Lower power plus RF shield",
+              "Raise power on both doors",
+              "Turn off neighbor door read"
             ],
             "verifyAns": 0,
             "arHint": "خفض الطاقة وإضافة ستارة عزل يمنع القراءات الخاطئة.",
@@ -9722,9 +9722,9 @@ export const CURRICULUM = {
             "spokenStarter": "Real-world site surveys prevent expensive surprises.",
             "verifyPrompt": "Best prep?",
             "verifyOptions": [
-              "Pilot real cargo mix",
-              "Guess in office",
-              "Buy blind"
+              "Pilot with real cargo mix",
+              "Test empty cardboard boxes",
+              "Copy vendor lab defaults"
             ],
             "verifyAns": 0,
             "arHint": "اختبر البضائع الحقيقية ميدانياً قبل التعميم.",
@@ -9734,9 +9734,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One operator stacks aluminum foil pallets right in front of the antenna — clear aluminum foil zones!",
         "decisions": [
-          "Use flat stickers on bare steel drums at MAX power.",
-          "Use On-Metal tags, outer-flap liquid placement, tuned power with RF shields, and real cargo pilot tests.",
-          "Return all RFID hardware on Day 1."
+          "Apply flat stickers to steel drums at maximum reader power.",
+          "Use On-Metal tags, RF shields, and real cargo pilot tests.",
+          "Turn off dock portals whenever liquid pallets cross the lane."
         ],
         "bestDecision": 1
       },
@@ -10075,9 +10075,9 @@ export const CURRICULUM = {
           {
             "label": "1. True Net Annual Savings (750k − 150k)",
             "opts": [
-              "750k SAR (ignore OpEx)",
+              "750k SAR gross savings",
               "600k SAR net savings",
-              "900k SAR"
+              "900k SAR total value"
             ],
             "best": 1
           },
@@ -10093,9 +10093,9 @@ export const CURRICULUM = {
           {
             "label": "3. Smart Risk Check (If Building Lease = 3 yrs)",
             "opts": [
-              "Buy 20 permanent floor-bolted cranes",
-              "Start with modular AMRs / RaaS pilot",
-              "Hide lease end date"
+              "Buy permanent floor-bolted cranes for long life",
+              "Start with modular AMRs or RaaS pilot",
+              "Install custom mezzanine racking tied to building"
             ],
             "best": 1
           }
@@ -10189,9 +10189,9 @@ export const CURRICULUM = {
             "spokenStarter": "Pilot first to confirm real net savings hit 300k/yr.",
             "verifyPrompt": "Smartest call?",
             "verifyOptions": [
-              "Pilot modular AMRs",
-              "Buy bolted cranes blind",
-              "Skip math"
+              "Pilot modular RaaS AMRs",
+              "Buy bolted fixed cranes",
+              "Lease manual reach trucks"
             ],
             "verifyAns": 0,
             "arHint": "ابدأ بتجربة مرنة للتأكد من الأرقام الحقيقية.",
@@ -10201,9 +10201,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Vendor offers RaaS (Robots-as-a-Service) monthly plan with zero upfront CapEx!",
         "decisions": [
-          "Ignore OpEx and trust the vendor 2-yr brochure.",
-          "Subtract annual OpEx to get honest Net Savings (3.0-yr payback), verify lease length, and pilot modular AMRs/RaaS.",
-          "Approve 10-yr fixed robots inside a 2-yr lease."
+          "Approve purchase using gross vendor savings without annual OpEx.",
+          "Subtract OpEx for net payback, check lease, pilot modular AMRs.",
+          "Install fixed ten-year cranes inside a two-year leased site."
         ],
         "bestDecision": 1
       },
@@ -10542,27 +10542,27 @@ export const CURRICULUM = {
           {
             "label": "1. Proving True Productivity Gain",
             "opts": [
-              "Compare Before vs. After KPI numbers",
-              "Trust memory feelings",
-              "Hide downtime minutes"
+              "Compare verified before and after KPI data",
+              "Review supervisor estimates after first peak week",
+              "Count total orders picked without robot downtime"
             ],
             "best": 0
           },
           {
             "label": "2. Outage & Spare-Parts Defense",
             "opts": [
-              "No backup parts inside KSA",
-              "Local spare kit + UPS + manual bypass",
-              "Wait 4 weeks per belt"
+              "Order spare parts on demand from overseas",
+              "Stock local spares, UPS, and manual bypass",
+              "Rely on vendor remote support tickets alone"
             ],
             "best": 1
           },
           {
             "label": "3. Winning Staff Support",
             "opts": [
-              "Surprise rollout Monday morning",
-              "Involve operators early + certify skills",
-              "Ignore floor feedback"
+              "Announce the rollout on launch morning only",
+              "Involve operators early and certify new skills",
+              "Limit system training to shift managers only"
             ],
             "best": 1
           }
@@ -10593,9 +10593,9 @@ export const CURRICULUM = {
             "spokenStarter": "Zero local spare parts turned a tiny fault into crisis.",
             "verifyPrompt": "Spare fix?",
             "verifyOptions": [
-              "Keep critical spares on-site",
-              "Buy cheapest no-SLA",
-              "Skip sensors"
+              "Stock local critical spares",
+              "Order parts after breakdown",
+              "Skip vendor SLA coverage"
             ],
             "verifyAns": 0,
             "arHint": "احتفظ بقطع الغيار الحرجة محلياً داخل المستودع.",
@@ -10614,9 +10614,9 @@ export const CURRICULUM = {
             "spokenStarter": "Single sorter blocked every truck door.",
             "verifyPrompt": "Layout fix?",
             "verifyOptions": [
-              "Design manual bypass lane",
-              "Close all doors",
-              "Stop selling"
+              "Add a manual bypass lane",
+              "Remove side dock staging",
+              "Widen conveyor speed zones"
             ],
             "verifyAns": 0,
             "arHint": "صمّم مساراً يدوياً بديلاً لحالات التوقف.",
@@ -10635,9 +10635,9 @@ export const CURRICULUM = {
             "spokenStarter": "Honest downtime logs uncover repeat weak parts.",
             "verifyPrompt": "KPI habit?",
             "verifyOptions": [
-              "Track uptime & MTTR live",
-              "Hide outages",
-              "Delete logs"
+              "Track uptime and MTTR live",
+              "Review stops every 3 months",
+              "Log only full-day stops"
             ],
             "verifyAns": 0,
             "arHint": "سجّل أوقات التوقف بشفافية لمعالجة الأسباب.",
@@ -10656,9 +10656,9 @@ export const CURRICULUM = {
             "spokenStarter": "Upskilling early builds ownership and faster fixes.",
             "verifyPrompt": "Change win?",
             "verifyOptions": [
-              "Early training + career path",
-              "Zero notice",
-              "Hide plans"
+              "Early training and clear role",
+              "Launch-day briefing session",
+              "Manager-only system guides"
             ],
             "verifyAns": 0,
             "arHint": "التدريب المبكر يحوّل القلق إلى دعم ومساندة.",
@@ -10668,9 +10668,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Vendor now guarantees 24-hr Jeddah spare delivery inside updated SLA contract!",
         "decisions": [
-          "Skip local spares and leave zero manual bypass.",
-          "Stock critical spares, test manual bypass lanes, measure honest Before/After KPIs, and upskill staff early.",
-          "Hide downtime minutes from management."
+          "Order spare parts overseas only after a conveyor breakdown.",
+          "Stock local spares, keep manual bypass, and train staff early.",
+          "Track gross picks only without counting sudden robot downtime."
         ],
         "bestDecision": 1
       },
@@ -10969,9 +10969,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Write \"Stupid mess ruined night\"",
-                "Log exact time 02:14, Zone 4B, obstacle box, & clear status",
-                "Erase auto-log"
+                "Write a short note blaming the prior night crew",
+                "Log 02:14, Zone 4B, blocked box, and clear status",
+                "Clear the alert now and summarize details next morning"
               ],
               "best": 1,
               "why": "Fact-based logs let teams fix aisle housekeeping fast!"
@@ -10995,9 +10995,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Skip log since nobody bled",
-                "Log high-potential Near Miss immediately + secure top rack",
-                "Laugh and walk away"
+                "Skip the incident form since nobody was hurt",
+                "Log the near miss now and secure top rack",
+                "Mention the near miss at next week's team meeting"
               ],
               "best": 1,
               "why": "Today’s near miss is tomorrow’s fatal injury — log and fix!"
@@ -11021,9 +11021,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Reset blindly without logging",
-                "Log ERR-402 repeat pattern & escalate to maintenance",
-                "Tape over light"
+                "Reset the fault code and resume conveyor speed",
+                "Log repeat ERR-402 faults and notify maintenance team",
+                "Wait for a full belt stop before logging tickets"
               ],
               "best": 1,
               "why": "Logging repeats reveals hidden worn parts before total failure!"
@@ -11046,9 +11046,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Attach hazard photo, cone confirmation & hazmat tech call",
-                "Mop with plain water silently",
-                "Open bay early"
+                "Add hazard photo, block area, and call spill team",
+                "Clean the spill quietly with standard mop water first",
+                "Reopen the dock bay while waiting for maintenance review"
               ],
               "best": 0,
               "why": "Complete photo + barricade + hazmat escalation keeps everyone safe."
@@ -11070,9 +11070,9 @@ export const CURRICULUM = {
                 }
               ],
               "options": [
-                "Approve & share cleanly at shift handover",
-                "Delete history",
-                "Hide from next shift"
+                "Approve the log and share at shift handover",
+                "Save the log silently without briefing incoming leads",
+                "Hold the handover notes until weekly Friday review"
               ],
               "best": 0,
               "why": "Clean handovers keep the next crew informed and safe."
@@ -11094,27 +11094,27 @@ export const CURRICULUM = {
           {
             "label": "1. Event Wording Style",
             "opts": [
-              "\"Careless guy ruined shift\"",
-              "Objective facts: Time, Zone, Asset, Cause",
-              "One emoji only"
+              "Short opinion note about slow night work",
+              "Clear facts: time, zone, asset, and cause",
+              "Brief status tag with no zone details"
             ],
             "best": 1
           },
           {
             "label": "2. Zero-Injury Near-Miss Rule",
             "opts": [
-              "Delete because nobody bled",
-              "Log it honestly to fix hazard early",
-              "Hide from safety app"
+              "Skip logging since no worker was injured",
+              "Log the near miss to fix hazards early",
+              "Hold details until monthly safety audit review"
             ],
             "best": 1
           },
           {
             "label": "3. Repeat Fault Pattern (3× Same Error)",
             "opts": [
-              "Hit reset quietly again",
-              "Escalate repeat ERR-402 to Maintenance",
-              "Unplug sensor"
+              "Reset the alarm again and monitor closely",
+              "Report repeat ERR-402 faults to maintenance lead",
+              "Raise sensor delay time to cut stops"
             ],
             "best": 1
           }
@@ -11145,9 +11145,9 @@ export const CURRICULUM = {
             "spokenStarter": "Exact time and gate ID came from WMS telemetry.",
             "verifyPrompt": "What data?",
             "verifyOptions": [
-              "03:18 AM • Gate C2",
-              "Sometime last night",
-              "Near door"
+              "03:18 AM at Gate C2",
+              "Early morning dock issue",
+              "Near the outbound zone"
             ],
             "verifyAns": 0,
             "arHint": "الوقت والموقع الدقيق من بيانات النظام.",
@@ -11167,8 +11167,8 @@ export const CURRICULUM = {
             "verifyPrompt": "Better text?",
             "verifyOptions": [
               "Flap jammed sensor #C2",
-              "Lazy worker fault",
-              "Bad luck"
+              "Operator missed box check",
+              "Night shift moved too slow"
             ],
             "verifyAns": 0,
             "arHint": "اكتب السبب الفعلي بدون لوم أو شتائم.",
@@ -11187,9 +11187,9 @@ export const CURRICULUM = {
             "spokenStarter": "Repeat logs justify permanent engineering fix.",
             "verifyPrompt": "Pattern power?",
             "verifyOptions": [
-              "Triggers permanent fix",
-              "Wastes time",
-              "Blames staff"
+              "Triggers a permanent fix",
+              "Replaces shift handovers",
+              "Cuts sensor power cost"
             ],
             "verifyAns": 0,
             "arHint": "تسجيل التكرار يبرر الإصلاح الهندسي الدائم.",
@@ -11220,9 +11220,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: One operator wants to skip logging because Gate C2 is running again — log it anyway so engineers fix the repeat!",
         "decisions": [
-          "Write \"Bad shift broke conveyor\" with no time or location.",
-          "Log exact 5-field factual report (03:18 AM, Gate C2, flap jam, 19m, owner) and flag the 3rd repeat.",
-          "Erase auto-generated sensor logs."
+          "Save brief opinion notes without exact time or asset zone.",
+          "Log five-field facts and flag the third repeat fault code.",
+          "Reset repeated sensor alarms silently until full shift ends."
         ],
         "bestDecision": 1
       },
@@ -11568,27 +11568,27 @@ export const CURRICULUM = {
           {
             "label": "1. Worker Injury + Electrical Spark",
             "opts": [
-              "Send casual Friday email",
-              "E-Stop + Emergency call + Site Director NOW",
-              "Wait for shift handover"
+              "Send summary email to leadership after shift",
+              "Hit E-Stop, call emergency, alert Site Director",
+              "Log ticket in app and brief handover"
             ],
             "best": 1
           },
           {
             "label": "2. Main Conveyor Down 40 Min",
             "opts": [
-              "Say nothing",
-              "Phone call to Ops Manager + Maint. Lead",
-              "Post joke in chat"
+              "Wait one hour before notifying Ops Manager",
+              "Call Ops Manager and Maintenance Lead directly",
+              "Post a brief status note in team chat"
             ],
             "best": 1
           },
           {
             "label": "3. Shift Handover Summary Style",
             "opts": [
-              "Lead with key status, tagged gear & open actions",
-              "Leave blank whiteboard",
-              "Whisper verbally outside"
+              "Share key status, tagged gear, and open actions",
+              "Review minor completed picks from earlier in shift",
+              "Give a quick verbal recap near exit gate"
             ],
             "best": 0
           }
@@ -11655,15 +11655,15 @@ export const CURRICULUM = {
             "color": "#059669",
             "title": "Critical Danger",
             "facts": [
-              "Forklift clipped gas line — hiss & smell near Dock 2!",
-              "Hit E-Stop, evacuate, call 997/Civil Defense & Site Director."
+              "Forklift clipped a gas line near Dock 2 with hiss and smell.",
+              "Press E-Stop, clear the zone, call 997/Civil Defense and Site Director."
             ],
-            "spokenStarter": "Gas leaks and injuries escalate instantly to Tier 3.",
+            "spokenStarter": "Gas leaks and worker injuries must go straight to Tier 3.",
             "verifyPrompt": "First move?",
             "verifyOptions": [
-              "E-Stop + Evacuate + Call",
-              "Send Monday email",
-              "Check alone"
+              "E-Stop, clear area, call 997",
+              "Send summary email to lead",
+              "Inspect the leak solo first"
             ],
             "verifyAns": 0,
             "arHint": "الخطر الحرج يتطلب إيقافاً وإخلاءً واتصالاً فورياً.",
@@ -11682,9 +11682,9 @@ export const CURRICULUM = {
             "spokenStarter": "Lead with the main point in 10 seconds.",
             "verifyPrompt": "Best opener?",
             "verifyOptions": [
-              "\"Bay 2 halted, 0 hurt, fix 45m\"",
-              "\"Well, at 1 PM I ate...\"",
-              "Long story"
+              "Bay 2 down, 0 hurt, 45m fix",
+              "Long shift story before fault",
+              "List minor picks before stop"
             ],
             "verifyAns": 0,
             "arHint": "ابدأ بالخلاصة: الموقع، السلامة، الإجراء، والوقت المتوقع.",
@@ -11694,9 +11694,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Morning shift arrives early — deliver a 60-second handover naming EVERY open tagged-out machine!",
         "decisions": [
-          "Email critical gas leaks tomorrow morning.",
-          "Match severity to hierarchy & channel (T1 log, T2 Mgr call, T3 E-Stop+Director+Emergency) and lead with bottom-line facts.",
-          "Hide tagged-out equipment from next shift."
+          "Use standard email tickets for active equipment emergencies.",
+          "Match urgency tier to channel and lead with bottom-line facts.",
+          "Give long verbal recaps without listing tagged-out safety gear."
         ],
         "bestDecision": 1
       },
@@ -12042,9 +12042,9 @@ export const CURRICULUM = {
           {
             "label": "1. Deep Cold −25°C High-Bay",
             "opts": [
-              "Manual ladders",
-              "Sealed AS/RS + cold-rated battery",
-              "Open doors"
+              "Standard forklifts with heated operator cabs",
+              "Sealed AS/RS with cold-rated battery packs",
+              "Open AMRs using room-temperature lithium packs"
             ],
             "best": 1
           },
@@ -12060,9 +12060,9 @@ export const CURRICULUM = {
           {
             "label": "3. Door 1 Ghost-Reading Door 2",
             "opts": [
-              "Lower RF power + shield curtain",
-              "Max power",
-              "Skip WMS"
+              "Lower RF power and add shield curtain",
+              "Boost RF power and add longer antennas",
+              "Turn off Door 2 during peak loading"
             ],
             "best": 0
           }
@@ -12093,9 +12093,9 @@ export const CURRICULUM = {
             "spokenStarter": "Fly off-shift with clean lenses.",
             "verifyPrompt": "Drone blind spot?",
             "verifyOptions": [
-              "Double-deep back row",
-              "Front row",
-              "Top edge"
+              "Double-deep back pallet row",
+              "Top rack outer aisle label",
+              "Front-facing barcode pallet"
             ],
             "verifyAns": 0,
             "arHint": "الدرون لا يرى الصف الخلفي المغطى.",
@@ -12168,9 +12168,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Check Kitting + Wrapper Bot definitions for easy Final marks!",
         "decisions": [
-          "Put flat RFID on steel drums and fly drones during rush.",
-          "Apply Passive/Active + Metal/Liquid tuning, AS/RS profile gates, and off-shift drone rules.",
-          "Skip WMS integration."
+          "Use flat RFID tags on steel during daytime drone runs.",
+          "Tune metal/liquid tags, add profile gates, fly off-shift drones.",
+          "Run open room-temp AMRs inside deep-cold -25°C freezer racks."
         ],
         "bestDecision": 1
       },
@@ -12509,27 +12509,27 @@ export const CURRICULUM = {
           {
             "label": "1. 800k CapEx, 300k gross, 100k OpEx → Payback",
             "opts": [
-              "4.0 years (subtract OpEx!)",
-              "2.6 years",
-              "1.0 year"
+              "4.0 years after OpEx",
+              "2.7 years before OpEx",
+              "2.0 years gross rate"
             ],
             "best": 0
           },
           {
             "label": "2. Blame-Free Near-Miss Note",
             "opts": [
-              "Objective time, zone, fact, action, owner",
-              "\"Careless crew mess\"",
-              "Delete it"
+              "Time, zone, fact, action, and owner",
+              "Staff name, opinion, and general warning",
+              "Brief delay note without asset ID"
             ],
             "best": 0
           },
           {
             "label": "3. Worker Injury Escalation Channel",
             "opts": [
-              "Instant E-Stop + Call 997 + Director",
-              "Friday email",
-              "Sticky note"
+              "E-Stop, call 997, and Site Director",
+              "Shift report email to Ops Manager",
+              "Maintenance ticket for next morning shift"
             ],
             "best": 0
           }
@@ -12602,9 +12602,9 @@ export const CURRICULUM = {
             "spokenStarter": "Log every near miss and repeat code.",
             "verifyPrompt": "Best tone?",
             "verifyOptions": [
-              "Objective fact",
-              "Angry blame",
-              "Emoji"
+              "Clear and neutral facts",
+              "Blame on one worker",
+              "Short vague complaint"
             ],
             "verifyAns": 0,
             "arHint": "الحقائق الموضوعية بدون لوم.",
@@ -12623,9 +12623,9 @@ export const CURRICULUM = {
             "spokenStarter": "Right person + right speed = safe floor.",
             "verifyPrompt": "Critical channel?",
             "verifyOptions": [
-              "E-Stop + Voice Call",
-              "Email next week",
-              "Ignore"
+              "E-Stop and live voice call",
+              "Shift summary email report",
+              "Next-day maintenance ticket"
             ],
             "verifyAns": 0,
             "arHint": "المكالمة الفورية والإيقاف للحالات الحرجة.",
@@ -12635,9 +12635,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 13 Final Exam + 5-min Smart Warehouse Pitch!",
         "decisions": [
-          "Skip OpEx math and email emergencies.",
-          "Verify honest payback, keep local spares & bypass, log factual 5-field reports, and escalate by urgency tier.",
-          "Hide downtime minutes."
+          "Approve projects on gross savings and email urgent injuries.",
+          "Check net payback, keep spares, log facts, escalate by tier.",
+          "Delay local spare orders and skip near-miss logs."
         ],
         "bestDecision": 1
       },

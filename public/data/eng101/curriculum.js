@@ -1762,9 +1762,9 @@ export const CURRICULUM = {
         "s": "S01",
         "prompt": "Spot the 1 grammar bug (S01):",
         "options": [
-          "Look at the dispatch screen! Three cargo vans are entering Gate B right now.",
-          "Every morning before six, all forklifts have inspected by the shift mechanic.",
-          "Does the new warehouse trainee speak fluent English during phone calls?"
+          "Look at the gate screen! Three vans are entering Bay B right now.",
+          "Every morning at six, all forklifts have inspected by the shift lead.",
+          "Does the new warehouse trainee speak clear English on phone calls?"
         ],
         "bugIdx": 1,
         "why": "Use \"are\" instead of \"have\"."
@@ -1795,9 +1795,9 @@ export const CURRICULUM = {
         "s": "S04",
         "prompt": "Spot the 1 grammar bug (S04):",
         "options": [
-          "Rana felt nervous on day one, yet she settled in quickly at her new Jeddah branch.",
-          "To stay active after office hours, Bader ran into swimming at the neighborhood club.",
-          "Convert cleanly: 'Did the courier sign the receipt?' -> 'Do you know if the courier signed the receipt?'"
+          "Rana felt nervous on day one, yet she settled in fast at work.",
+          "To stay fit after office hours, Bader ran into swimming at the club.",
+          "Could you tell me if the courier signed the delivery note today?"
         ],
         "bugIdx": 1,
         "why": "Use \"took up\" instead of \"ran into\"."
@@ -1894,9 +1894,9 @@ export const CURRICULUM = {
         "s": "S13",
         "prompt": "Spot the 1 grammar bug (S13):",
         "options": [
-          "Look at the dispatch screen! Three cargo vans are entering Gate B right now.",
-          "Every morning before six, all forklifts have inspected by the shift mechanic.",
-          "Does the new warehouse trainee speak fluent English during phone calls?"
+          "Look at the gate screen! Three vans are entering Bay B right now.",
+          "Every morning at six, all forklifts have inspected by the shift lead.",
+          "Does the new warehouse trainee speak clear English on phone calls?"
         ],
         "bugIdx": 1,
         "why": "Use \"are\" instead of \"have\"."
@@ -2015,9 +2015,9 @@ export const CURRICULUM = {
         "s": "S24",
         "prompt": "Spot the 1 grammar bug (S24):",
         "options": [
-          "The training lab is temporarily closed for two hours while technicians upgrade Wi-Fi.",
-          "Tariq drinks the same coffee at 7:00 a.m. every day; he is a letter of complaint.",
-          "Staying only in familiar tasks without ever trying new skills keeps you inside your comfort zone."
+          "The training lab is closed for two hours while staff upgrade Wi-Fi.",
+          "Tariq drinks coffee at 7:00 a.m. daily; he am never late for class.",
+          "Doing only familiar tasks keeps you safely inside your comfort zone."
         ],
         "bugIdx": 1,
         "why": "Use \"creature of habit\" instead of \"letter of complaint\"."
@@ -2407,9 +2407,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"are\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'are' with plural subjects like 'boxes' and confirm.",
+          "Use 'is' with plural subjects during fast spoken introductions.",
+          "Use 'do' in place of 'be' for job title lines."
         ],
         "bestDecision": 0
       },
@@ -2876,9 +2876,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"did not\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'have to' for rules and 'did not' for past.",
+          "Use 'must' with 'to' when naming required safety gear.",
+          "Use 'don't' for past shift rules from last week."
         ],
         "bestDecision": 0
       },
@@ -3344,9 +3344,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"completely waterproof\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use polite 'Could you tell me where' word order.",
+          "Use direct question order after 'Could you tell me'.",
+          "Skip polite openers when asking a stranger for help."
         ],
         "bestDecision": 0
       },
@@ -3808,9 +3808,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"settled in\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Compare eco materials and share one clear city reason.",
+          "List city buildings without linking them to green living.",
+          "Name only personal hobbies and skip the city topic."
         ],
         "bestDecision": 0
       },
@@ -4209,13 +4209,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Trip & Contingency Planner",
+            "title": "Trip & Backup Planner",
             "facts": [
-              "Do: Ask and answer 2 'What will happen if...?' travel questions (lost phone, late taxi) using 'someone / anywhere' and '-ly' adverbs.",
-              "Clue: Rinse glass jars thoroughly and close lids tightly.",
-              "Use: 2 phrases (If everyone, thoroughly, someone)."
+              "Do: Ask and answer 2 'What will happen if ___?' travel questions (lost phone, late taxi) using 'someone / anywhere' and '-ly' adverbs.",
+              "Clue: Rinse glass jars carefully and close lids tightly.",
+              "Use: 2 phrases (If everyone, carefully, someone)."
             ],
-            "spokenStarter": "Excuse me — Sort bottles carefully and rinse them thoroughly.",
+            "spokenStarter": "Excuse me — Sort bottles carefully and rinse them well.",
             "verifyPrompt": "You ________ strained eyes if you stare at a bright laptop screen all night.",
             "verifyOptions": [
               "will get",
@@ -4298,9 +4298,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"will get\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'If' + present verb, then 'will' for the result.",
+          "Use 'will' inside both parts of the 'If' sentence.",
+          "Use past tense after 'If' for tomorrow's weekend plan."
         ],
         "bestDecision": 0
       },
@@ -5122,8 +5122,8 @@ export const CURRICULUM = {
             "label": "3. Which follow-up phrase neatly double-checks a direction before you start walking?",
             "opts": [
               "Just to confirm, turn right?",
-              "Never talk to me again.",
-              "I have eaten lunch already."
+              "Could you repeat your name?",
+              "Is lunch ready at noon?"
             ],
             "best": 0
           }
@@ -5198,12 +5198,12 @@ export const CURRICULUM = {
               "Example: \"Walk straight ahead; the clinic is opposite the bank.\""
             ],
             "spokenStarter": "Try saying: \"Walk straight ahead; the clinic is opposite the bank.\"",
-            "verifyPrompt": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+            "verifyPrompt": "Which follow-up phrase checks a direction before you start walking?",
             "verifyOptions": [
-              "Never talk to me again.",
-              "I have eaten lunch already.",
+              "Where is the main cafe?",
+              "When does the bus leave?",
               "Just to confirm, turn right?",
-              "Bamboo grows very fast."
+              "How far is the station?"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
@@ -5640,12 +5640,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Everything is booked: our department ________ dinner at the seafront restaurant tonight.",
+            "verifyPrompt": "Everything is booked: our team ________ dinner at the seafront cafe tonight.",
             "verifyOptions": [
               "will had",
               "is having",
-              "has had yesterday",
-              "having"
+              "had gone",
+              "are have"
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
@@ -5699,9 +5699,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"will\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'I will' for quick offers made right now.",
+          "Use 'I am going to' for sudden unplanned offers.",
+          "Give directions once without checking if the guest followed."
         ],
         "bestDecision": 0
       },
@@ -6192,9 +6192,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"a little\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use present simple for habits and continuous for now.",
+          "Use present continuous for every regular daily shift habit.",
+          "Skip time words when talking about past work experience."
         ],
         "bestDecision": 0
       },
@@ -6661,9 +6661,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"non-verbal gesture\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'a little' for uncountable and 'a few' for plural.",
+          "Use 'a few' with uncountable nouns like water or noise.",
+          "Use 'many' with uncountable nouns like traffic or sun."
         ],
         "bestDecision": 0
       },
@@ -8090,9 +8090,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"are\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use correct 'be' verbs and clear 'have to' rules.",
+          "Drop helping verbs when explaining gate entry rules fast.",
+          "Switch 'is' and 'are' while reading visitor badge numbers."
         ],
         "bestDecision": 0
       },
@@ -8559,9 +8559,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"anyone\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Check directions clearly and use 'anyone' in questions.",
+          "Give all three turns fast without pausing to confirm.",
+          "Use 'something' when asking a negative gate-pass question."
         ],
         "bestDecision": 0
       },
@@ -9027,9 +9027,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Overnight accommodation\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'have/has' + past participle with exact city details.",
+          "Use past simple with 'since last year' city upgrades.",
+          "Give one-word answers without adding a fair review reason."
         ],
         "bestDecision": 0
       },
@@ -9486,9 +9486,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"thoroughly\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Check verb slots, polite questions, and '-ly' adverbs clearly.",
+          "Read full printed model lines straight from class notes.",
+          "Focus on Unit 1 only and skip Units 2 and 3."
         ],
         "bestDecision": 0
       },
@@ -9862,8 +9862,8 @@ export const CURRICULUM = {
             "label": "3. Which follow-up phrase neatly double-checks a direction before you start walking?",
             "opts": [
               "Just to confirm, turn right?",
-              "Never talk to me again.",
-              "I have eaten lunch already."
+              "Could you repeat your name?",
+              "Is lunch ready at noon?"
             ],
             "best": 0
           }
@@ -9938,12 +9938,12 @@ export const CURRICULUM = {
               "Example: \"Floor two, got it! We're meeting at 9; I'll bring pens.\""
             ],
             "spokenStarter": "Try saying: \"Floor two, got it! We're meeting at 9; I'll bring pens.\"",
-            "verifyPrompt": "Which follow-up phrase neatly double-checks a direction before you start walking?",
+            "verifyPrompt": "Which follow-up phrase checks a direction before you start walking?",
             "verifyOptions": [
-              "Never talk to me again.",
-              "I have eaten lunch already.",
+              "Where is the main cafe?",
+              "When does the bus leave?",
               "Just to confirm, turn right?",
-              "Bamboo grows very fast."
+              "How far is the station?"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
@@ -10444,9 +10444,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Airport Cargo: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"are\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Explain the 60-minute plan and verify each verb form.",
+          "Spend all practice time chatting without checking exam rules.",
+          "Write a full essay instead of the 30-40 word target."
         ],
         "bestDecision": 0
       },
@@ -11371,9 +11371,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Logistics Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"stand out\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use 'stand out' and 'take on' with clear examples.",
+          "Avoid phrasal verbs and use single short nouns only.",
+          "Give general advice without linking to the job chance."
         ],
         "bestDecision": 0
       },
@@ -11861,9 +11861,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"plugging in\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use polite 'Could you help?' requests with clear steps.",
+          "State the problem only without asking for a clear action.",
+          "Use short direct orders when speaking with a coworker."
         ],
         "bestDecision": 0
       },
@@ -12315,12 +12315,12 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which collaborative sentence suggests a practical fix during a team meeting?",
+            "verifyPrompt": "Which teamwork sentence suggests a practical fix during a team meeting?",
             "verifyOptions": [
-              "What if we try this",
-              "You ruined every table",
-              "I refuse every change",
-              "Close the whole branch"
+              "What if we try this plan?",
+              "Please move this table right now.",
+              "Let us wait until next week.",
+              "We should keep the old form."
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
@@ -12330,9 +12330,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"meaningful career role\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Suggest 'What if we swap' and agree on bay times.",
+          "Book both trucks at once and decide after arrival.",
+          "Tell one driver to leave without offering a new slot."
         ],
         "bestDecision": 0
       },
@@ -12684,8 +12684,8 @@ export const CURRICULUM = {
             "label": "3. While Leila ________ to finish her morning notes, she accidentally spilled hot coffee.",
             "opts": [
               "was rushing",
-              "is rush",
-              "has rushed tomorrow"
+              "is rushing",
+              "has rushed"
             ],
             "best": 0
           }
@@ -12760,10 +12760,10 @@ export const CURRICULUM = {
               "Example: \"Giving your first English talk expands your limits.\""
             ],
             "spokenStarter": "Try saying: \"Giving your first English talk expands your limits.\"",
-            "verifyPrompt": "While Leila ________ to finish her morning notes, she accidentally spilled hot coffee.",
+            "verifyPrompt": "While Leila ________ to finish her morning notes, she spilled hot coffee.",
             "verifyOptions": [
               "is rush",
-              "has rushed tomorrow",
+              "has rushed",
               "was rushing",
               "were rushing"
             ],
@@ -12797,9 +12797,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Green Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"intense anxiety\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use past continuous for the action stopped by past simple.",
+          "Use present simple throughout the whole past mistake story.",
+          "Tell the ending first without explaining what you learned."
         ],
         "bestDecision": 0
       },
@@ -13621,9 +13621,9 @@ export const CURRICULUM = {
           {
             "label": "2. Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
             "opts": [
-              "carelessly increase",
-              "effectively mitigate",
-              "casually ignore"
+              "quickly increase",
+              "greatly reduce",
+              "slowly delay"
             ],
             "best": 1
           },
@@ -13655,13 +13655,13 @@ export const CURRICULUM = {
             "key": "role_a",
             "badge": "1 • Partner A",
             "color": "#0284C7",
-            "title": "Candidate Delivering Spoken Profile",
+            "title": "Candidate Giving Spoken Profile",
             "facts": [
-              "Do: Speak a polished 4-sentence profile ('I have experience in..., My strengths are..., I am proactive..., In the future, I would like to...') + give Partner B 1 slang email line to upgrade!",
-              "Clue: I have experience in dispatch, and my strength is proactive planning.",
-              "Use: 2 phrases (I have experience in, proactive, In the future, I would like to)."
+              "Do: Speak a clear 4-sentence profile ('I have experience in ___, My strengths are ___, I plan ahead, In the future, I would like to ___') and give Partner B 1 casual email line to improve.",
+              "Clue: I have experience in dispatch, and I plan ahead well.",
+              "Use: 2 phrases (I have experience in, plan ahead, In the future, I would like to)."
             ],
-            "spokenStarter": "Excuse me — Proactive leaders mitigate project risks early.",
+            "spokenStarter": "Hello — Good leaders plan ahead and lower project risks early.",
             "verifyPrompt": "Working smoothly with staff from finance, IT, and dispatch requires ________ teamwork.",
             "verifyOptions": [
               "fragile ceramic",
@@ -13685,12 +13685,12 @@ export const CURRICULUM = {
               "Use: Repeat times and details aloud and repeat key times aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Installing backup generators helps warehouses ________ the risk of sudden power cuts.",
+            "verifyPrompt": "Backup power units help warehouses ________ the risk of sudden power cuts.",
             "verifyOptions": [
-              "carelessly increase",
-              "casually ignore",
-              "effectively mitigate",
-              "loudly celebrate"
+              "quickly increase",
+              "slowly delay",
+              "greatly reduce",
+              "widely expand"
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
@@ -13704,9 +13704,9 @@ export const CURRICULUM = {
             "title": "Sentence Checker",
             "facts": [
               "Check: Does each sentence use today's S25 rule?",
-              "Example: \"Proactive leaders mitigate project risks early.\""
+              "Example: \"Good leaders plan ahead and lower project risks early.\""
             ],
-            "spokenStarter": "Try saying: \"Proactive leaders mitigate project risks early.\"",
+            "spokenStarter": "Try saying: \"Good leaders plan ahead and lower project risks early.\"",
             "verifyPrompt": "Ten years of on-time project delivery gives a candidate a strong ________.",
             "verifyOptions": [
               "proven track record",
@@ -13744,9 +13744,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Islamic Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"cross-functional\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use formal profile phrases and replace casual email slang.",
+          "Keep friendly chat slang inside a formal job profile.",
+          "Read a long list of dates with no skill focus."
         ],
         "bestDecision": 0
       },
@@ -14680,9 +14680,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Port: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"cannot\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use clear signposts like 'First', 'Next', and 'Finally'.",
+          "Speak non-stop with no opening, middle, or closing cues.",
+          "Give feedback only on speed and skip grammar accuracy."
         ],
         "bestDecision": 0
       },
@@ -15144,9 +15144,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Industrial City: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Languages or Skills\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Answer with action verbs showing real skills and results.",
+          "Give yes-or-no answers with no work task examples.",
+          "Skip job-ad skills and talk only about school hobbies."
         ],
         "bestDecision": 0
       },
@@ -16491,12 +16491,12 @@ export const CURRICULUM = {
               "Use: 2 phrases (If I had, figure it out, Would you mind)."
             ],
             "spokenStarter": "Excuse me — If I were you, I'd ask. If he'd left, he'd have caught it.",
-            "verifyPrompt": "Which collaborative sentence suggests a practical fix during a team meeting?",
+            "verifyPrompt": "Which teamwork sentence suggests a practical fix during a team meeting?",
             "verifyOptions": [
-              "What if we try this",
-              "You ruined every table",
-              "I refuse every change",
-              "Close the whole branch"
+              "What if we try this plan?",
+              "Please move this table right now.",
+              "Let us wait until next week.",
+              "We should keep the old form."
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",

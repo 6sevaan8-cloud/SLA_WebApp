@@ -1,5 +1,5 @@
-import { SLA_COURSES } from '../data/courses.js?v=28';
-import { esc } from './views-shift.js?v=28';
+import { SLA_COURSES } from '../data/courses.js?v=29';
+import { esc } from './views-shift.js?v=29';
 
 const OWNER_EMAIL = '6sevaan8@gmail.com';
 
