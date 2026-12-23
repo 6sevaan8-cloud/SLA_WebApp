@@ -2875,11 +2875,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–24",
-        "ARENA": "Slides 25–27"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–25",
+        "ARENA": "Slides 26–28"
       },
       "mixerPrompts": [
         {
@@ -3374,11 +3374,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–23",
-        "ARENA": "Slides 24–26"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–24",
+        "ARENA": "Slides 25–27"
       },
       "mixerPrompts": [
         {
@@ -3868,11 +3868,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–25",
-        "ARENA": "Slides 26–28"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–26",
+        "ARENA": "Slides 27–29"
       },
       "mixerPrompts": [
         {
@@ -4377,11 +4377,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–22",
-        "ARENA": "Slides 23–25"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–23",
+        "ARENA": "Slides 24–26"
       },
       "mixerPrompts": [
         {
@@ -4875,11 +4875,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–24",
-        "ARENA": "Slides 25–27"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–25",
+        "ARENA": "Slides 26–28"
       },
       "mixerPrompts": [
         {
@@ -5374,11 +5374,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–23",
-        "ARENA": "Slides 24–26"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–24",
+        "ARENA": "Slides 25–27"
       },
       "mixerPrompts": [
         {
@@ -5872,11 +5872,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–20",
-        "DELIVERABLE": "Slides 21–26",
-        "ARENA": "Slides 27–29"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–21",
+        "DELIVERABLE": "Slides 22–27",
+        "ARENA": "Slides 28–30"
       },
       "mixerPrompts": [
         {
@@ -6381,11 +6381,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–22",
-        "ARENA": "Slides 23–25"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–23",
+        "ARENA": "Slides 24–26"
       },
       "mixerPrompts": [
         {
@@ -6879,11 +6879,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–25",
-        "ARENA": "Slides 26–28"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–26",
+        "ARENA": "Slides 27–29"
       },
       "mixerPrompts": [
         {
@@ -7378,11 +7378,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–15",
-        "DELIVERABLE": "Slides 16–17",
-        "ARENA": "Slides 18–20"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–16",
+        "DELIVERABLE": "Slides 17–18",
+        "ARENA": "Slides 19–21"
       },
       "mixerPrompts": [
         {
@@ -7872,11 +7872,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–16",
-        "DELIVERABLE": "Slides 17–18",
-        "ARENA": "Slides 19–21"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–17",
+        "DELIVERABLE": "Slides 18–19",
+        "ARENA": "Slides 20–22"
       },
       "mixerPrompts": [
         {
@@ -8381,11 +8381,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–9",
-        "SIMULATOR": "Slide 10",
-        "JIGSAW": "Slides 11–14",
-        "DELIVERABLE": "Slides 15–16",
-        "ARENA": "Slides 17–19"
+        "BRIEFING": "Slides 1–10",
+        "SIMULATOR": "Slide 11",
+        "JIGSAW": "Slides 12–15",
+        "DELIVERABLE": "Slides 16–17",
+        "ARENA": "Slides 18–20"
       },
       "mixerPrompts": [
         {
@@ -8879,11 +8879,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–16",
-        "DELIVERABLE": "Slides 17–19",
-        "ARENA": "Slides 20–22"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–17",
+        "DELIVERABLE": "Slides 18–20",
+        "ARENA": "Slides 21–23"
       },
       "mixerPrompts": [
         {
@@ -9382,11 +9382,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–20",
-        "DELIVERABLE": "Slides 21–26",
-        "ARENA": "Slides 27–29"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–21",
+        "DELIVERABLE": "Slides 22–27",
+        "ARENA": "Slides 28–30"
       },
       "mixerPrompts": [
         {
@@ -9876,11 +9876,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–23",
-        "ARENA": "Slides 24–26"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–24",
+        "ARENA": "Slides 25–27"
       },
       "mixerPrompts": [
         {
@@ -10389,11 +10389,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–20",
-        "DELIVERABLE": "Slides 21–25",
-        "ARENA": "Slides 26–28"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–21",
+        "DELIVERABLE": "Slides 22–26",
+        "ARENA": "Slides 27–29"
       },
       "mixerPrompts": [
         {
@@ -10887,11 +10887,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–22",
-        "ARENA": "Slides 23–25"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–23",
+        "ARENA": "Slides 24–26"
       },
       "mixerPrompts": [
         {
@@ -11386,11 +11386,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–24",
-        "ARENA": "Slides 25–27"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–25",
+        "ARENA": "Slides 26–28"
       },
       "mixerPrompts": [
         {
@@ -11880,11 +11880,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–23",
-        "ARENA": "Slides 24–26"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–24",
+        "ARENA": "Slides 25–27"
       },
       "mixerPrompts": [
         {
@@ -12393,11 +12393,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–20",
-        "DELIVERABLE": "Slides 21–27",
-        "ARENA": "Slides 28–30"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–21",
+        "DELIVERABLE": "Slides 22–28",
+        "ARENA": "Slides 29–31"
       },
       "mixerPrompts": [
         {
@@ -12891,11 +12891,11 @@ export const CURRICULUM = {
         }
       ],
       "slideRanges": {
-        "BRIEFING": "Slides 1–10",
-        "SIMULATOR": "Slide 11",
-        "JIGSAW": "Slides 12–18",
-        "DELIVERABLE": "Slides 19–24",
-        "ARENA": "Slides 25–27"
+        "BRIEFING": "Slides 1–11",
+        "SIMULATOR": "Slide 12",
+        "JIGSAW": "Slides 13–19",
+        "DELIVERABLE": "Slides 20–25",
+        "ARENA": "Slides 26–28"
       },
       "mixerPrompts": [
         {
