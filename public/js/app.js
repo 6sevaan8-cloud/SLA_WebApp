@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=47';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=48';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=47';
+} from './course-loader.js?v=48';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=47';
+} from './views-home.js?v=48';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=47';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=47';
-import { renderAdminPanelHtml } from './views-admin.js?v=47';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=47';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=47';
+} from './views-roster.js?v=48';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=48';
+import { renderAdminPanelHtml } from './views-admin.js?v=48';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=48';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=48';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=47';
+} from './mixer-engine.js?v=48';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=47';
+} from './firebase-config.js?v=48';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=47';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=47';
+} from './views-shift.js?v=48';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=48';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=47';
-import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=47';
+} from './views-extra-time.js?v=48';
+import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=48';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=47';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=47';
+} from './collab-engine.js?v=48';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=48';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -2279,7 +2279,14 @@ window.AIS = {
   },
 
   joinLiveRoomByCode(codeOverride) {
-    const val = codeOverride || document.getElementById('studentRoomCodeInput')?.value || '';
+    if (codeOverride) {
+      const exact = String(codeOverride).trim();
+      if (!exact) return;
+      connectToRoom(exact);
+      playTone('ok');
+      return;
+    }
+    const val = document.getElementById('studentRoomCodeInput')?.value || '';
     const clean = val.trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
     if (!clean) return;
     connectToRoom(clean);
@@ -3174,6 +3181,9 @@ window.AIS = {
       playTone('err');
       return;
     }
+    if (state.isTeacher && ['COHORTS', 'PAPER', 'EXTRA_TIME'].includes(tab)) {
+      state.studentPreviewMode = false;
+    }
     state.mainTab = tab;
     if (tab !== 'ARCADE' && arcadeTickTimer) {
       clearInterval(arcadeTickTimer);
@@ -3467,15 +3477,19 @@ window.AIS = {
 
   async refreshOpenRooms() {
     if (!state.isTeacher) return;
+    const curCourse = String(state.activeCourse || '').toUpperCase();
+    if (!curCourse) {
+      state.openTeacherRooms = [];
+      return;
+    }
     try {
       const qRooms = query(collection(db, 'rooms'), where('isOpen', '==', true));
       const snap = await getDocs(qRooms);
-      const curCourse = String(state.activeCourse || '').toUpperCase();
       const list = [];
       snap.forEach((d) => {
         const data = d.data();
         if (isRoomAutoUnlocked(data)) return;
-        if (curCourse && String(data.courseCode || '').toUpperCase() !== curCourse) return;
+        if (String(data.courseCode || '').toUpperCase() !== curCourse) return;
         list.push(data);
       });
       state.openTeacherRooms = list;
@@ -3624,23 +3638,37 @@ window.AIS = {
 
   async toggleGlobalEyesUp() {
     if (!state.isTeacher || !state.roomDoc) return;
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-      eyesUpLocked: !state.roomDoc.eyesUpLocked,
-      updatedAt: new Date().toISOString()
-    });
+    const next = !state.roomDoc.eyesUpLocked;
+    state.roomDoc = { ...state.roomDoc, eyesUpLocked: next };
+    render();
+    try {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        eyesUpLocked: next,
+        updatedAt: new Date().toISOString()
+      });
+    } catch (e) {
+      console.warn('toggleGlobalEyesUp failed:', e);
+    }
   },
 
   async setBoardMode(mode) {
     const allowed = ['SLIDES', 'VIDEO_0', 'VIDEO_1', 'AUDIO', 'STAGE'];
     const clean = allowed.includes(mode) ? mode : 'SLIDES';
     state.localBoardMode = clean;
-    if (state.isTeacher && state.roomDoc) {
-      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-        boardMode: clean,
-        updatedAt: new Date().toISOString()
-      });
+    if (state.roomDoc) {
+      state.roomDoc = { ...state.roomDoc, boardMode: clean };
     }
     render();
+    if (state.isTeacher && state.roomDoc && state.activeRoomCode) {
+      try {
+        await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+          boardMode: clean,
+          updatedAt: new Date().toISOString()
+        });
+      } catch (e) {
+        console.warn('setBoardMode failed:', e);
+      }
+    }
   },
 
   toggleSmartboardFullscreen() {
@@ -3654,10 +3682,17 @@ window.AIS = {
 
   async toggleStudentSlides() {
     if (!state.isTeacher || !state.roomDoc) return;
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-      showSlidesOnStudentPhones: !state.roomDoc.showSlidesOnStudentPhones,
-      updatedAt: new Date().toISOString()
-    });
+    const next = !state.roomDoc.showSlidesOnStudentPhones;
+    state.roomDoc = { ...state.roomDoc, showSlidesOnStudentPhones: next };
+    render();
+    try {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        showSlidesOnStudentPhones: next,
+        updatedAt: new Date().toISOString()
+      });
+    } catch (e) {
+      console.warn('toggleStudentSlides failed:', e);
+    }
   },
 
   toggleStudentPreview() {
@@ -3666,7 +3701,7 @@ window.AIS = {
     if (state.studentPreviewMode && (state.mainTab === 'COHORTS' || state.mainTab === 'PAPER' || state.mainTab === 'EXTRA_TIME')) {
       state.mainTab = 'SHIFT';
     }
-    renderApp();
+    render();
   },
 
   async broadcastWorkplaceTwist() {
@@ -6459,13 +6494,15 @@ function render() {
     return;
   }
 
+  const backToBoardBanner = `<div class="no-print" style="margin-bottom:10px;"><button type="button" class="btn ghost" style="padding:6px 12px;font-size:0.82rem;" onclick="window.AIS.openTeacherPortal()">← Back to Smartboard</button></div>`;
+
   if (state.mainTab === 'COHORTS' && effectiveTeacher) {
-    root.innerHTML = renderRosterManagerHtml(state);
+    root.innerHTML = backToBoardBanner + renderRosterManagerHtml(state);
     return;
   }
 
   if (state.mainTab === 'PAPER' && effectiveTeacher) {
-    root.innerHTML = renderTeacherPaperHubHtml(state, ses);
+    root.innerHTML = backToBoardBanner + renderTeacherPaperHubHtml(state, ses);
     return;
   }
 
@@ -6474,7 +6511,7 @@ function render() {
       !state.roomDoc?.isOpen && state.localProjectedExtraTime?.active
         ? `<div class="et-local-overlay">${renderExtraTimeBoardCardHtml(state.localProjectedExtraTime, true)}</div>`
         : '';
-    root.innerHTML = `${localBoardOverlay}${renderExtraTimePanelHtml(state, ses)}`;
+    root.innerHTML = `${backToBoardBanner}${localBoardOverlay}${renderExtraTimePanelHtml(state, ses)}`;
     return;
   }
 

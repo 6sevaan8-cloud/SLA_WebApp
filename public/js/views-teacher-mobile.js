@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=47';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=48';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=47';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=47';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=47';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=48';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=48';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=48';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -840,7 +840,13 @@ export function renderProjectorBarHtml(state, ses) {
   const sessions = Array.isArray(CURRICULUM.sessions) ? CURRICULUM.sessions : [];
   const room = state.roomDoc;
   const onlineList = state.onlineStudents || [];
-  const openRooms = state.openTeacherRooms || [];
+  const curCourse = String(CURRICULUM.courseCode || state.activeCourse || '').toUpperCase();
+  const matchingCourseRooms = (state.openTeacherRooms || []).filter(
+    (r) => String(r.courseCode || '').toUpperCase() === curCourse
+  );
+  const rejoinRoom = state.activeCohortId
+    ? matchingCourseRooms.find((r) => r.cohortId === state.activeCohortId) || null
+    : null;
   const hasSlides = !!ses.googleSlidesId;
   const activeMode = getActiveBoardMode(state, ses);
   const showQr = !!state.localUi?.showBoardQr;
@@ -863,13 +869,9 @@ export function renderProjectorBarHtml(state, ses) {
         </select>
         ${
           !room
-            ? `<button class="btn ok" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.createLiveRoom()">▶ Start Live Class</button>
-               ${openRooms
-                 .map(
-                   (r) =>
-                     `<button class="btn cyan" style="padding:5px 10px;font-size:0.8rem;" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">📡 ${esc(r.cohortName || r.courseCode || 'Join Live')}</button>`
-                 )
-                 .join('')}`
+            ? rejoinRoom
+              ? `<button class="btn cyan" style="padding:5px 11px;font-size:0.8rem;" onclick="window.AIS.joinLiveRoomByCode('${esc(rejoinRoom.roomCode)}')">📡 Rejoin ${esc(rejoinRoom.cohortName || curCourse)}</button>`
+              : `<button class="btn ok" style="padding:5px 11px;font-size:0.8rem;" onclick="window.AIS.createLiveRoom()">▶ Start Class</button>`
             : `<span class="badge badge-ok" style="font-size:0.78rem;padding:4px 9px;">● ${onlineList.length} Online</span>
                <button class="btn ${room.eyesUpLocked ? 'err' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.toggleGlobalEyesUp()">${room.eyesUpLocked ? '👀 Look at Board: ON' : '👀 Look at Board'}</button>
                <button class="btn ${showQr ? 'cyan' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('showBoardQr')">📱 QR</button>
@@ -877,12 +879,12 @@ export function renderProjectorBarHtml(state, ses) {
         }
       </div>
       <div class="board-bar-group">
-        ${hasSlides ? `<button class="btn ${activeMode === 'SLIDES' ? 'ok' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>` : ''}
-        ${hasVid1 ? `<button class="btn ${activeMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Video 1</button>` : ''}
-        ${hasVid2 ? `<button class="btn ${activeMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Video 2</button>` : ''}
-        ${hasAudio ? `<button class="btn ${activeMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
-        ${room ? `<button class="btn ${activeMode === 'STAGE' ? 'cyan' : 'ghost'}" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>` : ''}
-        <button class="btn ghost" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.toggleSmartboardFullscreen()">⛶ Full Screen</button>
+        ${hasSlides ? `<button class="btn ${activeMode === 'SLIDES' ? 'ok' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>` : ''}
+        ${hasVid1 ? `<button class="btn ${activeMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
+        ${hasVid2 ? `<button class="btn ${activeMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
+        ${hasAudio ? `<button class="btn ${activeMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
+        ${room ? `<button class="btn ${activeMode === 'STAGE' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>` : ''}
+        <button class="btn ghost" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.toggleSmartboardFullscreen()">⛶ Full Screen</button>
       </div>
     </div>
   `;

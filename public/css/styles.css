@@ -2675,9 +2675,9 @@ button, input, select, textarea {
   flex-wrap: wrap;
 }
 .board-lesson-select {
-  max-width: 280px;
-  padding: 6px 10px;
-  font-size: 0.84rem;
+  max-width: 240px;
+  padding: 5px 8px;
+  font-size: 0.8rem;
   font-weight: 800;
   border-radius: 8px;
   border: 1px solid var(--bdr);
