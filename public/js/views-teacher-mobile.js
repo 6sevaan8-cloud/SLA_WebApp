@@ -1,8 +1,12 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=52';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=53';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=52';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=52';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=52';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=53';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=53';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=53';
+
+function getVideoYtId(v) {
+  return String(v?.youtubeId || v?.id || '').trim();
+}
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -477,8 +481,8 @@ export function renderMobileRemoteHtml(state, ses) {
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;">
             <button type="button" class="btn ${(room.boardMode || 'SLIDES') === 'SLIDES' ? 'ok' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>
-            ${ses.videos?.[0]?.youtubeId ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
-            ${ses.videos?.[1]?.youtubeId ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
+            ${getVideoYtId(ses.videos?.[0]) ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
+            ${getVideoYtId(ses.videos?.[1]) ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
             ${ses.audioFile ? `<button type="button" class="btn ${room.boardMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
             <button type="button" class="btn ${room.boardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>
           </div>
@@ -828,8 +832,8 @@ function getActiveBoardMode(state, ses) {
     return 'STAGE';
   }
   const raw = room ? room.boardMode || (hasSlides ? 'SLIDES' : 'STAGE') : state.localBoardMode || (hasSlides ? 'SLIDES' : 'STAGE');
-  if (raw === 'VIDEO_0' && ses.videos?.[0]?.youtubeId) return 'VIDEO_0';
-  if (raw === 'VIDEO_1' && ses.videos?.[1]?.youtubeId) return 'VIDEO_1';
+  if (raw === 'VIDEO_0' && getVideoYtId(ses.videos?.[0])) return 'VIDEO_0';
+  if (raw === 'VIDEO_1' && getVideoYtId(ses.videos?.[1])) return 'VIDEO_1';
   if (raw === 'AUDIO' && ses.audioFile) return 'AUDIO';
   if (raw === 'STAGE') return 'STAGE';
   return hasSlides ? 'SLIDES' : 'STAGE';
@@ -850,8 +854,8 @@ export function renderProjectorBarHtml(state, ses) {
   const hasSlides = !!ses.googleSlidesId;
   const activeMode = getActiveBoardMode(state, ses);
   const showQr = !!state.localUi?.showBoardQr;
-  const hasVid1 = !!ses.videos?.[0]?.youtubeId;
-  const hasVid2 = !!ses.videos?.[1]?.youtubeId;
+  const hasVid1 = !!getVideoYtId(ses.videos?.[0]);
+  const hasVid2 = !!getVideoYtId(ses.videos?.[1]);
   const hasAudio = !!ses.audioFile;
 
   const lessonOptionsHtml = sessions
@@ -925,14 +929,15 @@ export function renderProjectorOverlayHtml(state, ses) {
   if (activeMode === 'VIDEO_0' || activeMode === 'VIDEO_1') {
     const vIdx = activeMode === 'VIDEO_1' ? 1 : 0;
     const vid = ses.videos?.[vIdx];
-    if (vid?.youtubeId) {
+    const ytId = getVideoYtId(vid);
+    if (ytId) {
       return `
         <div class="board-overlay">
           <div class="board-overlay-bar">
             <strong>▶ Video ${vIdx + 1}: ${esc(vid.title || ses.title)}</strong>
             ${hasSlides ? `<button class="btn ok" style="padding:5px 12px;font-size:0.82rem;" onclick="window.AIS.setBoardMode('SLIDES')">✕ Back to Slides</button>` : ''}
           </div>
-          <iframe class="board-video-frame" src="https://www.youtube-nocookie.com/embed/${esc(vid.youtubeId)}?autoplay=1&amp;rel=0" title="${esc(vid.title || `Video ${vIdx + 1}`)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="true"></iframe>
+          <iframe class="board-video-frame" src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?autoplay=1&amp;rel=0" title="${esc(vid.title || `Video ${vIdx + 1}`)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="true"></iframe>
         </div>
       `;
     }

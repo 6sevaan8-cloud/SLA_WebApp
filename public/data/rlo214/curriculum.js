@@ -1233,7 +1233,7 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 0,
-      "code": "L01",
+      "code": "L01",      "googleSlidesId": "1C2qV5-oS15BopDMcF-w-uCpW7LEMUBMfvrUxw9bJLPo",
       "block": "MIDTERM",
       "weekShort": "Wk 1A",
       "weekLabel": "Week 1 • Session 1",
@@ -1740,7 +1740,7 @@ export const CURRICULUM = {
     },
     {
       "index": 1,
-      "code": "L02",
+      "code": "L02",      "googleSlidesId": "1hAPWRGp8GubrAlb_W_FclKghOOXW3KY53l24NpAmea4",
       "block": "MIDTERM",
       "weekShort": "Wk 1B",
       "weekLabel": "Week 1 • Session 2",
@@ -2240,7 +2240,7 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "L03",
+      "code": "L03",      "googleSlidesId": "1NwzQJRKh1lykDTsLt-l1g5o35QDeSe1dQ8tlNJPmNgc",
       "block": "MIDTERM",
       "weekShort": "Wk 2A",
       "weekLabel": "Week 2 • Session 1",
@@ -2973,7 +2973,7 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "L04",
+      "code": "L04",      "googleSlidesId": "1b2R62q0iL28552QK1rEaO1Nnsx2GhJlBi1YTi5a_eKE",
       "block": "MIDTERM",
       "weekShort": "Wk 2B",
       "weekLabel": "Week 2 • Session 2",
@@ -3480,7 +3480,7 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "L05",
+      "code": "L05",      "googleSlidesId": "1DXJlG6Cp9GMoRawbY4eq10JrgWW7jNOQ5nwGsiqxIxk",
       "block": "MIDTERM",
       "weekShort": "Wk 3A",
       "weekLabel": "Week 3 • Session 1",
@@ -4070,7 +4070,7 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "L06",
+      "code": "L06",      "googleSlidesId": "1v3VVmP69fwmTv1EkhKQwSjepacqkQFoC8cTDezh5DaU",
       "block": "MIDTERM",
       "weekShort": "Wk 3B",
       "weekLabel": "Week 3 • Session 2",
@@ -4802,7 +4802,7 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "L07",
+      "code": "L07",      "googleSlidesId": "1Oo51JiXRUv611IJ3fLRYY1BSoAeaamGXzuqOefga5YQ",
       "block": "MIDTERM",
       "weekShort": "Wk 4A",
       "weekLabel": "Week 4 • Session 1",
@@ -5309,7 +5309,7 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "L08",
+      "code": "L08",      "googleSlidesId": "18vXDDrIl9kL3e__KfrGzcWP0JJijivkinR4avHwV78M",
       "block": "MIDTERM",
       "weekShort": "Wk 4B",
       "weekLabel": "Week 4 • Session 2",
@@ -5895,7 +5895,7 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "L09",
+      "code": "L09",      "googleSlidesId": "1-c7TFMdXtN8Uek6S-p8pl3ydPcACVQK1hT7kHwpPrkg",
       "block": "MIDTERM",
       "weekShort": "Wk 5A",
       "weekLabel": "Week 5 • Session 1",
@@ -6395,7 +6395,7 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "L10",
+      "code": "L10",      "googleSlidesId": "1owwL5zIuPitC6CiRKM4iqRIYNRd_GweE-yeCB5WIRYw",
       "block": "MIDTERM",
       "weekShort": "Wk 5B",
       "weekLabel": "Week 5 • Session 2",
@@ -6981,7 +6981,7 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "R01",
+      "code": "R01",      "googleSlidesId": "1x2RniVv5WxvbXvuHmBLOlcuDWWSgGfXmI9p1v9F5ZEY",
       "block": "MIDTERM",
       "weekShort": "Wk 6A",
       "weekLabel": "Week 6 • Revision 1",
@@ -7488,7 +7488,7 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "R02",
+      "code": "R02",      "googleSlidesId": "1bwXqksin4_nWbfWSHBM1SknIVFHgslprOvVdf9l3u98",
       "block": "MIDTERM",
       "weekShort": "Wk 6B",
       "weekLabel": "Week 6 • Revision 2",
@@ -8074,7 +8074,7 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "L11",
+      "code": "L11",      "googleSlidesId": "1v8yO_PbaTY6w19FFLsT9-T45v_oezstDoHO_RcOn5Bw",
       "block": "FINAL",
       "weekShort": "Wk 8A",
       "weekLabel": "Week 8 • Session 1",
@@ -8581,7 +8581,7 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "L12",
+      "code": "L12",      "googleSlidesId": "1atBBGF_vWCpgcxuk73lKCvElbb_1cgE5mtjb_VKVkuw",
       "block": "FINAL",
       "weekShort": "Wk 8B",
       "weekLabel": "Week 8 • Session 2",
@@ -9313,7 +9313,7 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "L13",
+      "code": "L13",      "googleSlidesId": "1fTWUY-eJM7Y8YqPRpkHTw9Cffxnw6kAvTrI5WHAkqo4",
       "block": "FINAL",
       "weekShort": "Wk 9A",
       "weekLabel": "Week 9 • Session 1",
@@ -9895,7 +9895,7 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "L14",
+      "code": "L14",      "googleSlidesId": "1aLWrcUsP2o4C2hWFfBPZPFq-nSUKlOFGaXkEI2-Gqzs",
       "block": "FINAL",
       "weekShort": "Wk 9B",
       "weekLabel": "Week 9 • Session 2",
@@ -10483,7 +10483,7 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "L15",
+      "code": "L15",      "googleSlidesId": "1ac0zkAi7LFifZpesMPs3lGT7JVOYp4u7sAy8-UMDmck",
       "block": "FINAL",
       "weekShort": "Wk 10A",
       "weekLabel": "Week 10 • Session 1",
@@ -10983,7 +10983,7 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "L16",
+      "code": "L16",      "googleSlidesId": "1eK4lqLaVdmkCTRHV4rryGTKgTBmUxOw5RZSt8hmdsbc",
       "block": "FINAL",
       "weekShort": "Wk 10B",
       "weekLabel": "Week 10 • Session 2",
@@ -11483,7 +11483,7 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "L17",
+      "code": "L17",      "googleSlidesId": "1ANF_G93h1GCwBhQMpknam2e3tRNUkU7VrXWaJO-gwh4",
       "block": "FINAL",
       "weekShort": "Wk 11A",
       "weekLabel": "Week 11 • Session 1",
@@ -12068,7 +12068,7 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "L18",
+      "code": "L18",      "googleSlidesId": "1iiwetWPkTljcux2bqqf5Ft8Wo68HqeyF0Je3F0QF5lg",
       "block": "FINAL",
       "weekShort": "Wk 11B",
       "weekLabel": "Week 11 • Session 2",
@@ -12575,7 +12575,7 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "R03",
+      "code": "R03",      "googleSlidesId": "1OOpGv8aSLT6vmPEvKG022ltYhLPIiVsUPtb-yGiA6k8",
       "block": "FINAL",
       "weekShort": "Wk 12A",
       "weekLabel": "Week 12 • Revision 1",
@@ -13082,7 +13082,7 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "R04",
+      "code": "R04",      "googleSlidesId": "1Y0cLtFbXIOvhEjqICt9CHpdMiP3pqOv-258Xr1jP_7Q",
       "block": "FINAL",
       "weekShort": "Wk 12B",
       "weekLabel": "Week 12 • Revision 2",
