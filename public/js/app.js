@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=48';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=49';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=48';
+} from './course-loader.js?v=49';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=48';
+} from './views-home.js?v=49';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=48';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=48';
-import { renderAdminPanelHtml } from './views-admin.js?v=48';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=48';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=48';
+} from './views-roster.js?v=49';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=49';
+import { renderAdminPanelHtml } from './views-admin.js?v=49';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=49';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=49';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=48';
+} from './mixer-engine.js?v=49';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=48';
+} from './firebase-config.js?v=49';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=48';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=48';
+} from './views-shift.js?v=49';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=49';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=48';
-import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=48';
+} from './views-extra-time.js?v=49';
+import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=49';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=48';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=48';
+} from './collab-engine.js?v=49';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=49';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
