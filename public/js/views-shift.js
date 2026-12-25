@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=51';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=51';
+import { getCurriculum } from './course-loader.js?v=52';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=52';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
