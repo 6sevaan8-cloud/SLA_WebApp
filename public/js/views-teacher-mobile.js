@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=50';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=51';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=50';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=50';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=50';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=51';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=51';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=51';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
