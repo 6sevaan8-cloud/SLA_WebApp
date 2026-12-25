@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=45';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=46';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=45';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=45';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=45';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=46';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=46';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=46';
 
 function truncateAtWord(str, maxLen) {
   const s = String(str || '').trim();
@@ -819,32 +819,97 @@ export function renderMobileRemoteHtml(state, ses) {
  */
 export function renderProjectorViewHtml(state, ses) {
   const CURRICULUM = getCurriculum() || {};
+  const sessions = Array.isArray(CURRICULUM.sessions) ? CURRICULUM.sessions : [];
   const room = state.roomDoc;
   const onlineList = state.onlineStudents || [];
   const pods = state.allPods || [];
-  const delivs = state.deliverablesList || [];
   const openRooms = state.openTeacherRooms || [];
+  const hasSlides = !!ses.googleSlidesId;
+  const boardMode = room ? room.boardMode || 'SLIDES' : hasSlides ? 'SLIDES' : 'STAGE';
+  const showQr = !!state.localUi?.showBoardQr;
+
+  const lessonOptionsHtml = sessions
+    .map(
+      (s, i) =>
+        `<option value="${i}" ${i === state.sessionIdx ? 'selected' : ''}>${esc(s.code)}: ${esc(s.title)}</option>`
+    )
+    .join('');
+
+  const toolbarHtml = `
+    <div class="board-bar">
+      <div class="board-bar-group">
+        <select class="board-lesson-select" aria-label="Select lesson" onchange="window.AIS.selectSession(Number(this.value))">
+          ${lessonOptionsHtml || `<option value="${state.sessionIdx}">${esc(ses.code)}: ${esc(ses.title)}</option>`}
+        </select>
+        ${
+          !room
+            ? `<button class="btn ok" style="padding:6px 12px;font-size:0.84rem;" onclick="window.AIS.createLiveRoom()">▶ Start Live Class</button>
+               ${openRooms
+                 .map(
+                   (r) =>
+                     `<button class="btn cyan" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">📡 Connect: ${esc(r.cohortName || r.courseCode || 'Live')}</button>`
+                 )
+                 .join('')}
+               <span class="badge badge-ok" style="font-size:0.72rem;background:#0D9488;color:#fff;border-color:#0D9488;">SAFE TO SHARE</span>`
+            : `<span class="badge badge-ok" style="font-size:0.8rem;padding:5px 10px;">● ${onlineList.length} Online</span>
+               <button class="btn ${room.eyesUpLocked ? 'err' : 'ghost'}" style="padding:6px 10px;font-size:0.82rem;" onclick="window.AIS.toggleGlobalEyesUp()">${room.eyesUpLocked ? '👀 Eyes Up: ON' : '👀 Eyes Up'}</button>
+               ${
+                 hasSlides
+                   ? `<button class="btn ${boardMode === 'SLIDES' ? 'ok' : 'ghost'}" style="padding:6px 10px;font-size:0.82rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>
+                      <button class="btn ${boardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="padding:6px 10px;font-size:0.82rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Live Board</button>`
+                   : ''
+               }
+               <button class="btn ${showQr ? 'cyan' : 'ghost'}" style="padding:6px 10px;font-size:0.82rem;" onclick="window.AIS.toggleUiFlag('showBoardQr')">📱 QR</button>
+               <button class="btn ghost" style="padding:6px 10px;font-size:0.82rem;color:#DC2626;border-color:#FCA5A5;" onclick="window.AIS.closeLiveRoom()">End</button>`
+        }
+      </div>
+      <div class="board-bar-group">
+        ${
+          hasSlides
+            ? `<a class="btn ghost" style="padding:6px 10px;font-size:0.82rem;text-decoration:none;" href="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/preview" target="_blank" rel="noopener">Full Screen ↗</a>`
+            : ''
+        }
+        <details class="tools-menu">
+          <summary class="btn ghost" style="padding:6px 10px;font-size:0.82rem;">More ▾</summary>
+          <div class="tools-menu-panel light">
+            <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.setTeacherViewMode('MOBILE')">📱 Phone Remote</button>
+            <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('PAPER')">📋 Paper Work</button>
+            <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>
+            <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>
+            <button type="button" class="tools-menu-item" style="border-top:1px solid #E2E8F0;border-radius:0 0 8px 8px;margin-top:2px;padding-top:8px;" onclick="this.closest('details').open=false;window.AIS.setTeacherViewMode('FULL')">💻 Full Editor</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  `;
+
+  const slidesStageHtml = hasSlides
+    ? `<div class="card" style="padding:8px;background:#0F172A;border:2px solid #0D9488;margin:0;">
+         <iframe class="board-slides-frame" src="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/embed?start=false&amp;loop=false&amp;delayms=3000" title="${esc(ses.code)} Google Slides" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+       </div>`
+    : '';
 
   if (!room) {
-    return `
-      <div class="card hero" style="text-align:center;padding:42px 26px;">
-        <div class="kicker">CLEAN SMARTBOARD PROJECTOR MODE &bull; SYNCED TO YOUR SMARTPHONE REMOTE</div>
-        <h1 style="font-size:2.2rem;margin:10px 0;">${esc(ses.code)}: ${esc(ses.title)}</h1>
-        <p style="color:#CBD5E1;font-size:1.05rem;max-width:680px;margin:0 auto 20px;">
-          Start Live Pacing or connect to your active cohort below — this Smartboard will show the direct-login QR code, live class progress, and multiplayer game with zero teacher spoilers.
-        </p>
-        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-          ${openRooms
-            .map(
-              (r) =>
-                `<button class="btn ok lg" onclick="window.AIS.joinLiveRoomByCode('${esc(r.roomCode)}')">📡 Connect Board to ${esc(r.cohortName || r.courseCode || 'Live Class')} (${esc(r.sessionCode || '')})</button>`
-            )
-            .join('')}
-          <button class="btn cyan lg" onclick="window.AIS.createLiveRoom()">▶ Start Live Pacing</button>
-          <button class="btn ghost lg" onclick="window.AIS.setTeacherViewMode('FULL')">← Exit Projector Mode</button>
-        </div>
-      </div>
-    `;
+    const pillars = Array.isArray(ses.stage1?.pillars) ? ses.stage1.pillars : [];
+    const previewBody = hasSlides
+      ? slidesStageHtml
+      : `<div class="card" style="background:#0F172A;color:#fff;padding:24px;">
+           <div class="kicker" style="color:#38BDF8;">SMARTBOARD VIEW &bull; ${esc(CURRICULUM.courseCode || state.activeCourse || '')}</div>
+           <h1 style="margin:6px 0 8px;font-size:1.8rem;">${esc(ses.code)}: ${esc(ses.title)}</h1>
+           <p style="margin:0;color:#CBD5E1;">Google Slides deck is not linked yet for this lesson. Click <strong>▶ Start Live Class</strong> above to run live activities with your students.</p>
+         </div>
+         <div class="grid-4">
+           ${pillars
+             .map(
+               (p, idx) => `<div class="card accent-cyan" style="padding:16px;">
+                 <div class="kicker">POINT ${idx + 1}</div>
+                 <h3 style="margin:4px 0 6px;font-size:1.08rem;">${esc(p.title)}</h3>
+                 <p style="margin:0;font-size:0.95rem;color:var(--muted);">${esc(p.body)}</p>
+               </div>`
+             )
+             .join('')}
+         </div>`;
+    return `${toolbarHtml}${previewBody}`;
   }
 
   const origin = typeof window !== 'undefined' && window.location?.origin ? window.location.origin : 'https://slaksa.web.app';
@@ -1054,8 +1119,6 @@ export function renderProjectorViewHtml(state, ses) {
     }
   }
 
-  const hasSlides = !!ses.googleSlidesId;
-  const boardMode = room.boardMode || 'SLIDES';
   const showSlides =
     hasSlides &&
     boardMode === 'SLIDES' &&
@@ -1064,45 +1127,27 @@ export function renderProjectorViewHtml(state, ses) {
     !room.liveMixer?.active &&
     phase !== 'ARENA';
 
-  const slidesStageHtml = hasSlides
-    ? `<div class="card" style="padding:10px;background:#0F172A;border:2px solid #0D9488;">
-         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;padding:0 4px;">
-           <span style="color:#E0F2FE;font-weight:800;font-size:0.9rem;">📽️ ${esc(ses.code)} &mdash; ${esc(ses.title)}</span>
-           <div style="display:flex;gap:6px;align-items:center;">
-             <span class="badge badge-ok" style="font-size:0.74rem;">SAFE TO SHARE</span>
-             <a class="btn ghost" style="padding:4px 10px;font-size:0.76rem;color:#fff;border-color:rgba(255,255,255,0.35);text-decoration:none;" href="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/preview" target="_blank" rel="noopener">Full Screen ↗</a>
+  const qrDrawerHtml = showQr
+    ? `<div class="card" style="padding:12px 16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border:2px solid var(--cyan);">
+         <div style="display:flex;align-items:center;gap:14px;">
+           <img src="${qrSrc}" alt="Scan to sign in at ${esc(host)}" width="92" height="92" style="border-radius:10px;border:2px solid var(--bdr);padding:3px;background:#fff;" onerror="this.style.display='none'">
+           <div>
+             <div class="kicker">SCAN TO JOIN &bull; ${esc(CURRICULUM.courseCode || state.activeCourse || '')} &bull; ${esc(room.sessionCode || ses.code)}</div>
+             <div style="font-size:1.35rem;font-weight:900;color:var(--navy);">${esc(host)}</div>
+             <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;">
+               <span class="badge badge-info" style="font-size:0.8rem;">${isTempProj ? `TEMP ROOM: ${esc(room.roomCode)}` : esc(room.cohortName || CURRICULUM.courseCode || 'Live Class')}</span>
+               <span class="badge badge-ok" style="font-size:0.76rem;background:#0D9488;color:#fff;border-color:#0D9488;">SAFE TO SHARE</span>
+               ${projUnlockClock ? `<span class="badge badge-warn" style="font-size:0.78rem;">🔓 Unlocks ${esc(projUnlockClock)}</span>` : ''}
+             </div>
            </div>
          </div>
-         <iframe src="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/embed?start=false&amp;loop=false&amp;delayms=3000" title="${esc(ses.code)} Google Slides" style="width:100%;aspect-ratio:16/9;min-height:68vh;border:0;border-radius:10px;background:#0F172A;display:block;" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+         <button class="btn ghost" style="padding:6px 10px;" onclick="window.AIS.toggleUiFlag('showBoardQr')">Hide QR ✕</button>
        </div>`
     : '';
 
   return `
-    <div class="card" style="padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-      <div style="display:flex;align-items:center;gap:14px;">
-        <img src="${qrSrc}" alt="Scan to sign in at ${esc(host)}" width="68" height="68" style="border-radius:10px;border:2px solid var(--bdr);padding:3px;background:#fff;" onerror="this.style.display='none'">
-        <div>
-          <div class="kicker">SCAN QR TO SIGN IN &bull; ${esc(CURRICULUM.courseCode || state.activeCourse || '')} &bull; ${esc(room.sessionCode || ses.code)}</div>
-          <div style="font-size:1.45rem;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span>${esc(host)}</span>
-            <span class="badge badge-info" style="font-size:0.86rem;padding:4px 10px;">${isTempProj ? `TEMP ROOM: ${esc(room.roomCode)}` : esc(room.cohortName || CURRICULUM.courseCode || 'Live Class')}</span>
-            <span class="badge badge-ok" style="font-size:0.86rem;padding:4px 10px;">● ${onlineList.length} Online</span>
-            <span class="badge badge-ok" style="font-size:0.78rem;padding:4px 8px;background:#0D9488;color:#fff;border-color:#0D9488;">SAFE TO SHARE</span>
-            ${projUnlockClock ? `<span class="badge badge-warn" style="font-size:0.82rem;padding:4px 10px;">🔓 Unlocks ${esc(projUnlockClock)}</span>` : ''}
-          </div>
-        </div>
-      </div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        ${
-          hasSlides
-            ? `<button class="btn ${boardMode === 'SLIDES' ? 'ok' : 'ghost'}" style="padding:7px 11px;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>
-               <button class="btn ${boardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="padding:7px 11px;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Live Board</button>`
-            : ''
-        }
-        <button class="btn ghost" style="padding:7px 11px;" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Phone Remote</button>
-        <button class="btn ghost" style="padding:7px 11px;" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full Console</button>
-      </div>
-    </div>
+    ${toolbarHtml}
+    ${qrDrawerHtml}
     ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : room.liveCollab?.active ? renderProjectorCollabStageHtml(state) : showSlides ? slidesStageHtml : stageBody}
   `;
 }

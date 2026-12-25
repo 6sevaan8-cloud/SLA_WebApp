@@ -6,7 +6,7 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=45';
+} from './course-loader.js?v=46';
 
 function esc(s) {
   return String(s ?? '')
