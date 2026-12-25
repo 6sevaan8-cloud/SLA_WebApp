@@ -6,7 +6,7 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=44';
+} from './course-loader.js?v=45';
 
 function esc(s) {
   return String(s ?? '')
@@ -1167,6 +1167,49 @@ function renderProjectGuideCardHtml(state, courseCode) {
   `;
 }
 
+function renderWeeklyHomeworkCardHtml(state, cur) {
+  const sessions = Array.isArray(cur?.sessions) ? cur.sessions : [];
+  if (!sessions.length) return '';
+  const doneArr = Array.isArray(state.userProfile?.completedSessions) ? state.userProfile.completedSessions : [];
+  const maxUnlocked = state.isTeacher
+    ? sessions.length - 1
+    : Math.max(0, typeof state.corridorDoc?.maxUnlockedIdx === 'number' ? state.corridorDoc.maxUnlockedIdx : 0);
+  const shown = sessions.filter((_, idx) => idx <= maxUnlocked);
+  return `
+    <div class="card accent-cyan">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+        <div>
+          <div class="kicker" style="color:var(--cyan);">📝 WEEKLY HOMEWORK &amp; APPLIED EXIT TASKS</div>
+          <h2 style="margin:2px 0 0;font-size:1.15rem;">Your Unlocked Lesson Tasks (${shown.length} / ${sessions.length})</h2>
+        </div>
+        <span class="badge badge-info">${esc(cur.courseCode || state.activeCourse || '')}</span>
+      </div>
+      <div class="grid-2" style="gap:10px;">
+        ${shown
+          .map((s) => {
+            const idx = sessions.indexOf(s);
+            const del = s.deliverable || {};
+            const isDone = doneArr.includes(s.code);
+            return `
+              <div class="mini-card" style="background:#fff;border-top:4px solid ${isDone ? 'var(--ok)' : 'var(--cyan)'};">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+                  <strong>${esc(s.code)} &mdash; ${esc(del.title || s.title)}</strong>
+                  <span class="badge ${isDone ? 'badge-ok' : 'badge-info'}">${isDone ? '✅ Done' : 'Task'}</span>
+                </div>
+                <p style="margin:4px 0 6px;font-size:0.86rem;color:var(--muted);">${esc(del.prompt || '')}</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span style="font-size:0.78rem;color:#334155;"><strong>Rule:</strong> ${esc(del.formatRule || 'Blank A4 paper')}</span>
+                  <button type="button" class="btn cyan" style="padding:4px 10px;font-size:0.78rem;" onclick="window.AIS.selectSession(${idx});window.AIS.switchMainTab('SHIFT');window.AIS.goPhase('DELIVERABLE')">Open Task →</button>
+                </div>
+              </div>
+            `;
+          })
+          .join('')}
+      </div>
+    </div>
+  `;
+}
+
 export function renderProjectStudioHtml(state) {
   const proj = state.activeProject;
   const isTeacher = state.isTeacher;
@@ -1221,6 +1264,7 @@ export function renderProjectStudioHtml(state) {
           20 Marks (100% Practical: 0T / 20P) &bull; ${isHse ? 'Audit Riyadh Hub Zones A–D, score 5×5 risks, build 5 slides, and defend to the CEO.' : 'Pick 1 case, build 4 parts, talk for 5 minutes.'}
         </p>
       </div>
+      ${renderWeeklyHomeworkCardHtml(state, CURRICULUM)}
       ${renderProjectGuideCardHtml(state, courseCode)}
       ${teacherOverviewHtml}
       <div class="grid-2">
@@ -1281,6 +1325,7 @@ export function renderProjectStudioHtml(state) {
 
   return `
     ${teacherOverviewHtml}
+    ${renderWeeklyHomeworkCardHtml(state, CURRICULUM)}
     <div class="card hero">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
         <div>

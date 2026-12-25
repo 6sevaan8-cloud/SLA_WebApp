@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=44';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=44';
+import { getCurriculum } from './course-loader.js?v=45';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=45';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -348,9 +348,30 @@ export function renderTeacherCommandPanelHtml(state, ses) {
   `;
 }
 
+function renderGlobalEyesUpCardHtml(ses, stepLabel) {
+  return `
+    <div class="card" style="background:linear-gradient(135deg,#0F172A,#0C4A6E);color:#fff;text-align:center;padding:34px 20px;border:3px solid #38BDF8;">
+      <div style="font-size:2.4rem;margin-bottom:6px;">👀</div>
+      <div class="kicker" style="color:#7DD3FC;">${esc(ses.code)} &bull; ${esc(stepLabel)}</div>
+      <h2 style="margin:6px 0 8px;font-size:1.55rem;color:#fff;">Eyes Up on the Smartboard</h2>
+      <p style="margin:0 auto 14px;max-width:460px;font-size:0.96rem;color:#E0F2FE;line-height:1.5;">
+        <strong>${esc(ses.title)}</strong><br>
+        Listen and watch the big screen. Your phone will unlock automatically for the next activity!
+      </p>
+      <button type="button" class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,0.4);" onclick="window.AIS.openGlossaryModal()">🌐 Key Words (عربي)</button>
+    </div>
+  `;
+}
+
+function isRoomAutoUnlockedLocal(roomDoc) {
+  if (!roomDoc?.autoUnlockAt) return false;
+  const t = Date.parse(roomDoc.autoUnlockAt);
+  return Number.isFinite(t) && Date.now() >= t;
+}
+
 /**
  * STEP 1: Calm Smartphone Warm-Up First + Collapsible Extra Study Notes/Audio/Video
- * (Since the teacher's Smartboard PowerPoint already displays Audio, Videos & Slides!)
+ * (Since the teacher's Smartboard PowerPoint / Google Slides already displays Audio, Videos & Slides!)
  */
 export function renderPhase1BriefingHtml(state, ses) {
   const sc = ses.code;
@@ -358,6 +379,25 @@ export function renderPhase1BriefingHtml(state, ses) {
   const showAr = !!state.localUi['ar_' + sc];
   const showNotes = state.isTeacher || !!state.localUi['notes_' + sc];
   const lab = ses.stage1.lab;
+
+  if (!state.isTeacher && state.roomDoc?.eyesUpLocked && !state.roomDoc?.liveMixer?.active && !state.roomDoc?.liveCollab?.active) {
+    return renderGlobalEyesUpCardHtml(ses, 'STEP 1 • SMARTBOARD TEACHING');
+  }
+
+  const canSeeSlidesOnPhone =
+    !!ses.googleSlidesId &&
+    (state.isTeacher || !!state.roomDoc?.showSlidesOnStudentPhones || !state.roomDoc || isRoomAutoUnlockedLocal(state.roomDoc));
+  const studentSlidesDrawerHtml = canSeeSlidesOnPhone
+    ? `<details class="card" style="padding:12px 14px;border-left:4px solid #0D9488;">
+         <summary style="cursor:pointer;font-weight:800;color:#0F172A;display:flex;justify-content:space-between;align-items:center;">
+           <span>📽️ Review Lesson Slides (${esc(ses.code)} &mdash; Google Slides)</span>
+           <a href="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/preview" target="_blank" rel="noopener" style="font-size:0.78rem;color:#0369A1;text-decoration:none;" onclick="event.stopPropagation()">Full Screen ↗</a>
+         </summary>
+         <div style="margin-top:10px;">
+           <iframe src="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/embed?start=false&amp;loop=false&amp;delayms=3000" title="${esc(ses.code)} Lesson Slides" style="width:100%;aspect-ratio:16/9;min-height:240px;border:0;border-radius:10px;background:#0F172A;" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true" loading="lazy"></iframe>
+         </div>
+       </details>`
+    : '';
 
   const videosHtml =
     ses.videos && ses.videos.length
@@ -1471,6 +1511,8 @@ export function renderPhase1BriefingHtml(state, ses) {
         : ''
     }
 
+    ${studentSlidesDrawerHtml}
+
     ${focusSectionHtml}
 
     ${isTeacherPushedFocus ? '' : `${labHtml}\n\n    ${extraStudyHtml}`}
@@ -1493,6 +1535,9 @@ export function renderPhase1BriefingHtml(state, ses) {
  * STEP 2: 100-Truck AI Test (Clean A2-B1 Controls & Clear Visual Feedback)
  */
 export function renderPhase2SimulatorHtml(state, ses) {
+  if (!state.isTeacher && state.roomDoc?.eyesUpLocked && !state.roomDoc?.liveMixer?.active && !state.roomDoc?.liveCollab?.active) {
+    return renderGlobalEyesUpCardHtml(ses, 'STEP 2 • SMARTBOARD FOCUS');
+  }
   const sc = ses.code;
   const sim = ses.aiSim;
   const picks = state.simChoices[sc] || [0, 0, 0];
@@ -2127,6 +2172,9 @@ export function renderPhase3JigsawHtml(state, ses) {
  * Eliminates mandatory 40-word phone keyboard fatigue for A2-B1 learners!
  */
 export function renderPhase4DeliverableHtml(state, ses) {
+  if (!state.isTeacher && state.roomDoc?.eyesUpLocked && !state.roomDoc?.liveMixer?.active && !state.roomDoc?.liveCollab?.active) {
+    return renderGlobalEyesUpCardHtml(ses, 'STEP 4 • SMARTBOARD FOCUS');
+  }
   const sc = ses.code;
   const bp = ses.deliverable;
   const draft = state.ticketDrafts[sc] || '';

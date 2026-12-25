@@ -1675,7 +1675,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1WFn0KZM2yrIMADANgPO3lBLyZaBwbGtC5scn58Ztwgk"
     },
     {
       "index": 1,
@@ -2134,7 +2135,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1xz63PjDJ-qrSdbxIavGnPrZZaWMjGFW3YpC2YTW-OU8"
     },
     {
       "index": 2,
@@ -2568,7 +2570,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1A5a348Fcqvpz6euf7G2zsXowph59_x0BDKWsKrMhE9Y"
     },
     {
       "index": 3,
@@ -3026,7 +3029,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "12wWNS2XPdnTttejMmyzTs5ipRfzz0ZH1cF0SCGaz3iE"
     },
     {
       "index": 4,
@@ -3465,7 +3469,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1eh7La25RPeplQZ9z5oFEGH5WkYcSkrII1j6QjQ742DE"
     },
     {
       "index": 5,
@@ -3923,7 +3928,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1E8aiMQMWgCtGQsO3cIfVERcyd18zErZaYznXaXmJyj4"
     },
     {
       "index": 6,
@@ -4387,7 +4393,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1knEvZuJWC_xCjudjfdL_0MDwOvKEq-W5WM03eWrpo7o"
     },
     {
       "index": 7,
@@ -4825,7 +4832,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1oVE3iXo5rUkCDBd7pX11cGWQ9sq2bofDZsmTGK84qcU"
     },
     {
       "index": 8,
@@ -5287,7 +5295,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1ZWjtJqk5QRGhir_Zo85MOoQPHMujVx-errtcKik-WN8"
     },
     {
       "index": 9,
@@ -5751,7 +5760,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "1DxQCieNjhzTNIgWTuiLiTq6oJVicCHtF3XjNfOWvPKM"
     },
     {
       "index": 10,
@@ -6214,7 +6224,8 @@ export const CURRICULUM = {
         "Find someone who can explain why a near-miss matters.",
         "Find someone who knows the difference between a hazard and a risk.",
         "Find someone who can name 3 types of warehouse PPE."
-      ]
+      ],
+      "googleSlidesId": "16F_DdQpkW-_-htVBcQAPQHbqh2PXuR4xNYGKPIBnwGk"
     }
   ]
 };

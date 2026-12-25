@@ -1,5 +1,5 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=44';
-import { esc } from './views-shift.js?v=44';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=45';
+import { esc } from './views-shift.js?v=45';
 
 /**
  * Small-Class / Extra Time Toolkit (1–3 students or extra minutes)

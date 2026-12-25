@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=44';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=45';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=44';
+} from './course-loader.js?v=45';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=44';
+} from './views-home.js?v=45';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=44';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=44';
-import { renderAdminPanelHtml } from './views-admin.js?v=44';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=44';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=44';
+} from './views-roster.js?v=45';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=45';
+import { renderAdminPanelHtml } from './views-admin.js?v=45';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=45';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=45';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=44';
+} from './mixer-engine.js?v=45';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=44';
+} from './firebase-config.js?v=45';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=44';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=44';
+} from './views-shift.js?v=45';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=45';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=44';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=44';
+} from './views-extra-time.js?v=45';
+import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=45';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=44';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=44';
+} from './collab-engine.js?v=45';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=45';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -336,6 +336,7 @@ const state = {
   deliverablesList: [],
   showRosterDrawer: true,
   teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'FULL', // 'FULL' | 'MOBILE' | 'PROJECTOR'
+  studentPreviewMode: false,
   remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC' | 'EXTRA'
   extraTimeSubTab: 'QUESTIONS', // 'QUESTIONS' | 'ROLEPLAY' | 'SPOT_LIES' | 'WYR' | 'BUILD'
   localProjectedExtraTime: null,
@@ -3612,6 +3613,40 @@ window.AIS = {
     });
   },
 
+  async toggleGlobalEyesUp() {
+    if (!state.isTeacher || !state.roomDoc) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      eyesUpLocked: !state.roomDoc.eyesUpLocked,
+      updatedAt: new Date().toISOString()
+    });
+  },
+
+  async setBoardMode(mode) {
+    if (!state.isTeacher || !state.roomDoc) return;
+    const clean = mode === 'STAGE' ? 'STAGE' : 'SLIDES';
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      boardMode: clean,
+      updatedAt: new Date().toISOString()
+    });
+  },
+
+  async toggleStudentSlides() {
+    if (!state.isTeacher || !state.roomDoc) return;
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+      showSlidesOnStudentPhones: !state.roomDoc.showSlidesOnStudentPhones,
+      updatedAt: new Date().toISOString()
+    });
+  },
+
+  toggleStudentPreview() {
+    if (!state.isTeacher) return;
+    state.studentPreviewMode = !state.studentPreviewMode;
+    if (state.studentPreviewMode && (state.mainTab === 'COHORTS' || state.mainTab === 'PAPER' || state.mainTab === 'EXTRA_TIME')) {
+      state.mainTab = 'SHIFT';
+    }
+    renderApp();
+  },
+
   async broadcastWorkplaceTwist() {
     if (!state.isTeacher || !state.roomDoc) return;
     const ses = getCur().sessions[state.sessionIdx];
@@ -6291,32 +6326,37 @@ function render() {
         </select>`
       : '';
 
-  const studentStrictlyLocked = !state.isTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
+  const effectiveTeacher = state.isTeacher && !state.studentPreviewMode;
+  const viewState = state.studentPreviewMode ? { ...state, isTeacher: false } : state;
+  const studentStrictlyLocked = !effectiveTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
   if (topNav) {
     topNav.innerHTML = `
       ${
         studentStrictlyLocked
           ? `<span class="badge badge-ok" style="padding:5px 10px;">● Live with Teacher${state.roomDoc.cohortName ? ` • ${esc(state.roomDoc.cohortName)}` : ''}</span>`
           : `<div class="nav-tabs">
-              <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Lessons</button>
-              <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Study</button>
-              <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">🏗️ Project</button>
+              <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Live Class</button>
+              <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Midterm &amp; Final</button>
+              <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">📝 Homework &amp; Project</button>
               <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
-              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'PAPER' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PAPER')">📝 Paper Work</button>` : ''}
-              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'EXTRA_TIME' ? 'active' : ''}" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>` : ''}
-              ${state.isTeacher ? `<button class="nav-tab ${state.mainTab === 'COHORTS' ? 'active' : ''}" onclick="window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>` : ''}
+              ${effectiveTeacher ? `<button class="nav-tab ${state.mainTab === 'PAPER' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PAPER')">📋 Paper Work</button>` : ''}
+              ${effectiveTeacher ? `<button class="nav-tab ${state.mainTab === 'EXTRA_TIME' ? 'active' : ''}" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>` : ''}
+              ${effectiveTeacher ? `<button class="nav-tab ${state.mainTab === 'COHORTS' ? 'active' : ''}" onclick="window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>` : ''}
             </div>`
       }
       <div class="top-actions">
-        ${cohortSwitchHtml}
+        ${effectiveTeacher ? cohortSwitchHtml : ''}
         ${
           state.isTeacher
-            ? `<button class="icon-btn" style="${state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}" onclick="window.AIS.setTeacherViewMode('MOBILE')">📱 Remote</button>
-               <button class="icon-btn" style="${state.teacherViewMode === 'PROJECTOR' ? 'background:var(--ok);border-color:var(--ok);' : ''}" onclick="window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Board</button>
-               <button class="icon-btn" style="${state.teacherViewMode === 'FULL' ? 'background:rgba(255,255,255,0.28);' : ''}" onclick="window.AIS.setTeacherViewMode('FULL')">💻 Full</button>`
+            ? `<div style="display:inline-flex;gap:3px;padding:2px;border-radius:8px;background:rgba(255,255,255,0.1);align-items:center;">
+                 ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);padding:4px 8px;font-size:0.76rem;" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
+                 <button class="icon-btn" style="${!state.studentPreviewMode && state.teacherViewMode === 'MOBILE' ? 'background:var(--cyan);border-color:var(--cyan);' : ''}padding:4px 8px;font-size:0.76rem;" onclick="if(window.AIS.toggleStudentPreview&&${state.studentPreviewMode})window.AIS.toggleStudentPreview();window.AIS.setTeacherViewMode('MOBILE')">📱 Remote</button>
+                 <button class="icon-btn" style="${!state.studentPreviewMode && state.teacherViewMode === 'PROJECTOR' ? 'background:var(--ok);border-color:var(--ok);' : ''}padding:4px 8px;font-size:0.76rem;" onclick="if(window.AIS.toggleStudentPreview&&${state.studentPreviewMode})window.AIS.toggleStudentPreview();window.AIS.setTeacherViewMode('PROJECTOR')">🖥️ Board</button>
+                 <button class="icon-btn" style="${!state.studentPreviewMode && state.teacherViewMode === 'FULL' ? 'background:rgba(255,255,255,0.28);' : ''}padding:4px 8px;font-size:0.76rem;" onclick="if(window.AIS.toggleStudentPreview&&${state.studentPreviewMode})window.AIS.toggleStudentPreview();window.AIS.setTeacherViewMode('FULL')">💻 Full</button>
+                 <button class="icon-btn" style="${state.studentPreviewMode ? 'background:#0D9488;border-color:#0D9488;' : ''}padding:4px 8px;font-size:0.76rem;" onclick="window.AIS.toggleStudentPreview()" title="Preview exact Student Portal">${state.studentPreviewMode ? '← Teacher' : '🎓 Student'}</button>
+               </div>`
             : ''
         }
-        ${state.isAdmin ? `<button class="icon-btn" style="background:var(--purple);border-color:var(--purple);" onclick="window.AIS.openAdminPanel()">⚙️ Admin</button>` : ''}
         <span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${esc(myDisplay)}</span>
         <button class="icon-btn" onclick="window.AIS.openGlossaryModal()" title="Key Words & Arabic">🌐 عربي</button>
         <button class="icon-btn" onclick="window.AIS.toggleSoundBtn()" title="Sound">${isSoundEnabled() ? '🔊' : '🔇'}</button>
@@ -6358,43 +6398,50 @@ function render() {
     }
   }
 
-  if (state.mainTab === 'SHIFT' && state.isTeacher && state.teacherViewMode === 'MOBILE') {
+  if (state.mainTab === 'SHIFT' && effectiveTeacher && state.teacherViewMode === 'MOBILE') {
     state.activeGlossary = getCur()?.glossary || [];
     root.innerHTML = renderMobileRemoteHtml(state, ses);
     return;
   }
 
-  if (state.mainTab === 'SHIFT' && state.isTeacher && state.teacherViewMode === 'PROJECTOR') {
+  if (state.mainTab === 'SHIFT' && effectiveTeacher && state.teacherViewMode === 'PROJECTOR') {
     root.innerHTML = renderProjectorViewHtml(state, ses);
     return;
   }
 
+  const previewBannerHtml = state.studentPreviewMode
+    ? `<div class="card no-print" style="background:#0F172A;color:#fff;padding:10px 14px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;border:2px solid #0D9488;">
+         <span><strong>🎓 Student Portal Preview</strong> &mdash; Seeing the exact view your students see.</span>
+         <button class="btn ok" style="padding:5px 12px;font-size:0.8rem;" onclick="window.AIS.toggleStudentPreview()">← Return to Teacher View</button>
+       </div>`
+    : '';
+
   if (state.mainTab === 'STUDY') {
-    root.innerHTML = renderStudyHubHtml(state);
+    root.innerHTML = previewBannerHtml + renderStudyHubHtml(viewState);
     return;
   }
 
   if (state.mainTab === 'PROJECT') {
-    root.innerHTML = renderProjectStudioHtml(state);
+    root.innerHTML = previewBannerHtml + renderProjectStudioHtml(viewState);
     return;
   }
 
   if (state.mainTab === 'ARCADE') {
-    root.innerHTML = renderArcadeHtml(state);
+    root.innerHTML = previewBannerHtml + renderArcadeHtml(viewState);
     return;
   }
 
-  if (state.mainTab === 'COHORTS' && state.isTeacher) {
+  if (state.mainTab === 'COHORTS' && effectiveTeacher) {
     root.innerHTML = renderRosterManagerHtml(state);
     return;
   }
 
-  if (state.mainTab === 'PAPER' && state.isTeacher) {
+  if (state.mainTab === 'PAPER' && effectiveTeacher) {
     root.innerHTML = renderTeacherPaperHubHtml(state, ses);
     return;
   }
 
-  if (state.mainTab === 'EXTRA_TIME' && state.isTeacher) {
+  if (state.mainTab === 'EXTRA_TIME' && effectiveTeacher) {
     const localBoardOverlay =
       !state.roomDoc?.isOpen && state.localProjectedExtraTime?.active
         ? `<div class="et-local-overlay">${renderExtraTimeBoardCardHtml(state.localProjectedExtraTime, true)}</div>`
