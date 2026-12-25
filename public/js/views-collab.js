@@ -6,8 +6,8 @@
  *   3. Teacher Phone Remote (bold 3px solid #0F172A "STUDENT SCREEN RIGHT NOW" preview + private controls outside!)
  */
 
-import { esc } from './views-shift.js?v=46';
-import { buildCollabPresets } from './collab-engine.js?v=46';
+import { esc } from './views-shift.js?v=47';
+import { buildCollabPresets } from './collab-engine.js?v=47';
 
 const PILL_PALETTES = [
   { bg: '#E0F2FE', fg: '#0C4A6E', bd: '#7DD3FC' },
@@ -337,7 +337,7 @@ export function renderTeacherCollabRemoteCardHtml(state, ses) {
   return `
     <div class="card accent-cyan" style="padding:12px 14px;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-        <span class="kicker" style="color:#0369A1;">🗣️ LIVE COLLAB BOARD (ANYTIME)</span>
+        <span class="kicker" style="color:#0369A1;">🗣️ LIVE POLL &amp; BOARD (ANYTIME)</span>
         <div style="display:flex;gap:5px;align-items:center;">
           ${lc.active ? `<span class="badge ${syncAgeSec > 8 ? 'badge-warn' : 'badge-ok'}" style="font-size:0.68rem;">${syncAgeSec > 8 ? '⏳ Syncing' : '🟢 Sync Live'}</span>` : ''}
           ${lc.active ? `<button class="btn err" style="padding:4px 9px;font-size:0.74rem;" onclick="window.AIS.stopLiveCollab()">⏹ Stop</button>` : ''}

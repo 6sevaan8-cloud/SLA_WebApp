@@ -6,7 +6,8 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=46';
+} from './course-loader.js?v=47';
+import { renderArcadeHtml } from './views-shift.js?v=47';
 
 function esc(s) {
   return String(s ?? '')
@@ -102,6 +103,7 @@ function renderStudySubTabBar(activeTab, state = null) {
     ['EXAM', '📚 Study &amp; 150Q'],
     ['UNLIMITED', '🎲 Unlimited Practice'],
     ['MOCK', '📝 Online Mock Exam'],
+    ['GAMES', '🎮 Games'],
     ['RECORD', '📓 My Record']
   ];
   return tabs
@@ -414,6 +416,19 @@ export function renderStudyHubHtml(state) {
 
   if (subTab === 'UNLIMITED') return renderUnlimitedPracticeHtml(state, courseCode);
   if (subTab === 'MOCK') return renderOnlineMockExamHtml(state, courseCode);
+  if (subTab === 'GAMES') {
+    return `
+      <div class="card hero" style="padding:14px 18px;margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <h1 style="margin:0;font-size:1.3rem;">🎮 Games (${esc(courseCode)})</h1>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${renderStudySubTabBar('GAMES', state)}
+          </div>
+        </div>
+      </div>
+      ${renderArcadeHtml(state)}
+    `;
+  }
 
   // Private Work & Attempts Record Tab (NEVER cleared by teacher live class resets!)
   if (subTab === 'RECORD') {

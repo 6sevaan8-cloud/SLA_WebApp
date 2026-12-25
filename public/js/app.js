@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=46';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=47';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=46';
+} from './course-loader.js?v=47';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=46';
+} from './views-home.js?v=47';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=46';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=46';
-import { renderAdminPanelHtml } from './views-admin.js?v=46';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=46';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=46';
+} from './views-roster.js?v=47';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=47';
+import { renderAdminPanelHtml } from './views-admin.js?v=47';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=47';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=47';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=46';
+} from './mixer-engine.js?v=47';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=46';
+} from './firebase-config.js?v=47';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=46';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=46';
+} from './views-shift.js?v=47';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=47';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=46';
-import { renderMobileRemoteHtml, renderProjectorViewHtml } from './views-teacher-mobile.js?v=46';
+} from './views-extra-time.js?v=47';
+import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=47';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=46';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=46';
+} from './collab-engine.js?v=47';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=47';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -335,7 +335,8 @@ const state = {
   myPod: null,
   deliverablesList: [],
   showRosterDrawer: true,
-  teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'PROJECTOR', // 'FULL' | 'MOBILE' | 'PROJECTOR'
+  teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'PROJECTOR', // 'MOBILE' | 'PROJECTOR'
+  localBoardMode: 'SLIDES',
   studentPreviewMode: false,
   remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC' | 'EXTRA'
   extraTimeSubTab: 'QUESTIONS', // 'QUESTIONS' | 'ROLEPLAY' | 'SPOT_LIES' | 'WYR' | 'BUILD'
@@ -3196,6 +3197,7 @@ window.AIS = {
       }
     }
     state.sessionIdx = idx;
+    state.localBoardMode = 'SLIDES';
     if (state.activeCourse) {
       state.sessionIdxByCourse = { ...(state.sessionIdxByCourse || {}), [state.activeCourse]: idx };
     }
@@ -3362,10 +3364,8 @@ window.AIS = {
 
   setTeacherViewMode(mode) {
     state.studentPreviewMode = false;
-    state.teacherViewMode = mode;
-    if (mode === 'MOBILE' || mode === 'PROJECTOR') {
-      state.mainTab = 'SHIFT';
-    }
+    state.teacherViewMode = mode === 'MOBILE' ? 'MOBILE' : 'PROJECTOR';
+    state.mainTab = 'SHIFT';
     render();
   },
 
@@ -3631,12 +3631,25 @@ window.AIS = {
   },
 
   async setBoardMode(mode) {
-    if (!state.isTeacher || !state.roomDoc) return;
-    const clean = mode === 'STAGE' ? 'STAGE' : 'SLIDES';
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
-      boardMode: clean,
-      updatedAt: new Date().toISOString()
-    });
+    const allowed = ['SLIDES', 'VIDEO_0', 'VIDEO_1', 'AUDIO', 'STAGE'];
+    const clean = allowed.includes(mode) ? mode : 'SLIDES';
+    state.localBoardMode = clean;
+    if (state.isTeacher && state.roomDoc) {
+      await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+        boardMode: clean,
+        updatedAt: new Date().toISOString()
+      });
+    }
+    render();
+  },
+
+  toggleSmartboardFullscreen() {
+    if (document.fullscreenElement) {
+      document.exitFullscreen?.();
+      return;
+    }
+    const el = document.getElementById('smartboardStage');
+    if (el?.requestFullscreen) el.requestFullscreen();
   },
 
   async toggleStudentSlides() {
@@ -5899,31 +5912,12 @@ function renderTopbarBrandHtml(curCourseMeta) {
     `;
   }
 
-  const baseSelectCourses = state.isAdmin
-    ? SLA_COURSES
-    : state.isTeacher
-    ? SLA_COURSES.filter((c) => (state.teacherCourses || []).includes(c.code))
-    : state.studentEnrollments?.length
-    ? SLA_COURSES.filter((c) => state.studentEnrollments.some((e) => e.courseCode === c.code))
-    : [curCourseMeta];
-  const allowedSelectCourses = baseSelectCourses.some((c) => c.code === curCourseMeta.code)
-    ? baseSelectCourses
-    : [curCourseMeta, ...baseSelectCourses];
-
   return `
     <div class="course-nav-cluster">
       <button type="button" class="course-home-btn" onclick="window.AIS.goHome()" title="All Courses">
         ← Courses
       </button>
-      <select class="course-select-topbar" aria-label="Switch SLA Course" onchange="window.AIS.selectCourse(this.value)">
-        ${[...allowedSelectCourses]
-          .sort((a, b) => a.code.localeCompare(b.code))
-          .map(
-            (c) =>
-              `<option value="${esc(c.code)}" ${curCourseMeta.code === c.code ? 'selected' : ''}>${c.icon} ${esc(c.code)} — ${esc(c.title)}${c.active ? '' : ' (Soon)'}</option>`
-          )
-          .join('')}
-      </select>
+      <span class="badge badge-info" style="font-size:0.8rem;padding:4px 9px;background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${curCourseMeta.icon} ${esc(curCourseMeta.code)}</span>
     </div>
   `;
 }
@@ -6069,6 +6063,9 @@ function renderAuthGateHtml(courseMeta) {
 }
 
 function render() {
+  if (typeof document !== 'undefined' && document.body?.classList) {
+    document.body.classList.remove('smartboard-fullbleed');
+  }
   const root = document.getElementById('appMount');
   const topNav = document.getElementById('topNavMount');
   const corridorMount = document.getElementById('corridorMount');
@@ -6337,6 +6334,17 @@ function render() {
 
   const effectiveTeacher = state.isTeacher && !state.studentPreviewMode;
   const viewState = state.studentPreviewMode ? { ...state, isTeacher: false } : state;
+  const isSmartboardActive =
+    !state.adminViewOpen &&
+    !state.extraStudyOpen &&
+    !!state.activeCourse &&
+    !!state.user &&
+    state.mainTab === 'SHIFT' &&
+    effectiveTeacher &&
+    state.teacherViewMode === 'PROJECTOR';
+  if (typeof document !== 'undefined' && document.body?.classList) {
+    document.body.classList.toggle('smartboard-fullbleed', isSmartboardActive);
+  }
   const studentStrictlyLocked = !effectiveTeacher && !!state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false;
   const hideTopNavTabs =
     studentStrictlyLocked ||
@@ -6350,18 +6358,14 @@ function render() {
             ? ''
             : !effectiveTeacher
               ? `<div class="nav-tabs">
-                  <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Live Class</button>
+                  <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 In Class</button>
                   <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">📝 Homework &amp; Project</button>
-                  <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Midterm &amp; Final</button>
-                  <button class="nav-tab ${state.mainTab === 'ARCADE' ? 'active' : ''}" onclick="window.AIS.switchMainTab('ARCADE')">🎮 Games</button>
+                  <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Exam Practice</button>
                 </div>`
               : `<div class="nav-tabs">
-                  <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 Live Class</button>
-                  <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Midterm &amp; Final</button>
+                  <button class="nav-tab ${state.mainTab === 'SHIFT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('SHIFT')">🏫 In Class</button>
+                  <button class="nav-tab ${state.mainTab === 'STUDY' ? 'active' : ''}" onclick="window.AIS.switchMainTab('STUDY')">📚 Exam Practice</button>
                   <button class="nav-tab ${state.mainTab === 'PROJECT' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PROJECT')">📝 Homework &amp; Project</button>
-                  <button class="nav-tab ${state.mainTab === 'PAPER' ? 'active' : ''}" onclick="window.AIS.switchMainTab('PAPER')">📋 Paper Work</button>
-                  <button class="nav-tab ${state.mainTab === 'EXTRA_TIME' ? 'active' : ''}" onclick="window.AIS.switchMainTab('EXTRA_TIME')">☕ Extra Time</button>
-                  <button class="nav-tab ${state.mainTab === 'COHORTS' ? 'active' : ''}" onclick="window.AIS.switchMainTab('COHORTS')">👥 Cohorts</button>
                 </div>`
       }
       <div class="top-actions">
@@ -6376,9 +6380,18 @@ function render() {
             : `<span class="badge badge-info" style="background:rgba(56,189,248,0.18);color:#E0F2FE;border-color:rgba(56,189,248,0.35);">${esc(myDisplay)}</span>`
         }
         <details class="tools-menu">
-          <summary class="icon-btn" style="padding:5px 10px;font-size:0.78rem;">🛠️ Tools ▾</summary>
+          <summary class="icon-btn" style="padding:5px 10px;font-size:0.78rem;">☰ Menu</summary>
           <div class="tools-menu-panel">
             ${state.isTeacher ? `<div style="padding:4px 10px;font-size:0.74rem;color:#94A3B8;font-weight:700;">${esc(myDisplay)}</div>` : ''}
+            ${
+              state.isTeacher
+                ? `<button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.setTeacherViewMode('${state.teacherViewMode === 'MOBILE' ? 'PROJECTOR' : 'MOBILE'}')"><span>${state.teacherViewMode === 'MOBILE' ? '🖥️ Smartboard' : '📱 Phone Control'}</span></button>
+                   <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('COHORTS')"><span>👥 Class List</span></button>
+                   <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('PAPER')"><span>📋 Printable Sheets</span></button>
+                   <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.switchMainTab('EXTRA_TIME')"><span>☕ Bonus Activities</span></button>
+                   <div style="border-top:1px solid #334155;margin:4px 0;"></div>`
+                : ''
+            }
             <button type="button" class="tools-menu-item" onclick="this.closest('details').open=false;window.AIS.openGlossaryModal()"><span>🌐 Key Words (عربي)</span></button>
             <button type="button" class="tools-menu-item" onclick="window.AIS.toggleSoundBtn()"><span>${isSoundEnabled() ? '🔊 Sound: ON' : '🔇 Sound: OFF'}</span></button>
             <div style="display:flex;gap:6px;padding:4px 8px;">
@@ -6411,7 +6424,16 @@ function render() {
   }
 
   if (state.mainTab === 'SHIFT' && effectiveTeacher && state.teacherViewMode === 'PROJECTOR') {
-    root.innerHTML = renderProjectorViewHtml(state, ses);
+    const existingStage = root.querySelector('#smartboardStage');
+    const slidesId = String(ses.googleSlidesId || '');
+    if (existingStage && existingStage.getAttribute('data-slides-id') === slidesId) {
+      const barMount = root.querySelector('#smartboardBarMount');
+      const ovMount = root.querySelector('#smartboardOverlayMount');
+      if (barMount) barMount.innerHTML = renderProjectorBarHtml(state, ses);
+      if (ovMount) ovMount.innerHTML = renderProjectorOverlayHtml(state, ses);
+    } else {
+      root.innerHTML = renderProjectorViewHtml(state, ses);
+    }
     return;
   }
 

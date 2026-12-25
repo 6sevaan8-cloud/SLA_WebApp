@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=46';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=46';
+import { getCurriculum } from './course-loader.js?v=47';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=47';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -74,14 +74,12 @@ export const SHIFT_PHASES = [
 ];
 
 export function getShiftPhases() {
-  const cur = getCurriculum();
-  const simLabel = cur?.simTabLabel || ((cur?.courseCode || 'AIS215') === 'AIS215' ? '2. 100-Truck Test' : '2. Quick Check');
   return [
-    { id: 'BRIEFING', num: 1, label: '1. Warm-Up' },
-    { id: 'SIMULATOR', num: 2, label: simLabel },
-    { id: 'JIGSAW', num: 3, label: '3. Team Card' },
-    { id: 'DELIVERABLE', num: 4, label: '4. Exit Check' },
-    { id: 'ARENA', num: 5, label: '5. 10-Round Game' }
+    { id: 'BRIEFING', num: 1, label: '1. Key Points' },
+    { id: 'SIMULATOR', num: 2, label: '2. Practice' },
+    { id: 'JIGSAW', num: 3, label: '3. Group Task' },
+    { id: 'DELIVERABLE', num: 4, label: '4. Short Check' },
+    { id: 'ARENA', num: 5, label: '5. Class Quiz' }
   ];
 }
 
@@ -353,7 +351,7 @@ function renderGlobalEyesUpCardHtml(ses, stepLabel) {
     <div class="card" style="background:linear-gradient(135deg,#0F172A,#0C4A6E);color:#fff;text-align:center;padding:34px 20px;border:3px solid #38BDF8;">
       <div style="font-size:2.4rem;margin-bottom:6px;">👀</div>
       <div class="kicker" style="color:#7DD3FC;">${esc(ses.code)} &bull; ${esc(stepLabel)}</div>
-      <h2 style="margin:6px 0 8px;font-size:1.55rem;color:#fff;">Eyes Up on the Smartboard</h2>
+      <h2 style="margin:6px 0 8px;font-size:1.55rem;color:#fff;">Look at the Smartboard</h2>
       <p style="margin:0 auto 14px;max-width:460px;font-size:0.96rem;color:#E0F2FE;line-height:1.5;">
         <strong>${esc(ses.title)}</strong><br>
         Listen and watch the big screen. Your phone will unlock automatically for the next activity!
@@ -1822,7 +1820,7 @@ export function renderPhase3JigsawHtml(state, ses) {
             <button class="btn purple" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.generateLiveJigsawPods()">⚡ Deal Teams</button>
             <button class="btn cyan" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.slotUnassignedStudents()">+ Late</button>
             <button class="btn ${room.eyesUpLocked ? 'ok' : 'ghost'}" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.toggleEyesUpLock()">
-              ${room.eyesUpLocked ? '🔓 Unlock' : '👀 Eyes-Up'}
+              ${room.eyesUpLocked ? '🔓 Unlock' : '👀 Look at Board'}
             </button>
             <button class="btn warn" style="padding:6px 11px;font-size:0.82rem;" onclick="window.AIS.broadcastWorkplaceTwist()">
               ${room.activeTwist ? '🔕 Clear' : '⚡ Twist'}
@@ -1901,7 +1899,7 @@ export function renderPhase3JigsawHtml(state, ses) {
       return `
         ${twistBannerHtml}
         <div class="eyes-up-banner">
-          <div class="kicker" style="color:#FDE68A;">👀 EYES UP &bull; SPEAK WITH YOUR TEAM</div>
+          <div class="kicker" style="color:#FDE68A;">👀 LOOK AT THE BOARD &bull; SPEAK WITH YOUR TEAM</div>
           <h2 style="margin:8px 0;">Talk Face-to-Face With ${esc(myPod.podName)}</h2>
           <div style="text-align:left;max-width:540px;margin:12px auto;background:rgba(255,255,255,0.12);padding:14px;border-radius:12px;">
             <div style="font-weight:800;color:#FDE68A;margin-bottom:6px;">${esc(myPacket.badge)} — ${esc(myPacket.title)}</div>
