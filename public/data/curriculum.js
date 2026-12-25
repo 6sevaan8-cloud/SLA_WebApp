@@ -2048,7 +2048,7 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 1,
-      "code": "L01",
+      "code": "L01",      "googleSlidesId": "1RTfymD9YizGDBisdeX-Yc0hO4gA_IVA8zLqwxIXaybA",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 1/2)",
@@ -2509,7 +2509,7 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "L02",
+      "code": "L02",      "googleSlidesId": "1NRBSx-Z-PYCY0gZO7VF7xMJUZzfSSliVLtE2ozsXkbk",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 2/2)",
@@ -2999,7 +2999,7 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "L03",
+      "code": "L03",      "googleSlidesId": "1e7-f0o7L62VBwOHcWeN1d2DPYC1AVq_rnbyFnzI1ZM4",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 1/2)",
@@ -3485,7 +3485,7 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "L04",
+      "code": "L04",      "googleSlidesId": "1Eh-TQZCURXmdCfCDB5dISpXjfQsLh1upWm2xUWpfBkU",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 2/2)",
@@ -3975,7 +3975,7 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "L05",
+      "code": "L05",      "googleSlidesId": "1FKT_C1XsMSf58NTgXxqSkWxhWtGfNm3lycgTVCPtLkg",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 1/2)",
@@ -4436,7 +4436,7 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "L06",
+      "code": "L06",      "googleSlidesId": "1fpnWsx7or73oyY2PgMuGZYc-JFj0n1MwiwlKvwERSp4",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 2/2)",
@@ -4921,7 +4921,7 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "L07",
+      "code": "L07",      "googleSlidesId": "1a1TiKKOUp7DnPq8unpDdK-vqnAHHJ54DjxI-y58Ue3M",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 1/2)",
@@ -5407,7 +5407,7 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "L08",
+      "code": "L08",      "googleSlidesId": "1-4sSqb8DqX6XaeTZcj_-0cv8plwgflNDx5aBrfm0S4Y",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 2/2)",
@@ -5872,7 +5872,7 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "L09",
+      "code": "L09",      "googleSlidesId": "14LaMDdJSREZgqhAXM-yT9jY6qnGR0MlBGG1qA3WLd5A",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 1/2)",
@@ -6363,7 +6363,7 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "L10",
+      "code": "L10",      "googleSlidesId": "1JZpmU7KKoyw6Il0wT3P9xwYiIGl45ajAxAhYuBVB3yE",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 2/2)",
@@ -6849,7 +6849,7 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "R01",
+      "code": "R01",      "googleSlidesId": "14yATb3IGRpuJ1gaZ2YIZPLOORHobHLbn7_JB7Ysu4KM",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 1/2)",
@@ -7328,7 +7328,7 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "R02",
+      "code": "R02",      "googleSlidesId": "1xkpt24Ne0lBzcxWLzWq9smkyyaCfEU1OBcxL-xcfT3A",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 2/2)",
@@ -7807,7 +7807,7 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "L11",
+      "code": "L11",      "googleSlidesId": "1HVzFa2J-QHmmYfUon7vejZur-eQ_yJCIRDqLOVqfnJ4",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 1/2)",
@@ -8268,7 +8268,7 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "L12",
+      "code": "L12",      "googleSlidesId": "1tpZszEC53YB_4BK1QpVZBuGgafPTaoxoqfSuFe745Fc",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 2/2)",
@@ -8754,7 +8754,7 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "L13",
+      "code": "L13",      "googleSlidesId": "1HjmFA49P7YQ5sZSDC5awvO96VobsSUeU3U7reueXWT4",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 1/2)",
@@ -9243,7 +9243,7 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "L14",
+      "code": "L14",      "googleSlidesId": "19Ea5jmrv6eroPs2CBWma7abo484WqvC3Vfw-bL0XluA",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 2/2)",
@@ -9729,7 +9729,7 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "L15",
+      "code": "L15",      "googleSlidesId": "1a6gO0w2STkhNZWVkYMQY2eUO4TCdnNpY0FhbJyCmYZo",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 1/2)",
@@ -10194,7 +10194,7 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "L16",
+      "code": "L16",      "googleSlidesId": "1sI1MfqfjJU3yvlOCnfVBryYFcivJE7mnKpWl3V4CuNo",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 2/2)",
@@ -10655,7 +10655,7 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "L17",
+      "code": "L17",      "googleSlidesId": "1-WuuUqNLs8bkqrb30U4PSpGN0q8t45w-gIp2v2JGej8",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 1/2)",
@@ -11141,7 +11141,7 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "L18",
+      "code": "L18",      "googleSlidesId": "1bErU4NNIRDrUHVKGvp0Y5-U6ijpvTcWt-ivoff4kaKE",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 2/2)",
@@ -11626,7 +11626,7 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "R03",
+      "code": "R03",      "googleSlidesId": "1pc7OzLIagAsU-gbmPzefV8K3PJ2QL6MQG7mPYClEUIY",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Showcase & Final Rev 1/2)",
@@ -12109,7 +12109,7 @@ export const CURRICULUM = {
     },
     {
       "index": 22,
-      "code": "R04",
+      "code": "R04",      "googleSlidesId": "1tPQuFcYkT4DW_6z3Qf-GiHbZq0wyDVLTST2nZUKn8FU",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Final Rev 2/2)",

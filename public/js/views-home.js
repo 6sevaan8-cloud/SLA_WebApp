@@ -1,5 +1,5 @@
-import { SLA_COURSES } from '../data/courses.js?v=49';
-import { esc } from './views-shift.js?v=49';
+import { SLA_COURSES } from '../data/courses.js?v=50';
+import { esc } from './views-shift.js?v=50';
 
 export function filterCourses(search = '', statusFilter = 'ALL', trackFilter = 'ALL', allowedCodes = null) {
   const q = String(search || '').trim().toLowerCase();
