@@ -1388,6 +1388,7 @@ export const CURRICULUM = {
     {
       "index": 0,
       "code": "L01",
+      "googleSlidesId": "1WESwL2O7bOdWbuIpG904J9qGUKDldOAX1Mn1qASCT1o",
       "block": "MIDTERM",
       "weekShort": "Wk 1A",
       "weekLabel": "Week 1 • Session 1",
@@ -1873,6 +1874,7 @@ export const CURRICULUM = {
     {
       "index": 1,
       "code": "L02",
+      "googleSlidesId": "1FNZSTqcD2OzISy8-b_Vz_g0QwrFxJKMEyC9hktH9Cmg",
       "block": "MIDTERM",
       "weekShort": "Wk 1B",
       "weekLabel": "Week 1 • Session 2",
@@ -2364,6 +2366,7 @@ export const CURRICULUM = {
     {
       "index": 2,
       "code": "L03",
+      "googleSlidesId": "1jlFuZpoh094WPDoLaRZT-_4evzd600WtjYu6wvDfx34",
       "block": "MIDTERM",
       "weekShort": "Wk 2A",
       "weekLabel": "Week 2 • Session 1",
@@ -2377,7 +2380,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Dammam Partnership Desk",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L03_Audio.wav",
       "audioMeta": {
         "title": "L03 Workplace Briefing — Dammam Partnership Desk",
         "durationHint": "0:55",
@@ -2848,6 +2851,7 @@ export const CURRICULUM = {
     {
       "index": 3,
       "code": "L04",
+      "googleSlidesId": "13vJtGHFeC5RQ37RjOOT7NZBWF_qDnBlmI_3xATO_pVg",
       "block": "MIDTERM",
       "weekShort": "Wk 2B",
       "weekLabel": "Week 2 • Session 2",
@@ -2861,7 +2865,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Jeddah Project Office",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L04_Audio.wav",
       "audioMeta": {
         "title": "L04 Workplace Briefing — Jeddah Project Office",
         "durationHint": "0:55",
@@ -3339,6 +3343,7 @@ export const CURRICULUM = {
     {
       "index": 4,
       "code": "L05",
+      "googleSlidesId": "1bGJdSv75rwz4WPAvqDnNz-e9iv94rGR-Jk-D0lyBhtk",
       "block": "MIDTERM",
       "weekShort": "Wk 3A",
       "weekLabel": "Week 3 • Session 1",
@@ -3352,7 +3357,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Global Red Sea Desk",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L05_Audio.wav",
       "audioMeta": {
         "title": "L05 Workplace Briefing — Global Red Sea Desk",
         "durationHint": "0:55",
@@ -3824,6 +3829,7 @@ export const CURRICULUM = {
     {
       "index": 5,
       "code": "L06",
+      "googleSlidesId": "1l8HInjAcSxLQSMqmoYTb1iFnQtSYDoJ38g8hZxOGxlk",
       "block": "MIDTERM",
       "weekShort": "Wk 3B",
       "weekLabel": "Week 3 • Session 2",
@@ -3837,7 +3843,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "GCC Cross-Border Desk",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L06_Audio.wav",
       "audioMeta": {
         "title": "L06 Workplace Briefing — GCC Cross-Border Desk",
         "durationHint": "0:55",
@@ -4315,6 +4321,7 @@ export const CURRICULUM = {
     {
       "index": 6,
       "code": "L07",
+      "googleSlidesId": "1-vmFrzgthDOriRIFEAYB9qxVbFfB7wI4iUosu8JNSF8",
       "block": "MIDTERM",
       "weekShort": "Wk 4A",
       "weekLabel": "Week 4 • Session 1",
@@ -4328,7 +4335,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "KSA Footprint Lab",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L07_Audio.wav",
       "audioMeta": {
         "title": "L07 Workplace Briefing — KSA Footprint Lab",
         "durationHint": "0:55",
@@ -4806,6 +4813,7 @@ export const CURRICULUM = {
     {
       "index": 7,
       "code": "L08",
+      "googleSlidesId": "1Bw_zoXQ7XrPPPmXjCwg4cBGbJwnxVfJooC4G5ya7Fss",
       "block": "MIDTERM",
       "weekShort": "Wk 4B",
       "weekLabel": "Week 4 • Session 2",
@@ -4819,7 +4827,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: SCOR, Partners & Global Chains",
       "corridorHub": "Riyadh 3PL Strategy Desk",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L08_Audio.wav",
       "audioMeta": {
         "title": "L08 Workplace Briefing — Riyadh 3PL Strategy Desk",
         "durationHint": "0:55",
@@ -5290,6 +5298,7 @@ export const CURRICULUM = {
     {
       "index": 8,
       "code": "L09",
+      "googleSlidesId": "1IFeq8De3rd56-1TsrwwVUP0WdlI74jiGCqr6Q_78ooU",
       "block": "MIDTERM",
       "weekShort": "Wk 5A",
       "weekLabel": "Week 5 • Session 1",
@@ -5303,7 +5312,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "GCC Operations Desk",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L09_Audio.wav",
       "audioMeta": {
         "title": "L09 Workplace Briefing — GCC Operations Desk",
         "durationHint": "0:55",
@@ -5781,6 +5790,7 @@ export const CURRICULUM = {
     {
       "index": 9,
       "code": "L10",
+      "googleSlidesId": "1bM-8pdbpqBLwWoSw2o-c7cUw6Nvf79OWVOjha_fMEa8",
       "block": "MIDTERM",
       "weekShort": "Wk 5B",
       "weekLabel": "Week 5 • Session 2",
@@ -5794,7 +5804,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "Dammam Inventory Hub",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L10_Audio.wav",
       "audioMeta": {
         "title": "L10 Workplace Briefing — Dammam Inventory Hub",
         "durationHint": "0:55",
@@ -6273,6 +6283,7 @@ export const CURRICULUM = {
     {
       "index": 10,
       "code": "L11",
+      "googleSlidesId": "1Re72z5SjmWKa03wYXBJySWC-RkT3k5Xq4WVSyv3ASq0",
       "block": "MIDTERM",
       "weekShort": "Wk 6A",
       "weekLabel": "Week 6 • Session 1",
@@ -6286,7 +6297,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "Jubail Lean Factory Lab",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L11_Audio.wav",
       "audioMeta": {
         "title": "L11 Workplace Briefing — Jubail Lean Factory Lab",
         "durationHint": "0:55",
@@ -6767,6 +6778,7 @@ export const CURRICULUM = {
     {
       "index": 11,
       "code": "L12",
+      "googleSlidesId": "14ioRtXHGnnsY-MGLYfqu6W8rrHy2p9r20jMdeH0S-EQ",
       "block": "MIDTERM",
       "weekShort": "Wk 6B",
       "weekLabel": "Week 6 • Session 2",
@@ -6780,7 +6792,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "Dammam Lean Workstation",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L12_Audio.wav",
       "audioMeta": {
         "title": "L12 Workplace Briefing — Dammam Lean Workstation",
         "durationHint": "0:55",
@@ -7259,6 +7271,7 @@ export const CURRICULUM = {
     {
       "index": 12,
       "code": "R01",
+      "googleSlidesId": "1rwnwrpe1NFooa4kL4Ox9Od9gYs1KGilz60vXFzvlZeI",
       "block": "FINAL",
       "weekShort": "Wk 6A",
       "weekLabel": "Week 6 • Revision 1",
@@ -7272,7 +7285,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "Midterm Seminar Review 1",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_R01_Audio.wav",
       "audioMeta": {
         "title": "R01 Workplace Briefing — Midterm Seminar Review 1",
         "durationHint": "0:55",
@@ -7744,6 +7757,7 @@ export const CURRICULUM = {
     {
       "index": 13,
       "code": "R02",
+      "googleSlidesId": "18HLnUKpr-WCiWzMGbdxsitcZKd7zvlRwmvj2kKZR5aI",
       "block": "FINAL",
       "weekShort": "Wk 6B",
       "weekLabel": "Week 6 • Revision 2",
@@ -7757,7 +7771,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 2: Network, Ops & Lean",
       "corridorHub": "Midterm Seminar Review 2",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_R02_Audio.wav",
       "audioMeta": {
         "title": "R02 Workplace Briefing — Midterm Seminar Review 2",
         "durationHint": "0:55",
@@ -8236,6 +8250,7 @@ export const CURRICULUM = {
     {
       "index": 14,
       "code": "L13",
+      "googleSlidesId": "13VPQuAWZHdoWMDQKdwVHfvTxN9GoXc38iYNyOIiJ0jg",
       "block": "FINAL",
       "weekShort": "Wk 8A",
       "weekLabel": "Week 8 • Session 1",
@@ -8249,7 +8264,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "SABIC Quality Desk",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L13_Audio.wav",
       "audioMeta": {
         "title": "L13 Workplace Briefing — SABIC Quality Desk",
         "durationHint": "0:55",
@@ -8728,6 +8743,7 @@ export const CURRICULUM = {
     {
       "index": 15,
       "code": "L14",
+      "googleSlidesId": "1TAsnchh705OntWFMcIpCT-M03JpNCymCaL_5xRxM9Ec",
       "block": "FINAL",
       "weekShort": "Wk 8B",
       "weekLabel": "Week 8 • Session 2",
@@ -9220,6 +9236,7 @@ export const CURRICULUM = {
     {
       "index": 16,
       "code": "L15",
+      "googleSlidesId": "1Gf-iCTP-B8j08DlKZgE-8J2QywT4XjLpn1xghNalAAc",
       "block": "FINAL",
       "weekShort": "Wk 9A",
       "weekLabel": "Week 9 • Session 1",
@@ -9705,6 +9722,7 @@ export const CURRICULUM = {
     {
       "index": 17,
       "code": "L16",
+      "googleSlidesId": "12yTa_1KPFRA4sGLNnvTshtob9lGXMRfuS40gTePn2JI",
       "block": "FINAL",
       "weekShort": "Wk 9B",
       "weekLabel": "Week 9 • Session 2",
@@ -10196,6 +10214,7 @@ export const CURRICULUM = {
     {
       "index": 18,
       "code": "L17",
+      "googleSlidesId": "1FjLC2uiT8hyNMg8VvFN0_gsFBTW-kvhL65bViOumh_g",
       "block": "FINAL",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 • Workshop",
@@ -10687,6 +10706,7 @@ export const CURRICULUM = {
     {
       "index": 19,
       "code": "L18",
+      "googleSlidesId": "1Rj6JyAlX-KbXc0n-lIAQotRIkNjUjK01Wodt29cyuvo",
       "block": "FINAL",
       "weekShort": "Wk 11A",
       "weekLabel": "Week 11 • Capstone",
@@ -11192,6 +11212,7 @@ export const CURRICULUM = {
     {
       "index": 20,
       "code": "R03",
+      "googleSlidesId": "1n8oD1ouVpS7lABpi2mt3qZHNKWVPqs3cux6KsbyHbMc",
       "block": "FINAL",
       "weekShort": "Wk 11B",
       "weekLabel": "Week 11 • Revision 1",
@@ -11684,6 +11705,7 @@ export const CURRICULUM = {
     {
       "index": 21,
       "code": "R04",
+      "googleSlidesId": "1H2AIVhqa9ts-otVzw8uRcaS2BB3PajCMYtYOH_kjXLo",
       "block": "FINAL",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 • Strategy + Final",

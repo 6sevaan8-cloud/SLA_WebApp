@@ -6,8 +6,8 @@
  *   3. Teacher Phone Remote (bold 3px solid #0F172A "STUDENT SCREEN RIGHT NOW" preview + private controls outside!)
  */
 
-import { esc } from './views-shift.js?v=54';
-import { buildCollabPresets } from './collab-engine.js?v=54';
+import { esc } from './views-shift.js?v=55';
+import { buildCollabPresets } from './collab-engine.js?v=55';
 
 const PILL_PALETTES = [
   { bg: '#E0F2FE', fg: '#0C4A6E', bd: '#7DD3FC' },
