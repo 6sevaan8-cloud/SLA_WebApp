@@ -6,8 +6,8 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=57';
-import { renderArcadeHtml } from './views-shift.js?v=57';
+} from './course-loader.js?v=58';
+import { renderArcadeHtml } from './views-shift.js?v=58';
 
 function esc(s) {
   return String(s ?? '')

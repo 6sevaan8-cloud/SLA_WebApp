@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=57';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=58';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=57';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=57';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=57';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=58';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=58';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=58';
 
 function getVideoYtId(v) {
   return String(v?.youtubeId || v?.id || '').trim();

@@ -6770,7 +6770,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety Program Maturity, Gap Analysis, SOPs & Contractors",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L11_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -7273,7 +7273,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Permit-to-Work (PTW) Systems, Roles & Safe Systems of Work",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L12_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -7776,7 +7776,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Human Factors in PTW, Renewal/Revocation & Contractors",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L13_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -8259,7 +8259,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety Culture Leadership, Toolbox Talks & Frontline Coaching",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L14_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -8787,7 +8787,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Crisis Communication, Change Resistance & Safety Campaigns",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L15_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -9294,7 +9294,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Safety KPIs (LTIR, TRIR, Near-Miss Rate) & Dashboard Trends",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L16_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -9822,7 +9822,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Internal Auditing, Sampling, Interviews, Non-Conformities & CAPA",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L17_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -10301,7 +10301,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Fire Load, Evacuation Routes, Drills & Emergency Response Teams",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L18_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -10805,7 +10805,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Electrical Safety: PAT, LOTO, Earthing, RCDs & Post-Fire Review",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L19_Audio.wav",
       "videos": [
         {
           "slot": 1,
