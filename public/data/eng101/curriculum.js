@@ -5992,14 +5992,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:44",
-          "title": "Future Simple \"Will\" - Spontaneous decisions. Open on YouTube: youtu.be/gP9",
+          "title": "Future Simple 'Will' — Spontaneous Decisions",
           "youtubeId": "gP9okbwX2LE"
         },
         {
           "slot": 2,
           "slide": 14,
           "duration": "1:32",
-          "title": "simpleshow explains: The fundamentals of effective Open on YouTube: youtu.b",
+          "title": "Effective Communication Basics",
           "youtubeId": "TAlY_RBWiVk"
         }
       ],
@@ -6033,36 +6033,51 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace English sentence:",
           "cards": [
             {
-              "claim": "Oh no, I left my pen in my locker! Wait a second—I \"will\" borrow one.",
+              "claim": "Oh no, I dropped my pen! Wait — I \"will\" pick it up right now.",
               "isFact": true,
               "why": "FACT: Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
             },
             {
-              "claim": "Everything is booked: our department \"has had yesterday\" dinner at the seafront restaurant tonight.",
+              "claim": "Your laptop is low — I \"will to bring\" a charger right now!",
               "isFact": false,
-              "why": "MYTH: Use \"is having\" instead of \"has had yesterday\"."
+              "why": "MYTH: Never put 'to' after 'will'. Say 'I will bring'."
             },
             {
-              "claim": "Walk \"straight ahead\" past the cafeteria, and you will see Hall B on your right.",
+              "claim": "Everything is booked: our team \"is visiting\" Jeddah Port Tuesday.",
               "isFact": true,
-              "why": "FACT: 'Straight ahead' directs someone to continue forward in a line without turning."
+              "why": "FACT: A confirmed calendar plan uses present continuous ('is visiting')."
             },
             {
-              "claim": "Rule check: Repeat Key Turns + 'So that's... right?' — e.g. \"So that's floor two, right next to the li",
-              "isFact": true,
-              "why": "FACT: Key rule for Confirming Details."
+              "claim": "Walk \"straightly\" past the cafe until you see the glass lift.",
+              "isFact": false,
+              "why": "MYTH: 'Straightly' is incorrect — always say 'walk straight past'."
             },
             {
-              "claim": "Rule check: Subject + 'll / will + Bare Base Verb — e.g. \"Your laptop is low—I'll bring a charger righ",
+              "claim": "The phone is ringing! Stay seated — \"I'll answer\" it.",
               "isFact": true,
-              "why": "FACT: Key rule for Spontaneous 'Will'."
+              "why": "FACT: Reacting right now to a ringing phone uses 'I'll + base verb'."
+            },
+            {
+              "claim": "Our class \"will to visiting\" the Dammam hub tomorrow morning.",
+              "isFact": false,
+              "why": "MYTH: A booked future visit uses 'is visiting', never 'will to visiting'."
+            },
+            {
+              "claim": "So that's floor three, opposite the lounge — got it!",
+              "isFact": true,
+              "why": "FACT: Repeating key landmarks aloud confirms directions accurately."
+            },
+            {
+              "claim": "Sorry I missed your email — I \"am reply\" within five minutes.",
+              "isFact": false,
+              "why": "MYTH: Immediate promises take 'I will reply', not 'I am reply'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S08 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -6091,14 +6106,41 @@ export const CURRICULUM = {
               "No floor number."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Those boxes look heavy! Wait — I ________ half for you.",
+            "opts": [
+              "will to carry",
+              "am carry them",
+              "will carry"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Our calendar is locked: we ________ the safety team at nine tomorrow.",
+            "opts": [
+              "are meeting",
+              "will to meet",
+              "were meeting"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Keep walking ________ past the cafe until you reach the green sign.",
+            "opts": [
+              "straightly",
+              "straight",
+              "straighted"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Smooth offers and wayfinding for Riyadh Logistics Hub.",
+        "goodOutcome": "6/6 right! Smooth offers and wayfinding for Riyadh Logistics Hub.",
         "trapNote": "Re-check bare base verbs after 'will' and short echo confirmations."
       },
       "liveJigsaw": {
         "title": "Back-to-Back Map Relay & 'I'll Help!' Improv",
-        "mission": "Round 1: Guide a lost visitor to Lab 4 with repeating back to check. Round 2: React.",
+        "mission": "Round 1: Guide a lost visitor to Lab 4 with echo-confirmation. Round 2: React fast to 3 mini-emergencies with 'I'll...'!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about spontaneous 'will'?",
@@ -6117,7 +6159,7 @@ export const CURRICULUM = {
               "Clue: You left your ID card on the counter—I'll run it to you!",
               "Use: 2 phrases (straight past, opposite, got it)."
             ],
-            "spokenStarter": "Excuse me — Your laptop is low—I'll bring a charger right now!",
+            "spokenStarter": "Take the lift to floor three, turn right, and Lab 4 is opposite the lounge.",
             "verifyPrompt": "You dropped your folder near the lift! Wait a moment; I ________ pick it up.",
             "verifyOptions": [
               "have",
@@ -6127,7 +6169,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — العروض الفورية بـ ('I'll help!') وتثبيت الاتجاهات في الميدان",
-            "stretchTrap": "straight past / turn left at / opposite / next to — e.g. \"Go straight past reception; Lab 3 is opposite the lift.\"",
+            "stretchTrap": "When do we use 'will + base verb' instead of 'am/is/are + V-ing'?",
             "stretchAns": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
           },
           {
@@ -6138,9 +6180,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Echo-confirm Partner A's directions aloud, share 1 booked weekend plan ('We're meeting...'), and announce 2 sudden hiccups!",
               "Clue: Turn right at the fountain, then straight to Exit B—got it!",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (got it, We're meeting, my phone just died)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Floor three, turn right, opposite the lounge — got it! Thanks!",
             "verifyPrompt": "Please call me at ten tomorrow because I ________ from the Jeddah office then.",
             "verifyOptions": [
               "was working then",
@@ -6370,7 +6412,7 @@ export const CURRICULUM = {
       "halfSentences": [
         [
           "Your laptop is low—I'll...",
-          "...bring a charger right now!."
+          "...bring a charger right now!"
         ],
         [
           "Our team is visiting...",
@@ -6382,7 +6424,7 @@ export const CURRICULUM = {
         ],
         [
           "So that's floor two, right...",
-          "...next to the library, right??"
+          "...next to the library, right?"
         ],
         [
           "Everything is booked: our department is...",
