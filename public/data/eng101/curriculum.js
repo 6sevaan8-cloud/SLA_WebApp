@@ -2397,16 +2397,55 @@ export const CURRICULUM = {
                 "Does",
                 "he",
                 "speak",
-                "French??"
+                "French?"
               ],
-              "answer": "Does he speak French??"
+              "answer": "Does he speak French?"
+            },
+            {
+              "prompt": "Build a correct S01 sentence:",
+              "words": [
+                "Sara",
+                "is",
+                "scanning",
+                "pallets",
+                "at",
+                "Gate",
+                "3."
+              ],
+              "answer": "Sara is scanning pallets at Gate 3."
+            },
+            {
+              "prompt": "Build a correct S01 sentence:",
+              "words": [
+                "Two",
+                "trucks",
+                "have",
+                "arrived",
+                "at",
+                "Dock",
+                "2."
+              ],
+              "answer": "Two trucks have arrived at Dock 2."
+            },
+            {
+              "prompt": "Build a correct S01 sentence:",
+              "words": [
+                "Did",
+                "the",
+                "driver",
+                "sign",
+                "the",
+                "gate",
+                "pass?"
+              ],
+              "answer": "Did the driver sign the gate pass?"
             }
           ]
         }
       },
       "aiSim": {
         "title": "S01 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the right helping verb for all 6 Jeddah Port shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -2435,9 +2474,36 @@ export const CURRICULUM = {
               "Does"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Every safety vest ________ cleaned daily before the morning shift.",
+            "opts": [
+              "is",
+              "do",
+              "has"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. All new trainees ________ ready inside Hall A right now.",
+            "opts": [
+              "have",
+              "are",
+              "did"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. ________ the courier call the warehouse client yesterday morning?",
+            "opts": [
+              "Was",
+              "Has",
+              "Did"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your helping verbs are ready for shifts at Jeddah Islamic Port.",
+        "goodOutcome": "6/6 right! Your helping verbs are ready for shifts at Jeddah Islamic Port.",
         "trapNote": "Re-check which helping verb pairs with V-ing, V3, and base verbs."
       },
       "liveJigsaw": {
@@ -2461,7 +2527,7 @@ export const CURRICULUM = {
               "Clue: Every container seal is inspected before entry.",
               "Use: 2 phrases (right now, already, every morning)."
             ],
-            "spokenStarter": "Excuse me — She is a safety officer at Jeddah Port.",
+            "spokenStarter": "Welcome to the team! Are you ready for your first shift?",
             "verifyPrompt": "At the morning briefing right now, Omar and Tariq ________ ready to load the Jeddah van.",
             "verifyOptions": [
               "are",
@@ -2471,7 +2537,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الأفعال المساعدة (Be / Have / Do) وترتيب الجملة",
-            "stretchTrap": "have / has / had + Past Participle (V3) — e.g. \"Our team has completed all morning training.\"",
+            "stretchTrap": "Spot the trap: 'Two vans have entering Gate 3 right now.'",
             "stretchAns": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
           },
           {
@@ -2482,7 +2548,7 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer in full sentences (no extra 'is'!), use 'I do enjoy...' for emphasis, and ask 2 questions back.",
               "Clue: Do you need the updated delivery schedule?",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key shift times and gate numbers aloud."
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
             "verifyPrompt": "At the Riyadh depot right now, the night team ________ sorting urgent parcels.",
