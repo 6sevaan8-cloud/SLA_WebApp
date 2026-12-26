@@ -2867,14 +2867,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "0:49",
-          "title": "Must vs Have to - BBC Learning English Open on YouTube: youtu.be/ZcjsScf0Ta",
+          "title": "Must vs Have to - BBC Learning English",
           "youtubeId": "ZcjsScf0Ta8"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:50",
-          "title": "Supply Chain Concept: 90-Second Animated Overview Open on YouTube: youtu.be",
+          "title": "Supply Chain Concept: 90-Second Animated Overview",
           "youtubeId": "4OPvn69NW4s"
         }
       ],
@@ -2909,40 +2909,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "Our supervisor was not approve overtime hours yesterday because the shipment arrived early.",
+              "text": "Every warehouse driver must to wear a yellow helmet inside the loading bay.",
               "isError": true,
-              "fix": "Use \"did not\" instead of \"was not\". Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+              "fix": "Remove 'to' — use 'must wear'. Never put 'to' after 'must'!"
             },
             {
               "label": "Check 2",
-              "text": "Wait—I do want to join the speaking team, even though I look nervous!",
+              "text": "New staff must complete a two-week safety course before their first shift.",
               "isError": false,
-              "fix": "Correct! \"do\" fits here."
+              "fix": "Correct! 'must + base verb' expresses a strong requirement."
             },
             {
               "label": "Check 3",
-              "text": "Every trainee cannot show an official SLA ID badge to enter the testing hall.",
+              "text": "Parking is free on Thursday, so trainees must not pay any daily fee.",
               "isError": true,
-              "fix": "Use \"must\" instead of \"cannot\". 'Must' expresses a mandatory entry rule for all exam candidates."
+              "fix": "Use \"don't have to\" instead of \"must not\". Free parking is optional, not banned!"
             },
             {
               "label": "Check 4",
-              "text": "Friday is a weekend holiday, so office staff do not have to attend morning briefings.",
+              "text": "Clerks don't have to work night shifts at the Riyadh headquarters.",
               "isError": false,
-              "fix": "Correct! \"do not have to\" fits here."
+              "fix": "Correct! 'don't have to' means optional / no need."
             },
             {
               "label": "Check 5",
-              "text": "must / have to / need to + Base Verb — e.g. \"Drivers must wear seatbelts inside the port.\"",
+              "text": "Noura have to check urgent dispatch emails every morning at eight.",
+              "isError": true,
+              "fix": "Use \"has to\" instead of \"have to\". Singular subject 'Noura' takes 'has to'."
+            },
+            {
+              "label": "Check 6",
+              "text": "You should prepare your job application before Friday afternoon.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! 'should + base verb' gives clear, polite advice."
+            },
+            {
+              "label": "Check 7",
+              "text": "Faisal applied with a dispatch coordinator role at Jeddah Port.",
+              "isError": true,
+              "fix": "Use \"applied for\" instead of \"applied with\". Always say 'apply for + job/role'."
+            },
+            {
+              "label": "Check 8",
+              "text": "Candidates have to hold a technical qualification in supply chain.",
+              "isError": false,
+              "fix": "Correct! 'have to + hold' and 'qualification in + field' are both accurate."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S02 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the right modal or career phrase for all 6 Riyadh Hub shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -2971,9 +2989,36 @@ export const CURRICULUM = {
               "apply to"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Every port driver ________ wear a seatbelt inside the terminal.",
+            "opts": [
+              "must",
+              "must to",
+              "should to"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Noura ________ check morning dispatch emails before eight.",
+            "opts": [
+              "have to",
+              "has to",
+              "having to"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. New trainees ________ prepare their application before Friday.",
+            "opts": [
+              "must to",
+              "need for",
+              "should"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your rule and career language fits Riyadh Logistics Hub.",
+        "goodOutcome": "6/6 right! Your rule and career language fits Riyadh Logistics Hub.",
         "trapNote": "Re-check 'don't have to' (optional) versus 'must not' (banned)."
       },
       "liveJigsaw": {
@@ -2997,7 +3042,7 @@ export const CURRICULUM = {
               "Clue: You must bring your trainee ID card to enter.",
               "Use: 2 phrases (have to, don't have to, You should)."
             ],
-            "spokenStarter": "Excuse me — Drivers must wear seatbelts inside the port.",
+            "spokenStarter": "What career do you want, and what qualification do you need?",
             "verifyPrompt": "By port law, drivers ________ carry a valid permit before entering the cargo quay.",
             "verifyOptions": [
               "might",
@@ -3007,7 +3052,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — أفعال الإلزام والضرورة (Must / Have to / Don't have to) ومفردات العمل",
-            "stretchTrap": "must not (banned) | should (advice) + V1 — e.g. \"You must not smoke here. You should arrive early.\"",
+            "stretchTrap": "Spot the trap: 'Our supervisor was not approve overtime yesterday.'",
             "stretchAns": "Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
           },
           {
@@ -3018,9 +3063,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Name your target profession, state 2 things workers 'must / have to' do in that job, and 1 skill you 'can' already do.",
               "Clue: Clerks don't have to wear helmets inside offices.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key job rules and qualifications aloud."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I want a career in logistics, where staff have to follow safety rules.",
             "verifyPrompt": "The office provides free safety vests, so trainees ________ buy their own gear.",
             "verifyOptions": [
               "do not have to",
