@@ -4966,14 +4966,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:44",
-          "title": "@SlowListenEnglish Work & Office English Idioms Open on YouTube: youtu.be/h",
+          "title": "Work & Office English Idioms",
           "youtubeId": "hkQLRSBUTck"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:58",
-          "title": "What are your hobbies? – A2 English Listening Test Open on YouTube: youtu.b",
+          "title": "What Are Your Hobbies? — A2 Listening",
           "youtubeId": "0z7SOVsly4E"
         }
       ],
@@ -5007,41 +5007,59 @@ export const CURRICULUM = {
           "prompt": "Tap the broken sentences below to reveal the exact fix:",
           "rows": [
             {
-              "label": "Check 2",
-              "text": "Winning the national skills medal after six months of practice was a proud personal achievement.",
-              "isError": false,
-              "fix": "Correct! \"personal achievement\" fits here."
-            },
-            {
-              "label": "Check 4",
-              "text": "Please rinse empty milk bottles thoroughly with warm water before recycling them.",
-              "isError": false,
-              "fix": "Correct! \"thoroughly\" fits here."
-            },
-            {
-              "label": "Check 5",
-              "text": "The customer was upset, yet the helpdesk agent answered every question polite.",
+              "label": "Check 1",
+              "text": "Never judge a book by it's cover — the quiet trainee gave the best pitch.",
               "isError": true,
-              "fix": "Use \"politely\" instead of \"polite\". 'Politely' is the adverb of manner showing respectful speaking behavior."
+              "fix": "Use \"its\" (NO apostrophe) instead of \"it's\" (which means 'it is')."
+            },
+            {
+              "label": "Check 2",
+              "text": "Winning the skills medal after months of practice was a proud personal achievement.",
+              "isError": false,
+              "fix": "Correct! 'Achievement' describes a proud goal reached through effort."
+            },
+            {
+              "label": "Check 3",
+              "text": "Rami applied to one company only — he put all his eggs in one box.",
+              "isError": true,
+              "fix": "Use \"basket\" instead of \"box\": 'Don't put all your eggs in one basket'."
             },
             {
               "label": "Check 4",
-              "text": "stream live • binge-watch • documentary • thriller — e.g. \"Many fans binge-watch drama series o",
+              "text": "Omar binge-watched a desert wildlife documentary series last weekend.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! 'Binge-watched' and 'documentary' match digital entertainment."
             },
             {
               "label": "Check 5",
-              "text": "Don't judge a book by its cover — e.g. \"The quiet trainee gave the strongest speech!\"",
+              "text": "Finishing the logistics diploma after night shifts was a major documentary.",
+              "isError": true,
+              "fix": "Use \"achievement\" instead of \"documentary\"."
+            },
+            {
+              "label": "Check 6",
+              "text": "Lina works hard during the week and joins a fitness club — work hard, play hard!",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! This proverb encourages healthy balance between work and rest."
+            },
+            {
+              "label": "Check 7",
+              "text": "During my weekend shortage, I enjoy reading and streaming videos.",
+              "isError": true,
+              "fix": "Use \"leisure\" instead of \"shortage\" for free time away from work."
+            },
+            {
+              "label": "Check 8",
+              "text": "Giving up evening TV for two months to pass the exam was a smart sacrifice.",
+              "isError": false,
+              "fix": "Correct! 'Sacrifice' means giving up comfort now for a bigger goal."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S06 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the right saying or entertainment word for all 6 Madinah shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -5070,9 +5088,36 @@ export const CURRICULUM = {
               "A documentary"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Free evening hours used for rest and hobbies are called ________.",
+            "opts": [
+              "leisure",
+              "shortage",
+              "congestion"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Rami sends CVs to four companies instead of one. Which saying fits?",
+            "opts": [
+              "Better late than never.",
+              "Don't put all eggs in one basket.",
+              "A picture is worth a thousand words."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Sami promises daily to tidy his desk, yet does nothing. Which saying fits?",
+            "opts": [
+              "You only live once.",
+              "Work hard, play hard.",
+              "Actions speak louder than words."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great command of sayings and media words at Madinah Airport Cargo.",
+        "goodOutcome": "6/6 right! Great command of sayings and media words at Madinah Airport Cargo.",
         "trapNote": "Re-check proverb meanings and effort-to-growth nouns like achievement."
       },
       "liveJigsaw": {
@@ -5096,7 +5141,7 @@ export const CURRICULUM = {
               "Clue: Use a clear diagram—a picture is worth a thousand words!",
               "Use: 2 phrases (binge-watch, achievement, leisure)."
             ],
-            "spokenStarter": "Excuse me — The quiet trainee gave the strongest speech!",
+            "spokenStarter": "During my weekend leisure time, I enjoy streaming documentaries.",
             "verifyPrompt": "The plain shop looks tiny outside, yet inside it shines. Which saying fits?",
             "verifyOptions": [
               "Every cloud has a silver lining.",
@@ -5106,7 +5151,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الأمثال اليومية والخبرات والترفيه الرقمي",
-            "stretchTrap": "challenge • sacrifice • achievement • leisure — e.g. \"Passing the exam after hard sacrifice felt great.\"",
+            "stretchTrap": "Spot the trap: 'He put all his eggs in one box — what does the real saying mean?'",
             "stretchAns": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
           },
           {
@@ -5117,9 +5162,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Defend the big cinema screen or an outdoor hobby (sports/travel), name the experience it gives ('adventure, achievement'), and use 1 proverb!",
               "Clue: Send CVs to three ports; don't put all your eggs in one basket.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 'leisure', 'achievement', and 1 proverb."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I work hard all week and play football Thursdays — work hard, play hard!",
             "verifyPrompt": "Rami applies to four firms instead of trusting just one. Which saying matches?",
             "verifyOptions": [
               "Don't put eggs in one basket.",
