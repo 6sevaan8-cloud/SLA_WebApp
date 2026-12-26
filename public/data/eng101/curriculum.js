@@ -7080,14 +7080,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:43",
-          "title": "MUCH or MANY or A LOT OF??? Countable and Uncountable Open on YouTube: yout",
+          "title": "Much, Many & A Lot Of (Count vs. Non-Count)",
           "youtubeId": "uQIuZ6YJ760"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:29",
-          "title": "A1",
+          "title": "Words to Describe a City",
           "youtubeId": "Mkw53RXmN1c"
         }
       ],
@@ -7122,40 +7122,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "Waving your hand or nodding your head without speaking is an example of a written contract.",
+              "text": "We received many informations from the port office this morning.",
               "isError": true,
-              "fix": "Use \"non-verbal gesture\" instead of \"written contract\". A gesture is a body, hand, or head movement that communicates meaning without words."
+              "fix": "Use \"a lot of information\" instead of \"many informations\". 'Information' is non-count and never adds '-s'."
+            },
+            {
+              "label": "Check 2",
+              "text": "There are several museums and a few quiet parks near the square.",
+              "isError": false,
+              "fix": "Correct! Plural count nouns 'museums' and 'parks' match 'several' and 'a few'."
             },
             {
               "label": "Check 3",
-              "text": "Hamad normally drives to class, every single day today he is riding the new metro.",
+              "text": "There are much traffic around the main roundabout at five.",
               "isError": true,
-              "fix": "Use \"but right now\" instead of \"every single day\". 'Normally drives' (routine) contrasts with temporary present continuous ('today / right no"
+              "fix": "Use \"There is much / a lot of traffic\". Non-count 'traffic' takes singular 'is'."
             },
             {
               "label": "Check 4",
-              "text": "Our quality team has already completed three safety audits at the warehouse this month.",
-              "isError": false,
-              "fix": "Correct! \"already completed\" fits here."
-            },
-            {
-              "label": "Check 5",
-              "text": "Nadia's eyes look red because she have checking shipping tables since seven o'clock.",
+              "text": "Hurry up! We only have a few time before Gate 3 closes.",
               "isError": true,
-              "fix": "Use \"has been checking\" instead of \"have checking\". Present perfect continuous ('has been checking') explains a visible present result from on"
+              "fix": "Use \"a little time\" instead of \"a few time\". 'Time' is uncountable."
             },
             {
               "label": "Check 5",
-              "text": "a few • very few • several • many + Plural Noun — e.g. \"There are several museums and a few qui",
+              "text": "Families walk safely inside the car-free pedestrian zone.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! Pedestrian zones are car-free streets built for walking."
+            },
+            {
+              "label": "Check 6",
+              "text": "My supervisor gave me several useful advices before the briefing.",
+              "isError": true,
+              "fix": "Use \"useful advice\" or \"a lot of advice\". 'Advice' never takes '-s'."
+            },
+            {
+              "label": "Check 7",
+              "text": "There is almost no wind tonight along the corniche walkway.",
+              "isError": false,
+              "fix": "Correct! Universal quantifier 'almost no' works cleanly with non-count 'wind'."
+            },
+            {
+              "label": "Check 8",
+              "text": "There is a little spare helmets left in the safety room.",
+              "isError": true,
+              "fix": "Use \"There are a few spare helmets\". Countable plural 'helmets' needs 'are' and 'a few'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S10 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -7184,14 +7202,41 @@ export const CURRICULUM = {
               "A pedestrian zone"
             ],
             "best": 2
+          },
+          {
+            "label": "4. There are ________ seafood restaurants beside the Jeddah harbor.",
+            "opts": [
+              "a few",
+              "a little",
+              "very much"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. There ________ street traffic near the main roundabout at five.",
+            "opts": [
+              "are much",
+              "is so much",
+              "are so much"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. At 2:00 a.m., there are ________ cars moving near the harbor.",
+            "opts": [
+              "very little",
+              "so much",
+              "very few"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Clean quantifiers for describing Yanbu Industrial City.",
+        "goodOutcome": "6/6 right! Clean quantifiers for describing Yanbu Industrial City.",
         "trapNote": "Re-check count versus non-count nouns like noise, traffic, and advice."
       },
       "liveJigsaw": {
         "title": "Saudi City Spot Tour & Trivia Challenge",
-        "mission": "Take your partner on a spoken 60-second sensory tour of your favorite city spot.",
+        "mission": "Take your partner on a spoken 60-second sensory tour of your favorite city spot using 3 quantifiers!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about count nouns?",
@@ -7210,7 +7255,7 @@ export const CURRICULUM = {
               "Clue: There is so much traffic because many trucks stopped.",
               "Use: 2 phrases (pedestrian zone, a lot of, very little)."
             ],
-            "spokenStarter": "Excuse me — There are several museums and a few quiet parks.",
+            "spokenStarter": "My favorite spot in Jeddah is the corniche — it has many paths and very little noise.",
             "verifyPrompt": "Only ________ spare pallets remain near Dock Two after the afternoon shipment.",
             "verifyOptions": [
               "a little",
@@ -7220,8 +7265,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — محددات الكمية (Quantifiers) ووصف المدن السعودية",
-            "stretchTrap": "a lot of • some • any • almost no + Count/Non-Count — e.g. \"There is almost no wind and a lot of history.\"",
-            "stretchAns": "A gesture is a body, hand, or head movement that communicates meaning without words."
+            "stretchTrap": "Fix this sentence: 'We received many informations and advices today.'",
+            "stretchAns": "'Information' and 'advice' are non-count nouns (ZERO -s); say 'a lot of information and advice.'"
           },
           {
             "key": "role_b",
@@ -7231,9 +7276,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Ask 2 city trivia questions ('Where can you find...?', 'Is there a... near...?'), then pitch 1 transport or park upgrade using 'a few / less / more'!",
               "Clue: We gathered a lot of information (NEVER 'informations'!).",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (how much traffic, a few parks, less/more)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Where can visitors find quiet parks, and how much traffic is near the roundabout?",
             "verifyPrompt": "Which workplace phrase uses the non-count noun 'equipment' without an error?",
             "verifyOptions": [
               "many new equipments",
@@ -7478,12 +7523,12 @@ export const CURRICULUM = {
           "...family pedestrian zones."
         ],
         [
-          "Our quality team has already completed three...",
-          "...safety audits at the warehouse this month."
+          "There is so much traffic because...",
+          "...many trucks stopped near the roundabout."
         ],
         [
-          "Nadia's eyes look red because she has...",
-          "...been checking shipping tables since seven o'clock."
+          "We gathered a lot of...",
+          "...useful information about the new subway."
         ]
       ],
       "bingoPrompts": [
