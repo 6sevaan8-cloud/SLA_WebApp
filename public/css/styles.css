@@ -2744,6 +2744,17 @@ body.smartboard-fullbleed .shell {
   box-shadow: none;
   flex-shrink: 0;
 }
+.board-audio-dock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 6px 12px;
+  background: #0F172A;
+  color: #F8FAFC;
+  border-bottom: 1px solid #334155;
+  flex-shrink: 0;
+}
 .board-stage-viewport {
   position: relative;
   flex: 1;

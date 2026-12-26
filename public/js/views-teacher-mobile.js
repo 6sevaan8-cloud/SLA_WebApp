@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=58';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=59';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=58';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=58';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=58';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=59';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=59';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=59';
 
 function getVideoYtId(v) {
   return String(v?.youtubeId || v?.id || '').trim();
@@ -487,7 +487,7 @@ export function renderMobileRemoteHtml(state, ses) {
                 ${hasSlidesRemote ? `<button type="button" class="btn ${remoteBoardMode === 'SLIDES' ? 'ok' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>` : ''}
                 ${getVideoYtId(ses.videos?.[0]) ? `<button type="button" class="btn ${remoteBoardMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
                 ${getVideoYtId(ses.videos?.[1]) ? `<button type="button" class="btn ${remoteBoardMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
-                ${ses.audioFile ? `<button type="button" class="btn ${remoteBoardMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
+                ${ses.audioFile ? `<button type="button" class="btn ${isBoardAudioOpen(state, ses) ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.toggleBoardAudio()">${isBoardAudioOpen(state, ses) ? '🔊 Audio: ON' : '🔊 Audio'}</button>` : ''}
                 <button type="button" class="btn ${remoteBoardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>
               `;
             })()}
@@ -830,6 +830,28 @@ export function renderMobileRemoteHtml(state, ses) {
  * CLEAN SMARTBOARD PROJECTOR DISPLAY VIEW
  * Zero teacher answer-key clutter! Driven remotely in real time from the Instructor's Smartphone!
  */
+export function isBoardAudioOpen(state, ses) {
+  if (!ses?.audioFile) return false;
+  const room = state.roomDoc;
+  return room ? !!(room.boardAudioOpen || room.boardMode === 'AUDIO') : !!state.localBoardAudioOpen;
+}
+
+export function renderProjectorAudioDockHtml(state, ses) {
+  if (!isBoardAudioOpen(state, ses)) return '';
+  const spd = Number(state.smartboardAudioSpeed || 1.0);
+  return `
+    <div class="board-audio-dock">
+      <strong style="font-size:0.82rem;color:#38BDF8;white-space:nowrap;">🔊 ${esc(ses.code)} Audio</strong>
+      <audio id="smartboardAudioEl" controls autoplay preload="metadata" src="${esc(ses.audioFile)}" style="flex:1;min-width:220px;max-width:560px;height:34px;"></audio>
+      <div style="display:inline-flex;gap:4px;align-items:center;">
+        <button type="button" id="sbAudioSpd085" class="btn ${spd < 1 ? 'cyan' : 'ghost'}" style="padding:4px 8px;font-size:0.75rem;color:#fff;border-color:#475569;" onclick="window.AIS.setSmartboardAudioSpeed(0.85)">0.85x</button>
+        <button type="button" id="sbAudioSpd100" class="btn ${spd >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 8px;font-size:0.75rem;color:#fff;border-color:#475569;" onclick="window.AIS.setSmartboardAudioSpeed(1.0)">1.0x</button>
+        <button type="button" class="btn ghost" style="padding:4px 9px;font-size:0.75rem;color:#FCA5A5;border-color:#64748B;" onclick="window.AIS.toggleBoardAudio(false)">✕ Hide</button>
+      </div>
+    </div>
+  `;
+}
+
 function getActiveBoardMode(state, ses) {
   const room = state.roomDoc;
   const hasSlides = !!ses.googleSlidesId;
@@ -837,7 +859,6 @@ function getActiveBoardMode(state, ses) {
   const raw = room ? (room.boardMode || fallback) : (state.localBoardMode || fallback);
   if (raw === 'VIDEO_0' && getVideoYtId(ses.videos?.[0])) return 'VIDEO_0';
   if (raw === 'VIDEO_1' && getVideoYtId(ses.videos?.[1])) return 'VIDEO_1';
-  if (raw === 'AUDIO' && ses.audioFile) return 'AUDIO';
   if (raw === 'STAGE') return 'STAGE';
   return hasSlides ? 'SLIDES' : 'STAGE';
 }
@@ -889,7 +910,7 @@ export function renderProjectorBarHtml(state, ses) {
         ${hasSlides ? `<button class="btn ${activeMode === 'SLIDES' ? 'ok' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>` : ''}
         ${hasVid1 ? `<button class="btn ${activeMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
         ${hasVid2 ? `<button class="btn ${activeMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
-        ${hasAudio ? `<button class="btn ${activeMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
+        ${hasAudio ? `<button class="btn ${isBoardAudioOpen(state, ses) ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.toggleBoardAudio()">${isBoardAudioOpen(state, ses) ? '🔊 Audio: ON' : '🔊 Audio'}</button>` : ''}
         ${room ? `<button class="btn ${activeMode === 'STAGE' ? 'cyan' : 'ghost'}" style="padding:5px 8px;font-size:0.78rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>` : ''}
         <button class="btn ghost" style="padding:5px 9px;font-size:0.78rem;" onclick="window.AIS.toggleSmartboardFullscreen()">⛶ Full Screen</button>
       </div>
@@ -944,33 +965,6 @@ export function renderProjectorOverlayHtml(state, ses) {
         </div>
       `;
     }
-  }
-
-  if (activeMode === 'AUDIO' && ses.audioFile) {
-    const hunt = Array.isArray(ses.audioMeta?.hunt) ? ses.audioMeta.hunt : [];
-    return `
-      <div class="board-overlay">
-        <div class="board-overlay-bar">
-          <strong>🔊 Lesson Audio: ${esc(ses.code)} — ${esc(ses.title)}</strong>
-          ${hasSlides ? `<button class="btn ok" style="padding:5px 12px;font-size:0.82rem;" onclick="window.AIS.setBoardMode('SLIDES')">✕ Back to Slides</button>` : ''}
-        </div>
-        <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:24px;">
-          <div class="card" style="width:100%;max-width:740px;padding:28px;background:#1E293B;color:#fff;border:1px solid #334155;text-align:center;">
-            <div style="font-size:2.4rem;margin-bottom:10px;">🎧</div>
-            <h2 style="margin:0 0 16px;font-size:1.5rem;">${esc(ses.code)}: ${esc(ses.title)}</h2>
-            <audio controls autoplay preload="metadata" src="${esc(ses.audioFile)}" style="width:100%;max-width:680px;"></audio>
-            ${
-              hunt.length
-                ? `<div style="margin-top:20px;text-align:left;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.35);border-radius:10px;padding:14px 16px;">
-                     <div class="kicker" style="color:#38BDF8;margin-bottom:6px;">LISTEN FOR</div>
-                     ${hunt.map((h, i) => `<div style="font-size:1.05rem;margin-top:4px;"><strong>${i + 1}.</strong> ${esc(h)}</div>`).join('')}
-                   </div>`
-                : ''
-            }
-          </div>
-        </div>
-      </div>
-    `;
   }
 
   if (activeMode !== 'STAGE') {
@@ -1242,9 +1236,11 @@ export function renderProjectorOverlayHtml(state, ses) {
 
 export function renderProjectorViewHtml(state, ses) {
   const hasSlides = !!ses.googleSlidesId;
+  const audioKey = isBoardAudioOpen(state, ses) ? String(ses.audioFile || '') : '';
   return `
     <div id="smartboardStage" data-slides-id="${esc(ses.googleSlidesId || '')}">
       <div id="smartboardBarMount">${renderProjectorBarHtml(state, ses)}</div>
+      <div id="smartboardAudioDock" data-audio-key="${esc(audioKey)}">${renderProjectorAudioDockHtml(state, ses)}</div>
       <div class="board-stage-viewport">
         ${hasSlides ? `<iframe id="smartboardSlidesIframe" class="board-slides-frame" src="https://docs.google.com/presentation/d/${esc(ses.googleSlidesId)}/embed?start=false&amp;loop=false&amp;delayms=3000" title="${esc(ses.code)} Google Slides" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>` : ''}
         <div id="smartboardOverlayMount">${renderProjectorOverlayHtml(state, ses)}</div>

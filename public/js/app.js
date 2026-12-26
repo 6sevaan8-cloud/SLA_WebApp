@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=58';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=59';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=58';
+} from './course-loader.js?v=59';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=58';
+} from './views-home.js?v=59';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=58';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=58';
-import { renderAdminPanelHtml } from './views-admin.js?v=58';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=58';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=58';
+} from './views-roster.js?v=59';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=59';
+import { renderAdminPanelHtml } from './views-admin.js?v=59';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=59';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=59';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=58';
+} from './mixer-engine.js?v=59';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=58';
+} from './firebase-config.js?v=59';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=58';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=58';
+} from './views-shift.js?v=59';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=59';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=58';
-import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=58';
+} from './views-extra-time.js?v=59';
+import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml, renderProjectorAudioDockHtml, isBoardAudioOpen } from './views-teacher-mobile.js?v=59';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=58';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=58';
+} from './collab-engine.js?v=59';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=59';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -337,6 +337,8 @@ const state = {
   showRosterDrawer: true,
   teacherViewMode: window.innerWidth <= 860 ? 'MOBILE' : 'PROJECTOR', // 'MOBILE' | 'PROJECTOR'
   localBoardMode: 'SLIDES',
+  localBoardAudioOpen: false,
+  smartboardAudioSpeed: 1.0,
   studentPreviewMode: false,
   remoteTab: 'REMOTE', // 'REMOTE' | 'PROGRESS' | 'LESSON' | 'SOCRATIC' | 'EXTRA'
   extraTimeSubTab: 'QUESTIONS', // 'QUESTIONS' | 'ROLEPLAY' | 'SPOT_LIES' | 'WYR' | 'BUILD'
@@ -2299,6 +2301,7 @@ window.AIS = {
     state.roomDoc = null;
     state.myPod = null;
     state.localBoardMode = 'SLIDES';
+    state.localBoardAudioOpen = false;
     state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     persistLocal();
     render();
@@ -3183,9 +3186,11 @@ window.AIS = {
       liveCollab: { active: false, open: false },
       liveMixer: { active: false },
       boardMode: 'SLIDES',
+      boardAudioOpen: false,
       updatedAt: new Date().toISOString()
     });
     state.localBoardMode = 'SLIDES';
+    state.localBoardAudioOpen = false;
     state.localProjectedExtraTime = null;
     state.collabPendingList = [];
     state.collabTeacherAuthors = {};
@@ -3225,6 +3230,7 @@ window.AIS = {
     }
     state.sessionIdx = idx;
     state.localBoardMode = 'SLIDES';
+    state.localBoardAudioOpen = false;
     state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     if (state.activeCourse) {
       state.sessionIdxByCourse = { ...(state.sessionIdxByCourse || {}), [state.activeCourse]: idx };
@@ -3244,6 +3250,7 @@ window.AIS = {
           ramadanMode: !!ses.isRamadanDefault,
           phase: 'BRIEFING',
           boardMode: 'SLIDES',
+          boardAudioOpen: false,
           focusPointIdx: null,
           maxUnlockedPhase: 1,
           eyesUpLocked: false,
@@ -3326,6 +3333,7 @@ window.AIS = {
       autoUnlockLabel: unlock.autoUnlockLabel,
       phase: state.activePhase || 'BRIEFING',
       boardMode: 'SLIDES',
+      boardAudioOpen: false,
       maxUnlockedPhase: PHASE_ORDER[state.activePhase] || 1,
       strictLock: true,
       eyesUpLocked: false,
@@ -3705,6 +3713,57 @@ window.AIS = {
       } catch (e) {
         console.warn('setBoardMode failed:', e);
       }
+    }
+  },
+
+  async toggleBoardAudio(forceState) {
+    const curOpen = state.roomDoc
+      ? !!(state.roomDoc.boardAudioOpen || state.roomDoc.boardMode === 'AUDIO')
+      : !!state.localBoardAudioOpen;
+    const next = typeof forceState === 'boolean' ? forceState : !curOpen;
+    state.localBoardAudioOpen = next;
+    const patch = { boardAudioOpen: next };
+    if (next) {
+      state.localUi = { ...(state.localUi || {}), showBoardQr: false };
+      if (state.localBoardMode === 'VIDEO_0' || state.localBoardMode === 'VIDEO_1' || state.localBoardMode === 'AUDIO') {
+        state.localBoardMode = 'SLIDES';
+      }
+      if (state.roomDoc && ['VIDEO_0', 'VIDEO_1', 'AUDIO'].includes(state.roomDoc.boardMode)) {
+        patch.boardMode = 'SLIDES';
+      }
+    } else if (state.roomDoc?.boardMode === 'AUDIO') {
+      patch.boardMode = 'SLIDES';
+    }
+    if (state.roomDoc) {
+      state.roomDoc = { ...state.roomDoc, ...patch };
+    }
+    render();
+    if (state.isTeacher && state.roomDoc && state.activeRoomCode) {
+      try {
+        await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
+          ...patch,
+          updatedAt: new Date().toISOString()
+        });
+      } catch (e) {
+        console.warn('toggleBoardAudio failed:', e);
+      }
+    }
+  },
+
+  setSmartboardAudioSpeed(rate) {
+    const clean = Number(rate) === 0.85 ? 0.85 : 1.0;
+    state.smartboardAudioSpeed = clean;
+    const el = document.getElementById('smartboardAudioEl');
+    if (el) el.playbackRate = clean;
+    const b085 = document.getElementById('sbAudioSpd085');
+    const b100 = document.getElementById('sbAudioSpd100');
+    if (b085) {
+      b085.classList.toggle('cyan', clean < 1);
+      b085.classList.toggle('ghost', clean >= 1);
+    }
+    if (b100) {
+      b100.classList.toggle('cyan', clean >= 1);
+      b100.classList.toggle('ghost', clean < 1);
     }
   },
 
@@ -5173,6 +5232,7 @@ window.AIS = {
     state.deliverablesList = [];
     state.activeCourse = found.code;
     state.localBoardMode = 'SLIDES';
+    state.localBoardAudioOpen = false;
     state.activePhase = 'BRIEFING';
     state.localProjectedExtraTime = null;
     state.localUi = { ...(state.localUi || {}), showBoardQr: false };
@@ -6514,11 +6574,29 @@ function render() {
     const slidesId = String(ses.googleSlidesId || '');
     if (existingStage && existingStage.getAttribute('data-slides-id') === slidesId) {
       const barMount = root.querySelector('#smartboardBarMount');
+      const audioDock = root.querySelector('#smartboardAudioDock');
       const ovMount = root.querySelector('#smartboardOverlayMount');
       if (barMount) barMount.innerHTML = renderProjectorBarHtml(state, ses);
+      if (audioDock) {
+        const wantAudioKey = isBoardAudioOpen(state, ses) ? String(ses.audioFile || '') : '';
+        if (audioDock.getAttribute('data-audio-key') !== wantAudioKey) {
+          if (!wantAudioKey) {
+            const oldEl = audioDock.querySelector('#smartboardAudioEl');
+            if (oldEl?.pause) oldEl.pause();
+          }
+          audioDock.setAttribute('data-audio-key', wantAudioKey);
+          audioDock.innerHTML = renderProjectorAudioDockHtml(state, ses);
+          if (wantAudioKey) {
+            const newEl = audioDock.querySelector('#smartboardAudioEl');
+            if (newEl) newEl.playbackRate = Number(state.smartboardAudioSpeed || 1.0);
+          }
+        }
+      }
       if (ovMount) ovMount.innerHTML = renderProjectorOverlayHtml(state, ses);
     } else {
       root.innerHTML = renderProjectorViewHtml(state, ses);
+      const newEl = root.querySelector('#smartboardAudioEl');
+      if (newEl) newEl.playbackRate = Number(state.smartboardAudioSpeed || 1.0);
     }
     return;
   }
