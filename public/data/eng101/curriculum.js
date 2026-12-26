@@ -7595,14 +7595,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:03",
-          "title": "Being polite: giving opinions and talking about mistakes Open on YouTube: y",
+          "title": "Being Polite: Giving Opinions & Talking About Mistakes",
           "youtubeId": "fTHaALnWE0U"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:41",
-          "title": "English for Hotel and Tourism: \"Checking into a hotel\" Open on YouTube: you",
+          "title": "English for Hotel & Tourism: Checking into a Hotel",
           "youtubeId": "wyqfYJX23lg"
         }
       ],
@@ -7632,44 +7632,59 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "sorter",
-          "title": "Sort It: Persuasive Review Flow vs. Journey Planning Lexis",
-          "prompt": "Tap the best box for each workplace example:",
+          "title": "Sort It: Pros & Benefits (+) vs. Cons & Contrast (–)",
+          "prompt": "Tap the best box for each review sentence:",
           "bins": [
-            "Persuasive Review Flow",
-            "Journey Planning Lexis"
+            "Pros & Benefits (+)",
+            "Cons & Contrast (–)"
           ],
           "items": [
             {
-              "text": "Winning the national skills medal after six months of practice was a proud personal achievement.",
+              "text": "One good thing is that the scheduling app saves hours every Sunday.",
+              "bin": 0,
+              "why": "'One good thing is...' introduces a clear benefit (+)."
+            },
+            {
+              "text": "On the other hand, some senior staff feel nervous using new apps.",
               "bin": 1,
-              "why": "An achievement is a meaningful goal reached through sustained effort and skill."
+              "why": "'On the other hand,' introduces a contrasting drawback (–)."
             },
             {
-              "text": "Walk straight ahead past the cafeteria, and you will see Hall B on your right.",
+              "text": "Another benefit is that drivers see shift updates live on their phones.",
               "bin": 0,
-              "why": "'Straight ahead' directs someone to continue forward in a line without turning."
+              "why": "'Another benefit is...' adds a second positive strength (+)."
             },
             {
-              "text": "One good thing is... <-> On the other hand,... — e.g. \"One good thing is speed; on the other ha",
-              "bin": 0,
-              "why": "Balanced Discussion"
-            },
-            {
-              "text": "3–4 Trainees + 1 Real Saudi Target Job Role — e.g. \"Save your team names & target role in the A",
+              "text": "However, hotel accommodation gets expensive during peak festival weeks.",
               "bin": 1,
-              "why": "Project Team Launch"
+              "why": "'However,' highlights a fair negative point or cost drawback (–)."
             },
             {
-              "text": "1. Intro -> 2. Pros & Cons -> 3. Recommendation — e.g. \"Overall, I recommend this app to busy s",
+              "text": "Its best feature is the convenient location beside the metro hall.",
               "bin": 0,
-              "why": "Persuasive Review Flow"
+              "why": "'Its best feature is...' spotlights a top advantage (+)."
+            },
+            {
+              "text": "Another downside is that offline maps load very slowly on older phones.",
+              "bin": 1,
+              "why": "'Another downside is...' flags an additional flaw to note (–)."
+            },
+            {
+              "text": "Guests praised the fresh local cuisine and friendly evening service.",
+              "bin": 0,
+              "why": "Praising food and service describes clear strengths (+)."
+            },
+            {
+              "text": "Although the rooms are clean, the airport bus takes forty minutes.",
+              "bin": 1,
+              "why": "A forty-minute ride is a practical travel drawback (–)."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S11 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -7698,9 +7713,36 @@ export const CURRICULUM = {
               "Cons only, then greeting"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Our three-day AlUla ________ lists every morning tour and lunch stop.",
+            "opts": [
+              "An itinerary",
+              "A reservation",
+              "A landmark"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Call the hotel early to make ________ for next weekend's workshop.",
+            "opts": [
+              "a souvenir",
+              "a reservation",
+              "a cuisine"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. '________, the printer is fast; on the other hand, ink costs more.'",
+            "opts": [
+              "One good thing",
+              "On other hands",
+              "On the one hand"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Balanced travel and review language for NEOM Green Port.",
+        "goodOutcome": "6/6 right! Balanced travel and review language for NEOM Green Port.",
         "trapNote": "Re-check travel nouns and the exact contrast phrase 'On the other hand,'."
       },
       "liveJigsaw": {
@@ -7724,7 +7766,7 @@ export const CURRICULUM = {
               "Clue: One benefit is live alerts; on the other hand, crashes risk data.",
               "Use: 2 phrases (One good thing is, On the other hand, I see what you mean)."
             ],
-            "spokenStarter": "Excuse me — Overall, I recommend this app to busy students.",
+            "spokenStarter": "One good thing about switching to tablets is speed; on the other hand, staff need training.",
             "verifyPrompt": "What belongs in the final sentence of a helpful restaurant or hotel review?",
             "verifyOptions": [
               "A clear recommendation",
@@ -7734,8 +7776,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — كتابة المراجعات (Reviews) وموازنة الإيجابيات والسلبيات",
-            "stretchTrap": "One good thing is... <-> On the other hand,... — e.g. \"One good thing is speed; on the other hand, training takes time.\"",
-            "stretchAns": "'Don't put all your eggs in one basket' advises diversifying options rather than risking everything on one plan."
+            "stretchTrap": "What exact 4-word phrase introduces a balanced negative point?",
+            "stretchAns": "'On the other hand,' introduces a fair contrasting drawback after a positive point."
           },
           {
             "key": "role_b",
@@ -7745,9 +7787,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Acknowledge your partner ('I see what you mean!'), then review a Saudi or international destination you know using 2 travel words ('landmark, cuisine, accommodation') and a recommendation!",
               "Clue: Confirm your hotel reservation and daily client itinerary.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (I see what you mean, accommodation, Overall I recommend)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I see what you mean! For travel, I recommend AlUla for its landmarks and local cuisine.",
             "verifyPrompt": "Please arrive two hours before ________ so security screening feels calm.",
             "verifyOptions": [
               "arrival",
@@ -7984,20 +8026,20 @@ export const CURRICULUM = {
           "...early during peak season."
         ],
         [
-          "Could you please tell me...",
-          "...what time the morning shift starts?"
+          "One good thing is speed;...",
+          "...on the other hand, training takes time."
         ],
         [
-          "Every driver inside the warehouse...",
-          "...must wear a safety helmet."
+          "I see what you mean,...",
+          "...yet offline maps still load slowly."
         ],
         [
-          "Our Riyadh team has already...",
-          "...checked all twenty cargo boxes."
+          "Our three-day AlUla itinerary...",
+          "...includes morning tours and local cuisine."
         ],
         [
-          "Do you know where...",
-          "...the new training room is located?"
+          "Before starting your team project,...",
+          "...assign clear roles and one deadline."
         ]
       ],
       "bingoPrompts": [
