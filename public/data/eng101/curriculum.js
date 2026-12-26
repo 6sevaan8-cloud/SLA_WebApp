@@ -5481,14 +5481,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:20",
-          "title": "Asking for Directions – Everyday English Dialogues Open on YouTube: youtu.b",
+          "title": "Asking for Directions – Everyday English Dialogues",
           "youtubeId": "Lms1qBpfYIM"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:09",
-          "title": "Professional Skills: Active Listening Open on YouTube: youtu.be/urStEJ6uF84",
+          "title": "Professional Skills: Active Listening",
           "youtubeId": "urStEJ6uF84"
         }
       ],
@@ -5518,48 +5518,63 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "sorter",
-          "title": "Sort It: Landmark Prepositions vs. Active Echo Strategy",
-          "prompt": "Tap the best box for each workplace example:",
+          "title": "Sort It: Instant Offer ('Will') vs. Booked Plan (be + -ing)",
+          "prompt": "Tap the best box for each workplace or campus sentence:",
           "bins": [
-            "Landmark Prepositions",
-            "Active Echo Strategy"
+            "Instant Offer ('Will')",
+            "Booked Plan (be + -ing)"
           ],
           "items": [
             {
-              "text": "Oh no, I left my pen in my locker! Wait a second—I will borrow one.",
+              "text": "Oh no, I dropped my pen! Wait a second — I will grab another one.",
+              "bin": 0,
+              "why": "Spotting a problem right now triggers a spontaneous decision with 'will + base verb'."
+            },
+            {
+              "text": "Everything is booked: our team is meeting the port director at 9 tomorrow.",
               "bin": 1,
-              "why": "Realizing a problem right now triggers a spontaneous decision with 'will + base verb'."
+              "why": "A confirmed calendar meeting is a fixed arrangement using present continuous ('is meeting')."
             },
             {
-              "text": "Everything is booked: our department is having dinner at the seafront restaurant tonight.",
+              "text": "The phone is ringing right now — I will answer it for you!",
               "bin": 0,
-              "why": "A pre-booked group dinner is a fixed future arrangement expressed with present continuous ('is having')."
+              "why": "Reacting immediately to a ringing phone uses spontaneous 'will + base verb'."
             },
             {
-              "text": "will ('ll) + Base Verb (decided right now) — e.g. \"You dropped your files—I will pick them up!\"",
-              "bin": 0,
-              "why": "'Will' Spontaneous Offer"
-            },
-            {
-              "text": "am / is / are + Verb-ing + Future Time — e.g. \"We are having dinner with clients tonight at 8.\"",
+              "text": "Our tickets are printed: we are flying to Dammam next Monday morning.",
               "bin": 1,
-              "why": "Present Continuous Future"
+              "why": "Printed tickets prove a pre-arranged future trip ('are flying')."
             },
             {
-              "text": "straight ahead • turn left at • opposite • next to — e.g. \"Walk straight ahead; the clinic is o",
+              "text": "Those boxes look heavy! Stay there and I will open the door.",
               "bin": 0,
-              "why": "Landmark Prepositions"
+              "why": "Offering help on the spot uses 'will + base verb'."
+            },
+            {
+              "text": "I reserved a table: we are having dinner with clients tonight at 8.",
+              "bin": 1,
+              "why": "A reserved table signals a booked future plan ('are having')."
+            },
+            {
+              "text": "The screen went blank — give me one minute and I will restart it.",
+              "bin": 0,
+              "why": "Fixing a sudden problem right now takes spontaneous 'will'."
+            },
+            {
+              "text": "It is on our calendar: our class is touring Jeddah Port next Tuesday.",
+              "bin": 1,
+              "why": "A scheduled calendar visit uses present continuous ('is touring')."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S07 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. The cargo clinic stands directly across the street, ________ the main bank.",
+            "label": "1. The cargo clinic stands across the street, ________ the main bank.",
             "opts": [
               "straight",
               "opposite",
@@ -5571,7 +5586,7 @@ export const CURRICULUM = {
             "label": "2. Oh, you dropped your shipping tags! Wait, I ________ pick them up.",
             "opts": [
               "have",
-              "was",
+              "been",
               "will"
             ],
             "best": 2
@@ -5581,17 +5596,44 @@ export const CURRICULUM = {
             "opts": [
               "is visiting",
               "has visited",
-              "will visits"
+              "was visited"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Walk past the bakery and turn left ________ the traffic lights.",
+            "opts": [
+              "to",
+              "at",
+              "on"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. A guard says 'Gate 3 is beside the cafe.' Pick the best echo reply.",
+            "opts": [
+              "Is Gate 3 open now?",
+              "That cafe looks nice.",
+              "Beside the cafe, got it!"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Our flights are paid: we ________ to Riyadh for the workshop Sunday.",
+            "opts": [
+              "are flying",
+              "had flown",
+              "will flew"
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Visitors can navigate Jeddah Islamic Port with zero confusion.",
+        "goodOutcome": "6/6 right! Visitors can navigate Jeddah Islamic Port with zero confusion.",
         "trapNote": "Re-check 'will' instant offers versus 'be + V-ing' booked future plans."
       },
       "liveJigsaw": {
         "title": "Live Wayfinding + Weekend Plan Swap",
-        "mission": "Act out a fast two-part conversation: guiding a visitor with active confirmation, then making.",
+        "mission": "Act out a fast two-part conversation: guide a visitor with active echo-confirmation, then share weekend plans.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about landmark prepositions?",
@@ -5610,7 +5652,7 @@ export const CURRICULUM = {
               "Clue: Take the lift to floor two; Lab 4 is beside the library.",
               "Use: 2 phrases (straight ahead, Just to confirm, We're meeting)."
             ],
-            "spokenStarter": "Excuse me — Walk straight ahead; the clinic is opposite the bank.",
+            "spokenStarter": "Excuse me, could you tell me how to get to the training clinic?",
             "verifyPrompt": "To reach the clinic, walk past the bakery and turn right ________ the bank.",
             "verifyOptions": [
               "on",
@@ -5620,7 +5662,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — السؤال عن الاتجاهات وتأكيد الفهم والخطط المستقبلية",
-            "stretchTrap": "will ('ll) + Base Verb (decided right now) — e.g. \"You dropped your files—I will pick them up!\"",
+            "stretchTrap": "Which preposition fits: 'Turn left ___ the traffic lights'?",
             "stretchAns": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
           },
           {
@@ -5631,9 +5673,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Give clear 3-step landmark directions ('straight ahead, lift, opposite'), verify your partner understood, then share 2 fixed 'We're...-ing' weekend plans!",
               "Clue: So, Bay 14 behind Warehouse C—just to confirm, 2 p.m.?",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (straight ahead, opposite, We're meeting)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Walk straight ahead, take the lift to floor two, and it's opposite the cafe.",
             "verifyPrompt": "A guard says: 'Gate Four is behind the mosque.' Which reply echoes to confirm?",
             "verifyOptions": [
               "The mosque looks quite tall!",
