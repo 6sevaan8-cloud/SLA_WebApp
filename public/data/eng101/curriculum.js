@@ -8106,14 +8106,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:32",
-          "title": "HOW TO START A PITCH OR PRESENTATION Open on YouTube: youtu.be/P2LwuF7zn9c ",
+          "title": "How to Start a Pitch or Presentation",
           "youtubeId": "P2LwuF7zn9c"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:01",
-          "title": "Visit Saudi Arabia Open on YouTube: youtu.be/WBotvcJgCD8  (Reale Ambasciata",
+          "title": "Visit Saudi Arabia",
           "youtubeId": "WBotvcJgCD8"
         }
       ],
@@ -8147,36 +8147,51 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace English sentence:",
           "cards": [
             {
-              "claim": "Walk \"since Monday\" past the cafeteria, and you will see Hall B on your right.",
+              "claim": "Our three-day \"itinerary\" includes hotel accommodation near the sea.",
+              "isFact": true,
+              "why": "FACT: An itinerary plans every day's stops and schedule on a trip."
+            },
+            {
+              "claim": "The resort is calm; \"in another hand\", the airport drive takes an hour.",
               "isFact": false,
-              "why": "MYTH: Use \"straight ahead\" instead of \"since Monday\"."
+              "why": "MYTH: Always use the exact idiom 'on the other hand,'."
             },
             {
-              "claim": "Rule check: many / a few + Plural | much / a little + Non-Count — e.g. \"There are many cafes and very ",
+              "claim": "There are \"many\" historic gates and \"very little\" traffic inside Diriyah.",
               "isFact": true,
-              "why": "FACT: Key rule for Count vs. Non-Count."
+              "why": "FACT: 'Many' matches plural 'gates'; 'very little' matches non-count 'traffic'."
             },
             {
-              "claim": "Rule check: On the other hand, + Clause — e.g. \"Prices are reasonable; on the other hand, parking is t",
-              "isFact": true,
-              "why": "FACT: Key rule for Exact Idiom."
+              "claim": "The tourist desk shared very helpful \"informations\" about ferry times.",
+              "isFact": false,
+              "why": "MYTH: 'Information' is non-count — NEVER add '-s'."
             },
             {
-              "claim": "Rule check: Overall, / To sum up, + Clear Recommendation — e.g. \"Overall, I strongly recommend booking",
+              "claim": "\"Overall, I strongly recommend\" booking winter hotel rooms early.",
               "isFact": true,
-              "why": "FACT: Key rule for Overall Recommendation."
+              "why": "FACT: 'Overall,' opens a clear, balanced final recommendation."
             },
             {
-              "claim": "Rule check: itinerary (plan) | accommodation (stay) | reservation — e.g. \"Our three-day itinerary incl",
+              "claim": "We booked seaside \"itinerary\" for three nights near Obhur.",
+              "isFact": false,
+              "why": "MYTH: A hotel or place to stay is 'accommodation', not 'itinerary'."
+            },
+            {
+              "claim": "Make a hotel \"reservation\" early before the busy winter festival.",
               "isFact": true,
-              "why": "FACT: Key rule for Itinerary & Accommodation."
+              "why": "FACT: A reservation books a room, table, or ticket in advance."
+            },
+            {
+              "claim": "There \"is many\" green parks and quiet trails in Abha.",
+              "isFact": false,
+              "why": "MYTH: Plural 'parks' requires 'There ARE many green parks'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S12 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -8205,14 +8220,41 @@ export const CURRICULUM = {
               "First, I describe"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Prices are reasonable; ________, parking gets very tight on weekends.",
+            "opts": [
+              "On the other hand,",
+              "In another hand,",
+              "At second hand,"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Abha has ________ and very little noisy traffic on cool evenings.",
+            "opts": [
+              "much green parks",
+              "many green parks",
+              "a few green park"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. The tourist desk shared helpful ________ about ferry times.",
+            "opts": [
+              "informations",
+              "advices",
+              "information"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your destination pitch works well at Madinah Airport Cargo.",
+        "goodOutcome": "6/6 right! Your destination pitch works well at Madinah Airport Cargo.",
         "trapNote": "Re-check pairing 'very little' with non-count nouns and closing with 'Overall,'."
       },
       "liveJigsaw": {
         "title": "60s Saudi Destination Pitch & Service Shark Tank",
-        "mission": "Partner A pitches a Saudi weekend trip (AlUla, Jeddah, Riyadh, or Abha); Partner B.",
+        "mission": "Partner A pitches a Saudi weekend trip (AlUla, Jeddah, Riyadh, or Abha); Partner B debates 1 drawback and closes with a balanced verdict!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about itinerary & accommodation?",
@@ -8231,7 +8273,7 @@ export const CURRICULUM = {
               "Clue: One good thing is the desert scenery; on the other hand, book early!",
               "Use: 2 phrases (One good thing, On the other hand, I see what you mean)."
             ],
-            "spokenStarter": "Excuse me — There are many cafes and very little noise along the path.",
+            "spokenStarter": "One good thing about AlUla is its desert scenery; there are many scenic trails and very little noise.",
             "verifyPrompt": "A guest asks for a five-day Abha plan showing daily stops and hotel nights. Which term fits?",
             "verifyOptions": [
               "Hotel booking",
@@ -8241,8 +8283,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — عرض الوجهات السعودية ومشروع الوحدة (المرحلة الأولى)",
-            "stretchTrap": "On the other hand, + Clause — e.g. \"Prices are reasonable; on the other hand, parking is tight.\"",
-            "stretchAns": "'Excuse me, how do I get to...?' opens a polite direction inquiry naturally."
+            "stretchTrap": "Fix this contrast phrase: 'In another hand, hotel accommodation fills fast in winter.'",
+            "stretchAns": "Use the exact English idiom 'On the other hand,' to introduce a contrasting drawback."
           },
           {
             "key": "role_b",
@@ -8252,9 +8294,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Acknowledge Partner A ('I see what you mean, but...'), raise 1 realistic con ('On the other hand,...'), and close with an 'Overall,...' verdict!",
               "Clue: Visitors enjoy many walking trails and delicious local cuisine.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (I see what you mean, On the other hand, Overall I recommend)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I see what you mean, but on the other hand, hotels fill fast — overall, book early!",
             "verifyPrompt": "Which sentence uses a quantifier correctly with a non-count noun in a travel tip?",
             "verifyOptions": [
               "Bring a little warm clothing.",
@@ -8499,16 +8541,16 @@ export const CURRICULUM = {
           "...booking tickets two weeks ahead."
         ],
         [
-          "Everything is booked: our department is...",
-          "...having dinner at the seafront restaurant tonight."
+          "There are many cafes and...",
+          "...very little noise along the path."
         ],
         [
-          "Could you please tell me...",
-          "...what time the morning shift starts?"
+          "One good thing about Jeddah is...",
+          "...its historic landmarks and local cuisine."
         ],
         [
-          "Every driver inside the warehouse...",
-          "...must wear a safety helmet."
+          "Small hotels fill up fast in winter,...",
+          "...so you should make a reservation early."
         ]
       ],
       "bingoPrompts": [
