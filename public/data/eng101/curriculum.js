@@ -3893,7 +3893,7 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:39",
-          "title": "Sustainable Building Materials for the Future Open on YouTube: youtu.be/DAN",
+          "title": "Sustainable Building Materials for the Future",
           "youtubeId": "DANaBPcXuWc"
         },
         {
@@ -3931,39 +3931,54 @@ export const CURRICULUM = {
         "lab": {
           "type": "compare",
           "title": "Myth vs. Fact Buzzer (S04)",
-          "prompt": "Tap MYTH or FACT for each workplace English sentence:",
+          "prompt": "Tap MYTH or FACT for each green materials & city life sentence:",
           "cards": [
             {
-              "claim": "Rana felt nervous on day one, yet she \"settled in\" quickly at her new Jeddah branch.",
+              "claim": "This reusable shipping crate is made of natural bamboo.",
               "isFact": true,
-              "why": "FACT: To 'settle in' means becoming comfortable and familiar in a new job or city."
+              "why": "FACT: Use 'be + made of + material noun' to describe materials."
             },
             {
-              "claim": "To stay active after office hours, Bader \"ran into\" swimming at the neighborhood club.",
+              "claim": "Those reusable shopping bags are make of cottons.",
               "isFact": false,
-              "why": "MYTH: Use \"took up\" instead of \"ran into\"."
+              "why": "MYTH: Say 'are made of cotton' (past participle 'made' + uncountable 'cotton')."
             },
             {
-              "claim": "Convert cleanly: 'Did the courier sign the receipt?' -> 'Do you know \"if did courier sign\" the receipt?'",
+              "claim": "Packers put 'fragile' labels on thin glass jars that break easily.",
+              "isFact": true,
+              "why": "FACT: 'Fragile' describes items that break easily; the opposite is 'durable'."
+            },
+            {
+              "claim": "Delivery riders wear jackets waterproofs in winter rain.",
               "isFact": false,
-              "why": "MYTH: Use \"if the courier signed\" instead of \"if did courier sign\"."
+              "why": "MYTH: Adjectives go BEFORE nouns with zero plural '-s' ('waterproof jackets')."
             },
             {
-              "claim": "Rule check: convenience & jobs <-> peace & crisp air — e.g. \"Cities offer hospitals, while villages of",
+              "claim": "Heavy traffic congestion and exhaust fumes slow morning commuters.",
               "isFact": true,
-              "why": "FACT: Key rule for City vs. Countryside."
+              "why": "FACT: 'Congestion' (crowded roads) and 'fumes' (smoke/gas) are common city problems."
             },
             {
-              "claim": "Rule check: be + made of + Material Noun — e.g. \"This reusable bag is made of natural cotton.\"",
+              "claim": "Too many green parks cause dangerous air fumes downtown.",
+              "isFact": false,
+              "why": "MYTH: Parks improve fresh air — old diesel engines and factories release fumes."
+            },
+            {
+              "claim": "Sustainable packaging helps cut street litter and factory waste.",
               "isFact": true,
-              "why": "FACT: Key rule for What Things Are."
+              "why": "FACT: Eco-friendly materials reduce waste and protect the environment."
+            },
+            {
+              "claim": "Fast downtown growth created a huge durable of parking spaces.",
+              "isFact": false,
+              "why": "MYTH: Use the noun 'shortage' ('a shortage of parking spaces')."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S04 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the right material or city phrase for all 6 Yanbu City shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -3992,14 +4007,41 @@ export const CURRICULUM = {
               "countryside"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Outdoor dock workers wear ________ coats during heavy rainstorms.",
+            "opts": [
+              "waterproof",
+              "artificial",
+              "overcrowded"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. The new office ordered ________ tables for the training hall.",
+            "opts": [
+              "bamboo strongs",
+              "bamboos strong",
+              "strong bamboo"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Old factory chimneys release dirty ________ into the city sky.",
+            "opts": [
+              "parks",
+              "fumes",
+              "lanes"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! You described green materials cleanly for Yanbu Industrial City.",
+        "goodOutcome": "6/6 right! You described green materials cleanly for Yanbu Industrial City.",
         "trapNote": "Re-check 'be made of' and opposite material adjectives like durable/fragile."
       },
       "liveJigsaw": {
         "title": "Big City Energy vs. Peaceful Green Town",
-        "mission": "Debate whether a young graduate should live in downtown Riyadh/Jeddah or a calm green.",
+        "mission": "Debate whether a young graduate should live in downtown Riyadh/Jeddah or a calm green town like Abha.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about what things are?",
@@ -4018,7 +4060,7 @@ export const CURRICULUM = {
               "Clue: Wrap ceramic bowls carefully because ceramic is fragile.",
               "Use: 2 phrases (durable, sustainable, congestion)."
             ],
-            "spokenStarter": "Excuse me — This reusable bag is made of natural cotton.",
+            "spokenStarter": "Cities offer great job convenience, though morning congestion can slow us down.",
             "verifyPrompt": "Traditional Saudi coffee cups and fine floor tiles are commonly made of ________.",
             "verifyOptions": [
               "cotton",
@@ -4028,8 +4070,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — المواد الصديقة للبيئة وتطور المدن",
-            "stretchTrap": "congestion • fumes • shortage • overcrowding — e.g. \"Morning congestion and fumes slow commuters.\"",
-            "stretchAns": "To 'settle in' means becoming comfortable and familiar in a new job or city."
+            "stretchTrap": "Spot the trap: 'We ordered crates wooden durables for the port.'",
+            "stretchAns": "Adjectives stand BEFORE the noun with zero plural '-s': 'durable wooden crates'."
           },
           {
             "key": "role_b",
@@ -4039,9 +4081,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Contrast city overcrowding/noise with crisp mountain air and space, and explain what your home desk/bag is made of!",
               "Clue: Waterproof jackets keep drivers dry in winter rain.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 'durable', 'fragile', and 'made of'."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Quieter towns avoid heavy fumes, and my bag is made of durable fabric.",
             "verifyPrompt": "Rain jackets protect outdoor dock staff because the outer cloth is ________.",
             "verifyOptions": [
               "breathable",
