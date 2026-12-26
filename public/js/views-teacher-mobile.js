@@ -693,12 +693,17 @@ export function renderMobileRemoteHtml(state, ses) {
         ${
           ses.audioFile && String(ses.audioFile).trim()
             ? `<audio controls preload="metadata" style="width:100%;margin:8px 0;" src="${esc(ses.audioFile)}"></audio>`
-            : Array.isArray(ses.audioMeta?.turns) && ses.audioMeta.turns.length
-              ? `<div style="margin:8px 0;padding:9px 11px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;font-size:0.82rem;line-height:1.5;">
-                  <div style="font-weight:800;color:#0369A1;margin-bottom:4px;">💬 Live 2-Speaker Script — ${esc(ses.audioMeta.title || ses.code)}:</div>
-                  ${ses.audioMeta.turns.map((t) => `<div><strong>${esc(t.s)}:</strong> ${esc(t.t)}</div>`).join('')}
-                </div>`
-              : ''
+            : ''
+        }
+        ${
+          Array.isArray(ses.audioMeta?.turns) && ses.audioMeta.turns.length
+            ? `<details style="margin:6px 0 8px;padding:8px 10px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;font-size:0.84rem;line-height:1.5;">
+                <summary style="cursor:pointer;font-weight:800;color:#0369A1;">📄 Show Audio Script (${ses.audioMeta.turns.length} lines)</summary>
+                <div style="margin-top:6px;">
+                  ${ses.audioMeta.turns.map((t) => `<div style="margin-bottom:4px;"><strong>${esc(t.speaker || t.s || '')}:</strong> ${esc(t.text || t.t || '')}</div>`).join('')}
+                </div>
+              </details>`
+            : ''
         }
         <div style="font-size:0.84rem;color:var(--muted);"><strong>Shift Flow:</strong> ${esc(pocket.timeline || '')}</div>
       </div>
@@ -839,15 +844,28 @@ export function isBoardAudioOpen(state, ses) {
 export function renderProjectorAudioDockHtml(state, ses) {
   if (!isBoardAudioOpen(state, ses)) return '';
   const spd = Number(state.smartboardAudioSpeed || 1.0);
+  const turns = Array.isArray(ses.audioMeta?.turns) ? ses.audioMeta.turns : [];
+  const showScript = !!state.smartboardAudioScriptOpen;
   return `
     <div class="board-audio-dock">
-      <strong style="font-size:0.82rem;color:#38BDF8;white-space:nowrap;">🔊 ${esc(ses.code)} Audio</strong>
-      <audio id="smartboardAudioEl" controls autoplay preload="metadata" src="${esc(ses.audioFile)}" style="flex:1;min-width:220px;max-width:560px;height:34px;"></audio>
-      <div style="display:inline-flex;gap:4px;align-items:center;">
-        <button type="button" id="sbAudioSpd085" class="btn ${spd < 1 ? 'cyan' : 'ghost'}" style="padding:4px 8px;font-size:0.75rem;color:#fff;border-color:#475569;" onclick="window.AIS.setSmartboardAudioSpeed(0.85)">0.85x</button>
-        <button type="button" id="sbAudioSpd100" class="btn ${spd >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 8px;font-size:0.75rem;color:#fff;border-color:#475569;" onclick="window.AIS.setSmartboardAudioSpeed(1.0)">1.0x</button>
-        <button type="button" class="btn ghost" style="padding:4px 9px;font-size:0.75rem;color:#FCA5A5;border-color:#64748B;" onclick="window.AIS.toggleBoardAudio(false)">✕ Hide</button>
+      <div class="board-audio-dock-row">
+        <strong style="font-size:0.82rem;color:#38BDF8;white-space:nowrap;">🔊 ${esc(ses.code)} Audio</strong>
+        <audio id="smartboardAudioEl" controls autoplay preload="metadata" src="${esc(ses.audioFile)}" style="flex:1;min-width:220px;max-width:540px;height:34px;"></audio>
+        <div style="display:inline-flex;gap:5px;align-items:center;flex-wrap:wrap;">
+          <button type="button" id="sbAudioSpd085" class="board-dock-btn ${spd < 1 ? 'is-active' : ''}" onclick="window.AIS.setSmartboardAudioSpeed(0.85)">0.85x</button>
+          <button type="button" id="sbAudioSpd100" class="board-dock-btn ${spd >= 1 ? 'is-active' : ''}" onclick="window.AIS.setSmartboardAudioSpeed(1.0)">1.0x</button>
+          ${turns.length ? `<button type="button" id="sbAudioScriptBtn" class="board-dock-btn ${showScript ? 'is-active' : ''}" onclick="window.AIS.toggleBoardAudioScript()">${showScript ? '📄 Hide Script' : '📄 Script'}</button>` : ''}
+          <button type="button" class="board-dock-btn is-close" onclick="window.AIS.toggleBoardAudio(false)">✕ Hide</button>
+        </div>
       </div>
+      ${
+        turns.length
+          ? `<div id="smartboardAudioScriptBox" class="board-audio-script" style="display:${showScript ? 'block' : 'none'};">
+              <div style="font-weight:800;font-size:0.82rem;color:#38BDF8;margin-bottom:6px;">💬 ${esc(ses.audioMeta?.title || ses.code + ' Audio Script')}</div>
+              ${turns.map((t) => `<div style="margin-bottom:4px;"><strong style="color:#38BDF8;">${esc(t.speaker || t.s || '')}:</strong> ${esc(t.text || t.t || '')}</div>`).join('')}
+            </div>`
+          : ''
+      }
     </div>
   `;
 }

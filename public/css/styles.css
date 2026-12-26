@@ -2746,14 +2746,58 @@ body.smartboard-fullbleed .shell {
 }
 .board-audio-dock {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding: 6px 12px;
+  flex-direction: column;
+  padding: 0;
   background: #0F172A;
   color: #F8FAFC;
   border-bottom: 1px solid #334155;
   flex-shrink: 0;
+}
+.board-audio-dock-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 6px 12px;
+}
+.board-dock-btn {
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 7px;
+  border: 1px solid #475569;
+  background: #1E293B;
+  color: #E2E8F0;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.board-dock-btn:hover {
+  background: #334155;
+  color: #FFFFFF;
+}
+.board-dock-btn.is-active {
+  background: #0284C7;
+  border-color: #38BDF8;
+  color: #FFFFFF;
+}
+.board-dock-btn.is-close {
+  background: #450A0A;
+  border-color: #991B1B;
+  color: #FECACA;
+}
+.board-dock-btn.is-close:hover {
+  background: #7F1D1D;
+  color: #FFFFFF;
+}
+.board-audio-script {
+  padding: 10px 16px 12px;
+  background: #1E293B;
+  border-top: 1px solid #334155;
+  color: #F8FAFC;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  max-height: 32vh;
+  overflow-y: auto;
 }
 .board-stage-viewport {
   position: relative;

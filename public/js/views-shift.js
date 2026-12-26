@@ -1250,7 +1250,7 @@ export function renderPhase1BriefingHtml(state, ses) {
                    <button type="button" class="btn ${(state.audioSpeed || 1) >= 1 ? 'cyan' : 'ghost'}" style="padding:4px 9px;font-size:0.76rem;" onclick="window.AIS.setAudioSpeed(1.0)">▶ 1.0x</button>`
                 : '<span class="badge badge-info" style="font-size:0.74rem;">Listen First • Read Aloud</span>'
             }
-            <button type="button" class="btn ${showDlg ? 'warn' : 'cyan'}" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('dlg_${sc}')">${showDlg ? 'Hide Script ▲' : '💬 Read Dialogue ▼'}</button>
+            <button type="button" class="btn ${showDlg ? 'warn' : 'cyan'}" style="padding:5px 10px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('dlg_${sc}')">${showDlg ? '📄 Hide Script ▲' : '📄 Show Script ▼'}</button>
           </div>
         </div>
         ${
@@ -1268,7 +1268,7 @@ export function renderPhase1BriefingHtml(state, ses) {
         ${
           showDlg
             ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid #334155;font-size:0.9rem;line-height:1.55;">
-                ${dlgTurns.map((t) => `<div style="margin-bottom:5px;"><strong style="color:#38BDF8;">${esc(t.s)}:</strong> ${esc(t.t)}</div>`).join('')}
+                ${dlgTurns.map((t) => `<div style="margin-bottom:5px;"><strong style="color:#38BDF8;">${esc(t.speaker || t.s || '')}:</strong> ${esc(t.text || t.t || '')}</div>`).join('')}
                 ${
                   dlgClues.length
                     ? `<div style="margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(16,185,129,0.2);border:1px solid #34D399;font-size:0.84rem;color:#ECFDF5;">

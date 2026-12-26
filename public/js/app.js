@@ -3722,6 +3722,7 @@ window.AIS = {
       : !!state.localBoardAudioOpen;
     const next = typeof forceState === 'boolean' ? forceState : !curOpen;
     state.localBoardAudioOpen = next;
+    if (!next) state.smartboardAudioScriptOpen = false;
     const patch = { boardAudioOpen: next };
     if (next) {
       state.localUi = { ...(state.localUi || {}), showBoardQr: false };
@@ -3757,13 +3758,19 @@ window.AIS = {
     if (el) el.playbackRate = clean;
     const b085 = document.getElementById('sbAudioSpd085');
     const b100 = document.getElementById('sbAudioSpd100');
-    if (b085) {
-      b085.classList.toggle('cyan', clean < 1);
-      b085.classList.toggle('ghost', clean >= 1);
-    }
-    if (b100) {
-      b100.classList.toggle('cyan', clean >= 1);
-      b100.classList.toggle('ghost', clean < 1);
+    if (b085) b085.classList.toggle('is-active', clean < 1);
+    if (b100) b100.classList.toggle('is-active', clean >= 1);
+  },
+
+  toggleBoardAudioScript(forceState) {
+    const next = typeof forceState === 'boolean' ? forceState : !state.smartboardAudioScriptOpen;
+    state.smartboardAudioScriptOpen = next;
+    const box = document.getElementById('smartboardAudioScriptBox');
+    if (box) box.style.display = next ? 'block' : 'none';
+    const btn = document.getElementById('sbAudioScriptBtn');
+    if (btn) {
+      btn.classList.toggle('is-active', next);
+      btn.textContent = next ? '📄 Hide Script' : '📄 Script';
     }
   },
 
@@ -6584,6 +6591,7 @@ function render() {
             const oldEl = audioDock.querySelector('#smartboardAudioEl');
             if (oldEl?.pause) oldEl.pause();
           }
+          state.smartboardAudioScriptOpen = false;
           audioDock.setAttribute('data-audio-key', wantAudioKey);
           audioDock.innerHTML = renderProjectorAudioDockHtml(state, ses);
           if (wantAudioKey) {
