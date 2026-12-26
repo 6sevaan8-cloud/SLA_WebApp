@@ -1076,6 +1076,7 @@ export const CURRICULUM = {
     {
       "index": 0,
       "code": "L01",
+      "googleSlidesId": "1OIWeIgB4JSL6vTqVURePZWcVsggEtGrWr3XkZyPmo4c",
       "block": "MIDTERM",
       "weekShort": "Wk 1A",
       "weekLabel": "Week 1 • Session 1",
@@ -1089,7 +1090,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L01_Audio.wav",
       "audioMeta": {
         "title": "Budget Talk: Proactive Safety ROI",
         "speakers": [
@@ -1581,6 +1582,7 @@ export const CURRICULUM = {
     {
       "index": 1,
       "code": "L02",
+      "googleSlidesId": "1TCbMtK8EmVBimNV-aM2YEQUFHVNuWqILm6Z5KeNoCkg",
       "block": "MIDTERM",
       "weekShort": "Wk 1B",
       "weekLabel": "Week 1 • Session 2",
@@ -2102,6 +2104,7 @@ export const CURRICULUM = {
     {
       "index": 2,
       "code": "L03",
+      "googleSlidesId": "1Ji2v5NdqsBQedLRlpsN9GwYvAkb-RW_UMIOCA-s3b8M",
       "block": "MIDTERM",
       "weekShort": "Wk 2A",
       "weekLabel": "Week 2 • Session 1",
@@ -2602,6 +2605,7 @@ export const CURRICULUM = {
     {
       "index": 3,
       "code": "L04",
+      "googleSlidesId": "1STBtqqeaSml8bC9RJC32pxy4I2i0Y9KDycL8bML_K1o",
       "block": "MIDTERM",
       "weekShort": "Wk 2B",
       "weekLabel": "Week 2 • Session 2",
@@ -3082,6 +3086,7 @@ export const CURRICULUM = {
     {
       "index": 4,
       "code": "L05",
+      "googleSlidesId": "1iEWgRzdklvIbUfZfeFTfRyhCczGss-zySUkWBKWIn1c",
       "block": "MIDTERM",
       "weekShort": "Wk 3A",
       "weekLabel": "Week 3 • Session 1",
@@ -3583,6 +3588,7 @@ export const CURRICULUM = {
     {
       "index": 5,
       "code": "L06",
+      "googleSlidesId": "1jqstDdfqicpfJRncvnuQaiv1xSnE__EwVWfoPZnL024",
       "block": "MIDTERM",
       "weekShort": "Wk 3B",
       "weekLabel": "Week 3 • Session 2",
@@ -4104,6 +4110,7 @@ export const CURRICULUM = {
     {
       "index": 6,
       "code": "L07",
+      "googleSlidesId": "1243HwOYJhbL5cd_1BB4LxRrvnHwUHE5ZiPT-yBkHfqk",
       "block": "MIDTERM",
       "weekShort": "Wk 4A",
       "weekLabel": "Week 4 • Session 1",
@@ -4578,6 +4585,7 @@ export const CURRICULUM = {
     {
       "index": 7,
       "code": "L08",
+      "googleSlidesId": "1B-7gCcfNPofmmkiled1Fh7MDmWcrYfAsQxIv0aIrrKE",
       "block": "MIDTERM",
       "weekShort": "Wk 4B",
       "weekLabel": "Week 4 • Session 2",
@@ -5072,6 +5080,7 @@ export const CURRICULUM = {
     {
       "index": 8,
       "code": "L09",
+      "googleSlidesId": "1-ujXJEVVcm2uuDKa7MGNEKi-cBkhcC0vfYTJUU4zu9w",
       "block": "MIDTERM",
       "weekShort": "Wk 5A",
       "weekLabel": "Week 5 • Session 1",
@@ -5571,6 +5580,7 @@ export const CURRICULUM = {
     {
       "index": 9,
       "code": "L10",
+      "googleSlidesId": "1HxsWPmDZ5w_H86TX0JW6tqiyuplG4ofVZkY6_QY6L8s",
       "block": "MIDTERM",
       "weekShort": "Wk 5B",
       "weekLabel": "Week 5 • Session 2",
@@ -6045,6 +6055,7 @@ export const CURRICULUM = {
     {
       "index": 10,
       "code": "R01",
+      "googleSlidesId": "1hXS43LD-HxLaJGIDmah6D8XguGppS6C1_a4T69kJsj4",
       "block": "MIDTERM",
       "weekShort": "Wk 6A",
       "weekLabel": "Week 6 • Revision 1",
@@ -6564,6 +6575,7 @@ export const CURRICULUM = {
     {
       "index": 11,
       "code": "L11",
+      "googleSlidesId": "12Gh3skMouLpZ5HHGjwT868IbiQfITjcs5Ji6wqjGmkw",
       "block": "FINAL",
       "weekShort": "Wk 6B",
       "weekLabel": "Week 6 • Session 2",
@@ -7066,6 +7078,7 @@ export const CURRICULUM = {
     {
       "index": 12,
       "code": "L12",
+      "googleSlidesId": "1-i5kSY5-3FR2rgKKI_A_Fe9Zd0FR5lMAjgPV_fSV9Dk",
       "block": "FINAL",
       "weekShort": "Wk 7A",
       "weekLabel": "Week 7 • Session 1",
@@ -7568,6 +7581,7 @@ export const CURRICULUM = {
     {
       "index": 13,
       "code": "L13",
+      "googleSlidesId": "1pDcfMmFMYQMQzWGDTk9m5BGOC8MZg0AkmOd_i8xVwAs",
       "block": "FINAL",
       "weekShort": "Wk 7B",
       "weekLabel": "Week 7 • Session 2",
@@ -8050,6 +8064,7 @@ export const CURRICULUM = {
     {
       "index": 14,
       "code": "L14",
+      "googleSlidesId": "1MmGFzNdAwrjYBhTcqbLq94O0NjpPLrtNuzMftE9vgqs",
       "block": "FINAL",
       "weekShort": "Wk 8A",
       "weekLabel": "Week 8 • Session 1",
@@ -8577,6 +8592,7 @@ export const CURRICULUM = {
     {
       "index": 15,
       "code": "L15",
+      "googleSlidesId": "1gMSUTDb1iQ1bFi-9QRFMYRDS1zc5kp0fmEm2qgnp7t0",
       "block": "FINAL",
       "weekShort": "Wk 8B",
       "weekLabel": "Week 8 • Session 2",
@@ -9083,6 +9099,7 @@ export const CURRICULUM = {
     {
       "index": 16,
       "code": "L16",
+      "googleSlidesId": "1wf-K1eFN-X8LGNfLmR8469PBNEpOIvZwMbyI2a_xOI4",
       "block": "FINAL",
       "weekShort": "Wk 9A",
       "weekLabel": "Week 9 • Session 1",
@@ -9610,6 +9627,7 @@ export const CURRICULUM = {
     {
       "index": 17,
       "code": "L17",
+      "googleSlidesId": "12h-SguKNTHkgt8Yv4yX8xGga9e1QkqOx6mKePyXH2ik",
       "block": "FINAL",
       "weekShort": "Wk 9B",
       "weekLabel": "Week 9 • Session 2",
@@ -10088,6 +10106,7 @@ export const CURRICULUM = {
     {
       "index": 18,
       "code": "L18",
+      "googleSlidesId": "10tbjKlAzDbwmF-0bl5WcsCP_h-eZJvjd61kRzYImNKE",
       "block": "FINAL",
       "weekShort": "Wk 10A",
       "weekLabel": "Week 10 • Session 1",
@@ -10591,6 +10610,7 @@ export const CURRICULUM = {
     {
       "index": 19,
       "code": "L19",
+      "googleSlidesId": "1lVNEaohwzjqaB04X2ek61vrkbsqCVb6AZHJrSDtyLLs",
       "block": "FINAL",
       "weekShort": "Wk 10B",
       "weekLabel": "Week 10 • Session 2",
@@ -11089,6 +11109,7 @@ export const CURRICULUM = {
     {
       "index": 20,
       "code": "L20",
+      "googleSlidesId": "1MRc023udrKtXB51cfVj_2ze5Od-ZYzsH_6Inl4BZR4U",
       "block": "FINAL",
       "weekShort": "Wk 11A",
       "weekLabel": "Week 11 • Session 1",
@@ -11612,6 +11633,7 @@ export const CURRICULUM = {
     {
       "index": 21,
       "code": "R02",
+      "googleSlidesId": "1DNNgqlSCx-d_zjFWhyHvoqPlY3C7XNzwThWw_z-ZwbY",
       "block": "FINAL",
       "weekShort": "Wk 11B",
       "weekLabel": "Week 11 • Revision 2",
