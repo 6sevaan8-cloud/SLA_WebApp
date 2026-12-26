@@ -1,4 +1,4 @@
-import { esc } from './views-shift.js?v=55';
+import { esc } from './views-shift.js?v=56';
 
 const STUDENT_DOMAIN = 'student.sla.edu.sa';
 
