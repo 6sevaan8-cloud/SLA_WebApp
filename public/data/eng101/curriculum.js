@@ -6499,14 +6499,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:53",
-          "title": "Understanding The Present Perfect Open on YouTube: youtu.be/Dkln8PfE1xE  (B",
+          "title": "Understanding The Present Perfect",
           "youtubeId": "Dkln8PfE1xE"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:28",
-          "title": "4 essential body language tips from a world champion Open on YouTube: youtu",
+          "title": "4 Essential Body Language Tips",
           "youtubeId": "ZK3jSXYBNak"
         }
       ],
@@ -6540,7 +6540,7 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
           "items": [
             {
-              "prompt": "Build a correct S09 sentence:",
+              "prompt": "Build a body-language sentence:",
               "words": [
                 "Warm",
                 "eye",
@@ -6554,7 +6554,7 @@ export const CURRICULUM = {
               "answer": "Warm eye contact and smiles build instant trust."
             },
             {
-              "prompt": "Build a correct S09 sentence:",
+              "prompt": "Build a stative + continuous contrast:",
               "words": [
                 "Communication",
                 "includes",
@@ -6567,7 +6567,7 @@ export const CURRICULUM = {
               "answer": "Communication includes gestures. We are practicing now."
             },
             {
-              "prompt": "Build a correct S09 sentence:",
+              "prompt": "Build a Present Perfect Simple count:",
               "words": [
                 "She",
                 "has",
@@ -6581,24 +6581,84 @@ export const CURRICULUM = {
               "answer": "She has written five client emails since breakfast."
             },
             {
-              "prompt": "Build a correct S09 sentence:",
+              "prompt": "Build a Present Perfect Continuous line:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "They",
+                "have",
+                "been",
+                "waiting",
+                "for",
+                "twenty",
+                "minutes."
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "They have been waiting for twenty minutes."
+            },
+            {
+              "prompt": "Build a routine vs. temporary sentence:",
+              "words": [
+                "I",
+                "usually",
+                "work",
+                "here,",
+                "but",
+                "this",
+                "week",
+                "I",
+                "am",
+                "helping",
+                "dispatch."
+              ],
+              "answer": "I usually work here, but this week I am helping dispatch."
+            },
+            {
+              "prompt": "Build a stative verb sentence:",
+              "words": [
+                "We",
+                "have",
+                "known",
+                "our",
+                "manager",
+                "for",
+                "six",
+                "years."
+              ],
+              "answer": "We have known our manager for six years."
+            },
+            {
+              "prompt": "Build a 'since' duration line:",
+              "words": [
+                "He",
+                "has",
+                "been",
+                "checking",
+                "shipping",
+                "numbers",
+                "since",
+                "seven."
+              ],
+              "answer": "He has been checking shipping numbers since seven."
+            },
+            {
+              "prompt": "Build a polite non-verbal tip:",
+              "words": [
+                "A",
+                "real",
+                "smile",
+                "and",
+                "calm",
+                "nod",
+                "help",
+                "visitors",
+                "relax."
+              ],
+              "answer": "A real smile and calm nod help visitors relax."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S09 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 boxes.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -6627,9 +6687,36 @@ export const CURRICULUM = {
               "since"
             ],
             "best": 2
+          },
+          {
+            "label": "4. So far today, Mona ________ four client emails before lunch.",
+            "opts": [
+              "has written",
+              "is writing",
+              "was written"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Our supervisor has worked at Jeddah Port ________ eight years.",
+            "opts": [
+              "since",
+              "for",
+              "from"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Pick the correct stative-verb line after a safety briefing.",
+            "opts": [
+              "I understanding it.",
+              "I am understanding.",
+              "I understand it."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Solid tense control and body-language cues at Dammam Port.",
+        "goodOutcome": "6/6 right! Solid tense control and body-language cues at Dammam Port.",
         "trapNote": "Re-check stative verbs without '-ing' and 'since' versus 'for' time markers."
       },
       "liveJigsaw": {
@@ -6653,7 +6740,7 @@ export const CURRICULUM = {
               "Clue: A real smile and calm nod help nervous visitors relax.",
               "Use: 2 phrases (have been studying, since, for)."
             ],
-            "spokenStarter": "Excuse me — Warm eye contact and smiles build instant trust.",
+            "spokenStarter": "How long have you been studying at SLA, and what have you achieved this month?",
             "verifyPrompt": "During meetings, sitting upright with relaxed shoulders shows open, confident ________.",
             "verifyOptions": [
               "gesture",
@@ -6663,8 +6750,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — لغة الجسد والمضارع التام والمضارع التام المستمر",
-            "stretchTrap": "have / has + V3 (how many / ever / already) — e.g. \"She has written five client emails since breakfast.\"",
-            "stretchAns": "Uncountable noun 'water' pairs with 'a little', never countable quantifiers ('a few, several, many')."
+            "stretchTrap": "Fix this sentence: 'I am knowing my supervisor since last year.'",
+            "stretchAns": "'Know' is a stative verb and avoids '-ing'; with 'since', say 'I have known my supervisor since last year.'"
           },
           {
             "key": "role_b",
@@ -6674,9 +6761,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer using 1 Present Simple routine, 1 temporary 'this week I am...-ing', 1 'have/has + V3' count, and 1 'have been...-ing for/since'!",
               "Clue: Ali works in IT, but this month he is training clerks.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 2 phrases (this week I am, since, so far I have)."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I usually work in finance, but this week I am helping dispatch.",
             "verifyPrompt": "Choose the sentence that uses a stative verb accurately in present time.",
             "verifyOptions": [
               "I understand your plan.",
@@ -6909,7 +6996,7 @@ export const CURRICULUM = {
           "...smiles build instant trust."
         ],
         [
-          "Communication includes gestures....",
+          "Communication includes gestures...",
           "...We are practicing now."
         ],
         [
@@ -6921,12 +7008,12 @@ export const CURRICULUM = {
           "...the bus for 20 minutes."
         ],
         [
-          "Please add a little cold water to...",
-          "...the jug; the room feels warm today."
+          "I usually work in finance, but...",
+          "...this week I am helping dispatch."
         ],
         [
-          "Families walk safely without cars inside...",
-          "...downtown pedestrian zones lined with cafes."
+          "We have known our supervisor...",
+          "...for six years since high school."
         ]
       ],
       "bingoPrompts": [
