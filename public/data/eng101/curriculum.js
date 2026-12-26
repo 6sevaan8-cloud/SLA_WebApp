@@ -4460,9 +4460,9 @@ export const CURRICULUM = {
                 "anyone",
                 "leave",
                 "a",
-                "bag??"
+                "bag?"
               ],
-              "answer": "Did anyone leave a bag??"
+              "answer": "Did anyone leave a bag?"
             },
             {
               "prompt": "Build a correct S05 sentence:",
@@ -4470,33 +4470,81 @@ export const CURRICULUM = {
                 "Everyone",
                 "knows",
                 "the",
-                "rule.",
-                "No",
-                "one",
-                "was",
-                "late."
+                "safety",
+                "rule."
               ],
-              "answer": "Everyone knows the rule. No one was late."
+              "answer": "Everyone knows the safety rule."
             },
             {
               "prompt": "Build a correct S05 sentence:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "If",
+                "we",
+                "leave",
+                "now,",
+                "we",
+                "will",
+                "arrive",
+                "early."
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "If we leave now, we will arrive early."
+            },
+            {
+              "prompt": "Build a correct S05 sentence:",
+              "words": [
+                "Please",
+                "speak",
+                "clearly",
+                "during",
+                "the",
+                "briefing."
+              ],
+              "answer": "Please speak clearly during the briefing."
+            },
+            {
+              "prompt": "Build a correct S05 sentence:",
+              "words": [
+                "No",
+                "one",
+                "was",
+                "late",
+                "this",
+                "morning."
+              ],
+              "answer": "No one was late this morning."
+            },
+            {
+              "prompt": "Build a correct S05 sentence:",
+              "words": [
+                "If",
+                "Sara",
+                "studies",
+                "hard,",
+                "she",
+                "will",
+                "pass."
+              ],
+              "answer": "If Sara studies hard, she will pass."
+            },
+            {
+              "prompt": "Build a correct S05 sentence:",
+              "words": [
+                "Someone",
+                "left",
+                "a",
+                "helmet",
+                "at",
+                "Gate",
+                "3."
+              ],
+              "answer": "Someone left a helmet at Gate 3."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S05 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the right adverb, conditional, or pronoun for all 6 NEOM shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -4525,9 +4573,36 @@ export const CURRICULUM = {
               "wearing"
             ],
             "best": 1
+          },
+          {
+            "label": "4. If the shipment ________ late, we will notify the customer.",
+            "opts": [
+              "arrives",
+              "will arrive",
+              "arriving"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Has ________ in this hall tested the new scanner headset?",
+            "opts": [
+              "no one",
+              "nowhere",
+              "anyone"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. No one ________ the password for the old storage locker.",
+            "opts": [
+              "know",
+              "knows",
+              "knowing"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Your conditional promises are clear for NEOM Green Port.",
+        "goodOutcome": "6/6 right! Your conditional promises are clear for NEOM Green Port.",
         "trapNote": "Re-check '-ly' manner adverbs, 'If + present, will', and singular 'everyone'."
       },
       "liveJigsaw": {
@@ -4551,7 +4626,7 @@ export const CURRICULUM = {
               "Clue: Rinse glass jars carefully and close lids tightly.",
               "Use: 2 phrases (If everyone, carefully, someone)."
             ],
-            "spokenStarter": "Excuse me — Sort bottles carefully and rinse them well.",
+            "spokenStarter": "If someone loses their phone during the trip, we will check with the hotel.",
             "verifyPrompt": "Please pack the glass perfume bottles ________ so nothing cracks in the van.",
             "verifyOptions": [
               "carefully",
@@ -4561,7 +4636,7 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — ظروف الطريقة (-ly) والشرط الأول (First Conditional) والضمائر غير المحددة",
-            "stretchTrap": "someone (positive) | anyone (negative / ?) — e.g. \"Someone called. / Did anyone leave a bag?\"",
+            "stretchTrap": "Spot the trap: 'If we leave now, we get a table before the crowd.'",
             "stretchAns": "The main result clause of a first conditional uses 'will + base verb' ('will get')."
           },
           {
@@ -4572,9 +4647,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Explain 2 recycling rules using '-ly' adverbs ('carefully, thoroughly, properly') and 1 'If everyone...' prediction!",
               "Clue: If you forget your passport, you will miss the flight.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 'carefully', 'thoroughly', and 'If everyone...'."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Everyone should rinse plastic bottles thoroughly and sort paper carefully.",
             "verifyPrompt": "If you check the invoice twice, you ________ costly billing errors later today.",
             "verifyOptions": [
               "avoided",
