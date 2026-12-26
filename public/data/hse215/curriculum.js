@@ -1596,7 +1596,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Jeddah Islamic Port",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L02_Audio.wav",
       "audioMeta": {
         "title": "Who Owns Port Safety?",
         "speakers": [
@@ -2118,7 +2118,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Dammam Cold Chain Depot",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L03_Audio.wav",
       "audioMeta": {
         "title": "Reporting a Cold-Room Injury",
         "speakers": [
@@ -2619,7 +2619,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Yanbu Refinery Logistics Yard",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L04_Audio.wav",
       "audioMeta": {
         "title": "Inspector at the Gate",
         "speakers": [
@@ -3100,7 +3100,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "NEOM Construction Yard",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L05_Audio.wav",
       "audioMeta": {
         "title": "Noise, Vibration & Desert Heat",
         "speakers": [
@@ -3602,7 +3602,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "corridorHub": "Sudair Distribution Center",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L06_Audio.wav",
       "audioMeta": {
         "title": "Spotting Early Symptoms Early",
         "speakers": [
@@ -4118,7 +4118,7 @@ export const CURRICULUM = {
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Accident Causation (Domino & Swiss-Cheese), Ergonomics & TILE",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L07_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -4593,7 +4593,7 @@ export const CURRICULUM = {
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Confined Spaces, Slips/Trips, PUWER Guarding & DSE Design",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L08_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -5088,7 +5088,7 @@ export const CURRICULUM = {
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Chemical & Hazmat Safety: COSHH, GHS Symbols, SDS & Storage",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L09_Audio.wav",
       "videos": [
         {
           "slot": 1,

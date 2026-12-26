@@ -8757,7 +8757,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Jeddah Quality Lab",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L14_Audio.wav",
       "audioMeta": {
         "title": "L14 Workplace Briefing — Jeddah Quality Lab",
         "durationHint": "0:55",
@@ -9250,7 +9250,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Saudi Digital Backbone Hub",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L15_Audio.wav",
       "audioMeta": {
         "title": "L15 Workplace Briefing — Saudi Digital Backbone Hub",
         "durationHint": "0:55",
@@ -9736,7 +9736,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Riyadh KPI War Room",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L16_Audio.wav",
       "audioMeta": {
         "title": "L16 Workplace Briefing — Riyadh KPI War Room",
         "durationHint": "0:55",
@@ -10228,7 +10228,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Resilience Command Center",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L17_Audio.wav",
       "audioMeta": {
         "title": "L17 Workplace Briefing — Resilience Command Center",
         "durationHint": "0:55",
@@ -10720,7 +10720,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Saudi Green 2030 Capstone",
       "recommendedArena": "ROGUE_AI",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_L18_Audio.wav",
       "audioMeta": {
         "title": "L18 Workplace Briefing — Saudi Green 2030 Capstone",
         "durationHint": "0:55",
@@ -11226,7 +11226,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Final Seminar Review 1",
       "recommendedArena": "RAID",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_R03_Audio.wav",
       "audioMeta": {
         "title": "R03 Workplace Briefing — Final Seminar Review 1",
         "durationHint": "0:55",
@@ -11719,7 +11719,7 @@ export const CURRICULUM = {
       "eraTitle": "Part 3: Quality, Digital, Risk & Strategy",
       "corridorHub": "Boardroom Strategic Fit Lab",
       "recommendedArena": "BLITZ",
-      "audioFile": "",
+      "audioFile": "assets/audio/SCM215_R04_Audio.wav",
       "audioMeta": {
         "title": "R04 Workplace Briefing — Boardroom Strategic Fit Lab",
         "durationHint": "0:55",
