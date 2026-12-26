@@ -3382,7 +3382,7 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:43",
-          "title": "Indirect Questions: The Polite Way to Ask (Could you tell Open on YouTube: ",
+          "title": "Indirect Questions: The Polite Way to Ask",
           "youtubeId": "HbJVpUx3wWU"
         },
         {
@@ -3420,43 +3420,58 @@ export const CURRICULUM = {
         "lab": {
           "type": "sorter",
           "title": "Sort It: Ready to Send vs. Needs a Fix (S03)",
-          "prompt": "Decide if each workplace sentence is ready to send or has a grammar bug:",
+          "prompt": "Decide if each sentence uses polite indirect questions & life events properly:",
           "bins": [
             "Ready to Send",
             "Needs a Fix"
           ],
           "items": [
             {
-              "text": "Outdoor winter raincoats keep port workers dry because their outer fabric is completely waterproof.",
+              "text": "Could you tell me where the main reception desk is?",
               "bin": 0,
-              "why": "Correct! \"completely waterproof\" matches the sentence."
+              "why": "Correct! Statement order puts 'the main reception desk' before 'is'."
             },
             {
-              "text": "Exhaust pipes from old diesel trucks release dark quiet green parks into busy city streets.",
+              "text": "Could you tell me where is Gate 5?",
               "bin": 1,
-              "why": "Needs a fix — use \"harmful air fumes\" instead of \"quiet green parks\"."
+              "why": "Needs a fix — use statement order: 'where Gate 5 is'."
             },
             {
-              "text": "Rapid downtown growth caused a severe parking space shortage of free visitor parking spaces.",
+              "text": "Do you know when Sara arrived yesterday?",
               "bin": 0,
-              "why": "Correct! \"parking space shortage\" matches the sentence."
+              "why": "Correct! 'Did' is dropped and past V2 'arrived' is used."
             },
             {
-              "text": "Rana felt nervous on day one, yet she gave up quickly at her new Jeddah branch.",
+              "text": "Do you know when did Rana move to Dammam?",
               "bin": 1,
-              "why": "Needs a fix — use \"settled in\" instead of \"gave up\"."
+              "why": "Needs a fix — drop 'did' and say 'when Rana moved'."
             },
             {
-              "text": "To stay active after office hours, Bader took up swimming at the neighborhood club.",
+              "text": "Can you tell me if the Thursday seminar is online?",
               "bin": 0,
-              "why": "Correct! \"took up\" matches the sentence."
+              "why": "Correct! Yes/No indirect questions add 'if' + statement order."
+            },
+            {
+              "text": "Can you tell me is there a bank nearby?",
+              "bin": 1,
+              "why": "Needs a fix — say 'if there is a bank nearby'."
+            },
+            {
+              "text": "To stay active after work, Bader took up swimming.",
+              "bin": 0,
+              "why": "Correct! 'Took up' means started a new hobby or activity."
+            },
+            {
+              "text": "Rana felt nervous on day one, yet she gave up quickly at her new office.",
+              "bin": 1,
+              "why": "Needs a fix — use 'settled in' instead of 'gave up'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S03 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the polite indirect question or phrase for all 6 Dammam Port shifts.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -3485,9 +3500,36 @@ export const CURRICULUM = {
               "Can you tell me Bay Nine is open?"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Ask a receptionist politely where the visitor lift is located.",
+            "opts": [
+              "Could you tell me where the lift is?",
+              "Could you tell me where is the lift?",
+              "Could you tell me where does lift?"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Ask politely what time the customs office opens every morning.",
+            "opts": [
+              "Do you know what time does it open?",
+              "Do you know what time open it?",
+              "Do you know what time it opens?"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. After moving to Dammam, Rana ________ quickly at her new branch.",
+            "opts": [
+              "gave up",
+              "settled in",
+              "ran out"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! You handled polite visitor questions for Dammam Port.",
+        "goodOutcome": "6/6 right! You handled polite visitor questions for Dammam Port.",
         "trapNote": "Re-check statement word order and dropping do/does/did in indirect questions."
       },
       "liveJigsaw": {
@@ -3511,7 +3553,7 @@ export const CURRICULUM = {
               "Clue: Excuse me, could you tell me where the ticket desk is?",
               "Use: 2 phrases (Could you tell me, Do you know if, How have you been?)."
             ],
-            "spokenStarter": "Excuse me — Could you tell me where Gate 5 is?",
+            "spokenStarter": "Excuse me, could you tell me where the training hall is?",
             "verifyPrompt": "Which indirect question asks a hotel clerk politely about the breakfast area?",
             "verifyOptions": [
               "Could you tell me where is the cafe?",
@@ -3521,8 +3563,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — الأسئلة المهذبة غير المباشرة (Indirect Questions)",
-            "stretchTrap": "Can you tell me + if + Subject + Verb? — e.g. \"Can you tell me if the cafe is open?\"",
-            "stretchAns": "Waterproof fabric prevents rain and water from passing through clothing."
+            "stretchTrap": "Spot the trap: 'Could you tell me where is the ticket desk?'",
+            "stretchAns": "Inside indirect questions, keep statement order: 'where the ticket desk is'."
           },
           {
             "key": "role_b",
@@ -3532,9 +3574,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Switch to warm friend mode! Greet your partner, share 2 past life events ('moved, settled in, took up'), and suggest a plan.",
               "Clue: Do you know if applications close on Thursday?",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: 'How have you been?', 'settled in', and 'took up'."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "It's so good to see you! How have you been?",
             "verifyPrompt": "Convert politely: When did the Jeddah train leave? Finish: Do you know ________?",
             "verifyOptions": [
               "when did Jeddah train left",
