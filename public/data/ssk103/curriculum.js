@@ -1920,7 +1920,8 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 0,
-      "code": "L01",      "googleSlidesId": "1OBIa465OodIpdTfI3SjLuK6NNKPyg0i-0c0Yo8f1Das",
+      "code": "L01",
+      "googleSlidesId": "1OBIa465OodIpdTfI3SjLuK6NNKPyg0i-0c0Yo8f1Das",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 1/2)",
@@ -1929,7 +1930,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 25,
+      "slideCount": 26,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Jeddah Dock Team",
@@ -1968,7 +1969,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:16",
           "title": "The communication process loop & feedback",
           "youtubeId": "GxAobdahR34"
@@ -2054,17 +2055,17 @@ export const CURRICULUM = {
           {
             "label": "1. Who starts a workplace message by turning an idea into spoken or written words?",
             "opts": [
-              "The receiver reads the words and tone.",
               "The sender turns an idea into words.",
+              "The receiver reads the words and tone.",
               "The channel carries the message to staff."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. What step does a receiver perform when interpreting the words and tone of an incoming email?",
             "opts": [
               "Sending a reply back to the team lead.",
-              "Reading meaning from the words and tone.",
+              "Reading meaning from the words and.",
               "Choosing the best tool for the message."
             ],
             "best": 1
@@ -2072,11 +2073,11 @@ export const CURRICULUM = {
           {
             "label": "3. A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
             "opts": [
-              "Completeness by giving every required action detail.",
               "Avoidance by skipping tough delivery time facts.",
-              "Dominance by forcing silent compliance from staff."
+              "Dominance by forcing silent compliance from staff.",
+              "Completeness by giving every required action."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -2091,7 +2092,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"The sender who initiates and encodes meaning.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Send clear facts and check.",
         "roles": [
           {
             "key": "role_a",
@@ -2188,9 +2189,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"The sender who initiates and encodes meaning.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Send clear facts and check.",
+          "Send fast notes with no checks.",
+          "Hold all news until next shift."
         ],
         "bestDecision": 0
       },
@@ -2413,7 +2414,8 @@ export const CURRICULUM = {
     },
     {
       "index": 1,
-      "code": "L02",      "googleSlidesId": "1ZzYVFzggTeNarHg8veHNNUC-RCyKH7L5Fxh_6g7UGGQ",
+      "code": "L02",
+      "googleSlidesId": "1ZzYVFzggTeNarHg8veHNNUC-RCyKH7L5Fxh_6g7UGGQ",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 2/2)",
@@ -2422,7 +2424,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 27,
+      "slideCount": 28,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Riyadh Shift Desk",
@@ -2461,7 +2463,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:22",
           "title": "Overcoming communication barriers at work",
           "youtubeId": "DzjSx1jSfl0"
@@ -2536,29 +2538,29 @@ export const CURRICULUM = {
           {
             "label": "1. Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
             "opts": [
+              "Correctness through accurate facts and clean.",
               "Loafing through minimal effort inside group tasks.",
-              "Competing through strict tone and urgent threats.",
-              "Correctness through accurate facts and clean language."
+              "Competing through strict tone and urgent threats."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
             "opts": [
-              "Clarity tailored to the audience knowledge level.",
               "Avoidance designed to shorten morning shift talks.",
+              "Clarity tailored to the audience knowledge level.",
               "Rigidity designed to block trainee safety questions."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
             "opts": [
-              "A clean line chart or infographic summary.",
               "A three-page unformatted block of dense prose.",
-              "A handwritten sticky note without any numbers."
+              "A handwritten sticky note without any numbers.",
+              "A clean line chart or infographic summary."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -2573,7 +2575,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Correctness through accurate facts and clean language.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Use noisy radio calls for all news.",
         "roles": [
           {
             "key": "role_a",
@@ -2670,11 +2672,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Shift Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Correctness through accurate facts and clean language.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Pick the best channel for urgency.",
+          "Use noisy radio calls for all news.",
+          "Skip non-verbal cues on video calls."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -2895,7 +2897,8 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "L03",      "googleSlidesId": "10v4wXWU-1d4MT6NTfmDGbwWinzXOH0TVvETvgklnra4",
+      "code": "L03",
+      "googleSlidesId": "10v4wXWU-1d4MT6NTfmDGbwWinzXOH0TVvETvgklnra4",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 1/2)",
@@ -2904,7 +2907,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Dammam Express Hub",
@@ -2943,7 +2946,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:15",
           "title": "Workplace conflict resolution styles",
           "youtubeId": "eT7lt4ESSLo"
@@ -3019,11 +3022,11 @@ export const CURRICULUM = {
           {
             "label": "1. During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
             "opts": [
+              "Nonverbal body language supporting spoken listening cues.",
               "Word-meaning slang confusing international freight partners.",
-              "Written legal contracts enforcing strict wage rules.",
-              "Nonverbal body language supporting spoken listening cues."
+              "Written legal contracts enforcing strict wage rules."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
@@ -3037,11 +3040,11 @@ export const CURRICULUM = {
           {
             "label": "3. A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
             "opts": [
-              "A cultural barrier in feedback style norms.",
               "A physical barrier from faulty fiber cables.",
-              "A hardware barrier from dead laptop batteries."
+              "A hardware barrier from dead laptop batteries.",
+              "A cultural barrier in feedback style norms."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -3056,7 +3059,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Nonverbal body language supporting spoken listening cues.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Listen calmly for real needs.",
         "roles": [
           {
             "key": "role_a",
@@ -3153,11 +3156,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Express Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Nonverbal body language supporting spoken listening cues.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Blame teammates to end the talk.",
+          "Avoid the talk and leave it open.",
+          "Listen calmly for real needs."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -3378,7 +3381,8 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "L04",      "googleSlidesId": "1KOSN2L4RDyW3gWObWMK3gZWVtew7tGHbI7FhPPZh1HQ",
+      "code": "L04",
+      "googleSlidesId": "1KOSN2L4RDyW3gWObWMK3gZWVtew7tGHbI7FhPPZh1HQ",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 2/2)",
@@ -3387,7 +3391,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 28,
+      "slideCount": 29,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Yanbu Client Desk",
@@ -3426,7 +3430,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:02",
           "title": "Delivering clear workplace presentations",
           "youtubeId": "5LOSNDJgkFs"
@@ -3497,11 +3501,11 @@ export const CURRICULUM = {
           {
             "label": "1. Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
             "opts": [
-              "Blaming to push roster duties onto HR.",
               "Compromising to reach a quick middle ground.",
+              "Blaming to push roster duties onto HR.",
               "Competing to win every single roster slot."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
@@ -3515,11 +3519,11 @@ export const CURRICULUM = {
           {
             "label": "3. When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
             "opts": [
-              "Competing with decisive authority for urgent safety.",
               "Journaling quietly about personal feelings for hours.",
-              "Avoiding the alarm until afternoon meetings end."
+              "Avoiding the alarm until afternoon meetings end.",
+              "Competing with decisive authority for urgent safety."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -3534,7 +3538,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Compromising to reach a quick middle ground.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Stay calm with clear points.",
         "roles": [
           {
             "key": "role_a",
@@ -3631,9 +3635,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Client Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Compromising to reach a quick middle ground.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Stay calm with clear points.",
+          "Read long slides word for word.",
+          "Show frustration during delays."
         ],
         "bestDecision": 0
       },
@@ -3856,7 +3860,8 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "L05",      "googleSlidesId": "1jUa7aWk2pRoInJAe_lkWKAqcvZlTXszTfKBKHK2uu0Q",
+      "code": "L05",
+      "googleSlidesId": "1jUa7aWk2pRoInJAe_lkWKAqcvZlTXszTfKBKHK2uu0Q",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 1/2)",
@@ -3865,7 +3870,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 25,
+      "slideCount": 26,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Madinah Ops Team",
@@ -3904,7 +3909,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "0:59",
           "title": "Self-awareness at work",
           "youtubeId": "XXuzJmGquBo"
@@ -3990,29 +3995,29 @@ export const CURRICULUM = {
           {
             "label": "1. How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
             "opts": [
+              "EI manages emotions and relationships.",
               "EI remains permanently frozen after childhood ends.",
-              "EI replaces all safety rules inside ports.",
-              "EI manages emotions and relationships beyond raw logic."
+              "EI replaces all safety rules inside ports."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
             "opts": [
-              "Social skills for managing productive workplace relationships.",
               "Fixed mindset for avoiding unfamiliar software tasks.",
+              "Social skills for managing productive workplace relationships.",
               "Physical barriers for isolating remote office staff."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
             "opts": [
-              "Reflective practice to strengthen daily self-awareness.",
               "Public criticism to pressure slower junior clerks.",
-              "Task delay to avoid tomorrow's shift plan."
+              "Task delay to avoid tomorrow's shift plan.",
+              "Reflective practice to strengthen daily self-awareness."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -4027,7 +4032,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"EI manages emotions and relationships beyond raw logic.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Name triggers and pause first.",
         "roles": [
           {
             "key": "role_a",
@@ -4124,11 +4129,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Ops Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"EI manages emotions and relationships beyond raw logic.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Ignore feelings and push harder.",
+          "Name triggers and pause first.",
+          "React fast when stress rises up."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -4349,7 +4354,8 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "L06",      "googleSlidesId": "1o7j1n6bZJfGJjABsY_Jr6wJFhb8s76BqWdpNagvLCIU",
+      "code": "L06",
+      "googleSlidesId": "1o7j1n6bZJfGJjABsY_Jr6wJFhb8s76BqWdpNagvLCIU",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 2/2)",
@@ -4358,7 +4364,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 27,
+      "slideCount": 28,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "NEOM Talent Hub",
@@ -4397,7 +4403,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:14",
           "title": "Workplace empathy & understanding others",
           "youtubeId": "c_XZ36b_aDI"
@@ -4472,11 +4478,11 @@ export const CURRICULUM = {
           {
             "label": "1. Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
             "opts": [
+              "Unnoticed emotional triggers cause erratic reactive.",
               "Calm emotional check-ins make schedules too clear.",
-              "High empathy makes colleagues feel overly respected.",
-              "Unnoticed emotional triggers cause erratic reactive behavior."
+              "High empathy makes colleagues feel overly respected."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
@@ -4490,11 +4496,11 @@ export const CURRICULUM = {
           {
             "label": "3. When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
             "opts": [
-              "Cognitive reframing toward a constructive learning angle.",
               "Defensive denial hiding real schedule change facts.",
-              "Social loafing leaving teammates to work alone."
+              "Social loafing leaving teammates to work alone.",
+              "Cognitive reframing toward a constructive learning."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -4509,7 +4515,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Unnoticed emotional triggers cause erratic reactive behavior.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Reframe stress and show empathy.",
         "roles": [
           {
             "key": "role_a",
@@ -4606,11 +4612,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Talent Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Unnoticed emotional triggers cause erratic reactive behavior.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Raise your voice at upset clients.",
+          "Blame other shifts for the error.",
+          "Reframe stress and show empathy."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -4831,7 +4837,8 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "L07",      "googleSlidesId": "1XX9eUhWTpeQ0gzhGxsc4Nurxnumd0c3yOEdBdDU7Qd8",
+      "code": "L07",
+      "googleSlidesId": "1XX9eUhWTpeQ0gzhGxsc4Nurxnumd0c3yOEdBdDU7Qd8",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 1/2)",
@@ -4840,7 +4847,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Jeddah Dock Team",
@@ -4879,7 +4886,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:36",
           "title": "Accountability & integrity at work",
           "youtubeId": "Qe323dmrJ0g"
@@ -4955,11 +4962,11 @@ export const CURRICULUM = {
           {
             "label": "1. Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
             "opts": [
-              "Secret verbal promises without written safety rules.",
               "Safe working conditions and clear hazard training.",
+              "Secret verbal promises without written safety rules.",
               "Personal deductions for normal equipment wear."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
@@ -4973,11 +4980,11 @@ export const CURRICULUM = {
           {
             "label": "3. Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
             "opts": [
-              "To spot policy gaps early and strengthen trust.",
               "To identify whistleblowers for harsh public punishment.",
-              "To eliminate safety training budgets next trimester."
+              "To eliminate safety training budgets next trimester.",
+              "To spot policy gaps early and strengthen trust."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -4992,7 +4999,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Safe working conditions and clear hazard training.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Keep time and follow safe habits.",
         "roles": [
           {
             "key": "role_a",
@@ -5089,9 +5096,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Safe working conditions and clear hazard training.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Keep time and follow safe habits.",
+          "Cut corners when docks get busy.",
+          "Hide small mistakes from the lead."
         ],
         "bestDecision": 0
       },
@@ -5314,7 +5321,8 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "L08",      "googleSlidesId": "1nPNaqvnpPScl2zV2RfbgMrwscpj2sMgbVx2rEN1D8SA",
+      "code": "L08",
+      "googleSlidesId": "1nPNaqvnpPScl2zV2RfbgMrwscpj2sMgbVx2rEN1D8SA",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 2/2)",
@@ -5323,7 +5331,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 29,
+      "slideCount": 30,
       "era": 1,
       "eraTitle": "Part 1: Communication & Teamwork",
       "corridorHub": "Riyadh Shift Desk",
@@ -5362,7 +5370,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:57",
           "title": "Fairness, respect & professional conduct at work",
           "youtubeId": "wZGcVn4yv5Q"
@@ -5433,29 +5441,29 @@ export const CURRICULUM = {
           {
             "label": "1. Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "opts": [
+              "Use company resources diligently.",
               "Run a private side business using office printers.",
-              "Leave shift posts early whenever supervisors travel.",
-              "Use company resources diligently for legitimate duties."
+              "Leave shift posts early whenever supervisors travel."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "opts": [
-              "An ethical dilemma requiring structured principled reasoning.",
               "A physical barrier requiring quieter headset speakers.",
+              "An ethical dilemma.",
               "A Gantt dependency requiring updated bar dates."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
             "opts": [
-              "Disclose the tie immediately and step aside.",
               "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone."
+              "Score her brother highest without telling anyone.",
+              "Disclose the tie immediately and step aside."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -5470,7 +5478,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Use company resources diligently for legitimate duties.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Follow law and fair duties.",
         "roles": [
           {
             "key": "role_a",
@@ -5567,11 +5575,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Shift Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Use company resources diligently for legitimate duties.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Share login keys to save time.",
+          "Follow law and fair duties.",
+          "Use work tools for side errands."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -5796,7 +5804,8 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "L09",      "googleSlidesId": "1t-XvLf4OEwzvleqYmrwAAPgA5_p7oIWXSs7s6XyXpqo",
+      "code": "L09",
+      "googleSlidesId": "1t-XvLf4OEwzvleqYmrwAAPgA5_p7oIWXSs7s6XyXpqo",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 1/2)",
@@ -5805,7 +5814,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 25,
+      "slideCount": 26,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Dammam Express Hub",
@@ -5844,7 +5853,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:05",
           "title": "Psychological safety & leadership traits",
           "youtubeId": "h0Ps9pKoRGg"
@@ -5930,11 +5939,11 @@ export const CURRICULUM = {
           {
             "label": "1. What term describes combined team effort producing far stronger results than isolated individuals working alone?",
             "opts": [
+              "Strong teamwork where staff lift each other.",
               "Avoiding talks so small problems stay hidden.",
-              "First-number bias that shapes early choices.",
-              "Strong teamwork where staff lift each other."
+              "First-number bias that shapes early choices."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
@@ -5948,11 +5957,11 @@ export const CURRICULUM = {
           {
             "label": "3. Which duty belongs specifically to a team leader rather than an individual team member?",
             "opts": [
-              "Setting clear team objectives aligned with strategy.",
               "Working solo without sharing updates with peers.",
-              "Hiding personal task delays until deadlines pass."
+              "Hiding personal task delays until deadlines pass.",
+              "Setting clear team objectives aligned with strategy."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -5967,7 +5976,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Strong teamwork created through aligned collaborative team effort.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Share roles and speak up safely.",
         "roles": [
           {
             "key": "role_a",
@@ -6064,11 +6073,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Express Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Give each person a clear role and share facts together.",
-          "Wait until shift end and fix problems without written notes.",
-          "Let one lead decide alone without telling the four-person team."
+          "Hide doubts so meetings stay short.",
+          "Let one lead decide without input.",
+          "Share roles and speak up safely."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -6289,7 +6298,8 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "L10",      "googleSlidesId": "1aemi5CVFe1bBdpU7ZdPjXnTD9IMaGJoEW2U6FLpsWnc",
+      "code": "L10",
+      "googleSlidesId": "1aemi5CVFe1bBdpU7ZdPjXnTD9IMaGJoEW2U6FLpsWnc",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 2/2)",
@@ -6298,7 +6308,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 28,
+      "slideCount": 29,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Yanbu Client Desk",
@@ -6337,7 +6347,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:59",
           "title": "Giving and receiving constructive feedback",
           "youtubeId": "fGWYyvPhsf8"
@@ -6412,11 +6422,11 @@ export const CURRICULUM = {
           {
             "label": "1. Which responsibility belongs directly to every effective team member during daily operations?",
             "opts": [
+              "Completing assigned work reliably.",
               "Changing project scope unilaterally without leader input.",
-              "Completing assigned work reliably and communicating openly.",
               "Approving annual company-wide executive bonus policies."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
@@ -6430,11 +6440,11 @@ export const CURRICULUM = {
           {
             "label": "3. A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
             "opts": [
-              "Performing with autonomous high-trust collective excellence.",
               "Storming with daily arguments over shift authority.",
-              "Forming with hesitant questions about basic duties."
+              "Forming with hesitant questions about basic duties.",
+              "Performing with autonomous high-trust collective."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -6449,7 +6459,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Completing assigned work reliably and communicating openly.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Give kind, fact-based feedback.",
         "roles": [
           {
             "key": "role_a",
@@ -6546,9 +6556,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Client Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Completing assigned work reliably and communicating openly.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Give kind, fact-based feedback.",
+          "Wait months to mention problems.",
+          "Criticize people, not the task."
         ],
         "bestDecision": 0
       },
@@ -6771,7 +6781,8 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "R01",      "googleSlidesId": "1VZ1WMztf_i147BjUVOwTSqC93FisDMQg4YPC-CMXrWg",
+      "code": "R01",
+      "googleSlidesId": "1VZ1WMztf_i147BjUVOwTSqC93FisDMQg4YPC-CMXrWg",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 1/2)",
@@ -6780,7 +6791,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": true,
-      "slideCount": 20,
+      "slideCount": 21,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Madinah Ops Team",
@@ -6819,7 +6830,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:11",
           "title": "Handling difficult workplace conversations calmly",
           "youtubeId": "P3O1TsXsLeI"
@@ -6895,29 +6906,29 @@ export const CURRICULUM = {
           {
             "label": "1. A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
             "opts": [
+              "Clarity tailored to the audience knowledge level.",
               "Avoidance designed to shorten morning shift talks.",
-              "Rigidity designed to block trainee safety questions.",
-              "Clarity tailored to the audience knowledge level."
+              "Rigidity designed to block trainee safety questions."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
             "opts": [
-              "A clean line chart or infographic summary.",
               "A three-page unformatted block of dense prose.",
+              "A clean line chart or infographic summary.",
               "A handwritten sticky note without any numbers."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
             "opts": [
-              "Nonverbal body language supporting spoken listening cues.",
               "Word-meaning slang confusing international freight partners.",
-              "Written legal contracts enforcing strict wage rules."
+              "Written legal contracts enforcing strict wage rules.",
+              "Nonverbal body language supporting spoken listening cues."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -6932,7 +6943,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Clarity tailored to the audience knowledge level.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Link 7 C’s, conflict, and EI.",
         "roles": [
           {
             "key": "role_a",
@@ -7029,11 +7040,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Ops Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Clarity tailored to the audience knowledge level.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Guess answers from vague slogans.",
+          "Link 7 C’s, conflict, and EI.",
+          "Skip active listening when rushed."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -7254,7 +7265,8 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "R02",      "googleSlidesId": "1bodroJWX18yhUKVGDZA2IbtA7gG8k811osuK0OeiSK4",
+      "code": "R02",
+      "googleSlidesId": "1bodroJWX18yhUKVGDZA2IbtA7gG8k811osuK0OeiSK4",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 2/2)",
@@ -7263,7 +7275,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": true,
-      "slideCount": 21,
+      "slideCount": 22,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "NEOM Talent Hub",
@@ -7302,7 +7314,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:15",
           "title": "Leading by example & ethical decision making",
           "youtubeId": "orn2oz7GO44"
@@ -7373,17 +7385,17 @@ export const CURRICULUM = {
           {
             "label": "1. Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "opts": [
+              "Use company resources diligently.",
               "Run a private side business using office printers.",
-              "Leave shift posts early whenever supervisors travel.",
-              "Use company resources diligently for legitimate duties."
+              "Leave shift posts early whenever supervisors travel."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "opts": [
               "A physical barrier requiring quieter headset speakers.",
-              "An ethical dilemma requiring structured principled reasoning.",
+              "An ethical dilemma.",
               "A Gantt dependency requiring updated bar dates."
             ],
             "best": 1
@@ -7391,11 +7403,11 @@ export const CURRICULUM = {
           {
             "label": "3. While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
             "opts": [
-              "Disclose the tie immediately and step aside.",
               "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone."
+              "Score her brother highest without telling anyone.",
+              "Disclose the tie immediately and step aside."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -7410,7 +7422,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Use company resources diligently for legitimate duties.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Use ethics, roles, and fair KPIs.",
         "roles": [
           {
             "key": "role_a",
@@ -7507,11 +7519,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Talent Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Use company resources diligently for legitimate duties.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Ignore policies during peak hours.",
+          "Put blame first in every review.",
+          "Use ethics, roles, and fair KPIs."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -7732,7 +7744,8 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "L11",      "googleSlidesId": "13nZ0Hiq6ZtD5gH8f-a9-mHdKqMNeqQ4YXXdxrz6ThS4",
+      "code": "L11",
+      "googleSlidesId": "13nZ0Hiq6ZtD5gH8f-a9-mHdKqMNeqQ4YXXdxrz6ThS4",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 1/2)",
@@ -7741,7 +7754,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": true,
-      "slideCount": 19,
+      "slideCount": 20,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Jeddah Dock Team",
@@ -7780,7 +7793,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 10,
+          "slide": 11,
           "duration": "2:54",
           "title": "Pomodoro technique & beating procrastination",
           "youtubeId": "aQ_xKuXo0D0"
@@ -7866,17 +7879,17 @@ export const CURRICULUM = {
           {
             "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
             "opts": [
+              "Setting clear work-life limits.",
               "Checking work chats late to stay alert.",
-              "Setting clear work-life limits to rest well.",
               "Doing small tasks now to skip big ones."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
             "opts": [
               "Single-tasking wastes memory and slows every brain.",
-              "Fragmented attention increases errors and cognitive overload.",
+              "Fragmented attention increases errors.",
               "Focused sprints prevent tasks from ever finishing."
             ],
             "best": 1
@@ -7884,11 +7897,11 @@ export const CURRICULUM = {
           {
             "label": "3. Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
             "opts": [
-              "Seeking social support for perspective and advice.",
               "Spreading toxic gossip to undermine team leaders.",
-              "Anchoring decisions on emotional rumors alone."
+              "Anchoring decisions on emotional rumors alone.",
+              "Seeking social support for perspective and advice."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -7903,7 +7916,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Setting clear work-life boundaries to prevent fatigue.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Rank urgent tasks and block time.",
         "roles": [
           {
             "key": "role_a",
@@ -8000,9 +8013,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Setting clear work-life boundaries to prevent fatigue.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Rank urgent tasks and block time.",
+          "Check chats every two minutes.",
+          "Start small errands before goals."
         ],
         "bestDecision": 0
       },
@@ -8225,7 +8238,8 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "L12",      "googleSlidesId": "1F5Npx_Qd3fmpzA-q8a7eiT5CTh7CKfo0gXAmwIQB_Ng",
+      "code": "L12",
+      "googleSlidesId": "1F5Npx_Qd3fmpzA-q8a7eiT5CTh7CKfo0gXAmwIQB_Ng",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 2/2)",
@@ -8234,7 +8248,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": true,
-      "slideCount": 22,
+      "slideCount": 23,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Riyadh Shift Desk",
@@ -8273,7 +8287,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:43",
           "title": "Healthy work boundaries & preventing burnout",
           "youtubeId": "j7pOmXLg9F4"
@@ -8348,29 +8362,29 @@ export const CURRICULUM = {
           {
             "label": "1. What is the central goal of effective workplace time management?",
             "opts": [
+              "Prioritizing high-value work sustainably.",
               "Multitasking four chat windows during safety checks.",
-              "Skipping sleep to answer low-priority midnight mail.",
-              "Prioritizing high-value work sustainably rather than rushing."
+              "Skipping sleep to answer low-priority midnight mail."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
             "opts": [
-              "Urgent and important, requiring immediate focused action.",
               "Not urgent today, suitable for next month.",
+              "Urgent and important,.",
               "Neither urgent nor important, suitable for deletion."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
             "opts": [
-              "Not urgent, not important: drop it now.",
               "Urgent, not important: pass it to a peer.",
-              "Urgent and important: do it right now."
+              "Urgent and important: do it right now.",
+              "Not urgent, not important: drop it now."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -8385,7 +8399,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Prioritizing high-value work sustainably rather than rushing.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Set limits and rest well.",
         "roles": [
           {
             "key": "role_a",
@@ -8482,11 +8496,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Shift Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Prioritizing high-value work sustainably rather than rushing.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Work late daily to clear mail.",
+          "Set limits and rest well.",
+          "Drink coffee and skip all rest."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -8707,7 +8721,8 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "L13",      "googleSlidesId": "1FSrecRqiKns1AIp_6pd2rCepU1naDyFzAZbIVDNh2Jg",
+      "code": "L13",
+      "googleSlidesId": "1FSrecRqiKns1AIp_6pd2rCepU1naDyFzAZbIVDNh2Jg",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 1/2)",
@@ -8716,7 +8731,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 29,
+      "slideCount": 30,
       "era": 2,
       "eraTitle": "Part 2: Planning & Problem Solving",
       "corridorHub": "Dammam Express Hub",
@@ -8755,7 +8770,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:30",
           "title": "5 Whys root cause analysis explained",
           "youtubeId": "BEQvq99PZwo"
@@ -8831,11 +8846,11 @@ export const CURRICULUM = {
           {
             "label": "1. Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
             "opts": [
+              "Inference grounded in available facts and caution.",
               "Stereotyping aimed at night-shift driver nationalities.",
-              "Procrastination delaying urgent safety repairs indefinitely.",
-              "Inference grounded in available facts and caution."
+              "Procrastination delaying urgent safety repairs indefinitely."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
@@ -8849,11 +8864,11 @@ export const CURRICULUM = {
           {
             "label": "3. How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
             "opts": [
-              "Invite dissenting views before sharing leader preferences.",
               "Frown whenever analysts mention potential budget risks.",
-              "Rush a unanimous vote within sixty seconds."
+              "Rush a unanimous vote within sixty seconds.",
+              "Invite dissenting views."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -8868,7 +8883,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Inference grounded in available facts and caution.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Use 6 steps and check hard facts.",
         "roles": [
           {
             "key": "role_a",
@@ -8965,11 +8980,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Express Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Inference grounded in available facts and caution.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Pick the first idea that appears.",
+          "Skip root cause and patch issues.",
+          "Use 6 steps and check hard facts."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -9194,7 +9209,8 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "L14",      "googleSlidesId": "13IJ0SG2uQP6hcyTeAY4vEQKDy-MDWmanwRGDMC2hrFw",
+      "code": "L14",
+      "googleSlidesId": "13IJ0SG2uQP6hcyTeAY4vEQKDy-MDWmanwRGDMC2hrFw",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 2/2)",
@@ -9203,7 +9219,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Yanbu Client Desk",
@@ -9242,7 +9258,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:20",
           "title": "Cognitive biases & better decision making",
           "youtubeId": "yxDDrEA497E"
@@ -9313,17 +9329,17 @@ export const CURRICULUM = {
           {
             "label": "1. What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
             "opts": [
-              "Ignoring long-term safety risks to save minutes.",
               "Weighing expected gains fairly against full costs.",
+              "Ignoring long-term safety risks to save minutes.",
               "Choosing whichever option costs zero riyals today."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
             "opts": [
               "Trigger mapping to calm stage speaking nerves.",
-              "Decision journaling to build owning your work and judgment.",
+              "Decision journaling to build owning your work.",
               "Time blocking to mute incoming phone alerts."
             ],
             "best": 1
@@ -9331,11 +9347,11 @@ export const CURRICULUM = {
           {
             "label": "3. Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
             "opts": [
-              "Unethical shortcuts damage trust, compliance, and lasting success.",
               "Legal rules apply only during external audits.",
-              "Fairness matters solely inside HR departments."
+              "Fairness matters solely inside HR departments.",
+              "Unethical shortcuts damage trust, compliance,."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -9350,7 +9366,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Weighing expected gains fairly against full costs.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Use a clear options matrix.",
         "roles": [
           {
             "key": "role_a",
@@ -9447,9 +9463,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Client Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Weighing expected gains fairly against full costs.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Use a clear options matrix.",
+          "Follow rumors from loud voices.",
+          "Decide fast using gut feelings."
         ],
         "bestDecision": 0
       },
@@ -9672,7 +9688,8 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "L15",      "googleSlidesId": "12ThDQ_AnLhW16j0ZkbZQPYVpim8-v_Kx8On8UQR1nPQ",
+      "code": "L15",
+      "googleSlidesId": "12ThDQ_AnLhW16j0ZkbZQPYVpim8-v_Kx8On8UQR1nPQ",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 1/2)",
@@ -9681,7 +9698,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 28,
+      "slideCount": 29,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Madinah Ops Team",
@@ -9720,7 +9737,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:48",
           "title": "Setting SMART goals at work",
           "youtubeId": "Iyl_v-O_Cds"
@@ -9806,29 +9823,29 @@ export const CURRICULUM = {
           {
             "label": "1. When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
             "opts": [
+              "Appraisal notes, project metrics, and peer feedback.",
               "Only positive compliments while hiding skill gaps.",
-              "Idealized wishes copied from celebrity biographies.",
-              "Appraisal notes, project metrics, and peer feedback."
+              "Idealized wishes copied from celebrity biographies."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
             "opts": [
-              "Opportunities as a favorable external growth condition.",
               "Threats as an obstacle blocking career progress.",
+              "Opportunities as a favorable external growth condition.",
               "Strengths as an internal personal character habit."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
             "opts": [
-              "Threats as an external shift requiring upskilling.",
               "Strengths as a proven internal leadership asset.",
-              "Values as an unchanging moral integrity rule."
+              "Values as an unchanging moral integrity rule.",
+              "Threats as an external shift."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -9843,7 +9860,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Appraisal notes, project metrics, and peer feedback.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Map SWOT using real shift notes.",
         "roles": [
           {
             "key": "role_a",
@@ -9940,11 +9957,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Madinah Ops Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Appraisal notes, project metrics, and peer feedback.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Copy wishes from famous leaders.",
+          "Map SWOT using real shift notes.",
+          "Hide weak spots from feedback."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -10169,7 +10186,8 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "L16",      "googleSlidesId": "1R85k0xqgMCvKtrvzWo8Oghs0uziRe9s--NpQh2-_ky4",
+      "code": "L16",
+      "googleSlidesId": "1R85k0xqgMCvKtrvzWo8Oghs0uziRe9s--NpQh2-_ky4",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 2/2)",
@@ -10178,7 +10196,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 25,
+      "slideCount": 26,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "NEOM Talent Hub",
@@ -10217,7 +10235,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:48",
           "title": "Gantt charts for project planning",
           "youtubeId": "tIxIfLfTCF0"
@@ -10292,17 +10310,17 @@ export const CURRICULUM = {
           {
             "label": "1. Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
             "opts": [
+              "Solo drafts stop group bias and keep honesty.",
               "Solo drafts save time by cutting team talks.",
-              "Silent writing stops staff from sharing ideas.",
-              "Solo drafts stop group bias and keep honesty."
+              "Silent writing stops staff from sharing ideas."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
             "opts": [
               "Impossible goals punished harshly whenever missed.",
-              "Specific, challenging goals paired with regular feedback.",
+              "Specific, challenging goals.",
               "Secret goals never reviewed after January first."
             ],
             "best": 1
@@ -10310,11 +10328,11 @@ export const CURRICULUM = {
           {
             "label": "3. What is a 'stretch goal' in professional self-development, and how must it be balanced?",
             "opts": [
-              "An ambitious target balanced carefully to avoid burnout.",
               "A trivial daily chore requiring zero new learning.",
-              "A flexible wish lacking measurable completion signs."
+              "A flexible wish lacking measurable completion signs.",
+              "An ambitious target balanced."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -10329,7 +10347,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Independent reflection prevents groupthink and protects honesty.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Test small pilots with dates.",
         "roles": [
           {
             "key": "role_a",
@@ -10426,11 +10444,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at NEOM Talent Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Independent reflection prevents groupthink and protects honesty.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Reject new ideas to avoid risk.",
+          "Ban questions in weekly huddles.",
+          "Test small pilots with dates."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -10651,7 +10669,8 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "L17",      "googleSlidesId": "1XfdyI8aMr1urjeJ7zU6hgLoHgj4qpeavgfOQ2JsqMbk",
+      "code": "L17",
+      "googleSlidesId": "1XfdyI8aMr1urjeJ7zU6hgLoHgj4qpeavgfOQ2JsqMbk",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 1/2)",
@@ -10660,7 +10679,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 27,
+      "slideCount": 28,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Jeddah Dock Team",
@@ -10699,7 +10718,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:48",
           "title": "Professional networking skills for career growth",
           "youtubeId": "MnrINCauK-E"
@@ -10775,11 +10794,11 @@ export const CURRICULUM = {
           {
             "label": "1. Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
             "opts": [
-              "Safe-to-speak trust welcoming small pilot experiments.",
               "Fear of criticism inside rigid zero-safety hierarchies.",
+              "Safe-to-speak trust welcoming small pilot experiments.",
               "Curious 'What if?' questions during team huddles."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
@@ -10793,11 +10812,11 @@ export const CURRICULUM = {
           {
             "label": "3. How do modern career paths typically differ from traditional twentieth-century career ladders?",
             "opts": [
-              "They combine flexible lateral skill moves and continuous learning.",
               "They require zero networking or digital self-branding.",
-              "They guarantee one identical desk job for forty years."
+              "They guarantee one identical desk job for forty years.",
+              "They combine flexible lateral skill moves and continuous learning."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -10812,7 +10831,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Fear of criticism inside rigid zero-safety hierarchies.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Build honest skills and networks.",
         "roles": [
           {
             "key": "role_a",
@@ -10909,9 +10928,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Jeddah Dock Team: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Fear of criticism inside rigid zero-safety hierarchies.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Build honest skills and networks.",
+          "Copy buzzwords onto your profile.",
+          "Wait passively for new offers."
         ],
         "bestDecision": 0
       },
@@ -11134,7 +11153,8 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "L18",      "googleSlidesId": "1U3g4TIJLW8fwvvL2AqclpguyZfQ_1U2Gfjcd5PrsU0Q",
+      "code": "L18",
+      "googleSlidesId": "1U3g4TIJLW8fwvvL2AqclpguyZfQ_1U2Gfjcd5PrsU0Q",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 2/2)",
@@ -11143,7 +11163,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 26,
+      "slideCount": 27,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Riyadh Shift Desk",
@@ -11182,7 +11202,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "1:56",
           "title": "Adaptability, resilience & multicultural teams",
           "youtubeId": "rlmX1yWt_SI"
@@ -11253,29 +11273,29 @@ export const CURRICULUM = {
           {
             "label": "1. Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
             "opts": [
+              "Unfair label based on group, not real facts.",
               "Deep listening to find a person's real need.",
-              "Fair network building across busy work teams.",
-              "Unfair label based on group, not real facts."
+              "Fair network building across busy work teams."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
             "opts": [
-              "Varied life perspectives challenge blind spots creatively.",
               "Uniform habits spot global client needs faster.",
+              "Varied life perspectives challenge blind spots creatively.",
               "Identical backgrounds generate wider unconventional ideas."
             ],
-            "best": 0
+            "best": 1
           },
           {
             "label": "3. During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
             "opts": [
-              "Stay calm, clarify shared norms, and welcome questions.",
               "Favor home-office staff during every role discussion.",
-              "Hide merger updates and demand silent obedience."
+              "Hide merger updates and demand silent obedience.",
+              "Stay calm, clarify shared norms,."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -11290,7 +11310,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Unconscious stereotyping twisting fair workplace judgment.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Stay calm and learn new systems.",
         "roles": [
           {
             "key": "role_a",
@@ -11387,11 +11407,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Riyadh Shift Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Unconscious stereotyping twisting fair workplace judgment.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Keep old habits during changes.",
+          "Stay calm and learn new systems.",
+          "Complain loudly about updates."
         ],
-        "bestDecision": 0
+        "bestDecision": 1
       },
       "cases": [
         {
@@ -11612,7 +11632,8 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "R03",      "googleSlidesId": "1TB-VpF_gv3Pm3vtj8WDa_J4Rabxuv-dmloesSE2Omdo",
+      "code": "R03",
+      "googleSlidesId": "1TB-VpF_gv3Pm3vtj8WDa_J4Rabxuv-dmloesSE2Omdo",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Showcase & Final Rev 1/2)",
@@ -11621,7 +11642,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 30,
+      "slideCount": 31,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Dammam Express Hub",
@@ -11660,7 +11681,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:57",
           "title": "Evaluating solutions & avoiding bad decisions",
           "youtubeId": "d53AFjxT5hQ"
@@ -11746,17 +11767,17 @@ export const CURRICULUM = {
           {
             "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
             "opts": [
+              "Setting clear work-life limits.",
               "Checking work chats late to stay alert.",
-              "Doing small tasks now to skip big ones.",
-              "Setting clear work-life limits to rest well."
+              "Doing small tasks now to skip big ones."
             ],
-            "best": 2
+            "best": 0
           },
           {
             "label": "2. Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
             "opts": [
               "Single-tasking wastes memory and slows every brain.",
-              "Fragmented attention increases errors and cognitive overload.",
+              "Fragmented attention increases errors.",
               "Focused sprints prevent tasks from ever finishing."
             ],
             "best": 1
@@ -11764,11 +11785,11 @@ export const CURRICULUM = {
           {
             "label": "3. Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
             "opts": [
-              "Seeking social support for perspective and advice.",
               "Spreading toxic gossip to undermine team leaders.",
-              "Anchoring decisions on emotional rumors alone."
+              "Anchoring decisions on emotional rumors alone.",
+              "Seeking social support for perspective and advice."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -11783,7 +11804,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"Setting clear work-life boundaries to prevent fatigue.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Pair matrix, rest, and root cause.",
         "roles": [
           {
             "key": "role_a",
@@ -11880,11 +11901,11 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Dammam Express Hub: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"Setting clear work-life boundaries to prevent fatigue.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Multitask chats during audits.",
+          "Delay hard work until Friday.",
+          "Pair matrix, rest, and root cause."
         ],
-        "bestDecision": 0
+        "bestDecision": 2
       },
       "cases": [
         {
@@ -12109,7 +12130,8 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "R04",      "googleSlidesId": "1gsrikuuVfAsPo7k1LdnHL7WQPxI0vey8WwP8EompLVY",
+      "code": "R04",
+      "googleSlidesId": "1gsrikuuVfAsPo7k1LdnHL7WQPxI0vey8WwP8EompLVY",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Final Rev 2/2)",
@@ -12118,7 +12140,7 @@ export const CURRICULUM = {
       "standardNote": "90m Standard Class",
       "ramadanNote": "60m Ramadan Class",
       "isRamadanDefault": false,
-      "slideCount": 27,
+      "slideCount": 28,
       "era": 3,
       "eraTitle": "Part 3: Leadership & Career Pitch",
       "corridorHub": "Yanbu Client Desk",
@@ -12157,7 +12179,7 @@ export const CURRICULUM = {
         },
         {
           "slot": 2,
-          "slide": 11,
+          "slide": 12,
           "duration": "2:05",
           "title": "Cultural intelligence & inclusive teamwork",
           "youtubeId": "TyqSdmJeCro"
@@ -12232,11 +12254,11 @@ export const CURRICULUM = {
           {
             "label": "1. On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
             "opts": [
-              "They allow exaggerating degrees you never earned.",
               "They provide trusted third-party proof of competence.",
+              "They allow exaggerating degrees you never earned.",
               "They guarantee promotions without doing daily duties."
             ],
-            "best": 1
+            "best": 0
           },
           {
             "label": "2. What is the key difference between a career mentor and a career sponsor?",
@@ -12250,11 +12272,11 @@ export const CURRICULUM = {
           {
             "label": "3. Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
             "opts": [
-              "Learning a revised customs portal and adjusting workflows.",
               "Insisting paper forms beat every new system.",
-              "Complaining for weeks whenever shift software updates."
+              "Complaining for weeks whenever shift software updates.",
+              "Learning a revised customs portal."
             ],
-            "best": 0
+            "best": 2
           }
         ],
         "goodOutcome": "3/3 right! Great work.",
@@ -12269,7 +12291,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Follow \"They provide trusted third-party proof of competence.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Link SWOT, SMART, and growth.",
         "roles": [
           {
             "key": "role_a",
@@ -12366,9 +12388,9 @@ export const CURRICULUM = {
         ],
         "twist": "⚡ LIVE UPDATE at Yanbu Client Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
-          "Follow \"They provide trusted third-party proof of competence.\" and confirm with your team.",
-          "Wait until the end of the shift and handle problems without notes.",
-          "Let one person decide alone without sharing key facts with the pod."
+          "Link SWOT, SMART, and growth.",
+          "Skip goals and improvise weekly.",
+          "Rely solely on one past skill."
         ],
         "bestDecision": 0
       },

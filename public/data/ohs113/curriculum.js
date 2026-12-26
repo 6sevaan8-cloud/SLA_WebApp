@@ -1,5 +1,4 @@
-// Auto-generated live OHS113 curriculum (zero PINs / zero confidential exams)
-
+// Auto-cleaned SLA Curriculum
 export const CURRICULUM = {
   "courseCode": "OHS113",
   "courseName": "OHS113 — Occupational Health & Safety",
@@ -750,6 +749,198 @@ export const CURRICULUM = {
         "ps": "تصريح العمل الخطر (Permit to Work)",
         "sw": "Permit to Work — A formal signed safety checklist authorizing high-risk work such as roof repairs, hot work, or confined entry.",
         "am": "Permit to Work — A formal signed safety checklist authorizing high-risk work such as roof repairs, hot work, or confined entry."
+      }
+    },
+    "OHS Policy": {
+      "term": "OHS Policy",
+      "role": "Core Concept",
+      "def": "A signed company promise setting safety goals, rules, and leader duties.",
+      "translations": {
+        "ar": "سياسة السلامة والصحة المهنية"
+      }
+    },
+    "Audit Proof": {
+      "term": "Audit Proof",
+      "role": "Core Concept",
+      "def": "Records, photos, and logs that prove safety rules are actually followed.",
+      "translations": {
+        "ar": "أدلة التدقيق والسجلات"
+      }
+    },
+    "5 Hazard Categories": {
+      "term": "5 Hazard Categories",
+      "role": "Core Concept",
+      "def": "Physical, chemical, biological, ergonomic, and psychosocial workplace hazards.",
+      "translations": {
+        "ar": "فئات المخاطر الخمس"
+      }
+    },
+    "Traffic Segregation": {
+      "term": "Traffic Segregation",
+      "role": "Control Rule",
+      "def": "Keeping forklifts and pedestrians in separate, marked lanes with barriers.",
+      "translations": {
+        "ar": "فصل حركة المركبات والمشاة"
+      }
+    },
+    "Vulnerable Groups": {
+      "term": "Vulnerable Groups",
+      "role": "Core Concept",
+      "def": "Workers needing extra care, such as new hires, visitors, or young workers.",
+      "translations": {
+        "ar": "الفئات الأكثر عرضة للخطر"
+      }
+    },
+    "5×5 Risk Matrix": {
+      "term": "5×5 Risk Matrix",
+      "role": "Tool",
+      "def": "A grid multiplying Likelihood (1–5) by Severity (1–5) to rate risk from 1 to 25.",
+      "translations": {
+        "ar": "مصفوفة المخاطر 5×5"
+      }
+    },
+    "Last Resort": {
+      "term": "Last Resort",
+      "role": "Control Rule",
+      "def": "PPE is always the final control used after elimination, guards, and rules.",
+      "translations": {
+        "ar": "الملاذ الأخير (معدات الوقاية)"
+      }
+    },
+    "Face-Fit Test": {
+      "term": "Face-Fit Test",
+      "role": "PPE Rule",
+      "def": "A formal test proving a tight-fitting respirator seals on the worker’s face.",
+      "translations": {
+        "ar": "اختبار ملاءمة الكمامة للوجه"
+      }
+    },
+    "Powered Respirator": {
+      "term": "Powered Respirator",
+      "role": "PPE",
+      "def": "A battery fan helmet that pushes filtered air over the worker’s face.",
+      "translations": {
+        "ar": "جهاز تنفس كهربائي مرشّح"
+      }
+    },
+    "Maintenance": {
+      "term": "Maintenance",
+      "role": "Control Rule",
+      "def": "Routine checks, cleaning, and part replacement to keep gear safe and working.",
+      "translations": {
+        "ar": "الصيانة والفحص الدوري"
+      }
+    },
+    "Limitations": {
+      "term": "Limitations",
+      "role": "Core Concept",
+      "def": "What a tool, guard, or PPE item cannot safely protect against.",
+      "translations": {
+        "ar": "القيود والحدود"
+      }
+    },
+    "Fire Classes A–F": {
+      "term": "Fire Classes A–F",
+      "role": "Fire Safety",
+      "def": "Fire types: A solids, B liquids, C gases, D metals, E electrical, F cooking oils.",
+      "translations": {
+        "ar": "فئات الحرائق (A إلى F)"
+      }
+    },
+    "Water / Foam / CO2": {
+      "term": "Water / Foam / CO2",
+      "role": "Fire Safety",
+      "def": "Common extinguisher types matched to Class A, Class B, and electrical fires.",
+      "translations": {
+        "ar": "طفايات الماء والرغوة وثاني أكسيد الكربون"
+      }
+    },
+    "Emergency Action Plan": {
+      "term": "Emergency Action Plan",
+      "role": "Emergency",
+      "def": "The written site plan covering alarms, escape routes, and team roles.",
+      "translations": {
+        "ar": "خطة العمل للطوارئ"
+      }
+    },
+    "Assembly Point": {
+      "term": "Assembly Point",
+      "role": "Emergency",
+      "def": "The safe outside meeting spot where teams do a headcount after evacuation.",
+      "translations": {
+        "ar": "نقطة التجمع"
+      }
+    },
+    "4 P's Evidence": {
+      "term": "4 P's Evidence",
+      "role": "Investigation",
+      "def": "Preserve scene evidence: People, Position, Parts, and Paper records.",
+      "translations": {
+        "ar": "الأدلة الأربعة (الأشخاص، الموقع، الأجزاء، الورق)"
+      }
+    },
+    "Open Questions": {
+      "term": "Open Questions",
+      "role": "Investigation",
+      "def": "Who/What/How questions that invite full facts instead of yes/no answers.",
+      "translations": {
+        "ar": "الأسئلة المفتوحة"
+      }
+    },
+    "Immediate Cause": {
+      "term": "Immediate Cause",
+      "role": "Investigation",
+      "def": "The unsafe act or unsafe condition happening right at the time of an incident.",
+      "translations": {
+        "ar": "السبب المباشر"
+      }
+    },
+    "CAPA": {
+      "term": "CAPA",
+      "role": "Control Rule",
+      "def": "Corrective and Preventive Actions taken to stop the same incident repeating.",
+      "translations": {
+        "ar": "الإجراءات التصحيحية والوقائية"
+      }
+    },
+    "Occupational Health": {
+      "term": "Occupational Health",
+      "role": "Core Concept",
+      "def": "Protecting workers from work-related illness, fatigue, heat, and strain.",
+      "translations": {
+        "ar": "الصحة المهنية"
+      }
+    },
+    "Heat Stress": {
+      "term": "Heat Stress",
+      "role": "Hazard",
+      "def": "Dangerous body overheating from hot yards, sun, humidity, or heavy work.",
+      "translations": {
+        "ar": "الإجهاد الحراري"
+      }
+    },
+    "Noise & Vibration": {
+      "term": "Noise & Vibration",
+      "role": "Hazard",
+      "def": "Physical hazards from loud machines or shaking tools that harm ears and hands.",
+      "translations": {
+        "ar": "الضوضاء والاهتزازات"
+      }
+    },
+    "Safety Signs": {
+      "term": "Safety Signs",
+      "role": "Control Rule",
+      "def": "Color-coded signs: Red stop, Yellow warning, Blue mandatory, Green safe.",
+      "translations": {
+        "ar": "لوحات وإشارات السلامة"
+      }
+    },
+    "DRSABCD CPR": {
+      "term": "DRSABCD CPR",
+      "role": "First Aid",
+      "def": "First aid steps: Danger, Response, Send help, Airway, Breathing, CPR, Defib.",
+      "translations": {
+        "ar": "خطوات الإسعاف والإنعاش (DRSABCD)"
       }
     }
   },

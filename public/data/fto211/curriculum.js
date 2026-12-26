@@ -1,8 +1,3 @@
-/**
- * FTO211 — Freight Transport Operations
- * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
- */
-
 export const CURRICULUM = {
   "courseCode": "FTO211",
   "courseName": "FTO211 — Freight Transport Operations",
@@ -722,6 +717,22 @@ export const CURRICULUM = {
         "fa": "البصمة الكربونية (Carbon Footprint)",
         "ps": "البصمة الكربونية (Carbon Footprint)"
       }
+    },
+    "Risk Mitigation": {
+      "term": "Risk Mitigation",
+      "role": "Core Concept",
+      "def": "Steps taken before a trip to lower the chance or cost of freight loss or delay.",
+      "translations": {
+        "ar": "تخفيف المخاطر"
+      }
+    },
+    "Backhaul": {
+      "term": "Backhaul",
+      "role": "Transport Term",
+      "def": "A return cargo load carried on the trip back so the truck does not run empty.",
+      "translations": {
+        "ar": "حمولة العودة (تجنب السير فارغاً)"
+      }
     }
   },
   "projectScenarios": [
@@ -1321,7 +1332,8 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 0,
-      "code": "L01",      "googleSlidesId": "16yy1FrnJVWpI3vcJMBV106A4BKQNDum41d_dLhWAb0g",
+      "code": "L01",
+      "googleSlidesId": "16yy1FrnJVWpI3vcJMBV106A4BKQNDum41d_dLhWAb0g",
       "block": "MIDTERM",
       "weekShort": "Wk 1A",
       "weekLabel": "Week 1 • Session 1",
@@ -1377,7 +1389,8 @@ export const CURRICULUM = {
           "channel": "Green Supply Chain",
           "duration": "1:06",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=2lichQyEvgs"
+          "url": "https://www.youtube.com/watch?v=2lichQyEvgs",
+          "youtubeId": "2lichQyEvgs"
         },
         {
           "id": "I1fiPqWEbkU",
@@ -1385,7 +1398,8 @@ export const CURRICULUM = {
           "channel": "Better Work Programme",
           "duration": "1:53",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=I1fiPqWEbkU"
+          "url": "https://www.youtube.com/watch?v=I1fiPqWEbkU",
+          "youtubeId": "I1fiPqWEbkU"
         }
       ],
       "arabicGuide": {
@@ -1835,7 +1849,8 @@ export const CURRICULUM = {
     },
     {
       "index": 1,
-      "code": "L02",      "googleSlidesId": "1IdoocfSxVwss4wFK6QjjouIOgtk-c_CLUHanxc273vo",
+      "code": "L02",
+      "googleSlidesId": "1IdoocfSxVwss4wFK6QjjouIOgtk-c_CLUHanxc273vo",
       "block": "MIDTERM",
       "weekShort": "Wk 1B",
       "weekLabel": "Week 1 • Session 2",
@@ -1891,7 +1906,8 @@ export const CURRICULUM = {
           "channel": "UNICEF Supply Division",
           "duration": "2:18",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=6raX4ptZqsc"
+          "url": "https://www.youtube.com/watch?v=6raX4ptZqsc",
+          "youtubeId": "6raX4ptZqsc"
         },
         {
           "id": "aedgxya5nn8",
@@ -1899,7 +1915,8 @@ export const CURRICULUM = {
           "channel": "Anderson Trucking Service",
           "duration": "2:07",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=aedgxya5nn8"
+          "url": "https://www.youtube.com/watch?v=aedgxya5nn8",
+          "youtubeId": "aedgxya5nn8"
         }
       ],
       "arabicGuide": {
@@ -2355,7 +2372,8 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "L03",      "googleSlidesId": "1-vxCmk65cMR8NajIMkuO-YeUu9PzZEi6_k5yJmUbT_E",
+      "code": "L03",
+      "googleSlidesId": "1-vxCmk65cMR8NajIMkuO-YeUu9PzZEi6_k5yJmUbT_E",
       "block": "MIDTERM",
       "weekShort": "Wk 2A",
       "weekLabel": "Week 2 • Session 1",
@@ -2411,7 +2429,8 @@ export const CURRICULUM = {
           "channel": "Voyager Portal",
           "duration": "1:20",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=0Gx8wWzcDio"
+          "url": "https://www.youtube.com/watch?v=0Gx8wWzcDio",
+          "youtubeId": "0Gx8wWzcDio"
         },
         {
           "id": "ScWD3_xWx28",
@@ -2419,7 +2438,8 @@ export const CURRICULUM = {
           "channel": "Education ki yaari",
           "duration": "1:35",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=ScWD3_xWx28"
+          "url": "https://www.youtube.com/watch?v=ScWD3_xWx28",
+          "youtubeId": "ScWD3_xWx28"
         }
       ],
       "arabicGuide": {
@@ -2875,7 +2895,8 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "L04",      "googleSlidesId": "16nfyY9GbOBjytBPlYD_MI4HudscsXvh_G-i2Edmvkg0",
+      "code": "L04",
+      "googleSlidesId": "16nfyY9GbOBjytBPlYD_MI4HudscsXvh_G-i2Edmvkg0",
       "block": "MIDTERM",
       "weekShort": "Wk 2B",
       "weekLabel": "Week 2 • Session 2",
@@ -2931,7 +2952,8 @@ export const CURRICULUM = {
           "channel": "ParcelPath",
           "duration": "1:25",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=3E8BlAqIK3A"
+          "url": "https://www.youtube.com/watch?v=3E8BlAqIK3A",
+          "youtubeId": "3E8BlAqIK3A"
         },
         {
           "id": "6d1XsGInzZc",
@@ -2939,7 +2961,8 @@ export const CURRICULUM = {
           "channel": "TIME",
           "duration": "1:28",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=6d1XsGInzZc"
+          "url": "https://www.youtube.com/watch?v=6d1XsGInzZc",
+          "youtubeId": "6d1XsGInzZc"
         }
       ],
       "arabicGuide": {
@@ -3377,7 +3400,8 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "L05",      "googleSlidesId": "13yuuE0Jhbg1mX8OR1dsJMsK5_LD1n208tLlMgvRijZM",
+      "code": "L05",
+      "googleSlidesId": "13yuuE0Jhbg1mX8OR1dsJMsK5_LD1n208tLlMgvRijZM",
       "block": "MIDTERM",
       "weekShort": "Wk 3A",
       "weekLabel": "Week 3 • Session 1",
@@ -3433,7 +3457,8 @@ export const CURRICULUM = {
           "channel": "Globalis Exim Solutions",
           "duration": "0:39",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=Lk9tloMKoqc"
+          "url": "https://www.youtube.com/watch?v=Lk9tloMKoqc",
+          "youtubeId": "Lk9tloMKoqc"
         },
         {
           "id": "gQYy0Wt7MMg",
@@ -3441,7 +3466,8 @@ export const CURRICULUM = {
           "channel": "Bronze Wing Trading Ltd",
           "duration": "2:48",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=gQYy0Wt7MMg"
+          "url": "https://www.youtube.com/watch?v=gQYy0Wt7MMg",
+          "youtubeId": "gQYy0Wt7MMg"
         }
       ],
       "arabicGuide": {
@@ -3891,7 +3917,8 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "L06",      "googleSlidesId": "1jXDQZBha4C-ie5VJpQizpH9jSVsg4frMfjYT7tW90zY",
+      "code": "L06",
+      "googleSlidesId": "1jXDQZBha4C-ie5VJpQizpH9jSVsg4frMfjYT7tW90zY",
       "block": "MIDTERM",
       "weekShort": "Wk 3B",
       "weekLabel": "Week 3 • Session 2",
@@ -3947,7 +3974,8 @@ export const CURRICULUM = {
           "channel": "Simple Understanding",
           "duration": "1:55",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=sBD3j_x1AXo"
+          "url": "https://www.youtube.com/watch?v=sBD3j_x1AXo",
+          "youtubeId": "sBD3j_x1AXo"
         },
         {
           "id": "nQsD-eEvgLc",
@@ -3955,7 +3983,8 @@ export const CURRICULUM = {
           "channel": "The Association of American Railroads",
           "duration": "2:52",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=nQsD-eEvgLc"
+          "url": "https://www.youtube.com/watch?v=nQsD-eEvgLc",
+          "youtubeId": "nQsD-eEvgLc"
         }
       ],
       "arabicGuide": {
@@ -4393,7 +4422,8 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "L07",      "googleSlidesId": "16oN9TL7CDk4H2nvrfU2pclceuVhIxPTSIPfKXkGFDdE",
+      "code": "L07",
+      "googleSlidesId": "16oN9TL7CDk4H2nvrfU2pclceuVhIxPTSIPfKXkGFDdE",
       "block": "MIDTERM",
       "weekShort": "Wk 4A",
       "weekLabel": "Week 4 • Session 1",
@@ -4449,7 +4479,8 @@ export const CURRICULUM = {
           "channel": "Google Maps Platform",
           "duration": "2:31",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=1uT9WYn0W4U"
+          "url": "https://www.youtube.com/watch?v=1uT9WYn0W4U",
+          "youtubeId": "1uT9WYn0W4U"
         },
         {
           "id": "lTB358vjOFc",
@@ -4457,7 +4488,8 @@ export const CURRICULUM = {
           "channel": "Phoenix Wrappers, A Pacteon Company",
           "duration": "1:10",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=lTB358vjOFc"
+          "url": "https://www.youtube.com/watch?v=lTB358vjOFc",
+          "youtubeId": "lTB358vjOFc"
         }
       ],
       "arabicGuide": {
@@ -4913,7 +4945,8 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "L08",      "googleSlidesId": "1Csls8WvEpB9b5wbUU5gQ3RDlK1hZafoMT59DVvXp3Cc",
+      "code": "L08",
+      "googleSlidesId": "1Csls8WvEpB9b5wbUU5gQ3RDlK1hZafoMT59DVvXp3Cc",
       "block": "MIDTERM",
       "weekShort": "Wk 4B",
       "weekLabel": "Week 4 • Session 2",
@@ -4969,7 +5002,8 @@ export const CURRICULUM = {
           "channel": "Hy-Tek Intralogistics",
           "duration": "1:35",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=pITW1nAq0U0"
+          "url": "https://www.youtube.com/watch?v=pITW1nAq0U0",
+          "youtubeId": "pITW1nAq0U0"
         },
         {
           "id": "b46xegiwOZA",
@@ -4977,7 +5011,8 @@ export const CURRICULUM = {
           "channel": "FedEx",
           "duration": "1:49",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=b46xegiwOZA"
+          "url": "https://www.youtube.com/watch?v=b46xegiwOZA",
+          "youtubeId": "b46xegiwOZA"
         }
       ],
       "arabicGuide": {
@@ -5433,7 +5468,8 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "L09",      "googleSlidesId": "1tL9WRpJ1Ki5B5aUix4gumnFL58coxSGLGtN8gzzL6Ak",
+      "code": "L09",
+      "googleSlidesId": "1tL9WRpJ1Ki5B5aUix4gumnFL58coxSGLGtN8gzzL6Ak",
       "block": "MIDTERM",
       "weekShort": "Wk 5A",
       "weekLabel": "Week 5 • Session 1",
@@ -5489,7 +5525,8 @@ export const CURRICULUM = {
           "channel": "TransportTopics",
           "duration": "0:56",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=XBIW6mb2IpQ"
+          "url": "https://www.youtube.com/watch?v=XBIW6mb2IpQ",
+          "youtubeId": "XBIW6mb2IpQ"
         },
         {
           "id": "t_LaPnJtzgc",
@@ -5497,7 +5534,8 @@ export const CURRICULUM = {
           "channel": "V Zone International LLC - GPS Vehicle Tracking",
           "duration": "2:57",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=t_LaPnJtzgc"
+          "url": "https://www.youtube.com/watch?v=t_LaPnJtzgc",
+          "youtubeId": "t_LaPnJtzgc"
         }
       ],
       "arabicGuide": {
@@ -5953,7 +5991,8 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "L10",      "googleSlidesId": "1pjsxjfo4ST8PiGf_Bi79QK13dBxU5KCqbd2S3_1sN6s",
+      "code": "L10",
+      "googleSlidesId": "1pjsxjfo4ST8PiGf_Bi79QK13dBxU5KCqbd2S3_1sN6s",
       "block": "MIDTERM",
       "weekShort": "Wk 5B",
       "weekLabel": "Week 5 • Session 2",
@@ -6009,7 +6048,8 @@ export const CURRICULUM = {
           "channel": "WallTech",
           "duration": "0:54",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=5I9zg5udgwY"
+          "url": "https://www.youtube.com/watch?v=5I9zg5udgwY",
+          "youtubeId": "5I9zg5udgwY"
         },
         {
           "id": "kdSkilX3E-s",
@@ -6017,7 +6057,8 @@ export const CURRICULUM = {
           "channel": "ForgeFlow - Software To Grow Your Business",
           "duration": "2:09",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=kdSkilX3E-s"
+          "url": "https://www.youtube.com/watch?v=kdSkilX3E-s",
+          "youtubeId": "kdSkilX3E-s"
         }
       ],
       "arabicGuide": {
@@ -6467,7 +6508,8 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "R01",      "googleSlidesId": "1roU_Zwd8HtCv6yO0QIQmFp7LcrRV14rrCpZwZ7WWK_A",
+      "code": "R01",
+      "googleSlidesId": "1roU_Zwd8HtCv6yO0QIQmFp7LcrRV14rrCpZwZ7WWK_A",
       "block": "MIDTERM",
       "weekShort": "Wk 6A",
       "weekLabel": "Week 6 • Revision 1",
@@ -6523,7 +6565,8 @@ export const CURRICULUM = {
           "channel": "Falcon Import Export Info & News",
           "duration": "2:50",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=NymMbN59cUA"
+          "url": "https://www.youtube.com/watch?v=NymMbN59cUA",
+          "youtubeId": "NymMbN59cUA"
         },
         {
           "id": "vHhYCUtxpoA",
@@ -6531,7 +6574,8 @@ export const CURRICULUM = {
           "channel": "What The Ship",
           "duration": "2:18",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=vHhYCUtxpoA"
+          "url": "https://www.youtube.com/watch?v=vHhYCUtxpoA",
+          "youtubeId": "vHhYCUtxpoA"
         }
       ],
       "arabicGuide": {
@@ -6987,7 +7031,8 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "R02",      "googleSlidesId": "1UjOPPeygi9I60AKXSib3qmfYjFKSBI7BteLviRxsXoQ",
+      "code": "R02",
+      "googleSlidesId": "1UjOPPeygi9I60AKXSib3qmfYjFKSBI7BteLviRxsXoQ",
       "block": "MIDTERM",
       "weekShort": "Wk 6B",
       "weekLabel": "Week 6 • Revision 2",
@@ -7043,7 +7088,8 @@ export const CURRICULUM = {
           "channel": "Productive Path",
           "duration": "2:41",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=0bft9ff9bTk"
+          "url": "https://www.youtube.com/watch?v=0bft9ff9bTk",
+          "youtubeId": "0bft9ff9bTk"
         },
         {
           "id": "IzsyDVQZcfA",
@@ -7051,7 +7097,8 @@ export const CURRICULUM = {
           "channel": "Traqo",
           "duration": "2:58",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=IzsyDVQZcfA"
+          "url": "https://www.youtube.com/watch?v=IzsyDVQZcfA",
+          "youtubeId": "IzsyDVQZcfA"
         }
       ],
       "arabicGuide": {
@@ -7507,7 +7554,8 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "L11",      "googleSlidesId": "1ZLqMZ6uyXp-d2jGC1Xqj29_C6IckzLxEww7PFdbSuAg",
+      "code": "L11",
+      "googleSlidesId": "1ZLqMZ6uyXp-d2jGC1Xqj29_C6IckzLxEww7PFdbSuAg",
       "block": "FINAL",
       "weekShort": "Wk 8A",
       "weekLabel": "Week 8 • Session 1",
@@ -7563,7 +7611,8 @@ export const CURRICULUM = {
           "channel": "Flexport",
           "duration": "2:12",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=sGFy1zJNoIU"
+          "url": "https://www.youtube.com/watch?v=sGFy1zJNoIU",
+          "youtubeId": "sGFy1zJNoIU"
         },
         {
           "id": "fNvo_to9Nxs",
@@ -7571,7 +7620,8 @@ export const CURRICULUM = {
           "channel": "SGS Maco Customs Service",
           "duration": "2:05",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=fNvo_to9Nxs"
+          "url": "https://www.youtube.com/watch?v=fNvo_to9Nxs",
+          "youtubeId": "fNvo_to9Nxs"
         }
       ],
       "arabicGuide": {
@@ -8027,7 +8077,8 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "L12",      "googleSlidesId": "1OjEIaOjVmxhvFr_P-bw8t2YlmZswWNpnSQE-FEHusak",
+      "code": "L12",
+      "googleSlidesId": "1OjEIaOjVmxhvFr_P-bw8t2YlmZswWNpnSQE-FEHusak",
       "block": "FINAL",
       "weekShort": "Wk 8B",
       "weekLabel": "Week 8 • Session 2",
@@ -8083,7 +8134,8 @@ export const CURRICULUM = {
           "channel": "iKargos",
           "duration": "2:35",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=yijRI9eJPIM"
+          "url": "https://www.youtube.com/watch?v=yijRI9eJPIM",
+          "youtubeId": "yijRI9eJPIM"
         },
         {
           "id": "F9HNfhO6S9U",
@@ -8091,7 +8143,8 @@ export const CURRICULUM = {
           "channel": "International Trade Administration",
           "duration": "2:53",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=F9HNfhO6S9U"
+          "url": "https://www.youtube.com/watch?v=F9HNfhO6S9U",
+          "youtubeId": "F9HNfhO6S9U"
         }
       ],
       "arabicGuide": {
@@ -8529,7 +8582,8 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "L13",      "googleSlidesId": "1jc4eePIwkVeHEaCjEDhHYIlCeEYy5rooZZyoLPsvZmU",
+      "code": "L13",
+      "googleSlidesId": "1jc4eePIwkVeHEaCjEDhHYIlCeEYy5rooZZyoLPsvZmU",
       "block": "FINAL",
       "weekShort": "Wk 9A",
       "weekLabel": "Week 9 • Session 1",
@@ -8585,7 +8639,8 @@ export const CURRICULUM = {
           "channel": "JCL Cargo Tech Services",
           "duration": "2:15",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=0K123UmnBx0"
+          "url": "https://www.youtube.com/watch?v=0K123UmnBx0",
+          "youtubeId": "0K123UmnBx0"
         },
         {
           "id": "rYIl7ndlz40",
@@ -8593,7 +8648,8 @@ export const CURRICULUM = {
           "channel": "Smart Global",
           "duration": "2:58",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=rYIl7ndlz40"
+          "url": "https://www.youtube.com/watch?v=rYIl7ndlz40",
+          "youtubeId": "rYIl7ndlz40"
         }
       ],
       "arabicGuide": {
@@ -9049,7 +9105,8 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "L14",      "googleSlidesId": "1-17u7vuPSe2PVO32RU3Ei7P1jzeJwDVSjoBdyegisDY",
+      "code": "L14",
+      "googleSlidesId": "1-17u7vuPSe2PVO32RU3Ei7P1jzeJwDVSjoBdyegisDY",
       "block": "FINAL",
       "weekShort": "Wk 9B",
       "weekLabel": "Week 9 • Session 2",
@@ -9105,7 +9162,8 @@ export const CURRICULUM = {
           "channel": "TLI",
           "duration": "2:09",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=9QQnmzlv764"
+          "url": "https://www.youtube.com/watch?v=9QQnmzlv764",
+          "youtubeId": "9QQnmzlv764"
         },
         {
           "id": "3iYfv5mrDBE",
@@ -9113,7 +9171,8 @@ export const CURRICULUM = {
           "channel": "ISF Expedite",
           "duration": "2:13",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=3iYfv5mrDBE"
+          "url": "https://www.youtube.com/watch?v=3iYfv5mrDBE",
+          "youtubeId": "3iYfv5mrDBE"
         }
       ],
       "arabicGuide": {
@@ -9569,7 +9628,8 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "L15",      "googleSlidesId": "1uPilf_s1Oi8mdqKFdwoIWJEjcGtWc3ekKUT_87OYcNI",
+      "code": "L15",
+      "googleSlidesId": "1uPilf_s1Oi8mdqKFdwoIWJEjcGtWc3ekKUT_87OYcNI",
       "block": "FINAL",
       "weekShort": "Wk 10A",
       "weekLabel": "Week 10 • Session 1",
@@ -9625,7 +9685,8 @@ export const CURRICULUM = {
           "channel": "RT compliance Singapore",
           "duration": "2:29",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=3dGAQ_GegxU"
+          "url": "https://www.youtube.com/watch?v=3dGAQ_GegxU",
+          "youtubeId": "3dGAQ_GegxU"
         },
         {
           "id": "L8KYCWOAvHY",
@@ -9633,7 +9694,8 @@ export const CURRICULUM = {
           "channel": "Prismatic News",
           "duration": "1:46",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=L8KYCWOAvHY"
+          "url": "https://www.youtube.com/watch?v=L8KYCWOAvHY",
+          "youtubeId": "L8KYCWOAvHY"
         }
       ],
       "arabicGuide": {
@@ -10071,7 +10133,8 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "L16",      "googleSlidesId": "1KN_ECrnSvmKgE1qV0SCe46hf0fWNyqMkt5ZxXHn4yWs",
+      "code": "L16",
+      "googleSlidesId": "1KN_ECrnSvmKgE1qV0SCe46hf0fWNyqMkt5ZxXHn4yWs",
       "block": "FINAL",
       "weekShort": "Wk 10B",
       "weekLabel": "Week 10 • Session 2",
@@ -10127,7 +10190,8 @@ export const CURRICULUM = {
           "channel": "Crucial Insurance",
           "duration": "1:08",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=JLjFxOJZ9T8"
+          "url": "https://www.youtube.com/watch?v=JLjFxOJZ9T8",
+          "youtubeId": "JLjFxOJZ9T8"
         },
         {
           "id": "MpTGd9128og",
@@ -10135,7 +10199,8 @@ export const CURRICULUM = {
           "channel": "UPS",
           "duration": "1:27",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=MpTGd9128og"
+          "url": "https://www.youtube.com/watch?v=MpTGd9128og",
+          "youtubeId": "MpTGd9128og"
         }
       ],
       "arabicGuide": {
@@ -10591,7 +10656,8 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "L17",      "googleSlidesId": "1GHhDcq6-yvUj26YkRMsxWFpHDTTaWOEjRuoOW9YCJ7g",
+      "code": "L17",
+      "googleSlidesId": "1GHhDcq6-yvUj26YkRMsxWFpHDTTaWOEjRuoOW9YCJ7g",
       "block": "FINAL",
       "weekShort": "Wk 11A",
       "weekLabel": "Week 11 • Session 1",
@@ -10647,7 +10713,8 @@ export const CURRICULUM = {
           "channel": "EDUCBA",
           "duration": "2:11",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=JPt9JDPlF6s"
+          "url": "https://www.youtube.com/watch?v=JPt9JDPlF6s",
+          "youtubeId": "JPt9JDPlF6s"
         },
         {
           "id": "ukqdQ_pEdFo",
@@ -10655,7 +10722,8 @@ export const CURRICULUM = {
           "channel": "Renault Trucks",
           "duration": "1:26",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=ukqdQ_pEdFo"
+          "url": "https://www.youtube.com/watch?v=ukqdQ_pEdFo",
+          "youtubeId": "ukqdQ_pEdFo"
         }
       ],
       "arabicGuide": {
@@ -11105,7 +11173,8 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "L18",      "googleSlidesId": "1232HaUncWdcnOa5HbgpSLYx_72NmbNk4YGn47-lBiRc",
+      "code": "L18",
+      "googleSlidesId": "1232HaUncWdcnOa5HbgpSLYx_72NmbNk4YGn47-lBiRc",
       "block": "FINAL",
       "weekShort": "Wk 11B",
       "weekLabel": "Week 11 • Session 2",
@@ -11161,7 +11230,8 @@ export const CURRICULUM = {
           "channel": "Aurora",
           "duration": "2:49",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=zU8guQddAQo"
+          "url": "https://www.youtube.com/watch?v=zU8guQddAQo",
+          "youtubeId": "zU8guQddAQo"
         },
         {
           "id": "0OMjQ8JyKsk",
@@ -11169,7 +11239,8 @@ export const CURRICULUM = {
           "channel": "EdgeVerve",
           "duration": "2:37",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=0OMjQ8JyKsk"
+          "url": "https://www.youtube.com/watch?v=0OMjQ8JyKsk",
+          "youtubeId": "0OMjQ8JyKsk"
         }
       ],
       "arabicGuide": {
@@ -11625,7 +11696,8 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "R03",      "googleSlidesId": "1-ovP9piri-kB8I6SFmFrs3oE9isLVolheNCIr9c4O-w",
+      "code": "R03",
+      "googleSlidesId": "1-ovP9piri-kB8I6SFmFrs3oE9isLVolheNCIr9c4O-w",
       "block": "FINAL",
       "weekShort": "Wk 12A",
       "weekLabel": "Week 12 • Revision 1",
@@ -11681,7 +11753,8 @@ export const CURRICULUM = {
           "channel": "Simple Understanding",
           "duration": "1:53",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=hMJNGezDc88"
+          "url": "https://www.youtube.com/watch?v=hMJNGezDc88",
+          "youtubeId": "hMJNGezDc88"
         },
         {
           "id": "wU1tlGZa_xA",
@@ -11689,7 +11762,8 @@ export const CURRICULUM = {
           "channel": "Katalia",
           "duration": "2:47",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=wU1tlGZa_xA"
+          "url": "https://www.youtube.com/watch?v=wU1tlGZa_xA",
+          "youtubeId": "wU1tlGZa_xA"
         }
       ],
       "arabicGuide": {
@@ -12127,7 +12201,8 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "R04",      "googleSlidesId": "1gvp4jiqMAewVZZHwdxtMAVWZ_Ydk7fIpzZ7QFI2qfMM",
+      "code": "R04",
+      "googleSlidesId": "1gvp4jiqMAewVZZHwdxtMAVWZ_Ydk7fIpzZ7QFI2qfMM",
       "block": "FINAL",
       "weekShort": "Wk 12B",
       "weekLabel": "Week 12 • Revision 2",
@@ -12183,7 +12258,8 @@ export const CURRICULUM = {
           "channel": "Supply Chain",
           "duration": "2:39",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=nCZWe6fXFyY"
+          "url": "https://www.youtube.com/watch?v=nCZWe6fXFyY",
+          "youtubeId": "nCZWe6fXFyY"
         },
         {
           "id": "zNdtbyxUKbI",
@@ -12191,7 +12267,8 @@ export const CURRICULUM = {
           "channel": "VAHLE Group",
           "duration": "1:41",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=zNdtbyxUKbI"
+          "url": "https://www.youtube.com/watch?v=zNdtbyxUKbI",
+          "youtubeId": "zNdtbyxUKbI"
         }
       ],
       "arabicGuide": {

@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=56';
-import { splitPillarRuleAndExample } from './mixer-engine.js?v=56';
+import { getCurriculum } from './course-loader.js?v=57';
+import { splitPillarRuleAndExample } from './mixer-engine.js?v=57';
 
 export function getStageSlideRange(ses, phaseId) {
   if (ses?.slideRanges && ses.slideRanges[phaseId]) {
@@ -405,6 +405,7 @@ export function renderPhase1BriefingHtml(state, ses) {
         <div class="grid-2" style="margin-top:8px;">
           ${ses.videos
             .map((v, vi) => {
+              const ytId = String(v?.youtubeId || v?.id || '').trim();
               const openVid = !!state.localUi[`vid_${sc}_${vi}`];
               return `
               <div class="mini-card" style="background:#fff;">
@@ -412,18 +413,18 @@ export function renderPhase1BriefingHtml(state, ses) {
                   <span class="badge badge-info">Video #${vi + 1} &bull; Slide ${v.slide} (${esc(v.duration)})</span>
                   <div style="display:flex;gap:6px;">
                     ${
-                      v.youtubeId
+                      ytId
                         ? `<button class="btn cyan" style="padding:4px 10px;font-size:0.78rem;" onclick="window.AIS.toggleUiFlag('vid_${sc}_${vi}')">${openVid ? 'Hide' : '▶ Watch'}</button>
-                           <a class="btn ghost" style="padding:4px 10px;font-size:0.78rem;text-decoration:none;" href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">↗ YouTube</a>`
+                           <a class="btn ghost" style="padding:4px 10px;font-size:0.78rem;text-decoration:none;" href="https://www.youtube.com/watch?v=${esc(ytId)}" target="_blank" rel="noopener">↗ YouTube</a>`
                         : ''
                     }
                   </div>
                 </div>
                 <div style="font-weight:800;margin-top:6px;">${esc(v.title)}</div>
                 ${
-                  openVid && v.youtubeId
+                  openVid && ytId
                     ? `<div style="margin-top:8px;position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000;">
-                        <iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtubeId)}?rel=0" title="${esc(v.title)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?rel=0" title="${esc(v.title)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                       </div>`
                     : ''
                 }

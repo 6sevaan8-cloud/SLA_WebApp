@@ -2695,20 +2695,40 @@ button, input, select, textarea {
 }
 
 /* Edge-to-Edge Smartboard Stage & Inline Media/Activity Overlay */
-body.smartboard-fullbleed .shell {
-  max-width: 100%;
-  margin: 0;
-  padding: 0;
+body.smartboard-fullbleed {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
 }
 body.smartboard-fullbleed .topbar {
   padding: 6px 12px;
+  flex-shrink: 0;
+}
+body.smartboard-fullbleed .shell {
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
 }
 #smartboardStage {
   display: flex;
   flex-direction: column;
-  height: calc(100vh - 46px);
+  flex: 1;
+  min-height: 0;
+  height: 100%;
   background: #0B1120;
   position: relative;
+}
+#smartboardOverlayMount {
+  pointer-events: none;
+}
+#smartboardOverlayMount .board-overlay {
+  pointer-events: auto;
 }
 #smartboardStage:fullscreen {
   height: 100vh;

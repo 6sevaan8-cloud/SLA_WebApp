@@ -1,4 +1,3 @@
-// Auto-generated live FTO211 instructor pocket guide (zero PINs / zero confidential exams)
 export const TEACHER_POCKET = {
   "L01": {
     "briefing": "Freight Transport Foundations & Core System Parts — Unit 1 (pp. 14–20) • CLOs 1.1.",
@@ -76,9 +75,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Islamic Port Gate",
       "simTitle": "First Dispatch Check — Jeddah to Riyadh",
       "simWinningSwitches": [
-        "1. Freight System Component Priority: \"Match vehicle + terminal gate slot + GPS\"",
-        "2. Cargo Protection Type: \"Sealed palletized general cargo\"",
-        "3. People & Control Link: \"Assign licensed driver + live TMS updates\""
+        "1. Freight System Component Priority: \"Match truck, gate slot, and live GPS\"",
+        "2. Cargo Protection Type: \"Sealed palletized general cargo truck\"",
+        "3. People & Control Link: \"Assign licensed driver and live TMS\""
       ],
       "simTrapDebrief": "Missing a gate slot, pallet wrap, or live update breaks one of the 5 core freight system components!",
       "simGoodOutcome": "All 12 pallets cleared Jeddah Gate on time and reached Riyadh Dry Port with zero damage.",
@@ -90,7 +89,7 @@ export const TEACHER_POCKET = {
         "👑 Card 4 • Dispatch Lead (Final Fix): Add pre-booked gate slots + live TMS tracking."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ambient heat hit 42°C outside Gate 4! Re-check cargo safety!",
-      "jigsawWinningPlan": "Pre-book terminal gate slots and switch on live TMS alerts.",
+      "jigsawWinningPlan": "Pre-book gate slots and enable live TMS delay alerts.",
       "jigsawStretchQ": "Which component of freight systems includes ports, highways, and rail tracks?",
       "jigsawStretchA": "Infrastructure — the physical paths and hubs that vehicles travel through.",
       "recommendedArenaMode": "BLITZ",
@@ -309,7 +308,7 @@ export const TEACHER_POCKET = {
       "simWinningSwitches": [
         "1. Fresh Berries (16 pallets): \"Dedicated 2°C reefer truck\"",
         "2. Paint Solvent (3 pallets): \"Licensed hazmat LTL with SDS sheet\"",
-        "3. Boxed Tools (4 cartons): \"Standard parcel / LTL courier\""
+        "3. Boxed Tools (4 cartons): \"Standard parcel or LTL van\""
       ],
       "simTrapDebrief": "Never mix hazmat with food, and do not waste a whole container on 4 small cartons!",
       "simGoodOutcome": "All 3 cargo segments matched their safe handling rule with zero contamination or wasted truck space.",
@@ -321,7 +320,7 @@ export const TEACHER_POCKET = {
         "🧭 Card 4 • Hub Planner (Dispatch Match): Match each cargo to its exact truck lane."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Customer calls asking to throw the 2 acid drums next to the dates to save 300 SAR!",
-      "jigsawWinningPlan": "Keep 3 matched lanes: Reefer for dates, Hazmat LTL for acid, Parcel for tools.",
+      "jigsawWinningPlan": "Separate dates, hazmat acid, and tools.",
       "jigsawStretchQ": "What does LTL stand for and when is it smarter than FTL?",
       "jigsawStretchA": "Less-than-Truckload — smarter when your cargo only fills a small part of a truck.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -538,9 +537,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Season Surge Desk",
       "simTitle": "Peak Season Capacity Desk — Riyadh Season",
       "simWinningSwitches": [
-        "1. Booking Timing: \"Lock 80% via contract 4 weeks early\"",
-        "2. Return Trip Planning: \"Offer discounted backhaul for Jeddah loads\"",
-        "3. Flow Classification: \"Treat JED → RYD as domestic (no customs)\""
+        "1. Booking Timing: \"Lock 80% on contract 4 wks early\"",
+        "2. Return Trip Planning: \"Offer backhaul rates for Jeddah loads\"",
+        "3. Flow Classification: \"Run as domestic lane with no customs\""
       ],
       "simTrapDebrief": "Peak spot markets punish late bookers — and domestic KSA trips never need import customs duty!",
       "simGoodOutcome": "Contract booking locked stable SAR rates, backhauls cut empty miles, and domestic processing kept trucks fast.",
@@ -552,7 +551,7 @@ export const TEACHER_POCKET = {
         "💼 Card 4 • Buyer Manager (Budget Target): Goal: keep total budget inside 140,000 SAR."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Fuel rises 12% next Monday — contract locks base rate except fuel surcharge!",
-      "jigsawWinningPlan": "Lock base capacity on contract 4 weeks early and sell return backhauls.",
+      "jigsawWinningPlan": "Lock contract trucks early and sell paid return loads.",
       "jigsawStretchQ": "Why are return backhaul trips often cheaper than outbound peak trips?",
       "jigsawStretchA": "Trucks must return anyway — any paid load helps cover fuel instead of running empty.",
       "recommendedArenaMode": "RAID",
@@ -769,9 +768,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Fuel & Policy Desk",
       "simTitle": "Fuel & Policy Shock Response — Dammam Corridor",
       "simWinningSwitches": [
-        "1. Fleet Count Needed (240 ÷ 22): \"Schedule 11 legal trucks\"",
-        "2. Handling the +18% Diesel Spike: \"Apply transparent Fuel Surcharge index\"",
-        "3. Medium-Term Fuel Defense: \"Test rail link + full load consolidation\""
+        "1. Fleet Count Needed (240 ÷ 22): \"Schedule 11 legal cargo trucks\"",
+        "2. Handling the +18% Diesel Spike: \"Apply transparent fuel index clause\"",
+        "3. Medium-Term Fuel Defense: \"Test rail links and full truckloads\""
       ],
       "simTrapDebrief": "Overloading risks fines and crashes — always recalculate truck counts when regulations change!",
       "simGoodOutcome": "11 legal trucks cleared all weight scales safely, the transparent surcharge protected margins, and rail planning cut future fuel risk.",
@@ -783,7 +782,7 @@ export const TEACHER_POCKET = {
         "📊 Card 4 • Ops Director (Action Plan): Combine legal loading, fuel index, and local options."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One competitor cheated the weight scale and got banned from Dammam Port for 30 days!",
-      "jigsawWinningPlan": "Run 11 legal trucks, add a fuel surcharge clause, and source part locally.",
+      "jigsawWinningPlan": "11 legal trucks, fuel clause, local supply.",
       "jigsawStretchQ": "Why do carriers prefer a floating Fuel Surcharge over constantly re-signing contracts?",
       "jigsawStretchA": "It automatically moves up or down with published fuel prices — fair for both buyer and carrier.",
       "recommendedArenaMode": "BLITZ",
@@ -1000,8 +999,8 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail & Dammam Mode Hub",
       "simTitle": "Mode Selection Matrix — Jubail Export Case",
       "simWinningSwitches": [
-        "1. 800 tons Polymer Pellets → Europe (30 days ok): \"Sea bulk/container vessel\"",
-        "2. 30 kg Broken Turbine Sensor → Plant Shutdown: \"Air Express next flight\"",
+        "1. 800 tons Polymer Pellets → Europe (30 days ok): \"Sea bulk container vessel\"",
+        "2. 30 kg Broken Turbine Sensor → Plant Shutdown: \"Air express next flight\"",
         "3. 180 tons Resin → Riyadh Dry Port: \"Direct Saudi rail link\""
       ],
       "simTrapDebrief": "Air-freighting 800 tons of pellets blows the budget; sea-freighting a plant-stop sensor loses millions!",
@@ -1014,7 +1013,7 @@ export const TEACHER_POCKET = {
         "📦 Card 4 • Capacity Desk (Load Size): Ships carry 20,000+ containers at once."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Customer cuts budget by 40% on a non-urgent furniture order — switch modes!",
-      "jigsawWinningPlan": "Match mode to priority: Air for urgent light, Sea for big slow, Rail for land bulk, Road for door-to-door.",
+      "jigsawWinningPlan": "Match mode: air fast, sea big, rail inland, road door.",
       "jigsawStretchQ": "Why does Rail score low on flexibility even though it moves heavy cargo cheaply?",
       "jigsawStretchA": "Trains can only run where fixed steel tracks exist — they cannot pull up to every shop door.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1231,9 +1230,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Petrochemical Hub",
       "simTitle": "Petrochemical Export Combo — Jubail to Europe",
       "simWinningSwitches": [
-        "1. Container Strategy: \"Keep goods inside one sealed 40ft container\"",
-        "2. Contract Choice (Simple Risk): \"Multimodal: 1 contract + 1 responsible MTO\"",
-        "3. Inland Transfer Leg: \"Rail link between port and inland hub\""
+        "1. Container Strategy: \"Keep goods in one sealed 40ft box\"",
+        "2. Contract Choice (Simple Risk): \"One multimodal contract with one MTO\"",
+        "3. Inland Transfer Leg: \"Rail link to inland hub\""
       ],
       "simTrapDebrief": "Unpacking cargo at every transfer invites damage, loss, and extra labor fees!",
       "simGoodOutcome": "One multimodal contract gave clear accountability, rail cut inland emissions, and sealed boxes arrived zero-damage.",
@@ -1245,7 +1244,7 @@ export const TEACHER_POCKET = {
         "🏗️ Card 4 • Port Engineer (Sealed Box Advantage): Both methods keep goods sealed inside 1 container."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One box got wet between ship and rail — with Intermodal, rail blames the ship and ship blames the crane!",
-      "jigsawWinningPlan": "Pick Multimodal (1 MTO) when you want simple accountability; pick Intermodal when you manage separate legs to save cost.",
+      "jigsawWinningPlan": "One MTO contract, or intermodal savings.",
       "jigsawStretchQ": "What is the single shared feature of BOTH intermodal and multimodal shipping?",
       "jigsawStretchA": "Goods travel using at least two transport modes inside the same sealed unit/container without repacking.",
       "recommendedArenaMode": "RAID",
@@ -1462,9 +1461,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Supermarket Hub",
       "simTitle": "Supermarket Morning Loop — Dammam",
       "simWinningSwitches": [
-        "1. Cargo Loading Method: \"Wrap onto 18 labeled Euro pallets\"",
-        "2. Stop Order Routing: \"Cluster nearest stores in 1 shortest loop\"",
-        "3. First-Stop Timing: \"Load first-stop pallets at the rear door (LIFO)\""
+        "1. Cargo Loading Method: \"Wrap onto 18 Euro pallets\"",
+        "2. Stop Order Routing: \"Group stores in one short loop\"",
+        "3. First-Stop Timing: \"Load stop 1 near rear door\""
       ],
       "simTrapDebrief": "Always load Stop #1 LAST (at the rear door) so drivers unload in seconds without digging!",
       "simGoodOutcome": "All 4 stores received intact pallets inside the 06:00–09:00 window with 38% fewer kilometers driven!",
@@ -1476,7 +1475,7 @@ export const TEACHER_POCKET = {
         "🚚 Card 4 • Fleet Lead (Vehicle Fit): One 40ft trailer carries all 18 pallets legally."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Roadwork blocks the highway near Stop C (+20 min) — swap Stop B and D!",
-      "jigsawWinningPlan": "Palletize all 18 loads, load Stop A at the rear door (LIFO), and run one shortest time-window loop.",
+      "jigsawWinningPlan": "Palletize cargo, Stop A at rear, one loop.",
       "jigsawStretchQ": "What does LIFO mean when loading a multi-stop delivery truck?",
       "jigsawStretchA": "Last-In, First-Out: cargo for Stop #1 goes in last so it comes out first at the rear door.",
       "recommendedArenaMode": "BLITZ",
@@ -1693,9 +1692,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Cross-Dock Terminal",
       "simTitle": "Fast-Flow Hub Transfer — Riyadh Cross-Dock",
       "simWinningSwitches": [
-        "1. Inbound Pallet Prep: \"Pre-label store barcodes + send ASN early\"",
-        "2. Floor Movement Rule: \"Direct inbound dock → sort lane → outbound van\"",
-        "3. Late Inbound Delay Plan: \"Sync live GPS ETA to shift outbound slot\""
+        "1. Inbound Pallet Prep: \"Pre-label barcodes and send ASN early\"",
+        "2. Floor Movement Rule: \"Move cargo straight to outbound vans\"",
+        "3. Late Inbound Delay Plan: \"Share live ETA and shift outbound slot\""
       ],
       "simTrapDebrief": "Cross-docking needs pre-labels, direct floor lanes, and synchronized ETA timing!",
       "simGoodOutcome": "All 24 store vans rolled out in 2h 15m with zero rack put-away cost and fresh 4°C milk!",
@@ -1707,7 +1706,7 @@ export const TEACHER_POCKET = {
         "⏱️ Card 4 • Hub Manager (Priority Order): Clear fresh milk first; hold dry pasta for Wave 2."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One outbound van AC breaks — swap to standby van #25 in Bay 3!",
-      "jigsawWinningPlan": "Print labels from the ASN, move fresh milk dock-to-dock first, and require pre-labels on future trips.",
+      "jigsawWinningPlan": "Print ASN tags, pre-label milk.",
       "jigsawStretchQ": "Why does cross-docking save money compared to a traditional warehouse?",
       "jigsawStretchA": "It skips put-away, rack storage, and picking labor — cutting building space and handling cost.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1924,9 +1923,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Arabian Sands Fleet Desk",
       "simTitle": "Fleet Visibility Setup — Arabian Sands Haulage",
       "simWinningSwitches": [
-        "1. Live Location & Cold Alerts: \"Install GPS + live reefer temp sensor\"",
-        "2. Load Planning & Billing: \"Deploy cloud TMS software\"",
-        "3. Breakdown Prevention: \"Schedule preventive maintenance in fleet log\""
+        "1. Live Location & Cold Alerts: \"Live GPS with temp sensor\"",
+        "2. Load Planning & Billing: \"Deploy shared cloud TMS software\"",
+        "3. Breakdown Prevention: \"Run scheduled checks in fleet plan\""
       ],
       "simTrapDebrief": "Calling drivers while they drive is unsafe — GPS + TMS automates live visibility!",
       "simGoodOutcome": "Live GPS cut emergency delays, TMS stopped billing leaks, and preventive service raised fleet uptime to 96%!",
@@ -1938,7 +1937,7 @@ export const TEACHER_POCKET = {
         "📞 Card 4 • Dispatch Lead (Customer Update): Send proactive ETA update (+45 min) to buyer."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Buyer demands temperature proof log upon arrival — TMS exports PDF instantly!",
-      "jigsawWinningPlan": "Keep doors sealed, dispatch rescue Truck #21, and send the buyer a proactive ETA update.",
+      "jigsawWinningPlan": "Keep doors shut, send rescue truck, share ETA early.",
       "jigsawStretchQ": "What is the difference between GPS tracking and a TMS?",
       "jigsawStretchA": "GPS shows WHERE the truck is right now; TMS manages the whole order, carrier choice, ETA, KPIs, and billing.",
       "recommendedArenaMode": "RAID",
@@ -2155,9 +2154,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Control Tower",
       "simTitle": "Control Tower Night Shift — Exception Triage",
       "simWinningSwitches": [
-        "1. Monitoring Focus: \"Focus strictly on the 3 red exceptions\"",
-        "2. Counting OTIF (On-time, 2 boxes missing): \"Mark OTIF = NO (fails In-Full)\"",
-        "3. Balanced KPI Review: \"Track OTIF + Cost/km + Damage + CO2\""
+        "1. Monitoring Focus: \"Focus first on delayed problem loads\"",
+        "2. Counting OTIF (On-time, 2 boxes missing): \"Mark OTIF No for missing cartons\"",
+        "3. Balanced KPI Review: \"Track OTIF, cost/km, damage, and CO2\""
       ],
       "simTrapDebrief": "An order missing even 1 damaged box is NOT In-Full — never mark it OTIF!",
       "simGoodOutcome": "Exception triage cleared all 3 alerts before sunrise and reported honest OTIF + Cost + Damage KPIs.",
@@ -2169,7 +2168,7 @@ export const TEACHER_POCKET = {
         "🤝 Card 4 • Ops Lead (Exception Rule): Review red alerts hourly instead of next Monday."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Customer threatens to drop contract if OTIF stays under 90% next month!",
-      "jigsawWinningPlan": "Pre-book dock slots, add barcode door scans, and run hourly Control Tower exception checks.",
+      "jigsawWinningPlan": "Book dock slots, scan tags, check alerts.",
       "jigsawStretchQ": "If On-Time = 90% and In-Full = 90%, is combined OTIF 90% or lower?",
       "jigsawStretchA": "Usually lower (e.g., 90% × 90% = 81%) because an order must pass BOTH tests at once.",
       "recommendedArenaMode": "BLITZ",
@@ -2386,9 +2385,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah & Jubail Review Hub",
       "simTitle": "Midterm Case Challenge — Units 1–3",
       "simWinningSwitches": [
-        "1. 200 tons Polymers (30 days ok): \"Rail + Sea Multimodal (1 MTO)\"",
+        "1. 200 tons Polymers (30 days ok): \"Rail and sea multimodal\"",
         "2. Peak Season Truck Rate Lock: \"Early contract rate\"",
-        "3. 10 kg Emergency Sensor: \"Air Express courier\""
+        "3. 10 kg Emergency Sensor: \"Air express courier\""
       ],
       "simTrapDebrief": "Re-check Multimodal contract rules and Air vs. Sea cost trade-offs.",
       "simGoodOutcome": "Solid Units 1–3 mastery! Ready for Unit 4–5 planning revision.",
@@ -2400,7 +2399,7 @@ export const TEACHER_POCKET = {
         "🎯 Card 4 • Exam Coach (Check Reasoning): Always give Cargo + Mode + Reason in answers."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Bonus question — why is Road the only true door-to-door mode?",
-      "jigsawWinningPlan": "Match cargo, market timing, and contract type to each real case.",
+      "jigsawWinningPlan": "Match cargo, timing, and contract.",
       "jigsawStretchQ": "Name 3 factors that raise freight rates during peak season.",
       "jigsawStretchA": "High demand vs. low truck supply, fuel spikes, and tight port/regulatory capacity.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -2618,8 +2617,8 @@ export const TEACHER_POCKET = {
       "simTitle": "Midterm Final Dress Rehearsal — Units 4–5",
       "simWinningSwitches": [
         "1. Multi-Stop Loading Order: \"Stop 1 at rear door (LIFO)\"",
-        "2. Cross-Docking Prep: \"Pre-labeled ASN barcodes\"",
-        "3. Alert Response Rule: \"Fix red exceptions first with GPS+TMS\""
+        "2. Cross-Docking Prep: \"Pre-labeled ASN tags\"",
+        "3. Alert Response Rule: \"Fix delays via live GPS alerts\""
       ],
       "simTrapDebrief": "Double-check LIFO loading and In-Full OTIF scoring before Week 7!",
       "simGoodOutcome": "All Midterm units 1–5 are locked! Ready for Week 7 Midterm Exam.",
@@ -2631,7 +2630,7 @@ export const TEACHER_POCKET = {
         "🗼 Card 4 • OTIF Coach (No Shortcuts): OTIF fails if late OR short OR damaged."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Midterm mock check — give 1 reason unitization saves 75 min per truck!",
-      "jigsawWinningPlan": "Apply LIFO, ASN cross-docking, GPS+TMS, and honest OTIF scoring.",
+      "jigsawWinningPlan": "LIFO load, ASN tags, GPS, honest OTIF.",
       "jigsawStretchQ": "Calculate OTIF when 95 loads are On-Time, 5 of them are missing boxes.",
       "jigsawStretchA": "90% OTIF (95 − 5 = 90 truly both On-Time AND In-Full out of 100).",
       "recommendedArenaMode": "RAID",
@@ -2848,9 +2847,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Customs Gate (ZATCA)",
       "simTitle": "Customs Release Desk — Future Tech KSA",
       "simWinningSwitches": [
-        "1. Pre-Arrival Filing: \"Pre-file B/L, Invoice & Packing List 48 hrs early\"",
-        "2. Duty Classification Check: \"Verify exact 8-digit HS Code + Origin\"",
-        "3. 3-Way Match Check: \"Confirm identical weight/qty across all 3 docs\""
+        "1. Pre-Arrival Filing: \"File docs 48 hrs pre-arrival\"",
+        "2. Duty Classification Check: \"Verify 8-digit HS and origin\"",
+        "3. 3-Way Match Check: \"Match weight on all 3 docs\""
       ],
       "simTrapDebrief": "Even 1 mismatched carton count or missing HS Code puts your container on costly inspection hold!",
       "simGoodOutcome": "Future Tech KSA cleared ZATCA green lane in 3 hours with zero demurrage fees!",
@@ -2862,7 +2861,7 @@ export const TEACHER_POCKET = {
         "🏛️ Card 4 • Broker (Clearance Action): Ask seller for corrected Invoice + Packing List."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Free port days expire tomorrow — rush amended PDFs before 14:00!",
-      "jigsawWinningPlan": "Obtain the corrected Invoice (with HS Code) and reconciled Packing List, then re-submit to ZATCA.",
+      "jigsawWinningPlan": "Fix HS invoice, match list, re-file docs.",
       "jigsawStretchQ": "Which of the 3 documents normally acts as legal proof of ownership for sea cargo?",
       "jigsawStretchA": "The Original Bill of Lading (B/L).",
       "recommendedArenaMode": "BLITZ",
@@ -3079,8 +3078,8 @@ export const TEACHER_POCKET = {
       "corridorHub": "King Abdulaziz Port Trade Desk",
       "simTitle": "Trade Contract Terms — Future Tech Import",
       "simWinningSwitches": [
-        "1. Best Incoterm for Zero-Broker Buyer: \"DDP Riyadh (seller handles duties & delivery)\"",
-        "2. Required After Every 3-Letter Code: \"Exact named port or place\"",
+        "1. Best Incoterm for Zero-Broker Buyer: \"DDP Riyadh; seller handles import\"",
+        "2. Required After Every 3-Letter Code: \"The exact named port or place\"",
         "3. Free Trade Area Duty Proof: \"Valid Certificate of Origin\""
       ],
       "simTrapDebrief": "Remember: FOB and CIF are sea-only, and every Incoterm needs a named place!",
@@ -3093,7 +3092,7 @@ export const TEACHER_POCKET = {
         "🛡️ Card 4 • Insurance Broker (Solution Path): Claim payout under the seller-bought insurance policy."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Free Trade Area rule — intra-GCC cargo cuts duty to 0% ONLY with valid Origin Certificate!",
-      "jigsawWinningPlan": "Match Incoterm to buyer skill, ALWAYS name the exact place, and remember CIF transfers risk at origin port.",
+      "jigsawWinningPlan": "Name place, fit term, track risk.",
       "jigsawStretchQ": "Can you legally use FOB for an air cargo shipment from Germany to Riyadh?",
       "jigsawStretchA": "No — FOB and CIF are strictly sea/inland-waterway Incoterms; air uses FCA/CIP/DAP/DDP.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -3310,9 +3309,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Swift Costing Desk",
       "simTitle": "Cost Leak Audit — Jeddah Swift Delivery",
       "simWinningSwitches": [
-        "1. Quote Includes Return Fuel?: \"Include fixed + variable + return/wait fees\"",
-        "2. Bulky Light Foam Boxes: \"Charge higher of actual vs. volumetric weight\"",
-        "3. High Fixed Cost Utilization: \"Spread fixed lease across more paid trips/week\""
+        "1. Quote Includes Return Fuel?: \"Fixed, trip, return, wait costs\"",
+        "2. Bulky Light Foam Boxes: \"Charge higher of actual or volume weight\"",
+        "3. High Fixed Cost Utilization: \"Spread lease over more paid trips\""
       ],
       "simTrapDebrief": "Forgetting return fuel, idle waits, or volumetric space silently drains freight profits!",
       "simGoodOutcome": "Accurate full-costing, volumetric billing, and higher truck utilization restored Jeddah Swift profit!",
@@ -3324,7 +3323,7 @@ export const TEACHER_POCKET = {
         "💰 Card 4 • Sales Lead (Corrected Quote): True cost = 1,000 + 1,900 + wait buffer."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Customer keeps waiting 3 hrs to unload — add a Detention Fee clause!",
-      "jigsawWinningPlan": "Build quotes from Fixed + Variable + Return/Wait costs and bill bulky cargo volumetrically.",
+      "jigsawWinningPlan": "Include fixed, return, wait, cube.",
       "jigsawStretchQ": "Why does high fleet utilization cut Fixed Cost PER trip?",
       "jigsawStretchA": "The same monthly lease is divided across more paid trips — lowering fixed cost on each delivery.",
       "recommendedArenaMode": "RAID",
@@ -3541,9 +3540,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Pricing Desk",
       "simTitle": "Bid War Defense — Riyadh Pricing Desk",
       "simWinningSwitches": [
-        "1. Steady Retail Contract (50 loads/mo): \"Cost-Plus with small volume discount\"",
-        "2. Emergency Heart Valve Flight: \"Value-based guaranteed express rate\"",
-        "3. Crowded Standard Dammam Lane: \"Market-competitive benchmark rate\""
+        "1. Steady Retail Contract (50 loads/mo): \"Cost-Plus with volume discount\"",
+        "2. Emergency Heart Valve Flight: \"Value-based urgent air rate\"",
+        "3. Crowded Standard Dammam Lane: \"Market benchmark lane rate\""
       ],
       "simTrapDebrief": "Never bid below break-even cost just to steal a customer — you lose money on every load!",
       "simGoodOutcome": "All 3 bids matched the smart pricing strategy — profitable, fair, and competitive!",
@@ -3555,7 +3554,7 @@ export const TEACHER_POCKET = {
         "🤝 Card 4 • Sales Head (Tiered Deal): Combine volume discount with fuel surcharge index."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Rival offers 2,100 SAR below cost — keep margin discipline instead of starting a loss war!",
-      "jigsawWinningPlan": "Use Cost-Plus floors, Market rates on standard lanes, and Value-Based premiums for urgent care.",
+      "jigsawWinningPlan": "Cost floors, market rates, value.",
       "jigsawStretchQ": "What is the danger of pure Cost-Plus pricing on an urgent medical delivery?",
       "jigsawStretchA": "You leave money on the table — you ignore the high speed and safety value delivered to the customer.",
       "recommendedArenaMode": "BLITZ",
@@ -3772,9 +3771,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Hijaz Pharma Logistics Hub",
       "simTitle": "Hijaz Pharma Crisis — Dust Storm & Breakdown",
       "simWinningSwitches": [
-        "1. Driver Safety During Zero Visibility: \"Pull safely into rest station & keep reefer on\"",
-        "2. Power Backup Plan: \"Switch on auxiliary reefer battery/generator\"",
-        "3. Receiver Coordination: \"Notify hospital + trigger backup Riyadh stock\""
+        "1. Driver Safety During Zero Visibility: \"Stop at rest area, keep reefer on\"",
+        "2. Power Backup Plan: \"Start backup reefer generator\"",
+        "3. Receiver Coordination: \"Call hospital, ready backup\""
       ],
       "simTrapDebrief": "Human safety and cold-chain backup power come FIRST in every emergency!",
       "simGoodOutcome": "Zero insulin spoiled, driver stayed safe, and backup city stock kept hospital supply unbroken!",
@@ -3786,7 +3785,7 @@ export const TEACHER_POCKET = {
         "🧭 Card 4 • Risk Lead (Plan B Ready): Book local air shuttle ONLY if road stays closed > 6 hrs."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Storm clears at hour 3.5 — truck resumes safely with 4.2°C unbroken log!",
-      "jigsawWinningPlan": "Hold safely at rest stop with backup battery, alert clinic early, and keep air shuttle ready at hour 6.",
+      "jigsawWinningPlan": "Hold on backup, call, plan air.",
       "jigsawStretchQ": "What is a \"Single Point of Failure\" in freight risk planning?",
       "jigsawStretchA": "One lone carrier, route, or power source whose failure stops the entire delivery.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4003,9 +4002,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Marine Claims Desk",
       "simTitle": "Damaged Container Claim — Jeddah Dock 6",
       "simWinningSwitches": [
-        "1. Signing the Driver POD: \"Write \"14 cartons crushed/wet\" + photo count\"",
-        "2. Damaged Box Handling: \"Hold boxes untouched for insurer survey\"",
-        "3. Next-Trip Prevention: \"Ensure All-Risk 110% CIF policy active\""
+        "1. Signing the Driver POD: \"Note 14 wet boxes and take photos\"",
+        "2. Damaged Box Handling: \"Hold damaged boxes for survey\"",
+        "3. Next-Trip Prevention: \"All-Risk 110% CIF cover\""
       ],
       "simTrapDebrief": "Signing Clean POD or dumping broken boxes destroys your claim evidence!",
       "simGoodOutcome": "Complete POD notes, photos, and preserved cartons secured a full All-Risk insurance payout!",
@@ -4017,7 +4016,7 @@ export const TEACHER_POCKET = {
         "⚖️ Card 4 • Claims Officer (Carrier Cap Check): Standard carrier cap pays ~$2/kg (tiny fraction)."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Surveyor arrives in 3 hours — keep wet cartons segregated in Bay 8!",
-      "jigsawWinningPlan": "Log exact damage on POD, photograph with seal visible, preserve boxes for surveyor, and file under All-Risk.",
+      "jigsawWinningPlan": "Note POD, photos, hold, claim.",
       "jigsawStretchQ": "Why do marine insurance policies commonly insure 110% of CIF value?",
       "jigsawStretchA": "The extra 10% helps cover profit, bank, and administrative claim handling costs.",
       "recommendedArenaMode": "RAID",
@@ -4234,9 +4233,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Saudi Green Logistics Hub",
       "simTitle": "Carbon-Cut Retrofit — Green Corridor",
       "simWinningSwitches": [
-        "1. Long-Haul Mode Shift: \"Shift non-urgent bulk to rail/full truck\"",
-        "2. Return Trip & Idle Policy: \"Book backhauls + digital dock slots\"",
-        "3. Urban Last-Mile & Packaging: \"Pilot EV vans + reusable crates\""
+        "1. Long-Haul Mode Shift: \"Shift bulk loads to rail\"",
+        "2. Return Trip & Idle Policy: \"Book backhauls and gate slots\"",
+        "3. Urban Last-Mile & Packaging: \"EV vans and reusable crates\""
       ],
       "simTrapDebrief": "Green logistics starts with cutting waste (empty miles, idling, air overuse) — saving money right away!",
       "simGoodOutcome": "CO2 dropped 34% AND annual fuel cost dropped 21% — green wins for profit AND planet!",
@@ -4248,7 +4247,7 @@ export const TEACHER_POCKET = {
         "♻️ Card 4 • Packaging (Crate Loop): Reusable crates cut 40 tons of cardboard waste/year."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Major retail buyer announces +10 bonus points on tenders for CO2 tracking!",
-      "jigsawWinningPlan": "Shift non-urgent loads off Air, fill backhauls, book gate slots to cut idling, and use reusable crates.",
+      "jigsawWinningPlan": "Shift air to rail, backhaul, cut idle.",
       "jigsawStretchQ": "Which transport mode produces the HIGHEST CO2 per ton-km?",
       "jigsawStretchA": "Air freight — jets burn far more fuel per ton moved than ships, trains, or trucks.",
       "recommendedArenaMode": "BLITZ",
@@ -4466,8 +4465,8 @@ export const TEACHER_POCKET = {
       "simTitle": "NEOM Smart Port Digital Upgrade",
       "simWinningSwitches": [
         "1. Autonomous Shuttle Pilot Zone: \"Closed fenced port container loop\"",
-        "2. Gate & Paperwork Flow: \"Digital OCR/RFID e-gate + e-B/L\"",
-        "3. AI Exception Governance: \"Predictive AI alerts + Human manager sign-off\""
+        "2. Gate & Paperwork Flow: \"OCR/RFID e-gate and e-B/L\"",
+        "3. AI Exception Governance: \"Pair AI warnings with human sign-off\""
       ],
       "simTrapDebrief": "Start autonomous vehicles inside controlled yards, and always keep human oversight on critical decisions!",
       "simGoodOutcome": "Oxagon smart loop cut gate wait by 83%, eliminated paper tickets, and kept humans in charge of safety!",
@@ -4479,7 +4478,7 @@ export const TEACHER_POCKET = {
         "👨‍✈️ Card 4 • Ops Chief (Human Jobs Evolve): Workers move from boring paper typing to tower supervision."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Sensor fog warning reduces visibility — humans switch loop to slow supervised mode!",
-      "jigsawWinningPlan": "Pilot electric AV shuttles inside controlled loops with digital OCR gates, predictive AI, and human safety oversight.",
+      "jigsawWinningPlan": "Pilot EV in fenced loop with OCR.",
       "jigsawStretchQ": "Why do autonomous trucks still need human-in-the-loop control towers?",
       "jigsawStretchA": "Unusual weather, ethics, emergencies, and customer exceptions require human judgment.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4697,8 +4696,8 @@ export const TEACHER_POCKET = {
       "simTitle": "Final Dress Rehearsal — Units 6–7",
       "simWinningSwitches": [
         "1. Incoterm for Zero-Broker Buyer: \"DDP with named destination\"",
-        "2. Trip Cost: 1,000 Fixed + 250 km × 4 SAR: \"2,000 SAR cost floor\"",
-        "3. 10% Cost-Plus on 2,000 SAR: \"2,200 SAR quote\""
+        "2. Trip Cost: 1,000 Fixed + 250 km × 4 SAR: \"2,000 SAR total trip floor\"",
+        "3. 10% Cost-Plus on 2,000 SAR: \"2,200 SAR total quote\""
       ],
       "simTrapDebrief": "Re-check CIF risk point and Cost-Plus multiplication!",
       "simGoodOutcome": "Spot-on Units 6–7 mastery! Zero Incoterm traps, exact math.",
@@ -4710,7 +4709,7 @@ export const TEACHER_POCKET = {
         "💰 Card 4 • Pricing (Quote Safety): Always add profit over total cost."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Check Free Trade Area proof — Certificate of Origin mandatory!",
-      "jigsawWinningPlan": "Verify 3-way docs, exact named Incoterms, volumetric math, and profitable Cost-Plus/Value pricing.",
+      "jigsawWinningPlan": "Check docs, terms, volume, quotes.",
       "jigsawStretchQ": "Calculate 15% Cost-Plus quote for Fixed 1,200 + 200 km × 4 SAR.",
       "jigsawStretchA": "Cost = 2,000 SAR → 2,000 × 1.15 = 2,300 SAR.",
       "recommendedArenaMode": "RAID",
@@ -4927,9 +4926,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Final Review Hub",
       "simTitle": "Final Non-Cumulative Check — Units 8–9",
       "simWinningSwitches": [
-        "1. Damaged Cargo Arrives at Dock: \"Log damage on POD + photo + hold box\"",
-        "2. Fastest CO2 & SAR Reduction: \"Shift non-urgent Air to Rail + backhaul\"",
-        "3. Safe First Autonomous Rollout: \"Fenced port loop + human supervisor\""
+        "1. Damaged Cargo Arrives at Dock: \"Note damage, photo, hold stock\"",
+        "2. Fastest CO2 & SAR Reduction: \"Shift air to rail and backhaul\"",
+        "3. Safe First Autonomous Rollout: \"Fenced port loop with human watch\""
       ],
       "simTrapDebrief": "Double-check Clean POD rules and CO2 rankings before Week 13!",
       "simGoodOutcome": "All FTO211 Units 6–9 locked! Ready for the Final Exam & Project Pitch.",
@@ -4941,7 +4940,7 @@ export const TEACHER_POCKET = {
         "🤖 Card 4 • Future (Smart + Human): AV shuttles in closed loops."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ready for Week 13 Final Exam + 5-min Team Dispatch Pitch!",
-      "jigsawWinningPlan": "Combine Plan B, All-Risk claims proof, green fuel wins, and human-supervised smart freight.",
+      "jigsawWinningPlan": "Plan B, All-Risk, fuel cuts, smart hubs.",
       "jigsawStretchQ": "Name 2 green logistics steps that also reduce total freight cost.",
       "jigsawStretchA": "Filling empty backhaul trips and booking digital port slots to eliminate diesel idling.",
       "recommendedArenaMode": "BLITZ",

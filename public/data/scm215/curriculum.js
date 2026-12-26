@@ -1,8 +1,3 @@
-/**
- * SCM215 — Logistics Supply Chain Management
- * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
- */
-
 export const CURRICULUM = {
   "courseCode": "SCM215",
   "courseName": "SCM215 — Logistics Supply Chain Management",
@@ -677,6 +672,14 @@ export const CURRICULUM = {
         "ur": "سلسلة توريد سريعة الاستجابة (Responsive Supply Chain)",
         "fa": "سلسلة توريد سريعة الاستجابة (Responsive Supply Chain)",
         "ps": "سلسلة توريد سريعة الاستجابة (Responsive Supply Chain)"
+      }
+    },
+    "Supply Chain Strategy": {
+      "term": "Supply Chain Strategy",
+      "role": "Core Concept",
+      "def": "Matching your network, cost, and speed design to what customers value most.",
+      "translations": {
+        "ar": "استراتيجية سلسلة التوريد"
       }
     }
   },
@@ -1444,7 +1447,8 @@ export const CURRICULUM = {
           "channel": "MUHAKAT INSTITUTE",
           "duration": "1:06",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=5EMnMnlXhMQ"
+          "url": "https://www.youtube.com/watch?v=5EMnMnlXhMQ",
+          "youtubeId": "5EMnMnlXhMQ"
         },
         {
           "id": "rg1_SAPQs24",
@@ -1452,7 +1456,8 @@ export const CURRICULUM = {
           "channel": "NetSuite",
           "duration": "0:57",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=rg1_SAPQs24"
+          "url": "https://www.youtube.com/watch?v=rg1_SAPQs24",
+          "youtubeId": "rg1_SAPQs24"
         }
       ],
       "arabicGuide": {
@@ -1930,7 +1935,8 @@ export const CURRICULUM = {
           "channel": "EMIR | Emerging Markets Intelligence & Research",
           "duration": "2:37",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=KbilM8ik4N8"
+          "url": "https://www.youtube.com/watch?v=KbilM8ik4N8",
+          "youtubeId": "KbilM8ik4N8"
         },
         {
           "id": "2ahnz4S66SQ",
@@ -1938,7 +1944,8 @@ export const CURRICULUM = {
           "channel": "Ihab Siam",
           "duration": "2:03",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=2ahnz4S66SQ"
+          "url": "https://www.youtube.com/watch?v=2ahnz4S66SQ",
+          "youtubeId": "2ahnz4S66SQ"
         }
       ],
       "arabicGuide": {
@@ -2422,7 +2429,8 @@ export const CURRICULUM = {
           "channel": "B2Bwhiteboard",
           "duration": "1:11",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=01fC4x2vguM"
+          "url": "https://www.youtube.com/watch?v=01fC4x2vguM",
+          "youtubeId": "01fC4x2vguM"
         },
         {
           "id": "SlhESAKF1Tk",
@@ -2430,7 +2438,8 @@ export const CURRICULUM = {
           "channel": "Salesforce",
           "duration": "2:40",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=SlhESAKF1Tk"
+          "url": "https://www.youtube.com/watch?v=SlhESAKF1Tk",
+          "youtubeId": "SlhESAKF1Tk"
         }
       ],
       "arabicGuide": {
@@ -2907,7 +2916,8 @@ export const CURRICULUM = {
           "channel": "PlaybookUX",
           "duration": "2:28",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=HP2MZscvFl8"
+          "url": "https://www.youtube.com/watch?v=HP2MZscvFl8",
+          "youtubeId": "HP2MZscvFl8"
         },
         {
           "id": "4mxpH6JsoR4",
@@ -2915,7 +2925,8 @@ export const CURRICULUM = {
           "channel": "UpskillUtopia",
           "duration": "1:51",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=4mxpH6JsoR4"
+          "url": "https://www.youtube.com/watch?v=4mxpH6JsoR4",
+          "youtubeId": "4mxpH6JsoR4"
         }
       ],
       "arabicGuide": {
@@ -3399,7 +3410,8 @@ export const CURRICULUM = {
           "channel": "OECD",
           "duration": "2:38",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=RZKX-0SK41U"
+          "url": "https://www.youtube.com/watch?v=RZKX-0SK41U",
+          "youtubeId": "RZKX-0SK41U"
         },
         {
           "id": "z9IwtCmEJF8",
@@ -3407,7 +3419,8 @@ export const CURRICULUM = {
           "channel": "History & Tutoring",
           "duration": "1:56",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=z9IwtCmEJF8"
+          "url": "https://www.youtube.com/watch?v=z9IwtCmEJF8",
+          "youtubeId": "z9IwtCmEJF8"
         }
       ],
       "arabicGuide": {
@@ -3885,7 +3898,8 @@ export const CURRICULUM = {
           "channel": "International Trade Council",
           "duration": "0:41",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=kO9mqnGbcW8"
+          "url": "https://www.youtube.com/watch?v=kO9mqnGbcW8",
+          "youtubeId": "kO9mqnGbcW8"
         },
         {
           "id": "ZSdp-8D4Rdo",
@@ -3893,7 +3907,8 @@ export const CURRICULUM = {
           "channel": "Quick Academia",
           "duration": "1:07",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=ZSdp-8D4Rdo"
+          "url": "https://www.youtube.com/watch?v=ZSdp-8D4Rdo",
+          "youtubeId": "ZSdp-8D4Rdo"
         }
       ],
       "arabicGuide": {
@@ -4377,7 +4392,8 @@ export const CURRICULUM = {
           "channel": "Supply Chain Managment",
           "duration": "2:52",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=6MST0oMsAs0"
+          "url": "https://www.youtube.com/watch?v=6MST0oMsAs0",
+          "youtubeId": "6MST0oMsAs0"
         },
         {
           "id": "ZNSY24NgcT4",
@@ -4385,7 +4401,8 @@ export const CURRICULUM = {
           "channel": "The Business Doctor",
           "duration": "2:56",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=ZNSY24NgcT4"
+          "url": "https://www.youtube.com/watch?v=ZNSY24NgcT4",
+          "youtubeId": "ZNSY24NgcT4"
         }
       ],
       "arabicGuide": {
@@ -4869,7 +4886,8 @@ export const CURRICULUM = {
           "channel": "Learn With Dr. Hakeem-Ur-Rehman",
           "duration": "1:02",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=u8BPxYmLeo0"
+          "url": "https://www.youtube.com/watch?v=u8BPxYmLeo0",
+          "youtubeId": "u8BPxYmLeo0"
         },
         {
           "id": "VqJ9JeibqJM",
@@ -4877,7 +4895,8 @@ export const CURRICULUM = {
           "channel": "Warehousing Express Logistics Pvt. Ltd.",
           "duration": "2:09",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=VqJ9JeibqJM"
+          "url": "https://www.youtube.com/watch?v=VqJ9JeibqJM",
+          "youtubeId": "VqJ9JeibqJM"
         }
       ],
       "arabicGuide": {
@@ -5354,7 +5373,8 @@ export const CURRICULUM = {
           "channel": "Supply Chain Tradeoffs",
           "duration": "2:38",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=WjxoCE_qpXo"
+          "url": "https://www.youtube.com/watch?v=WjxoCE_qpXo",
+          "youtubeId": "WjxoCE_qpXo"
         },
         {
           "id": "yeEt-ursZiA",
@@ -5362,7 +5382,8 @@ export const CURRICULUM = {
           "channel": "ZAWYA",
           "duration": "1:30",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=yeEt-ursZiA"
+          "url": "https://www.youtube.com/watch?v=yeEt-ursZiA",
+          "youtubeId": "yeEt-ursZiA"
         }
       ],
       "arabicGuide": {
@@ -5846,7 +5867,8 @@ export const CURRICULUM = {
           "channel": "NetSuite",
           "duration": "1:10",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=tZxS7uCmIcU"
+          "url": "https://www.youtube.com/watch?v=tZxS7uCmIcU",
+          "youtubeId": "tZxS7uCmIcU"
         },
         {
           "id": "Swyr9oG_E9c",
@@ -5854,7 +5876,8 @@ export const CURRICULUM = {
           "channel": "Financial Tutorials",
           "duration": "2:20",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=Swyr9oG_E9c"
+          "url": "https://www.youtube.com/watch?v=Swyr9oG_E9c",
+          "youtubeId": "Swyr9oG_E9c"
         }
       ],
       "arabicGuide": {
@@ -6339,7 +6362,8 @@ export const CURRICULUM = {
           "channel": "Ihssane Hadi",
           "duration": "2:56",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=55yqPovAcZk"
+          "url": "https://www.youtube.com/watch?v=55yqPovAcZk",
+          "youtubeId": "55yqPovAcZk"
         },
         {
           "id": "mcutYkR8h40",
@@ -6347,7 +6371,8 @@ export const CURRICULUM = {
           "channel": "ShipSage",
           "duration": "1:17",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=mcutYkR8h40"
+          "url": "https://www.youtube.com/watch?v=mcutYkR8h40",
+          "youtubeId": "mcutYkR8h40"
         }
       ],
       "arabicGuide": {
@@ -6834,7 +6859,8 @@ export const CURRICULUM = {
           "channel": "LeanVlog",
           "duration": "2:35",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=8gKJ3_Hm3dM"
+          "url": "https://www.youtube.com/watch?v=8gKJ3_Hm3dM",
+          "youtubeId": "8gKJ3_Hm3dM"
         },
         {
           "id": "Wc6bI16xuko",
@@ -6842,7 +6868,8 @@ export const CURRICULUM = {
           "channel": "Kaizen",
           "duration": "1:32",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=Wc6bI16xuko"
+          "url": "https://www.youtube.com/watch?v=Wc6bI16xuko",
+          "youtubeId": "Wc6bI16xuko"
         }
       ],
       "arabicGuide": {
@@ -7327,7 +7354,8 @@ export const CURRICULUM = {
           "channel": "Skill Dynamics",
           "duration": "1:55",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=obTwj00NPK8"
+          "url": "https://www.youtube.com/watch?v=obTwj00NPK8",
+          "youtubeId": "obTwj00NPK8"
         },
         {
           "id": "ZLUuYZljzR4",
@@ -7335,7 +7363,8 @@ export const CURRICULUM = {
           "channel": "Microlearning Daily",
           "duration": "2:35",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=ZLUuYZljzR4"
+          "url": "https://www.youtube.com/watch?v=ZLUuYZljzR4",
+          "youtubeId": "ZLUuYZljzR4"
         }
       ],
       "arabicGuide": {
@@ -7813,7 +7842,8 @@ export const CURRICULUM = {
           "channel": "LogimaxWMS",
           "duration": "2:16",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=PIHZK-1CR3g"
+          "url": "https://www.youtube.com/watch?v=PIHZK-1CR3g",
+          "youtubeId": "PIHZK-1CR3g"
         },
         {
           "id": "WKBtXo8qNTM",
@@ -7821,7 +7851,8 @@ export const CURRICULUM = {
           "channel": "TSHInnovationPI",
           "duration": "1:35",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=WKBtXo8qNTM"
+          "url": "https://www.youtube.com/watch?v=WKBtXo8qNTM",
+          "youtubeId": "WKBtXo8qNTM"
         }
       ],
       "arabicGuide": {
@@ -8306,7 +8337,8 @@ export const CURRICULUM = {
           "channel": "KaiNexus",
           "duration": "1:11",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=cngit0ww9-8"
+          "url": "https://www.youtube.com/watch?v=cngit0ww9-8",
+          "youtubeId": "cngit0ww9-8"
         },
         {
           "id": "0xHAaOtrTVA",
@@ -8314,7 +8346,8 @@ export const CURRICULUM = {
           "channel": "Pharmuni",
           "duration": "1:39",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=0xHAaOtrTVA"
+          "url": "https://www.youtube.com/watch?v=0xHAaOtrTVA",
+          "youtubeId": "0xHAaOtrTVA"
         }
       ],
       "arabicGuide": {
@@ -8799,7 +8832,8 @@ export const CURRICULUM = {
           "channel": "Sprouts",
           "duration": "2:47",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=lsGwqk_agcQ"
+          "url": "https://www.youtube.com/watch?v=lsGwqk_agcQ",
+          "youtubeId": "lsGwqk_agcQ"
         },
         {
           "id": "B5uIVEY3LRQ",
@@ -8807,7 +8841,8 @@ export const CURRICULUM = {
           "channel": "THORS eLearning Solutions",
           "duration": "2:59",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=B5uIVEY3LRQ"
+          "url": "https://www.youtube.com/watch?v=B5uIVEY3LRQ",
+          "youtubeId": "B5uIVEY3LRQ"
         }
       ],
       "arabicGuide": {
@@ -9292,7 +9327,8 @@ export const CURRICULUM = {
           "channel": "Cadre Technologies",
           "duration": "2:56",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=BH9si9kKaI4"
+          "url": "https://www.youtube.com/watch?v=BH9si9kKaI4",
+          "youtubeId": "BH9si9kKaI4"
         },
         {
           "id": "PABXmUbtILw",
@@ -9300,7 +9336,8 @@ export const CURRICULUM = {
           "channel": "XMPRO",
           "duration": "3:00",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=PABXmUbtILw"
+          "url": "https://www.youtube.com/watch?v=PABXmUbtILw",
+          "youtubeId": "PABXmUbtILw"
         }
       ],
       "arabicGuide": {
@@ -9778,7 +9815,8 @@ export const CURRICULUM = {
           "channel": "Next Gen Templates",
           "duration": "2:27",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=8TC6KjQb68c"
+          "url": "https://www.youtube.com/watch?v=8TC6KjQb68c",
+          "youtubeId": "8TC6KjQb68c"
         },
         {
           "id": "B0g39YFM9Ww",
@@ -9786,7 +9824,8 @@ export const CURRICULUM = {
           "channel": "Simple Understanding",
           "duration": "1:46",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=B0g39YFM9Ww"
+          "url": "https://www.youtube.com/watch?v=B0g39YFM9Ww",
+          "youtubeId": "B0g39YFM9Ww"
         }
       ],
       "arabicGuide": {
@@ -10270,7 +10309,8 @@ export const CURRICULUM = {
           "channel": "Lockton MENA",
           "duration": "1:19",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=a1tC9GHQkuk"
+          "url": "https://www.youtube.com/watch?v=a1tC9GHQkuk",
+          "youtubeId": "a1tC9GHQkuk"
         },
         {
           "id": "O8_vi-deWPw",
@@ -10278,7 +10318,8 @@ export const CURRICULUM = {
           "channel": "Manasvi Patil",
           "duration": "2:51",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=O8_vi-deWPw"
+          "url": "https://www.youtube.com/watch?v=O8_vi-deWPw",
+          "youtubeId": "O8_vi-deWPw"
         }
       ],
       "arabicGuide": {
@@ -10762,7 +10803,8 @@ export const CURRICULUM = {
           "channel": "BusinessMill",
           "duration": "1:20",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=JcgDvVFbW9s"
+          "url": "https://www.youtube.com/watch?v=JcgDvVFbW9s",
+          "youtubeId": "JcgDvVFbW9s"
         },
         {
           "id": "8F9GyK_q4dI",
@@ -10770,7 +10812,8 @@ export const CURRICULUM = {
           "channel": "Circular Supply Chain Network",
           "duration": "1:40",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=8F9GyK_q4dI"
+          "url": "https://www.youtube.com/watch?v=8F9GyK_q4dI",
+          "youtubeId": "8F9GyK_q4dI"
         }
       ],
       "arabicGuide": {
@@ -11268,7 +11311,8 @@ export const CURRICULUM = {
           "channel": "AttivoERP",
           "duration": "1:39",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=3zHZKZfjf1o"
+          "url": "https://www.youtube.com/watch?v=3zHZKZfjf1o",
+          "youtubeId": "3zHZKZfjf1o"
         },
         {
           "id": "D0trESt3S0U",
@@ -11276,7 +11320,8 @@ export const CURRICULUM = {
           "channel": "Jeetu Jha",
           "duration": "2:50",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=D0trESt3S0U"
+          "url": "https://www.youtube.com/watch?v=D0trESt3S0U",
+          "youtubeId": "D0trESt3S0U"
         }
       ],
       "arabicGuide": {
@@ -11761,7 +11806,8 @@ export const CURRICULUM = {
           "channel": "MBA Shastra",
           "duration": "1:37",
           "slide": 7,
-          "url": "https://www.youtube.com/watch?v=Jakk2wSY8h8"
+          "url": "https://www.youtube.com/watch?v=Jakk2wSY8h8",
+          "youtubeId": "Jakk2wSY8h8"
         },
         {
           "id": "7by84JtWkP8",
@@ -11769,7 +11815,8 @@ export const CURRICULUM = {
           "channel": "Supply Chain Guy | AM26",
           "duration": "2:11",
           "slide": 10,
-          "url": "https://www.youtube.com/watch?v=7by84JtWkP8"
+          "url": "https://www.youtube.com/watch?v=7by84JtWkP8",
+          "youtubeId": "7by84JtWkP8"
         }
       ],
       "arabicGuide": {

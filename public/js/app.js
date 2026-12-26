@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=56';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=57';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -7,25 +7,25 @@ import {
   getPractice150Q,
   getProjectTools,
   getPracticeStatKey
-} from './course-loader.js?v=56';
+} from './course-loader.js?v=57';
 import {
   filterCourses,
   renderRootLoginHtml,
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=56';
+} from './views-home.js?v=57';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=56';
-import { renderTeacherPaperHubHtml } from './views-paper.js?v=56';
-import { renderAdminPanelHtml } from './views-admin.js?v=56';
-import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=56';
-import { renderExtraStudyHubHtml } from './views-extra-study.js?v=56';
+} from './views-roster.js?v=57';
+import { renderTeacherPaperHubHtml } from './views-paper.js?v=57';
+import { renderAdminPanelHtml } from './views-admin.js?v=57';
+import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=57';
+import { renderExtraStudyHubHtml } from './views-extra-study.js?v=57';
 import {
   buildSpeedPairsMixer,
   buildHalfMatchMixer,
@@ -34,7 +34,7 @@ import {
   buildUnlimitedPracticeSet,
   buildSinglePointDrill,
   buildOnlineMockExam
-} from './mixer-engine.js?v=56';
+} from './mixer-engine.js?v=57';
 import {
   auth,
   db,
@@ -68,7 +68,7 @@ import {
   playTone,
   toggleSound,
   isSoundEnabled
-} from './firebase-config.js?v=56';
+} from './firebase-config.js?v=57';
 import { buildDynamicJigsawPods, buildHealedPodPayload, mergeRolesForSeat } from './jigsaw-engine.js';
 import { ARENA_MODES, buildArenaDeck, buildPublicQuestionPrompt, scoreArenaRound } from './arena-engine.js';
 import {
@@ -84,21 +84,21 @@ import {
   renderPhase4DeliverableHtml,
   renderPhase5ArenaHtml,
   renderArcadeHtml
-} from './views-shift.js?v=56';
-import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=56';
+} from './views-shift.js?v=57';
+import { renderStudyHubHtml, renderProjectStudioHtml } from './views-study-project.js?v=57';
 import {
   renderExtraTimePanelHtml,
   renderExtraTimeBoardCardHtml,
   renderExtraTimePrintSheetHtml,
   buildExtraTimeBoardPayload
-} from './views-extra-time.js?v=56';
-import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=56';
+} from './views-extra-time.js?v=57';
+import { renderMobileRemoteHtml, renderProjectorViewHtml, renderProjectorBarHtml, renderProjectorOverlayHtml } from './views-teacher-mobile.js?v=57';
 import {
   buildCollabPresets,
   cleanCollabText,
   aggregateCollabResponses
-} from './collab-engine.js?v=56';
-import { renderStudentCollabOverlayHtml } from './views-collab.js?v=56';
+} from './collab-engine.js?v=57';
+import { renderStudentCollabOverlayHtml } from './views-collab.js?v=57';
 
 const PHASE_ORDER = { BRIEFING: 1, SIMULATOR: 2, JIGSAW: 3, DELIVERABLE: 4, ARENA: 5 };
 let autoUnlockTickTimer = null;
@@ -2298,6 +2298,8 @@ window.AIS = {
     state.activeRoomCode = '';
     state.roomDoc = null;
     state.myPod = null;
+    state.localBoardMode = 'SLIDES';
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     persistLocal();
     render();
   },
@@ -2667,13 +2669,18 @@ window.AIS = {
     }
     if (!payload) return;
     state.mixerLocal = { halfMatched: false, halfErr: '', bingoCells: {}, bingoErr: '' };
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: payload, updatedAt: serverTimestamp() });
+    state.localBoardMode = 'STAGE';
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
+    state.roomDoc = { ...state.roomDoc, liveMixer: payload, boardMode: 'STAGE' };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: payload, boardMode: 'STAGE', updatedAt: serverTimestamp() });
     playTone('ok');
   },
 
   async stopLiveMixer() {
     if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: { active: false }, updatedAt: serverTimestamp() });
+    state.localBoardMode = 'SLIDES';
+    state.roomDoc = { ...state.roomDoc, liveMixer: { active: false }, boardMode: 'SLIDES' };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveMixer: { active: false }, boardMode: 'SLIDES', updatedAt: serverTimestamp() });
     playTone('click');
   },
 
@@ -2715,8 +2722,10 @@ window.AIS = {
     };
     state.collabPendingList = [];
     state.collabTeacherAuthors = {};
-    state.localUi = { ...(state.localUi || {}), remoteCollabOpen: true, collabPeekOpen: false };
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, updatedAt: serverTimestamp() });
+    state.localUi = { ...(state.localUi || {}), remoteCollabOpen: true, collabPeekOpen: false, showBoardQr: false };
+    state.localBoardMode = 'STAGE';
+    state.roomDoc = { ...state.roomDoc, liveCollab: payload, boardMode: 'STAGE' };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, boardMode: 'STAGE', updatedAt: serverTimestamp() });
     setTimeout(() => scheduleCollabAggregateFlush(true), 200);
     playTone('ok');
   },
@@ -2763,17 +2772,22 @@ window.AIS = {
     };
     state.collabPendingList = [];
     state.collabTeacherAuthors = {};
-    state.localUi = { ...(state.localUi || {}), collabCustomOpen: false, collabPeekOpen: false };
-    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, updatedAt: serverTimestamp() });
+    state.localUi = { ...(state.localUi || {}), collabCustomOpen: false, collabPeekOpen: false, showBoardQr: false };
+    state.localBoardMode = 'STAGE';
+    state.roomDoc = { ...state.roomDoc, liveCollab: payload, boardMode: 'STAGE' };
+    await updateDoc(doc(db, 'rooms', state.activeRoomCode), { liveCollab: payload, boardMode: 'STAGE', updatedAt: serverTimestamp() });
     setTimeout(() => scheduleCollabAggregateFlush(true), 200);
     playTone('ok');
   },
 
   async stopLiveCollab() {
     if (!state.isTeacher || !state.roomDoc || !state.activeRoomCode) return;
+    state.localBoardMode = 'SLIDES';
+    state.roomDoc = { ...state.roomDoc, boardMode: 'SLIDES', liveCollab: { ...(state.roomDoc.liveCollab || {}), active: false, open: false } };
     await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
       'liveCollab.active': false,
       'liveCollab.open': false,
+      boardMode: 'SLIDES',
       updatedAt: serverTimestamp()
     });
     playTone('click');
@@ -3167,8 +3181,11 @@ window.AIS = {
       liveRunId: String(Date.now()),
       extraTimeBoard: null,
       liveCollab: { active: false, open: false },
+      liveMixer: { active: false },
+      boardMode: 'SLIDES',
       updatedAt: new Date().toISOString()
     });
+    state.localBoardMode = 'SLIDES';
     state.localProjectedExtraTime = null;
     state.collabPendingList = [];
     state.collabTeacherAuthors = {};
@@ -3208,6 +3225,7 @@ window.AIS = {
     }
     state.sessionIdx = idx;
     state.localBoardMode = 'SLIDES';
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     if (state.activeCourse) {
       state.sessionIdxByCourse = { ...(state.sessionIdxByCourse || {}), [state.activeCourse]: idx };
     }
@@ -3225,10 +3243,14 @@ window.AIS = {
           sessionCode: ses.code,
           ramadanMode: !!ses.isRamadanDefault,
           phase: 'BRIEFING',
+          boardMode: 'SLIDES',
+          focusPointIdx: null,
           maxUnlockedPhase: 1,
           eyesUpLocked: false,
           activeTwist: null,
           extraTimeBoard: null,
+          liveCollab: null,
+          liveMixer: null,
           updatedAt: new Date().toISOString()
         }).catch(() => {});
       }
@@ -3303,6 +3325,7 @@ window.AIS = {
       autoUnlockAt: unlock.autoUnlockAt,
       autoUnlockLabel: unlock.autoUnlockLabel,
       phase: state.activePhase || 'BRIEFING',
+      boardMode: 'SLIDES',
       maxUnlockedPhase: PHASE_ORDER[state.activePhase] || 1,
       strictLock: true,
       eyesUpLocked: false,
@@ -3410,8 +3433,11 @@ window.AIS = {
     const payload = buildExtraTimeBoardPayload(ses, pocket.extraTime, kind, idx, existing, null);
     if (!payload) return;
     if (state.roomDoc?.isOpen && state.activeRoomCode) {
+      state.localBoardMode = 'STAGE';
+      state.localUi = { ...(state.localUi || {}), showBoardQr: false };
       await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
         extraTimeBoard: payload,
+        boardMode: 'STAGE',
         updatedAt: new Date().toISOString()
       });
     } else {
@@ -3429,8 +3455,11 @@ window.AIS = {
     const payload = buildExtraTimeBoardPayload(ses, pocket.extraTime, kind, idx, existing, twistIdx);
     if (!payload) return;
     if (state.roomDoc?.isOpen && state.activeRoomCode) {
+      state.localBoardMode = 'STAGE';
+      state.localUi = { ...(state.localUi || {}), showBoardQr: false };
       await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
         extraTimeBoard: payload,
+        boardMode: 'STAGE',
         updatedAt: new Date().toISOString()
       });
     } else {
@@ -3443,9 +3472,11 @@ window.AIS = {
   async clearExtraTimeBoard() {
     if (!state.isTeacher) return;
     state.localProjectedExtraTime = null;
+    state.localBoardMode = 'SLIDES';
     if (state.roomDoc?.isOpen && state.activeRoomCode) {
       await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
         extraTimeBoard: null,
+        boardMode: 'SLIDES',
         updatedAt: new Date().toISOString()
       });
     }
@@ -3518,6 +3549,11 @@ window.AIS = {
         updatedAt: new Date().toISOString()
       };
       if (phaseId !== 'BRIEFING') patch.focusPointIdx = null;
+      if (phaseId === 'ARENA') {
+        patch.boardMode = 'STAGE';
+        state.localBoardMode = 'STAGE';
+        state.localUi = { ...(state.localUi || {}), showBoardQr: false };
+      }
       // Optimistically update local roomDoc so the Remote step cockpit switches immediately!
       state.roomDoc = { ...state.roomDoc, ...patch };
       render();
@@ -3655,6 +3691,7 @@ window.AIS = {
     const allowed = ['SLIDES', 'VIDEO_0', 'VIDEO_1', 'AUDIO', 'STAGE'];
     const clean = allowed.includes(mode) ? mode : 'SLIDES';
     state.localBoardMode = clean;
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     if (state.roomDoc) {
       state.roomDoc = { ...state.roomDoc, boardMode: clean };
     }
@@ -3669,6 +3706,13 @@ window.AIS = {
         console.warn('setBoardMode failed:', e);
       }
     }
+  },
+
+  openSoloArenaPreview(sessionCode) {
+    state.studentPreviewMode = true;
+    state.mainTab = 'SHIFT';
+    state.activePhase = 'ARENA';
+    window.AIS.startSoloArena(sessionCode);
   },
 
   toggleSmartboardFullscreen() {
@@ -4094,6 +4138,7 @@ window.AIS = {
     const firstPrompt = buildPublicQuestionPrompt(state.arenaDeck[0], 0, state.arenaDeck.length, modeId);
     await updateDoc(doc(db, 'rooms', state.activeRoomCode), {
       phase: 'ARENA',
+      boardMode: 'STAGE',
       arena: {
         mode: modeId,
         status: 'QUESTION',
@@ -4109,6 +4154,8 @@ window.AIS = {
       updatedAt: new Date().toISOString()
     });
     state.activePhase = 'ARENA';
+    state.localBoardMode = 'STAGE';
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
   },
 
   async revealArenaRound() {
@@ -5125,6 +5172,10 @@ window.AIS = {
     state.allPods = [];
     state.deliverablesList = [];
     state.activeCourse = found.code;
+    state.localBoardMode = 'SLIDES';
+    state.activePhase = 'BRIEFING';
+    state.localProjectedExtraTime = null;
+    state.localUi = { ...(state.localUi || {}), showBoardQr: false };
     state.extraStudyOpen = false;
     state.adminViewOpen = false;
     state.authError = '';

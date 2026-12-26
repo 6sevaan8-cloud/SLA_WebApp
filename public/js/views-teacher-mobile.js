@@ -1,8 +1,8 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=56';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=57';
 import { ARENA_MODES, TILE_SHAPES } from './arena-engine.js';
-import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=56';
-import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=56';
-import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=56';
+import { renderExtraTimePanelHtml, renderExtraTimeBoardCardHtml } from './views-extra-time.js?v=57';
+import { esc, getShiftPhases, getStageSlideRange } from './views-shift.js?v=57';
+import { renderTeacherCollabRemoteCardHtml, renderProjectorCollabStageHtml } from './views-collab.js?v=57';
 
 function getVideoYtId(v) {
   return String(v?.youtubeId || v?.id || '').trim();
@@ -480,11 +480,17 @@ export function renderMobileRemoteHtml(state, ses) {
             }
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;">
-            <button type="button" class="btn ${(room.boardMode || 'SLIDES') === 'SLIDES' ? 'ok' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>
-            ${getVideoYtId(ses.videos?.[0]) ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
-            ${getVideoYtId(ses.videos?.[1]) ? `<button type="button" class="btn ${room.boardMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
-            ${ses.audioFile ? `<button type="button" class="btn ${room.boardMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
-            <button type="button" class="btn ${room.boardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>
+            ${(() => {
+              const remoteBoardMode = getActiveBoardMode(state, ses);
+              const hasSlidesRemote = !!ses.googleSlidesId;
+              return `
+                ${hasSlidesRemote ? `<button type="button" class="btn ${remoteBoardMode === 'SLIDES' ? 'ok' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('SLIDES')">📽️ Slides</button>` : ''}
+                ${getVideoYtId(ses.videos?.[0]) ? `<button type="button" class="btn ${remoteBoardMode === 'VIDEO_0' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_0')">▶ Vid 1</button>` : ''}
+                ${getVideoYtId(ses.videos?.[1]) ? `<button type="button" class="btn ${remoteBoardMode === 'VIDEO_1' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('VIDEO_1')">▶ Vid 2</button>` : ''}
+                ${ses.audioFile ? `<button type="button" class="btn ${remoteBoardMode === 'AUDIO' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('AUDIO')">🔊 Audio</button>` : ''}
+                <button type="button" class="btn ${remoteBoardMode === 'STAGE' ? 'cyan' : 'ghost'}" style="flex:1 1 auto;padding:6px 8px;font-size:0.75rem;" onclick="window.AIS.setBoardMode('STAGE')">⚡ Activity</button>
+              `;
+            })()}
           </div>
 
           <div class="remote-phase-grid">
@@ -827,11 +833,8 @@ export function renderMobileRemoteHtml(state, ses) {
 function getActiveBoardMode(state, ses) {
   const room = state.roomDoc;
   const hasSlides = !!ses.googleSlidesId;
-  const phase = room?.phase || 'BRIEFING';
-  if (room?.extraTimeBoard?.active || room?.liveCollab?.active || room?.liveMixer?.active || (room && phase === 'ARENA')) {
-    return 'STAGE';
-  }
-  const raw = room ? room.boardMode || (hasSlides ? 'SLIDES' : 'STAGE') : state.localBoardMode || (hasSlides ? 'SLIDES' : 'STAGE');
+  const fallback = hasSlides ? 'SLIDES' : 'STAGE';
+  const raw = room ? (room.boardMode || fallback) : (state.localBoardMode || fallback);
   if (raw === 'VIDEO_0' && getVideoYtId(ses.videos?.[0])) return 'VIDEO_0';
   if (raw === 'VIDEO_1' && getVideoYtId(ses.videos?.[1])) return 'VIDEO_1';
   if (raw === 'AUDIO' && ses.audioFile) return 'AUDIO';
@@ -984,7 +987,7 @@ export function renderProjectorOverlayHtml(state, ses) {
         </div>
         <div style="padding:20px;">
           <div class="card" style="background:#1E293B;color:#fff;border:1px solid #334155;padding:20px;">
-            <p style="margin:0;color:#CBD5E1;">Google Slides deck is not linked yet for this lesson. Click <strong>▶ Start Live Class</strong> above to run live activities with your students.</p>
+            <p style="margin:0;color:#CBD5E1;">${hasSlides ? 'Click <strong>▶ Start Class</strong> above to run live activities with your students, or return to Slides.' : 'Google Slides deck is not linked yet for this lesson. Click <strong>▶ Start Class</strong> above to run live activities with your students.'}</p>
           </div>
           <div class="grid-4">
             ${pillars
@@ -1196,6 +1199,34 @@ export function renderProjectorOverlayHtml(state, ses) {
     }
   }
 
+  const renderProjectorMixerStageHtml = (mixer) => {
+    if (!mixer?.active) return '';
+    const mLabels = {
+      SPEED_PAIRS: { icon: '🔀', title: 'Random Pairs' },
+      HALF_MATCH: { icon: '🧩', title: 'Half-Match' },
+      BINGO: { icon: '🕵️', title: 'Find Someone Who' },
+      WORD_BOMB: { icon: '🔥', title: 'Word Bomb' }
+    };
+    const meta = mLabels[mixer.mode] || { icon: '🎲', title: mixer.mode || 'Class Mixer' };
+    const doneCnt =
+      mixer.mode === 'HALF_MATCH'
+        ? (mixer.matchedUids || []).length
+        : mixer.mode === 'BINGO'
+          ? (mixer.bingoUids || []).length
+          : (mixer.doneUids || []).length;
+    return `
+      <div class="card hero" style="padding:32px;text-align:center;">
+        <div class="kicker" style="color:#38BDF8;font-size:1rem;">QUICK CLASS MIXER &bull; ROUND ${esc(mixer.round || 1)}</div>
+        <h1 style="font-size:2.4rem;margin:10px 0;">${meta.icon} ${esc(meta.title)}</h1>
+        ${mixer.prompt ? `<p style="font-size:1.5rem;font-weight:800;color:#FDE68A;max-width:800px;margin:14px auto;">"${esc(mixer.prompt)}"</p>` : ''}
+        <p style="font-size:1.15rem;color:#E2E8F0;max-width:740px;margin:10px auto 18px;">
+          Look at your phone to see your match or card.
+        </p>
+        ${mixer.mode !== 'WORD_BOMB' ? `<div style="font-size:1.9rem;font-weight:900;color:#34D399;">${doneCnt} / ${onlineList.length} Done</div>` : ''}
+      </div>
+    `;
+  };
+
   return `
     <div class="board-overlay">
       <div class="board-overlay-bar">
@@ -1203,7 +1234,7 @@ export function renderProjectorOverlayHtml(state, ses) {
         ${hasSlides ? `<button class="btn ok" style="padding:5px 12px;font-size:0.82rem;" onclick="window.AIS.setBoardMode('SLIDES')">✕ Back to Slides</button>` : ''}
       </div>
       <div style="padding:16px;color:#0F172A;">
-        ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : room.liveCollab?.active ? renderProjectorCollabStageHtml(state) : stageBody}
+        ${room.extraTimeBoard?.active ? renderExtraTimeBoardCardHtml(room.extraTimeBoard, true) : room.liveCollab?.active ? renderProjectorCollabStageHtml(state) : room.liveMixer?.active ? renderProjectorMixerStageHtml(room.liveMixer) : stageBody}
       </div>
     </div>
   `;

@@ -1,5 +1,3 @@
-// Auto-generated live OHS113 150Q study hub (zero confidential exams)
-
 export const STUDY_UNITS = [
   {
     "unit": "Unit 1",
@@ -109,6 +107,16 @@ export const STUDY_UNITS = [
     "summary": "Covers workplace health hazards, LITE manual handling checks, heat/noise stressors, standard sign shapes and colors, and first aid CPR."
   }
 ];
+
+export const OFFLINE_UNIT_AR = {
+  "Unit 1": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+  "Unit 2": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+  "Unit 3": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+  "Unit 4": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
+  "Unit 5": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
+  "Unit 6": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+  "Unit 7": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1"
+};
 
 export const PRACTICE_150Q = [
   {
@@ -1062,7 +1070,7 @@ export const PRACTICE_150Q = [
     "coaching": "Using Check audit findings to drive targeted Act fixes closes the ISO 45001 PDCA loop for continuous improvement."
   },
   {
-    "id": "OHS-MCQ-001",
+    "id": "OHS-F-MCQ-001",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1081,7 +1089,7 @@ export const PRACTICE_150Q = [
     "coaching": "PPE leaves the hazard active in the room and fails the moment it slips, tears, or goes unworn."
   },
   {
-    "id": "OHS-MCQ-002",
+    "id": "OHS-F-MCQ-002",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1100,7 +1108,7 @@ export const PRACTICE_150Q = [
     "coaching": "Facial hair breaks the seal of tight-fitting respirators, so bearded workers need a loose-fitting PAPR hood."
   },
   {
-    "id": "OHS-MCQ-003",
+    "id": "OHS-F-MCQ-003",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1119,7 +1127,7 @@ export const PRACTICE_150Q = [
     "coaching": "Always match glove material to the exact hazard, using cut-resistant gloves for sharp steel strapping."
   },
   {
-    "id": "OHS-MCQ-004",
+    "id": "OHS-F-MCQ-004",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1138,7 +1146,7 @@ export const PRACTICE_150Q = [
     "coaching": "Steel or composite toe-caps block crushing loads, and anti-slip soles prevent falls on oily dock floors."
   },
   {
-    "id": "OHS-MCQ-005",
+    "id": "OHS-F-MCQ-005",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1157,7 +1165,7 @@ export const PRACTICE_150Q = [
     "coaching": "High-speed metal sparks and shards demand impact-rated goggles together with a full face shield."
   },
   {
-    "id": "OHS-MCQ-006",
+    "id": "OHS-F-MCQ-006",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1176,7 +1184,7 @@ export const PRACTICE_150Q = [
     "coaching": "Water absorbs heat quickly from burning wood, breaking the Heat leg of the Fire Triangle."
   },
   {
-    "id": "OHS-MCQ-007",
+    "id": "OHS-F-MCQ-007",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1195,7 +1203,7 @@ export const PRACTICE_150Q = [
     "coaching": "Ordinary solid combustibles like wood, paper, and cardboard belong to Class A fires."
   },
   {
-    "id": "OHS-MCQ-008",
+    "id": "OHS-F-MCQ-008",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1214,7 +1222,7 @@ export const PRACTICE_150Q = [
     "coaching": "Flammable liquids such as petrol, diesel, oils, and paint solvents belong to Class B fires."
   },
   {
-    "id": "OHS-MCQ-009",
+    "id": "OHS-F-MCQ-009",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1233,7 +1241,7 @@ export const PRACTICE_150Q = [
     "coaching": "Cream-label foam cools Class A solids and blankets Class B liquids to seal out oxygen."
   },
   {
-    "id": "OHS-MCQ-010",
+    "id": "OHS-F-MCQ-010",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1252,7 +1260,7 @@ export const PRACTICE_150Q = [
     "coaching": "The final 'S' in PASS is Sweep: move the nozzle side to side across the base of the flames."
   },
   {
-    "id": "OHS-MCQ-011",
+    "id": "OHS-F-MCQ-011",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1271,7 +1279,7 @@ export const PRACTICE_150Q = [
     "coaching": "Isolating power reduces shock risk, and black-label CO2 extinguishes electrical fires without messy residue."
   },
   {
-    "id": "OHS-MCQ-012",
+    "id": "OHS-F-MCQ-012",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1290,7 +1298,7 @@ export const PRACTICE_150Q = [
     "coaching": "Only tackle small, early fires when you have a safe escape path directly behind you."
   },
   {
-    "id": "OHS-MCQ-013",
+    "id": "OHS-F-MCQ-013",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1309,7 +1317,7 @@ export const PRACTICE_150Q = [
     "coaching": "Outward-opening doors with push bars stop crushing crowds from jamming the exit during an evacuation."
   },
   {
-    "id": "OHS-MCQ-014",
+    "id": "OHS-F-MCQ-014",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1328,7 +1336,7 @@ export const PRACTICE_150Q = [
     "coaching": "Unaccounted staff make rescuers assume someone is trapped inside, putting firefighters in needless danger."
   },
   {
-    "id": "OHS-MCQ-015",
+    "id": "OHS-F-MCQ-015",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1347,7 +1355,7 @@ export const PRACTICE_150Q = [
     "coaching": "Elevators can lose power or open onto a burning floor, so always evacuate using protected fire stairs."
   },
   {
-    "id": "OHS-MCQ-016",
+    "id": "OHS-F-MCQ-016",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1366,7 +1374,7 @@ export const PRACTICE_150Q = [
     "coaching": "Regular drills test alarm audibility, exit speed, and roll-call accuracy under realistic shift conditions."
   },
   {
-    "id": "OHS-MCQ-017",
+    "id": "OHS-F-MCQ-017",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1385,7 +1393,7 @@ export const PRACTICE_150Q = [
     "coaching": "Controlling ongoing danger and treating the injured worker always come before evidence collection."
   },
   {
-    "id": "OHS-MCQ-018",
+    "id": "OHS-F-MCQ-018",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1404,7 +1412,7 @@ export const PRACTICE_150Q = [
     "coaching": "Cordoning protects Position and Parts evidence so facts remain accurate for the investigation."
   },
   {
-    "id": "OHS-MCQ-019",
+    "id": "OHS-F-MCQ-019",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1423,7 +1431,7 @@ export const PRACTICE_150Q = [
     "coaching": "Broken mechanical components and damaged equipment belong to the 'Parts' group of the 4 P's."
   },
   {
-    "id": "OHS-MCQ-020",
+    "id": "OHS-F-MCQ-020",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1442,7 +1450,7 @@ export const PRACTICE_150Q = [
     "coaching": "Digital logs, permits, checklists, and training files all fall under 'Paper' evidence."
   },
   {
-    "id": "OHS-MCQ-021",
+    "id": "OHS-F-MCQ-021",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1461,7 +1469,7 @@ export const PRACTICE_150Q = [
     "coaching": "A blame-free start lowers fear so witnesses share honest facts about how the work actually happened."
   },
   {
-    "id": "OHS-MCQ-022",
+    "id": "OHS-F-MCQ-022",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1480,7 +1488,7 @@ export const PRACTICE_150Q = [
     "coaching": "Open questions starting with What, How, or Describe let witnesses explain exact facts in their own words."
   },
   {
-    "id": "OHS-MCQ-023",
+    "id": "OHS-F-MCQ-023",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1499,7 +1507,7 @@ export const PRACTICE_150Q = [
     "coaching": "The unmarked wet floor directly triggered the slip, making it the Immediate Cause."
   },
   {
-    "id": "OHS-MCQ-024",
+    "id": "OHS-F-MCQ-024",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1518,7 +1526,7 @@ export const PRACTICE_150Q = [
     "coaching": "Cutting safety supply budgets is an underlying management failure, so it is the Root Cause."
   },
   {
-    "id": "OHS-MCQ-025",
+    "id": "OHS-F-MCQ-025",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1537,7 +1545,7 @@ export const PRACTICE_150Q = [
     "coaching": "Stopping at the first surface error misses the real system cause, so the same incident happens again."
   },
   {
-    "id": "OHS-MCQ-026",
+    "id": "OHS-F-MCQ-026",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1556,7 +1564,7 @@ export const PRACTICE_150Q = [
     "coaching": "Strong SMART CAPA statements name the exact fix, one accountable owner, and a clear completion date."
   },
   {
-    "id": "OHS-MCQ-027",
+    "id": "OHS-F-MCQ-027",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1575,7 +1583,7 @@ export const PRACTICE_150Q = [
     "coaching": "Slowly developing illnesses from repeated chemical exposure are Occupational Health conditions."
   },
   {
-    "id": "OHS-MCQ-028",
+    "id": "OHS-F-MCQ-028",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1594,7 +1602,7 @@ export const PRACTICE_150Q = [
     "coaching": "In LITE manual handling, weight, stability, edges, and handles belong to the Load factor."
   },
   {
-    "id": "OHS-MCQ-029",
+    "id": "OHS-F-MCQ-029",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1613,7 +1621,7 @@ export const PRACTICE_150Q = [
     "coaching": "Surface quality, lighting, clearance, and temperature belong to the Environment factor in LITE."
   },
   {
-    "id": "OHS-MCQ-030",
+    "id": "OHS-F-MCQ-030",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1632,7 +1640,7 @@ export const PRACTICE_150Q = [
     "coaching": "Driving upward with the legs while keeping the load close to the waist protects the lower back."
   },
   {
-    "id": "OHS-MCQ-031",
+    "id": "OHS-F-MCQ-031",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1651,7 +1659,7 @@ export const PRACTICE_150Q = [
     "coaching": "Planned work-rest cycles, cool shade, and hydration prevent heat illness before symptoms start."
   },
   {
-    "id": "OHS-MCQ-032",
+    "id": "OHS-F-MCQ-032",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1670,7 +1678,7 @@ export const PRACTICE_150Q = [
     "coaching": "Hot dry skin with confusion signals life-threatening heat stroke, requiring 997 and rapid cooling immediately."
   },
   {
-    "id": "OHS-MCQ-033",
+    "id": "OHS-F-MCQ-033",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1689,7 +1697,7 @@ export const PRACTICE_150Q = [
     "coaching": "Cutting noise at the source below the 85 dB action threshold protects every worker permanently."
   },
   {
-    "id": "OHS-MCQ-034",
+    "id": "OHS-F-MCQ-034",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1708,7 +1716,7 @@ export const PRACTICE_150Q = [
     "coaching": "Trigger-time limits and anti-vibration gloves reduce nerve and blood-flow damage linked to HAVS."
   },
   {
-    "id": "OHS-MCQ-035",
+    "id": "OHS-F-MCQ-035",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1727,7 +1735,7 @@ export const PRACTICE_150Q = [
     "coaching": "A red circle with a diagonal crossbar always marks a Prohibition sign meaning 'Do Not'."
   },
   {
-    "id": "OHS-MCQ-036",
+    "id": "OHS-F-MCQ-036",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1746,7 +1754,7 @@ export const PRACTICE_150Q = [
     "coaching": "Yellow triangles warn workers about nearby dangers such as toxic, corrosive, or biohazard risks."
   },
   {
-    "id": "OHS-MCQ-037",
+    "id": "OHS-F-MCQ-037",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1765,7 +1773,7 @@ export const PRACTICE_150Q = [
     "coaching": "Solid blue circular signs communicate Mandatory actions such as required head and foot PPE."
   },
   {
-    "id": "OHS-MCQ-038",
+    "id": "OHS-F-MCQ-038",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1784,7 +1792,7 @@ export const PRACTICE_150Q = [
     "coaching": "Green rectangular signs identify safe conditions, including escape routes, exits, and first aid."
   },
   {
-    "id": "OHS-MCQ-039",
+    "id": "OHS-F-MCQ-039",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1803,7 +1811,7 @@ export const PRACTICE_150Q = [
     "coaching": "In DRSABCD, 'R' stands for Response—using voice and a gentle shoulder tap right after checking Danger."
   },
   {
-    "id": "OHS-MCQ-040",
+    "id": "OHS-F-MCQ-040",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1822,7 +1830,7 @@ export const PRACTICE_150Q = [
     "coaching": "The head-tilt, chin-lift move lifts the tongue forward to open the Airway ('A') before checking breathing."
   },
   {
-    "id": "OHS-MCQ-041",
+    "id": "OHS-F-MCQ-041",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1841,7 +1849,7 @@ export const PRACTICE_150Q = [
     "coaching": "An AED automatically reads heart rhythm and gives clear voice prompts, shocking only when required."
   },
   {
-    "id": "OHS-MCQ-042",
+    "id": "OHS-F-MCQ-042",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1860,7 +1868,7 @@ export const PRACTICE_150Q = [
     "coaching": "Damaged gloves give zero chemical protection, so workers must inspect PPE before every task."
   },
   {
-    "id": "OHS-MCQ-043",
+    "id": "OHS-F-MCQ-043",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1879,7 +1887,7 @@ export const PRACTICE_150Q = [
     "coaching": "Burning cooking oils and fats are Class F fires and require a yellow-label wet chemical extinguisher."
   },
   {
-    "id": "OHS-MCQ-044",
+    "id": "OHS-F-MCQ-044",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1898,7 +1906,7 @@ export const PRACTICE_150Q = [
     "coaching": "Emergency lighting keeps hallways and exit signs visible when a fire knocks out normal electricity."
   },
   {
-    "id": "OHS-MCQ-045",
+    "id": "OHS-F-MCQ-045",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1917,7 +1925,7 @@ export const PRACTICE_150Q = [
     "coaching": "Witness memory fades quickly, so calm individual interviews right away preserve accurate facts."
   },
   {
-    "id": "OHS-MCQ-046",
+    "id": "OHS-F-MCQ-046",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1936,7 +1944,7 @@ export const PRACTICE_150Q = [
     "coaching": "Sharing root-cause learning helps sister depots fix the same hidden risk before another injury occurs."
   },
   {
-    "id": "OHS-MCQ-047",
+    "id": "OHS-F-MCQ-047",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1955,7 +1963,7 @@ export const PRACTICE_150Q = [
     "coaching": "Mechanical handling aids remove heavy lifting strain and reduce musculoskeletal back injuries."
   },
   {
-    "id": "OHS-MCQ-048",
+    "id": "OHS-F-MCQ-048",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1974,7 +1982,7 @@ export const PRACTICE_150Q = [
     "coaching": "The recovery position keeps a breathing unconscious worker's airway open and lets fluids drain safely."
   },
   {
-    "id": "OHS-MCQ-049",
+    "id": "OHS-F-MCQ-049",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -1993,7 +2001,7 @@ export const PRACTICE_150Q = [
     "coaching": "Welding sparks supply the Heat ignition source that completes the Fire Triangle with fuel and oxygen."
   },
   {
-    "id": "OHS-MCQ-050",
+    "id": "OHS-F-MCQ-050",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
@@ -2829,12 +2837,3 @@ export const PRACTICE_150Q = [
   }
 ];
 
-export const OFFLINE_UNIT_AR = {
-  "Unit 1": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
-  "Unit 2": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
-  "Unit 3": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
-  "Unit 4": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
-  "Unit 5": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
-  "Unit 6": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
-  "Unit 7": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1"
-};

@@ -1,4 +1,3 @@
-// Auto-generated live RLO214 instructor pocket guide (zero PINs / zero confidential exams)
 export const TEACHER_POCKET = {
   "L01": {
     "briefing": "History & Scope of Warehouse Automation & Robotics — Unit 1 (pp. 12–17) • CLO 1.1.",
@@ -77,8 +76,8 @@ export const TEACHER_POCKET = {
       "simTitle": "First Smart Zone Choice — Jeddah Hub",
       "simWinningSwitches": [
         "1. Mobile Transport Choice: \"Flexible LiDAR AMR fleet\"",
-        "2. High-Bay Inventory Checks: \"Schedule off-shift drone/RFID checks\"",
-        "3. Human Role Shift: \"Train staff as robot techs & QC leads\""
+        "2. High-Bay Inventory Checks: \"Off-shift drone RFID scan\"",
+        "3. Human Role Shift: \"Train staff as robot techs\""
       ],
       "simTrapDebrief": "Fixed buried wires hate changing layouts — match the robot type to the floor reality.",
       "simGoodOutcome": "AMR flexibility + smart scanning + trained supervisors doubled throughput safely!",
@@ -90,7 +89,7 @@ export const TEACHER_POCKET = {
         "🧑‍🔧 Card 4 • Manager (Upskill Team): Keep skilled staff to supervise exceptions and PM."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Eid rush pushes daily orders +40% — AMRs scale cleanly by adding 4 more units!",
-      "jigsawWinningPlan": "Deploy LiDAR AMRs in Zone B, cut walking fatigue, and upskill pickers as fleet supervisors.",
+      "jigsawWinningPlan": "Deploy LiDAR AMRs in Zone B and train pickers as leads.",
       "jigsawStretchQ": "Name 2 warehouse tasks where humans still beat robots today.",
       "jigsawStretchA": "Handling odd fragile unpackaged shapes, judging customer exceptions, and fixing unusual breakdowns.",
       "recommendedArenaMode": "BLITZ",
@@ -307,9 +306,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh Logistics Park",
       "simTitle": "Readiness Gate — Riyadh Logistics Park",
       "simWinningSwitches": [
-        "1. Before Buying Robots: \"Clean SKU labels, Wi-Fi & 5S floor first\"",
+        "1. Before Buying Robots: \"Fix labels, Wi-Fi, and 5S\"",
         "2. Rollout Strategy: \"Launch 1-zone pilot first\"",
-        "3. Downtime Backup Plan: \"Preventive PM + manual bypass lane\""
+        "3. Downtime Backup Plan: \"PM plan and manual bypass\""
       ],
       "simTrapDebrief": "Never skip clean data, Wi-Fi checks, or a 1-zone pilot!",
       "simGoodOutcome": "Smart phased readiness prevented costly chaos and locked reliable 99.7% accuracy!",
@@ -321,7 +320,7 @@ export const TEACHER_POCKET = {
         "🛡️ Card 4 • Training Lead (Staff Readiness): Operators never touched fleet software."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: IT quotes only 1 week to install 4 mesh Wi-Fi routers across the back aisles!",
-      "jigsawWinningPlan": "Fix Wi-Fi, train staff, and run a 180k SAR 2-bot pilot first.",
+      "jigsawWinningPlan": "Fix Wi-Fi, train staff, and run a two-bot pilot first.",
       "jigsawStretchQ": "Why does \"automating a messy process\" always fail?",
       "jigsawStretchA": "Garbage-in, garbage-out — robots just repeat bad labels, wrong counts, and bad layout faster.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -538,9 +537,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Distribution Center",
       "simTitle": "Layout Redesign — Dammam Hub",
       "simWinningSwitches": [
-        "1. Fast-Mover (A-Item) Placement: \"Right beside Packing/Outbound dock\"",
-        "2. Pedestrian vs. Forklift Safety: \"Bolted steel guardrails + safe crossing\"",
-        "3. Flow Shape Choice: \"Clear U-Flow or I-Flow one-way lanes\""
+        "1. Fast-Mover (A-Item) Placement: \"Beside the shipping dock\"",
+        "2. Pedestrian vs. Forklift Safety: \"Bolted steel aisle rails\"",
+        "3. Flow Shape Choice: \"One-way U-Flow dock lanes\""
       ],
       "simTrapDebrief": "Painted lines do NOT stop a 3-ton forklift — use physical steel segregation!",
       "simGoodOutcome": "Clear one-way flow cut forklift travel 35% and bolted guardrails eliminated blind crossings!",
@@ -552,7 +551,7 @@ export const TEACHER_POCKET = {
         "📐 Card 4 • Engineer (Cube Check): Poor slot sizing leaves 30% honeycombing empty air."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Fire Inspector flags a pallet blocking Exit Door #3 — keep fire exits 100% clear!",
-      "jigsawWinningPlan": "Move A-Items near shipping, install steel pedestrian guardrails, separate flow lanes, and clear fire exits.",
+      "jigsawWinningPlan": "Move fast items near dock and add steel guardrails.",
       "jigsawStretchQ": "What is \"honeycombing\" inside pallet racking?",
       "jigsawStretchA": "Wasted partially empty rack slots that cannot be filled cleanly by another SKU.",
       "recommendedArenaMode": "RAID",
@@ -769,8 +768,8 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Parts Depot",
       "simTitle": "Equipment Mix Audit — Jubail Parts Depot",
       "simWinningSwitches": [
-        "1. Outdoor Container Ramp: \"Counterbalance forklift\"",
-        "2. Narrow 2.7m Indoor High-Bay: \"Indoor Reach Truck\"",
+        "1. Outdoor Container Ramp: \"Yard counterbalance forklift\"",
+        "2. Narrow 2.7m Indoor High-Bay: \"Indoor electric reach truck\"",
         "3. Steady Parcel Stream to Packing: \"Motorized roller conveyor\""
       ],
       "simTrapDebrief": "Indoor reach trucks have tiny wheels — keep them on smooth indoor floors, never rough outdoor ramps!",
@@ -783,7 +782,7 @@ export const TEACHER_POCKET = {
         "📈 Card 4 • Flow Eng. (Box Stream): 1,500 small boxes/hr travel the same straight line."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One operator tries taking an indoor Reach Truck outside in the rain — STOP him!",
-      "jigsawWinningPlan": "Match Pallet Jack (floor), Counterbalance (yard), Reach Truck (narrow high), and Conveyor (steady stream).",
+      "jigsawWinningPlan": "Match reach trucks, pallet jacks, and belts to zones.",
       "jigsawStretchQ": "Why are indoor Reach Trucks safer in tall narrow aisles than Counterbalance trucks?",
       "jigsawStretchA": "Their tighter turning radius and mast design fit 2.6–2.8m aisles without clipping steel uprights.",
       "recommendedArenaMode": "BLITZ",
@@ -1000,9 +999,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Forklift Yard",
       "simTitle": "Safe Forklift Run — Jeddah Dock Ramp",
       "simWinningSwitches": [
-        "1. Travel Fork Posture: \"15 cm low tilted slightly back\"",
-        "2. Driving Down the Ramp: \"Reverse down keeping load UPHILL\"",
-        "3. Tall Stack Blocks Forward View: \"Drive reverse + sound horn at corners\""
+        "1. Travel Fork Posture: \"15 cm low tilted back\"",
+        "2. Driving Down the Ramp: \"Reverse with load uphill\"",
+        "3. Tall Stack Blocks Forward View: \"Reverse and horn at turns\""
       ],
       "simTrapDebrief": "High forks, forward tilt, or downhill loads immediately trigger tip-overs!",
       "simGoodOutcome": "Zero tip risk! Load stayed inside the stability triangle all the way down the ramp.",
@@ -1014,7 +1013,7 @@ export const TEACHER_POCKET = {
         "🦺 Card 4 • Safety Lead (Tip Survival): Seat belt MUST stay buckled every second."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One loader suggests sitting on the rear bumper to balance a heavy crate — STRICTLY FORBIDDEN!",
-      "jigsawWinningPlan": "Lower forks to 15 cm, tilt back, check load center, slow/horn at corners, and keep seat belt buckled.",
+      "jigsawWinningPlan": "Lower forks to 15 cm, tilt back, stay buckled.",
       "jigsawStretchQ": "Why must you NEVER stand or ride on the back counterweight of an overloaded forklift?",
       "jigsawStretchA": "One bump can throw the person under rear wheels or cause a deadly tip — always use a higher-rated truck.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1231,9 +1230,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Forklift Simulator Lab",
       "simTitle": "Pre-Shift Tag-Out Decision — Simulator Lab",
       "simWinningSwitches": [
-        "1. Dispatch Decision on Truck #2: \"Tag-Out OUT OF SERVICE & log report\"",
-        "2. Safe Parking End-of-Shift: \"Forks flat + Neutral + Brake + Key OFF\"",
-        "3. New Trainee Onboarding: \"Simulator checks + supervised floor runs\""
+        "1. Dispatch Decision on Truck #2: \"Tag out and log oil leak\"",
+        "2. Safe Parking End-of-Shift: \"Forks flat, brake, key off\"",
+        "3. New Trainee Onboarding: \"Simulator and guided runs\""
       ],
       "simTrapDebrief": "Never wipe away leaks to \"finish the shift\" — report and Tag-Out immediately!",
       "simGoodOutcome": "Unsafe Truck #2 tagged out immediately — zero hydraulic drop or blind reverse collision!",
@@ -1245,7 +1244,7 @@ export const TEACHER_POCKET = {
         "🎮 Card 4 • Trainer (Simulator Sign-Off): New driver passed simulator tight-aisle test at 96%."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Supervisor asks to \"borrow Truck #2 just for 1 pallet\" — politely refuse under Tag-Out rule!",
-      "jigsawWinningPlan": "Tag-Out Truck #2, switch to backup verified truck, report repairs, and enforce safe flat parking.",
+      "jigsawWinningPlan": "Tag out Truck #2, report leak, use backup truck.",
       "jigsawStretchQ": "What does a forklift \"Deadman Switch\" protect against?",
       "jigsawStretchA": "If an operator falls off or leaves the seat, power cuts automatically so the truck cannot roll away.",
       "recommendedArenaMode": "RAID",
@@ -1462,9 +1461,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Container Terminal",
       "simTitle": "Container Unload Cycle — Jeddah Berth 12",
       "simWinningSwitches": [
-        "1. Ship-to-Dock Crane: \"STS Ship-to-Shore Crane\"",
-        "2. Twist-Lock Check Before Hoist: \"Verify ALL 4 twist-locks green locked\"",
-        "3. Yard Stacking Crane: \"RTG Rubber-Tired Gantry\""
+        "1. Ship-to-Dock Crane: \"STS ship-to-shore crane\"",
+        "2. Twist-Lock Check Before Hoist: \"Confirm 4/4 green locks\"",
+        "3. Yard Stacking Crane: \"RTG rubber-tired gantry\""
       ],
       "simTrapDebrief": "Never hoist a container if even 1 twist-lock fails to turn green!",
       "simGoodOutcome": "4/4 twist-locks confirmed — box moved ship → quay → Block C seamlessly with zero sway!",
@@ -1476,7 +1475,7 @@ export const TEACHER_POCKET = {
         "🏗️ Card 4 • RTG Yard (Block Space): Yard Slot C-04 open and logged in TOS."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Wind gusts pick up to 50 km/h — check anemometer safety limit right now!",
-      "jigsawWinningPlan": "Re-seat spreader, verify 4/4 green locks, keep tractors out of drop zone, and check wind speed.",
+      "jigsawWinningPlan": "Re-seat spreader, check 4/4 green, verify wind speed.",
       "jigsawStretchQ": "What is the main mobility difference between STS and RTG cranes?",
       "jigsawStretchA": "STS rides strictly on steel dock rails along the ship; RTG drives on rubber tires moving between yard blocks.",
       "recommendedArenaMode": "BLITZ",
@@ -1693,9 +1692,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Port Crane Yard",
       "simTitle": "High-Wind Crane Hold — Dammam Terminal",
       "simWinningSwitches": [
-        "1. Crane Wind Decision: \"Halt lifts & engage storm lock pins\"",
-        "2. Ground Crew Guidance: \"Keep drop zone empty & use taglines once safe\"",
-        "3. Signal Authority: \"1 single authorized signalman (+ any E-Stop)\""
+        "1. Crane Wind Decision: \"Stop lifts, set storm pins\"",
+        "2. Ground Crew Guidance: \"Clear zone, guide taglines\"",
+        "3. Signal Authority: \"One signalman plus E-Stop\""
       ],
       "simTrapDebrief": "Wind above limit = automatic stop. ANY worker can call Emergency Stop!",
       "simGoodOutcome": "Storm pins held safely — zero wind swing crash, zero injured ground crew!",
@@ -1707,7 +1706,7 @@ export const TEACHER_POCKET = {
         "✋ Card 4 • Signal Lead (One Voice Rule): Only 1 certified signalman gives lift signals."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Wind drops back to 22 km/h after 40 min — re-check wire ropes and area clear before resuming!",
-      "jigsawWinningPlan": "Halt above wind limit, clear drop zones, use taglines, and enforce 1 signalman (+ universal E-Stop).",
+      "jigsawWinningPlan": "Stop above wind limit, use taglines, one signalman.",
       "jigsawStretchQ": "Explain the golden rule: \"One Signalman, Universal E-Stop.\"",
       "jigsawStretchA": "Only 1 trained signalman directs moves to avoid confusion, yet ANY person seeing danger can call STOP.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1924,9 +1923,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh High-Bay Center",
       "simTitle": "Night Cycle Count — Riyadh High-Bay",
       "simWinningSwitches": [
-        "1. Best Counting Schedule: \"Schedule autonomous night off-shift flight\"",
-        "2. Battery Safety Threshold: \"Auto-return to dock at 25% battery\"",
-        "3. Deep Back-Row Visibility: \"Pair camera drone with WMS/RFID audit\""
+        "1. Best Counting Schedule: \"Off-shift night drone run\"",
+        "2. Battery Safety Threshold: \"Auto-return at 25% charge\"",
+        "3. Deep Back-Row Visibility: \"Pair drone with RFID audit\""
       ],
       "simTrapDebrief": "Drones only scan visible front faces — always pair with deep-rack WMS or RFID checks!",
       "simGoodOutcome": "All 8,000 high-bay slots audited in 3.5 hrs overnight with zero ladder risk and 99.6% accuracy!",
@@ -1938,7 +1937,7 @@ export const TEACHER_POCKET = {
         "📊 Card 4 • WMS Lead (Replenishment): Auto-trigger refill when pick bin hits 20% left."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Air-con vent blows gusts inside Bay 4 — cap drone speed and map no-fly zones!",
-      "jigsawWinningPlan": "Run off-shift drone counts with 25% auto-RTB, clean lenses, and pair WMS/RFID for deep stock.",
+      "jigsawWinningPlan": "Run off-shift drone scans with 25% return plus RFID.",
       "jigsawStretchQ": "Why do warehouses still keep a manual recount check when drone flags a mismatch?",
       "jigsawStretchA": "Damaged labels, dust glare, or shifted boxes can cause false flags needing quick human verification.",
       "recommendedArenaMode": "RAID",
@@ -2155,9 +2154,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Fulfillment Hub",
       "simTitle": "Accuracy Upgrade — Dammam Fulfillment",
       "simWinningSwitches": [
-        "1. Replacing Paper Pick Lists: \"Deploy live WMS mobile/wearable scanners\"",
-        "2. High-Volume Box Receiving: \"RFID portal gate for full pallet reads\"",
-        "3. Handling Mismatched Bin Counts: \"Freeze bin, recount, adjust WMS & trace cause\""
+        "1. Replacing Paper Pick Lists: \"Live WMS mobile scanners\"",
+        "2. High-Volume Box Receiving: \"RFID portal for pallets\"",
+        "3. Handling Mismatched Bin Counts: \"Freeze, recount, and trace\""
       ],
       "simTrapDebrief": "Even 1 skipped scan creates phantom stock that breaks online customer promises!",
       "simGoodOutcome": "Live mobile + RFID scanning pushed accuracy to 99.6% and cut phantom stockouts by 90%!",
@@ -2169,7 +2168,7 @@ export const TEACHER_POCKET = {
         "🤲 Card 4 • Ergonomics (Ring Scanner): Wearable ring scanner saves 3 sec × 5,000 picks = 4 hrs/day!"
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Client adds 500 tiny 2 SAR paper clips — keep cheap barcodes on low-margin items, RFID on pricey SKUs!",
-      "jigsawWinningPlan": "Replace paper with live WMS scanners, use Barcode for cheap single items and RFID for bulk high-value pallets.",
+      "jigsawWinningPlan": "Use barcodes for singles and RFID for bulk pallets.",
       "jigsawStretchQ": "Calculate Inventory Accuracy if 196 of 200 checked bins match WMS exactly.",
       "jigsawStretchA": "(196 ÷ 200) × 100 = 98% accuracy.",
       "recommendedArenaMode": "BLITZ",
@@ -2388,7 +2387,7 @@ export const TEACHER_POCKET = {
       "simWinningSwitches": [
         "1. Mobile Bot for Shifting Aisles: \"LiDAR AMR\"",
         "2. Pedestrian Lane Safety: \"Bolted steel guardrails\"",
-        "3. Fast-Mover A-Item Spot: \"Closest to shipping dock\""
+        "3. Fast-Mover A-Item Spot: \"Bays near shipping dock\""
       ],
       "simTrapDebrief": "Re-check AGV vs. AMR and Reach Truck vs. Counterbalance.",
       "simGoodOutcome": "Strong Units 1–2 mastery — ready for Forklifts & Cranes revision!",
@@ -2400,7 +2399,7 @@ export const TEACHER_POCKET = {
         "🎯 Card 4 • Coach (Clean Data First): Never automate chaos!"
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Name 1 cause of honeycombing rack waste!",
-      "jigsawWinningPlan": "Clean data, pilot smart bots, separate walkways with steel, and match equipment to floor.",
+      "jigsawWinningPlan": "Clean data, run pilot bots, add steel guardrails.",
       "jigsawStretchQ": "Difference between U-Flow and I-Flow in 8 words?",
       "jigsawStretchA": "U shares one dock wall; I runs straight through.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -2617,9 +2616,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Safety Simulator",
       "simTitle": "Midterm Final Check — Units 3–4",
       "simWinningSwitches": [
-        "1. Forklift Starts Tipping Sideways: \"Stay buckled, brace & lean away\"",
-        "2. Crane Lock Status = 3/4 Green: \"Stop & verify 4/4 locked green\"",
-        "3. Signal Authority: \"1 certified signalman + universal E-Stop\""
+        "1. Forklift Starts Tipping Sideways: \"Stay buckled, lean away\"",
+        "2. Crane Lock Status = 3/4 Green: \"Stop, confirm 4/4 green\"",
+        "3. Signal Authority: \"One signalman + E-Stop\""
       ],
       "simTrapDebrief": "Review seat-belt tip rule and 4/4 twist-lock rule before Midterm!",
       "simGoodOutcome": "All Midterm Units 1–4 locked cleanly! Ready for Week 7 Midterm.",
@@ -2631,7 +2630,7 @@ export const TEACHER_POCKET = {
         "🌬️ Card 4 • Wind (Storm Stop): Exceeding wind limit halts lifts."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm Exam!",
-      "jigsawWinningPlan": "Enforce 15 cm low, uphill load, stay buckled, Tag-Out leaks, 4/4 locks, wind stop, and taglines.",
+      "jigsawWinningPlan": "Keep forks 15 cm low, tag leaks, verify locks.",
       "jigsawStretchQ": "Name 3 things checked in a daily forklift pre-shift walk-around.",
       "jigsawStretchA": "Hydraulic leaks, fork cracks/tires, brakes, horn, and reverse beeper.",
       "recommendedArenaMode": "RAID",
@@ -2848,9 +2847,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Al-Kharj Automated Freezer",
       "simTitle": "Al-Kharj −25°C Freezer Automation",
       "simWinningSwitches": [
-        "1. High-Bay Freezer Storage: \"Sealed lights-out AS/RS system\"",
-        "2. Battery Cold-Weather Choice: \"Cold-rated lithium cells + warm charge bay\"",
-        "3. Shared Dock Robot Speed: \"1.0 m/s capped speed + one-way lanes\""
+        "1. High-Bay Freezer Storage: \"Sealed lights-out AS/RS bay\"",
+        "2. Battery Cold-Weather Choice: \"Cold-rated pack, warm bay\"",
+        "3. Shared Dock Robot Speed: \"1.0 m/s one-way dock lanes\""
       ],
       "simTrapDebrief": "Standard batteries die fast at −25°C — always specify cold-rated packs and capped dock speeds!",
       "simGoodOutcome": "AS/RS cut energy bills 35%, stopped cold injuries, and kept high accuracy 24/7!",
@@ -2862,7 +2861,7 @@ export const TEACHER_POCKET = {
         "🧑‍💼 Card 4 • Ops Lead (Ergonomic Win): G2P stations cut walking from 14 km down to 1 km."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One oversized leaning pallet approaches AS/RS intake — install an optical profile gate!",
-      "jigsawWinningPlan": "Use sealed AS/RS for −25°C storage, cold-rated batteries, one-way AMR lanes, and optical pallet profile gates.",
+      "jigsawWinningPlan": "Use sealed AS/RS, cold packs, and one-way lanes.",
       "jigsawStretchQ": "Why must AS/RS intake conveyors check pallet overhang BEFORE entering tall aisles?",
       "jigsawStretchA": "A single leaning carton can snag 20m up and jam the entire automated crane aisle for hours.",
       "recommendedArenaMode": "BLITZ",
@@ -3079,9 +3078,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM & Riyadh Parcel Hub",
       "simTitle": "End-of-Line Speedup — Riyadh Parcel Hub",
       "simWinningSwitches": [
-        "1. Pallet Stretch Wrapping: \"Automated Pallet Wrapper Bot\"",
-        "2. Oversized Air-Filled Boxes: \"Right-size auto-boxer + kitting\"",
-        "3. First Last-Mile Bot Zone: \"Mapped gated campus / NEOM loop\""
+        "1. Pallet Stretch Wrapping: \"Auto pallet stretch wrapper\"",
+        "2. Oversized Air-Filled Boxes: \"Right-size box & pre-kitting\"",
+        "3. First Last-Mile Bot Zone: \"Gated campus or NEOM loop\""
       ],
       "simTrapDebrief": "Oversized boxes trigger higher volumetric freight fees — right-size at the packing station!",
       "simGoodOutcome": "Film waste fell 30%, volumetric shipping dropped sharply, and campus pods delivered 99% on time!",
@@ -3093,7 +3092,7 @@ export const TEACHER_POCKET = {
         "🛵 Card 4 • Last Mile (Pod Limits): Electric pods shine in gated campuses and flat sidewalks."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Sharp nail sticking out of Pallet #8 tears film — inspect wooden pallets BEFORE wrapping!",
-      "jigsawWinningPlan": "Pre-kit with scale check, inspect pallets, wrap with Wrapper Bot, right-size boxes, and pilot pods on flat campuses.",
+      "jigsawWinningPlan": "Use pre-kitting, wrapper bot, right-size box.",
       "jigsawStretchQ": "How does right-sizing cartons cut freight bills in FTO211 too?",
       "jigsawStretchA": "Smaller cartons lower volumetric weight and pack far more orders onto every truck!",
       "recommendedArenaMode": "ROGUE_AI",
@@ -3310,9 +3309,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah RFID Portal Lab",
       "simTitle": "RFID Portal Rollout — Jeddah Hub",
       "simWinningSwitches": [
-        "1. Indoor Pallet & Carton Tags: \"Passive UHF tags (low cost)\"",
+        "1. Indoor Pallet & Carton Tags: \"Passive UHF carton tags\"",
         "2. Outdoor Trailer Yard Tracking: \"Active long-range RFID tags\"",
-        "3. Automatic Night Floor Count: \"AMR + UHF RFID reader loop\""
+        "3. Automatic Night Floor Count: \"AMR with mounted UHF RFID\""
       ],
       "simTrapDebrief": "Never put pricey active battery tags on low-cost boxes — match tag type to range and value!",
       "simGoodOutcome": "Dock portals cleared pallets in 2 sec, yard trailers stayed 100% visible, and AMR+RFID kept 99.8% accuracy!",
@@ -3324,7 +3323,7 @@ export const TEACHER_POCKET = {
         "🤖 Card 4 • Robot Lead (AMR + RFID): AMR drives aisles reading tags autonomously at night."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One manager asks to stick 120 SAR active tags onto 10 SAR shirts — reject that waste!",
-      "jigsawWinningPlan": "Use Passive UHF on cartons/pallets, Active on reusable yard trailers, and AMR+RFID for night counts.",
+      "jigsawWinningPlan": "Use passive tags on cartons, active on trailers.",
       "jigsawStretchQ": "What wakes up a Passive RFID tag that has NO internal battery?",
       "jigsawStretchA": "Electromagnetic radio energy sent from the RFID Reader antenna briefly powers the chip to reply.",
       "recommendedArenaMode": "RAID",
@@ -3541,9 +3540,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Metal & Drum Yard",
       "simTitle": "RF Tuning Lab — Jubail Mixed Cargo Gate",
       "simWinningSwitches": [
-        "1. Steel Drum Tag Fix: \"Insulated On-Metal spacer tag\"",
-        "2. Water Pallet Read Fix: \"Stick tag on outer dry air-gap flap\"",
-        "3. Cross-Lane Ghost Reads: \"Tune power down + hang RF shield curtain\""
+        "1. Steel Drum Tag Fix: \"On-Metal foam spacer tag\"",
+        "2. Water Pallet Read Fix: \"Tag on dry outer air flap\"",
+        "3. Cross-Lane Ghost Reads: \"Lower power + shield curtain\""
       ],
       "simTrapDebrief": "Remember the physics: Metal REFLECTS RF, Liquid ABSORBS RF — test real cargo before scaling!",
       "simGoodOutcome": "Tuned power, On-Metal tags, and RF curtains lifted mixed-dock accuracy from 52% to 99.6%!",
@@ -3555,7 +3554,7 @@ export const TEACHER_POCKET = {
         "🧪 Card 4 • Test Engineer (Site Test Rule): Always test 1 real pallet mix before buying 50 portals."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One operator stacks aluminum foil pallets right in front of the antenna — clear aluminum foil zones!",
-      "jigsawWinningPlan": "Use On-Metal tags, outer-flap liquid placement, tuned power with RF shields, and real cargo pilot tests.",
+      "jigsawWinningPlan": "Use On-Metal tags, RF shields, real cargo tests.",
       "jigsawStretchQ": "What is \"multipath interference\" in an RFID warehouse?",
       "jigsawStretchA": "Radio waves bouncing off steel racks/ceilings and colliding, creating dead spots or erratic duplicate reads.",
       "recommendedArenaMode": "BLITZ",
@@ -3774,7 +3773,7 @@ export const TEACHER_POCKET = {
       "simWinningSwitches": [
         "1. True Net Annual Savings (750k − 150k): \"600k SAR net savings\"",
         "2. Exact Payback Period (1.5M ÷ 600k): \"2.5 years\"",
-        "3. Smart Risk Check (If Building Lease = 3 yrs): \"Start with modular AMRs / RaaS pilot\""
+        "3. Smart Risk Check (If Building Lease = 3 yrs): \"Modular AMR or RaaS\""
       ],
       "simTrapDebrief": "Always subtract annual OpEx FIRST before computing Payback Period!",
       "simGoodOutcome": "Honest Net Savings (600k/yr) = 2.5-yr payback — strong case approved cleanly by CFO!",
@@ -3786,7 +3785,7 @@ export const TEACHER_POCKET = {
         "⚖️ Card 4 • CFO (Final Decision): Tight margin — approve 90-day pilot with modular AMRs first."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Vendor offers RaaS (Robots-as-a-Service) monthly plan with zero upfront CapEx!",
-      "jigsawWinningPlan": "Subtract annual OpEx to get honest Net Savings (3.0-yr payback), verify lease length, and pilot modular AMRs/RaaS.",
+      "jigsawWinningPlan": "Subtract OpEx, check lease, pilot modular AMRs.",
       "jigsawStretchQ": "What does RaaS (Robots-as-a-Service) help a growing company avoid?",
       "jigsawStretchA": "Massive upfront CapEx risk — pay a flexible monthly fee while scaling up/down for peak seasons.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4003,9 +4002,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "NEOM Automation PMO",
       "simTitle": "Scale-Up Risk Gate — NEOM PMO",
       "simWinningSwitches": [
-        "1. Proving True Productivity Gain: \"Compare Before vs. After KPI numbers\"",
-        "2. Outage & Spare-Parts Defense: \"Local spare kit + UPS + manual bypass\"",
-        "3. Winning Staff Support: \"Involve operators early + certify skills\""
+        "1. Proving True Productivity Gain: \"Compare before/after KPIs\"",
+        "2. Outage & Spare-Parts Defense: \"Local spares, UPS, bypass\"",
+        "3. Winning Staff Support: \"Train operators early\""
       ],
       "simTrapDebrief": "Without local spares, a manual bypass, and trained staff, one glitch freezes the whole warehouse!",
       "simGoodOutcome": "Baseline KPIs proved ROI, local spares cut downtime risk, and trained staff embraced the fleet!",
@@ -4017,7 +4016,7 @@ export const TEACHER_POCKET = {
         "🎓 Card 4 • HR Lead (Skill Fear): Staff worried bots would cut jobs so resisted reporting glitches."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Vendor now guarantees 24-hr Jeddah spare delivery inside updated SLA contract!",
-      "jigsawWinningPlan": "Stock critical spares, test manual bypass lanes, measure honest Before/After KPIs, and upskill staff early.",
+      "jigsawWinningPlan": "Stock local spares, keep bypass, train early.",
       "jigsawStretchQ": "Why must you record \"baseline KPIs\" BEFORE turning on new robots?",
       "jigsawStretchA": "Without a clear BEFORE number, you can never prove whether automation actually improved speed or cost.",
       "recommendedArenaMode": "RAID",
@@ -4234,9 +4233,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Control Desk",
       "simTitle": "Incident Logging Desk — Jeddah Control",
       "simWinningSwitches": [
-        "1. Event Wording Style: \"Objective facts: Time, Zone, Asset, Cause\"",
-        "2. Zero-Injury Near-Miss Rule: \"Log it honestly to fix hazard early\"",
-        "3. Repeat Fault Pattern (3× Same Error): \"Escalate repeat ERR-402 to Maintenance\""
+        "1. Event Wording Style: \"Time, zone, asset, cause\"",
+        "2. Zero-Injury Near-Miss Rule: \"Log now to prevent injury\"",
+        "3. Repeat Fault Pattern (3× Same Error): \"Escalate ERR-402 to maint\""
       ],
       "simTrapDebrief": "Never blame or hide near misses — objective data fixes systems!",
       "simGoodOutcome": "Clear 5-field factual log spotted the aisle bottleneck and fixed it before day shift arrived!",
@@ -4248,7 +4247,7 @@ export const TEACHER_POCKET = {
         "🧑‍🔧 Card 4 • Escalation (Clear Owner): Assigned Maintenance Lead with deadline 10:00 AM."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One operator wants to skip logging because Gate C2 is running again — log it anyway so engineers fix the repeat!",
-      "jigsawWinningPlan": "Log exact 5-field factual report (03:18 AM, Gate C2, flap jam, 19m, owner) and flag the 3rd repeat.",
+      "jigsawWinningPlan": "Log five-field facts and flag repeat fault codes.",
       "jigsawStretchQ": "Why does a blame-free report culture actually make a warehouse safer?",
       "jigsawStretchA": "Workers report small hazards and near misses honestly instead of hiding them out of fear!",
       "recommendedArenaMode": "BLITZ",
@@ -4465,9 +4464,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Operations Tower",
       "simTitle": "Hierarchy Escalation Drill — SLA Tower",
       "simWinningSwitches": [
-        "1. Worker Injury + Electrical Spark: \"E-Stop + Emergency call + Site Director NOW\"",
-        "2. Main Conveyor Down 40 Min: \"Phone call to Ops Manager + Maint. Lead\"",
-        "3. Shift Handover Summary Style: \"Lead with key status, tagged gear & open actions\""
+        "1. Worker Injury + Electrical Spark: \"E-Stop, 997, Site Director\"",
+        "2. Main Conveyor Down 40 Min: \"Call Ops & Maint Lead now\"",
+        "3. Shift Handover Summary Style: \"Status, tags, open actions\""
       ],
       "simTrapDebrief": "Never email an emergency — match channel speed directly to event severity!",
       "simGoodOutcome": "Every tier hit the exact right person and channel within seconds — zero confusion!",
@@ -4479,7 +4478,7 @@ export const TEACHER_POCKET = {
         "📢 Card 4 • Brief Style (Bottom Line First): Start with: Status → Safety → Action → ETA."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Morning shift arrives early — deliver a 60-second handover naming EVERY open tagged-out machine!",
-      "jigsawWinningPlan": "Match severity to hierarchy & channel (T1 log, T2 Mgr call, T3 E-Stop+Director+Emergency) and lead with bottom-line facts.",
+      "jigsawWinningPlan": "Match urgency to channel, lead with facts.",
       "jigsawStretchQ": "Why should shift handovers ALWAYS list tagged-out equipment first?",
       "jigsawStretchA": "Prevents the incoming crew from accidentally restarting broken or dangerous machinery!",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4696,9 +4695,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Final Tech Lab",
       "simTitle": "Final Tech Rehearsal — Units 5–7",
       "simWinningSwitches": [
-        "1. Deep Cold −25°C High-Bay: \"Sealed AS/RS + cold-rated battery\"",
+        "1. Deep Cold −25°C High-Bay: \"Sealed AS/RS, cold battery\"",
         "2. Steel Drum RFID 0% Reads: \"On-Metal spacer tag\"",
-        "3. Door 1 Ghost-Reading Door 2: \"Lower RF power + shield curtain\""
+        "3. Door 1 Ghost-Reading Door 2: \"Lower power + RF shield\""
       ],
       "simTrapDebrief": "Remember: Metal reflects, Liquid absorbs, Drones = front row only!",
       "simGoodOutcome": "Units 5–7 nailed cleanly! Ready for ROI & Reporting review.",
@@ -4710,7 +4709,7 @@ export const TEACHER_POCKET = {
         "🎯 Card 4 • Coach (Tag Economics): Passive = cheap boxes."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Check Kitting + Wrapper Bot definitions for easy Final marks!",
-      "jigsawWinningPlan": "Apply Passive/Active + Metal/Liquid tuning, AS/RS profile gates, and off-shift drone rules.",
+      "jigsawWinningPlan": "Tune metal/liquid tags, add gates, fly off-shift.",
       "jigsawStretchQ": "Compare Barcode vs. RFID in 1 short sentence.",
       "jigsawStretchA": "Barcodes are cheap 1-by-1 line-of-sight scans; RFID costs more to read bulk closed boxes fast.",
       "recommendedArenaMode": "RAID",
@@ -4927,9 +4926,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SLA Final Command Lab",
       "simTitle": "Final Readiness Check — Units 8–9",
       "simWinningSwitches": [
-        "1. 800k CapEx, 300k gross, 100k OpEx → Payback: \"4.0 years (subtract OpEx!)\"",
-        "2. Blame-Free Near-Miss Note: \"Objective time, zone, fact, action, owner\"",
-        "3. Worker Injury Escalation Channel: \"Instant E-Stop + Call 997 + Director\""
+        "1. 800k CapEx, 300k gross, 100k OpEx → Payback: \"4.0 years after OpEx\"",
+        "2. Blame-Free Near-Miss Note: \"Time, zone, fact, owner\"",
+        "3. Worker Injury Escalation Channel: \"E-Stop, 997, Site Director\""
       ],
       "simTrapDebrief": "Always subtract OpEx in ROI and match channel urgency in reports!",
       "simGoodOutcome": "RLO214 Units 5–9 locked! Ready for the Final Exam & Floor Upgrade Pitch.",
@@ -4941,7 +4940,7 @@ export const TEACHER_POCKET = {
         "📢 Card 4 • Escalate (Bottom Line First): T1 Log | T2 Mgr Call | T3 Emergency NOW."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ready for Week 13 Final Exam + 5-min Smart Warehouse Pitch!",
-      "jigsawWinningPlan": "Verify honest payback, keep local spares & bypass, log factual 5-field reports, and escalate by urgency tier.",
+      "jigsawWinningPlan": "Check net payback, stock spares, log facts.",
       "jigsawStretchQ": "Name 2 facts you must lead with in a 10-second urgent call to your manager.",
       "jigsawStretchA": "What stopped + zone, injury/safety status, immediate action taken, and estimated recovery time.",
       "recommendedArenaMode": "BLITZ",

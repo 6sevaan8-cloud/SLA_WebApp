@@ -1,4 +1,3 @@
-// Auto-generated live SCM215 instructor pocket guide (zero PINs / zero confidential exams)
 export const TEACHER_POCKET = {
   "L01": {
     "briefing": "SCM as a Core Business Enabler & The SCOR Model — Unit 1 (pp. 12–17) • CLOs 1.1, 3.1.",
@@ -76,9 +75,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Saudi National Chain Hub",
       "simTitle": "Executive SCOR Mapping — Saudi Retail Launch",
       "simWinningSwitches": [
-        "1. Missing Flow Stopping Orders: \"Share live order info both ways (ERP/WMS)\"",
-        "2. Return / Expired Food Loop: \"Build formal SCOR Return reverse step\"",
-        "3. Competitive SCM Role: \"Use SCM as core business value enabler\""
+        "1. Missing Flow Stopping Orders: \"Share live orders across ERP and WMS\"",
+        "2. Return / Expired Food Loop: \"Run a clear SCOR Return reverse flow\"",
+        "3. Competitive SCM Role: \"Use SCM to create real buyer value\""
       ],
       "simTrapDebrief": "Supply chains need ALL 3 flows (Goods, Cash, Info) and ALL 5 SCOR steps including Return!",
       "simGoodOutcome": "Aligned SCOR flows cut stockouts and unlocked faster, cheaper Saudi expansion!",
@@ -90,7 +89,7 @@ export const TEACHER_POCKET = {
         "🔄 Card 4 • Return (No Reverse Desk): Customers tried returning dented tins — zero process existed."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: CEO realizes cash stayed stuck 60 days — Information flow synced invoicing too!",
-      "jigsawWinningPlan": "Map end-to-end SCOR (Plan, Source, Make, Deliver, Return) linking Goods, Cash, and two-way Info flows.",
+      "jigsawWinningPlan": "Link SCOR stages with goods, cash, and live info flows.",
       "jigsawStretchQ": "Why do experts say modern companies compete \"Supply Chain vs. Supply Chain\"?",
       "jigsawStretchA": "Even a great product fails if suppliers, plants, or delivery cannot reach customers faster/cheaper than rivals.",
       "recommendedArenaMode": "BLITZ",
@@ -307,9 +306,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Vision 2030 Gateway Hub",
       "simTitle": "Strategic Positioning — Saudi Non-Oil Export Hub",
       "simWinningSwitches": [
-        "1. Core Value Promise Choice: \"Pick clear Cost OR Speed promise & align chain\"",
-        "2. Geographic Hub Leverage: \"Connect plant directly to Jeddah Port & rail\"",
-        "3. Talent & Diversification Goal: \"Train Saudi logistics pros for digital hubs\""
+        "1. Core Value Promise Choice: \"Pick clear cost or speed goal and align\"",
+        "2. Geographic Hub Leverage: \"Link plant straight to Jeddah Port rail\"",
+        "3. Talent & Diversification Goal: \"Train Saudi staff for digital port hubs\""
       ],
       "simTrapDebrief": "Trying to promise lowest price AND instant air speed simultaneously destroys profit!",
       "simGoodOutcome": "Clear positioning + port connectivity unlocked profitable Vision 2030 export growth!",
@@ -321,7 +320,7 @@ export const TEACHER_POCKET = {
         "🎓 Card 4 • HR (Future Workforce): Non-oil logistics creates skilled jobs in analytics & ops."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: New rail link cuts Dammam → Riyadh freight cost 22% and transit reliability rises!",
-      "jigsawWinningPlan": "Align bulk resin to low-cost Efficient sea/rail hubs leveraging KSA Vision 2030 ports and skilled talent.",
+      "jigsawWinningPlan": "Ship bulk resin via low-cost sea and rail using Saudi ports.",
       "jigsawStretchQ": "Name 2 reasons Vision 2030 invests heavily in logistics & ports.",
       "jigsawStretchA": "Non-oil economic diversification and turning KSA’s 3-continent location into a global trade hub.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -539,8 +538,8 @@ export const TEACHER_POCKET = {
       "simTitle": "Supplier & Buyer Trust Lab — Dammam",
       "simWinningSwitches": [
         "1. Handling Strategic Chip Supplier: \"Share 12-week rolling forecast (SRM)\"",
-        "2. Handling Key Retail Buyer Delay: \"Call early with honest ETA + Plan B (CRM)\"",
-        "3. Office Paperclips vs. Core Engine Vendor: \"Transactional for clips; Strategic SRM for engine\""
+        "2. Handling Key Retail Buyer Delay: \"Call early with clear ETA and Plan B\"",
+        "3. Office Paperclips vs. Core Engine Vendor: \"Simple buys on clips, SRM on engines\""
       ],
       "simTrapDebrief": "Bullying critical suppliers kills trust and leaves you last in line during shortages!",
       "simGoodOutcome": "Vendor on-time rose to 98% and key buyer renewed a 3-year contract!",
@@ -552,7 +551,7 @@ export const TEACHER_POCKET = {
         "📊 Card 4 • Joint KPI (Shared Scoreboard): Track joint OTIF, defect %, and lead time together quarterly."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Global shortage hits! Strategic SRM partner gives YOU priority stock over transactional rivals!",
-      "jigsawWinningPlan": "Segment SRM/CRM partners, share rolling forecasts, review joint KPIs, and give buyers early honest updates.",
+      "jigsawWinningPlan": "Group SRM/CRM tiers, share forecasts, and call buyers early.",
       "jigsawStretchQ": "Who gets priority allocation during a global shortage: bullies or trusted SRM partners?",
       "jigsawStretchA": "Trusted SRM partners who pay fairly, share forecasts, and treat suppliers with respect!",
       "recommendedArenaMode": "RAID",
@@ -769,9 +768,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Project Office",
       "simTitle": "Stakeholder Matrix — New Warehouse Launch",
       "simWinningSwitches": [
-        "1. Major Key Buyer (High P / High I): \"Manage Closely with joint meetings\"",
-        "2. Message Format for Busy CEO: \"3-line KPI & Risk summary\"",
-        "3. When to Engage Floor Crew: \"Early BEFORE launch for feedback\""
+        "1. Major Key Buyer (High P / High I): \"Meet often and plan key steps together\"",
+        "2. Message Format for Busy CEO: \"Short 3-line KPI and risk update\"",
+        "3. When to Engage Floor Crew: \"Before launch to gather floor ideas\""
       ],
       "simTrapDebrief": "Never treat a busy CEO like a customs clerk — tailor channel and detail to each stakeholder!",
       "simGoodOutcome": "Zero surprise vetoes — regulators, buyers, board, and crew backed launch smoothly!",
@@ -783,7 +782,7 @@ export const TEACHER_POCKET = {
         "📢 Card 4 • Comms Lead (Right Message): One message does NOT fit every group."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Switching city night vans to quiet electric drops wins BOTH neighbors AND municipality!",
-      "jigsawWinningPlan": "Map Power/Interest quadrants, tailor concise updates, engage regulators early, and pilot quiet EV trucks.",
+      "jigsawWinningPlan": "Map Power and Interest, tailor updates, and engage early.",
       "jigsawStretchQ": "Why do High Power / Low Interest stakeholders hate hourly email updates?",
       "jigsawStretchA": "Information overload wastes executive time — concise monthly highlights keep them satisfied.",
       "recommendedArenaMode": "BLITZ",
@@ -1000,9 +999,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Global Red Sea Desk",
       "simTitle": "Global Chokepoint Response — Red Sea Flow",
       "simWinningSwitches": [
-        "1. Understanding Single-Region Risk: \"Map Tier-1 & Tier-2 global interdependence\"",
-        "2. Short-Term Bridge for Top 5% Urgent Parts: \"Air-bridge critical parts only\"",
-        "3. Long-Term Localization Move: \"Qualify a second regional/Saudi supplier\""
+        "1. Understanding Single-Region Risk: \"Map Tier-1 and Tier-2 supplier links\"",
+        "2. Short-Term Bridge for Top 5% Urgent Parts: \"Fly only urgent critical parts by air\"",
+        "3. Long-Term Localization Move: \"Approve a second local backup supplier\""
       ],
       "simTrapDebrief": "Global efficiency saves pennies in calm years but exposes single-source chains in global shocks!",
       "simGoodOutcome": "Critical lines stayed running while regional dual-sourcing lowered future global exposure!",
@@ -1014,7 +1013,7 @@ export const TEACHER_POCKET = {
         "🔄 Card 4 • Strategy (Diversify + Local): Add regional GCC/local supplier option + safety buffer."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: KSA industrial incentive lowers land cost for local assembly — boosting resilience!",
-      "jigsawWinningPlan": "Map global interdependence, air-bridge vital bottlenecks, and build regional/local backup sourcing.",
+      "jigsawWinningPlan": "Map global links, fly urgent parts, and add local backups.",
       "jigsawStretchQ": "What is \"nearshoring\" and why did it grow after global shipping disruptions?",
       "jigsawStretchA": "Moving part of production closer to end-markets/home regions to slash lead time and chokepoint risk.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1231,9 +1230,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "GCC Cross-Border Desk",
       "simTitle": "Total Landed Cost Review — GCC Importer",
       "simWinningSwitches": [
-        "1. True Cheaper Winner (Landed Cost): \"Factory B Local (132 < 145 SAR)\"",
-        "2. Risk & Lead-Time Check: \"Local B wins 3 days vs 35 days\"",
-        "3. Smartest Volume Split: \"70% Local B + 30% Backup A\""
+        "1. True Cheaper Winner (Landed Cost): \"Factory B local at 132 SAR total\"",
+        "2. Risk & Lead-Time Check: \"Local B takes 3 days versus 35\"",
+        "3. Smartest Volume Split: \"70% Local B plus 30% Backup A\""
       ],
       "simTrapDebrief": "Never pick a supplier by factory price alone — always compute Total Landed Cost!",
       "simGoodOutcome": "Total Landed Cost saved 13 SAR/unit AND slashed lead time from 35 days to 3 days!",
@@ -1245,7 +1244,7 @@ export const TEACHER_POCKET = {
         "🎯 Card 4 • Strategy (Hybrid Power): Pick 70% local KSA + 30% secondary backup."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Currency drops 5% making foreign orders slightly pricier — local option wins even wider!",
-      "jigsawWinningPlan": "Calculate full Total Landed Cost (freight, duty, ins, delay) and balance regional dual-sourcing.",
+      "jigsawWinningPlan": "Count full landed cost with duties, delays, and backups.",
       "jigsawStretchQ": "List 4 hidden charges sitting between \"Factory Price\" and \"Total Landed Cost.\"",
       "jigsawStretchA": "International freight, marine insurance, customs duties/tariffs, and port storage/delay cost.",
       "recommendedArenaMode": "RAID",
@@ -1462,9 +1461,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "KSA Footprint Lab",
       "simTitle": "Network Design Simulator — KSA National Retail",
       "simWinningSwitches": [
-        "1. Warehouse Footprint Choice: \"Add West (Jeddah) + East (Dammam) hubs\"",
-        "2. Peak Season Overflow Strategy: \"Contract flexible 3PL overflow space\"",
-        "3. Site Selection Factor Priority: \"Highway/port access + customer center\""
+        "1. Warehouse Footprint Choice: \"Add Jeddah and Dammam regional hubs\"",
+        "2. Peak Season Overflow Strategy: \"Book flexible 3PL space for peak months\"",
+        "3. Site Selection Factor Priority: \"Highway and port links near key buyers\""
       ],
       "simTrapDebrief": "More warehouses raise inventory & rent — balance total cost (Rent + Stock + Transport)!",
       "simGoodOutcome": "3-hub network + 3PL peak overflow hit 97% 24-hr SLA while cutting outbound transport 32%!",
@@ -1476,7 +1475,7 @@ export const TEACHER_POCKET = {
         "⏱️ Card 4 • Sales (Customer SLA): Customers demand next-day delivery across Jeddah & Dammam."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Peak Ramadan volume jumps +35% — add temporary 3PL overflow instead of building permanent concrete!",
-      "jigsawWinningPlan": "Move to 3 balanced regional hubs (JED/RYD/DMM) + flexible 3PL overflow for peak months.",
+      "jigsawWinningPlan": "Use three balanced regional hubs plus flexible 3PL space.",
       "jigsawStretchQ": "What is \"Risk Pooling\" inside a centralized warehouse?",
       "jigsawStretchA": "Combining random demand from many cities inside 1 hub smooths spikes, cutting total required safety stock.",
       "recommendedArenaMode": "BLITZ",
@@ -1693,9 +1692,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh 3PL Strategy Desk",
       "simTitle": "Own vs. 3PL Choice — Riyadh Growth Case",
       "simWinningSwitches": [
-        "1. Startup Testing Riyadh Market (6 months): \"Short-term Public / Pay-per-pallet\"",
-        "2. Fashion Brand Focusing on Design (No Ops Staff): \"Outsource to specialized 3PL partner\"",
-        "3. Giant Steady 20-yr National Dairy Leader: \"Private dedicated specialized cold hub\""
+        "1. Startup Testing Riyadh Market (6 months): \"Rent public space and pay per pallet\"",
+        "2. Fashion Brand Focusing on Design (No Ops Staff): \"Hire a skilled 3PL warehouse partner\"",
+        "3. Giant Steady 20-yr National Dairy Leader: \"Run a private dedicated cold warehouse\""
       ],
       "simTrapDebrief": "Startups avoid massive fixed private CapEx; giant steady brands capture long-term private control!",
       "simGoodOutcome": "Every company matched control, CapEx, and flexibility accurately!",
@@ -1707,7 +1706,7 @@ export const TEACHER_POCKET = {
         "📦 Card 4 • Hub Flow (Consolidate): Consolidation merges small LTL into full FTL."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Demand in Jeddah fluctuates 3× between Ramadan and summer — avoid fixed private overbuild!",
-      "jigsawWinningPlan": "Match Private (steady huge), Public (short peak/test), and 3PL (expert scalable SLA).",
+      "jigsawWinningPlan": "Match Private to steady lines, Public to tests, 3PL to skills.",
       "jigsawStretchQ": "What is the risk of outsourcing 100% to a 3PL without clear KPI SLAs?",
       "jigsawStretchA": "You lose direct visibility and quality control if the 3PL misses accuracy or on-time targets.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -1924,9 +1923,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "GCC Operations Desk",
       "simTitle": "August Heat & Peak Ops — KSA Corridor",
       "simWinningSwitches": [
-        "1. Target Service Level: \"97% via planned hubs + reefers\"",
-        "2. Summer Warehouse Shift Rule: \"Shift heavy docks to cool night/dawn + shade\"",
-        "3. Pre-Hajj / Ramadan Stock Move: \"Pre-position buffer 3 weeks early\""
+        "1. Target Service Level: \"97% using planned hubs and reefers\"",
+        "2. Summer Warehouse Shift Rule: \"Shift heavy loading to cool night hours\"",
+        "3. Pre-Hajj / Ramadan Stock Move: \"Move extra stock three weeks early\""
       ],
       "simTrapDebrief": "Chasing 99.99% blindly doubles costs — find the profitable sweet spot!",
       "simGoodOutcome": "97% SLA achieved cleanly inside budget with safe crews and unbroken 4°C cold chain!",
@@ -1938,7 +1937,7 @@ export const TEACHER_POCKET = {
         "📅 Card 4 • Peak Desk (Pre-Position): Book Ramadan stock early before rates jump +40%."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Retail client confirms 97% OTIF is gold-tier — saves 180k SAR/month in rush flights!",
-      "jigsawWinningPlan": "Target the profitable 97% sweet spot, shift summer loading to night/dawn, and pre-position seasonal stock.",
+      "jigsawWinningPlan": "Target 97% balance, load at dawn, and stage peak stock.",
       "jigsawStretchQ": "Why does jumping from 95% to 99.9% service level cost dramatically more than 80% → 85%?",
       "jigsawStretchA": "Covering rare extreme spikes requires huge extra safety stock and costly emergency air freight.",
       "recommendedArenaMode": "RAID",
@@ -2155,9 +2154,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Inventory Hub",
       "simTitle": "Smart Inventory Policy — Dammam Hub",
       "simWinningSwitches": [
-        "1. Classifying the 4,000 SKUs: \"Sort by ABC value (80/20 rule)\"",
-        "2. Counting Method: \"Continuous rotating Cycle Counting\"",
-        "3. Variance Found (WMS 30 vs Shelf 25): \"Investigate why 5 missed & fix scan habit\""
+        "1. Classifying the 4,000 SKUs: \"Group SKUs by ABC value (80/20 rule)\"",
+        "2. Counting Method: \"Run rotating cycle counts while open\"",
+        "3. Variance Found (WMS 30 vs Shelf 25): \"Find why 5 missed and fix scans\""
       ],
       "simTrapDebrief": "Never treat Class C bolts with expensive weekly Class A counting labor!",
       "simGoodOutcome": "Accuracy hit 99.4%, docks never closed, and Class A stayed 100% protected!",
@@ -2169,7 +2168,7 @@ export const TEACHER_POCKET = {
         "🔍 Card 4 • Root Cause (Don’t Just Edit): Repeated −5 drift traced to skipped night scan."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One Class A medical sensor disappeared twice — add locked cage + double scan!",
-      "jigsawWinningPlan": "Classify ABC, run rotating cycle counts staying open, and fix root variance causes.",
+      "jigsawWinningPlan": "Use ABC groups, rotate cycle counts open, and fix scans.",
       "jigsawStretchQ": "Why does Cycle Counting find theft or scan bugs faster than annual counts?",
       "jigsawStretchA": "Because Class A items are checked monthly/weekly instead of waiting 12 months!",
       "recommendedArenaMode": "BLITZ",
@@ -2386,9 +2385,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jubail Lean Factory Lab",
       "simTitle": "Waste Audit — Jubail Packing Hall",
       "simWinningSwitches": [
-        "1. Worst Waste Creating Chain Reaction: \"Overproduction (building unneeded stock)\"",
-        "2. Fixing 3-Hr Dock Wait Queues: \"Book digital gate slots + sync ASN\"",
-        "3. Listening to Floor Operators: \"Run weekly Kaizen idea huddles\""
+        "1. Worst Waste Creating Chain Reaction: \"Making extra stock ahead of orders\"",
+        "2. Fixing 3-Hr Dock Wait Queues: \"Book gate slots and link ASN data\"",
+        "3. Listening to Floor Operators: \"Hold weekly Kaizen team idea talks\""
       ],
       "simTrapDebrief": "Remember: Customers never pay for your wasted waiting, walking, or excess stock!",
       "simGoodOutcome": "Pull flow + booked docks + frontline ideas removed 34% wasted motion & wait time!",
@@ -2400,7 +2399,7 @@ export const TEACHER_POCKET = {
         "💡 Card 4 • Talent (Ignored Voice): Senior packer suggested moving scanner 40 cm closer."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Switching Hall B from Push forecasting to Kanban Pull immediately cut excess stock 40%!",
-      "jigsawWinningPlan": "Kill Overproduction with Pull, book slots to kill Waiting, organize tools to kill Motion, and invite frontline ideas.",
+      "jigsawWinningPlan": "Cut overproduction via Pull, book slots, and hear staff.",
       "jigsawStretchQ": "Why do Lean experts call Overproduction the \"Mother of All Wastes\"?",
       "jigsawStretchA": "Making too much too early forces extra Inventory, Transport, Motion, Storage Space, and obsolete Defects.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -2617,9 +2616,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Dammam Lean Workstation",
       "simTitle": "5S + Kanban Makeover — Dammam Pack Desk",
       "simWinningSwitches": [
-        "1. Clearing Junk & Fixing Tool Homes: \"Apply 5S Sort + Set shadow board\"",
-        "2. Preventing Sudden Carton Stockouts: \"Tape a visual Kanban refill line/card\"",
-        "3. Keeping Improvements Alive Next Month: \"2-min daily 5S Sustain check + Kaizen board\""
+        "1. Clearing Junk & Fixing Tool Homes: \"Use 5S Sort and shadow tool board\"",
+        "2. Preventing Sudden Carton Stockouts: \"Mark a visual Kanban refill line\"",
+        "3. Keeping Improvements Alive Next Month: \"Run quick daily 5S Sustain checks\""
       ],
       "simTrapDebrief": "Without \"Sustain\" (the 5th S), messy habits creep right back in 2 weeks!",
       "simGoodOutcome": "Search time dropped 85%, carton stockouts hit zero, and daily Kaizen cut 12 min/shift!",
@@ -2631,7 +2630,7 @@ export const TEACHER_POCKET = {
         "💡 Card 4 • Kaizen (Daily 1%): Invite 1 tiny idea per team every Friday huddle."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: A temp worker joins tomorrow — 5S labels let them pack accurately in 10 minutes!",
-      "jigsawWinningPlan": "Run all 5S steps with daily Sustain audits, add red-line Kanban refill triggers, and track weekly Kaizen ideas.",
+      "jigsawWinningPlan": "Run daily 5S Sustain, Kanban lines, and Kaizen boards.",
       "jigsawStretchQ": "What makes a Two-Bin Kanban system so reliable without expensive computers?",
       "jigsawStretchA": "The physical empty first bin IS the visual order signal — zero guessing, zero stockouts!",
       "recommendedArenaMode": "RAID",
@@ -2849,8 +2848,8 @@ export const TEACHER_POCKET = {
       "simTitle": "Midterm Executive Review — Units 1–3",
       "simWinningSwitches": [
         "1. High Power / Low Interest Executive Update: \"Monthly crisp KPI summary\"",
-        "2. Overseas 85 (+35 Trip/Duty) vs Local 110 SAR: \"Local 110 (lower Landed Cost!)\"",
-        "3. Strategic SRM Shortage Protection: \"Shared forecast & fair trust\""
+        "2. Overseas 85 (+35 Trip/Duty) vs Local 110 SAR: \"Local 110 SAR lower landed cost\"",
+        "3. Strategic SRM Shortage Protection: \"Shared forecasts and clear trust\""
       ],
       "simTrapDebrief": "Double-check Total Landed Cost and Power/Interest quadrants!",
       "simGoodOutcome": "Strong Units 1–3 seminar mastery! Ready for Network, Ops & Lean review.",
@@ -2862,7 +2861,7 @@ export const TEACHER_POCKET = {
         "🌍 Card 4 • Global (Landed Cost): Include Freight + Duty + Ins + Risk."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Quick drill — name 1 Saudi port benefiting from Vision 2030!",
-      "jigsawWinningPlan": "Apply full SCOR, segment SRM/CRM, tailor stakeholders, and judge by Total Landed Cost.",
+      "jigsawWinningPlan": "Use full SCOR, group SRM/CRM, tailor updates, check cost.",
       "jigsawStretchQ": "Difference between Information flow and Goods flow?",
       "jigsawStretchA": "Goods flow forward to buyers; Information flows BOTH ways (orders back, ETAs forward).",
       "recommendedArenaMode": "BLITZ",
@@ -3079,9 +3078,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Midterm Seminar Review 2",
       "simTitle": "Midterm Dress Rehearsal — Units 4–6",
       "simWinningSwitches": [
-        "1. Startup Entering New City (6-mo Test): \"Public pay-per-pallet warehouse\"",
-        "2. Counting Method Keeping Docks Open: \"Rotating Cycle Counting (ABC)\"",
-        "3. Worst Lean Waste Spawning Others: \"Overproduction\""
+        "1. Startup Entering New City (6-mo Test): \"Use shared public pay-per-pallet space\"",
+        "2. Counting Method Keeping Docks Open: \"Rotating ABC cycle counting checks\"",
+        "3. Worst Lean Waste Spawning Others: \"Making too much stock\""
       ],
       "simTrapDebrief": "Double-check Risk Pooling, ABC value %, and Overproduction!",
       "simGoodOutcome": "All Midterm Units 1–6 locked cleanly! Ready for Week 7 Midterm Exam.",
@@ -3093,7 +3092,7 @@ export const TEACHER_POCKET = {
         "🃏 Card 4 • Tools (Simple Wins): 5S Sustain is hardest."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm (Units 1–6 only)!",
-      "jigsawWinningPlan": "Use 3PL peak overflow, ABC cycle counting, kill Overproduction with Pull/Kanban, and lock 5S Sustain.",
+      "jigsawWinningPlan": "Use 3PL peak space, ABC counts, Kanban Pull, and 5S.",
       "jigsawStretchQ": "Difference between Transport and Motion waste?",
       "jigsawStretchA": "Transport moves cargo/materials unnecessarily; Motion is excess worker walking/bending/searching.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -3310,9 +3309,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "SABIC Quality Desk",
       "simTitle": "DMAIC Project Launch — SABIC Quality Desk",
       "simWinningSwitches": [
-        "1. First Move Before Changing Printers: \"Define problem & Measure baseline defect data\"",
-        "2. Proving True Root Cause: \"Analyze defect data by shift/machine/cause\"",
-        "3. Keeping Fixes Alive After Project Ends: \"Control phase SOP + live monitor chart\""
+        "1. First Move Before Changing Printers: \"Define problem and measure defect data\"",
+        "2. Proving True Root Cause: \"Check defect data by shift and unit\"",
+        "3. Keeping Fixes Alive After Project Ends: \"Use Control SOP and weekly chart\""
       ],
       "simTrapDebrief": "Skipping Measure & Analyze turns Six Sigma into expensive guesswork!",
       "simGoodOutcome": "DMAIC cut variation sharply and held label defects under 0.3% month after month!",
@@ -3324,7 +3323,7 @@ export const TEACHER_POCKET = {
         "🔒 Card 4 • Improve/Control (Lock It): Pilot gate slot booking (Improve); add weekly KPI chart (Control)."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: One new manager wants to drop the Control chart after 2 good weeks — keep Control live!",
-      "jigsawWinningPlan": "Follow full D-M-A-I-C sequence using real timestamps to cut variation and lock gains with Control.",
+      "jigsawWinningPlan": "Follow DMAIC order using trip data and Control checks.",
       "jigsawStretchQ": "Explain why \"3-day average\" can still make customers furious.",
       "jigsawStretchA": "If half arrive in 1 day and half in 5 days, buyers cannot trust schedules — variation hurts trust!",
       "recommendedArenaMode": "RAID",
@@ -3541,9 +3540,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Jeddah Quality Lab",
       "simTitle": "3-Tool Quality Clinic — Jeddah Hub",
       "simWinningSwitches": [
-        "1. Pick Top 2 Defect Causes (80/20): \"Pareto Chart (tallest bars first)\"",
-        "2. Brainstorm Root Causes of #1 Bar: \"Fishbone (6M categories)\"",
-        "3. Watch Fix Stay Stable Weekly: \"Control Chart with UCL / LCL\""
+        "1. Pick Top 2 Defect Causes (80/20): \"Pareto chart ranking top bars\"",
+        "2. Brainstorm Root Causes of #1 Bar: \"Fishbone with 6M cause groups\"",
+        "3. Watch Fix Stay Stable Weekly: \"Control chart with limit lines\""
       ],
       "simTrapDebrief": "Pick the tool matching the question: Rank = Pareto, Brainstorm Why = Fishbone, Watch Time = Control Chart!",
       "simGoodOutcome": "Classic 3-tool chain cut complaints 72% and locked steady weekly control!",
@@ -3555,7 +3554,7 @@ export const TEACHER_POCKET = {
         "🎯 Card 4 • Quality Lead (Full Loop): Pareto finds WHAT, Fishbone finds WHY, Control Chart keeps it fixed."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Week 10 shows a single red point above UCL — traced to wet monsoon cardboard batch!",
-      "jigsawWinningPlan": "Rank with Pareto (65% first), brainstorm with Fishbone, and monitor limits with a Control Chart.",
+      "jigsawWinningPlan": "Rank with Pareto, map causes with Fishbone, track limits.",
       "jigsawStretchQ": "What does a point jumping ABOVE the Upper Control Limit (UCL) tell an operator?",
       "jigsawStretchA": "A special abnormal cause struck the process — investigate and fix right away!",
       "recommendedArenaMode": "BLITZ",
@@ -3772,9 +3771,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Saudi Digital Backbone Hub",
       "simTitle": "Digital Stack Integration — Saudi Firm Case",
       "simWinningSwitches": [
-        "1. Inside-Warehouse Receiving & Picking: \"WMS connected to scanners\"",
-        "2. Outside-Road Carrier Routing & Freight Bill: \"TMS software\"",
-        "3. Tamper-Proof Multi-Party Pharma Origin Trail: \"Blockchain shared ledger\""
+        "1. Inside-Warehouse Receiving & Picking: \"WMS linked to handheld scanners\"",
+        "2. Outside-Road Carrier Routing & Freight Bill: \"TMS routing suite\"",
+        "3. Tamper-Proof Multi-Party Pharma Origin Trail: \"Blockchain origin ledger\""
       ],
       "simTrapDebrief": "WMS = inside the 4 walls; TMS = outside on the road; ERP = whole business brain!",
       "simGoodOutcome": "Live API bridge eliminated data silos — finance, depot, fleet, and buyers share 1 source of truth!",
@@ -3786,7 +3785,7 @@ export const TEACHER_POCKET = {
         "🔗 Card 4 • AI + Chain (Predict & Trust): AI forecasts demand spikes; Blockchain stops fake origin docs."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Sales forgets to sync ERP with WMS — 200 items double-sold! Turn ON live API bridge!",
-      "jigsawWinningPlan": "Connect ERP + WMS + TMS via live APIs, add AI forecasting, and use Blockchain only for multi-party origin trust.",
+      "jigsawWinningPlan": "Link ERP, WMS, and TMS live, add AI, use Blockchain.",
       "jigsawStretchQ": "When is Blockchain NOT worth the cost over a normal database?",
       "jigsawStretchA": "Inside one single company that already trusts its own central ERP — Blockchain shines across MULTIPLE external parties.",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4003,9 +4002,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Riyadh KPI War Room",
       "simTitle": "KPI Audit — Riyadh FMCG Boardroom",
       "simWinningSwitches": [
-        "1. Checking If Client X Is Profitable: \"Compute Cost-to-Serve incl. rush/returns\"",
-        "2. Computing Fill Rate (910 of 1,000 units): \"91% Fill Rate (9% backorder)\"",
-        "3. How to Pick Next-Year Targets: \"Benchmark top GCC peers\""
+        "1. Checking If Client X Is Profitable: \"Track cost-to-serve with rush fees\"",
+        "2. Computing Fill Rate (910 of 1,000 units): \"91% fill rate with 9% short\"",
+        "3. How to Pick Next-Year Targets: \"Compare with top GCC peers\""
       ],
       "simTrapDebrief": "Big revenue with high Cost-to-Serve silently destroys profit!",
       "simGoodOutcome": "Cost-to-Serve uncovered tiny rush orders — setting min order size restored profit AND raised Fill Rate to 97%!",
@@ -4017,7 +4016,7 @@ export const TEACHER_POCKET = {
         "📺 Card 4 • BI Lead (Visual Rule): Cut 60 noisy charts down to 5 clear red/green KPIs."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Client X agrees to 2 consolidated weekly drops — saving 45,000 SAR/month instantly!",
-      "jigsawWinningPlan": "Build a clean 5-KPI dashboard tracking Cost-to-Serve, Cycle Time, Fill Rate, and GCC peer benchmarks.",
+      "jigsawWinningPlan": "Show five KPIs: cost-to-serve, cycle time, fill, peers.",
       "jigsawStretchQ": "Why does high revenue NOT always equal high profit for a distributor?",
       "jigsawStretchA": "Tiny rush orders, high return rates, and long waits inflate Cost-to-Serve beyond gross margin.",
       "recommendedArenaMode": "RAID",
@@ -4234,9 +4233,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Resilience Command Center",
       "simTitle": "Pandemic Shock Workshop — COVID-19 Case",
       "simWinningSwitches": [
-        "1. Immediate Crisis Visibility: \"Map Tier-1 + Tier-2 bottlenecks fast\"",
-        "2. Stopping Single-Source Shutdown: \"Activate pre-qualified local backup vendor\"",
-        "3. Long-Term Resilience Upgrade: \"Multi-sourcing + targeted safety stock\""
+        "1. Immediate Crisis Visibility: \"Map Tier-1 and Tier-2 slow points\"",
+        "2. Stopping Single-Source Shutdown: \"Activate local backup supplier\"",
+        "3. Long-Term Resilience Upgrade: \"Use multi-sourcing plus key safety stock\""
       ],
       "simTrapDebrief": "Pure efficiency with zero backup is fragile — build resilience BEFORE the next crisis!",
       "simGoodOutcome": "Backup local supplier + early visibility kept hospitals supplied throughout the shock!",
@@ -4248,7 +4247,7 @@ export const TEACHER_POCKET = {
         "🚀 Card 4 • Agility (Stronger Recovery): Resilience = absorb shock, recover fast, learn for next time."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Air cargo fees jump 5× — local Riyadh backup saves 1.2M SAR in emergency flights!",
-      "jigsawWinningPlan": "Map Tier-1/2 visibility, run active 70/30 multi-sourcing, and hold targeted critical safety stock.",
+      "jigsawWinningPlan": "Map Tier-1/2 links, split 70/30, hold key safety stock.",
       "jigsawStretchQ": "What is a \"Tier-2 supplier\" and why did COVID-19 make firms map them?",
       "jigsawStretchA": "Your supplier’s supplier! Even if Tier-1 looks fine, one halted Tier-2 raw-part plant stops everything.",
       "recommendedArenaMode": "BLITZ",
@@ -4465,9 +4464,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Saudi Green 2030 Capstone",
       "simTitle": "Unit 11 Capstone Check — Resilient Green Saudi Firm",
       "simWinningSwitches": [
-        "1. Circular Packaging Upgrade: \"Returnable crate loop + recycled mailers\"",
-        "2. Social & Governance (\"S\" + \"G\"): \"Safe shifts + transparent vendor audits\"",
-        "3. Profit + Planet Shared Win: \"Rail shift + backhaul + solar roof\""
+        "1. Circular Packaging Upgrade: \"Reusable crates and recycled mailers\"",
+        "2. Social & Governance (\"S\" + \"G\"): \"Safe shifts and open supplier audits\"",
+        "3. Profit + Planet Shared Win: \"Rail shift, full backhauls, solar roof\""
       ],
       "simTrapDebrief": "Real sustainability wins Profit, Planet, AND People — never sacrifice safety for short-term cash!",
       "simGoodOutcome": "All 3 TBL pillars aligned cleanly — resilient, profitable, green, and Vision 2030 ready!",
@@ -4479,7 +4478,7 @@ export const TEACHER_POCKET = {
         "⚖️ Card 4 • Governance (Honest Ethics): Transparent supplier audits + zero bribes + honest CO2 logs."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Major global customer demands verified ESG report to sign 5-year export deal!",
-      "jigsawWinningPlan": "Deliver all 3 TBL pillars (Profit, Planet, People) backed by honest ESG Governance aligned to Vision 2030.",
+      "jigsawWinningPlan": "Balance Profit, Planet, and People with honest ESG audits.",
       "jigsawStretchQ": "What is \"Greenwashing\" and why does honest ESG Governance prevent it?",
       "jigsawStretchA": "Making fake green claims without real measured CO2/waste data — honest audits destroy greenwashing!",
       "recommendedArenaMode": "ROGUE_AI",
@@ -4696,8 +4695,8 @@ export const TEACHER_POCKET = {
       "corridorHub": "Final Seminar Review 1",
       "simTitle": "Final Rehearsal — Units 7–9",
       "simWinningSwitches": [
-        "1. Before Jumping to DMAIC Improve: \"Measure & Analyze real data\"",
-        "2. Multi-Party Tamper-Proof Food Origin: \"Blockchain shared ledger\"",
+        "1. Before Jumping to DMAIC Improve: \"Measure and analyze real data\"",
+        "2. Multi-Party Tamper-Proof Food Origin: \"Blockchain origin audit ledger\"",
         "3. 460 Shipped / 500 Ordered Fill Rate: \"92% Fill Rate\""
       ],
       "simTrapDebrief": "Review DMAIC order, WMS vs. TMS, and Fill Rate math!",
@@ -4710,7 +4709,7 @@ export const TEACHER_POCKET = {
         "📈 Card 4 • KPIs (Profit Truth): Cost-to-Serve beats blind sales."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Ready to finish Unit 12 Strategic Fit & Final review!",
-      "jigsawWinningPlan": "Follow DMAIC + 3 QC tools, integrate ERP/WMS/TMS, and manage Cost-to-Serve + Fill Rate.",
+      "jigsawWinningPlan": "Use DMAIC, link ERP/WMS/TMS, track cost and fill rate.",
       "jigsawStretchQ": "Difference between Cost-to-Serve and Order Cycle Time?",
       "jigsawStretchA": "Cost-to-Serve measures money per order/client; Cycle Time measures total speed from order to door.",
       "recommendedArenaMode": "RAID",
@@ -4927,9 +4926,9 @@ export const TEACHER_POCKET = {
       "corridorHub": "Boardroom Strategic Fit Lab",
       "simTitle": "Final Capstone Boardroom — Units 10–12",
       "simWinningSwitches": [
-        "1. Basic Staple Rice / Cement Chain: \"Efficient (Lean) low-cost rail/sea\"",
-        "2. Trendy Eid Fashion Launch Chain: \"Responsive (Agile) fast local hubs\"",
-        "3. Resilient Sustainable Capstone Rule: \"Multi-source + Profit/Planet/People ESG\""
+        "1. Basic Staple Rice / Cement Chain: \"Efficient low-cost sea and rail\"",
+        "2. Trendy Eid Fashion Launch Chain: \"Responsive fast local city hubs\"",
+        "3. Resilient Sustainable Capstone Rule: \"Multi-sourcing plus honest ESG data\""
       ],
       "simTrapDebrief": "Mismatching chain design to product predictability breaks Strategic Fit immediately!",
       "simGoodOutcome": "Complete SCM215 mastery! Ready for the Final Exam & Vision 2030 Boardroom Pitch.",
@@ -4941,7 +4940,7 @@ export const TEACHER_POCKET = {
         "🌍 Card 4 • Vision 2030 (TBL + Ethics): Balance Profit, Planet, People + honest ESG."
       ],
       "jigsawTwist": "⚡ LIVE UPDATE: Hybrid decoupling — Efficient bulk up to Riyadh hub, Responsive agile last mile to customers!",
-      "jigsawWinningPlan": "Match Efficient (staples) vs. Responsive (trends), lock multi-source resilience, and deliver honest TBL/ESG.",
+      "jigsawWinningPlan": "Match Efficient staples and Responsive trends with TBL.",
       "jigsawStretchQ": "What is a \"Hybrid\" (Leagile) supply chain?",
       "jigsawStretchA": "Using Efficient Lean bulk upstream for cheap base parts, then Agile Responsive speed downstream near customers!",
       "recommendedArenaMode": "BLITZ",

@@ -1,5 +1,4 @@
-// Auto-generated live ENG101 curriculum (zero PINs / zero confidential exams)
-
+// Auto-cleaned SLA Curriculum
 export const CURRICULUM = {
   "courseCode": "ENG101",
   "courseName": "ENG101 — General English",
@@ -542,6 +541,142 @@ export const CURRICULUM = {
       "def": "To work willingly without pay to support an event or community.",
       "translations": {
         "ar": "متطوع / يتطوع"
+      }
+    },
+    "review": {
+      "term": "review",
+      "role": "📝 Noun / Verb",
+      "def": "A short opinion or check of a product, service, or work plan.",
+      "translations": {
+        "ar": "مراجعة / تقييم"
+      }
+    },
+    "balanced": {
+      "term": "balanced",
+      "role": "🎨 Adjective",
+      "def": "Fair and equal, showing both good points and weak points.",
+      "translations": {
+        "ar": "متوازن / عادل"
+      }
+    },
+    "take on": {
+      "term": "take on",
+      "role": "⚡ Phrasal Verb",
+      "def": "To accept a new task, project, or job duty.",
+      "translations": {
+        "ar": "يتولى / يقبل مهمة"
+      }
+    },
+    "turn down": {
+      "term": "turn down",
+      "role": "⚡ Phrasal Verb",
+      "def": "To politely refuse an offer, request, or extra shift.",
+      "translations": {
+        "ar": "يرفض بأدب"
+      }
+    },
+    "negotiation": {
+      "term": "negotiation",
+      "role": "🛑 Noun",
+      "def": "A polite talk where two sides agree on price, time, or terms.",
+      "translations": {
+        "ar": "تفاوض"
+      }
+    },
+    "resilience": {
+      "term": "resilience",
+      "role": "🛑 Noun",
+      "def": "The ability to stay calm and bounce back after a hard problem.",
+      "translations": {
+        "ar": "المرونة وتحمل الصعاب"
+      }
+    },
+    "recovery": {
+      "term": "recovery",
+      "role": "🛑 Noun",
+      "def": "Returning to normal speed or safety after a delay or issue.",
+      "translations": {
+        "ar": "التعافي / العودة للوضع الطبيعي"
+      }
+    },
+    "profile": {
+      "term": "profile",
+      "role": "🛑 Noun",
+      "def": "A short summary of a person’s skills, role, and experience.",
+      "translations": {
+        "ar": "الملف الشخصي / نبذة"
+      }
+    },
+    "statement": {
+      "term": "statement",
+      "role": "🛑 Noun",
+      "def": "One clear sentence giving a fact, rule, or main idea.",
+      "translations": {
+        "ar": "عبارة / بيان واضح"
+      }
+    },
+    "conclusion": {
+      "term": "conclusion",
+      "role": "🛑 Noun",
+      "def": "The final part of a talk or email giving the main takeaway.",
+      "translations": {
+        "ar": "الخاتمة"
+      }
+    },
+    "signpost": {
+      "term": "signpost",
+      "role": "⚡ Verb / Noun",
+      "def": "Short linking words (First, Next, Finally) that guide the listener.",
+      "translations": {
+        "ar": "عبارات إرشادية للتنظيم"
+      }
+    },
+    "opening": {
+      "term": "opening",
+      "role": "🛑 Noun",
+      "def": "The first lines of a talk or call that greet and state the topic.",
+      "translations": {
+        "ar": "المقدمة / الافتتاحية"
+      }
+    },
+    "transition": {
+      "term": "transition",
+      "role": "🛑 Noun",
+      "def": "A smooth phrase used to move from one point to the next.",
+      "translations": {
+        "ar": "الانتقال بين الأفكار"
+      }
+    },
+    "summary": {
+      "term": "summary",
+      "role": "🛑 Noun",
+      "def": "A brief recap covering only the most important facts.",
+      "translations": {
+        "ar": "ملخص"
+      }
+    },
+    "audience": {
+      "term": "audience",
+      "role": "🛑 Noun",
+      "def": "The people listening to your talk or reading your message.",
+      "translations": {
+        "ar": "الجمهور / المستمعون"
+      }
+    },
+    "delivery": {
+      "term": "delivery",
+      "role": "🛑 Noun",
+      "def": "How clearly and confidently you speak a presentation.",
+      "translations": {
+        "ar": "طريقة الإلقاء / التسليم"
+      }
+    },
+    "coordinator": {
+      "term": "coordinator",
+      "role": "🛑 Noun",
+      "def": "A staff member who organizes people, timings, and updates.",
+      "translations": {
+        "ar": "منسّق"
       }
     }
   },
@@ -2116,7 +2251,8 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 0,
-      "code": "S01",      "googleSlidesId": "1FP78uG69OdkHd-Rzmk-Zv5oK8GhqC4PkGCTj36dmNfQ",
+      "code": "S01",
+      "googleSlidesId": "1FP78uG69OdkHd-Rzmk-Zv5oK8GhqC4PkGCTj36dmNfQ",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Slot 1/3)",
@@ -2612,7 +2748,8 @@ export const CURRICULUM = {
     },
     {
       "index": 1,
-      "code": "S02",      "googleSlidesId": "1zHp8GAq0F5yG2cwIQL28JkWLZBjJhV0iqaQ5Dp3oxVA",
+      "code": "S02",
+      "googleSlidesId": "1zHp8GAq0F5yG2cwIQL28JkWLZBjJhV0iqaQ5Dp3oxVA",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Slot 2/3)",
@@ -3081,7 +3218,8 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "S03",      "googleSlidesId": "1PFPG8L0k9YB9GF8gCcMiZFXUoKrPrhWYSxk_LkxqX4A",
+      "code": "S03",
+      "googleSlidesId": "1PFPG8L0k9YB9GF8gCcMiZFXUoKrPrhWYSxk_LkxqX4A",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Slot 3/3)",
@@ -3549,7 +3687,8 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "S04",      "googleSlidesId": "1UEq74V3GP1csIWQMr9Qs8vECvfXe8UFw3Cm8BrVREgQ",
+      "code": "S04",
+      "googleSlidesId": "1UEq74V3GP1csIWQMr9Qs8vECvfXe8UFw3Cm8BrVREgQ",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Slot 1/3)",
@@ -4013,7 +4152,8 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "S05",      "googleSlidesId": "1g3mTfrIRGCOOcIQsdKdKdHwdyoxzFKy_UMOgtNp6qXs",
+      "code": "S05",
+      "googleSlidesId": "1g3mTfrIRGCOOcIQsdKdKdHwdyoxzFKy_UMOgtNp6qXs",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Slot 2/3)",
@@ -4503,7 +4643,8 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "S06",      "googleSlidesId": "1liEsiyvFknIMRIFHimLQHhaka-F0j0SPKBBNOMX1hHI",
+      "code": "S06",
+      "googleSlidesId": "1liEsiyvFknIMRIFHimLQHhaka-F0j0SPKBBNOMX1hHI",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Slot 3/3)",
@@ -4972,7 +5113,8 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "S07",      "googleSlidesId": "1Xr0zmf5iUobyK2UQulVJYS5q_1A4TsUSQTy2F4HZFc8",
+      "code": "S07",
+      "googleSlidesId": "1Xr0zmf5iUobyK2UQulVJYS5q_1A4TsUSQTy2F4HZFc8",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Slot 1/3)",
@@ -5440,7 +5582,8 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "S08",      "googleSlidesId": "1IS81jqQrY2UtCPeXF7a9bm-Dsc61EZ3v2AsGUd93m-E",
+      "code": "S08",
+      "googleSlidesId": "1IS81jqQrY2UtCPeXF7a9bm-Dsc61EZ3v2AsGUd93m-E",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Slot 2/3)",
@@ -5904,7 +6047,8 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "S09",      "googleSlidesId": "1bwv50aeUBPWZN6D-bzEJvUzs-BOs_QrTfHfLUxtnuiw",
+      "code": "S09",
+      "googleSlidesId": "1bwv50aeUBPWZN6D-bzEJvUzs-BOs_QrTfHfLUxtnuiw",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Slot 3/3)",
@@ -6397,7 +6541,8 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "S10",      "googleSlidesId": "1xmpdEkDyDt-K5tAxq9OyjI59LH_MN3kJdU3H48VKjwE",
+      "code": "S10",
+      "googleSlidesId": "1xmpdEkDyDt-K5tAxq9OyjI59LH_MN3kJdU3H48VKjwE",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Slot 1/3)",
@@ -6866,7 +7011,8 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "S11",      "googleSlidesId": "159Ju-CTdcjabeuUSEPyolW76C42oXOsGW27xzBl79JE",
+      "code": "S11",
+      "googleSlidesId": "159Ju-CTdcjabeuUSEPyolW76C42oXOsGW27xzBl79JE",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Slot 2/3)",
@@ -7334,7 +7480,8 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "S12",      "googleSlidesId": "1kdietkc9y0mEOKYv_ZyIkwMUx_jXG164wAAZjfa2QMA",
+      "code": "S12",
+      "googleSlidesId": "1kdietkc9y0mEOKYv_ZyIkwMUx_jXG164wAAZjfa2QMA",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Slot 3/3)",
@@ -7802,7 +7949,8 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "S13",      "googleSlidesId": "1EYnDr0QsUzAblBLGkdq8xlteuYIAZ00-ZIrcoAK81lI",
+      "code": "S13",
+      "googleSlidesId": "1EYnDr0QsUzAblBLGkdq8xlteuYIAZ00-ZIrcoAK81lI",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Slot 1/3)",
@@ -8295,7 +8443,8 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "S14",      "googleSlidesId": "1j1hxCXn2wZF1o9O6F7CdBY1d74NWbMjuKGC-CG0Z_t4",
+      "code": "S14",
+      "googleSlidesId": "1j1hxCXn2wZF1o9O6F7CdBY1d74NWbMjuKGC-CG0Z_t4",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Slot 2/3)",
@@ -8764,7 +8913,8 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "S15",      "googleSlidesId": "1iNNVpsR--DCjdbqAtl-O55R_mWQAIZgGYGMaBfgy69M",
+      "code": "S15",
+      "googleSlidesId": "1iNNVpsR--DCjdbqAtl-O55R_mWQAIZgGYGMaBfgy69M",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Slot 3/3)",
@@ -9232,7 +9382,8 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "R01",      "googleSlidesId": "1GBMArL5JyiNS3buOQLde1dJQ5NZSocSAWs7Vj1XLnlU",
+      "code": "R01",
+      "googleSlidesId": "1GBMArL5JyiNS3buOQLde1dJQ5NZSocSAWs7Vj1XLnlU",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 1/3)",
@@ -9691,7 +9842,8 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "R02",      "googleSlidesId": "1aJ-AETh9Y98JQ1rpLu994HtQuYTGCDr_LUo-RJiNerQ",
+      "code": "R02",
+      "googleSlidesId": "1aJ-AETh9Y98JQ1rpLu994HtQuYTGCDr_LUo-RJiNerQ",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 2/3)",
@@ -10180,7 +10332,8 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "R03",      "googleSlidesId": "1wKVqc3rNzq7FVh1hvrCnyHpv1HXkD176JeoqC41dEGM",
+      "code": "R03",
+      "googleSlidesId": "1wKVqc3rNzq7FVh1hvrCnyHpv1HXkD176JeoqC41dEGM",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 3/3)",
@@ -10649,7 +10802,8 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "S19",      "googleSlidesId": "1dCU7ZbZePBRR7DFUNVAHXKzT5U2CRNW4HsqI7FYPNfo",
+      "code": "S19",
+      "googleSlidesId": "1dCU7ZbZePBRR7DFUNVAHXKzT5U2CRNW4HsqI7FYPNfo",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Slot 1/2)",
@@ -11112,7 +11266,8 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "S20",      "googleSlidesId": "1apLW9N6mPthAD_PIZTEXurNuZirLbRzff2hy7zX2C0o",
+      "code": "S20",
+      "googleSlidesId": "1apLW9N6mPthAD_PIZTEXurNuZirLbRzff2hy7zX2C0o",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Slot 2/2)",
@@ -11576,7 +11731,8 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "S21",      "googleSlidesId": "1amzZOdMBGRX7ZgWLCEZ3fHjUhXiIFoPNbnmRhdvcBvA",
+      "code": "S21",
+      "googleSlidesId": "1amzZOdMBGRX7ZgWLCEZ3fHjUhXiIFoPNbnmRhdvcBvA",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Slot 1/3)",
@@ -12066,7 +12222,8 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "S22",      "googleSlidesId": "15jT5oyUECqj-RjAPt9OPBEmgrRl4_Gghorhtmn9UuU0",
+      "code": "S22",
+      "googleSlidesId": "15jT5oyUECqj-RjAPt9OPBEmgrRl4_Gghorhtmn9UuU0",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Slot 2/3)",
@@ -12539,7 +12696,8 @@ export const CURRICULUM = {
     },
     {
       "index": 22,
-      "code": "S23",      "googleSlidesId": "1fXvUB8dIMpNok7GHpsxFbobsjQFNRM4cjU3JPz0hlmQ",
+      "code": "S23",
+      "googleSlidesId": "1fXvUB8dIMpNok7GHpsxFbobsjQFNRM4cjU3JPz0hlmQ",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Slot 3/3)",
@@ -13002,7 +13160,8 @@ export const CURRICULUM = {
     },
     {
       "index": 23,
-      "code": "S24",      "googleSlidesId": "1323O0uXUaFm6q_WAO_R0oMPsSNv2XDW_ECKbFvDHwA0",
+      "code": "S24",
+      "googleSlidesId": "1323O0uXUaFm6q_WAO_R0oMPsSNv2XDW_ECKbFvDHwA0",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Slot 1/3)",
@@ -13466,7 +13625,8 @@ export const CURRICULUM = {
     },
     {
       "index": 24,
-      "code": "S25",      "googleSlidesId": "1glMG7JiJiGunus4OkgM49BbqStG5OZXdN_tSiQsWnh8",
+      "code": "S25",
+      "googleSlidesId": "1glMG7JiJiGunus4OkgM49BbqStG5OZXdN_tSiQsWnh8",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Slot 2/3)",
@@ -13953,7 +14113,8 @@ export const CURRICULUM = {
     },
     {
       "index": 25,
-      "code": "S26",      "googleSlidesId": "1ZDlsrOaqEnm8BLuIz0zsqFa5LGB7dAde4RyrB-YkvN4",
+      "code": "S26",
+      "googleSlidesId": "1ZDlsrOaqEnm8BLuIz0zsqFa5LGB7dAde4RyrB-YkvN4",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Slot 3/3)",
@@ -14417,7 +14578,8 @@ export const CURRICULUM = {
     },
     {
       "index": 26,
-      "code": "S27",      "googleSlidesId": "1KPg8iaDR_6IKFmR2kiHzYQd-wU_b-Ecc3Wf-725XFgE",
+      "code": "S27",
+      "googleSlidesId": "1KPg8iaDR_6IKFmR2kiHzYQd-wU_b-Ecc3Wf-725XFgE",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Slot 1/3)",
@@ -14885,7 +15047,8 @@ export const CURRICULUM = {
     },
     {
       "index": 27,
-      "code": "S28",      "googleSlidesId": "1KbgnE9N6BPh1KPItiREi-PkSfV_ubG2ZK9X-NZijIKs",
+      "code": "S28",
+      "googleSlidesId": "1KbgnE9N6BPh1KPItiREi-PkSfV_ubG2ZK9X-NZijIKs",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Slot 2/3)",
@@ -15349,7 +15512,8 @@ export const CURRICULUM = {
     },
     {
       "index": 28,
-      "code": "S29",      "googleSlidesId": "16bA_B7g88MvtuzPJ0s7-IX26o-sxJadM14-UqtqEccI",
+      "code": "S29",
+      "googleSlidesId": "16bA_B7g88MvtuzPJ0s7-IX26o-sxJadM14-UqtqEccI",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Slot 3/3)",
@@ -15842,7 +16006,8 @@ export const CURRICULUM = {
     },
     {
       "index": 29,
-      "code": "S30",      "googleSlidesId": "1jlyJHH3CLRoYS9YuFg7dz9nVJir4lsOiukCuIked1I8",
+      "code": "S30",
+      "googleSlidesId": "1jlyJHH3CLRoYS9YuFg7dz9nVJir4lsOiukCuIked1I8",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Showcase 1/3)",
@@ -16310,7 +16475,8 @@ export const CURRICULUM = {
     },
     {
       "index": 30,
-      "code": "R04",      "googleSlidesId": "112xNEPbjQ5hM-id-yZabbpoap50k8LZjiLdA7DLpBRk",
+      "code": "R04",
+      "googleSlidesId": "112xNEPbjQ5hM-id-yZabbpoap50k8LZjiLdA7DLpBRk",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Final Rev 1/2)",
@@ -16778,7 +16944,8 @@ export const CURRICULUM = {
     },
     {
       "index": 31,
-      "code": "R05",      "googleSlidesId": "1mZ9GPExQCMSRiwIJVsZadsmMNoyddfDa-uXmxqWhBR0",
+      "code": "R05",
+      "googleSlidesId": "1mZ9GPExQCMSRiwIJVsZadsmMNoyddfDa-uXmxqWhBR0",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Final Rev 2/2)",

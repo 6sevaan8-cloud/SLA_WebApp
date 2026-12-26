@@ -1,5 +1,5 @@
-import { getCurriculum } from './course-loader.js?v=56';
-import { esc } from './views-shift.js?v=56';
+import { getCurriculum } from './course-loader.js?v=57';
+import { esc, getStageSlideRange } from './views-shift.js?v=57';
 
 const PAPER_CATS = [
   { id: 'ALL', label: 'All' },
@@ -25,7 +25,7 @@ export function buildPaperWorkItems(sessions = []) {
         cat: 'TEAM_PAPER',
         catLabel: '🤝 Team Paper',
         accent: 'purple',
-        slides: `Stage 3`,
+        slides: `Stage 3 (${getStageSlideRange(s, 'JIGSAW')})`,
         title: jg.title || `${sc} Team Paper Activity`,
         prompt: jg.paperGoal,
         checkpoints: Array.isArray(jg.phrases) ? jg.phrases.slice(0, 3) : [],
@@ -42,7 +42,7 @@ export function buildPaperWorkItems(sessions = []) {
         cat: 'SKETCH',
         catLabel: '✏️ Paper Sketch',
         accent: 'cyan',
-        slides: `Stage 4 (Slides ${Math.max(1, totalSlides - 7)}–${Math.max(1, totalSlides - 3)})`,
+        slides: `Stage 4 (${getStageSlideRange(s, 'DELIVERABLE')})`,
         title: d.title || `${sc} Paper Sketch`,
         prompt: d.prompt,
         checkpoints: d.selfChecks || d.checkpoints || [],
@@ -59,7 +59,7 @@ export function buildPaperWorkItems(sessions = []) {
         cat: 'WRITTEN',
         catLabel: '✍️ Written Summary',
         accent: 'ok',
-        slides: `Stage 4`,
+        slides: `Stage 4 (${getStageSlideRange(s, 'DELIVERABLE')})`,
         title: `${sc} Exit Check & Key Rule`,
         prompt: d.ccq || d.formatRule || 'Write a short 1-sentence workplace takeaway.',
         checkpoints: [],

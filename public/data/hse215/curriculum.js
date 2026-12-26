@@ -1,8 +1,3 @@
-/**
- * HSE215 — Health, Safety, and Environment
- * Official 22-Session Interactive Curriculum & Project Scenarios (Upgraded & Verified)
- */
-
 export const CURRICULUM = {
   "courseCode": "HSE215",
   "courseName": "Health, Safety, and Environment",
@@ -381,6 +376,198 @@ export const CURRICULUM = {
       "def": "Ready set of absorbent pads, socks, drain covers, and disposal bags kept beside chemical racks.",
       "translations": {
         "ar": "حقيبة الاستجابة للانسكابات"
+      }
+    },
+    "Safety ROI": {
+      "term": "Safety ROI",
+      "role": "Management",
+      "def": "Comparing money saved by preventing incidents against the cost of safety controls.",
+      "translations": {
+        "ar": "عائد الاستثمار في السلامة"
+      }
+    },
+    "Direct Costs": {
+      "term": "Direct Costs",
+      "role": "Management",
+      "def": "Clear bills right after an incident, like medical care, repairs, and fines.",
+      "translations": {
+        "ar": "التكاليف المباشرة للحوادث"
+      }
+    },
+    "Indirect Costs": {
+      "term": "Indirect Costs",
+      "role": "Management",
+      "def": "Hidden losses after an incident, like lost time, low morale, and brand harm.",
+      "translations": {
+        "ar": "التكاليف غير المباشرة للحوادث"
+      }
+    },
+    "RACI Roles": {
+      "term": "RACI Roles",
+      "role": "Management",
+      "def": "Chart naming who is Responsible, Accountable, Consulted, and Informed.",
+      "translations": {
+        "ar": "مصفوفة المسؤوليات (RACI)"
+      }
+    },
+    "Risk Cycle": {
+      "term": "Risk Cycle",
+      "role": "Risk",
+      "def": "The repeat loop: spot hazards, score risk, apply controls, and review.",
+      "translations": {
+        "ar": "دورة إدارة المخاطر"
+      }
+    },
+    "Legal Register": {
+      "term": "Legal Register",
+      "role": "Compliance",
+      "def": "A live list of all safety laws and permits the site must follow.",
+      "translations": {
+        "ar": "سجل المتطلبات القانونية"
+      }
+    },
+    "RIDDOR / Reporting": {
+      "term": "RIDDOR / Reporting",
+      "role": "Compliance",
+      "def": "Official legal reporting of serious injuries, illnesses, and dangerous events.",
+      "translations": {
+        "ar": "الإبلاغ الرسمي عن الحوادث"
+      }
+    },
+    "Audit Trail": {
+      "term": "Audit Trail",
+      "role": "Compliance",
+      "def": "Dated records and sign-offs proving every check and fix happened.",
+      "translations": {
+        "ar": "سجل التدقيق والتتبع"
+      }
+    },
+    "Noise Control": {
+      "term": "Noise Control",
+      "role": "Health",
+      "def": "Cutting loud sound using enclosures, quiet tools, or hearing protection.",
+      "translations": {
+        "ar": "التحكم في الضوضاء"
+      }
+    },
+    "Hygiene Monitoring": {
+      "term": "Hygiene Monitoring",
+      "role": "Health",
+      "def": "Measuring dust, fumes, noise, and heat to keep worker exposure safe.",
+      "translations": {
+        "ar": "رصد البيئة والصحة المهنية"
+      }
+    },
+    "Wellbeing": {
+      "term": "Wellbeing",
+      "role": "Health",
+      "def": "Supporting workers’ physical health, rest, and mental safety on shift.",
+      "translations": {
+        "ar": "الرفاهية والصحة النفسية"
+      }
+    },
+    "Maturity Ladder": {
+      "term": "Maturity Ladder",
+      "role": "Culture",
+      "def": "Stages showing a team’s safety culture growing from reactive to proactive.",
+      "translations": {
+        "ar": "سلّم نضج ثقافة السلامة"
+      }
+    },
+    "Contractor Vetting": {
+      "term": "Contractor Vetting",
+      "role": "Contractors",
+      "def": "Checking a contractor’s safety record and licenses before hiring them.",
+      "translations": {
+        "ar": "تقييم وتأهيل المقاولين"
+      }
+    },
+    "Pre-Qualification": {
+      "term": "Pre-Qualification",
+      "role": "Contractors",
+      "def": "Screening vendor safety plans and training before work starts on site.",
+      "translations": {
+        "ar": "التأهيل المسبق للسلامة"
+      }
+    },
+    "Action Owner": {
+      "term": "Action Owner",
+      "role": "CAPA",
+      "def": "The single named person responsible for closing a safety action on time.",
+      "translations": {
+        "ar": "المسؤول عن تنفيذ الإجراء"
+      }
+    },
+    "Permit Issuer": {
+      "term": "Permit Issuer",
+      "role": "PTW",
+      "def": "The trained supervisor authorized to check hazards and sign a work permit.",
+      "translations": {
+        "ar": "مُصدر تصريح العمل"
+      }
+    },
+    "Human Factors": {
+      "term": "Human Factors",
+      "role": "Behavior",
+      "def": "How fatigue, stress, habits, and tool design affect human safety mistakes.",
+      "translations": {
+        "ar": "العوامل البشرية"
+      }
+    },
+    "Permit Revocation": {
+      "term": "Permit Revocation",
+      "role": "PTW",
+      "def": "Canceling an active work permit at once when site conditions turn unsafe.",
+      "translations": {
+        "ar": "إلغاء تصريح العمل فوراً"
+      }
+    },
+    "Just Culture": {
+      "term": "Just Culture",
+      "role": "Culture",
+      "def": "Fair system that supports honest reporting while addressing reckless acts.",
+      "translations": {
+        "ar": "الثقافة العادلة في السلامة"
+      }
+    },
+    "Active Listening": {
+      "term": "Active Listening",
+      "role": "Communication",
+      "def": "Listening closely, checking facts, and repeating key points back clearly.",
+      "translations": {
+        "ar": "الاستماع الفعّال"
+      }
+    },
+    "Crisis Comms": {
+      "term": "Crisis Comms",
+      "role": "Emergency",
+      "def": "Fast, calm, factual updates sent to teams and leaders during an emergency.",
+      "translations": {
+        "ar": "التواصل أثناء الأزمات"
+      }
+    },
+    "Change Support": {
+      "term": "Change Support",
+      "role": "Management",
+      "def": "Helping workers adapt safely to new tools, layouts, or work rules.",
+      "translations": {
+        "ar": "دعم إدارة التغيير"
+      }
+    },
+    "Leading KPI": {
+      "term": "Leading KPI",
+      "role": "KPIs",
+      "def": "Forward-looking count of safety habits, like inspections and near-miss reports.",
+      "translations": {
+        "ar": "مؤشر أداء استباقي"
+      }
+    },
+    "Hazardous Waste": {
+      "term": "Hazardous Waste",
+      "role": "Environment",
+      "def": "Dangerous waste like oils, solvents, or batteries needing special disposal.",
+      "translations": {
+        "ar": "النفايات الخطرة"
       }
     }
   },
@@ -5588,7 +5775,7 @@ export const CURRICULUM = {
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Spill Response, Gas Detectors, LEV Ventilation & 5-Whys RCA",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L10_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -6063,7 +6250,7 @@ export const CURRICULUM = {
       "era": 1,
       "eraTitle": "Part 1: HSE Governance, Health & Hazmat",
       "title": "Midterm Revision & Applied HSE Case Clinic (Units 1–5)",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_R01_Audio.wav",
       "videos": [
         {
           "slot": 1,

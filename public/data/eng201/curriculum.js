@@ -1,3 +1,4 @@
+// Auto-cleaned SLA Curriculum
 export const CURRICULUM = {
   "courseCode": "ENG201",
   "courseName": "ENG201 — Technical English",
@@ -1754,7 +1755,8 @@ export const CURRICULUM = {
   "sessions": [
     {
       "index": 0,
-      "code": "L01",      "googleSlidesId": "1UmRujfZD0hX7ixz1Jk335mUtVhzpLiH8kSOWUg2Njfc",
+      "code": "L01",
+      "googleSlidesId": "1UmRujfZD0hX7ixz1Jk335mUtVhzpLiH8kSOWUg2Njfc",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 1/2)",
@@ -1938,7 +1940,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Heavy steel storage rack\" and confirm with your team.",
+        "gapSummary": "Best team plan: Walk the dock-to-pack path first, then check racks.",
         "roles": [
           {
             "key": "role_a",
@@ -2237,7 +2239,8 @@ export const CURRICULUM = {
     },
     {
       "index": 1,
-      "code": "L02",      "googleSlidesId": "17JFjfhq-UqvxcvoNJALALxQBsmxE0cPBhWCg-2p17ek",
+      "code": "L02",
+      "googleSlidesId": "17JFjfhq-UqvxcvoNJALALxQBsmxE0cPBhWCg-2p17ek",
       "block": "Midterm",
       "weekShort": "Wk 1",
       "weekLabel": "Week 1 (Jan 03–07, 2027 • Session 2/2)",
@@ -2398,7 +2401,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Order picking from shelves\" and confirm with your team.",
+        "gapSummary": "Best team plan: Issue PPE after sign-in, then brief floor rules.",
         "roles": [
           {
             "key": "role_a",
@@ -2697,7 +2700,8 @@ export const CURRICULUM = {
     },
     {
       "index": 2,
-      "code": "L03",      "googleSlidesId": "1G6KBX0V01eVOH3g_th3eLbK8i9vDBWYfuuPGPURRmNA",
+      "code": "L03",
+      "googleSlidesId": "1G6KBX0V01eVOH3g_th3eLbK8i9vDBWYfuuPGPURRmNA",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 1/2)",
@@ -2857,7 +2861,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Advance Shipping Notice alert\" and confirm with your team.",
+        "gapSummary": "Best team plan: Echo the order details, then trace the missing stop.",
         "roles": [
           {
             "key": "role_a",
@@ -3156,7 +3160,8 @@ export const CURRICULUM = {
     },
     {
       "index": 3,
-      "code": "L04",      "googleSlidesId": "1YyNq1B3MEltU_baB0CHbthUt4-96NLZZdTDpZQoO8bc",
+      "code": "L04",
+      "googleSlidesId": "1YyNq1B3MEltU_baB0CHbthUt4-96NLZZdTDpZQoO8bc",
       "block": "Midterm",
       "weekShort": "Wk 2",
       "weekLabel": "Week 2 (Jan 10–14, 2027 • Session 2/2)",
@@ -3312,7 +3317,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"An e-commerce fulfillment center\" and confirm with your team.",
+        "gapSummary": "Best team plan: Explain the cut-off, then book tomorrow's window.",
         "roles": [
           {
             "key": "role_a",
@@ -3611,7 +3616,8 @@ export const CURRICULUM = {
     },
     {
       "index": 4,
-      "code": "L05",      "googleSlidesId": "1u3cpJcGMsQYqS5LBpEk9Eo_Q5oZFZK_3R8y3ySvejZk",
+      "code": "L05",
+      "googleSlidesId": "1u3cpJcGMsQYqS5LBpEk9Eo_Q5oZFZK_3R8y3ySvejZk",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 1/2)",
@@ -3795,7 +3801,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"We regret the unforeseen delay.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Share AWB status calmly, then state the next update.",
         "roles": [
           {
             "key": "role_a",
@@ -4094,7 +4100,8 @@ export const CURRICULUM = {
     },
     {
       "index": 5,
-      "code": "L06",      "googleSlidesId": "1eqCCDhYCBzj3caM4TBh6pOoTkE-8QMNu7izwFyITwq8",
+      "code": "L06",
+      "googleSlidesId": "1eqCCDhYCBzj3caM4TBh6pOoTkE-8QMNu7izwFyITwq8",
       "block": "Midterm",
       "weekShort": "Wk 3",
       "weekLabel": "Week 3 (Jan 17–21, 2027 • Session 2/2)",
@@ -4255,7 +4262,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"to / via\" and confirm with your team.",
+        "gapSummary": "Best team plan: Verify customs status, then send a calm delay email.",
         "roles": [
           {
             "key": "role_a",
@@ -4554,7 +4561,8 @@ export const CURRICULUM = {
     },
     {
       "index": 6,
-      "code": "L07",      "googleSlidesId": "1WA3Ss4-LxXNuhCoBvYWVafn3Ch21PpBaEnk2VeE0gKM",
+      "code": "L07",
+      "googleSlidesId": "1WA3Ss4-LxXNuhCoBvYWVafn3Ch21PpBaEnk2VeE0gKM",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 1/2)",
@@ -4714,7 +4722,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"International maritime sea freight\" and confirm with your team.",
+        "gapSummary": "Best team plan: Compare cost and speed, then defend one best mode.",
         "roles": [
           {
             "key": "role_a",
@@ -5013,7 +5021,8 @@ export const CURRICULUM = {
     },
     {
       "index": 7,
-      "code": "L08",      "googleSlidesId": "1cdXF_lgP3uweEa56QHNBrVd5MhEAzbpU199xM84yDjI",
+      "code": "L08",
+      "googleSlidesId": "1cdXF_lgP3uweEa56QHNBrVd5MhEAzbpU199xM84yDjI",
       "block": "Midterm",
       "weekShort": "Wk 4",
       "weekLabel": "Week 4 (Jan 24–28, 2027 • Session 2/2)",
@@ -5169,7 +5178,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"A sloped loading ramp\" and confirm with your team.",
+        "gapSummary": "Best team plan: Chock wheels and pad loads, then lash straps tight.",
         "roles": [
           {
             "key": "role_a",
@@ -5472,7 +5481,8 @@ export const CURRICULUM = {
     },
     {
       "index": 8,
-      "code": "L09",      "googleSlidesId": "1j4_TU2Hjl0JhgZxL-7KJIXW4dyamZaqcDoFra2Pn5ek",
+      "code": "L09",
+      "googleSlidesId": "1j4_TU2Hjl0JhgZxL-7KJIXW4dyamZaqcDoFra2Pn5ek",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 1/2)",
@@ -5656,7 +5666,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Confirming exact order quantity\" and confirm with your team.",
+        "gapSummary": "Best team plan: Count loss causes first, then match FIFO or cycle checks.",
         "roles": [
           {
             "key": "role_a",
@@ -5955,7 +5965,8 @@ export const CURRICULUM = {
     },
     {
       "index": 9,
-      "code": "L10",      "googleSlidesId": "17T8lovBuABlr7jUGPYtNb0tvP17ZzV-mTCN3qOVezWE",
+      "code": "L10",
+      "googleSlidesId": "17T8lovBuABlr7jUGPYtNb0tvP17ZzV-mTCN3qOVezWE",
       "block": "Midterm",
       "weekShort": "Wk 5",
       "weekLabel": "Week 5 (Jan 31–Feb 04, 2027 • Session 2/2)",
@@ -6116,7 +6127,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Assigned parcel tracking number\" and confirm with your team.",
+        "gapSummary": "Best team plan: Compare TCO and SLA terms, then ask for volume rates.",
         "roles": [
           {
             "key": "role_a",
@@ -6415,7 +6426,8 @@ export const CURRICULUM = {
     },
     {
       "index": 10,
-      "code": "R01",      "googleSlidesId": "1ozb4G0AhjB4MrYYG7dWEf-LXrchGD5WRhNXwQk1bGsY",
+      "code": "R01",
+      "googleSlidesId": "1ozb4G0AhjB4MrYYG7dWEf-LXrchGD5WRhNXwQk1bGsY",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 1/2)",
@@ -6575,7 +6587,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Order picking from shelves\" and confirm with your team.",
+        "gapSummary": "Best team plan: Pair each acronym fast, then run the 60s email relay.",
         "roles": [
           {
             "key": "role_a",
@@ -6874,7 +6886,8 @@ export const CURRICULUM = {
     },
     {
       "index": 11,
-      "code": "R02",      "googleSlidesId": "1jrRVUMBw0lZpcCKjp72ZZxAG8goM1RI-6myjN7NInOk",
+      "code": "R02",
+      "googleSlidesId": "1jrRVUMBw0lZpcCKjp72ZZxAG8goM1RI-6myjN7NInOk",
       "block": "Midterm",
       "weekShort": "Wk 6",
       "weekLabel": "Week 6 (Feb 07–11, 2027 • Ramadan Rev 2/2)",
@@ -7030,7 +7043,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"They become obsolete models\" and confirm with your team.",
+        "gapSummary": "Best team plan: Check SAQ definitions first, then rehearse the oral pitch.",
         "roles": [
           {
             "key": "role_a",
@@ -7329,7 +7342,8 @@ export const CURRICULUM = {
     },
     {
       "index": 12,
-      "code": "L11",      "googleSlidesId": "1TfuPUIfEe1gSv9F_vZvFZkxYFiba2pWx3rRt9TvlHk0",
+      "code": "L11",
+      "googleSlidesId": "1TfuPUIfEe1gSv9F_vZvFZkxYFiba2pWx3rRt9TvlHk0",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 1/2)",
@@ -7513,7 +7527,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"We apologize for the delay.\" and confirm with your team.",
+        "gapSummary": "Best team plan: Calm caller, check Order #, then offer options.",
         "roles": [
           {
             "key": "role_a",
@@ -7812,7 +7826,8 @@ export const CURRICULUM = {
     },
     {
       "index": 13,
-      "code": "L12",      "googleSlidesId": "1LNnOCuxBeyzLF44_p5pxC5KrUAkWDjXdV39m68stwlg",
+      "code": "L12",
+      "googleSlidesId": "1LNnOCuxBeyzLF44_p5pxC5KrUAkWDjXdV39m68stwlg",
       "block": "Final",
       "weekShort": "Wk 8",
       "weekLabel": "Week 8 (Feb 23–25, 2027 • Ramadan Session 2/2)",
@@ -7973,7 +7988,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Overall customer satisfaction score\" and confirm with your team.",
+        "gapSummary": "Best team plan: Stay formal, check GPS, then give two if/will fixes.",
         "roles": [
           {
             "key": "role_a",
@@ -8272,7 +8287,8 @@ export const CURRICULUM = {
     },
     {
       "index": 14,
-      "code": "L13",      "googleSlidesId": "1CMuIawN90ueghXg2AJpT6-BWGYN8FuG5jU9rsz4JOBQ",
+      "code": "L13",
+      "googleSlidesId": "1CMuIawN90ueghXg2AJpT6-BWGYN8FuG5jU9rsz4JOBQ",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 1/2)",
@@ -8432,7 +8448,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"At the end Appendices\" and confirm with your team.",
+        "gapSummary": "Best team plan: Present Q2 facts and root cause, then offer next steps.",
         "roles": [
           {
             "key": "role_a",
@@ -8735,7 +8751,8 @@ export const CURRICULUM = {
     },
     {
       "index": 15,
-      "code": "L14",      "googleSlidesId": "1QA-MORgw64HnGxJZjdWso0XvSzMCrLaCagXRL4K0pjw",
+      "code": "L14",
+      "googleSlidesId": "1QA-MORgw64HnGxJZjdWso0XvSzMCrLaCagXRL4K0pjw",
       "block": "Final",
       "weekShort": "Wk 9",
       "weekLabel": "Week 9 (Mar 14–18, 2027 • Session 2/2)",
@@ -8891,7 +8908,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Cracked across front glass\" and confirm with your team.",
+        "gapSummary": "Best team plan: Show empathy, log photos, then open the policy claim.",
         "roles": [
           {
             "key": "role_a",
@@ -9190,7 +9207,8 @@ export const CURRICULUM = {
     },
     {
       "index": 16,
-      "code": "L15",      "googleSlidesId": "1wPnlKgamrI1sMpvahC5Le4VWi9BrPFwtwFJG20f4O60",
+      "code": "L15",
+      "googleSlidesId": "1wPnlKgamrI1sMpvahC5Le4VWi9BrPFwtwFJG20f4O60",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 1/2)",
@@ -9374,7 +9392,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"National balance of trade\" and confirm with your team.",
+        "gapSummary": "Best team plan: Match gross weight and price docs, then clear export.",
         "roles": [
           {
             "key": "role_a",
@@ -9677,7 +9695,8 @@ export const CURRICULUM = {
     },
     {
       "index": 17,
-      "code": "L16",      "googleSlidesId": "16botq3iVeBy_1ZTJj5QjERROI5K4YELjyooxl7OpF90",
+      "code": "L16",
+      "googleSlidesId": "16botq3iVeBy_1ZTJj5QjERROI5K4YELjyooxl7OpF90",
       "block": "Final",
       "weekShort": "Wk 10",
       "weekLabel": "Week 10 (Mar 21–25, 2027 • Session 2/2)",
@@ -9838,7 +9857,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Approved import licensing permit\" and confirm with your team.",
+        "gapSummary": "Best team plan: Verify HS code and Origin paper, then release cargo.",
         "roles": [
           {
             "key": "role_a",
@@ -10137,7 +10156,8 @@ export const CURRICULUM = {
     },
     {
       "index": 18,
-      "code": "L17",      "googleSlidesId": "177xcIp-rJH9MlMzxNXLDUls1-W4Fb8hVulUvKxiSAgg",
+      "code": "L17",
+      "googleSlidesId": "177xcIp-rJH9MlMzxNXLDUls1-W4Fb8hVulUvKxiSAgg",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 1/2)",
@@ -10297,7 +10317,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"High upfront installation costs\" and confirm with your team.",
+        "gapSummary": "Best team plan: Weigh cost versus speed, then pitch a pilot.",
         "roles": [
           {
             "key": "role_a",
@@ -10596,7 +10616,8 @@ export const CURRICULUM = {
     },
     {
       "index": 19,
-      "code": "L18",      "googleSlidesId": "1EEOy5gxNWHvRA4Z_m3E2ccS0llBKV-gn3nSYfoFkMIE",
+      "code": "L18",
+      "googleSlidesId": "1EEOy5gxNWHvRA4Z_m3E2ccS0llBKV-gn3nSYfoFkMIE",
       "block": "Final",
       "weekShort": "Wk 11",
       "weekLabel": "Week 11 (Mar 28–Apr 01, 2027 • Session 2/2)",
@@ -10752,7 +10773,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"To begin with, sensors save\" and confirm with your team.",
+        "gapSummary": "Best team plan: Signpost start, proof, and result, then pitch a pilot.",
         "roles": [
           {
             "key": "role_a",
@@ -11051,7 +11072,8 @@ export const CURRICULUM = {
     },
     {
       "index": 20,
-      "code": "R03",      "googleSlidesId": "1eF-IYGWJUkLQuw2urkBuwav_13FROhv8QKCU2XQv5R8",
+      "code": "R03",
+      "googleSlidesId": "1eF-IYGWJUkLQuw2urkBuwav_13FROhv8QKCU2XQv5R8",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Showcase & Final Rev 1/2)",
@@ -11235,7 +11257,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"is / will\" and confirm with your team.",
+        "gapSummary": "Best team plan: Follow 4 crisis moves, log damage, then share report.",
         "roles": [
           {
             "key": "role_a",
@@ -11538,7 +11560,8 @@ export const CURRICULUM = {
     },
     {
       "index": 21,
-      "code": "R04",      "googleSlidesId": "1fWtEgENgLsaR7kLDvJl_aqntleUrFBOgs9e716TtKlA",
+      "code": "R04",
+      "googleSlidesId": "1fWtEgENgLsaR7kLDvJl_aqntleUrFBOgs9e716TtKlA",
       "block": "Final",
       "weekShort": "Wk 12",
       "weekLabel": "Week 12 (Apr 04–08, 2027 • Final Rev 2/2)",
@@ -11699,7 +11722,7 @@ export const CURRICULUM = {
           "Let me repeat that count and time to be sure.",
           "Looks clear — let's write 3 short lines on paper."
         ],
-        "gapSummary": "Follow \"Robot Fleet Management System\" and confirm with your team.",
+        "gapSummary": "Best team plan: Review Units 10–11 terms, then finish the 2-min pitch.",
         "roles": [
           {
             "key": "role_a",

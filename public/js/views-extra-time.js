@@ -1,5 +1,5 @@
-import { getCurriculum, getTeacherPocket } from './course-loader.js?v=56';
-import { esc } from './views-shift.js?v=56';
+import { getCurriculum, getTeacherPocket } from './course-loader.js?v=57';
+import { esc } from './views-shift.js?v=57';
 
 /**
  * Small-Class / Extra Time Toolkit (1–3 students or extra minutes)
@@ -420,7 +420,7 @@ export function renderExtraTimePanelHtml(state, ses, opts = {}) {
     <div class="card" style="padding:12px 16px;margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#F8FAFC;">
       <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">Need a quick solo energy reset or English roleplay?</div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button class="btn purple" style="padding:6px 12px;font-size:0.82rem;" onclick="window.AIS.startSoloArena('${esc(ses.code)}');window.AIS.switchMainTab('SHIFT');window.AIS.setTeacherViewMode('FULL');">⚡ Solo Arena Quiz</button>
+        <button class="btn purple" style="padding:6px 12px;font-size:0.82rem;" onclick="window.AIS.openSoloArenaPreview('${esc(ses.code)}');">⚡ Solo Arena Quiz</button>
         <button class="btn ghost" style="padding:6px 12px;font-size:0.82rem;" onclick="window.AIS.openExtraStudy()">📚 Extra Study (LogiBridge)</button>
       </div>
     </div>

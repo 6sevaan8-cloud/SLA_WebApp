@@ -1,8 +1,3 @@
-/**
- * RLO214 — Offline 150-Question Exam Study Hub
- * 9 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
- */
-
 export const STUDY_UNITS = [
   {
     "unit": "Unit 1",
@@ -311,38 +306,38 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 1",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is a main limit of camera-based warehouse inventory drones?",
+    "stem": "What was the main goal of early 1960s warehouse conveyors?",
     "options": [
-      "Misses hidden rear stock",
-      "Stops below three meters",
-      "Needs manual barcode aim",
-      "Fails inside cold aisles"
+      "Move heavy loads faster",
+      "Print parcel labels fast",
+      "Scan sealed pallet tags",
+      "Track driver fuel bills"
     ],
     "answer": 0,
-    "coaching": "Drone cameras need clear line-of-sight, so they miss boxes behind front stock."
+    "coaching": "Early conveyors replaced manual carrying so teams moved heavy cartons faster."
   },
   {
     "id": "RLO214-M-MCQ-010",
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 1",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Which tool reads 300 tags inside a sealed carton at once?",
+    "stem": "Which step should come before buying new warehouse robots?",
     "options": [
-      "Linear laser barcode",
-      "UHF RFID tag reader",
-      "2D QR camera scanner",
-      "Voice picking headset"
+      "Paint every roof beam",
+      "Replace all dock doors",
+      "Fix floor 5S and Wi-Fi",
+      "Hire ten night guards"
     ],
-    "answer": 1,
-    "coaching": "UHF RFID radio waves read multiple carton tags without opening the box."
+    "answer": 2,
+    "coaching": "Clean labels, stable Wi-Fi, and 5S aisles are needed before robots work well."
   },
   {
     "id": "RLO214-M-MCQ-011",
@@ -539,38 +534,38 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 2",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is the best battery safety rule for indoor inventory drones?",
+    "stem": "Where should fast-moving Class A cartons sit in a warehouse?",
     "options": [
-      "Auto-return at 25% charge",
-      "Land anywhere at 2% power",
-      "Charge cells near fuel bay",
-      "Turn off battery alerts"
+      "Top back rack aisle",
+      "Near the dispatch dock",
+      "Outside the yard gate",
+      "Next to battery bays"
     ],
-    "answer": 0,
-    "coaching": "Returning early keeps drones from falling onto workers or warehouse racks."
+    "answer": 1,
+    "coaching": "Placing fast Class A items near shipping cuts daily travel time and traffic."
   },
   {
     "id": "RLO214-M-MCQ-022",
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 2",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "Why do low-cost 1 SAR items usually use barcodes instead of RFID?",
+    "stem": "Which warehouse layout uses one door for inbound and outbound?",
     "options": [
-      "RFID fails on dry cartons",
-      "Barcodes cost far less",
-      "Barcodes read through walls",
-      "RFID needs manual lens aim"
+      "U-flow dock layout",
+      "L-flow wall layout",
+      "Z-flow ring layout",
+      "T-flow open layout"
     ],
-    "answer": 1,
-    "coaching": "Barcode labels fit tight item margins where RFID tags would cost too much."
+    "answer": 0,
+    "coaching": "A U-flow layout keeps receiving and shipping close together on one side."
   },
   {
     "id": "RLO214-M-MCQ-023",
@@ -767,38 +762,38 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 2",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "When does auto-replenishment trigger a refill task?",
+    "stem": "Which barrier best protects walking staff from forklift aisles?",
     "options": [
-      "Before picking bin hits zero",
-      "After customer backorder hits",
-      "During annual full stocktake",
-      "When dock trucks wait outside"
+      "Paper warning posters",
+      "Soft plastic cones",
+      "Yellow chalk arrows",
+      "Steel pedestrian rails"
     ],
-    "answer": 0,
-    "coaching": "Min-max rules trigger restock moves early so pick faces never run dry."
+    "answer": 3,
+    "coaching": "Strong steel guardrails physically separate pedestrians from moving forklifts."
   },
   {
     "id": "RLO214-M-MCQ-034",
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 3",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What does the term \"phantom stock\" mean in a warehouse?",
+    "stem": "Where should a loaded forklift carry its forks while driving?",
     "options": [
-      "Shelf full, WMS says ordered",
-      "WMS shows stock, shelf empty",
-      "Stock moved to overflow zone",
-      "Units held for quality check"
+      "Fully raised up high",
+      "Low and tilted back",
+      "Flat near chest level",
+      "Angled down forward"
     ],
     "answer": 1,
-    "coaching": "Unlogged theft, damage, or skipped scans create phantom stock in the WMS."
+    "coaching": "Keeping forks low and tilted back keeps the load stable inside the triangle."
   },
   {
     "id": "RLO214-M-MCQ-035",
@@ -995,38 +990,38 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 3",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is the biggest safety gain of drones over manual high-bay counts?",
+    "stem": "Which direction should a loaded forklift travel on a ramp?",
     "options": [
-      "Stops risky ladder climbing",
-      "Moves heavy 2-ton pallets",
-      "Replaces floor reach trucks",
-      "Fixes damaged rack uprights"
+      "Load facing downhill",
+      "Turn sideways on ramp",
+      "Load facing uphill",
+      "Coast down in neutral"
     ],
-    "answer": 0,
-    "coaching": "Flying cameras scan top racks while workers stay safely on the floor."
+    "answer": 2,
+    "coaching": "Facing the load uphill prevents cargo from sliding forward off the forks."
   },
   {
     "id": "RLO214-M-MCQ-046",
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 3",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "If 94 of 100 audited bins match the WMS, what is inventory accuracy?",
+    "stem": "What must a driver finish before starting a forklift shift?",
     "options": [
-      "6%",
-      "94%",
-      "100%",
-      "194%"
+      "Wash all floor tiles",
+      "Sign the pre-use check",
+      "Count every spare bolt",
+      "Email the port chief"
     ],
     "answer": 1,
-    "coaching": "Divide matching bins by total audited bins (94 ÷ 100) to get 94% accuracy."
+    "coaching": "A pre-shift inspection checks brakes, horn, forks, and tires before driving."
   },
   {
     "id": "RLO214-M-MCQ-047",
@@ -1223,38 +1218,38 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 4",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "When is the safest time to run indoor warehouse drone counts?",
+    "stem": "Which port crane loads containers from ship deck to quay?",
     "options": [
-      "Quiet off-shift aisles",
-      "Peak forklift rush hour",
-      "Active dock offload time",
-      "Strong HVAC fan purge"
+      "Forklift reach truck",
+      "Pallet jack stacker",
+      "Overhead bridge hoist",
+      "STS ship-to-shore crane"
     ],
-    "answer": 0,
-    "coaching": "Off-shift flights avoid reach-truck traffic and strong dock airflow."
+    "answer": 3,
+    "coaching": "STS cranes span the vessel and move sea containers between ship and dock."
   },
   {
     "id": "RLO214-M-MCQ-058",
     "exam": "Midterm",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 5",
+    "unit": "Unit 4",
     "page": "",
     "clo": "CLOs 2.1, 2.2",
     "inference": "L1",
-    "stem": "What is the main gain of wrist or ring scanners over gun scanners?",
+    "stem": "What should a crane team do when high winds exceed safe limits?",
     "options": [
-      "Longer wireless link range",
-      "Hands stay free to pick",
-      "Larger battery pack size",
-      "Reads closed steel drums"
+      "Lift at double speed",
+      "Pause lifts and tie down",
+      "Ignore the wind alarm",
+      "Stack boxes six high"
     ],
     "answer": 1,
-    "coaching": "Wearable scanners keep both hands free, speeding ergonomic carton picking."
+    "coaching": "High winds swing suspended loads, so operators must pause and secure cranes."
   },
   {
     "id": "RLO214-M-MCQ-059",
@@ -1419,30 +1414,41 @@ export const PRACTICE_150Q = [
     "exam": "Midterm",
     "type": "SAQ",
     "marks": 2,
-    "unit": "Unit 5",
+    "unit": "Unit 2",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(L09) Draw a 2-column box (Drone Benefits | Drone Limits) on blank A4 paper, plus write 1 Min/Max auto-replenishment example.",
+    "stem": "(Unit 2) Sketch a U-flow warehouse layout on blank A4 paper showing Receiving, Storage, Fast-Pick Class A zone, Shipping, and steel pedestrian rails.",
     "options": [],
     "answer": null,
-    "modelAnswer": "Drones scan high bays fast with zero fall risk, but face short battery life, dust glare, and line-of-sight limits. Auto-replenishment refills fast pick bins when stock drops to 20 units.",
-    "coaching": "Use key words: replenishment, drone, line-of-sight, battery, cycle count"
+    "modelAnswer": "U-flow keeps receiving and shipping on one wall, places fast Class A stock near shipping, and separates walking lanes with steel guardrails.",
+    "coaching": "Use key words: replenishment, drone, line-of-sight, battery, cycle count",
+    "keywords": [
+      "receiving",
+      "class a",
+      "shipping",
+      "pedestrian"
+    ]
   },
   {
     "id": "RLO214-M-WR-010",
     "exam": "Midterm",
     "type": "SAQ",
     "marks": 2,
-    "unit": "Unit 5",
+    "unit": "Unit 3",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(L10) Draw a 2-column comparison (Barcode | RFID) on blank A4 paper listing Cost, Line-of-Sight, Speed, and 1 best Saudi item for each.",
+    "stem": "(Unit 3) Write 3 short forklift safety rules covering the stability triangle, ramp travel with a load, and pre-shift checks.",
     "options": [],
     "answer": null,
-    "modelAnswer": "Barcodes cost pennies and suit cheap single SKUs (water bottles) using 1-by-1 line-of-sight scans. RFID costs more but reads closed bulk pallets in seconds (apparel, pharma, assets).",
-    "coaching": "Use key words: barcode, RFID, accuracy, wearable, WMS, line-of-sight"
+    "modelAnswer": "Keep the load low inside the stability triangle, drive with the load facing uphill on ramps, and complete the pre-shift inspection first.",
+    "coaching": "Use key words: barcode, RFID, accuracy, wearable, WMS, line-of-sight",
+    "keywords": [
+      "triangle",
+      "uphill",
+      "pre-shift"
+    ]
   },
   {
     "id": "RLO214-M-WR-011",
@@ -2885,3 +2891,4 @@ export const PRACTICE_150Q = [
     "coaching": "Redirect: Check obstacles!"
   }
 ];
+

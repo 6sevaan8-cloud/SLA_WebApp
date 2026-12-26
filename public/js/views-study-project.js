@@ -6,8 +6,8 @@ import {
   getProjectTools,
   getStudyGuidePdf,
   getPracticeStatKey
-} from './course-loader.js?v=56';
-import { renderArcadeHtml } from './views-shift.js?v=56';
+} from './course-loader.js?v=57';
+import { renderArcadeHtml } from './views-shift.js?v=57';
 
 function esc(s) {
   return String(s ?? '')
@@ -97,6 +97,15 @@ export function computeProjectRoi(projectDoc) {
 /**
  * Render Day-1 Unlocked Midterm & Final Study Hub (Study Guide PDF + Unit Blueprints + 150Q Practice + Bilingual Vocab)
  */
+function matchesStudyUnit(qUnit, filterUnit) {
+  const qu = String(qUnit || '').trim();
+  const fu = String(filterUnit || '').trim();
+  if (!fu || fu === 'ALL') return true;
+  if (qu === fu) return true;
+  const escRe = fu.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`^${escRe}(?:[A-Z]|$)`, 'i').test(qu);
+}
+
 function renderStudySubTabBar(activeTab, state = null) {
   const locked = !!(state && !state.isTeacher && state.roomDoc?.isOpen && state.roomDoc?.strictLock !== false);
   const tabs = [
@@ -530,7 +539,7 @@ export function renderStudyHubHtml(state) {
 
   const filteredQs = PRACTICE_150Q.filter((q) => {
     if (f.exam !== 'ALL' && q.exam !== f.exam) return false;
-    if (f.unit !== 'ALL' && q.unit !== f.unit) return false;
+    if (f.unit !== 'ALL' && !matchesStudyUnit(q.unit, f.unit)) return false;
     if (f.qType === 'MCQ' && q.type !== 'MCQ') return false;
     if (f.qType === 'WRITTEN' && q.type === 'MCQ') return false;
     const rec = statOf(q.id);

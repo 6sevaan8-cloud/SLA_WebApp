@@ -34,9 +34,9 @@ export async function loadCourseBundle(courseCode) {
 
   const base = code === 'AIS215' ? '../data' : `../data/${code.toLowerCase()}`;
   const [curMod, hubMod, pocketMod] = await Promise.all([
-    import(`${base}/curriculum.js?v=56`),
-    import(`${base}/study_hub.js?v=56`),
-    import(`${base}/teacher_pocket.js?v=56`)
+    import(`${base}/curriculum.js?v=57`),
+    import(`${base}/study_hub.js?v=57`),
+    import(`${base}/teacher_pocket.js?v=57`)
   ]);
 
   const bundle = {

@@ -1,8 +1,3 @@
-/**
- * SCM215 — Offline 150-Question Exam Study Hub
- * 12 Unit Blueprints, Arabic Explanations & 150 Exam-Firewall Practice Items
- */
-
 export const STUDY_UNITS = [
   {
     "unit": "Unit 1",
@@ -1568,38 +1563,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which supply chain flow travels in both directions inside the SCOR model?",
+    "stem": "Which supply chain fits standard goods with steady demand and low price?",
     "options": [
-      "Physical goods flow",
-      "Information flow",
-      "Outbound truck flow",
-      "Factory output flow"
+      "Efficient lean chain",
+      "Emergency air chain",
+      "Custom agile chain",
+      "Ad-hoc spot chain"
     ],
-    "answer": 1,
-    "coaching": "Information flows both upstream and downstream so suppliers, hubs, and buyers stay in sync."
+    "answer": 0,
+    "coaching": "Efficient supply chains cut unit cost for steady, predictable products."
   },
   {
     "id": "SCM215-F-MCQ-002",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "What do planners call combining small inbound orders into one full truckload?",
+    "stem": "Which supply chain best serves fashion items with sudden demand spikes?",
     "options": [
-      "Cross-docking",
-      "Break-bulk work",
-      "Consolidation",
-      "Safety buffering"
+      "Fixed annual contract",
+      "Slow bulk sea route",
+      "Responsive agile chain",
+      "Single rigid plant"
     ],
     "answer": 2,
-    "coaching": "Consolidation merges small shipments into one full load to cut freight cost per unit."
+    "coaching": "Responsive supply chains adapt fast to changing, uncertain customer demand."
   },
   {
     "id": "SCM215-F-MCQ-003",
@@ -1758,38 +1753,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which type of vendor should receive the deepest SRM partnership effort?",
+    "stem": "What does \"Strategic Fit\" require between customers and operations?",
     "options": [
-      "Low-risk office supply sellers",
-      "One-time spot market brokers",
-      "Disposable carton traders",
-      "Critical high-risk suppliers"
+      "Highest warehouse rent",
+      "Aligned goals and flow",
+      "Zero supplier audits",
+      "Only cash payments"
     ],
-    "answer": 3,
-    "coaching": "Strategic SRM focuses close reviews and joint plans on critical suppliers that carry high risk or value."
+    "answer": 1,
+    "coaching": "Strategic fit matches the supply chain design directly to customer priorities."
   },
   {
     "id": "SCM215-F-MCQ-012",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which warehouse option best handles a temporary two-month Ramadan demand spike?",
+    "stem": "A firm promises 2-hour delivery across Riyadh. What design fits best?",
     "options": [
-      "Flexible 3PL overflow",
-      "New company-owned hub",
-      "Ten-year fixed lease",
-      "Hard cap on orders"
+      "Central rural depot",
+      "Monthly sea container",
+      "Annual batch ordering",
+      "Local city micro-hubs"
     ],
-    "answer": 0,
-    "coaching": "Flexible 3PL overflow adds short-term space for peak months without leaving empty fixed rent later."
+    "answer": 3,
+    "coaching": "Local city micro-hubs place stock close to buyers for rapid delivery."
   },
   {
     "id": "SCM215-F-MCQ-013",
@@ -1948,38 +1943,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "How should you manage a stakeholder placed in the High Power, Low Interest quadrant?",
+    "stem": "What is the main trade-off of holding high extra safety stock?",
     "options": [
-      "Manage closely every day",
-      "Keep satisfied with briefs",
-      "Monitor with annual notes",
-      "Keep informed each week"
+      "Lower holding cost",
+      "Higher storage cost",
+      "Faster dock sweeps",
+      "Fewer pallet labels"
     ],
     "answer": 1,
-    "coaching": "High-power, low-interest leaders need concise KPI summaries so they stay satisfied without overload."
+    "coaching": "Extra stock improves fill rate but raises storage and cash-tie-up costs."
   },
   {
     "id": "SCM215-F-MCQ-022",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 12",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Class A SKUs hold about 80% of inventory value. Which count policy fits them best?",
+    "stem": "Which Saudi goal links green logistics hubs with global trade growth?",
     "options": [
-      "One yearly full count",
-      "Random spot audits",
-      "Frequent cycle counts",
-      "Loose visual checks"
+      "Vision 2030 strategy",
+      "Paper ledger rule",
+      "Local toll waiver",
+      "Manual gate stamp"
     ],
-    "answer": 2,
-    "coaching": "Frequent cycle counts protect accuracy on Class A items because small errors cost the most cash."
+    "answer": 0,
+    "coaching": "Saudi Vision 2030 promotes efficient, sustainable global logistics hubs."
   },
   {
     "id": "SCM215-F-MCQ-023",
@@ -2138,38 +2133,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 8",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "An import costs 100 SAR at the factory, 25 SAR freight, and 15 SAR duty. What is the landed cost?",
+    "stem": "Which digital system connects finance, orders, and HR in one platform?",
     "options": [
-      "100 SAR total",
-      "115 SAR total",
-      "125 SAR total",
-      "140 SAR total"
+      "Handheld barcode gun",
+      "GPS dash camera",
+      "ERP core software",
+      "Paper bin card"
     ],
-    "answer": 3,
-    "coaching": "Landed cost sums product price, freight, and customs duty (100 + 25 + 15 = 140 SAR) for true buying cost."
+    "answer": 2,
+    "coaching": "An ERP system unifies core business data across finance, orders, and planning."
   },
   {
     "id": "SCM215-F-MCQ-032",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 8",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Workers spend extra minutes walking and searching for misplaced packing tape. Which Lean waste is this?",
+    "stem": "Which tool guides workers to the best bin slot for every pallet?",
     "options": [
-      "Transport waste",
-      "Motion waste",
-      "Waiting waste",
-      "Defect waste"
+      "Email inbox thread",
+      "WMS warehouse app",
+      "Fuel receipt book",
+      "Wall poster chart"
     ],
     "answer": 1,
-    "coaching": "Motion waste covers unnecessary worker walking, bending, or searching and is fixed by 5S Set in Order."
+    "coaching": "A Warehouse Management System (WMS) directs putaway, picking, and stock counts."
   },
   {
     "id": "SCM215-F-MCQ-033",
@@ -2328,38 +2323,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 9",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Moving a supplier plant closer to your home market to cut canal delay risk is called?",
+    "stem": "Which KPI measures orders shipped complete and on the promised date?",
     "options": [
-      "Nearshoring",
-      "Backhauling",
-      "Consolidation",
-      "Cycle counting"
+      "OTIF delivery score",
+      "Forklift tire wear",
+      "Office lamp hours",
+      "Gate paint age"
     ],
     "answer": 0,
-    "coaching": "Nearshoring places production closer to buyers to shorten lead times and reduce long-sea transit risk."
+    "coaching": "On-Time In-Full (OTIF) tracks both delivery speed and order completeness."
   },
   {
     "id": "SCM215-F-MCQ-042",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 9",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which pull signal triggers a refill bin only after workers use the previous batch?",
+    "stem": "What does a falling inventory turnover ratio usually warn a planner?",
     "options": [
-      "Push forecast",
-      "Batch schedule",
-      "Safety buffer",
-      "Kanban signal"
+      "Orders ship twice",
+      "Stock moves slower",
+      "Trucks drive faster",
+      "Rents drop steeply"
     ],
-    "answer": 3,
-    "coaching": "A Kanban pull signal authorizes replenishment only upon real consumption, preventing excess stock buildup."
+    "answer": 1,
+    "coaching": "Lower inventory turnover means stock sits longer before selling or shipping."
   },
   {
     "id": "SCM215-F-MCQ-043",
@@ -2518,38 +2513,38 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 1",
+    "unit": "Unit 11",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Promising \"lowest price in Saudi plus instant air delivery\" violates which core rule?",
+    "stem": "Which three pillars form the Triple Bottom Line in ESG planning?",
     "options": [
-      "Cycle count",
-      "5S sustain",
-      "Strategic fit",
-      "SCOR return"
+      "Speed, price, volume",
+      "Air, sea, road",
+      "People, planet, profit",
+      "Plan, make, return"
     ],
     "answer": 2,
-    "coaching": "Strategic fit requires your cost and speed design to match one realistic customer promise without contradiction."
+    "coaching": "The Triple Bottom Line balances social, environmental, and financial impact."
   },
   {
     "id": "SCM215-F-MCQ-052",
     "exam": "Final",
     "type": "MCQ",
     "marks": 1,
-    "unit": "Unit 4",
+    "unit": "Unit 11",
     "page": "",
     "clo": "CLO",
     "inference": "L1",
-    "stem": "Which 5S step uses daily habit checks to keep a warehouse tidy over the long term?",
+    "stem": "Which warehouse upgrade lowers both carbon output and power bills?",
     "options": [
-      "Sort",
-      "Sustain",
-      "Shine",
-      "Set up"
+      "Open bay doors wide",
+      "Idle diesel vans",
+      "Run extra shift lights",
+      "Solar roofs and LEDs"
     ],
-    "answer": 1,
-    "coaching": "Sustain turns sorting, setting, and shining into a permanent daily habit backed by brief team audits."
+    "answer": 3,
+    "coaching": "Solar panels and LED lighting reduce electricity cost and carbon emissions."
   },
   {
     "id": "SCM215-F-MCQ-053",
@@ -2708,30 +2703,41 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "SAQ",
     "marks": 2,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R01) Write 1 short takeaway line each for: SCOR, SRM vs. CRM, Power/Interest, and Total Landed Cost.",
+    "stem": "(Unit 12) Compare an Efficient (Lean) supply chain and a Responsive (Agile) supply chain using one Saudi product example for each.",
     "options": [],
     "answer": null,
-    "modelAnswer": "SCOR runs P-S-M-D-R with two-way info. SRM aligns key vendors; CRM retains buyers. Tailor updates via Power/Interest. Always compare Total Landed Cost (price+freight+duty+ins).",
-    "coaching": "Use key words: SCOR, SRM, CRM, stakeholder, landed cost"
+    "modelAnswer": "An efficient chain lowers cost for steady items like bottled water, while a responsive chain prioritizes speed for seasonal Ramadan gifts.",
+    "coaching": "Use key words: SCOR, SRM, CRM, stakeholder, landed cost",
+    "keywords": [
+      "efficient",
+      "responsive",
+      "cost",
+      "speed"
+    ]
   },
   {
     "id": "SCM215-F-WR-002",
     "exam": "Final",
     "type": "SAQ",
     "marks": 2,
-    "unit": "Unit 4",
+    "unit": "Unit 12",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R02) Write 1 sharp Midterm line each for: 1 vs 3 hubs, 3PL overflow, ABC 80/20, Overproduction, and 5S Sustain.",
+    "stem": "(Unit 12) Explain Strategic Fit in 2 short sentences and give one KPI that proves your design matches your customer promise.",
     "options": [],
     "answer": null,
-    "modelAnswer": "1 hub pools safety stock; 3 hubs speed delivery. Use 3PL overflow for peaks. Focus cycle counts on Class A (80% value). Kill Overproduction with Kanban pull; lock 5S via Sustain audits.",
-    "coaching": "Use key words: 3PL, risk pooling, ABC, TIMWOODS, kanban, 5S"
+    "modelAnswer": "Strategic fit aligns supply chain design with what customers value most. A fast-delivery promise uses OTIF or lead time to prove success.",
+    "coaching": "Use key words: 3PL, risk pooling, ABC, TIMWOODS, kanban, 5S",
+    "keywords": [
+      "strategic fit",
+      "customer",
+      "kpi"
+    ]
   },
   {
     "id": "SCM215-F-WR-003",
@@ -2858,74 +2864,100 @@ export const PRACTICE_150Q = [
     "exam": "Final",
     "type": "LAQ",
     "marks": 5,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R01) SRM vs. CRM — pick 1 metric for each.",
+    "stem": "(Unit 12) Why does promising lowest price plus same-day air delivery break strategic fit?",
     "options": [],
     "answer": null,
-    "modelAnswer": "SRM = Vendor OTIF; CRM = Repeat Retention / Fill Rate.",
-    "coaching": "Redirect: Buy side vs. sell side!"
+    "modelAnswer": "Same-day air freight is expensive, so it conflicts with a low-cost efficient supply chain design.",
+    "coaching": "Redirect: Buy side vs. sell side!",
+    "keywords": [
+      "trade-off",
+      "cost",
+      "speed"
+    ]
   },
   {
     "id": "SCM215-F-WR-012",
     "exam": "Final",
     "type": "LAQ",
     "marks": 5,
-    "unit": "Unit 1",
+    "unit": "Unit 12",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R01) What if you ignore High-Power regulators?",
+    "stem": "(Unit 12) Name 2 ways a Saudi hub aligns its strategy with Vision 2030.",
     "options": [],
     "answer": null,
-    "modelAnswer": "Delayed permits stall launch.",
-    "coaching": "Redirect: Manage Closely!"
+    "modelAnswer": "Use digital tracking systems to speed trade clearance and add solar or electric fleets to cut emissions.",
+    "coaching": "Redirect: Manage Closely!",
+    "keywords": [
+      "vision 2030",
+      "digital",
+      "green"
+    ]
   },
   {
     "id": "SCM215-F-WR-013",
     "exam": "Final",
     "type": "LAQ",
     "marks": 5,
-    "unit": "Unit 1",
+    "unit": "Unit 8",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R01) Fix: \"All 3 flows move forward only.\"",
+    "stem": "(Unit 8) State one job of ERP, one job of WMS, and one job of TMS.",
     "options": [],
     "answer": null,
-    "modelAnswer": "Goods forward, Cash back, Info BOTH ways.",
-    "coaching": "Redirect: Trace order click!"
+    "modelAnswer": "ERP manages orders and finance, WMS runs warehouse bins and picking, and TMS plans freight routes and carriers.",
+    "coaching": "Redirect: Trace order click!",
+    "keywords": [
+      "erp",
+      "wms",
+      "tms"
+    ]
   },
   {
     "id": "SCM215-F-WR-014",
     "exam": "Final",
     "type": "LAQ",
     "marks": 5,
-    "unit": "Unit 1",
+    "unit": "Unit 9",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R01) Name 1 Saudi export advantage.",
+    "stem": "(Unit 9) If Fill Rate is 98% but Cost-to-Serve doubles, what trade-off happened?",
     "options": [],
     "answer": null,
-    "modelAnswer": "Petrochemicals/dates + 3-continent sea crossroads.",
-    "coaching": "Redirect: Vision 2030!"
+    "modelAnswer": "Service stayed high, but rush shipping or excess buffer stock drove operating cost too high.",
+    "coaching": "Redirect: Vision 2030!",
+    "keywords": [
+      "fill rate",
+      "cost-to-serve",
+      "stock"
+    ]
   },
   {
     "id": "SCM215-F-WR-015",
     "exam": "Final",
     "type": "LAQ",
     "marks": 5,
-    "unit": "Unit 4",
+    "unit": "Unit 11",
     "page": "",
     "clo": "",
     "inference": "L2",
-    "stem": "(R02) Public vs. 3PL — when pick 3PL?",
+    "stem": "(Unit 11) Give 1 practical ESG action for a Jeddah warehouse under People, Planet, and Profit.",
     "options": [],
     "answer": null,
-    "modelAnswer": "Need WMS tech, labor & SLA — not just empty floor.",
-    "coaching": "Redirect: Space vs. full service!"
+    "modelAnswer": "Train staff on safe lifting (People), switch to LED and solar power (Planet), and cut damaged returns to save money (Profit).",
+    "coaching": "Redirect: Space vs. full service!",
+    "keywords": [
+      "people",
+      "planet",
+      "profit"
+    ]
   }
 ];
+
