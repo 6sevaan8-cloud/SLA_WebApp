@@ -8617,7 +8617,7 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:51",
-          "title": "English for Emails: Cc and Bcc explained Open on YouTube: youtu.be/ZnSfEklf",
+          "title": "English for Emails: Cc and Bcc Explained",
           "youtubeId": "ZnSfEklfo34"
         },
         {
@@ -8658,65 +8658,119 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
           "items": [
             {
-              "prompt": "Build a correct S13 sentence:",
+              "prompt": "Build a warm reception greeting:",
               "words": [
-                "She",
-                "is",
+                "Good",
+                "morning!",
+                "Do",
+                "you",
+                "have",
+                "an",
+                "appointment?"
+              ],
+              "answer": "Good morning! Do you have an appointment?"
+            },
+            {
+              "prompt": "Build a required badge rule:",
+              "words": [
+                "All",
+                "visitors",
+                "must",
+                "wear",
                 "a",
-                "safety",
-                "officer",
-                "at",
-                "Jeddah",
-                "Port."
+                "green",
+                "badge."
               ],
-              "answer": "She is a safety officer at Jeddah Port."
+              "answer": "All visitors must wear a green badge."
             },
             {
-              "prompt": "Build a correct S13 sentence:",
+              "prompt": "Build an optional parking rule:",
               "words": [
-                "Our",
-                "team",
-                "has",
-                "completed",
-                "all",
-                "morning",
-                "checks."
+                "You",
+                "do",
+                "not",
+                "have",
+                "to",
+                "pay",
+                "parking."
               ],
-              "answer": "Our team has completed all morning checks."
+              "answer": "You do not have to pay parking."
             },
             {
-              "prompt": "Build a correct S13 sentence:",
+              "prompt": "Build a polite indirect question:",
               "words": [
                 "Could",
                 "you",
                 "tell",
                 "me",
                 "where",
-                "the",
-                "gate",
+                "Room",
+                "2B",
                 "is?"
               ],
-              "answer": "Could you tell me where the gate is?"
+              "answer": "Could you tell me where Room 2B is?"
             },
             {
-              "prompt": "Build a correct S13 sentence:",
+              "prompt": "Build a question about an email:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "Do",
+                "you",
+                "know",
+                "if",
+                "he",
+                "got",
+                "my",
+                "email?"
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "Do you know if he got my email?"
+            },
+            {
+              "prompt": "Build a front-desk check-in line:",
+              "words": [
+                "Please",
+                "sign",
+                "the",
+                "desk",
+                "log",
+                "and",
+                "wait",
+                "here."
+              ],
+              "answer": "Please sign the desk log and wait here."
+            },
+            {
+              "prompt": "Build a short visitor email line:",
+              "words": [
+                "Please",
+                "show",
+                "your",
+                "ID",
+                "card",
+                "at",
+                "Gate",
+                "1."
+              ],
+              "answer": "Please show your ID card at Gate 1."
+            },
+            {
+              "prompt": "Build a polite email closing:",
+              "words": [
+                "Thank",
+                "you",
+                "for",
+                "your",
+                "visit.",
+                "Best",
+                "regards."
+              ],
+              "answer": "Thank you for your visit. Best regards."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S13 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 reception & email checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -8731,8 +8785,8 @@ export const CURRICULUM = {
           {
             "label": "2. A guest from Dammam asks politely for Room 2B at reception.",
             "opts": [
-              "Where is Room 2B now?",
-              "Tell me where is 2B.",
+              "Tell me where is Room 2B.",
+              "Where is Room 2B located?",
               "Do you know where 2B is?"
             ],
             "best": 2
@@ -8741,18 +8795,45 @@ export const CURRICULUM = {
             "label": "3. Which closing fits a polite 3-part email to a visiting supplier?",
             "opts": [
               "Best regards,",
-              "See you later",
+              "See you soon!",
               "Send it fast!"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Visitor parking is completely free at Gate C.",
+            "opts": [
+              "You must not pay fees.",
+              "You don't have to pay.",
+              "You must pay the fees."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which greeting welcomes a visitor at the reception desk?",
+            "opts": [
+              "Wait over there now.",
+              "Why are you so late?",
+              "How may I help you?"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Choose the polite indirect question for the Wi-Fi code:",
+            "opts": [
+              "Do you know the code?",
+              "Tell me the code now.",
+              "Give me the code now."
             ],
             "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Reception rules and emails are crisp for Jeddah Islamic Port.",
-        "trapNote": "Re-check mandatory 'must' rules and statement order in polite questions."
+        "goodOutcome": "6/6 right! Reception greetings, entry rules, indirect questions & emails are crisp for Jeddah Islamic Port.",
+        "trapNote": "Re-check mandatory 'must' vs optional 'don't have to' and statement order in polite questions."
       },
       "liveJigsaw": {
         "title": "Front-Desk Visitor Check-In & Meeting Handover",
-        "mission": "Partner A checks the guest in and explains 2 entry rules; Partner B asks.",
+        "mission": "Partner A checks the guest in and explains 2 entry rules; Partner B asks 2 polite indirect questions about Room 2B and parking.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about warm desk greeting?",
@@ -8771,7 +8852,7 @@ export const CURRICULUM = {
               "Mandatory rule: every guest must show a national ID or Iqama and wear a green visitor badge.",
               "Optional rule: guests do not have to pay for visitor parking at Gate C."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Good morning! Do you have an appointment with Mr. Faisal today?",
             "verifyPrompt": "A supplier arrives at the Riyadh reception desk for a ten-o'clock meeting. What do you say?",
             "verifyOptions": [
               "Stand behind that yellow door.",
@@ -8781,8 +8862,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — معمل الاستقبال والبريد المهني (مراجعة الوحدتين 1 و 2)",
-            "stretchTrap": "Use 'Could you tell me where the meeting room is?' — always keep Subject + Verb order with zero do/does/did.",
-            "stretchAns": "Plural subject 'vans' with an ongoing '-ing' verb ('entering right now') requires 'are'."
+            "stretchTrap": "Fix this reception desk question: 'Do you know where does Mr. Faisal work?'",
+            "stretchAns": "Drop 'does' and keep statement order: 'Do you know where Mr. Faisal works?'"
           },
           {
             "key": "role_b",
@@ -8794,7 +8875,7 @@ export const CURRICULUM = {
               "You need to ask politely where the meeting room is and whether visitor parking is free.",
               "You already sent the delivery list by email yesterday and want to confirm Mr. Faisal received it."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Good morning! Could you tell me where Conference Room 2B is?",
             "verifyPrompt": "No visitor is allowed inside the battery room without steel boots. Which sentence states this?",
             "verifyOptions": [
               "Visitors do not enter often.",
@@ -9023,28 +9104,28 @@ export const CURRICULUM = {
       ],
       "halfSentences": [
         [
-          "Look at the dispatch screen! Three cargo...",
-          "...vans are entering Gate B right now."
+          "Good morning! Do you have an...",
+          "...appointment with Mr. Faisal today?"
         ],
         [
-          "Every morning before six, all forklifts...",
-          "...are inspected by the shift mechanic."
+          "All visitors must sign the log...",
+          "...and wear a green visitor badge."
         ],
         [
-          "Does the new warehouse trainee...",
-          "...speak fluent English during phone calls?"
+          "Visitor parking at Gate C is free, so...",
+          "...you do not have to pay today."
         ],
         [
-          "Our supervisor did not approve overtime...",
-          "...hours yesterday because the shipment arrived early."
+          "Could you tell me where Conference...",
+          "...Room 2B is on the second floor?"
         ],
         [
-          "Wait—I do want to join the...",
-          "...speaking team, even though I look nervous!"
+          "Do you know if Mr. Faisal has...",
+          "...received my project email yet?"
         ],
         [
-          "Every trainee must show an official SLA...",
-          "...ID badge to enter the testing hall."
+          "Dear Mr. Tariq, thank you for your...",
+          "...visit tomorrow. Best regards."
         ]
       ],
       "bingoPrompts": [
