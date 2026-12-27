@@ -3282,7 +3282,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "Test 100 Fast Orders in Riyadh",
-        "brief": "Match Computer Vision, Demand Forecasting, and Route Optimization to busy city orders.",
+        "brief": "Match Computer Vision, Demand Forecasting, Route AI, and Chatbots to busy city orders.",
         "baselineLabel": "Old Manual Way: 11% broken boxes • High fuel cost",
         "controls": [
           {
@@ -3311,6 +3311,33 @@ export const CURRICULUM = {
               "Route AI with live traffic"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Glare on Laptop Box",
+            "opts": [
+              "Scrap box automatically",
+              "Hold for human check",
+              "Delete camera snapshot"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. 2:00 AM Tracking Calls",
+            "opts": [
+              "Live highway route app",
+              "Parcel damage camera",
+              "Order status chatbot"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Supplier Slip Warning",
+            "opts": [
+              "AI supplier risk score",
+              "Paper gate sign-in log",
+              "Annual warehouse audit"
+            ],
+            "best": 0
           }
         ],
         "trapNote": "Watch out: Shiny tape can trick cameras—always let a worker check flagged boxes before trashing them!",
@@ -3321,9 +3348,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch a 3-row table on paper: [Headache] → [Right AI Tool] → [Measurable Win].",
         "phrases": [
-          "To stop empty shelves before Eid, we should use [state your specific workplace choice].",
-          "For cracked cartons on the fast belt, the best tool is [state your specific workplace choice].",
-          "Workers still stay in control by [state your specific workplace choice]."
+          "To stop empty shelves before Eid, we should use ___.",
+          "For cracked cartons on the fast belt, the best tool is ___.",
+          "Workers still stay in control by ___."
         ],
         "gapSummary": "Matched Demand Forecasting to Eid stock, Route AI to diesel savings, and Vision Cameras to belt quality checks.",
         "resolutionPoints": [
@@ -3425,48 +3452,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "How does AI demand forecasting help a Saudi beverage warehouse prepare for summer heat?",
+          "stem": "How does AI demand forecasting help a Saudi drink warehouse prepare for summer heat?",
           "options": [
-            "It turns off cold-room cooling units early",
-            "It predicts higher drink sales before shortages",
-            "It deletes old customer invoices every night",
-            "It hides empty shelf warnings from managers"
-          ],
-          "ans": 1,
-          "rationale": "Accurate forecasting warns planners early so stock rises before summer heat spikes orders."
-        },
-        {
-          "stem": "A courier fleet spends too much on diesel because vans sit in ring-road traffic daily. Which AI tool fixes this?",
-          "options": [
-            "A virtual digital twin",
-            "An unchecked raw table",
-            "Live AI route planning",
-            "An unstructured voice log"
-          ],
-          "ans": 2,
-          "rationale": "Dynamic route optimization reroutes vans around traffic jams to cut fuel and late arrivals."
-        },
-        {
-          "stem": "Tired night-shift inspectors keep missing torn labels on fast-moving cartons. Which AI tool solves this cleanly?",
-          "options": [
-            "Sending weekly email surveys",
-            "Single Boolean True-False switches",
-            "Hiring fewer delivery drivers",
-            "Installing computer vision cameras"
-          ],
-          "ans": 3,
-          "rationale": "Computer vision cameras scan every box accurately at high belt speed without getting tired."
-        },
-        {
-          "stem": "A buyer wants fewer angry parcel calls at midnight AND faster backup options when a supplier fails. Pick the right pair.",
-          "options": [
-            "Order chatbots plus AI risk scoring",
-            "Manual checks on fast pack lines",
-            "Manual phone lines plus late repairs",
-            "Locked loading doors plus blank sheets"
+            "Predicts higher sales early",
+            "Answers parcel status chats",
+            "Reroutes vans around traffic",
+            "Flags torn cartons on belts"
           ],
           "ans": 0,
-          "rationale": "Chatbots handle 24/7 parcel status questions while AI scoring flags risky suppliers early."
+          "rationale": "Demand forecasting warns planners before summer spikes so stock rises in time to avoid empty shelves."
+        },
+        {
+          "stem": "A courier fleet burns extra diesel sitting in Riyadh ring-road traffic daily. Which AI tool helps most?",
+          "options": [
+            "Monthly demand forecasting",
+            "Overhead vision inspection",
+            "Customer tracking chatbot",
+            "Live AI route optimization"
+          ],
+          "ans": 3,
+          "rationale": "Live route optimization steers vans around jams to save fuel and reduce late drops."
+        },
+        {
+          "stem": "Tired night-shift inspectors miss torn labels on fast cartons. Which AI tool solves this?",
+          "options": [
+            "Predictive lead-time logs",
+            "Dynamic traffic rerouting",
+            "Computer vision cameras",
+            "Automated order chatbots"
+          ],
+          "ans": 2,
+          "rationale": "Computer vision cameras inspect every moving box accurately at full belt speed without fatigue."
+        },
+        {
+          "stem": "A buyer wants fewer midnight parcel calls AND early warnings when a supplier slips. Pick the best pair.",
+          "options": [
+            "Digital twin and PDF archive",
+            "Chatbot and risk scoring",
+            "Route optimizer and RFID gate",
+            "Vision camera and barcode gun"
+          ],
+          "ans": 1,
+          "rationale": "Chatbots answer 24/7 parcel queries while AI risk scoring flags late suppliers early."
         }
       ],
       "deliverable": {
@@ -3642,7 +3669,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slide 22",
         "ARENA": "Slides 23–25"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain 3 inputs AI Demand Forecasting needs before Ramadan.",
+          "clue": "Listen for: past sales, holidays/seasons, weather, or trends."
+        },
+        {
+          "q": "Describe how Route Optimization saves diesel in Riyadh traffic.",
+          "clue": "Check they mention live traffic/crash rerouting."
+        },
+        {
+          "q": "Give 1 reason why workers must check boxes flagged by Vision AI.",
+          "clue": "Listen for tape glare or shadows causing false alarms."
+        },
+        {
+          "q": "Explain how 24/7 chatbots and risk scoring help customer teams.",
+          "clue": "Chatbots answer status; risk scoring warns of late suppliers."
+        }
+      ],
+      "halfSentences": [
+        [
+          "AI Demand Forecasting combines...",
+          "...past sales, holidays, weather, and trends."
+        ],
+        [
+          "Dynamic Route Optimization steers...",
+          "...delivery vans around live traffic jams."
+        ],
+        [
+          "Computer Vision cameras spot...",
+          "...cracked cartons at full belt speed."
+        ],
+        [
+          "Because shiny tape tricks cameras...",
+          "...staff check flagged boxes before scrapping."
+        ],
+        [
+          "A 24/7 order status chatbot...",
+          "...answers routine midnight tracking questions."
+        ],
+        [
+          "AI supplier risk scoring flags...",
+          "...late vendors early before shelves empty."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows 3 inputs for Demand Forecasting.",
+        "Find someone who can explain how Route AI cuts fuel bills.",
+        "Find someone who knows why tape glare tricks Vision cameras.",
+        "Find someone who can contrast AGVs vs. AMRs on a floor.",
+        "Find someone who knows what a 24/7 tracking chatbot handles.",
+        "Find someone who can explain supplier risk scoring aloud."
+      ]
     },
     {
       "index": 4,
