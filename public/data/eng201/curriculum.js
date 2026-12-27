@@ -4916,20 +4916,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:20",
-          "title": "L07 Video #1",
+          "title": "Comparing Air, Sea, Road & Rail Freight",
           "youtubeId": "KElw8P5cvls"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:25",
-          "title": "L07 Video #2",
+          "title": "Comparative & Superlative Adjectives",
           "youtubeId": "AUSAHPcjR9o"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نقارن بين وسائل النقل الأربعة (الجوي Air، البحري Sea، البري Road، والسكك الحديدية Rail) من حيث السرعة والتكلفة والمرونة.",
-        "points": []
+        "points": [
+          "الصفات القصيرة (مقطع واحد): [Adj]-er + than للمقارنة، و the + [Adj]-est للتفضيل.",
+          "الصفات الطويلة (مقطعين أو أكثر): more + [Adj] + than، و the most + [Adj].",
+          "الصفات الشاذة: good → better → the best، و bad → worse → the worst.",
+          "قالب اقتراح وسيلة النقل: ...We should ship by [Mode] because it is [Comparative]."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L07 — Technical Terminology & formal tone Blueprint",
@@ -4961,36 +4966,51 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "[Adj]-er + than • the + [Adj]-est — e.g. Planes are faster than ships. Air is the fastest mode.",
+              "text": "Planes are faster than ships for urgent vaccines.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct one-syllable comparative \"-er + than\"."
             },
             {
-              "text": "more + [Adj] + than • the most + [Adj] — e.g. Air cargo is more expensive than sea freight.",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Sea freight is more cheaper from air cargo.",
+              "bin": 1,
+              "why": "Never use \"more\" + \"-er\" or \"from\" — say \"cheaper than\"."
             },
             {
-              "text": "good -> better -> the best • bad -> worse -> the worst — e.g. Road haulage is better than rail ",
+              "text": "Air cargo is more expensive than sea freight.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct multi-syllable comparative \"more + adj + than\"."
             },
             {
-              "text": "We should ship by [Mode] because it is [Comparative]... — e.g. We should ship by rail because i",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Trucks are more gooder than ships for local drops.",
+              "bin": 1,
+              "why": "Irregular comparative of \"good\" is \"better\", never \"more gooder\"."
             },
             {
-              "text": "[Adj]-er + than • the + [Adj]-est — e.g. Planes are faster than ships. Air is the fastest mode.",
+              "text": "Road haulage is better than rail for doorstep drops.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Accurate irregular comparative \"better than\"."
+            },
+            {
+              "text": "Air transport is fastest mode for urgent medicine.",
+              "bin": 1,
+              "why": "Superlatives need \"the\": \"the fastest mode\"."
+            },
+            {
+              "text": "We should ship by rail because it is cheaper than road.",
+              "bin": 0,
+              "why": "Strong mode pitch frame with clear comparative."
+            },
+            {
+              "text": "Trucks are the most flexiblest option in Saudi cities.",
+              "bin": 1,
+              "why": "Never mix \"most\" + \"-est\" — say \"the most flexible\"."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L07 Transport Mode Comparison",
-        "brief": "Choose the accurate comparative, irregular form, or mode pitch frame.",
+        "brief": "Choose the accurate comparative, irregular form, or mode pitch frame for each of the 6 mode-comparison tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -5019,19 +5039,46 @@ export const CURRICULUM = {
               "Road is better than rail."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Superlative form: Pick the clearest sentence for air cargo price.",
+            "opts": [
+              "Air is the most expensive.",
+              "Air is most expensivest.",
+              "Air is more expensive all."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Action verb: Group several small orders into one shared truck.",
+            "opts": [
+              "Separate small box loads.",
+              "Consolidate small orders.",
+              "Discard extra box orders."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Best mode: Pick the cheapest mode for heavy non-urgent tiles.",
+            "opts": [
+              "Express cargo jet flight.",
+              "Private courier van trip.",
+              "Maritime ocean sea ship."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You used -er, more + adj, and better/worse accurately for modes.",
-        "trapNote": "Check the red box — never mix 'more' with '-er', and watch irregular 'better'."
+        "goodOutcome": "6/6 right! You used -er, more + adj, better/best, and mode choices accurately.",
+        "trapNote": "Check the red box — never mix \"more\" with \"-er\", and watch irregular \"better\"."
       },
       "liveJigsaw": {
         "title": "Defending Your Route & Mode Choice",
-        "mission": "Resolve the live logistics scenario (Transport Mode Shark-Tank: Defending Your Route & Mode Choice).",
+        "mission": "Pitch Air + Road for urgent electronics and Sea + Rail for heavy tiles using 2 comparatives and 1 superlative, then agree on 1 mode.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Riyadh Fulfillment Hub: we use 🟢 short adj.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "For urgent electronics, air freight is faster and safer than sea.",
+          "For heavy non-urgent tiles, sea freight is much cheaper than air.",
+          "We should ship by rail because it is cleaner than road haulage."
         ],
         "gapSummary": "Best team plan: Compare cost and speed, then defend one best mode.",
         "roles": [
@@ -5048,15 +5095,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "Which transport mode moves hundreds of heavy steel containers across oceans at low cost?",
             "verifyOptions": [
-              "Express urban bike courier",
-              "Helicopter rooftop air shuttle",
-              "Subway commuter rail car",
-              "International maritime sea freight"
+              "Express urban bike drop",
+              "Cargo helicopter flight",
+              "Local city subway train",
+              "Ocean vessel sea freight"
             ],
             "verifyAns": 3,
             "arHint": "نقارن بين وسائل النقل الأربعة (الجوي Air، البحري Sea، البري Road، والسكك الحديدية Rail) من حيث السرعة والتكلفة والمرونة.",
-            "stretchTrap": "good -> better -> the best • bad -> worse -> the worst — e.g. Road haulage is better than rail for doorstep drops.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "stretchTrap": "When should a planner pick air freight even though it is the most expensive mode?",
+            "stretchAns": "Choose air freight when speed and cargo safety matter more than unit shipping cost."
           },
           {
             "key": "role_b",
@@ -5071,10 +5118,10 @@ export const CURRICULUM = {
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
             "verifyPrompt": "Which action verb means combining several small shop orders into one larger shipment?",
             "verifyOptions": [
-              "combine smaller cargo batches",
-              "Abandon broken wooden crates",
-              "Overcharge loyal local buyers",
-              "Misplace printed customs forms"
+              "Combine smaller loads",
+              "Unload damaged crates",
+              "Reject urgent clients",
+              "Cancel printed passes"
             ],
             "verifyAns": 0,
             "arHint": "نقارن بين وسائل النقل الأربعة (الجوي Air، البحري Sea، البري Road، والسكك الحديدية Rail) من حيث السرعة والتكلفة والمرونة.",
@@ -5093,10 +5140,10 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "What raised warehouse platform aligns directly with truck beds for smooth pallet movement?",
             "verifyOptions": [
-              "A rooftop solar panel",
-              "An elevated loading dock",
-              "A manager glass office",
-              "A basement server rack"
+              "A flat floor pallet",
+              "A raised loading dock",
+              "A sloped steel ramp",
+              "A rubber dock bumper"
             ],
             "verifyAns": 1,
             "arHint": "نقارن بين وسائل النقل الأربعة (الجوي Air، البحري Sea، البري Road، والسكك الحديدية Rail) من حيث السرعة والتكلفة والمرونة.",
@@ -5115,10 +5162,10 @@ export const CURRICULUM = {
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
             "verifyPrompt": "What inclined metal plate bridges a height gap between ground level and a van?",
             "verifyOptions": [
-              "A barcode label printer",
-              "A digital twin screen",
-              "A financial audit sheet",
-              "A sloped loading ramp"
+              "A barcode SKU tag",
+              "A dock door lock",
+              "A steel pallet rack",
+              "A sloped load ramp"
             ],
             "verifyAns": 3,
             "arHint": "نقارن بين وسائل النقل الأربعة (الجوي Air، البحري Sea، البري Road، والسكك الحديدية Rail) من حيث السرعة والتكلفة والمرونة.",
@@ -5140,9 +5187,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word transport recommendation for urgent vaccines covering: [1] comparing air cargo speed against sea freight, [2] acknowledging higher cost, and [3] using refrigerated road vans for final delivery.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Compare air cargo speed vs. slow sea freight.",
+          "Acknowledge higher air cost using a superlative.",
+          "Include refrigerated road vans; 30–40 words."
         ],
         "keywords": "faster / cheaper than, the most flexible, consolidate & route, speed vs. cost",
         "modelAnswer": "Because chilled vaccines expire quickly, air freight is faster and safer than slow ocean shipping. Although air cargo is the most expensive transport option, refrigerated road vans will deliver the consignment directly to clinics.",
@@ -5150,9 +5197,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Air speed vs. sea freight compared accurately.",
+          "Higher cost stated with \"the most expensive\".",
+          "Refrigerated road vans included; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -5279,55 +5326,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟢 Short Adj\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Compare two Riyadh Fulfillment Hub modes using a Short Adjective (-er / -est).",
+          "clue": "Listen and make sure there is no \"more\" before \"-er\"."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🔵 Long Adj\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Compare cost or flexibility using a Long Adjective (more / the most).",
+          "clue": "Use \"more + adj + than\" or \"the most + adj\"."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟠 Irregular Champions\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Compare two delivery options using Irregular Forms (better / worse / the best).",
+          "clue": "Watch out for \"gooder\" — always use \"better\" or \"the best\"."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟣 Mode Pitch\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Defend one transport mode using the Mode Pitch Frame (\"We should ship by...\").",
+          "clue": "State the mode and give one comparative reason."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Planes are faster than ships...",
+          "...for urgent chilled medical cargo."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Air cargo is more expensive...",
+          "...than slow ocean container shipping."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Road haulage is better than rail...",
+          "...for direct door-to-door shop drops."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "SAR freight rail is greener...",
+          "...and cheaper than 300 highway trucks."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "We consolidate small retail orders...",
+          "...into one shared trailer to cut cost."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "A raised loading dock aligns...",
+          "...smoothly with truck trailer floors."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L07 example aloud.",
-        "Find someone who knows 2 technical words from L07.",
-        "Find someone who can write a 1-line Riyadh Fulfillment Hub update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can compare air and sea using \"faster than\".",
+        "Find someone who knows the irregular forms of \"good\" and \"bad\".",
+        "Find someone who can explain what \"consolidate\" means simply.",
+        "Find someone who can say a superlative with \"the most flexible\".",
+        "Find someone who knows the difference between a dock and a ramp.",
+        "Find someone who prefers rail over road for heavy bulk cargo."
       ]
     },
     {
