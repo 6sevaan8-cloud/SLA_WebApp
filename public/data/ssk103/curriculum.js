@@ -8325,7 +8325,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغير عاجل وغير مهم (احذفه). وتقنية بومودورو (25 دقيقة تركيز + 5 دقائق راحة) تقضي على التسويف.",
-        "points": []
+        "points": [
+          "لصوص الوقت وتدقيق الوقت: تعدد المهام يخفض الدقة ويضيّع 30–40% من الوقت بسبب تبديل التركيز؛ سجّل مهامك 3 أيام لاكتشاف التسرب.",
+          "مصفوفة أيزنهاور (Q1–Q4) وتصنيف ABC: نفّذ المهام العاجلة والمهمة فوراً، وجدوِل المهام المهمة غير العاجلة قبل أن تتحول لأزمات.",
+          "تقنية بومودورو وحجز الوقت: اقفل الإشعارات واعمل 25 دقيقة بتركيز واحد ثم استرح 5 دقائق لكسر التسويف والمثالية الزائدة.",
+          "التفويض الذكي وفرز الأولويات: فوّض المهام الروتينية الواضحة وناقش أولوياتك بشفافية مع مشرفك بدلاً من الصمت أو التأخير."
+        ],
+        "activityTip": "في هذه الحصة (60 دقيقة): ابدأ بالاستماع واختيار الأولويات في الخطوة 1، ثم أكمل 6 أسئلة في الخطوة 2، وتدرّب على ترتيب الأولويات مع المشرف في الخطوة 3، واكتب خطة إدارة الوقت (30–40 كلمة) في الخطوة 4، ثم شارك في المسابقة."
       },
       "stage1": {
         "blueprintTitle": "L11 Key Ideas Blueprint",
@@ -8401,34 +8407,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+            "label": "1. Why does switching fast between chats, emails, and a customs manifest hurt daily output?",
             "opts": [
-              "Setting clear work-life limits.",
-              "Checking work chats late to stay alert.",
-              "Doing small tasks now to skip big ones."
+              "Reloading focus wastes time.",
+              "Single-tasking slows down work.",
+              "Quiet blocks block urgent news."
             ],
             "best": 0
           },
           {
-            "label": "2. Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+            "label": "2. Logging every 30-minute block for three workdays to spot hidden distractions is which tool?",
             "opts": [
-              "Single-tasking wastes memory and slows every brain.",
-              "Fragmented attention increases errors.",
-              "Focused sprints prevent tasks from ever finishing."
+              "A Gantt bar chart for dates.",
+              "A time audit of real work.",
+              "A SWOT table for team risks."
             ],
             "best": 1
           },
           {
-            "label": "3. Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+            "label": "3. Where does next quarter's preventive safety training plan belong on the Eisenhower Matrix?",
             "opts": [
-              "Spreading toxic gossip to undermine team leaders.",
-              "Anchoring decisions on emotional rumors alone.",
-              "Seeking social support for perspective and advice."
+              "Drop: low value, not urgent.",
+              "Do now: urgent daily crisis.",
+              "Schedule: key, not urgent."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Routine badge printing arrives right before a noon deadline. Which matrix move fits best?",
+            "opts": [
+              "Do it ahead of customs work.",
+              "Delegate to a trained clerk.",
+              "Delete it with zero follow-up."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which Pomodoro routine best breaks perfectionist delay on a large freight report?",
+            "opts": [
+              "Switch five tabs each minute.",
+              "Work four hours with no pause.",
+              "Sprint 25 mins, rest 5 mins."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. When urgent tasks pile up before 12:00 PM, what shows strong leadership triage?",
+            "opts": [
+              "Confirm Priority A with lead.",
+              "Stay silent and miss cutoffs.",
+              "Multitask all alerts together."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -8453,15 +8486,15 @@ export const CURRICULUM = {
               "Start Like This: \"I want both tasks done well. Right now, the 12:00 customs list is Box 1.\""
             ],
             "spokenStarter": "The customs list is due at 12:00. Can I file later today?",
-            "verifyPrompt": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
+            "verifyPrompt": "A live cold-chain alarm threatens medicine leaving Jeddah in one hour. Which Eisenhower box is this?",
             "verifyOptions": [
-              "Checking work chats late to stay alert.",
-              "Setting clear work-life limits to rest well.",
-              "Doing small tasks now to skip big ones.",
-              "Sharing team news through short daily notes."
+              "Drop: neither urgent nor key.",
+              "Do now: urgent and high impact.",
+              "Delegate: low value for leads.",
+              "Schedule: next month plan slot."
             ],
             "verifyAns": 1,
-            "arHint": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغ",
+            "arHint": "دور المنسّق (أ): طلب منك المشرف ترتيب ملفات قديمة وقت ذروة الجمارك الساعة 12:00؛ فرّق الأولويات بلباقة واقترح وقتاً مناسباً.",
             "stretchTrap": "What mistake happens if teams skip Smart Time Management, Obstacles, Eisenhower Matrix & Pomodoro?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -8476,15 +8509,15 @@ export const CURRICULUM = {
               "Start Like This: \"Thank you for sorting tasks clearly instead of rushing both jobs at once.\""
             ],
             "spokenStarter": "Good sorting! Let us check the customs list again at 11:45.",
-            "verifyPrompt": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+            "verifyPrompt": "Why does frequent multitasking across chats and spreadsheets increase shift mistakes?",
             "verifyOptions": [
-              "Single-tasking wastes memory and slows every brain.",
-              "Focused sprints prevent tasks from ever finishing.",
-              "Fragmented attention increases errors and cognitive overload.",
-              "Clear priorities remove useful adrenaline from work."
+              "Single focus slows down teams.",
+              "Checklists hide urgent alerts.",
+              "Split attention causes errors.",
+              "Breaks remove useful urgency."
             ],
             "verifyAns": 2,
-            "arHint": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغ",
+            "arHint": "دور المشرف (ب): أثنِ على تنبيه المنسّق المبكر للأولويات، وفوّض الأرشفة الروتينية لزميل آخر، وحدد موعد مراجعة الساعة 11:45.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -8499,15 +8532,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+            "verifyPrompt": "What is the best first fix when perfectionism makes a clerk freeze on a big report?",
             "verifyOptions": [
-              "Spreading toxic gossip to undermine team leaders.",
-              "Seeking social support for perspective and advice.",
-              "Anchoring decisions on emotional rumors alone.",
-              "Avoiding personal ownership through dishonest excuses."
+              "Wait quietly till next week.",
+              "Start a 25-min rough draft.",
+              "Open six chat windows fast.",
+              "Skip the draft and guess all."
             ],
             "verifyAns": 1,
-            "arHint": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغ",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس الحادي عشر (مصفوفة أيزنهاور، بومودورو، أو التفويض)، وساعد زميلك بلطف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -8524,13 +8557,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "What is the central goal of effective workplace time management?",
             "verifyOptions": [
-              "Prioritizing high-value work sustainably rather than rushing.",
-              "Multitasking four chat windows during safety checks.",
-              "Skipping sleep to answer low-priority midnight mail.",
-              "Cramming random tasks into every waking minute."
+              "Putting high-value work first.",
+              "Checking four chats at once.",
+              "Skipping sleep for late mail.",
+              "Packing errands into each hour."
             ],
             "verifyAns": 0,
-            "arHint": "مصفوفة أيزنهاور تقسّم المهام إلى أربعة مربعات: عاجل ومهم (نفّذ الآن)، مهم وغير عاجل (خطّط له)، عاجل وغير مهم (فوّضه)، وغ",
+            "arHint": "دور قائد الفريق: حافظ على استمرار النقاش الواضح لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -8594,9 +8627,9 @@ export const CURRICULUM = {
         "prompt": "A smart procurement clerk multitasks across chat alerts all day, procrastinates on complex tenders out of perfectionism, and misses 4:00 PM cutoffs. Write a 30–40 word time-management upgrade covering: (1) time audit & Eisenhower/ABC sorting, (2) muted Pomodoro blocks, and (3) chunking/delegation.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Time audit + Eisenhower / Priority A sorting",
+          "2. Muted single-task Pomodoro / time-blocks",
+          "3. Chunks drafts / delegates routine tasks"
         ],
         "keywords": "Quadrant 1 priority..., To protect accuracy..., Time-block until 11:30..., Delegate routine sorting...",
         "modelAnswer": "Run a three-day time audit and rank complex tenders as Priority A in the Eisenhower Matrix. Mute chat alerts during twenty-five-minute single-task Pomodoro blocks. Finally, chunk rough first drafts early and delegate routine requests.",
@@ -8604,9 +8637,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include a time audit and Eisenhower / Priority A sorting?",
+          "Did I add muted 25-minute Pomodoro sprints or focused time-blocks?",
+          "Did I chunk rough drafts or delegate routine tasks within 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -8717,47 +8750,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Name 1 task from your week for each box: Q1 Do Now, Q2 Schedule, Q3 Delegate, Q4 Drop.",
+          "clue": "Explain why your Q2 task deserves protected calendar time."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "What is your #1 time thief right now—chat pings, multitasking, or perfectionism?",
+          "clue": "Tell your partner 1 simple fix you will try tomorrow."
         },
         {
-          "q": "Act out a quick 20s Jeddah Dock Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20s priority-triage chat with your Jeddah Dock Team supervisor.",
+          "clue": "Protect the 12:00 customs manifest politely and offer a later time for filing."
         },
         {
-          "q": "Share 1 habit from Smart Time Management, Obstacles, Eisenhower you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 Pomodoro or time-audit habit from L11 you will practice this week.",
+          "clue": "Ask: 'What 25-minute block will you start with first?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When a cold-chain alarm hits right now...",
+          "...put it in Q1 (Do First) and mute chats."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "To prevent future crises before they start...",
+          "...schedule Q2 planning tasks on your calendar."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When routine urgent tasks interrupt your peak...",
+          "...delegate them clearly to a trained clerk."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When perfectionism freezes your first draft...",
+          "...run one 25-minute Pomodoro rough-draft sprint."
+        ],
+        [
+          "To uncover where your shift hours really go...",
+          "...log every 30-minute block for three days."
+        ],
+        [
+          "When two big deadlines collide before noon...",
+          "...triage openly with your supervisor right away."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L11.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who has tried a 25-minute Pomodoro focus sprint.",
+        "Find someone who can name all 4 Eisenhower Matrix quadrants.",
+        "Find someone who keeps their phone face-down during deep work.",
+        "Find someone who can explain why multitasking wastes time.",
+        "Find someone who has tracked their time for a day or week.",
+        "Find someone who broke a big project into smaller Priority A steps."
       ]
     },
     {
