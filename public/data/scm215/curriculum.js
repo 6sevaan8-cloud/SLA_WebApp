@@ -1944,7 +1944,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1",
       "title": "Strategic Impact of SCM in Saudi Arabia & Vision 2030",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -2010,10 +2010,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "استراتيجية سلسلة التوريد تحقق التميز إما بأقل تكلفة أو بأعلى سرعة وخدمة — حسب وعد الشركة للعميل.",
         "points": [
-          "السعودية تربط آسيا وأوروبا وأفريقيا — ميزة جغرافية استراتيجية.",
-          "التحول الرقمي والموانئ الحديثة تدعم رؤية 2030 وتنويع الاقتصاد.",
-          "لا تحاول أن تكون الأرخص والأسرع معاً بلا تخطيط — اختر توازنك بوضوح!"
-        ]
+          "تنافس السلاسل عبر مسارين: قيادة التكلفة (أقل سعر) أو التميّز (سرعة أعلى وموثوقية).",
+          "موقع السعودية بين آسيا وأوروبا وأفريقيا على البحر الأحمر والخليج العربي يمنحها قوة لوجستية عالمية.",
+          "برنامج تطوير الصناعة الوطنية والخدمات اللوجستية (ندلب) يدعم تنويع الاقتصاد غير النفطي في رؤية 2030.",
+          "كل وعد للعميل يفرض موازنة ذكية؛ لا تجمع بين أقل سعر وأسرع شحن جوي بلا تخطيط واضح."
+        ],
+        "activityTip": "في نشاط التوازن الاستراتيجي: اربط موقع المستودع والمخزون وشركات الشحن بهدف العميل (تكلفة أم سرعة)."
       },
       "stage1": {
         "blueprintTitle": "L02 Key Lesson Points",
@@ -2097,9 +2099,9 @@ export const CURRICULUM = {
           {
             "label": "2. Geographic Hub Leverage",
             "opts": [
-              "Link plant straight to Jeddah Port rail",
-              "Use inland trucks only from one city",
-              "Ship only through small local couriers"
+              "Link plant to Jeddah Port rail.",
+              "Use inland trucks from one city.",
+              "Ship only via small city couriers."
             ],
             "best": 0
           },
@@ -2111,9 +2113,36 @@ export const CURRICULUM = {
               "Hire outside firms for every hub task"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Bulk Export Cost Strategy",
+            "opts": [
+              "Use full-load sea and rail lanes.",
+              "Use express air cargo every week.",
+              "Split loads into small city vans."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 2-Hour City Express Design",
+            "opts": [
+              "Ship slowly from one foreign port.",
+              "Stage stock in local city hubs.",
+              "Keep zero safety stock at depots."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Vision 2030 NIDLP Impact",
+            "opts": [
+              "Raise manual checks at port gates.",
+              "Limit freight to crude oil trucks.",
+              "Grow non-oil hubs and Saudi jobs."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Clear positioning + port connectivity unlocked profitable Vision 2030 export growth!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Trying to promise lowest price AND instant air speed simultaneously destroys profit!"
       },
       "liveJigsaw": {
@@ -2121,9 +2150,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 executive views to pick Cost vs. Speed strategy for a Dammam exporter.",
         "paperGoal": "Draw 2 paths: Cost Leader vs. Speed Leader.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the key cost-or-speed constraint is...",
+          "Let us compare our Saudi hub advantage with the margin goal.",
+          "So our best Vision 2030 trade-off aligns promise and chain."
         ],
         "gapSummary": "Combine 4 executive views to pick Cost vs. Speed strategy for a Dammam exporter.",
         "roles": [
@@ -2145,8 +2174,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "المنتجات السائبة تنافس بالتكلفة المنخفضة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens if a bulk plastic exporter switches to air freight to look fast?",
+            "stretchAns": "Shipping cost wipes out the thin margin, making every ton unprofitable."
           },
           {
             "key": "B",
@@ -2166,8 +2195,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الموقع الجغرافي بين 3 قارات ميزة استراتيجية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do Jeddah Islamic Port and Dammam Port work together for KSA trade?",
+            "stretchAns": "They link Red Sea and Arabian Gulf sea lanes across Asia, Europe, and Africa."
           },
           {
             "key": "C",
@@ -2208,8 +2237,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "تأهيل الكفاءات السعودية يدعم رؤية 2030.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does training Saudi diploma graduates matter for Vision 2030 hubs?",
+            "stretchAns": "Skilled local talent runs modern digital hubs and grows non-oil jobs."
           }
         ],
         "twist": "⚡ LIVE UPDATE: New rail link cuts Dammam → Riyadh freight cost 22% and transit reliability rises!",
@@ -2409,7 +2438,19 @@ export const CURRICULUM = {
       "mixerPrompts": [
         {
           "q": "Give 1 Saudi brand winning on PRICE and 1 winning on SPEED.",
-          "clue": "Compare their warehouses."
+          "clue": "Compare where each brand stores its stock."
+        },
+        {
+          "q": "How does Saudi Arabia's location on 2 seas help global trade?",
+          "clue": "Name Jeddah Islamic Port or King Abdulaziz Port."
+        },
+        {
+          "q": "Why can't a firm promise 'lowest price + instant air delivery'?",
+          "clue": "Explain the trade-off in 1 short sentence."
+        },
+        {
+          "q": "Name 1 skilled non-oil job created by Vision 2030 logistics hubs.",
+          "clue": "Ask: 'What digital tool would that role use?'"
         }
       ],
       "halfSentences": [
@@ -2420,13 +2461,31 @@ export const CURRICULUM = {
         [
           "Every supply chain promise forces...",
           "...a smart trade-off between cost and speed."
+        ],
+        [
+          "Bulk low-margin staples compete best...",
+          "...on full-load sea and rail efficiency."
+        ],
+        [
+          "Same-day city express delivery needs...",
+          "...local micro-hubs and tracked couriers."
+        ],
+        [
+          "Jeddah and Dammam ports link...",
+          "...the Red Sea and Arabian Gulf sea lanes."
+        ],
+        [
+          "Strong non-oil logistics corridors grow...",
+          "...Saudi GDP and skilled export jobs."
         ]
       ],
       "bingoPrompts": [
-        "Name 1 Vision 2030 hub.",
-        "Define Trade-Off.",
-        "Give 1 Cost Leader example.",
-        "Give 1 Speed Leader example."
+        "Find someone who can name 1 Vision 2030 logistics hub.",
+        "Find someone who can explain a Cost vs. Speed trade-off.",
+        "Find someone who can give 1 Cost Leader brand example.",
+        "Find someone who can give 1 Speed Leader brand example.",
+        "Find someone who knows both Saudi coasts for sea trade.",
+        "Find someone who knows what NIDLP supports under Vision 2030."
       ]
     },
     {
