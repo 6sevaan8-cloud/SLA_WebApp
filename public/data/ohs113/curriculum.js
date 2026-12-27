@@ -4659,8 +4659,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
-        "points": []
+        "bigIdea": "اختيار معدات الحماية الشخصية المناسبة لكل خطر وفحص الإحكام (Face-Fit)، وكسر مثلث الحريق باستخدام الطفاية الصحيحة وطريقة PASS.",
+        "points": [
+          "معدات الحماية وفحص الإحكام: اختر الأداة حسب الخطر الدقيق (نظارات رش كيماوي وقفازات مقاومة للقطع). أجهزة التنفس المحكمة تفشل بدون فحص Face-Fit على وجه حليق.",
+          "مثلث الحريق: يحتاج الحريق إلى الحرارة والوقود والأكسجين. لإطفائه نكسر ضلعًا واحدًا: التبريد (إزالة الحرارة)، الخنق (منع الأكسجين)، أو التجويع (فصل الوقود).",
+          "ألوان طفايات الحريق: الأحمر (ماء) لحرائق الفئة A الصلبة فقط؛ الكريمي (رغوة) للسوائل A وB؛ الأسود (CO2) للكهرباء الحية؛ الأزرق (بودرة) متعدد الاستخدامات في الهواء الطلق؛ الأصفر للزيوت F.",
+          "طريقة PASS: استخدم الطفاية فقط للحريق الصغير مع مخرج آمن خلفك: اسحب الدبوس، وجّه للقاعدة، اضغط، وحرّك يمينًا ويسارًا. أمسك المقبض المعزول في CO2 ولا تلمس الفوهة شديدة البرودة."
+        ],
+        "activityTip": "لا تستخدم الماء الأحمر أبدًا على لوحات الكهرباء الحية أو الوقود السائل المشتعل — استخدم CO2 الأسود للكهرباء والرغوة الكريمية للسوائل."
       },
       "stage1": {
         "blueprintTitle": "4-Pillar PPE & Fire Science Blueprint",
@@ -4729,17 +4735,17 @@ export const CURRICULUM = {
             "label": "1. At Riyadh Hub Bay 3, spilled diesel and wooden pallets burn together outdoors. Which cylinder fits best?",
             "opts": [
               "Red water jet cylinder",
-              "Cream foam cylinder",
+              "Cream foam spray unit",
               "Black CO2 gas cylinder"
             ],
             "best": 1
           },
           {
-            "label": "2. Closing an oven door to cut off fresh air puts flames out. Which Fire Triangle leg did you remove?",
+            "label": "2. Closing a metal lid to cut off fresh air puts flames out. Which Fire Triangle leg did you remove?",
             "opts": [
-              "Fuel leg by starving fire",
-              "Heat leg by cooling fire",
-              "Oxygen leg by smothering"
+              "Fuel leg via starving fire",
+              "Heat leg via cooling flames",
+              "Oxygen leg via smothering"
             ],
             "best": 2
           },
@@ -4751,6 +4757,33 @@ export const CURRICULUM = {
               "Dust masks cool warm air"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Sparks shoot from a live 400V forklift charger cabinet indoors. Which extinguisher is safe and clean?",
+            "opts": [
+              "Black CO2 gas unit",
+              "Red water jet unit",
+              "Cream foam unit"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A bearded mechanic must enter a solvent vapour booth. What rule governs tight-fitting respirators?",
+            "opts": [
+              "Tighten both straps harder",
+              "Pass a clean Face-Fit test",
+              "Wear two paper dust masks"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. When firing a Black CO2 cylinder with PASS, why must you hold the insulated grip and never the horn?",
+            "opts": [
+              "Horn heats like boiling air",
+              "Horn blocks the safety pin",
+              "Horn freezes hands at -70C"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Clean pass at Riyadh Hub Bay 3—you matched targeted PPE, the Fire Triangle, and extinguisher color codes.",
@@ -4758,7 +4791,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Dual-Zone Emergency Equipment Readiness Check",
-        "mission": "Assign the 3 extinguishers to Bays A, B, and C accurately, and fix the.",
+        "mission": "Assign the 3 extinguishers to Bays A, B, and C accurately, and fix the critical respirator failure in Bay C.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -4786,7 +4819,7 @@ export const CURRICULUM = {
               "Simple paper dust respirators"
             ],
             "verifyAns": 2,
-            "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "اذكر خصائص الطفايات الثلاث ووضّح أن كمامات الغبار الورقية لا تمنع أبخرة المذيبات الكيميائية.",
             "stretchTrap": "Water (Red) = Class A solids only; Foam (Cream) = A & B liquids; CO2 (Black) = Live Electrical & B; Powder (Blue) = Multi-class outdoor.",
             "stretchAns": "Rodents, insects, bacteria, and mold are Biological hazards."
           },
@@ -4809,7 +4842,7 @@ export const CURRICULUM = {
               "After moving to outdoor bays"
             ],
             "verifyAns": 0,
-            "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "أعطِ زميلك نوع الوقود في كل منطقة: أخشاب في A، كهرباء 400V في B، وديزل مع أبخرة في C.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -4831,7 +4864,7 @@ export const CURRICULUM = {
               "Power via breaker lockout"
             ],
             "verifyAns": 1,
-            "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "راجع تطابق كل طفاية مع فئة الحريق، وتأكد من استبدال الكمامات الورقية بأجهزة تنفس للأبخرة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -4853,7 +4886,7 @@ export const CURRICULUM = {
               "Class C burning gas fire"
             ],
             "verifyAns": 3,
-            "arHint": "Specific PPE, Face-Fit Limits, Fire Triangle & Extinguisher Classes — Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "نظّم النقاش في 3 دقائق وسجّل قرار الفريق للثلاث مناطق وتعديل الكمامات على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -4866,7 +4899,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 1
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "L06_Q1",
+          "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
+          "stem": "A picker cuts steel straps under heavy snap tension at Hofuf Hub. Which targeted PPE matches this risk?",
+          "options": [
+            "Light cotton parcel gloves",
+            "Soft foam ear defenders",
+            "Rated goggles and cut gloves",
+            "Simple paper dust respirators"
+          ],
+          "ans": 2,
+          "rationale": "Snapping steel straps threaten eyes and hands, so impact goggles and cut-resistant gloves are needed."
+        },
+        {
+          "id": "L06_Q2",
+          "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
+          "stem": "When must a tight-fitting respirator user complete a fresh Face-Fit test?",
+          "options": [
+            "After weight shift or new mask",
+            "After wiping dust off lenses",
+            "After placing a helmet inside",
+            "After moving to outdoor bays"
+          ],
+          "ans": 0,
+          "rationale": "A changed mask model or facial shape change alters the seal, so a new Face-Fit test is required."
+        },
+        {
+          "id": "L06_Q3",
+          "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
+          "stem": "A thick fire blanket covers burning cooking grease in the canteen kitchen. Which triangle side does it remove?",
+          "options": [
+            "Heat via cold water spray",
+            "Oxygen via tight smother",
+            "Fuel via gas valve shutoff",
+            "Power via breaker lockout"
+          ],
+          "ans": 1,
+          "rationale": "A fire blanket seals the flames off from air, putting out the fire by removing Oxygen."
+        },
+        {
+          "id": "L06_Q4",
+          "tag": "Units 4 & 5A (pp. 66–91) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
+          "stem": "Pressurized propane cylinders leak and ignite beside a repair shed. Which fire class describes flammable gas?",
+          "options": [
+            "Class A solid wood fire",
+            "Class B diesel pool fire",
+            "Class F cooking oil fire",
+            "Class C burning gas fire"
+          ],
+          "ans": 3,
+          "rationale": "Flammable gases such as propane and butane are classified as Class C fires."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #06 — Charger Bay Fire & PPE Directive",
         "prompt": "A fork-truck battery bay currently has a Red Water extinguisher and gives workers thin dust masks when topping up acid. Write a 30–40 word corrective directive on blank paper.",
@@ -5011,55 +5097,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Riyadh Hub Bay 3 and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Name all three sides of the Fire Triangle and one way to break each side.",
+          "clue": "Say Cool (Heat), Smother (Oxygen), and Starve (Fuel)."
         },
         {
-          "q": "Tell your partner 1 rule from Specific PPE, Face-Fit Limits, that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Which extinguisher band fits a live 400V server room, and why is water deadly there?",
+          "clue": "Match Black CO2 to live power and explain electrocution."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Tell your partner why a paper dust mask fails when spraying solvent paint.",
+          "clue": "Compare solid dust vs. chemical vapors and vapour RPE."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Walk your partner through all 4 letters of P-A-S-S in order.",
+          "clue": "Mime Pull, Aim at base, Squeeze, and Sweep side to side."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Targeted PPE & Face-Fit...",
-          "...Match PPE to exact hazards (chemical goggles vs. impact glas"
+          "To break the Fire Triangle by cooling...",
+          "...remove Heat with water on Class A solids."
         ],
         [
-          "When inspecting The Fire Triangle...",
-          "...Fire needs Heat + Fuel + Oxygen. Remove Heat (Cooling), Oxyg"
+          "Tight-fitting vapour respirators fail...",
+          "...unless clean-shaven users pass Face-Fit."
         ],
         [
-          "When inspecting Extinguisher Color Codes...",
-          "...Water (Red) = Class A solids only; Foam (Cream) = A & B liqu"
+          "A Red-label Water extinguisher...",
+          "...is for wood and paper Class A fires only."
         ],
         [
-          "When inspecting PASS Operating Rule...",
-          "...Only fight tiny incipient fires with a clear exit behind you"
+          "On live 400V electrical cabinets...",
+          "...always use a Black-label CO2 extinguisher."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "When using Cream-label Foam on diesel...",
+          "...it smothers flames by blocking out oxygen."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "When discharging a Black CO2 cylinder...",
+          "...hold the insulated grip, never the horn."
         ]
       ],
       "bingoPrompts": [
         "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L06.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who can name the right extinguisher for live electrical fires.",
+        "Find someone who knows why bearded workers fail a tight Face-Fit test.",
+        "Find someone who can say what all 4 letters of PASS stand for.",
+        "Find someone who knows which extinguisher band fights Class F kitchen oils.",
+        "Find someone who can explain why paper dust masks fail on solvent vapors."
       ],
       "googleSlidesId": "1knEvZuJWC_xCjudjfdL_0MDwOvKEq-W5WM03eWrpo7o"
     },
