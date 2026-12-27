@@ -5930,20 +5930,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:20",
-          "title": "L09 Video #1",
+          "title": "FIFO, LIFO & Inventory Control Basics",
           "youtubeId": "3GZ8qWYyTwI"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:22",
-          "title": "L09 Video #2",
+          "title": "Just-In-Time (JIT) & Safety Stock Explained",
           "youtubeId": "wXO8HjBuyNc"
         }
       ],
       "arabicGuide": {
         "bigIdea": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون الأمان Safety Stock.",
-        "points": []
+        "points": [
+          "صفة + اسم: الصفة تسبق الاسم ولا تُجمع أبداً — مثال: significant financial losses.",
+          "السبب والنتيجة: [المشكلة] + led to / resulted in + [النتيجة] — مثال: Poor rotation led to spoilage.",
+          "اختيار الطريقة: المواد سريعة التلف = FIFO • المصانع المرنة = JIT • الاحتياطي = Safety Stock.",
+          "قالب التدقيق: ...To fix recurring [Problem], we should implement [Method]."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L09 — Technical Terminology & formal tone Blueprint",
@@ -5971,64 +5976,91 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear L09 sentence:",
+              "prompt": "Build an Adj + Noun sentence about shrinkage:",
               "words": [
-                "Inspect",
-                "every",
-                "pallet",
-                "before",
-                "loading",
-                "the",
-                "truck."
+                "Shrinkage",
+                "caused",
+                "significant",
+                "financial",
+                "losses",
+                "last",
+                "month."
               ],
-              "answer": "Inspect every pallet before loading the truck."
+              "answer": "Shrinkage caused significant financial losses last month."
             },
             {
-              "prompt": "Build a clear L09 sentence:",
+              "prompt": "Build a Cause → Effect sentence using \"led to\":",
               "words": [
-                "Our",
-                "team",
-                "moved",
-                "twenty",
-                "boxes",
+                "Poor",
+                "rotation",
+                "led",
                 "to",
-                "Zone",
-                "B."
+                "spoiled",
+                "dairy",
+                "stock."
               ],
-              "answer": "Our team moved twenty boxes to Zone B."
+              "answer": "Poor rotation led to spoiled dairy stock."
             },
             {
-              "prompt": "Build a clear L09 sentence:",
+              "prompt": "Build a FIFO and safety stock rule:",
               "words": [
-                "Please",
-                "sign",
-                "the",
-                "handover",
-                "note",
-                "before",
-                "leaving."
-              ],
-              "answer": "Please sign the handover note before leaving."
-            },
-            {
-              "prompt": "Build a clear L09 sentence:",
-              "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
+                "Pharmacies",
+                "apply",
+                "FIFO",
                 "and",
-                "delivery",
-                "date."
+                "hold",
+                "safety",
+                "stock."
               ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "Pharmacies apply FIFO and hold safety stock."
+            },
+            {
+              "prompt": "Build an audit recommendation sentence:",
+              "words": [
+                "To",
+                "fix",
+                "shrinkage,",
+                "we",
+                "run",
+                "weekly",
+                "cycle",
+                "counts."
+              ],
+              "answer": "To fix shrinkage, we run weekly cycle counts."
+            },
+            {
+              "prompt": "Build a JIT lean factory sentence:",
+              "words": [
+                "JIT",
+                "delivery",
+                "cuts",
+                "excess",
+                "warehouse",
+                "storage",
+                "cost."
+              ],
+              "answer": "JIT delivery cuts excess warehouse storage cost."
+            },
+            {
+              "prompt": "Build an ABC inventory check sentence:",
+              "words": [
+                "Category",
+                "A",
+                "items",
+                "need",
+                "strict",
+                "frequent",
+                "stock",
+                "counts."
+              ],
+              "answer": "Category A items need strict frequent stock counts."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L09 Inventory Controls & Grammar",
-        "brief": "Pick the clean adjective+noun phrase, cause-effect link, or stock method.",
+        "brief": "Pick the clean adjective+noun phrase, cause-effect link, or stock method for each of the 6 inventory control tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -6057,19 +6089,46 @@ export const CURRICULUM = {
               "Buffer safety stock"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Missing stock: System shows 50 boxes, shelf holds 46. What is this?",
+            "opts": [
+              "Stock shrinkage loss",
+              "Safety stock reserve",
+              "Cycle count accuracy"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Lean factory: Parts arrive right as assembly lines need them.",
+            "opts": [
+              "LIFO stacking plan",
+              "JIT delivery plan",
+              "Overstock buffer"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Delay buffer: Extra stock held to prevent sudden stock-outs.",
+            "opts": [
+              "Obsolete spare parts",
+              "Spoiled dairy batch",
+              "Planned safety stock"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You chose exact noun slots, cause-effect verbs, and FIFO/JIT/buffer.",
+        "goodOutcome": "6/6 right! You chose exact noun slots, cause-effect verbs, and FIFO/JIT/buffer.",
         "trapNote": "Check the red box — never pluralize adjectives, and match FIFO/JIT/Safety Stock."
       },
       "liveJigsaw": {
         "title": "Diagnosing Losses & Pitching Lean Controls",
-        "mission": "Resolve the live logistics scenario (Warehouse Inventory Audit Clinic: Diagnosing Losses & Pitching Lean.",
+        "mission": "Diagnose shrinkage, spoilage, and stock-outs aloud, pitch FIFO, safety stock, and ABC cycle counting, and draft 3 lines on paper.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Dammam Gulf Terminal: we use 🟢 adj +.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Last quarter, our hub suffered significant financial losses from shrinkage.",
+          "To stop perishable spoilage, we will enforce strict FIFO rotation.",
+          "Holding adequate safety stock protects buyers from recurring stock-outs."
         ],
         "gapSummary": "Best team plan: Count loss causes first, then match FIFO or cycle checks.",
         "roles": [
@@ -6084,17 +6143,17 @@ export const CURRICULUM = {
               "Required Starter: \"Last quarter, our hub suffered significant financial losses from...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+            "verifyPrompt": "Which rotation method sends the oldest chilled batch out first?",
             "verifyOptions": [
-              "Confirming exact order quantity",
-              "Ending call without sale",
-              "Complaining about buyer voice",
-              "Asking for bank loan"
+              "FIFO rotation rule",
+              "LIFO stacking rule",
+              "JIT factory timing",
+              "ABC value sorting"
             ],
             "verifyAns": 0,
-            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون",
-            "stretchTrap": "Perishables = FIFO • Lean Factory = JIT • Buffer = Safety Stock — e.g. Pharmacies apply FIFO and hold safety stock.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون الأمان Safety Stock.",
+            "stretchTrap": "Why should perishable hubs use FIFO instead of LIFO rotation?",
+            "stretchAns": "FIFO ships the oldest received batches first so chilled food and vaccines do not expire."
           },
           {
             "key": "role_b",
@@ -6107,15 +6166,15 @@ export const CURRICULUM = {
               "Required Starter: \"To eliminate perishable spoilage, our team will enforce strict FIFO...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Select the accurate preposition for an exact daily dispatch cut-off clock time.",
+            "verifyPrompt": "What do we call missing stock when counts fall below WMS records?",
             "verifyOptions": [
-              "Orders close in 4:00 PM.",
-              "Orders close on 4:00 PM.",
-              "Orders close at 4:00 PM.",
-              "Orders close since 4:00 PM."
+              "Safety stock buffer",
+              "Overstock surplus",
+              "Stock shrinkage loss",
+              "Cycle count schedule"
             ],
             "verifyAns": 2,
-            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون",
+            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون الأمان Safety Stock.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -6129,15 +6188,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+            "verifyPrompt": "Which extra reserve protects customers during sudden supplier delays?",
             "verifyOptions": [
-              "Exact duty tax owed",
-              "Empty trailer door width",
-              "Emergency tire repair kit",
-              "Expected departure time out"
+              "Obsolete dead stock",
+              "Spoiled dairy goods",
+              "Unscanned SKU tags",
+              "Planned safety stock"
             ],
             "verifyAns": 3,
-            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون",
+            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون الأمان Safety Stock.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -6151,15 +6210,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which unique code lets both shipper and buyer monitor parcel location online?",
+            "verifyPrompt": "In ABC control, which items need the tightest frequent cycle counts?",
             "verifyOptions": [
-              "Assigned parcel tracking number",
-              "Forklift engine serial plate",
-              "Warehouse aisle paint code",
-              "Monthly utility meter reading"
+              "Bulk scrap pallets",
+              "High-value A items",
+              "Low-cost C washers",
+              "Mid-tier B cartons"
             ],
-            "verifyAns": 0,
-            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون",
+            "verifyAns": 1,
+            "arHint": "ندرس مشاكل المخزون (التلف Spoilage، نفاد المخزون Stock-Out، الفقد/العجز Shrinkage) وطرق التحكم: FIFO و LIFO و JIT ومخزون الأمان Safety Stock.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -6178,9 +6237,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word inventory improvement plan covering: [1] reducing shrinkage and inaccurate WMS records via cycle counting, [2] preventing perishable spoilage with FIFO, and [3] keeping safety stock against stock-outs.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Reduce shrinkage & WMS errors with weekly cycle counting.",
+          "Prevent perishable spoilage by enforcing strict FIFO.",
+          "Hold safety stock against stock-outs; 30–40 words."
         ],
         "keywords": "shrinkage & stock-outs, strict FIFO rotation, safety stock buffer, significant financial loss",
         "modelAnswer": "To reduce costly shrinkage and fix inaccurate WMS records, our warehouse will conduct weekly cycle counting. Enforcing strict FIFO lanes prevents perishable spoilage, while holding adequate safety stock protects customers from frustrating peak-season stock-outs.",
@@ -6188,9 +6247,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Shrinkage & cycle counting clearly included.",
+          "FIFO rotation protects perishable stock.",
+          "Safety stock & Adj+Noun order clean; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -6317,55 +6376,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟢 Adj +\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Dammam Gulf Terminal loss line using Adj + Noun Slot (no plural adj.).",
+          "clue": "Check that adjectives like \"financial\" or \"critical\" have no \"-s\"."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🔵 Cause ->\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Link 1 warehouse problem to a loss using Cause → Effect (\"led to / resulted in\").",
+          "clue": "Follow \"led to\" directly with a noun phrase."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟠 Method Selector\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Match FIFO, JIT, or Safety Stock using the Method Selector.",
+          "clue": "Ask your partner which product type fits each method."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟣 Audit Speaking\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Recommend 1 fix using the Audit Speaking Frame (\"To fix..., we should...\").",
+          "clue": "Listen for both the recurring problem and the chosen method."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Shrinkage caused significant losses...",
+          "...when physical counts fell below WMS."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Poor shelf rotation led to...",
+          "...spoiled dairy stock in Zone C."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Cold-chain pharmacies apply FIFO...",
+          "...so oldest vaccines ship out first."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Just-In-Time (JIT) parts delivery...",
+          "...cuts excess warehouse storage costs."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Adequate safety stock buffers...",
+          "...protect buyers from peak stock-outs."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Weekly ABC cycle counting keeps...",
+          "...high-value Category A records exact."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L09 example aloud.",
-        "Find someone who knows 2 technical words from L09.",
-        "Find someone who can write a 1-line Dammam Gulf Terminal update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain FIFO vs. LIFO in one sentence.",
+        "Find someone who knows what causes warehouse shrinkage.",
+        "Find someone who can use \"led to\" in a cause-effect line.",
+        "Find someone who knows when factories use JIT delivery.",
+        "Find someone who can explain why safety stock prevents stock-outs.",
+        "Find someone who knows which ABC items get counted most often."
       ]
     },
     {
