@@ -9556,20 +9556,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:31",
-          "title": "L14 Video #1",
+          "title": "Cargo Damage & Marine Insurance Claims",
           "youtubeId": "2dCvoHegJJs"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:37",
-          "title": "L14 Video #2",
+          "title": "Empathy-to-Action in Customer Crisis Calls",
           "youtubeId": "ym9gMC-Bv80"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسلوب التعاطف من 4 خطوات.",
-        "points": []
+        "points": [
+          "كلمات وصف الضرر بدقة: dented (منبعج)، crushed (مهروس)، cracked (متصدع)، torn (ممزق)، leaking (يتسرب).",
+          "فتح مطالبة التأمين: .Under Policy #[X], we are initiating a cargo insurance claim مع صور مؤرخة.",
+          "الخطوتان 1–2 (التعاطف والاعتذار): ...I understand how frustrating ثم ...Please accept our apologies.",
+          "الخطوتان 3–4 (التطمئن والتنفيذ): ...Rest assured, we are ثم اتخاذ إجراء فوري مثل إرسال بديل."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L14 — Technical Terminology & formal tone Blueprint",
@@ -9597,29 +9602,44 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each technical sentence:",
           "cards": [
             {
-              "claim": "Rule check: arrived + [dented / crushed / cracked / torn / leaking] — e.g. Six electronics cartons arr",
+              "claim": "\"Crushed\" describes cardboard boxes flattened under heavy weight.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Use \"dented\" for metal, \"cracked\" for glass, and \"crushed\" for collapsed boxes."
             },
             {
-              "claim": "Rule check: Under Policy #[X], we are initiating a cargo insurance claim. — e.g. Photos support our cl",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "You should move damaged pallets off the dock before taking photos.",
+              "isFact": false,
+              "why": "MYTH: Photograph damaged cargo BEFORE moving it to protect claim evidence."
             },
             {
-              "claim": "Rule check: I understand how frustrating... + Please accept our apologies... — e.g. We recognize the i",
+              "claim": "An insurance premium is the regular fee that keeps coverage active.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: The deductible is only paid out-of-pocket when filing a claim."
             },
             {
-              "claim": "Rule check: Rest assured, we are... + We will [action] immediately. — e.g. Rest assured, we will dispa",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "\"It is not our fault, wait patiently!\" is good crisis empathy.",
+              "isFact": false,
+              "why": "MYTH: Never blame the client — empathize, apologize, reassure, then act."
             },
             {
-              "claim": "Rule check: arrived + [dented / crushed / cracked / torn / leaking] — e.g. Six electronics cartons arr",
+              "claim": "\"Leaking\" describes liquid escaping from a punctured drum or seal.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Exact damage words help insurers approve claims faster."
+            },
+            {
+              "claim": "Filing a \"customs duty\" recovers money from a cargo insurer.",
+              "isFact": false,
+              "why": "MYTH: Customs duty is a border tax; file a cargo insurance claim instead."
+            },
+            {
+              "claim": "\"Rest assured, we will act immediately\" belongs to the Reassure move.",
+              "isFact": true,
+              "why": "FACT: It calms the caller right after apologizing and signals ownership."
+            },
+            {
+              "claim": "The deductible is paid by the insurance company before any damage.",
+              "isFact": false,
+              "why": "MYTH: The policyholder pays the deductible share when a claim is processed."
             }
           ]
         }
@@ -9633,41 +9653,68 @@ export const CURRICULUM = {
             "label": "1. Exact damage word: Describe metal oil drums with shallow side dents.",
             "opts": [
               "Arrived dented on sides",
-              "Arrived cracked on sides",
-              "Arrived torn open wide"
+              "Arrived cracked on side",
+              "Arrived torn open wide."
             ],
             "best": 0
           },
           {
-            "label": "2. Insurance claim slot: Pick the right term for the buyer's self-paid share.",
+            "label": "2. Insurance claim slot: Pick the right term for the buyer self-paid share.",
             "opts": [
-              "The policy premium fee",
-              "The agreed deductible sum",
-              "The ocean tariff duty"
+              "The policy premium sum",
+              "The agreed deductible.",
+              "The ocean tariff duty."
             ],
             "best": 1
           },
           {
             "label": "3. Move 3–4 (calm & act): Reassure the buyer right after apologizing.",
             "opts": [
-              "Wait weeks for our broker.",
-              "Please file it with police.",
-              "Rest assured, we will ship."
+              "Wait weeks for brokers.",
+              "Please call the police.",
+              "Rest assured, we ship."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Liquid damage: Pick the exact adjective for oil dripping on the floor.",
+            "opts": [
+              "Leaking steel drum.",
+              "Crushed steel drum.",
+              "Expired steel drum."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Regular fee: Which insurance payment keeps cargo coverage active?",
+            "opts": [
+              "The port gate charge",
+              "The policy premium.",
+              "The freight surcharge"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Claim proof: Why photograph soaked boxes before shifting them?",
+            "opts": [
+              "To close open tickets",
+              "To log new rack tags.",
+              "To prove claim damage"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You used exact damage words, claim phrases, and 4-move empathy.",
+        "goodOutcome": "6/6 right! You used exact damage words, claim phrases, and 4-move empathy.",
         "trapNote": "Check the red box — cracked = glass, crushed = box, leaking = liquid."
       },
       "liveJigsaw": {
         "title": "4-Move Damaged Cargo & Insurance Claim Call",
-        "mission": "Resolve the live logistics scenario (Live Project Slide 3 Rehearsal: 4-Move Damaged Cargo &.",
+        "mission": "Run a 4-move damaged cargo call for BOL #704: report 2 exact damage types, cite Policy #INS-409, reassure, and request claim photos.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from King Khalid Air Cargo: we use 🟢 exact damage.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Six cartons on BOL #704 arrived crushed and water-damaged.",
+          "I understand how frustrating this is; please accept our apologies.",
+          "Rest assured, we are opening Policy #INS-409 and shipping replacements."
         ],
         "gapSummary": "Best team plan: Show empathy, log photos, then open the policy claim.",
         "roles": [
@@ -9682,17 +9729,17 @@ export const CURRICULUM = {
               "Required Starter: \"We just inspected Shipment BOL #704, and several cartons arrived...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Which damage word describes a glass display screen split by a sharp fracture line?",
+            "verifyPrompt": "Which damage word describes a glass display screen split by a sharp line?",
             "verifyOptions": [
-              "Leaking oil onto pallets",
-              "Expired past winter season",
-              "Cracked across front glass",
-              "Short by four cartons"
+              "Leaking onto cartons",
+              "Expired past season.",
+              "Cracked across glass",
+              "Short by two pallets"
             ],
             "verifyAns": 2,
-            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسل",
-            "stretchTrap": "I understand how frustrating... + Please accept our apologies... — e.g. We recognize the impact and apologize for this oversight.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسلوب التعاطف من 4 خطوات.",
+            "stretchTrap": "Why must staff use exact damage adjectives (crushed/dented/leaking) instead of saying \"bad\"?",
+            "stretchAns": "Exact words document physical damage clearly so insurers and teams approve claims faster."
           },
           {
             "key": "role_b",
@@ -9705,15 +9752,15 @@ export const CURRICULUM = {
               "Required Starter: \"I understand how frustrating this must be, and please accept our apologies...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "In insurance policies, what regular fee does a company pay to keep coverage active?",
+            "verifyPrompt": "In insurance policies, what regular fee keeps cargo coverage active?",
             "verifyOptions": [
-              "The customs import quota",
-              "The cargo insurance premium",
-              "The warehouse aisle width",
-              "The robotic gripper speed"
+              "Customs import duty.",
+              "Policy premium fee.",
+              "Dock handling charge",
+              "Freight fuel rebate."
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسل",
+            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسلوب التعاطف من 4 خطوات.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -9727,15 +9774,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What out-of-pocket amount must the insured company cover before insurance pays the rest?",
+            "verifyPrompt": "What out-of-pocket share must the insured shipper pay before payout?",
             "verifyOptions": [
-              "The agreed policy deductible",
-              "The Harmonized System code",
-              "The gross pallet weight",
-              "The free trade rebate"
+              "Agreed deductible",
+              "Annual duty tax.",
+              "Port storage fee.",
+              "Ocean rebate sum."
             ],
             "verifyAns": 0,
-            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسل",
+            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسلوب التعاطف من 4 خطوات.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -9749,15 +9796,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which phrase belongs to the 'Reassuring' stage of handling an urgent supply crisis?",
+            "verifyPrompt": "Which phrase belongs to the 'Reassuring' move during a cargo crisis?",
             "verifyOptions": [
-              "Honestly nobody knows what happened.",
-              "Maybe check again next week.",
-              "Complaints take months around here.",
-              "Rest assured, teams are acting."
+              "Nobody knows what broke.",
+              "Maybe call us next week.",
+              "Claims take six months.",
+              "Rest assured, we act."
             ],
             "verifyAns": 3,
-            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسل",
+            "arHint": "نتعلم مفردات أضرار البضائع (crushed مهروس، torn ممزق، water-damaged متضرر بالماء، missing مفقود)، ومطالبات التأمين، وأسلوب التعاطف من 4 خطوات.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -9776,9 +9823,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word email notifying your cargo insurer of transit damage covering: [1] Policy #INS-302 and crushed/wet electronics, [2] attached inspection photos, and [3] requesting next steps to process the claim.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Cite Policy #INS-302 and crushed/wet electronics.",
+          "Reference attached timestamped inspection photos.",
+          "Request next claim processing steps (30–40 words)."
         ],
         "keywords": "crushed & water-damaged, cargo insurance claim, Rest assured, dispatch immediately",
         "modelAnswer": "We are writing under Policy #INS-302 to initiate a cargo insurance claim for shipment BOL-88. Upon arrival, eight electronics cartons were crushed and water-damaged. Please find attached inspection photos and advise on the next claim steps.",
@@ -9786,9 +9833,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses exact damage adjectives (not vague \"bad\").",
+          "Polite formal tone with zero blame or slang.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -9915,55 +9962,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟢 Exact Damage\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Describe a damaged pallet using 2 Exact Damage Words (no vague \"bad\").",
+          "clue": "Match word to item (crushed box, dented drum, cracked glass)."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🔵 Insurance Claim\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Open a claim using the Insurance Claim Slot (\"Under Policy #…\").",
+          "clue": "Include Policy # and mention attached photo proof."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟠 Move 1–2:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say Move 1–2 (Heart & Own) calmly for a crushed shipment.",
+          "clue": "Empathize FIRST, then apologize sincerely."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟣 Move 3–4:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say Move 3–4 (Calm & Act) using \"Rest assured…\".",
+          "clue": "End with a clear, immediate replacement or claim step."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Six electronics cartons arrived...",
+          "...crushed and water-damaged at dock."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Under Policy #INS-409, we are...",
+          "...initiating a cargo insurance claim."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Please photograph damaged boxes...",
+          "...before shifting them off the pallet."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "I understand how frustrating...",
+          "...this delay must be for your team."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Please accept our sincere apologies...",
+          "...for this internal packing oversight."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Rest assured, we will dispatch...",
+          "...your replacement shipment tomorrow."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L14 example aloud.",
-        "Find someone who knows 2 technical words from L14.",
-        "Find someone who can write a 1-line King Khalid Air Cargo update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can name 4 exact cargo damage adjectives.",
+        "Find someone who knows the difference between premium and deductible.",
+        "Find someone who can say all 4 Empathy-to-Action moves in order.",
+        "Find someone who knows why photos are taken BEFORE moving boxes.",
+        "Find someone who can replace \"careless error\" with a formal noun.",
+        "Find someone who can open a claim citing Policy #INS-302."
       ]
     },
     {
