@@ -17041,14 +17041,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:59",
-          "title": "The STAR Method Open on YouTube: youtu.be/f7p-d9IRYGU  (Lockheed Martin • 1",
+          "title": "The STAR Method",
           "youtubeId": "f7p-d9IRYGU"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:03",
-          "title": "How to Ace an Interview with Your Body Language Open on YouTube: youtu.be/u",
+          "title": "How to Ace an Interview with Your Body Language",
           "youtubeId": "uEr6ptZ4JQU"
         }
       ],
@@ -17082,7 +17082,35 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
           "items": [
             {
-              "prompt": "Build a correct S29 sentence:",
+              "prompt": "Build a clean strength opener:",
+              "words": [
+                "One",
+                "of",
+                "my",
+                "main",
+                "strengths",
+                "is",
+                "calm",
+                "teamwork."
+              ],
+              "answer": "One of my main strengths is calm teamwork."
+            },
+            {
+              "prompt": "Build a STAR action sentence using 'by + -ing':",
+              "words": [
+                "I",
+                "solved",
+                "the",
+                "delay",
+                "by",
+                "checking",
+                "every",
+                "barcode."
+              ],
+              "answer": "I solved the delay by checking every barcode."
+            },
+            {
+              "prompt": "Build a strong CV action-verb lead (drop 'I'):",
               "words": [
                 "Coordinate",
                 "daily",
@@ -17096,51 +17124,53 @@ export const CURRICULUM = {
               "answer": "Coordinate daily inventory checks across three chilled bays."
             },
             {
-              "prompt": "Build a correct S29 sentence:",
-              "words": [
-                "Our",
-                "team",
-                "has",
-                "completed",
-                "all",
-                "morning",
-                "checks."
-              ],
-              "answer": "Our team has completed all morning checks."
-            },
-            {
-              "prompt": "Build a correct S29 sentence:",
+              "prompt": "Build a polite hiring-panel question:",
               "words": [
                 "Could",
                 "you",
                 "tell",
                 "me",
-                "where",
-                "the",
-                "gate",
-                "is?"
+                "when",
+                "onboarding",
+                "training",
+                "starts?"
               ],
-              "answer": "Could you tell me where the gate is?"
+              "answer": "Could you tell me when onboarding training starts?"
             },
             {
-              "prompt": "Build a correct S29 sentence:",
+              "prompt": "Build an 'experience in + -ing' sentence:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "I",
+                "have",
+                "experience",
+                "in",
+                "tracking",
+                "urgent",
+                "port",
+                "orders."
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "I have experience in tracking urgent port orders."
+            },
+            {
+              "prompt": "Build a measurable STAR Result line:",
+              "words": [
+                "Our",
+                "shared",
+                "checklist",
+                "cut",
+                "daily",
+                "gate",
+                "wait",
+                "times."
+              ],
+              "answer": "Our shared checklist cut daily gate wait times."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S29 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 panel-interview checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -17169,9 +17199,36 @@ export const CURRICULUM = {
               "by checking"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Pick the strongest STAR action line when explaining a solved delay:",
+            "opts": [
+              "Created a shared gate list.",
+              "There were delays at gates.",
+              "My shift felt quite busy."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Complete the interview line: 'Lama succeeds in ________ calm under pressure.'",
+            "opts": [
+              "to stay",
+              "staying",
+              "stayed"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Which closing question sounds most prepared for a hiring panel?",
+            "opts": [
+              "When is our lunch break?",
+              "How early can I leave?",
+              "How is success judged?"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Confident hiring-panel English.",
+        "goodOutcome": "6/6 right! Confident hiring-panel English.",
         "trapNote": "Use 'One of my strengths IS', 'by + verb-ing', and statement order in polite questions."
       },
       "liveJigsaw": {
@@ -17179,8 +17236,8 @@ export const CURRICULUM = {
         "mission": "Form pairs or trios (Interviewer, Candidate, Observer) and run a live 2-minute mock interview.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about singular 'one of?",
-          "Sure! At NEOM Green Port, we usually use by / in.",
+          "Excuse me, could I ask about 'One of my main strengths IS...'?",
+          "Sure! At NEOM Green Port, we use 'by' or 'in' + Verb-ing to show clear actions.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Run all three roles using 'strengths is' and 'by'.",
@@ -17195,7 +17252,7 @@ export const CURRICULUM = {
               "Clue: One of my main strengths is staying organized under tight deadlines.",
               "Use: 2 phrases (One of my strengths is, experience in, solved it by)."
             ],
-            "spokenStarter": "Excuse me — One of my main strengths is proactive bilingual teamwork.",
+            "spokenStarter": "Welcome! Can you tell us about one of your main strengths?",
             "verifyPrompt": "Choose the accurate verb agreement for this hiring-panel interview sentence:",
             "verifyOptions": [
               "One of my goals are",
@@ -17205,8 +17262,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — معمل المقابلة الثلاثية (STAR) وطرح الأسئلة على لجنة التوظيف",
-            "stretchTrap": "Coordinate / Manage / Support / Verify (Drop 'I'!) — e.g. \"Coordinate daily inventory checks across three chilled bays.\"",
-            "stretchAns": "'One of my strengths is...' clearly signals a core professional competency before giving an example."
+            "stretchTrap": "Fix this sentence: \"One of my strengths are staying organized.\"",
+            "stretchAns": "Use singular 'is': \"One of my strengths is staying organized.\""
           },
           {
             "key": "role_b",
@@ -17216,9 +17273,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer using 'One of my main strengths IS...', 'I have experience IN...-ing', 'I solved it BY...-ing', and close with 1 polite 'Could you tell me...?' question!",
               "Clue: I resolved the late shipment by calling our backup carrier calmly.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Close with one polite 'Could you tell me...?' question in statement order."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "One of my main strengths is staying calm and organized.",
             "verifyPrompt": "I cut dock wait time ________ schedules early before the morning trucks arrived.",
             "verifyOptions": [
               "by checking",
@@ -17429,12 +17486,12 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about NEOM Green Port using \"Singular 'One of\".",
-          "clue": "Answer in 2 clear sentences using \"Singular 'One of\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about NEOM Green Port using \"Singular 'One of my... IS'\".",
+          "clue": "Answer in 2 clear sentences using \"One of my strengths IS...\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about NEOM Green Port using \"By / In\".",
-          "clue": "Answer in 2 clear sentences using \"By / In\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about NEOM Green Port using \"By / In + Verb-ing\".",
+          "clue": "Answer in 2 clear sentences using \"by / in + Verb-ing\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about NEOM Green Port using \"Action-Verb Lead\".",
@@ -17460,7 +17517,7 @@ export const CURRICULUM = {
         ],
         [
           "Could you tell me...",
-          "...when the onboarding program starts??"
+          "...when the onboarding program starts?"
         ],
         [
           "Could you please tell me...",
@@ -17472,7 +17529,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Singular 'One of\".",
+        "Find someone who can say 1 sentence with \"One of my main strengths IS...\".",
         "Find someone who knows 2 words from S29.",
         "Find someone who can ask a polite question about NEOM Green Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
