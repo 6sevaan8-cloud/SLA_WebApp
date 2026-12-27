@@ -3596,8 +3596,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
-        "points": []
+        "bigIdea": "هرم التحكم في المخاطر (٥ مستويات) يرتّب الحلول من الأقوى للأضعف: الإزالة ← الاستبدال ← الضوابط الهندسية ← الضوابط الإدارية ← معدات الوقاية الشخصية (PPE) كآخر خط دفاع.",
+        "points": [
+          "المستويان ١ و٢ (الأقوى): الإزالة تحذف الخطر نهائياً، والاستبدال يغيّر المادة السامة أو الديزل لبديل أكثر أماناً.",
+          "المستوى ٣ (الضوابط الهندسية): الحواجز، أقفال الأمان، ومراوح الشفط تحمي العمال تلقائياً حتى عند التعب.",
+          "المستوى ٤ (الضوابط الإدارية): التصاريح، اللوحات، وتدوير المناوبات تنظم العمل لكنها تعتمد على انتباه العامل.",
+          "المستوى ٥ (PPE — الأضعف): معدات الوقاية تحمي شخصاً واحداً فقط ولا تزيل الخطر، وتفشل عند سوء الاستخدام."
+        ],
+        "activityTip": "رتّب مستويات الهرم الخمسة، ثم خصص ميزانية ١٥٬٠٠٠ ريال لأعلى المستويات الممكنة بدلاً من الأقنعة وحدها."
       },
       "stage1": {
         "blueprintTitle": "5-Tier Hierarchy of Control Blueprint",
@@ -3633,12 +3639,12 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L05 Quick Check",
+        "title": "L05 Safety Risk Lab — 6 Quick Checks",
         "brief": "Pick 1 best answer in each box.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Jazan Chemical Bay, you swap harsh solvent wash for a safe soap cleaner. Which control tier is this?",
+            "label": "1. Swap Harsh Solvent for Soap",
             "opts": [
               "Administrative work rule",
               "Personal protective gear",
@@ -3647,30 +3653,57 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "2. A guard switch stops the conveyor belt automatically when lifted open. Which control tier is this?",
+            "label": "2. Interlock Stops Open Conveyor",
             "opts": [
-              "Engineering physical guard",
+              "Engineering safety guard",
               "Elimination of whole task",
               "Mandatory eye protection"
             ],
             "best": 0
           },
           {
-            "label": "3. Workers keep pulling off dust masks in 43 C heat during unloading. Why is PPE the weakest tier?",
+            "label": "3. Why PPE Is the Weakest Tier",
             "opts": [
               "PPE replaces safe guards",
               "PPE never removes hazards",
               "PPE stops heat exhaustion"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Ground Pallets — No High Lifts",
+            "opts": [
+              "Tier 1, hazard elimination",
+              "Tier 2, safer substitution",
+              "Tier 3, engineering guard"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 20-Min Cold-Room Rotations",
+            "opts": [
+              "Tier 1, cold elimination",
+              "Tier 4, admin scheduling",
+              "Tier 3, heater enclosure"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Noise Box + Earplugs Near Door",
+            "opts": [
+              "Using PPE as sole control",
+              "Skipping rigid guard fixes",
+              "Layering high + low tiers"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Top-tier thinking at Jazan Chemical Bay—you picked higher controls over weak posters and PPE alone.",
+        "goodOutcome": "Top-tier thinking at Jazan Chemical Bay—you nailed all 6 Hierarchy of Control checks over weak posters and PPE alone.",
         "trapNote": "Re-check the L05 Hierarchy of Control order: Eliminate and Substitute beat Engineering, Admin, and PPE."
       },
       "liveJigsaw": {
         "title": "Designing a Multi-Layer Safe System of Work",
-        "mission": "Allocate your 15,000 SAR budget across Engineering Lead A's options to solve Supervisor B's.",
+        "mission": "Read both role cards openly side-by-side to allocate your 15,000 SAR budget across the highest Hierarchy of Control tiers.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -3698,7 +3731,7 @@ export const CURRICULUM = {
               "Tier 4, admin work rule"
             ],
             "verifyAns": 0,
-            "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
+            "arHint": "قارن الأسعار مع قوة التحكم: بديل الغراء المائي (٦٬٠٠٠ ريال - استبدال) وقفل الرصيف المغناطيسي (٩٬٠٠٠ ريال - هندسي) يعطيان حماية عالية.",
             "stretchTrap": "Training, warning signs, Permits-to-Work, and job rotation guide safe behavior—but fail when workers rush or tire.",
             "stretchAns": "5 × 4 = 20 (Critical 15–25 Stop-Work band)."
           },
@@ -3721,7 +3754,7 @@ export const CURRICULUM = {
               "Tier 1, complete elimination"
             ],
             "verifyAns": 2,
-            "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
+            "arHint": "وجود اللحى في حرارة ٤٤°م يفشل إحكام الأقنعة (PPE)، كما أن تحرك الشاحنات المبكر يستوجب قفل عجلات هندسي تلقائي.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3743,7 +3776,7 @@ export const CURRICULUM = {
               "Tier 5, respirator gear"
             ],
             "verifyAns": 1,
-            "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
+            "arHint": "تأكد أن الفريق اختار المستويات العليا (الاستبدال والهندسي) قبل الاكتفاء بالأقنعة أو اللوحات الإرشادية.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3765,7 +3798,7 @@ export const CURRICULUM = {
               "Tier 4, admin scheduling"
             ],
             "verifyAns": 3,
-            "arHint": "The 5-Tier Hierarchy of Control & Engineering vs. Admin Defenses — Unit 3C (pp. 59–65) • CLOs 2.1, 2.2",
+            "arHint": "اجمع التكلفة مع فريقك: ٦٬٠٠٠ + ٩٬٠٠٠ = ١٥٬٠٠٠ ريال لحماية تلقائية مستدامة بدون الاعتماد على الذاكرة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3778,7 +3811,52 @@ export const CURRICULUM = {
         ],
         "bestDecision": 0
       },
-      "cases": [],
+      "cases": [
+        {
+          "stem": "A warehouse removes a manual high-shelf task by storing heavy drums only on ground pallets. Which tier is this?",
+          "options": [
+            "Tier 1, hazard elimination",
+            "Tier 2, safer substitution",
+            "Tier 3, engineering guard",
+            "Tier 4, admin work rule"
+          ],
+          "ans": 0,
+          "rationale": "Removing the hazard completely from the workplace is Tier 1 Elimination, the strongest control."
+        },
+        {
+          "stem": "At Abha Yard, painters stop using toxic lead primer and switch to low-fume water paint. Which control tier applies?",
+          "options": [
+            "Tier 5, dust respirator PPE",
+            "Tier 4, shift rotation schedule",
+            "Tier 2, material substitution",
+            "Tier 1, complete elimination"
+          ],
+          "ans": 2,
+          "rationale": "Replacing a hazardous chemical with a less harmful option is Tier 2 Substitution."
+        },
+        {
+          "stem": "Engineers mount fume-capture hoods right over battery-charging tables at Sudair Hub. Which tier is used?",
+          "options": [
+            "Tier 4, admin poster rule",
+            "Tier 3, engineering fix",
+            "Tier 2, fluid swap plan",
+            "Tier 5, respirator gear"
+          ],
+          "ans": 1,
+          "rationale": "Local exhaust ventilation captures fumes at the source, making it a Tier 3 Engineering control."
+        },
+        {
+          "stem": "A cold-store adds twenty-minute warm-up breaks and job rotation charts for order pickers. Which tier is this?",
+          "options": [
+            "Tier 1, cold elimination",
+            "Tier 2, ice substitution",
+            "Tier 3, heater enclosure",
+            "Tier 4, admin scheduling"
+          ],
+          "ans": 3,
+          "rationale": "Rules, training, permits, and timed shift rotations belong to Tier 4 Administrative controls."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #05 — Hierarchy Upgrade Proposal",
         "prompt": "A warehouse paints a 'Watch Out for Forklifts' sign on a blind corner and gives staff ear-defenders for a 92 dB compressor sitting beside the desks. Write a 30–40 word Hierarchy upgrade on blank paper.",
@@ -3789,7 +3867,7 @@ export const CURRICULUM = {
           "Give Elimination, Relocation, or Acoustic Enclosure for the 92 dB compressor"
         ],
         "keywords": "Hierarchy, Engineering barrier, noise-blocking enclosure, relocate, stronger than PPE",
-        "modelAnswer": "Floor signs and ear-defenders sit at the bottom of the Hierarchy because human errors and loose PPE still allow injuries. Install bolted steel Engineering barriers at the blind forklift corner. Relocate the noisy compressor outside inside an noise-blocking enclosure.",
+        "modelAnswer": "Floor signs and ear-defenders sit at the bottom of the Hierarchy because human errors and loose PPE still allow injuries. Install bolted steel Engineering barriers at the blind forklift corner. Relocate the noisy compressor outside inside a noise-blocking enclosure.",
         "whyWorks": "39 words; critiques weak Tier 4/5 controls and upgrades both hazards to Tier 1/3 Engineering defenses.",
         "ccq": "Did your upgrade protect everyone in the room automatically without needing ear-defenders?",
         "matchers": [],
@@ -3923,55 +4001,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Jazan Chemical Bay and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Say all 5 tiers of the Hierarchy of Control from strongest to weakest.",
+          "clue": "Elimination → Substitution → Engineering → Administrative → PPE."
         },
         {
-          "q": "Tell your partner 1 rule from The 5-Tier Hierarchy of that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Why is an automatic dock-lock stronger than a \"Stay Back\" floor sign?",
+          "clue": "Engineering barriers work automatically even when workers are tired or rushed."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Give one Substitution example that upgrades a toxic solvent or diesel truck.",
+          "clue": "Swap benzene for water-based cleaner, or diesel forklifts for electric ones."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Why does PPE sit at the very bottom of the 5-Tier Hierarchy?",
+          "clue": "It leaves the hazard intact, protects one person only, and fails if worn wrong."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting 1–2: Eliminate / Substitute...",
-          "...Always ask first: Can we remove the hazardous task completel"
+          "Tier 1 Elimination completely removes...",
+          "...the hazardous task or source from site."
         ],
         [
-          "When inspecting 3: Engineering Controls...",
-          "...Physical guards, interlock switches, speed limiters, and ven"
+          "Tier 2 Substitution swaps a hazard...",
+          "...for a safer chemical or electric machine."
         ],
         [
-          "When inspecting 4: Administrative Controls...",
-          "...Training, warning signs, Permits-to-Work, and job rotation g"
+          "Tier 3 Engineering controls protect...",
+          "...workers automatically with guards or locks."
         ],
         [
-          "When inspecting 5: PPE...",
-          "...PPE never removes the hazard! It only shields one worker and"
+          "Tier 4 Administrative controls use...",
+          "...permits, SOPs, signs, and shift rotations."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Tier 5 PPE is the weakest defense...",
+          "...because it fails if loose or taken off."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "Strong Safe Systems of Work layer...",
+          "...higher engineering fixes with PPE as backup."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L05.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows all 5 Hierarchy tiers in order.",
+        "Find someone who can give 1 Tier 1 Elimination example.",
+        "Find someone who can give 1 Tier 2 Substitution example.",
+        "Find someone who knows why Engineering beats Admin rules.",
+        "Find someone who can name 2 Tier 4 Administrative controls.",
+        "Find someone who knows why PPE sits at the bottom tier."
       ],
       "googleSlidesId": "1eh7La25RPeplQZ9z5oFEGH5WkYcSkrII1j6QjQ742DE"
     },
