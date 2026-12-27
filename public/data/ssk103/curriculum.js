@@ -7269,7 +7269,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، الموقف الإيجابي، وركائز الذكاء العاطفي الخمس وضبط النفس.",
-        "points": []
+        "points": [
+          "تمييز عوائق التواصل: الضوضاء والأعطال (مادي)، الرموز والمصطلحات غير الواضحة (دلالي)، الخوف والقلق (نفسي)، واختلاف العادات (ثقافي).",
+          "التمييز بين أساليب النزاع: التعاون يحقق فوزاً كاملاً للطرفين في قضايا السلامة، بينما الوسطية تقسم الوقت أو الموارد في الخلافات المتوسطة.",
+          "تسلسل الذكاء العاطفي: لاحظ الشعور (وعي بالذات) ← توقف وتنفس (ضبط النفس) ← أعد صياغة الموقف ← افهم الطرف الآخر (تعاطف) ← تصرف بهدوء.",
+          "دقة الكتابة في الاختبار النصفي: اكتب 10–20 كلمة للسؤال القصير و30–40 كلمة للسؤال التطبيقي مع استيفاء النقاط الثلاث المطلوبة."
+        ],
+        "activityTip": "في حصة المراجعة السريعة (60 دقيقة): ابدأ بالاستماع وفرز العادات في الخطوة 1، ثم اختبر الوحدتين 1 و2 في الخطوة 2 (6 أسئلة)، وتدرّب على التحدي الثنائي في الخطوة 3، واكتب الملاحظة التطبيقية (30–40 كلمة) في الخطوة 4، ثم شارك في المسابقة."
       },
       "stage1": {
         "blueprintTitle": "R01 Key Ideas Blueprint",
@@ -7298,33 +7304,39 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Habit 1",
-              "text": "Avoidance designed to shorten morning shift talks.",
+              "text": "Send 'Check the manifest' with no client name, gate number, or deadline.",
               "isError": true,
-              "fix": "Better habit: \"Clarity tailored to the audience knowledge level.\""
+              "fix": "Better habit: \"Include client, gate, and deadline to meet Completeness.\""
             },
             {
               "label": "Habit 2",
-              "text": "A clean line chart or infographic summary.",
+              "text": "Move away from loud dock noise and swap heavy acronyms for plain English.",
               "isError": false,
-              "fix": "Good! Keep doing this."
+              "fix": "Good! Fixing both physical and word-meaning barriers clears the message."
             },
             {
               "label": "Habit 3",
-              "text": "Word-meaning slang confusing international freight partners.",
+              "text": "Compromise on safety by checking only half of the cold-chain trucks.",
               "isError": true,
-              "fix": "Better habit: \"Nonverbal body language supporting spoken listening cues.\""
+              "fix": "Better habit: \"Use Collaborating on safety rules so every truck meets 100% standard.\""
             },
             {
               "label": "Habit 4",
-              "text": "Digital etiquette across modern workplace messaging tools.",
+              "text": "Paraphrase the driver's concern and name their hidden time stress calmly.",
               "isError": false,
-              "fix": "Good! Keep doing this."
+              "fix": "Good! Active listening plus Iceberg empathy de-escalates tension fast."
             },
             {
               "label": "Habit 5",
-              "text": "A physical barrier from faulty fiber cables.",
+              "text": "Read dense text slides with your back turned and snap at confused listeners.",
               "isError": true,
-              "fix": "Better habit: \"A cultural barrier in feedback style norms.\""
+              "fix": "Better habit: \"Use clean visual slides, face listeners, and pause before answering.\""
+            },
+            {
+              "label": "Habit 6",
+              "text": "Notice anger rising, pause ten seconds, and ask a calm open question.",
+              "isError": false,
+              "fix": "Good! Self-awareness plus self-regulation stops angry reactions."
             }
           ]
         }
@@ -7335,34 +7347,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+            "label": "1. A supervisor replaces complex port codes with plain words and adds a deadline. Which 7 C's pair shines?",
             "opts": [
-              "Clarity tailored to the audience knowledge level.",
-              "Avoidance designed to shorten morning shift talks.",
-              "Rigidity designed to block trainee safety questions."
+              "Clarity and full details.",
+              "Silence and short delays.",
+              "Jargon and rapid speeches."
             ],
             "best": 0
           },
           {
-            "label": "2. Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+            "label": "2. Loud forklift noise blocks a call while tough acronyms confuse a new loader. Which two barriers hit?",
             "opts": [
-              "A three-page unformatted block of dense prose.",
-              "A clean line chart or infographic summary.",
-              "A handwritten sticky note without any numbers."
+              "Cultural and legal barriers.",
+              "Physical and word barriers.",
+              "Digital and time barriers."
             ],
             "best": 1
           },
           {
-            "label": "3. During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+            "label": "3. Two managers face a high-stakes safety rule affecting both crews long term. Which conflict mode fits?",
             "opts": [
-              "Word-meaning slang confusing international freight partners.",
-              "Written legal contracts enforcing strict wage rules.",
-              "Nonverbal body language supporting spoken listening cues."
+              "Avoiding the rule all week.",
+              "Splitting safety checks in half.",
+              "Collaborating for full safety."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which reply combines active paraphrasing with Iceberg empathy for a rushed Yanbu driver?",
+            "opts": [
+              "Every driver waits at the gate.",
+              "You waited long, felt rushed.",
+              "Just sign the sheet right now."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. A lead spots anger rising, pauses ten seconds, and reframes the delay into a plan. Which sequence is this?",
+            "opts": [
+              "Blame, anger, then quiet escape.",
+              "Gossip, delay, then harsh fines.",
+              "Notice, pause, then reframe."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. When reviewing an Empathy Map for a tired night crew, why check 'Does' alongside 'Says'?",
+            "opts": [
+              "Actions show hidden stress.",
+              "Words replace safety rule books.",
+              "Maps count only weekly emails."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -7389,13 +7428,13 @@ export const CURRICULUM = {
             "spokenStarter": "Here is Case One: name both barriers and one clear fix.",
             "verifyPrompt": "A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
             "verifyOptions": [
-              "Clarity tailored to the audience knowledge level.",
-              "Avoidance designed to shorten morning shift talks.",
-              "Rigidity designed to block trainee safety questions.",
-              "Secrecy designed to hide daily team targets."
+              "Clarity using plain team words.",
+              "Avoiding long morning briefs.",
+              "Blocking new trainee questions.",
+              "Hiding clear daily shift goals."
             ],
             "verifyAns": 0,
-            "arHint": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، ",
+            "arHint": "دور مسؤول الأسئلة (أ): اختبر زميلك في حالتين: (1) ضوضاء الرصيف والمصطلحات الصعبة مع الحلول، (2) خطوات الذكاء العاطفي عند وصول بريد غاضب.",
             "stretchTrap": "What mistake happens if teams skip Midterm Revision 1: 7 C's, Barriers, Conflict, Listening & EI?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -7412,13 +7451,13 @@ export const CURRICULUM = {
             "spokenStarter": "Great! Now explain win-win teamwork versus meeting halfway.",
             "verifyPrompt": "Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
             "verifyOptions": [
-              "A three-page unformatted block of dense prose.",
-              "A handwritten sticky note without any numbers.",
-              "A clean line chart or infographic summary.",
-              "A whispered rumour near the breakroom sink."
+              "Three dense pages of plain text.",
+              "A rough note with zero numbers.",
+              "A clean chart or visual summary.",
+              "A quiet rumor near break rooms."
             ],
             "verifyAns": 2,
-            "arHint": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، ",
+            "arHint": "دور المتحدي (ب): أجب بإنجليزية واضحة ومختصرة، ثم اسأل زميلك عن الفرق بين التعاون والوسطية والاستماع العميق وتبادلا الأدوار.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -7435,13 +7474,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
             "verifyOptions": [
-              "Nonverbal body language supporting spoken listening cues.",
-              "Word-meaning slang confusing international freight partners.",
-              "Written legal contracts enforcing strict wage rules.",
-              "Physical noise disrupting microphone audio clarity."
+              "Body language showing calm care.",
+              "Hard slang confusing new peers.",
+              "Legal rules covering pay dates.",
+              "Loud noise cutting mic clarity."
             ],
             "verifyAns": 0,
-            "arHint": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، ",
+            "arHint": "دور المراجع: تأكد أن كل إجابة تستخدم القاعدة الصحيحة من الوحدتين 1 أو 2، وساعد زميلك بلطف على توضيح أي عبارة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -7458,13 +7497,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Knowing the right reply speed and polite tone on work chat apps is called what?",
             "verifyOptions": [
-              "Team mood spreading in work meetings.",
-              "First-number bias during price talks.",
-              "Less effort inside a very big group.",
-              "Digital manners for polite work chats."
+              "Team mood spread across desks.",
+              "First-number bias in price talks.",
+              "Low effort inside big work teams.",
+              "Digital manners in work chats."
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة نصف الفصل الأولى تغطي الوحدتين 1 و2: حلقة التواصل والسبع C، عوائق التواصل، الاستماع الفعّال وأساليب حل النزاعات، ",
+            "arHint": "دور قائد الفريق: حافظ على سرعة المراجعة ووضوح النقاش لمدة 3 دقائق، واختر مع الفريق 3 جمل مراجعة متفق عليها لكتابتها.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -7528,9 +7567,9 @@ export const CURRICULUM = {
         "prompt": "During a video call with international logistics partners, a presenter speaks fast using local idioms on text-heavy slides, then snaps defensively when someone looks confused. Write a 30–40 word fix covering: (1) slide/language clarity, (2) cultural & active-listening care, and (3) EI self-regulation.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Single-point visual slides & plain words",
+          "2. Cultural care & active listening check",
+          "3. EI self-regulation pause instead of snapping"
         ],
         "keywords": "Noise is physical..., First I pause..., Under the Iceberg..., Win-win vs. 50/50...",
         "modelAnswer": "Replace text-heavy slides with clean single-point charts and swap local idioms for plain, culturally inclusive English. Watch visual listener cues and invite clarifying questions actively. Finally, practice calm self-regulation by pausing before answering instead of snapping defensively.",
@@ -7538,9 +7577,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I replace dense slides and local idioms with clean visuals and plain English?",
+          "Did I include cultural care, visual cue checks, and active listening questions?",
+          "Did I add a calm EI self-regulation pause within 30–40 clear words?"
         ]
       },
       "projectMilestone": null,
@@ -7651,47 +7690,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Give 1 example of a physical barrier and 1 word-meaning barrier from a Saudi dock.",
+          "clue": "Name the exact fast fix for each barrier."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "When should you use Collaborating instead of Compromising?",
+          "clue": "Give 1 safety example and 1 scheduling example."
         },
         {
-          "q": "Act out a quick 20s Madinah Ops Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Walk your partner through the EI sequence after an angry 4 PM email.",
+          "clue": "Say: Notice → Pause → Reframe → Calm reply."
         },
         {
-          "q": "Share 1 habit from Midterm Revision 1: 7 C's, you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Pick 1 Units 1–2 topic from R01 you want to practice most before the Midterm.",
+          "clue": "Ask your partner to quiz you with 1 quick port scenario!"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When dock noise blocks a radio call...",
+          "...move to a quiet zone—that is a physical barrier."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "When heavy jargon confuses new staff...",
+          "...switch to plain English for clarity."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When two crews face a key safety rule...",
+          "...choose Collaborating for a 100% safe win-win."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When two planners overlap a room booking...",
+          "...use Compromising to split the time fairly."
+        ],
+        [
+          "Before answering a sharp, unfair email...",
+          "...notice the trigger, pause, and reframe calmly."
+        ],
+        [
+          "When a coworker says 'I'm fine' but shakes...",
+          "...trust the Empathy Map gap and check in kindly."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from R01.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name 4 of the 7 C's from memory.",
+        "Find someone who can explain Physical vs. Word-meaning barriers.",
+        "Find someone who knows when to Collaborate vs. Compromise.",
+        "Find someone who can name Goleman's 5 EI pillars.",
+        "Find someone who can explain the 4 lanes of an Empathy Map.",
+        "Find someone who remembers the 30–40 word rule for LAQs."
       ]
     },
     {
