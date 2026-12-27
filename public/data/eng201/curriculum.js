@@ -11623,20 +11623,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "3:00",
-          "title": "L18 Video #1",
+          "title": "IoT & Smart Supply Chain Logistics",
           "youtubeId": "PABXmUbtILw"
         },
         {
           "slot": 2,
           "slide": 14,
           "duration": "2:42",
-          "title": "L18 Video #2",
+          "title": "Cloud Computing in 2 Minutes",
           "youtubeId": "N0SYCyS2xZA"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني متوازن بعبارات ربط واضحة (Signposting).",
-        "points": []
+        "points": [
+          "عبارات البداية (Opening Signposts): نستخدم Today we will present / To begin with لتقديم الفكرة الأولى.",
+          "الدليل والإضافة (Evidence & Addition): نستخدم For instance للمثال، و Furthermore / In addition لإضافة ميزة جديدة.",
+          "ربط السبب بالنتيجة (Cause-Result): نستخدم As a result / Consequently + جملة كاملة لبيان أثر التقنية.",
+          "الخاتمة والدعوة للإجراء (Call to Action): نختم بـ In conclusion, we recommend approving... لاقتراح خطوة عملية."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L18 — Technical Terminology & formal tone Blueprint",
@@ -11661,39 +11666,54 @@ export const CURRICULUM = {
         "lab": {
           "type": "compare",
           "title": "Myth vs. Fact Buzzer (L18)",
-          "prompt": "Tap MYTH or FACT for each technical sentence:",
+          "prompt": "Tap FACT or MYTH for each smart-logistics statement:",
           "cards": [
             {
-              "claim": "Rule check: Today we will present... • To begin with, ... — e.g. To begin with, IoT sensors stream liv",
+              "claim": "IoT sensors stream live cargo temperature and shock data to cloud dashboards.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Connected IoT tags send real-time condition readings over networks."
             },
             {
-              "claim": "Rule check: For instance, ... • Furthermore, / In addition, ... — e.g. Furthermore, RPA automates repe",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "RPA is a heavy metal robot arm that lifts pallets onto delivery trucks.",
+              "isFact": false,
+              "why": "MYTH: RPA is software automation for digital tasks like billing and invoice entry."
             },
             {
-              "claim": "Rule check: As a result, / Consequently, + [Subject + Verb] — e.g. As a result, order processing takes",
+              "claim": "A Digital Twin lets managers test new warehouse layouts safely before spending.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Digital Twins mirror the physical hub virtually to simulate changes."
             },
             {
-              "claim": "Rule check: In conclusion, ... + We urge / recommend approving... — e.g. In conclusion, we recommend l",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "\"In conclusion, welcome everyone!\" is a strong opening line for a tech pitch.",
+              "isFact": false,
+              "why": "MYTH: Use \"To begin with,\" to open; save \"In conclusion,\" for your closing CTA."
             },
             {
-              "claim": "Rule check: Today we will present... • To begin with, ... — e.g. To begin with, IoT sensors stream liv",
+              "claim": "Cloud SaaS software runs online by subscription without on-site server rooms.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: SaaS scales online across branches with fast deployment."
+            },
+            {
+              "claim": "\"For instance,\" introduces your final summary and thirty-day pilot request.",
+              "isFact": false,
+              "why": "MYTH: \"For instance,\" introduces a concrete example or proof mid-pitch."
+            },
+            {
+              "claim": "Blockchain stores shared shipment records in a tamper-evident ledger.",
+              "isFact": true,
+              "why": "FACT: Partners verify records across a decentralized ledger."
+            },
+            {
+              "claim": "A strong executive pitch should end with zero next step or recommendation.",
+              "isFact": false,
+              "why": "MYTH: Always close with a clear Call to Action such as a 30-day pilot."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L18 Tech Pitch Signpost Check",
-        "brief": "Pick the best signpost for opening, adding evidence, and linking results.",
+        "brief": "Choose the right signpost, RPA distinction, or Digital Twin role.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -11708,8 +11728,8 @@ export const CURRICULUM = {
           {
             "label": "2. Evidence signpost: Add a real Jeddah port example mid-pitch.",
             "opts": [
-              "Finally, Jeddah cut waits.",
-              "In closing, Jeddah cut waits.",
+              "Finally, Jeddah cut wait time.",
+              "In closing, Jeddah cut delays.",
               "For example, Jeddah cut waits."
             ],
             "best": 2
@@ -11722,19 +11742,46 @@ export const CURRICULUM = {
               "In contrast, orders move fast."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Closing signpost: Introduce your final 30-day pilot recommendation.",
+            "opts": [
+              "To begin with, run a pilot.",
+              "In conclusion, run a pilot.",
+              "For instance, run a pilot."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. RPA vs. hardware: What best describes Robotic Process Automation?",
+            "opts": [
+              "Heavy crane lifting pallets",
+              "Floor robot hauling cartons",
+              "Software bot doing invoices"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Digital Twin role: How does a Digital Twin help hub managers?",
+            "opts": [
+              "Virtual replica for safe tests",
+              "Paper backup copy of manifests",
+              "Extra forklift battery charger"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Your signposts move smoothly from start to proof to result.",
+        "goodOutcome": "6/6 right! Your signposts, RPA vs. hardware, and Digital Twin knowledge are spot on.",
         "trapNote": "Check the red box — match opening, example, result, and closing signposts."
       },
       "liveJigsaw": {
         "title": "2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4 Dress Rehearsal!)",
-        "mission": "Resolve the live logistics scenario (2-Minute Signposted Smart-Hub Pitch & Executive Q&A (Slide 4.",
+        "mission": "Deliver a 2-minute signposted smart-hub pitch (IoT, Cloud SaaS, Digital Twin/RPA) and close with a 30-day pilot Call to Action.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Jeddah Islamic Port: we use 🟢 opening signposts.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "To begin with, connected IoT sensors and cloud SaaS give live visibility.",
+          "Furthermore, a Digital Twin tests layouts while RPA automates billing.",
+          "In conclusion, we recommend approving a thirty-day pilot."
         ],
         "gapSummary": "Best team plan: Signpost start, proof, and result, then pitch a pilot.",
         "roles": [
@@ -11751,15 +11798,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "During a technical pitch, which signpost cleanly introduces your first main argument?",
             "verifyOptions": [
-              "In conclusion, welcome everyone",
-              "Finally, let us start",
-              "By the way, goodbye",
-              "To begin with, sensors save"
+              "To begin with, sensors save.",
+              "In conclusion, thank you all",
+              "Finally, let us close today.",
+              "As a result, good morning."
             ],
-            "verifyAns": 3,
-            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني م",
-            "stretchTrap": "As a result, / Consequently, + [Subject + Verb] — e.g. As a result, order processing takes under five minutes.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "verifyAns": 0,
+            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني متوازن بعبارات ربط واضحة (Signposting).",
+            "stretchTrap": "Why do strong executive pitches separate \"For instance,\" from \"As a result,\"?",
+            "stretchAns": "\"For instance,\" gives concrete evidence, while \"As a result,\" links the tech directly to business impact."
           },
           {
             "key": "role_b",
@@ -11774,13 +11821,13 @@ export const CURRICULUM = {
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
             "verifyPrompt": "Which signpost introduces concrete numbers or a real Saudi port example mid-presentation?",
             "verifyOptions": [
-              "In summary, hello team",
-              "For instance, Jeddah cut waits",
-              "To start, thank you",
-              "Last of all, welcome"
+              "In summary, we stop now.",
+              "For instance, waits fell",
+              "To start, welcome team.",
+              "Last of all, thank you."
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني م",
+            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني متوازن بعبارات ربط واضحة (Signposting).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -11794,15 +11841,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which closing talk element tells managers the exact next step to approve?",
+            "verifyPrompt": "Which closing element tells managers the exact next action to approve after a pitch?",
             "verifyOptions": [
               "A list of past delays",
-              "A short team background",
+              "A team history review",
               "A clear call to action",
-              "A chart of old costs"
+              "A table of old invoices"
             ],
             "verifyAns": 2,
-            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني م",
+            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني متوازن بعبارات ربط واضحة (Signposting).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -11816,15 +11863,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "How does Machine Learning improve delivery route planning over months of operation?",
+            "verifyPrompt": "What is a Digital Twin inside a modern automated logistics hub?",
             "verifyOptions": [
-              "Drivers guess random streets",
-              "Paper maps print thicker",
-              "Algorithms learn traffic patterns",
-              "Trucks remove GPS antennas"
+              "Paper shift log binder",
+              "Local email archive box",
+              "Spare forklift dock bay",
+              "Live virtual hub model"
             ],
-            "verifyAns": 2,
-            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني م",
+            "verifyAns": 3,
+            "arHint": "نتعلم الأتمتة وإنترنت الأشياء (IoT) والحوسبة السحابية (Cloud/SaaS) والتوأم الرقمي (Digital Twin) وكيفية تقديم عرض تقني متوازن بعبارات ربط واضحة (Signposting).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -11843,9 +11890,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word signposted smart-logistics pitch covering: [1] 'To begin with,' + IoT sensors and cloud SaaS visibility, [2] 'Furthermore,' + RPA or Digital Twin simulation, and [3] 'In conclusion,' + pilot call to action.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Open with \"To begin with,\" + IoT sensors and cloud SaaS.",
+          "Add \"Furthermore,\" + RPA or Digital Twin simulation.",
+          "Close with \"In conclusion,\" + pilot call to action (30–40w)."
         ],
         "keywords": "To begin with / Furthermore, RPA, IoT & Cloud SaaS, Digital Twin & Blockchain, In conclusion + Call to Action",
         "modelAnswer": "To begin with, connected IoT sensors stream live cargo temperatures into our cloud SaaS dashboard. Furthermore, a Digital Twin tests new dock layouts while RPA automates billing. In conclusion, we recommend approving a thirty-day Riyadh pilot.",
@@ -11853,9 +11900,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses 3 distinct signposts in logical pitch order.",
+          "Separates software RPA from physical robots clearly.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -11982,55 +12029,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟢 Opening Signposts\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Open a 20-second pitch using \"To begin with,\" and mention IoT sensors.",
+          "clue": "Check your partner gives 1 clear problem or live data benefit."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🔵 Evidence &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Add a second tech tool using \"Furthermore,\" (Cloud SaaS, RPA, or Digital Twin).",
+          "clue": "Check RPA is described as software, not a warehouse arm."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟠 Cause-Result Bridge\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Link tech to results using \"As a result,\" or \"Consequently,\".",
+          "clue": "Listen for a complete [Subject + Verb] clause after the comma."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟣 Finale &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Close your pitch using \"In conclusion, we recommend approving…\".",
+          "clue": "Make sure the Call to Action names one concrete pilot step."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "To begin with, IoT sensors...",
+          "...stream live reefer temperatures online."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Furthermore, RPA software bots...",
+          "...automate repetitive freight invoice entry."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Cloud SaaS lets growing hubs...",
+          "...scale software without on-site servers."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "A Digital Twin tests layouts...",
+          "...virtually before changing physical racks."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "As a result of automation...",
+          "...order processing takes under five minutes."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "In conclusion, we recommend...",
+          "...approving a thirty-day Riyadh pilot."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L18 example aloud.",
-        "Find someone who knows 2 technical words from L18.",
-        "Find someone who can write a 1-line Jeddah Islamic Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain RPA vs. an AMR in one sentence.",
+        "Find someone who knows what a Digital Twin does before peak waves.",
+        "Find someone who can open a pitch with \"To begin with,\".",
+        "Find someone who knows one benefit of Cloud SaaS software.",
+        "Find someone who can link tech to results with \"As a result,\".",
+        "Find someone who can give a clear 30-day pilot Call to Action."
       ]
     },
     {
