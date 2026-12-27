@@ -5676,7 +5676,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "في نظام العمل السعودي، الأخلاق المهنية مسؤولية مشتركة: صاحب العمل يوفّر الأجر في موعده وبيئة آمنة وعادلة، والموظف يلتزم بالأمانة وحفظ السرية واحترام أوقات العمل وتعليمات السلامة.",
-        "points": []
+        "points": [
+          "واجبات صاحب العمل: الالتزام بالعقد، دفع الأجور في موعدها، توفير معدات السلامة والتدريب، والعدل في التعامل والترقيات.",
+          "واجبات الموظف: أداء العمل بأمانة وإتقان، ارتداء معدات الوقاية، استخدام أصول الشركة للعمل فقط، وحفظ سرية بيانات العملاء.",
+          "تضارب المصالح: أي هدية أو علاقة عائلية قد تؤثر على قرار المناقصة يجب الإفصاح عنها فوراً والتنحي عن التقييم.",
+          "المعضلات الأخلاقية والتصعيد الرسمي: عند تعارض واجبين أخلاقيين، وثّق الحقائق بموضوعية وارجع إلى قنوات الموارد البشرية أو السلامة الرسمية."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع وبطاقات صح/خطأ في الخطوة 1، ثم أكمل 6 أسئلة في الخطوة 2، وتدرّب على مراجعة الحالة الأخلاقية في الخطوة 3، واكتب الحكم الأخلاقي (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L08 Key Ideas Blueprint",
@@ -5704,29 +5710,34 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace tip:",
           "cards": [
             {
-              "claim": "In L08, the best move is: \"Use company resources diligently for legitimate duties.\"",
+              "claim": "Under Saudi Labor Law, employers must provide PPE and hazard training before staff run forklifts.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L08 lesson rule."
+              "why": "FACT: Safe working conditions, protective gear, and clear training are core employer duties."
             },
             {
-              "claim": "In L08, the best move is: \"A physical barrier requiring quieter headset speakers.\"",
+              "claim": "If a cousin submits the lowest freight bid, scoring it quietly without telling your boss is fine.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"An ethical dilemma requiring structured principled reasoning.\". Correct answer matches the L08 lesson rule."
+              "why": "MYTH: Family ties create a conflict of interest; you must disclose the link and step aside."
             },
             {
-              "claim": "In L08, the best move is: \"Disclose the tie immediately and step aside.\"",
+              "claim": "Employees must protect private client price lists and never copy them to a personal USB drive.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L08 lesson rule."
+              "why": "FACT: Guarding confidential commercial data is a strict legal and ethical employee duty."
             },
             {
-              "claim": "In L08, the best move is: \"Groupthink suppressing honest safety hazard alerts.\"",
+              "claim": "When wages are delayed, leaking client logs in protest is a smart way to demand fairness.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Discipline and punctuality showing respect for colleagues.\". Correct answer matches the L08 lesson rule."
+              "why": "MYTH: Retaliation breaks data privacy law; document the facts and report via official HR channels."
             },
             {
-              "claim": "In L08, the best move is: \"Integrity and honesty through transparent truth telling.\"",
+              "claim": "Accepting a pricey watch from a vendor hurts team trust even if you try to score tenders fairly.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L08 lesson rule."
+              "why": "FACT: Even the appearance of favoritism damages trust and violates anti-corruption standards."
+            },
+            {
+              "claim": "Supervisors may coach friends privately while publicly punishing new hires for the same error.",
+              "isFact": false,
+              "why": "MYTH: Ethical leadership requires identical, fair coaching and documented procedures for everyone."
             }
           ]
         }
@@ -5737,34 +5748,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+            "label": "1. Under Saudi Labor Law, what ethical duty governs how an employee uses company tools and fuel cards?",
             "opts": [
-              "Use company resources diligently.",
-              "Run a private side business using office printers.",
-              "Leave shift posts early whenever supervisors travel."
+              "Use firm assets strictly for work.",
+              "Run side errands with office gear.",
+              "Leave shift posts early each week."
             ],
             "best": 0
           },
           {
-            "label": "2. What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+            "label": "2. What must an ethical employer provide before workers operate heavy warehouse forklifts?",
             "opts": [
-              "A physical barrier requiring quieter headset speakers.",
-              "An ethical dilemma.",
-              "A Gantt dependency requiring updated bar dates."
+              "Verbal hints with no written rule.",
+              "Safe gear and clear training.",
+              "Cash bonuses for faster rush runs."
             ],
             "best": 1
           },
           {
-            "label": "3. While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+            "label": "3. Noura reviews three cleaning bids and sees her cousin owns one firm. What is her ethical move?",
             "opts": [
-              "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone.",
-              "Disclose the tie immediately and step aside."
+              "Score her cousin first quietly.",
+              "Ask her cousin to lower quotes.",
+              "Declare the tie and step aside."
             ],
             "best": 2
+          },
+          {
+            "label": "4. A vendor offers a dispatcher a pricey watch right before scoring tenders. What should he do?",
+            "opts": [
+              "Keep it quiet and score alone.",
+              "Refuse it and report the offer.",
+              "Share it with warehouse friends."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. What term describes a clash between two real moral duties with no effortless choice?",
+            "opts": [
+              "A scheduling gap across shifts.",
+              "A physical barrier at the gate.",
+              "An ethical dilemma to analyze."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. How should a worker report missing PPE or delayed wages under Saudi workplace ethics?",
+            "opts": [
+              "Log facts and alert HR channels.",
+              "Leak client lists onto social apps.",
+              "Skip helmet rules to protest fast."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -5791,13 +5829,13 @@ export const CURRICULUM = {
             "spokenStarter": "I must refuse this request to protect company privacy.",
             "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "verifyOptions": [
-              "Run a private side business using office printers.",
-              "Use company resources diligently for legitimate duties.",
-              "Leave shift posts early whenever supervisors travel.",
-              "Share internal security codes with former staff."
+              "Run side errands with office gear.",
+              "Use firm assets strictly for work.",
+              "Leave shift posts early each week.",
+              "Share gate codes with past staff."
             ],
             "verifyAns": 1,
-            "arHint": "في نظام العمل السعودي، الأخلاق المهنية مسؤولية مشتركة: صاحب العمل يوفّر الأجر في موعده وبيئة آمنة وعادلة، والموظف يلتزم ",
+            "arHint": "دور مستشار الأخلاقيات (أ): في الحالة الرابعة، يطلب صديق في شركة منافسة تلميحاً عن أسعار المناقصة؛ اذكر مخالفتين وارفض بلطف.",
             "stretchTrap": "What mistake happens if teams skip Employer & Employee Work Ethics Under Saudi Labor Law?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -5814,13 +5852,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good ruling! Now share one employer duty under Saudi law.",
             "verifyPrompt": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "verifyOptions": [
-              "A physical barrier requiring quieter headset speakers.",
-              "A Gantt dependency requiring updated bar dates.",
-              "A Pomodoro sprint requiring five-minute rest.",
-              "An ethical dilemma requiring structured principled reasoning."
+              "A physical wall at the main gate.",
+              "A Gantt bar needing new dates.",
+              "A break timer set for ten mins.",
+              "An ethical dilemma at work today."
             ],
             "verifyAns": 3,
-            "arHint": "في نظام العمل السعودي، الأخلاق المهنية مسؤولية مشتركة: صاحب العمل يوفّر الأجر في موعده وبيئة آمنة وعادلة، والموظف يلتزم ",
+            "arHint": "دور قاضي المراجعة (ب): أيّد قرار زميلك حول السرية، واسأل سؤال اختبار عن التسرّع غير الآمن، وحدد واجب صاحب العمل والموظف.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -5837,13 +5875,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
             "verifyOptions": [
-              "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone.",
-              "Disclose the tie immediately and step aside.",
-              "Tell her brother rival prices before Friday."
+              "Delete other bids from folders.",
+              "Score her cousin first quietly.",
+              "Declare the tie and step aside.",
+              "Send rival prices to her cousin."
             ],
             "verifyAns": 2,
-            "arHint": "في نظام العمل السعودي، الأخلاق المهنية مسؤولية مشتركة: صاحب العمل يوفّر الأجر في موعده وبيئة آمنة وعادلة، والموظف يلتزم ",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس الثامن (حقوق وواجبات نظام العمل، السرية، أو تضارب المصالح) وصحّحها بلطف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -5858,15 +5896,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Arriving five minutes early for every shift briefing and submitting logs on schedule demonstrates which positive work ethic?",
+            "verifyPrompt": "Under Saudi Labor Law ethics, how must a supervisor handle the same scanning mistake made by a friend and a new hire?",
             "verifyOptions": [
-              "Groupthink suppressing honest safety hazard alerts.",
-              "Conflict of interest harming vendor selection fairness.",
-              "Procrastination and delay forcing peers to wait.",
-              "Discipline and punctuality showing respect for colleagues."
+              "Excuse the friend and fine the hire.",
+              "Hide both errors from audit logs.",
+              "Mock both clerks in the yard chat.",
+              "Apply equal coaching and fair steps."
             ],
             "verifyAns": 3,
-            "arHint": "في نظام العمل السعودي، الأخلاق المهنية مسؤولية مشتركة: صاحب العمل يوفّر الأجر في موعده وبيئة آمنة وعادلة، والموظف يلتزم ",
+            "arHint": "دور قائد الفريق: وجّه النقاش الهادئ لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها بوضوح على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -5930,9 +5968,9 @@ export const CURRICULUM = {
         "prompt": "A warehouse manager pressures temporary staff to skip helmet rules for speed and delays overtime clarity, while a clerk considers leaking client logs in protest. Write a 30–40 word ethical ruling covering: (1) employer Saudi law duties, (2) employee data privacy/safety duties, and (3) proper escalation.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Employer duty: safe PPE & clear contract pay",
+          "2. Employee duty: keep client data confidential",
+          "3. Proper HR / official channel reporting"
         ],
         "keywords": "Under Saudi Labor Law..., Conflict of interest..., Strict data privacy..., Transparent escalation...",
         "modelAnswer": "Under Saudi Labor Law, the employer must enforce helmet safety rules and honor clear overtime contract terms. However, the clerk must never leak confidential client logs in retaliation. Instead, report safety and pay concerns openly through HR compliance channels.",
@@ -5940,9 +5978,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I state the employer's legal duty for helmets and clear overtime pay?",
+          "Did I state the employee's duty not to leak confidential client logs?",
+          "Did I cite HR/compliance channels within 30–40 clear words?"
         ]
       },
       "projectMilestone": {
@@ -6057,47 +6095,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Name 1 employer duty and 1 employee duty under Saudi Labor Law.",
+          "clue": "Link each duty to a real shift moment at Riyadh Shift Desk."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "A vendor offers you a pricey gift before a bid score. What do you say politely?",
+          "clue": "Refuse calmly and mention conflict-of-interest rules."
         },
         {
-          "q": "Act out a quick 20s Riyadh Shift Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20s refusal when a friend asks for private client price lists.",
+          "clue": "Keep the tone polite, firm, and clear on data privacy."
         },
         {
-          "q": "Share 1 habit from Employer & Employee Work Ethics you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 Saudi Labor Law ethics habit from L08 you will practice this week.",
+          "clue": "Ask: 'Why does that habit protect both you and your team?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Under Saudi Labor Law, employers must...",
+          "...pay agreed wages on time and provide safe PPE."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "When you sign a work contract, you must...",
+          "...use company tools and time for real work duties."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "If a relative owns a bidding company...",
+          "...disclose the tie immediately and step aside."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When a vendor offers a gift before scoring...",
+          "...refuse politely and report the conflict of interest."
+        ],
+        [
+          "If you find private client prices on a printer...",
+          "...return them privately without copying or sharing."
+        ],
+        [
+          "When facing a safety or overtime violation...",
+          "...document the facts and report via HR channels."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L08.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name 2 employer duties under Saudi Labor Law.",
+        "Find someone who can name 2 employee duties at work.",
+        "Find someone who can explain what a conflict of interest is.",
+        "Find someone who knows how to handle a vendor gift offer.",
+        "Find someone who can define an ethical dilemma in 1 sentence.",
+        "Find someone who knows the safe channel to report PPE violations."
       ]
     },
     {
