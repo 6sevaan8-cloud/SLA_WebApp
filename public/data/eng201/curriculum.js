@@ -2339,20 +2339,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:51",
-          "title": "L02 Video #1",
+          "title": "Warehouse Safety & PPE Essentials",
           "youtubeId": "kcM9u4heDVk"
         },
         {
           "slot": 2,
           "slide": 13,
           "duration": "1:19",
-          "title": "L02 Video #2",
+          "title": "Modal Verbs Explained (must / must not)",
           "youtubeId": "AjyGUF6Fcts"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذاء السلامة.",
-        "points": []
+        "points": [
+          "القاعدة الإلزامية: الفاعل + must + الفعل المجرد V1 (بدون to) — مثال: All visitors must wear a helmet.",
+          "الممنوع تماماً: الفاعل + must not + الفعل المجرد V1 — مثال: Guests must not cross yellow barriers.",
+          "الطلب المهذب للزوار: ?...Could you please + V1 — مثال: Could you please sign in at reception?",
+          "وظيفة المعدات: [الأداة] + reads / moves / protects + [المفعول] — مثال: RFID gates read pallet tags."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L02 — Technical Terminology & formal tone Blueprint",
@@ -2381,40 +2386,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "[Subject] + must + [Base Verb V1] (NO 'to'!) — e.g. All visitors must wear a safety helmet.",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "All visitors must to wear a safety helmet.",
+              "isError": true,
+              "fix": "Remove \"to\" after must: All visitors must wear a safety helmet."
             },
             {
               "label": "Check 2",
-              "text": "[Subject] + must not + [Base Verb V1] — e.g. Guests must not cross yellow safety barriers.",
+              "text": "Guests must not cross yellow safety barriers.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Clear rule: must not + base verb \"cross\"."
             },
             {
               "label": "Check 3",
-              "text": "Could you please + [Base Verb V1]...? — e.g. Could you please sign in at reception?",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "Guests don't must touch moving conveyor belts.",
+              "isError": true,
+              "fix": "Use \"must not\" directly: Guests must not touch moving conveyor belts."
             },
             {
               "label": "Check 4",
-              "text": "[Tool] + reads / moves / protects + [Object] — e.g. RFID gates read pallet tags automatically.",
+              "text": "Could you please sign in at reception?",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Polite request: Could you please + base verb \"sign\"."
             },
             {
               "label": "Check 5",
-              "text": "[Subject] + must + [Base Verb V1] (NO 'to'!) — e.g. All visitors must wear a safety helmet.",
+              "text": "Hey visitor, write your name on paper fast!",
+              "isError": true,
+              "fix": "Use polite hosting tone: Could you please sign in here?"
+            },
+            {
+              "label": "Check 6",
+              "text": "RFID gates read pallet tags automatically.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Clear tool function: singular/plural subject + active verb."
+            },
+            {
+              "label": "Check 7",
+              "text": "Every badge must remains visible at all times.",
+              "isError": true,
+              "fix": "Use base verb after must: Every badge must remain visible."
+            },
+            {
+              "label": "Check 8",
+              "text": "Safety boots protect worker feet near docks.",
+              "isError": false,
+              "fix": "Clear PPE function sentence with base active verb \"protect\"."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L02 Visitor & PPE Language Check",
-        "brief": "Pick the accurate safety modal, polite request, or tool line for each task.",
+        "brief": "Pick the accurate safety modal, polite request, or tool line for each of the 6 visitor & PPE tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -2443,19 +2466,46 @@ export const CURRICULUM = {
               "RFID gates lift heavy loads."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Forbidden rule: Stop a guest from crossing a yellow barrier.",
+            "opts": [
+              "Guests must not cross here.",
+              "Guests not must cross here.",
+              "Guests do not must cross."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Badge rule: Remind visitors to keep ID badges clearly visible.",
+            "opts": [
+              "Badges must stays visible.",
+              "Badges must remain visible.",
+              "Badges are must be visible."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Conveyor tool: Pick the right function for a belt conveyor.",
+            "opts": [
+              "It guards worker heads.",
+              "It prints customs bills.",
+              "It moves cartons smoothly."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You used must, polite visitor requests, and tool verbs accurately.",
-        "trapNote": "Check the red box — remember no 'to' after must, and match each tool verb."
+        "goodOutcome": "6/6 right! You used must, must not, polite visitor requests, and tool verbs accurately.",
+        "trapNote": "Check the red box — remember no \"to\" after must, and match each tool verb."
       },
       "liveJigsaw": {
         "title": "Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing",
-        "mission": "Resolve the live logistics scenario (Live Front-Desk Visitor Check-In & PPE Floor Safety Briefing).",
+        "mission": "Welcome your visitor, complete badge sign-in and PPE briefing, ask 2 tool questions, and write 3 short sentences on paper.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Jeddah Islamic Port: we use 🟢 mandatory rule.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Good morning and welcome — could you please sign in here?",
+          "Before we pass the barrier, you must wear your helmet and vest.",
+          "Looks clear — let us write 3 short safety lines on paper."
         ],
         "gapSummary": "Best team plan: Issue PPE after sign-in, then brief floor rules.",
         "roles": [
@@ -2470,17 +2520,17 @@ export const CURRICULUM = {
               "Required Starter: \"Good morning and welcome to... Could you please...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "During order assembly, which task retrieves specific requested items from storage bins?",
+            "verifyPrompt": "Which PPE item protects a visitor from falling objects above the head?",
             "verifyOptions": [
-              "Truck lashing with chains",
-              "Vendor sourcing by email",
-              "Tariff coding at port",
-              "Order picking from shelves"
+              "Hard safety helmet",
+              "Bright yellow vest",
+              "Thick work gloves",
+              "Clear eye goggles"
             ],
-            "verifyAns": 3,
-            "arHint": "نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذ",
-            "stretchTrap": "Could you please + [Base Verb V1]...? — e.g. Could you please sign in at reception?",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "verifyAns": 0,
+            "arHint": "في هذا الدرس نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذاء السلامة.",
+            "stretchTrap": "Why must hosts ask visitors politely with \"Could you please...?\" at reception?",
+            "stretchAns": "Polite clear requests keep security strong while welcoming clients professionally."
           },
           {
             "key": "role_b",
@@ -2493,15 +2543,15 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for having me. My badge is visible and...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+            "verifyPrompt": "Which rule forbids guests from stepping into active forklift lanes?",
             "verifyOptions": [
-              "Loose stacking saves tape",
-              "Safe packing prevents breakage",
-              "Heavy boxes skip customs",
-              "Open lids cool air"
+              "Guests must to stay out.",
+              "Guests must not enter.",
+              "Guests not must enter.",
+              "Guests are must stop."
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذ",
+            "arHint": "في هذا الدرس نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذاء السلامة.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2515,15 +2565,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+            "verifyPrompt": "Which radio-wave system tracks pallet tags automatically without a laser line of sight?",
             "verifyOptions": [
-              "RFID smart wireless tag",
-              "Paper visitor sign-in slip",
-              "Manual wooden hand ramp",
-              "Printed highway toll pass"
+              "Manual barcode pad",
+              "Paper visitor card",
+              "RFID smart portal",
+              "Floor safety cone"
             ],
-            "verifyAns": 0,
-            "arHint": "نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذ",
+            "verifyAns": 2,
+            "arHint": "في هذا الدرس نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذاء السلامة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2537,15 +2587,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.",
+            "verifyPrompt": "Choose the polite request asking an auditor to clip on a visitor badge.",
             "verifyOptions": [
-              "Omar is check brakes.",
-              "Omar checking brakes daily.",
-              "Omar are checks brakes.",
-              "Omar checks brakes daily."
+              "Clip this badge now!",
+              "Why no badge today?",
+              "Put your badge away.",
+              "Could you wear this?"
             ],
             "verifyAns": 3,
-            "arHint": "نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذ",
+            "arHint": "في هذا الدرس نتعلم كيفية استقبال زوار المستودع بلباقة، وشرح قواعد السلامة ومعدات الوقاية الشخصية (PPE) مثل الخوذة والسترة العاكسة وحذاء السلامة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2564,9 +2614,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word visitor tour welcome script covering: [1] warm greeting and sign-in request, [2] mandatory PPE helmet and vest rule, and [3] staying behind safety barriers near forklifts.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Open with a warm greeting and polite sign-in request.",
+          "State the mandatory PPE helmet and vest rule using \"must\".",
+          "Remind guests to stay behind barriers; write 30–40 words."
         ],
         "keywords": "for security purposes, visitor badge, must wear PPE, safety barrier",
         "modelAnswer": "Welcome to our Riyadh hub; could you please sign in and clip on your visitor badge? Before entering storage zones, everyone must wear PPE helmets and vests. Please stay behind yellow safety barriers away from moving forklifts.",
@@ -2574,9 +2624,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Polite greeting and visitor sign-in request included.",
+          "Mandatory PPE rule uses \"must + V1\" (no \"to\").",
+          "Barrier rule near forklifts included; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -2703,55 +2753,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟢 Mandatory Rule\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Jeddah Islamic Port safety line using the Mandatory Rule (must + V1).",
+          "clue": "Listen, check that there is no \"to\" after must, and repeat 1 PPE item."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🔴 Strictly Forbidden\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Jeddah Islamic Port warning using Strictly Forbidden (must not + V1).",
+          "clue": "Listen, repeat the hazard zone, and ask 1 quick safety check question."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🔵 Polite Visitor\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask a visitor politely using \"Could you please...?\" (Polite Visitor Request).",
+          "clue": "Check that the request sounds calm, clear, and professional."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟣 Tool Function\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain 1 warehouse tool function (RFID gate, barcode scanner, or conveyor).",
+          "clue": "Use [Tool] + reads / moves / protects + [Object]."
         }
       ],
       "halfSentences": [
         [
-          "Complete the safety modal rule cleanly: 'Pedestrians...",
-          "...must not cross active forklift loading lanes.'"
+          "Pedestrians must not cross...",
+          "...active yellow forklift loading lanes."
         ],
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Could you please sign in...",
+          "...and keep your visitor badge visible?"
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "All guests must wear helmets...",
+          "...and high-vis vests inside Zone A."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Automated belt conveyors move...",
+          "...packed cartons smoothly to shipping."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "RFID gates read pallet tags...",
+          "...automatically as trucks pass through."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Safety boots protect feet...",
+          "...from heavy falling tools at docks."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L02 example aloud.",
-        "Find someone who knows 2 technical words from L02.",
-        "Find someone who can write a 1-line Jeddah Islamic Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can say 1 rule using \"must\" without \"to\".",
+        "Find someone who can give 1 polite \"Could you please...?\" request.",
+        "Find someone who can name 4 PPE items in under 10 seconds.",
+        "Find someone who can warn a guest using \"must not\" clearly.",
+        "Find someone who can explain what an RFID gate or conveyor does.",
+        "Find someone who knows why visitor badges must stay visible."
       ]
     },
     {
