@@ -4143,7 +4143,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 41–47) • CLO 1.1",
       "title": "Global Risks, Currency/Tariffs & Local-Global Balance",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -4209,10 +4209,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "الموازنة بين السلسلة العالمية الرخيصة والسلسلة المحلية السريعة هي سر النجاح في عالم متقلب.",
         "points": [
-          "العملات والرسوم الجمركية والاضطرابات الجيوسياسية تغيّر التكلفة الإجمالية.",
-          "مقارنة التكلفة الكلية عند الوصول (Landed Cost) لا سعر المصنع فقط!",
-          "استراتيجيات الاستجابة: التعدد، مخزون الأمان، والدمج المحلي."
-        ]
+          "لا تقارن سعر المصنع فقط! احسب التكلفة الكلية عند الوصول (Landed Cost): السعر + الشحن + التأمين + الجمارك + التأخير.",
+          "تقلبات العملات والرسوم الجمركية والاضطرابات الجيوسياسية تغيّر أرخص دولة للاستيراد بين يوم وليلة.",
+          "نظام Just-in-Time يوفّر السيولة في الأوقات الهادئة، بينما مخزون الأمان (Just-in-Case) يحميك عند إغلاق الموانئ.",
+          "استراتيجية China+1 توازن بين التوريد العالمي المنخفض التكلفة ومورّد إقليمي ثانٍ للحماية من الصدمات."
+        ],
+        "activityTip": "في نشاط مقارنة التكلفة: اجمع كل الرسوم المخفية أولاً قبل إعلان المورّد الأرخص والأكثر مرونة."
       },
       "stage1": {
         "blueprintTitle": "L06 Key Lesson Points",
@@ -4310,9 +4312,36 @@ export const CURRICULUM = {
               "100% Local B with no backup vendor"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Foreign Currency +10% Rise",
+            "opts": [
+              "Imports cost more in riyals.",
+              "Imports clear customs faster.",
+              "Ocean freight drops by half."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Goal of China+1 Strategy",
+            "opts": [
+              "Move all stock to air cargo.",
+              "Cut reliance on one country.",
+              "End all Asian vendor orders."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Just-in-Case Buffer Role",
+            "opts": [
+              "Stops all supplier reviews.",
+              "Replaces customs clearance.",
+              "Absorbs sudden port delays."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Total Landed Cost saved 13 SAR/unit AND slashed lead time from 35 days to 3 days!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Never pick a supplier by factory price alone — always compute Total Landed Cost!"
       },
       "liveJigsaw": {
@@ -4320,9 +4349,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 cost clues to expose hidden global landed costs.",
         "paperGoal": "Write: Factory Price + Freight + Duty + Ins + Delay = Landed Cost.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the hidden cost added on top of unit price is...",
+          "Let us compare true Total Landed Cost for both suppliers.",
+          "So our best hybrid plan blends local speed with a backup."
         ],
         "gapSummary": "Combine 4 cost clues to expose hidden global landed costs.",
         "roles": [
@@ -4344,8 +4373,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "يبدو السعر الأساسي في آسيا أرخص بـ 28 ريال.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can trusting a low foreign factory sticker price cause a huge budget surprise?",
+            "stretchAns": "It hides sea freight, insurance, import duties, and port delay costs."
           },
           {
             "key": "B",
@@ -4365,8 +4394,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "الشحن والتأمين يضيفان 20 ريال للوحدة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do freight and marine insurance change the gap between Asia and local quotes?",
+            "stretchAns": "They eat away at the sticker-price discount before cargo even clears customs."
           },
           {
             "key": "C",
@@ -4407,8 +4436,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "قارن دائماً التكلفة الكلية عند الوصول.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is a 70/30 hybrid split smarter than 100% single sourcing?",
+            "stretchAns": "You keep fast reliable local supply while retaining a qualified backup vendor."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Currency drops 5% making foreign orders slightly pricier — local option wins even wider!",
@@ -4435,7 +4464,7 @@ export const CURRICULUM = {
           "Adds 1 speed/resilience advantage."
         ],
         "keywords": "landed cost, tariff, currency, dual source, buffer",
-        "modelAnswer": "Foreign Total Landed Cost = 90 + 18 + 12 + 5 = 125 SAR. Local KSA = 115 SAR, saving 10 SAR/unit PLUS cutting lead time and border risk.",
+        "modelAnswer": "Foreign Total Landed Cost equals 90 plus 18 freight, 12 duty, and 5 insurance, totaling 125 SAR. Local Saudi sourcing costs 115 SAR, saving ten riyals per unit while cutting lead time and border risk.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -4607,8 +4636,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 cost hidden inside imported goods.",
-          "clue": "Explain if local sourcing avoids it."
+          "q": "Tell your partner 1 hidden cost added to an imported product.",
+          "clue": "Explain whether local sourcing avoids that fee."
+        },
+        {
+          "q": "What happens to your import bill if the supplier's currency jumps 10%?",
+          "clue": "Explain the impact in Saudi riyals (SAR)."
+        },
+        {
+          "q": "Compare Just-in-Time vs. Just-in-Case for hospital gloves.",
+          "clue": "Pick which approach keeps patients safest."
+        },
+        {
+          "q": "How does a 'China+1' dual-region plan protect a Saudi brand?",
+          "clue": "Ask: 'Which backup country or region fits best?'"
         }
       ],
       "halfSentences": [
@@ -4619,13 +4660,31 @@ export const CURRICULUM = {
         [
           "Dual-region backup sourcing protects...",
           "...critical goods against global border shocks."
+        ],
+        [
+          "Landed Cost adds freight, insurance...",
+          "...customs duties, and port delay fees."
+        ],
+        [
+          "A 10% stronger supplier currency...",
+          "...immediately raises import costs in riyals."
+        ],
+        [
+          "Just-in-Case safety stock absorbs...",
+          "...sudden port closures and transit swings."
+        ],
+        [
+          "The China+1 hybrid rule keeps...",
+          "...base volume low-cost with a backup region."
         ]
       ],
       "bingoPrompts": [
-        "Define Landed Cost.",
-        "Name 1 FX/tariff risk.",
-        "Explain China+1.",
-        "Define Safety Stock."
+        "Find someone who can define Total Landed Cost.",
+        "Find someone who can name 1 FX or tariff risk.",
+        "Find someone who can explain the China+1 rule.",
+        "Find someone who knows why Safety Stock matters.",
+        "Find someone who can list 4 hidden import charges.",
+        "Find someone who prefers a 70/30 hybrid split."
       ]
     },
     {
