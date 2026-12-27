@@ -7790,9 +7790,36 @@ export const CURRICULUM = {
           {
             "label": "3. Unit 3 Data Steps",
             "opts": [
-              "Train models on raw logs",
+              "Train models on raw files",
               "Sort types and clean first",
-              "Chart guesses without logs"
+              "Chart guesses without data"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Complete IoT Loop",
+            "opts": [
+              "Sensors, eSIM, alert app",
+              "Sensors alone on pallets",
+              "Excel sheets sent weekly"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Voice Notes & Box Photos",
+            "opts": [
+              "Structured SQL tables",
+              "Clean numeric columns",
+              "Unstructured raw data"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Moving-Belt Damage Check",
+            "opts": [
+              "Demand planning software",
+              "Computer vision cameras",
+              "Cross-border eSIM chips"
             ],
             "best": 1
           }
@@ -7805,9 +7832,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "List 3 one-line fixes on paper: [Unit 1 Fix] [Unit 2 Fix] [Unit 3 Fix].",
         "phrases": [
-          "Their sensors cannot warn anyone without [state your specific workplace choice].",
-          "Instead of shutting down live shelves, they should test with [state your specific workplace choice].",
-          "Before charting their messy Excel sheets, Step 3 requires [state your specific workplace choice]."
+          "Their sensors cannot warn anyone without ___.",
+          "Instead of shutting down live shelves, they should test with ___.",
+          "Before charting their messy Excel sheets, Step 3 requires ___."
         ],
         "gapSummary": "Fixed all three Units 1–3 gaps: complete 3-part IoT, Digital Twin testing, and structured data cleaning.",
         "resolutionPoints": [
@@ -7834,7 +7861,7 @@ export const CURRICULUM = {
               "A cold-chain company bought 200 sensors with no eSIM, tests new shelves directly on live floors, and skips cleaning messy files.",
               "They are losing money every week and don't know which Unit 1–3 tool fixes each mistake."
             ],
-            "spokenStarter": "My card shows our main problem: A cold-chain company bought 200 sensors with no eSIM, tests new shelves directly on.",
+            "spokenStarter": "My card shows our main problem: A cold-chain company bought 200 sensors with no eSIM, tests shelves live, and skips cleaning files.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Sensors lacked eSIMs, layouts skipped Twins, and logs stayed dirty.",
@@ -7908,48 +7935,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A food company connects shelf weight tags, 5G links, and a cloud alert screen. Which framework did it build?",
+          "stem": "A food firm links shelf weight tags, 5G links, and a cloud alert screen. What did it build?",
           "options": [
-            "A skewed mean average",
-            "A complete IoT system",
-            "An isolated data silo",
-            "An offline data silo"
-          ],
-          "ans": 1,
-          "rationale": "Devices + connectivity + analytics software form a complete working IoT setup."
-        },
-        {
-          "stem": "Why does a logistics planner simulate a new cross-dock layout inside a Digital Twin first?",
-          "options": [
-            "Separate department Excel data silos",
-            "To slow down highway parcel vans",
-            "To catch slow steps risk-free early",
-            "To erase structured Excel tables"
+            "Offline backup plan",
+            "Manual stock ledger",
+            "Complete IoT system",
+            "Isolated data silo"
           ],
           "ans": 2,
-          "rationale": "Digital Twins reveal layout jams virtually before spending real money on construction."
+          "rationale": "Physical sensors, reliable networks, and analytics software form a complete IoT setup."
         },
         {
-          "stem": "When an e-commerce store uses AI to avoid both empty shelves and excess spoiled food, which tool helps most?",
+          "stem": "Why does a planner simulate a new cross-dock layout inside a Digital Twin first?",
           "options": [
-            "Manual floor sweeping",
-            "Offline paper filing",
-            "Broken barcode guns",
-            "AI demand forecasting"
-          ],
-          "ans": 3,
-          "rationale": "Demand forecasting aligns stock purchases accurately with predicted buyer demand."
-        },
-        {
-          "stem": "A team pulls structured ERP logs plus unstructured driver photos, cleans typos, and builds a 'Wait_Hours' column. Which two Unit 3 steps ran last?",
-          "options": [
-            "Data wrangling and feature engineering",
-            "Separate department Excel data silos",
-            "Paper stamping and door locking",
-            "Random guessing and manual retyping"
+            "Spot slow steps safely",
+            "Predict summer drink sales",
+            "Track trucks on highways",
+            "Encrypt customs PDF files"
           ],
           "ans": 0,
-          "rationale": "Cleaning errors is Data Wrangling, and creating 'Wait_Hours' from raw logs is Feature Engineering."
+          "rationale": "A Digital Twin exposes layout jams virtually before teams spend real money building."
+        },
+        {
+          "stem": "A store uses AI to avoid both empty shelves and spoiled excess food. Which tool helps most?",
+          "options": [
+            "AI route optimization",
+            "AI demand forecasting",
+            "Vision box inspection",
+            "Customer order chatbot"
+          ],
+          "ans": 1,
+          "rationale": "Demand forecasting aligns orders with real future demand to cut waste and stockouts."
+        },
+        {
+          "stem": "A team cleans typos from ERP logs and adds a \"Wait_Hours\" column. Which two steps ran?",
+          "options": [
+            "Problem framing and plotting",
+            "Auditing and model retraining",
+            "Modeling and live deployment",
+            "Wrangling and feature design"
+          ],
+          "ans": 3,
+          "rationale": "Fixing typos is data wrangling, while building \"Wait_Hours\" from logs is feature engineering."
         }
       ],
       "deliverable": {
@@ -7961,7 +7988,7 @@ export const CURRICULUM = {
           "My sketch shows how iot and sensor work together.",
           "My sketch includes a clear human manager or safety check."
         ],
-        "keywords": "iot, sensor, forecast, route, clean, wrangl",
+        "keywords": "iot, sensor, forecast, route, clean, wrangling",
         "modelAnswer": "First, IoT cold sensors feed a live Control Tower to spot truck delays early. Next, AI demand forecasting and route optimization stop empty shelves and save fuel. Finally, data wrangling cleans shipping tables so predictions remain trustworthy.",
         "whyWorks": "Clear 30–40 word plain-English summary covering the right tool, benefit, and human safety check.",
         "ccq": "Check your partner's summary: plain A2–B1 English, 30–40 words, and a clear human safety check!",
@@ -8125,7 +8152,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–17",
         "DELIVERABLE": "Slide 18",
         "ARENA": "Slides 19–20"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Compare a Control Tower and a Digital Twin in one short sentence.",
+          "clue": "Control Tower watches live ops today; Digital Twin tests virtual what-if changes safely."
+        },
+        {
+          "q": "Name all 3 parts needed for a complete IoT cold-chain tracking system.",
+          "clue": "1. Smart sensors, 2. Network link (4G/5G eSIM), 3. Analytics / alert app."
+        },
+        {
+          "q": "Why must teams clean raw files (Data Wrangling) before running EDA charts?",
+          "clue": "Blanks, typos, and duplicates distort bar charts and mislead AI forecasts."
+        },
+        {
+          "q": "Match each Unit 2 tool: empty shelves, moving damaged boxes, and city traffic.",
+          "clue": "Demand Forecasting (stock), Computer Vision (damage), Route Optimization (traffic)."
+        }
+      ],
+      "halfSentences": [
+        [
+          "A complete IoT system needs...",
+          "...sensors, network link, and alert app."
+        ],
+        [
+          "A Control Tower monitors live ops...",
+          "...while a Digital Twin simulates changes."
+        ],
+        [
+          "Computer vision cameras inspect...",
+          "...moving cartons for torn labels fast."
+        ],
+        [
+          "Voice notes and box photos are...",
+          "...unstructured data needing sorting first."
+        ],
+        [
+          "Data wrangling cleans typos and...",
+          "...duplicates before plotting EDA charts."
+        ],
+        [
+          "Demand forecasting aligns orders...",
+          "...with real future sales to cut waste."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can name all 3 parts of a complete IoT system.",
+        "Find someone who knows Control Tower vs. Digital Twin.",
+        "Find someone who can give 2 examples of unstructured data.",
+        "Find someone who knows why AGVs stay inside warehouse aisles.",
+        "Find someone who knows what Data Wrangling fixes before EDA.",
+        "Find someone who can explain Demand Forecasting in plain English."
+      ]
     },
     {
       "index": 12,
