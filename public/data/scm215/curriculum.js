@@ -6414,10 +6414,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "تصنيف ABC يركز مجهودك على أهم 20% من الأصناف (A) التي تمثل 80% من القيمة، والجرد الدوري المستمر يمنع إغلاق المستودع.",
         "points": [
-          "A-Items: قيمة عالية (جرد شهري/أسبوعي دقيق).",
-          "B-Items: قيمة متوسطة (جرد ربع سنوي).",
-          "C-Items: قيمة منخفضة (جرد سنوي ومراقبة بسيطة)."
-        ]
+          "الأصناف (A): حوالي 20% من العدد و80% من القيمة — تتطلب جرداً أسبوعياً أو شهرياً ورقابة مشددة.",
+          "الأصناف (B): قيمة متوسطة (~15%) — جرد ربع سنوي. الأصناف (C): قيمة منخفضة (~5%) — جرد سنوي بسيط.",
+          "الجرد الدوري (Cycle Counting) يفحص مجموعات صغيرة يومياً أثناء فتح المستودع دون إغلاق سنوي متعب.",
+          "عند وجود فارق بين الرف ونظام WMS، ابحث عن السبب الجذري (مسح مفقود أو ملصق خطأ) ولا تعدّل الرقم مباشرة."
+        ],
+        "activityTip": "في نشاط هرم ABC: ضع أغلى الأصناف في القمة وأرخص المسامير في القاعدة مع وتيرة جرد تناسب كل فئة."
       },
       "stage1": {
         "blueprintTitle": "L10 Key Lesson Points",
@@ -6516,9 +6518,36 @@ export const CURRICULUM = {
               "Change WMS to 25 without checking"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Class C Bolt Count Frequency",
+            "opts": [
+              "Annual two-bin light check.",
+              "Weekly full barcode audits.",
+              "Daily two-person shift counts."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Class A Sensor Count Plan",
+            "opts": [
+              "Count once each calendar year.",
+              "Count weekly with tight scans.",
+              "Skip checks until bins empty."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Cycle Count Benefit vs. Shutdown",
+            "opts": [
+              "Closes docks three full days.",
+              "Removes all WMS scan records.",
+              "Stays open and catches gaps."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Accuracy hit 99.4%, docks never closed, and Class A stayed 100% protected!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Never treat Class C bolts with expensive weekly Class A counting labor!"
       },
       "liveJigsaw": {
@@ -6526,9 +6555,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 inventory clues to cut counting hours by 50% while raising accuracy.",
         "paperGoal": "Draw A/B/C Pyramid: A (80% val) | B (15%) | C (5%).",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, this SKU class deserves counting frequency...",
+          "Let us compare daily cycle counts with a 3-day shutdown.",
+          "So our best inventory plan fixes scan errors at the root."
         ],
         "gapSummary": "Combine 4 inventory clues to cut counting hours by 50% while raising accuracy.",
         "roles": [
@@ -6550,8 +6579,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الأصناف A عالية القيمة تُجرد أسبوعياً أو شهرياً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does losing one Class A pallet hurt much more than losing ten Class C bolts?",
+            "stretchAns": "Class A holds ~80% of annual SAR value in few SKUs, so tight frequent checks protect huge cash."
           },
           {
             "key": "B",
@@ -6571,8 +6600,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الأصناف C منخفضة القيمة تكفيها مراجعة سنوية بسيطة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should staff avoid counting cheap Class C washers every single week?",
+            "stretchAns": "Weekly audit labor costs more than the washers themselves — save that time for Class A items."
           },
           {
             "key": "C",
@@ -6613,8 +6642,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "عالج سبب الفارق ولا تكتفِ بتعديل الرقم.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens if clerks blindly overwrite WMS numbers without finding the root cause?",
+            "stretchAns": "The same theft, mislabel, or skipped scan repeats every month and keeps ruining accuracy."
           }
         ],
         "twist": "⚡ LIVE UPDATE: One Class A medical sensor disappeared twice — add locked cage + double scan!",
@@ -6641,7 +6670,7 @@ export const CURRICULUM = {
           "States 1 win of cycle count vs. shutdown."
         ],
         "keywords": "ABC, 80/20, cycle count, variance, root cause",
-        "modelAnswer": "A-Items (~20% SKU, ~80% value): count monthly/weekly (servers/pharma). B (~15% value): quarterly. C (~5% value): yearly simple bins (bolts). Cycle counting stays open without shutdowns.",
+        "modelAnswer": "Class A items (~20% of SKUs, ~80% of value) like medical sensors need weekly cycle counts. Class B motors need quarterly checks, while low-cost Class C bolts need annual bins. Cycle counting keeps docks open.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -6655,7 +6684,7 @@ export const CURRICULUM = {
           "stem": "Under ABC classification, Class A items represent roughly:",
           "options": [
             "Most SKUs with low yearly spend",
-            "Few SKUs (~20%), high value (~80%)",
+            "Few SKUs (~20%), ~80% of value",
             "Half of SKUs, half total value",
             "Old slow-moving dead stock items"
           ],
@@ -6711,7 +6740,7 @@ export const CURRICULUM = {
           "stem": "Grouping SKUs by annual consumption value (price × usage) is:",
           "options": [
             "5S Shine",
-            "ABC Analysis",
+            "ABC Ranking",
             "SCOR Return",
             "Fishbone"
           ],
@@ -6767,7 +6796,7 @@ export const CURRICULUM = {
           "stem": "A Yanbu plant uses high-value titanium valves (Class A) and steel nuts (Class C). Best count plan?",
           "options": [
             "Count nuts daily, valves yearly",
-            "Count valves weekly, nuts yearly",
+            "Count valves weekly; nuts once",
             "Skip counting both item types",
             "Close the plant each Friday"
           ],
@@ -6813,8 +6842,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Sort 3 items in a supermarket into A, B, and C.",
-          "clue": "Tell your partner count frequency for each."
+          "q": "Sort 3 items in a Saudi supermarket into Class A, B, and C.",
+          "clue": "Tell your partner how often to count each one."
+        },
+        {
+          "q": "Why do warehouses lose money during a 3-day annual shutdown?",
+          "clue": "Explain how cycle counting keeps docks open."
+        },
+        {
+          "q": "WMS shows 40 cartons, yet the shelf holds 35. What do you do first?",
+          "clue": "Give 2 possible root causes to check."
+        },
+        {
+          "q": "Give 1 real Class A item inside a hospital or car plant.",
+          "clue": "Ask: 'What security or count rule fits it?'"
         }
       ],
       "halfSentences": [
@@ -6825,13 +6866,31 @@ export const CURRICULUM = {
         [
           "Cycle counting beats annual shutdowns...",
           "...by checking small SKU groups while docks stay open."
+        ],
+        [
+          "Class C hardware bolts and clips...",
+          "...need only simple two-bin or annual checks."
+        ],
+        [
+          "Class B moderate-value items...",
+          "...fit a balanced quarterly count schedule."
+        ],
+        [
+          "When shelf counts miss WMS records...",
+          "...trace the root cause before editing numbers."
+        ],
+        [
+          "Blindly overwriting stock variances...",
+          "...hides skipped scans, bad labels, or theft."
         ]
       ],
       "bingoPrompts": [
-        "Define ABC 80/20.",
-        "Define Cycle Count.",
-        "Give 1 Class C item.",
-        "Explain variance root cause."
+        "Find someone who can define the ABC 80/20 rule.",
+        "Find someone who can define Cycle Counting.",
+        "Find someone who can name 1 Class C item.",
+        "Find someone who can explain variance root cause.",
+        "Find someone who knows Class B count frequency.",
+        "Find someone who knows why shutdowns hurt SLAs."
       ]
     },
     {
