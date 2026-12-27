@@ -12825,14 +12825,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:20",
-          "title": "Polite Requests: Could You & Would You Open on YouTube: youtu.be/ZTtUMZSWP6",
+          "title": "Polite Requests: Could You & Would You",
           "youtubeId": "ZTtUMZSWP6Y"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:28",
-          "title": "Problem Solving in a Workplace Open on YouTube: youtu.be/I05kdAd8saA  (Vide",
+          "title": "Problem Solving in a Workplace",
           "youtubeId": "I05kdAd8saA"
         }
       ],
@@ -12866,7 +12866,7 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
           "items": [
             {
-              "prompt": "Build a correct S21 sentence:",
+              "prompt": "Build a calm explanation sentence:",
               "words": [
                 "I",
                 "realized",
@@ -12879,7 +12879,7 @@ export const CURRICULUM = {
               "answer": "I realized there was a deadline misunderstanding."
             },
             {
-              "prompt": "Build a correct S21 sentence:",
+              "prompt": "Build a future guardrail sentence:",
               "words": [
                 "We",
                 "can",
@@ -12893,17 +12893,79 @@ export const CURRICULUM = {
               "answer": "We can prevent delays by sharing calendar alerts."
             },
             {
-              "prompt": "Build a correct S21 sentence:",
+              "prompt": "Build a polite 'Would you mind' request:",
               "words": [
-                "—",
-                "Not",
-                "at",
-                "all!."
+                "Would",
+                "you",
+                "mind",
+                "checking",
+                "this",
+                "slide",
+                "before",
+                "four?"
               ],
-              "answer": "— Not at all!."
+              "answer": "Would you mind checking this slide before four?"
             },
             {
-              "prompt": "Build a correct S21 sentence:",
+              "prompt": "Build a warm YES reply to 'Would you mind...?':",
+              "words": [
+                "No,",
+                "not",
+                "at",
+                "all!",
+                "I",
+                "am",
+                "happy",
+                "to",
+                "help."
+              ],
+              "answer": "No, not at all! I am happy to help."
+            },
+            {
+              "prompt": "Build a calm reassurance line:",
+              "words": [
+                "Mistakes",
+                "happen,",
+                "so",
+                "let",
+                "us",
+                "solve",
+                "this",
+                "calmly."
+              ],
+              "answer": "Mistakes happen, so let us solve this calmly."
+            },
+            {
+              "prompt": "Build a 'What if we...?' guardrail suggestion:",
+              "words": [
+                "What",
+                "if",
+                "we",
+                "send",
+                "a",
+                "reminder",
+                "two",
+                "days",
+                "early?"
+              ],
+              "answer": "What if we send a reminder two days early?"
+            },
+            {
+              "prompt": "Build a very polite request for a manager:",
+              "words": [
+                "Could",
+                "you",
+                "possibly",
+                "sign",
+                "this",
+                "urgent",
+                "travel",
+                "form?"
+              ],
+              "answer": "Could you possibly sign this urgent travel form?"
+            },
+            {
+              "prompt": "Build a meaningful job design sentence:",
               "words": [
                 "Combining",
                 "tech",
@@ -12921,7 +12983,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "S21 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 Dammam Port checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -12950,18 +13012,45 @@ export const CURRICULUM = {
               "You wrote the wrong date again."
             ],
             "best": 1
+          },
+          {
+            "label": "4. A teammate asks, 'Would you mind helping?' Which reply agrees politely?",
+            "opts": [
+              "No, not at all! Happy to help.",
+              "Yes, I mind! Please wait now.",
+              "Yes, do that task right away."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Which question politely asks your manager to review a chart before four?",
+            "opts": [
+              "Give me your review before four.",
+              "Could you review this by four?",
+              "Check my summary chart right now."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. What makes a Dammam Port role feel meaningful over the long term?",
+            "opts": [
+              "Unclear shift rules every day",
+              "Avoiding all daily team tasks",
+              "Matching skills with values"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Calm, polite problem-solving.",
+        "goodOutcome": "6/6 right! Calm, polite problem-solving.",
         "trapNote": "Remember: 'Would you mind' is followed by verb-ing, not 'to' + verb."
       },
       "liveJigsaw": {
         "title": "Workplace Crisis Fix & Polite Favour Role-Play!",
-        "mission": "Act out a live workplace problem resolution + polite favour request (great practice for.",
+        "mission": "Act out a calm workplace problem fix and polite favour request with your partner!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about explain & reassure?",
-          "Sure! At Dammam Port, we usually use fix & future.",
+          "Excuse me, could I explain a small mix-up and ask for your help?",
+          "Sure! At Dammam Port, we fix the issue calmly and add a future guardrail.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Explain calmly, use 'Would you mind', and set one rule.",
@@ -12976,7 +13065,7 @@ export const CURRICULUM = {
               "Clue: Something didn't go according to plan with Table 2.",
               "Use: 2 phrases (misunderstanding, Let's focus on, Would you mind)."
             ],
-            "spokenStarter": "Excuse me — I realized there was a deadline misunderstanding.",
+            "spokenStarter": "Hi! There was a small misunderstanding about Table 2 — would you mind checking it?",
             "verifyPrompt": "A pallet left early by mistake. Which opener explains the error calmly without blame?",
             "verifyOptions": [
               "Drivers always mix things up.",
@@ -12986,8 +13075,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — حل مشكلات العمل والطلبات المهذبة (Would you mind + V-ing?)",
-            "stretchTrap": "Could you...? | Would you mind + Verb-ing? — e.g. \"Would you mind checking this slide? — Not at all!\"",
-            "stretchAns": "'Would you mind...' is always followed by the gerund ('verb-ing')."
+            "stretchTrap": "Fix this sentence: 'Would you mind to check this chart? — Yes, I mind!'",
+            "stretchAns": "Say 'Would you mind checking this chart? — No, not at all!'"
           },
           {
             "key": "role_b",
@@ -12997,9 +13086,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Respond calmly ('Thanks for explaining / Mistakes happen'), agree to the favour ('I don't mind at all!'), and propose 1 future prevention rule!",
               "Clue: I was wondering if you could review these client notes.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key times and details aloud before agreeing."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Thanks for explaining — I don't mind at all! What if we add a shared reminder?",
             "verifyPrompt": "After sharing a fix for a late invoice, what should a strong team member add next?",
             "verifyOptions": [
               "A rule preventing repeats",
@@ -13214,16 +13303,16 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Explain & Reassure\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Dammam Port using \"Fix & Future\".",
-          "clue": "Answer in 2 clear sentences using \"Fix & Future\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Dammam Port using \"Fix & Future Guardrail\".",
+          "clue": "Answer in 2 clear sentences using \"Fix & Future Guardrail\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Dammam Port using \"Polite Request Ladder\".",
           "clue": "Answer in 2 clear sentences using \"Polite Request Ladder\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Dammam Port using \"Skills + Values\".",
-          "clue": "Answer in 2 clear sentences using \"Skills + Values\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Dammam Port using \"Skills + Values = Meaning\".",
+          "clue": "Answer in 2 clear sentences using \"Skills + Values = Meaning\", then ask \"And you?\""
         }
       ],
       "halfSentences": [
@@ -13237,7 +13326,7 @@ export const CURRICULUM = {
         ],
         [
           "Would you mind checking this...",
-          "...slide? — Not at all!."
+          "...slide? — Not at all!"
         ],
         [
           "Combining tech and teaching...",
