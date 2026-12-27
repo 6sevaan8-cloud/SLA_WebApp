@@ -9917,8 +9917,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "التفكير النقدي يعني فحص الحقائق قبل إصدار الحكم وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والتفكير الجماعي. جدول المقارنة الموزون يساعد الفريق على اختيار الحل الأفضل بناءً على بيانات واضحة.",
-        "points": []
+        "bigIdea": "التفكير النقدي يعني فحص الأدلة ومصادرها قبل اتخاذ القرار، وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والترسيخ والتفكير الجماعي، واستخدام جدول المقارنة الموزون لاختيار الحل الأكثر عدلاً وموضوعية.",
+        "points": [
+          "مهارات التفكير النقدي: افحص موثوقية المصدر، ولاحظ الفجوات في البيانات، واربط الاستنتاج بالأدلة فقط.",
+          "فخاخ التفكير الشائعة: الترسيخ على أول رقم، والانحياز التأكيدي لخيار مفضل، والتفكير الجماعي الصامت لتفادي الخلاف.",
+          "اكسر التفكير الجماعي بأسلوب محترم عبر طرح المخاطر والحقائق البديلة قبل التصويت.",
+          "جدول القرار الموزون (Decision Matrix) يضع أوزاناً واضحة للتكلفة والسلامة والاعتمادية والأخلاقيات قبل فحص العروض."
+        ],
+        "activityTip": "في تدريب الجوال: ابحث دائماً عن الدليل الناقص أو الفخ الفكري المخفي قبل الموافقة على أي عرض."
       },
       "stage1": {
         "blueprintTitle": "L14 Key Ideas Blueprint",
@@ -9942,33 +9948,33 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "compare",
-          "title": "People Myth vs. Fact (L14)",
+          "title": "Thinking Trap Myth vs. Fact (L14)",
           "prompt": "Tap MYTH or FACT for each workplace tip:",
           "cards": [
             {
-              "claim": "In L14, the best move is: \"Weighing expected gains fairly against full costs.\"",
+              "claim": "Putting clear weights on Cost, Safety, and Ethics BEFORE reading glossy brochures helps prevent bias.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L14 lesson rule."
+              "why": "FACT: Locking weights first stops Confirmation Bias and the Halo Effect from skewing scores."
             },
             {
-              "claim": "In L14, the best move is: \"Trigger mapping to calm stage speaking nerves.\"",
+              "claim": "If everyone in a meeting nods yes fast with zero objections, the plan must have zero real risks.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Decision journaling to build owning your work and judgment.\". Correct answer matches the L14 lesson rule."
+              "why": "MYTH: Fast silent agreement often signals Groupthink hiding serious safety or budget warnings."
             },
             {
-              "claim": "In L14, the best move is: \"Unethical shortcuts damage trust, compliance, and lasting success.\"",
+              "claim": "Checking whether a forecast comes from audited port logs or unpaid ads builds reliable judgment.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L14 lesson rule."
+              "why": "FACT: Critical evaluation tests source trust, relevance, and completeness before acting."
             },
             {
-              "claim": "In L14, the best move is: \"Problem definitions replace post-launch outcome reviews.\"",
+              "claim": "A high first price quote should guide your final deal even when market benchmarks are much lower.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Vague problem definitions waste effort on wrong fixes.\". Correct answer matches the L14 lesson rule."
+              "why": "MYTH: Relying on the first figure is Anchoring Bias; always compare independent market rates."
             },
             {
-              "claim": "In L14, the best move is: \"Analyze the issue by gathering data and causes.\"",
+              "claim": "Keeping a short Decision Journal helps you review choices later and improve future judgment.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L14 lesson rule."
+              "why": "FACT: Recording your reasoning and 30-day outcome catches hidden assumptions and builds skill."
             }
           ]
         }
@@ -9976,37 +9982,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L14 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Biased picks & hidden decision risks",
         "controls": [
           {
-            "label": "1. What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+            "label": "1. Fixating on the very first price quote in a negotiation shows which bias?",
             "opts": [
-              "Weighing expected gains fairly against full costs.",
-              "Ignoring long-term safety risks to save minutes.",
-              "Choosing whichever option costs zero riyals today."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
-            "opts": [
-              "Trigger mapping to calm stage speaking nerves.",
-              "Decision journaling to build owning your work.",
-              "Time blocking to mute incoming phone alerts."
+              "Groupthink silencing careful risk checks.",
+              "Anchoring bias warping later judgments.",
+              "Active listening checking shift needs."
             ],
             "best": 1
           },
           {
-            "label": "3. Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
+            "label": "2. Reading only praise for your favorite vendor while hiding warnings shows what?",
             "opts": [
-              "Legal rules apply only during external audits.",
-              "Fairness matters solely inside HR departments.",
-              "Unethical shortcuts damage trust, compliance,."
+              "Confirmation bias filtering key facts.",
+              "Fair evaluation checking source trust.",
+              "Cost-benefit math weighing total risk."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Everyone nods yes to a risky plan just to avoid arguing. Which trap occurred?",
+            "opts": [
+              "Anchoring bias on early price quotes.",
+              "Pareto focus on vital defect counts.",
+              "Groupthink hiding clear team risks."
             ],
             "best": 2
+          },
+          {
+            "label": "4. How does a weighted Decision Matrix improve big vendor choices?",
+            "opts": [
+              "It locks in the director's favorite bid.",
+              "It scores bids on clear weighted goals.",
+              "It picks the brochure with best photos."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Checking whether a forecast comes from audited logs or unpaid ads uses what?",
+            "opts": [
+              "Fast gut feeling under heavy stress.",
+              "Sunk-cost loyalty to old spending.",
+              "Evaluation of real source trust."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Keeping a short notebook of major choices and later outcomes is called what?",
+            "opts": [
+              "Decision journaling to learn fast.",
+              "Groupthink pushing quick unity votes.",
+              "Anchoring on the first quote heard."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -10014,9 +10047,9 @@ export const CURRICULUM = {
         "mission": "Bias-Buster Procurement Boardroom — challenging a rushed biased pick & presenting an objective Decision Matrix!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "Before we lock Vendor One, let's guard against anchoring on the first price.",
+          "Let's invite honest risk checks first so groupthink doesn't hide issues.",
+          "In our weighted Decision Matrix, Vendor Two scores highest on safety and cost."
         ],
         "gapSummary": "Best team plan: Use a clear options matrix.",
         "roles": [
@@ -10031,15 +10064,15 @@ export const CURRICULUM = {
               "Start Like This: \"Before we pick Vendor One, let us check past the low starting rent.\""
             ],
             "spokenStarter": "Let us score all three vendors using our fair points table.",
-            "verifyPrompt": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+            "verifyPrompt": "How should you challenge anchoring bias during a truck-lease meeting?",
             "verifyOptions": [
-              "Ignoring long-term safety risks to save minutes.",
-              "Choosing whichever option costs zero riyals today.",
-              "Weighing expected gains fairly against full costs.",
-              "Replacing ethical rules with pure profit targets."
+              "Show market rates and weighted scores.",
+              "Accept the first quote without checks.",
+              "Stay silent so the vote ends quickly.",
+              "Reject every vendor after one rumor."
             ],
-            "verifyAns": 2,
-            "arHint": "التفكير النقدي يعني فحص الحقائق قبل إصدار الحكم وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والتفكير الجماعي. جدول المقارن",
+            "verifyAns": 0,
+            "arHint": "دورك: نبّه الفريق بأدب إلى فخ الترسيخ على أول سعر، واعرض جدول المقارنة الموزون للخيارات.",
             "stretchTrap": "What mistake happens if teams skip Critical Thinking, Thinking Traps & Structured Decision Matrices?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -10054,15 +10087,15 @@ export const CURRICULUM = {
               "Start Like This: \"Thanks for speaking up with clear scores. That repair risk matters a lot.\""
             ],
             "spokenStarter": "Good catch! Let us review vendor results after 30 days.",
-            "verifyPrompt": "Keeping a short notebook recording major work choices, why you made them, and what happened later is called what?",
+            "verifyPrompt": "How can a committee chair break groupthink before calling a vote?",
             "verifyOptions": [
-              "Decision journaling to build owning your work and judgment.",
-              "Trigger mapping to calm stage speaking nerves.",
-              "Time blocking to mute incoming phone alerts.",
-              "Cultural mapping to plan holiday shift swaps."
+              "State her favorite pick before talks.",
+              "Invite risk doubts and counter-views.",
+              "Rush a quick unanimous team vote.",
+              "Ignore staff warnings on safety cost."
             ],
-            "verifyAns": 0,
-            "arHint": "التفكير النقدي يعني فحص الحقائق قبل إصدار الحكم وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والتفكير الجماعي. جدول المقارن",
+            "verifyAns": 1,
+            "arHint": "دورك: رحّب بالرأي المخالف المحترم، وافحص السلامة والأخلاقيات، واتفق على مراجعة بعد 30 يوماً.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -10077,15 +10110,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Why must ethical implications be checked alongside cost and speed before finalizing a workplace decision?",
+            "verifyPrompt": "Why set criteria weights BEFORE reading glossy vendor brochures?",
             "verifyOptions": [
-              "Unethical shortcuts damage trust, compliance, and lasting success.",
-              "Legal rules apply only during external audits.",
-              "Fairness matters solely inside HR departments.",
-              "Ethical checks slow profits without adding value."
+              "To reward the shiniest lobby photo.",
+              "To skip checking safety records now.",
+              "To keep scoring fair and unbiased.",
+              "To speed up rushing a quick guess."
             ],
-            "verifyAns": 0,
-            "arHint": "التفكير النقدي يعني فحص الحقائق قبل إصدار الحكم وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والتفكير الجماعي. جدول المقارن",
+            "verifyAns": 2,
+            "arHint": "دورك: تأكد أن أعضاء الفريق يراجعون المعايير والمصادر الموثوقة قبل اختيار العرض.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -10100,15 +10133,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+            "verifyPrompt": "Why check ethics and safety alongside price in a Decision Matrix?",
             "verifyOptions": [
-              "Exact problem statements skip data gathering steps.",
-              "Broad vague complaints guarantee instant root fixes.",
-              "Vague problem definitions waste effort on wrong fixes.",
-              "Problem definitions replace post-launch outcome reviews."
+              "Safety only matters in HR meetings.",
+              "Ethics replace checking total rent.",
+              "Low price guarantees zero delays.",
+              "Shortcuts hurt trust and safety."
             ],
-            "verifyAns": 2,
-            "arHint": "التفكير النقدي يعني فحص الحقائق قبل إصدار الحكم وتجنّب فخاخ التفكير مثل الانحياز التأكيدي والتفكير الجماعي. جدول المقارن",
+            "verifyAns": 3,
+            "arHint": "دورك: وجّه الفريق نحو اتفاق واضح يوازن بين التكلفة والسلامة والأخلاقيات.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -10172,9 +10205,9 @@ export const CURRICULUM = {
         "prompt": "A supply-chain committee rushes to approve the director's favorite courier based on one glossy brochure while ignoring late-delivery data. Write a 30–40 word critical-thinking fix covering: (1) defeating confirmation bias & groupthink, (2) evaluating trusted evidence, and (3) using a decision matrix.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Flags confirmation bias and groupthink around the glossy brochure.",
+          "Evaluates trusted on-time delivery and risk logs objectively.",
+          "Scores competing couriers using a weighted Decision Matrix."
         ],
         "keywords": "Guard against anchoring..., Challenging groupthink..., In our decision matrix..., 30-day outcome review...",
         "modelAnswer": "Invite independent critique first to break groupthink and confirmation bias around the glossy brochure. Evaluate trusted, audited delivery logs including late-shipment rates. Finally, score three competing couriers objectively across cost, reliability, and ethics using a decision matrix.",
@@ -10182,9 +10215,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I name confirmation bias or groupthink clearly?",
+          "Did I require trusted, audited delivery and risk data?",
+          "Did I use a weighted Decision Matrix in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -10295,47 +10328,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Share 1 time a shiny look or first price tricked you into a fast choice.",
+          "clue": "Name the bias (anchoring, halo, or confirmation bias) together."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Practice 1 polite sentence to challenge groupthink in a team meeting.",
+          "clue": "Start with: 'To protect our goal, let's check 1 risk before voting.'"
         },
         {
-          "q": "Act out a quick 20s Yanbu Client Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Pick 3 criteria you would put in a Decision Matrix for buying a work laptop.",
+          "clue": "Agree on which criterion gets the highest weight and why."
         },
         {
-          "q": "Share 1 habit from Critical Thinking, Thinking Traps & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "How do you tell whether a workplace report or stat is truly trustworthy?",
+          "clue": "Check the source, the date, and what data might be missing."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Anchoring bias pulls judgment...",
+          "...too close to the first number heard."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Confirmation bias makes people...",
+          "...save praise and ignore warning facts."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Groupthink takes over when...",
+          "...teams stay silent just to avoid conflict."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A weighted Decision Matrix...",
+          "...scores options fairly on clear criteria."
+        ],
+        [
+          "Before believing a bold claim...",
+          "...check the source and look for missing data."
+        ],
+        [
+          "Keeping a Decision Journal...",
+          "...helps you review choices and improve fast."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L14.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can explain Anchoring Bias in 1 short sentence.",
+        "Find someone who has challenged a group decision politely with facts.",
+        "Find someone who checks reviews and data before buying something big.",
+        "Find someone who can name 3 criteria for a fair Decision Matrix.",
+        "Find someone who knows what Confirmation Bias does to judgment.",
+        "Find someone who admits when they changed their mind after seeing proof."
       ]
     },
     {
