@@ -6205,7 +6205,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع بهدوء ويشجّع الأصوات الهادئة ويصلح الأخطاء كفرصة للتعلم.",
-        "points": []
+        "points": [
+          "الفريق الحقيقي مقابل المجموعة: التآزر (Synergy) يحدث عندما تتكامل الأدوار حول هدف واحد واضح لإنتاج نتائج أقوى من العمل الفردي.",
+          "تأثير رينجلمان (التكاسل الجماعي): عند غموض المسؤوليات يتراجع جهد بعض الأفراد، والحل هو تحديد دور وموعد واضح لكل شخص.",
+          "الأمان النفسي (الثقة للتحدث): تشجيع الموظفين على طرح الأسئلة والإبلاغ عن الأخطاء مبكراً دون خوف من التوبيخ يحسّن الأداء والسلامة.",
+          "القيادة الأصيلة مقابل السلطة: النزاهة والعدل والاستماع الهادئ تبني التزاماً حقيقياً يستمر حتى في الورديات الليلية دون مراقبة."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع واختيار الردود الهادئة في الخطوة 1، ثم أكمل 6 أسئلة في الخطوة 2، وتدرّب على اجتماع الصباح في الخطوة 3، واكتب خطة القيادة (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L09 Key Ideas Blueprint",
@@ -6281,34 +6287,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. What term describes combined team effort producing far stronger results than isolated individuals working alone?",
+            "label": "1. What term describes combined team effort creating stronger results than solo workers?",
             "opts": [
-              "Strong teamwork where staff lift each other.",
-              "Avoiding talks so small problems stay hidden.",
-              "First-number bias that shapes early choices."
+              "Synergy across clear linked roles.",
+              "Silence that hides key shift risks.",
+              "Bias tied to first rough guesses."
             ],
             "best": 0
           },
           {
-            "label": "2. Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
+            "label": "2. Ten clerks share one vague job and speed drops. Which fix cures the Ringelmann effect?",
             "opts": [
-              "Secrecy by hoarding schedule facts from teams.",
-              "Integrity by modeling fairness and core values.",
-              "Favoritism by rewarding close friends without merit."
+              "Let loud talkers run every step.",
+              "Give each clerk a clear zone job.",
+              "Skip morning checks to save time."
             ],
             "best": 1
           },
           {
-            "label": "3. Which duty belongs specifically to a team leader rather than an individual team member?",
+            "label": "3. Why do teams with high safe-to-speak trust outperform fearful teams in busy hubs?",
             "opts": [
-              "Working solo without sharing updates with peers.",
-              "Hiding personal task delays until deadlines pass.",
-              "Setting clear team objectives aligned with strategy."
+              "Leads drop rules on hard shifts.",
+              "Staff skip checks without worry.",
+              "Staff flag risks much earlier."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which leadership trait earns lasting respect instead of short-term obedience from fear?",
+            "opts": [
+              "Secrecy over daily shift plans.",
+              "Integrity with fair team rules.",
+              "Status built only on job titles."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which duty belongs mainly to the team leader rather than one individual shift clerk?",
+            "opts": [
+              "Scanning pallets inside Bay Five.",
+              "Logging sick days on the portal.",
+              "Linking team goals to strategy."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Two loud voices run a planning call while four peers stay silent. What should the lead do?",
+            "opts": [
+              "Invite quiet peers by name now.",
+              "Let loud talkers set all rules.",
+              "Mute all mics on future calls."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -6335,13 +6368,13 @@ export const CURRICULUM = {
             "spokenStarter": "Everyone has one clear role today. Please flag any risk early.",
             "verifyPrompt": "Which idea shows a team getting better results together than working alone?",
             "verifyOptions": [
-              "Avoiding talks so small problems stay hidden.",
-              "First-number bias that shapes early choices.",
-              "Less effort when group roles stay unclear.",
-              "Strong teamwork where staff lift each other."
+              "Silence hiding small dock errors.",
+              "Bias tied to first rough guesses.",
+              "Low effort from unclear team jobs.",
+              "Synergy lifting total team output."
             ],
             "verifyAns": 3,
-            "arHint": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع به",
+            "arHint": "دور قائد الفريق (أ): حدد هدفاً مشتركاً واضحاً، ووزّع أدواراً محددة لمنع التكاسل الجماعي، ورحّب بالتنبيه المبكر للمخاطر.",
             "stretchTrap": "What mistake happens if teams skip High-Trust Teams, Leadership Traits & Safe-to-Speak Trust?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -6358,13 +6391,13 @@ export const CURRICULUM = {
             "spokenStarter": "I own Bay 1 labels. Also, we need more fragile stickers.",
             "verifyPrompt": "Which leadership trait forms the ethical bedrock for earning genuine respect rather than mere fear?",
             "verifyOptions": [
-              "Secrecy by hoarding schedule facts from teams.",
-              "Favoritism by rewarding close friends without merit.",
-              "Integrity by modeling fairness and core values.",
-              "Sarcasm by teasing slower learners during huddles."
+              "Secrecy hiding shift plans today.",
+              "Favoring close friends each week.",
+              "Integrity with fair team values.",
+              "Teasing slower learners in talks."
             ],
             "verifyAns": 2,
-            "arHint": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع به",
+            "arHint": "دور عضو الفريق (ب): أكّد مهمتك الخاصة، وأبلغ عن مشكلة مبكرة بأمان (نقص ملصقات الهشاشة)، واقترح فحصاً متبادلاً مع زميلك.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -6381,13 +6414,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which duty belongs specifically to a team leader rather than an individual team member?",
             "verifyOptions": [
-              "Working solo without sharing updates with peers.",
-              "Setting clear team objectives aligned with strategy.",
-              "Hiding personal task delays until deadlines pass.",
-              "Waiting passively for teammates to fix conflicts."
+              "Working solo with zero updates.",
+              "Setting goals tied to strategy.",
+              "Hiding delays until past due.",
+              "Waiting quiet for team fixes."
             ],
             "verifyAns": 1,
-            "arHint": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع به",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس التاسع (التآزر، توزيع الأدوار، أو الأمان النفسي) وساعد زميلك بلطف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -6404,13 +6437,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which responsibility belongs directly to every effective team member during daily operations?",
             "verifyOptions": [
-              "Changing project scope unilaterally without leader input.",
-              "Approving annual company-wide executive bonus policies.",
-              "Ignoring peer questions outside narrow personal tasks.",
-              "Completing assigned work reliably and communicating openly."
+              "Changing plans without team input.",
+              "Setting yearly executive bonuses.",
+              "Ignoring peers on nearby lanes.",
+              "Finishing tasks and sharing news."
             ],
             "verifyAns": 3,
-            "arHint": "الفريق القوي يجمع بين هدف مشترك وأدوار واضحة وأمان نفسي يسمح للجميع بالتحدث وطرح الأسئلة دون خوف. القائد الناجح يستمع به",
+            "arHint": "دور منسق الفريق: حافظ على استمرار النقاش الواضح لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -6474,9 +6507,9 @@ export const CURRICULUM = {
         "prompt": "An eight-person mixed-culture warehouse team misses targets because roles overlap, two loud voices dominate, and junior staff hide small errors out of fear. Write a 30–40 word leadership fix covering: (1) individual role clarity, (2) safe-to-speak trust, and (3) culturally inclusive participation.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Individual role clarity vs Ringelmann",
+          "2. Safe-to-speak trust for honest errors",
+          "3. Balanced inclusive speaking turns"
         ],
         "keywords": "Our shared mission..., You specifically own..., Flag any snag safely..., One early risk I see...",
         "modelAnswer": "Assign eight clear individual duties to eliminate role overlap and defeat Ringelmann loafing. Build safe-to-speak trust by treating honest error reports as learning moments rather than punishment triggers. Finally, structure round-robin speaking turns so quieter mixed-culture members contribute openly.",
@@ -6484,9 +6517,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I assign clear individual duties to prevent role overlap and loafing?",
+          "Did I build safe-to-speak trust by treating errors as learning moments?",
+          "Did I include balanced speaking turns within 30–40 clear words?"
         ]
       },
       "projectMilestone": null,
@@ -6508,7 +6541,7 @@ export const CURRICULUM = {
           "q": "Which leadership trait builds genuine team respect instead of mere short-term obedience driven by fear?",
           "options": [
             "Control demanding quiet nods.",
-            "Integrity modeling fair values.",
+            "Integrity with fair values.",
             "Distance outside shift talks.",
             "Status relying on job titles."
           ],
@@ -6533,7 +6566,7 @@ export const CURRICULUM = {
           "options": [
             "Staying quiet to hide doubt.",
             "Hiding notes in private files.",
-            "Flagging route risks before launch.",
+            "Flagging risks before launch.",
             "Waiting until deliveries miss."
           ],
           "ans": 2,
@@ -6543,7 +6576,7 @@ export const CURRICULUM = {
           "id": "L09_Q5",
           "q": "During a Dammam planning call, one loud voice speaks for 20 minutes while four peers stay muted. What should the leader do?",
           "options": [
-            "Invite quieter peers by name.",
+            "Invite quiet peers by name.",
             "Let loud voices pick rules.",
             "Mute all mics on next calls.",
             "Close calls early for time."
@@ -6597,47 +6630,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 team where clear roles made everyone work faster.",
+          "clue": "Explain how each person knew their exact lane and deadline."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "What makes a junior worker feel safe to report a small error early?",
+          "clue": "Share 1 supportive sentence a good team leader says."
         },
         {
-          "q": "Act out a quick 20s Dammam Express Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a quick 20s Dammam Express Hub stand-up huddle with your partner.",
+          "clue": "Name the shared goal, assign 1 clear task, and invite 1 risk flag."
         },
         {
-          "q": "Share 1 habit from High-Trust Teams, Leadership Traits & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 teamwork or leadership habit from L09 you want to practice this week.",
+          "clue": "Ask: 'How will you invite quieter voices to share ideas?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "To turn a loose group into a true team...",
+          "...unite around one shared goal and linked roles."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "To defeat the Ringelmann effect...",
+          "...assign every person a named lane and deadline."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When a junior flags a mistake early...",
+          "...thank them and treat it as a learning moment."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When two loud voices dominate a call...",
+          "...invite quieter teammates to share by name."
+        ],
+        [
+          "To earn lasting respect as a leader...",
+          "...model integrity and apply fair rules to all."
+        ],
+        [
+          "When daily work ties to clear purpose...",
+          "...team members bring deeper care and ownership."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L09.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can explain the Ringelmann effect in 1 sentence.",
+        "Find someone who helped a quiet teammate share an idea.",
+        "Find someone who can name 2 traits of an authentic leader.",
+        "Find someone who reported a risk early without fear.",
+        "Find someone who worked in a high-synergy team project.",
+        "Find someone who knows 1 difference between a group and a team."
       ]
     },
     {
