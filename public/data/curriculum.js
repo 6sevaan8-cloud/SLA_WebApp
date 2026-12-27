@@ -3852,7 +3852,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "Sort 100 Transport Files at Jeddah Desk",
-        "brief": "Separate Structured tables from Unstructured files and include floor workers.",
+        "brief": "Separate Structured tables from Unstructured files, clean raw logs, and include floor staff.",
         "baselineLabel": "Old File Mix-Up: 42% broken Excel totals",
         "controls": [
           {
@@ -3881,6 +3881,33 @@ export const CURRICULUM = {
               "Analyst with dock lead"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Skipping Raw Log Checks",
+            "opts": [
+              "Skewed stock forecast",
+              "Faster table sort run",
+              "Cleaner port bar chart"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Quiet Friday Port Gates",
+            "opts": [
+              "Tag gates broken today.",
+              "Check shift hours first",
+              "Drop Fridays from logs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Missing Domain Pillar",
+            "opts": [
+              "Faster 5G dock routers",
+              "Larger cloud RAM disks",
+              "Local hub know-how"
+            ],
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Coders working without dock staff mistook '0°C sensor test rows' for real frozen cargo!",
@@ -3891,9 +3918,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Draw 2 boxes on paper: [Structured Files Ready Now] and [Unstructured Clues to Tag].",
         "phrases": [
-          "The files already in neat rows and columns are [state your specific workplace choice].",
-          "The voice notes and photos are unstructured, so [state your specific workplace choice].",
-          "Our operations team helps the data team by [state your specific workplace choice]."
+          "The files already in neat rows and columns are ___.",
+          "The voice notes and photos are unstructured, so ___.",
+          "Our operations team helps the data team by ___."
         ],
         "gapSummary": "Sorted Excel tables (structured) from driver voice notes/photos (unstructured) and united ops staff with data analysts.",
         "resolutionPoints": [
@@ -3997,46 +4024,46 @@ export const CURRICULUM = {
         {
           "stem": "Which three areas combine to form supply chain Data Science?",
           "options": [
-            "Separate department Excel data silos",
-            "Math, computing, and domain expertise",
-            "Skipping manager human review checks",
-            "Reactive fixes after machine failure"
+            "Sales, design, and fleet repair",
+            "Math, coding, and domain skill",
+            "Payroll, legal, and print shops",
+            "Fuel, tolls, and gate security"
           ],
           "ans": 1,
-          "rationale": "Data Science blends math/statistics, computer science tools, and real logistics domain know-how."
+          "rationale": "Supply chain Data Science blends statistics, computing tools, and real logistics experience."
         },
         {
-          "stem": "A port office stores truck plates in a neat Excel grid and also keeps 80 scanned PDF receipts. Which is unstructured?",
+          "stem": "A port office keeps truck plates in Excel plus 80 scanned PDF receipts. Which item is unstructured data?",
           "options": [
-            "The neat Excel plate table",
-            "The CSV numeric weight column",
-            "The 80 scanned PDF receipts",
-            "The sorted SQL date column"
-          ],
-          "ans": 2,
-          "rationale": "Scanned PDFs lack fixed rows and columns, making them unstructured data."
-        },
-        {
-          "stem": "Why did a warehouse model predict 40% too much stock after analysts skipped checking raw order logs?",
-          "options": [
-            "Clean dates slowed down the server",
-            "Neat tables erased valid SKUs",
-            "Domain experts removed fake numbers",
-            "Duplicate and missing rows skewed totals"
+            "CSV numeric weight row",
+            "Sorted SQL date column",
+            "Excel plate number table",
+            "Scanned PDF receipts"
           ],
           "ans": 3,
-          "rationale": "Skipping Data Wrangling leaves duplicate orders and missing entries that inflate or distort forecasts."
+          "rationale": "Scanned PDFs have no fixed rows or columns, which makes them unstructured data."
         },
         {
-          "stem": "A math team builds a fast delivery chart, but misses that Fridays are weekend holidays in Saudi ports. Which pillar was missing?",
+          "stem": "Why did a model predict 40% too much stock after analysts skipped checking raw order logs?",
           "options": [
-            "Supply chain domain expertise",
-            "Faster wireless 5G routers",
-            "An unstructured voice log",
-            "Single Boolean True-False switches"
+            "Duplicate rows skewed totals",
+            "Local staff fixed unit labels",
+            "Clean dates slowed query runs",
+            "Sorted tables dropped valid IDs"
           ],
           "ans": 0,
-          "rationale": "Local logistics domain expertise is vital so numbers and models reflect real operational calendars."
+          "rationale": "Skipping data wrangling leaves duplicate orders and blanks that inflate stock forecasts."
+        },
+        {
+          "stem": "A math team builds a delivery chart but misses that Fridays are weekends at Saudi ports. Which pillar was missing?",
+          "options": [
+            "Faster wireless 5G routers",
+            "Deeper neural network layers",
+            "Encrypted cloud backup drives",
+            "Supply chain domain expertise"
+          ],
+          "ans": 3,
+          "rationale": "Local domain knowledge ensures analysts respect real Saudi workweeks, shifts, and holidays."
         }
       ],
       "deliverable": {
@@ -4048,7 +4075,7 @@ export const CURRICULUM = {
           "My sketch shows how math and stat work together.",
           "My sketch includes a clear human manager or safety check."
         ],
-        "keywords": "math, stat, structured, table, clean, wrangl",
+        "keywords": "math, stat, structured, table, clean, wrangling",
         "modelAnswer": "Data science combines math, computing, and logistics domain know-how. Unlike neat structured tables, scanned PDFs and driver emails are unstructured files. Cleaning data first removes duplicate rows and missing values so managers get accurate, reliable charts.",
         "whyWorks": "Clear 30–40 word plain-English summary covering the right tool, benefit, and human safety check.",
         "ccq": "Check your partner's summary: plain A2–B1 English, 30–40 words, and a clear human safety check!",
@@ -4212,7 +4239,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–25",
         "ARENA": "Slides 26–28"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Name all 3 pillars of supply chain Data Science aloud.",
+          "clue": "Listen for: math + computing tools + logistics domain know-how."
+        },
+        {
+          "q": "Give 2 examples of Structured Data and 2 of Unstructured Data.",
+          "clue": "Structured: Excel/CSV tables; Unstructured: photos, audio, PDFs."
+        },
+        {
+          "q": "Explain why skipping data wrangling ruins stock forecasts.",
+          "clue": "Duplicate rows and blank cells distort totals and charts."
+        },
+        {
+          "q": "Tell a partner why coders must talk to dock supervisors first.",
+          "clue": "Local shift hours, Friday weekends, and gate rules matter."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Supply chain Data Science blends...",
+          "...math, computing tools, and domain skill."
+        ],
+        [
+          "Excel sheets and CSV logs are...",
+          "...structured data in rows and columns."
+        ],
+        [
+          "Driver voice notes and photos are...",
+          "...unstructured files with no fixed grid."
+        ],
+        [
+          "Data wrangling cleans messy logs...",
+          "...by removing blanks and duplicate rows."
+        ],
+        [
+          "Checking local Saudi shift hours...",
+          "...prevents false \"broken scanner\" alerts."
+        ],
+        [
+          "Dock staff add real know-how...",
+          "...so analysts read port numbers accurately."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can name all 3 Data Science pillars.",
+        "Find someone who can give 2 unstructured file examples.",
+        "Find someone who knows why a phone photo is unstructured.",
+        "Find someone who can explain what data wrangling fixes.",
+        "Find someone who knows why Friday gates look quiet in logs.",
+        "Find someone who can contrast Excel tables vs. PDF scans."
+      ]
     },
     {
       "index": 5,
