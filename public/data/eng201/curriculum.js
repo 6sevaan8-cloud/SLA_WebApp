@@ -7491,20 +7491,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:19",
-          "title": "R02 Video #1",
+          "title": "Transport Modes, FTL/LTL & Containers",
           "youtubeId": "Y6xBSfPivP0"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:37",
-          "title": "R02 Video #2",
+          "title": "What's the Passive Voice? (BBC Learning English)",
           "youtubeId": "7GSrQ4DX8gY"
         }
       ],
       "arabicGuide": {
         "bigIdea": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/SLA/ROI/TCO.",
-        "points": []
+        "points": [
+          "المقارنات والمبني للمجهول: faster than / the fastest؛ والحاويات are loaded / were secured بـ V3.",
+          "المعدود وغير المعدود: a few vendors (جمع) مقابل new equipment (مفرد غير معدود بدون s).",
+          "صيغة السؤال القصير (SAQ): [المصطلح] is/means [الوظيفة] so/whereas [الهدف/المقابلة].",
+          "صيغة الكتابة (LAQ): 3 جمل واضحة (30–40 كلمة) تغطي النقاط الثلاث في السؤال."
+        ]
       },
       "stage1": {
         "blueprintTitle": "R02 — Technical Terminology & formal tone Blueprint",
@@ -7532,44 +7537,59 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each technical sentence:",
           "cards": [
             {
-              "claim": "Rule check: faster than / the fastest • are loaded / were secured — e.g. Air is faster than sea; palle",
+              "claim": "One 40-foot FEU container equals two 20-foot TEU slots.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: FEU = 40 ft = 2 × 20-ft TEUs."
             },
             {
-              "claim": "Rule check: significant financial loss • a few vendors / new equipment — e.g. Only a few suppliers off",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "\"Air cargo is more faster than sea freight\" is correct English.",
+              "isFact": false,
+              "why": "MYTH: One-syllable \"fast\" takes \"-er\" only: \"faster than\"."
             },
             {
-              "claim": "Rule check: [Term] is/means [Core Function] so/whereas [Contrast/Goal]. — e.g. Dunnage is protective p",
+              "claim": "Plural passive Present Simple uses \"are + past participle (V3)\".",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Example — \"Pallets are padded with dunnage.\""
             },
             {
-              "claim": "Rule check: Sentence 1 [Point 1] + Sentence 2 [Point 2] + Sentence 3 [Point 3] — e.g. 32–38 words hitt",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "LIFO is the safest rotation rule for chilled dairy and medicine.",
+              "isFact": false,
+              "why": "MYTH: Perishables require FIFO so oldest stock ships first."
             },
             {
-              "claim": "Rule check: faster than / the fastest • are loaded / were secured — e.g. Air is faster than sea; palle",
+              "claim": "Uncountable \"equipment\" stays singular without adding \"-s\".",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Say \"new equipment saves energy\", never \"equipments\"."
+            },
+            {
+              "claim": "Total Cost of Ownership (TCO) counts the sticker price only.",
+              "isFact": false,
+              "why": "MYTH: TCO adds energy, maintenance, repair, and disposal costs."
+            },
+            {
+              "claim": "Dunnage protects crates inside containers from shifting in transit.",
+              "isFact": true,
+              "why": "FACT: Dunnage fills empty gaps and prevents cargo damage."
+            },
+            {
+              "claim": "Buyers issue an SLA before comparing supplier bids with an RFQ.",
+              "isFact": false,
+              "why": "MYTH: An RFQ gathers quotes first; the SLA locks targets after selection."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R02 Units 4–7 Revision Check",
-        "brief": "Verify passive voice, quantifiers, and 2-mark SAQ phrasing for Units 4–7.",
+        "brief": "Verify comparisons, passive voice, quantifiers, FIFO, and RFQ/TCO phrasing for Units 4–7.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Comparisons & passive: Pick the correct dock-status sentence.",
             "opts": [
               "Pallets were load on Bay 4.",
-              "Pallets are loading on Bay 4.",
-              "Pallets were loaded on Bay 4."
+              "Pallets are loading on Bay 4",
+              "Pallets were loaded at Bay 4"
             ],
             "best": 2
           },
@@ -7585,24 +7605,51 @@ export const CURRICULUM = {
           {
             "label": "3. 2-mark SAQ formula: Pick the strongest 1-sentence dunnage answer.",
             "opts": [
-              "Dunnage is foam stopping shifts.",
-              "Dunnage means a wooden dock gate.",
-              "Dunnage tracks late ocean ships."
+              "Dunnage stops crate shifts.",
+              "Dunnage holds wooden doors.",
+              "Dunnage tracks ocean ships."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Comparative speed: Choose the accurate mode comparison.",
+            "opts": [
+              "Rail is cheaper than air.",
+              "Rail more cheap than air.",
+              "Rail cheapest than air."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Container math: How many TEUs equal three 40-ft FEUs?",
+            "opts": [
+              "Three TEU slots total",
+              "Six TEU slots in total",
+              "Nine TEU slots total"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Stock rotation: Which rule prevents chilled food from expiring?",
+            "opts": [
+              "LIFO bulk yard stacks",
+              "JIT zero buffer stock",
+              "FIFO oldest-out first"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your comparisons, uncountables, and SAQ definitions are exam-ready.",
+        "goodOutcome": "6/6 right! Your comparisons, passive V3, uncountables, and SAQs are exam-ready.",
         "trapNote": "Check the red box — watch passive V3, uncountable 'equipment', and crisp SAQs."
       },
       "liveJigsaw": {
         "title": "Mode Pitch, Inventory Fix & Vendor Negotiation",
-        "mission": "Resolve the live logistics scenario (Midterm Oral Dress Rehearsal: Mode Pitch, Inventory Fix &.",
+        "mission": "Rehearse Units 4–7 orally: compare transport modes, explain passive loading & FIFO/safety stock, and pitch RFQ + TCO/ROI.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from NEOM Logistics Zone: we use 🟢 comparisons &.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "For urgent cargo, air is faster than sea, and crates are lashed.",
+          "Strict FIFO and safety stock protect chilled hubs from spoilage.",
+          "We send RFQs to a few suppliers and compare 5-year TCO."
         ],
         "gapSummary": "Best team plan: Check SAQ definitions first, then rehearse the oral pitch.",
         "roles": [
@@ -7619,15 +7666,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "Why do old spare parts for discontinued printers become unsaleable inside storage?",
             "verifyOptions": [
-              "They become rapid movers",
-              "They gain double value",
-              "They become obsolete models",
-              "They pass safety checks"
+              "They become rapid movers.",
+              "They gain double margin.",
+              "They turn obsolete fast.",
+              "They pass audit checks."
             ],
             "verifyAns": 2,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/",
-            "stretchTrap": "[Term] is/means [Core Function] so/whereas [Contrast/Goal]. — e.g. Dunnage is protective padding placed between crates to stop shifting.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/SLA/ROI/TCO.",
+            "stretchTrap": "Why do examiners ask for passive voice when describing warehouse loading steps?",
+            "stretchAns": "Passive voice highlights the cargo and safety action (\"are lashed\") rather than the worker."
           },
           {
             "key": "role_b",
@@ -7640,15 +7687,15 @@ export const CURRICULUM = {
               "Required Starter: \"Before issuing a PO, we send an RFQ to a few suppliers and lock an SLA...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "What backup buffer protects a pharmacy hub when supplier trucks face unexpected delays?",
+            "verifyPrompt": "What backup buffer protects a pharmacy hub when supplier trucks face delays?",
             "verifyOptions": [
-              "Unrecorded stolen shelf shrinkage",
-              "Expired summer promotional flyers",
-              "Empty broken plastic crates",
-              "Dedicated emergency safety stock"
+              "Unrecorded shelf shrinkage",
+              "Monthly reorder backorders",
+              "Dead obsolete spare parts",
+              "Reserved safety stock pool"
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/",
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/SLA/ROI/TCO.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -7662,15 +7709,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which inventory control technique counts a small rotating subset of shelves every week?",
+            "verifyPrompt": "Which inventory check counts a small rotating subset of shelves every week?",
             "verifyOptions": [
-              "Complete annual store shutdown",
-              "Regular scheduled cycle counting",
-              "Blind random pallet guessing",
-              "Zero record drop shipping"
+              "Annual full store audit",
+              "Weekly cycle stock count",
+              "Random pallet spot check",
+              "Quarterly scrap writeoff"
             ],
             "verifyAns": 1,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/",
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/SLA/ROI/TCO.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -7684,15 +7731,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "In ABC inventory analysis, which category receives the tightest security and frequent checks?",
+            "verifyPrompt": "In ABC inventory analysis, which category receives the tightest checks?",
             "verifyOptions": [
-              "High-value Category A items",
-              "Low-cost Category C washers",
-              "Recycled cardboard scrap bins",
-              "Discarded wooden pallet nails"
+              "High-value Class A stock",
+              "Low-cost Class C bolts",
+              "Mid-tier Class B cartons",
+              "Standard pack tape rolls"
             ],
             "verifyAns": 0,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/",
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 4–7): المقارنات، اختصارات الحاويات (FTL/LTL/TEU)، المبني للمجهول، FIFO/JIT، و RFQ/SLA/ROI/TCO.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -7711,9 +7758,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word operations and procurement summary covering: [1] securing FTL pallets in passive voice with dunnage and lashing, [2] rotating cold stock under FIFO with safety stock, and [3] comparing supplier RFQs using TCO.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Describe securing FTL pallets in passive voice with dunnage & lashing.",
+          "Mention rotating cold stock under FIFO with safety stock.",
+          "Include comparing supplier RFQs using TCO (30–40 words)."
         ],
         "keywords": "are padded & lashed, FIFO & safety stock, RFQ -> SLA -> PO, TCO & ROI",
         "modelAnswer": "On our loading dock, FTL pallets are padded with dunnage and secured with lashing straps. Inside storage, chilled items follow FIFO with safety stock buffers, while procurement sends RFQs and evaluates TCO across suppliers.",
@@ -7721,9 +7768,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Passive V3 (\"are padded / are secured\") used accurately.",
+          "Zero \"equipments / more faster\" grammar errors.",
+          "Hits all 3 Units 4–7 points in 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -7850,55 +7897,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟢 Comparisons &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Compare two modes using \"-er/more… than\" and describe loading with Passive V3.",
+          "clue": "Check there is no \"more faster\" and passive uses \"are/were + V3\"."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🔵 Adj+Noun &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give a procurement sentence using \"a few\" + plural noun AND \"new equipment\".",
+          "clue": "Verify zero \"-s\" is added to \"equipment\"."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟠 2-Mark SAQ\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a 2-mark SAQ definition for dunnage, wheel chock, or cycle counting.",
+          "clue": "Listen for: [Term] is/means [function] so/to [goal]."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟣 5-Mark LAQ\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Pitch a 3-sentence summary covering FTL loading, FIFO, and RFQ/TCO.",
+          "clue": "Count roughly 30–40 words total."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Air cargo is much faster...",
+          "...than ocean container shipping."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Fragile pallets are padded...",
+          "...with dunnage and lashing straps."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "One forty-foot FEU container...",
+          "...equals two twenty-foot TEU slots."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Chilled dairy follows FIFO...",
+          "...so oldest stock ships out first."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "New warehouse equipment...",
+          "...lowers annual repair expenditure."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "We send RFQs to suppliers...",
+          "...and compare five-year TCO values."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 R02 example aloud.",
-        "Find someone who knows 2 technical words from R02.",
-        "Find someone who can write a 1-line NEOM Logistics Zone update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can turn an active loading sentence into passive voice.",
+        "Find someone who knows how many TEUs equal three 40-ft FEUs.",
+        "Find someone who can explain FIFO vs. LIFO in one sentence.",
+        "Find someone who can define \"safety stock\" in under 12 words.",
+        "Find someone who knows why TCO matters more than sticker price.",
+        "Find someone who can explain FTL vs. LTL clearly aloud."
       ]
     },
     {
