@@ -11807,14 +11807,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:35",
-          "title": "If I were a millionaire ... (Second conditional) – A2 Open on YouTube: yout",
+          "title": "If I Were a Millionaire (Second Conditional)",
           "youtubeId": "Gy69OZP04ws"
         },
         {
           "slot": 2,
           "slide": 9,
           "duration": "1:35",
-          "title": "Asking for and giving advice Open on YouTube: youtu.be/MojsAkhjzvo  (Easy E",
+          "title": "Asking for and Giving Advice",
           "youtubeId": "MojsAkhjzvo"
         }
       ],
@@ -11845,77 +11845,124 @@ export const CURRICULUM = {
         "lab": {
           "type": "sorter",
           "title": "Sort It: Ready to Send vs. Needs a Fix (S19)",
-          "prompt": "Decide if each workplace sentence is ready to send or has a grammar bug:",
+          "prompt": "Decide if each unreal conditional sentence is ready to send or has a grammar bug:",
           "bins": [
             "Ready to Send",
             "Needs a Fix"
           ],
           "items": [
             {
-              "text": "Two graduates decided to give up a small customs-clearing agency in Jubail.",
-              "bin": 1,
-              "why": "Needs a fix — use \"set up\" instead of \"give up\"."
-            },
-            {
-              "text": "Your current job offers great training! You should not give it up so easily.",
+              "text": "If I were you, I would email the supervisor before noon.",
               "bin": 0,
-              "why": "Correct! \"give it up\" matches the sentence."
+              "why": "Correct! Formal subjunctive 'If I were you, I would + V1' gives polite advice."
             },
             {
-              "text": "Bright safety vests help yard supervisors turn down clearly near moving trucks.",
+              "text": "If I would be you, I would accept that port job offer.",
               "bin": 1,
-              "why": "Needs a fix — use \"stand out\" instead of \"turn down\"."
+              "why": "Needs a fix — never put 'would' inside the 'If' clause; say 'If I were you'."
             },
             {
-              "text": "Your speaking fluency improved this month—keep up the great daily practice!",
+              "text": "If the risk were too high, our manager would not approve it.",
               "bin": 0,
-              "why": "Correct! \"keep up\" matches the sentence."
+              "why": "Correct! Second conditional pairs past simple 'were' with 'would not + V1'."
+            },
+            {
+              "text": "If he studied harder last month, he would have passed easily.",
+              "bin": 1,
+              "why": "Needs a fix — past regrets need 'had studied' in the 'If' clause (3rd conditional)."
+            },
+            {
+              "text": "If we had checked the gate number, we would not have missed the flight.",
+              "bin": 0,
+              "why": "Correct! Third conditional pairs 'If + had + V3' with 'would not have + V3'."
+            },
+            {
+              "text": "If our company would open a hub in AlUla, I would transfer.",
+              "bin": 1,
+              "why": "Needs a fix — use past simple 'opened' inside the 'If' clause (no 'would')."
+            },
+            {
+              "text": "If Layla had checked her seat, she would not have lost her tablet.",
+              "bin": 0,
+              "why": "Correct! Unchangeable past event takes 'had checked' → 'would not have lost'."
+            },
+            {
+              "text": "If you had backed up your laptop, you will not lose your slides.",
+              "bin": 1,
+              "why": "Needs a fix — 3rd conditional result takes 'would not have lost', not 'will'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S19 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 unreal conditional & advice checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Complete this unreal present rule for Jeddah Islamic Port: '________ two lanes, trucks could pass together.'",
+            "label": "1. Complete: 'If Gate 4 ________ two lanes, trucks could pass together.'",
             "opts": [
-              "If Gate 4 will have",
-              "If Gate 4 had",
-              "If Gate 4 would"
+              "will have",
+              "had",
+              "would"
             ],
             "best": 1
           },
           {
-            "label": "2. Give clear hypothetical advice to a new clerk before a busy morning inspection.",
+            "label": "2. Give polite hypothetical advice to a new clerk before an inspection.",
             "opts": [
-              "If I were you, I would check seals.",
-              "If I am you, I will check seals now.",
-              "If I would be you, I check seals."
+              "If I were you, I would check.",
+              "If I am you, I would check.",
+              "If I would be you, I check."
             ],
             "best": 0
           },
           {
-            "label": "3. Express a past regret after a late container pickup at Jeddah Islamic Port.",
+            "label": "3. Express a past regret after a late container pickup at Jeddah Port.",
             "opts": [
-              "If we called early, we would save fees.",
-              "If we would call early, we saved fees.",
-              "If we had called early, we'd have saved."
+              "If we called, we'd have saved.",
+              "If we'd call, we'd have saved.",
+              "If we'd called, we'd have saved."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. If I ________ taller, I would join the academy basketball team.",
+            "opts": [
+              "am",
+              "were",
+              "will"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. If we had checked the gate number, we ________ the flight.",
+            "opts": [
+              "wouldn't have missed",
+              "would not miss it",
+              "did not miss today"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. If the risk ________ too high, our manager would not approve it.",
+            "opts": [
+              "would be",
+              "will be",
+              "were"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your conditional clauses are sharp.",
-        "trapNote": "Check the red box: never place 'would' inside the 'if' clause."
+        "goodOutcome": "6/6 right! Your 2nd & 3rd conditionals and advice phrases are sharp for Jeddah Port.",
+        "trapNote": "Never place 'would' inside the 'if' clause; pair 'had + V3' with 'would have + V3'."
       },
       "liveJigsaw": {
         "title": "'What If?' Hot-Seat & Past-Lesson Swap",
-        "mission": "Minute 1: Imaginary world & workplace advice (2nd Conditional). Minute 2: Past regrets &.",
+        "mission": "Minute 1: Imaginary world & workplace advice (2nd Conditional). Minute 2: Past regrets & lessons (3rd Conditional)!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about unreal now /?",
+          "Excuse me, could I ask about unreal now / future?",
           "Sure! At Jeddah Islamic Port, we usually use subjunctive 'were'.",
           "Let's double-check that sentence together before we finish."
         ],
@@ -11931,7 +11978,7 @@ export const CURRICULUM = {
               "Clue: If I were in your shoes, I would prepare three CV copies.",
               "Use: 2 phrases (If I were you, I would, If I had known)."
             ],
-            "spokenStarter": "Excuse me — If I lived near the sea, I would swim daily.",
+            "spokenStarter": "If I were in your shoes, I would prepare three CV copies.",
             "verifyPrompt": "If our Jeddah depot ________ two electric vans, fuel bills would fall next quarter.",
             "verifyOptions": [
               "bought",
@@ -11941,8 +11988,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — الشرط الثاني والثالث (2nd & 3rd Conditionals) والنصيحة الافتراضية",
-            "stretchTrap": "If + had + V3, would have + V3 — e.g. \"If we had checked the map, we wouldn't have got lost.\"",
-            "stretchAns": "Never place 'would' or 'will' inside an unreal 'if' clause; use simple past / 'were'."
+            "stretchTrap": "Fix this sentence: 'If the risk would be too high, I would not sign.'",
+            "stretchAns": "Never put 'would' inside an 'if' clause — say 'If the risk were too high, I would not sign.'"
           },
           {
             "key": "role_b",
@@ -11952,9 +11999,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer Partner A's question, then share 2 real past lessons using 'If I had / hadn't..., I would / wouldn't have...'!",
               "Clue: If the driver had checked fuel, the van wouldn't have stopped.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Confirm key times and details aloud using echo-confirmation."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "If the driver had checked fuel, the van wouldn't have stopped.",
             "verifyPrompt": "Which sentence uses formal subjunctive 'were' correctly in hypothetical job advice?",
             "verifyOptions": [
               "If I am you, I would call.",
@@ -12165,8 +12212,8 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Unreal Now /\".",
-          "clue": "Answer in 2 clear sentences using \"Unreal Now /\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Unreal Now / Future\".",
+          "clue": "Answer in 2 clear sentences using \"Unreal Now / Future\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Subjunctive 'Were'\".",
@@ -12177,8 +12224,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Unreal Past Regret\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"No 'Would' After\".",
-          "clue": "Answer in 2 clear sentences using \"No 'Would' After\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"No 'Would' After 'If'\".",
+          "clue": "Answer in 2 clear sentences using \"No 'Would' After 'If'\", then ask \"And you?\""
         }
       ],
       "halfSentences": [
@@ -12195,20 +12242,20 @@ export const CURRICULUM = {
           "...high, I wouldn't sign."
         ],
         [
-          "Two graduates decided to set up...",
-          "...a small customs-clearing agency in Jubail."
+          "If we had checked the map,...",
+          "...we wouldn't have got lost."
         ],
         [
-          "Your current job offers great training! You...",
-          "...should not give it up so easily."
+          "If Layla had checked her seat,...",
+          "...she wouldn't have lost her tablet."
         ],
         [
-          "Bright safety vests help yard supervisors...",
-          "...stand out clearly near moving trucks."
+          "If you had backed up your laptop,...",
+          "...you wouldn't have lost your slides."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Unreal Now /\".",
+        "Find someone who can say 1 sentence with \"Unreal Now / Future\".",
         "Find someone who knows 2 words from S19.",
         "Find someone who can ask a polite question about Jeddah Islamic Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
