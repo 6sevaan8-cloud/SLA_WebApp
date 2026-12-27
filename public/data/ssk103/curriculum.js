@@ -4616,7 +4616,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التعاطف تساعدك على فهم ما يشعر به زميلك قبل إطلاق الأحكام.",
-        "points": []
+        "points": [
+          "ضبط النفس (كابح الـ 60 ثانية): موجة الانفعال تسيطر على التفكير لمدة 60 إلى 90 ثانية، لذا توقف وتنفس ببطء قبل الرد.",
+          "إعادة الصياغة المعرفية: الأحداث وحدها لا تصنع الذعر، بل تفسيرنا لها؛ حوّل الضغط إلى سؤال عملي للحل.",
+          "ما يُضعف ضبط النفس: الإرهاق وقلة النوم وعادات الرد السريع تستهلك قوة الإرادة أثناء الورديات المزدحمة.",
+          "التعاطف وخريطة التعاطف: قارن بين ما يقوله الزميل ويفكر فيه ويفعله ويشعر به لاكتشاف الضغط المخفي وبناء تعاون أسرع."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع وفرز العادات في الخطوة 1، ثم أكمل 6 اختبارات في الخطوة 2، وتدرّب على دور المحاور المتعاطف في الخطوة 3، واكتب خطة التعافي (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L06 Key Ideas Blueprint",
@@ -4648,29 +4654,34 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Unnoticed emotional triggers cause erratic reactive behavior.",
+              "text": "Take 3 slow breaths and pause 60 seconds before answering an angry email.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L06 lesson rule."
+              "why": "The 60-second impulse brake lets emotional spikes fade so you reply with calm judgment."
             },
             {
-              "text": "Spreading negative attitude across the project room.",
+              "text": "Hit Send on an all-caps reply immediately after unfair client blame.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L06 lesson rule."
+              "why": "Reactive angry replies escalate conflict and damage long-term client relationships."
             },
             {
-              "text": "Cognitive reframing toward a constructive learning angle.",
+              "text": "Reframe a surprise schedule delay as extra time to double-check cold sensors.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L06 lesson rule."
+              "why": "Cognitive reframing turns a threat into practical, constructive problem-solving."
             },
             {
-              "text": "Greater confusion over basic contractual wage dates.",
+              "text": "Push an exhausted night crew nonstop and ignore signs of rising stress.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L06 lesson rule."
+              "why": "Fatigue and heavy overload erode self-control and hide early stress signals."
             },
             {
-              "text": "Inner drive comes from inner purpose and growth.",
+              "text": "Check all four Empathy Map lanes: says, thinks, does, and feels.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L06 lesson rule."
+              "why": "Comparing spoken words against actions helps you spot hidden strain early."
+            },
+            {
+              "text": "Snap at a junior clerk on the floor and refuse to listen to their worry.",
+              "bin": 1,
+              "why": "Public impatience triggers fear, lowers trust, and causes even more shift errors."
             }
           ]
         }
@@ -4681,34 +4692,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
+            "label": "1. Before replying to unfair blame in a meeting, Dalal counts to five and relaxes her shoulders. What is she practicing?",
             "opts": [
-              "Unnoticed emotional triggers cause erratic reactive.",
-              "Calm emotional check-ins make schedules too clear.",
-              "High empathy makes colleagues feel overly respected."
+              "Using a pause to keep calm.",
+              "Speaking faster to win arguments.",
+              "Staying silent to dodge all talks."
             ],
             "best": 0
           },
           {
-            "label": "2. Before replying to an unfair accusation in a meeting, Dalal counts silently to five and relaxes her shoulders. What is she practicing?",
+            "label": "2. A client postpones a launch, and Nasser says, 'This extra week lets us test quality twice.' Which EI tool is this?",
             "opts": [
-              "Speaking quickly to win the argument.",
-              "Pausing first to stay calm in a meeting.",
-              "Staying quiet to avoid all hard talks."
+              "Passive denial of real delay facts.",
+              "Reframing setbacks as useful steps.",
+              "Blaming juniors for missed targets."
             ],
             "best": 1
           },
           {
-            "label": "3. When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
+            "label": "3. What most quickly erodes self-control during a peak-season logistics shift?",
             "opts": [
-              "Defensive denial hiding real schedule change facts.",
-              "Social loafing leaving teammates to work alone.",
-              "Cognitive reframing toward a constructive learning."
+              "Clear routines with steady rest.",
+              "Calm coaching from a team lead.",
+              "Heavy fatigue and rushed acts."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which four lanes belong in an Empathy Map for a tough shift handover?",
+            "opts": [
+              "Plan, start, check, and act cycle.",
+              "Says, thinks, does, and feels.",
+              "Costs, fines, times, and bay codes."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. A tired picker says 'I'm fine' but skips lunch with shaking hands. What does Empathy Mapping reveal?",
+            "opts": [
+              "A flaw in warehouse barcode tags.",
+              "A match across every spoken word.",
+              "A gap between words and actions."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. What team outcome links closely to leaders who model calm self-regulation under pressure?",
+            "opts": [
+              "Lower burnout and steady team trust.",
+              "Higher staff turnover and loud fights.",
+              "More confusion over basic shift pay."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -4735,13 +4773,13 @@ export const CURRICULUM = {
             "spokenStarter": "I took five slow breaths before I answered that caller.",
             "verifyPrompt": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
             "verifyOptions": [
-              "Calm emotional check-ins make schedules too clear.",
-              "Unnoticed emotional triggers cause erratic reactive behavior.",
-              "High empathy makes colleagues feel overly respected.",
-              "Clear values make promotion rules too fair."
+              "Calm check-ins make plans blurry.",
+              "Unseen triggers spark sharp tone.",
+              "High empathy builds shift fear.",
+              "Clear values make rules unfair."
             ],
             "verifyAns": 1,
-            "arHint": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التع",
+            "arHint": "دور المنسّق المنزعج (أ): اشرح كيف لامك متصل غاضب بظلم على تأخير العاصفة، ثم توقف بهدوء وأعد صياغة الخطوة القادمة.",
             "stretchTrap": "What mistake happens if teams skip Self-Regulation Under Pressure, Reframing & Empathy Mapping?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -4758,13 +4796,13 @@ export const CURRICULUM = {
             "spokenStarter": "That was tough. Let us draft a calm two-line update together.",
             "verifyPrompt": "Before replying to an unfair claim in a meeting, Dalal counts to five and lowers her shoulders. What is she doing?",
             "verifyOptions": [
-              "Speaking quickly to win the argument.",
-              "Staying quiet to avoid all hard talks.",
-              "Pausing first to stay calm in a meeting.",
-              "Sharing bad feelings with the whole team."
+              "Speaking faster to win the debate.",
+              "Staying silent to dodge all talks.",
+              "Pausing first to stay calm inside.",
+              "Spreading frustration to the team."
             ],
             "verifyAns": 2,
-            "arHint": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التع",
+            "arHint": "دور الزميل المتعاطف (ب): قدّر شعور زميلك بتعاطف صادق، وأثنِ على توقفه الهادئ، وساعده في صياغة رد مختصر ومهذب من سطرين.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -4781,13 +4819,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "When a client postpones a launch, Nasser tells himself, 'This extra week lets us test quality twice.' Which EI technique did Nasser use?",
             "verifyOptions": [
-              "Defensive denial hiding real schedule change facts.",
-              "Cognitive reframing toward a constructive learning angle.",
-              "Social loafing leaving teammates to work alone.",
-              "Emotional outburst aimed at the client director."
+              "Defensive denial hiding delays.",
+              "Reframing setbacks into growth.",
+              "Leaving teammates to work solo.",
+              "Angry outbursts at the director."
             ],
             "verifyAns": 1,
-            "arHint": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التع",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس السادس (ضبط النفس أو إعادة الصياغة أو التعاطف)، وساعد زميلك على توضيحها بلطف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -4804,13 +4842,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which workplace outcome does research link consistently to leaders who model calm emotional self-regulation?",
             "verifyOptions": [
-              "Lower team burnout and stronger psychological stability.",
-              "Greater confusion over basic contractual wage dates.",
-              "Slower learning and fearful silence in huddles.",
-              "Higher staff turnover and frequent shouting matches."
+              "Lower burnout and steady trust.",
+              "More confusion over wage dates.",
+              "Fearful silence in shift huddles.",
+              "Higher turnover and loud fights."
             ],
             "verifyAns": 0,
-            "arHint": "ضبط النفس تحت الضغط يبدأ بالتوقّف لثوانٍ والتنفس الهادئ قبل الرد. إعادة الصياغة تحوّل الغضب إلى خطوات عملية، وخريطة التع",
+            "arHint": "دور قائد الفريق: وجّه النقاش الهادئ لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها بوضوح على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -4874,9 +4912,9 @@ export const CURRICULUM = {
         "prompt": "During an urgent system outage, a team leader shouts impatiently at stressed clerks and dismisses their worries, causing even more typing mistakes. Write a 30–40 word EI recovery plan covering: (1) leader self-regulation, (2) cognitive reframing, and (3) empathetic team support.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Leader pauses & regulates tone",
+          "2. Constructive cognitive reframing",
+          "3. Empathetic acknowledgement & support"
         ],
         "keywords": "Anyone would feel..., Taking a breath..., Looking at their pressure..., Let's reply calmly...",
         "modelAnswer": "Pause immediately and take slow breaths to restore calm self-regulated tone. Reframe the outage constructively as a team test we can solve step by step. Acknowledge clerks' stress empathetically and divide manual backup tasks fairly.",
@@ -4884,9 +4922,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I show how the leader pauses and restores a calm tone first?",
+          "Did I reframe the outage as a solvable team challenge?",
+          "Did I include empathetic team support within 30–40 clear words?"
         ]
       },
       "projectMilestone": null,
@@ -4997,47 +5035,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 moment when taking a 60-second pause saved you from a bad reply.",
+          "clue": "Listen without interrupting, then name the calming habit they used."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Turn this complaint into a reframe: 'This client delay ruined our whole afternoon!'",
+          "clue": "Start with: 'This extra time lets us...'"
         },
         {
-          "q": "Act out a quick 20s NEOM Talent Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a quick 20s NEOM Talent Hub empathy check with a tired teammate.",
+          "clue": "Notice what they say vs. what their body language shows."
         },
         {
-          "q": "Share 1 habit from Self-Regulation Under Pressure, Reframing & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 habit from Self-Regulation, Reframing, or Empathy Mapping you will try this week.",
+          "clue": "Ask: 'What trigger will remind you to use it?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When an angry all-caps email arrives...",
+          "...pause 60 seconds and take slow breaths first."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "To flip a setback into useful progress...",
+          "...use cognitive reframing to focus on the next fix."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When your willpower drops during a rush...",
+          "...remember that fatigue and stress erode self-control."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Before judging a quiet, tired teammate...",
+          "...check all four Empathy Map lanes: says, thinks, does, feels."
+        ],
+        [
+          "When words say 'I'm fine' but hands shake...",
+          "...notice the gap and ask a caring check-in question."
+        ],
+        [
+          "To show empathy without dropping safety...",
+          "...validate their feeling while keeping clear rules firm."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L06.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who waited before answering an angry text or email.",
+        "Find someone who can name all 4 lanes of an Empathy Map.",
+        "Find someone who reframed a setback into a useful lesson.",
+        "Find someone who knows why sleep helps protect self-control.",
+        "Find someone who checked on a stressed teammate or friend this week.",
+        "Find someone who can share 1 calm line for a heated client call."
       ]
     },
     {
