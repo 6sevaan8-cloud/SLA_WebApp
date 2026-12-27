@@ -6970,8 +6970,10 @@ export const CURRICULUM = {
         "points": [
           "الإنتاج الزائد (Overproduction) أخطر أنواع الهدر لأنه يولّد بقية الهدر.",
           "الانتظار والحركة الزائدة والمخزون المكدس تستنزف المال بدون أي قيمة للعميل.",
-          "استمع لموظفي الخط الأمامي — هم الأقدر على رصد الهدر اليومي!"
-        ]
+          "استمع لموظفي الخط الأمامي — هم الأقدر على رصد الهدر اليومي!",
+          "نظام السحب (Pull) يعوّض فقط ما طلبه العميل فعلياً فيقلل المخزون المكدس."
+        ],
+        "activityTip": "اربط كل سيناريو في المستودع السعودي بأحد حروف TIMWOODS الثمانية واختر الإصلاح الأسرع."
       },
       "stage1": {
         "blueprintTitle": "L11 Key Lesson Points",
@@ -7072,9 +7074,36 @@ export const CURRICULUM = {
               "Hold weekly Kaizen team idea talks"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Cutting Tool-Hunting Motion Waste",
+            "opts": [
+              "Mount shadow-boards at pack desks",
+              "Store tools across the warehouse",
+              "Order extra loose scissors weekly"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Stopping Duplicate Stamp Overprocessing",
+            "opts": [
+              "Add extra paper check forms",
+              "Use one digital dock stamp",
+              "Route forms through four desks"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Switching From Push to Pull Flow",
+            "opts": [
+              "Build full yearly batch stock",
+              "Fill empty racks every Monday",
+              "Refill bins after real sales"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Pull flow + booked docks + frontline ideas removed 34% wasted motion & wait time!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Remember: Customers never pay for your wasted waiting, walking, or excess stock!"
       },
       "liveJigsaw": {
@@ -7101,13 +7130,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Worst waste?",
             "verifyOptions": [
               "Overproduction",
-              "Standard work",
-              "Visual kanban"
+              "Overprocessing",
+              "Excess waiting"
             ],
             "verifyAns": 0,
             "arHint": "الإنتاج الزائد أسوأ أنواع الهدر لأنه يولّد البقية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is building extra stock early worse than waiting for an order?",
+            "stretchAns": "Overproduction ties up cash, blocks dock space, adds extra handling, and risks expiry."
           },
           {
             "key": "B",
@@ -7122,13 +7151,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Waste type?",
             "verifyOptions": [
               "Motion",
-              "Skills",
+              "Defects",
               "Waiting"
             ],
             "verifyAns": 2,
             "arHint": "توقف الشاحنات بانتظار التوقيع هدر انتظار.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does booking digital dock slots cut Waiting waste immediately?",
+            "stretchAns": "Time-slotted arrivals match unloading crews to trucks so drivers do not idle in queues."
           },
           {
             "key": "C",
@@ -7169,8 +7198,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "تجاهل أفكار الموظفين هدر للمهارات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is ignoring a packer's simple layout fix a costly Lean waste?",
+            "stretchAns": "Frontline workers spot daily friction first; ignoring their ideas loses free speed and quality gains."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Switching Hall B from Push forecasting to Kanban Pull immediately cut excess stock 40%!",
@@ -7371,6 +7400,18 @@ export const CURRICULUM = {
         {
           "q": "Spot 1 TIMWOODS waste you saw in a shop or port this week.",
           "clue": "Suggest 1 free fix."
+        },
+        {
+          "q": "Which hurts a Saudi warehouse more: Waiting or Motion?",
+          "clue": "Give 1 real example."
+        },
+        {
+          "q": "Name 1 step customers gladly pay for vs. 1 step they do not.",
+          "clue": "Use Value vs. Waste."
+        },
+        {
+          "q": "If you ran a Jubail packing hall, what frontline idea would you ask first?",
+          "clue": "Focus on speed or safety."
         }
       ],
       "halfSentences": [
@@ -7381,13 +7422,31 @@ export const CURRICULUM = {
         [
           "In a Lean Pull System, teams refill...",
           "...only what real downstream demand consumes."
+        ],
+        [
+          "Customers happily pay for Value...",
+          "...and never for double-moving pallets or waiting."
+        ],
+        [
+          "Trucks idling at an unbooked gate...",
+          "...are a clear example of Waiting waste."
+        ],
+        [
+          "Walking around searching for tape guns...",
+          "...is Motion waste fixed by a shadow-board."
+        ],
+        [
+          "Ignoring frontline operator fix ideas...",
+          "...is Non-Utilized Talent waste in TIMWOODS."
         ]
       ],
       "bingoPrompts": [
         "Name 4 TIMWOODS letters.",
         "Explain Value vs. Waste.",
         "Transport vs. Motion.",
-        "Define Pull System."
+        "Define Pull System.",
+        "Give 1 Waiting waste fix.",
+        "Why is Overproduction worst?"
       ]
     },
     {
