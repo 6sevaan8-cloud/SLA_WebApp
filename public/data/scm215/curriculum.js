@@ -7526,8 +7526,10 @@ export const CURRICULUM = {
         "points": [
           "5S: فرز (Sort)، ترتيب (Set)، تنظيف (Shine)، توحيد (Standardize)، استدامة (Sustain).",
           "كانبان (Kanban): إشارة بصرية بسيطة تطلب إعادة التعبئة عند نقص المخزون.",
-          "كايزن (Kaizen): تحسينات صغيرة يومية يشارك فيها كل موظف."
-        ]
+          "كايزن (Kaizen): تحسينات صغيرة يومية يشارك فيها كل موظف.",
+          "الاستدامة (Sustain) هي أصعب خطوة لأنها تتطلب مراجعة يومية قصيرة في نهاية كل وردية."
+        ],
+        "activityTip": "طابق كل مشكلة في محطة التعبئة بأداة Lean المناسبة: 5S أو كانبان أو كايزن."
       },
       "stage1": {
         "blueprintTitle": "L12 Key Lesson Points",
@@ -7626,9 +7628,36 @@ export const CURRICULUM = {
               "Clean work zones before big visits"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Using 5S Shine as Safety Inspection",
+            "opts": [
+              "Check cords while cleaning desks",
+              "Wait for annual safety inspections",
+              "Hide worn wires under floor mats"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Standardizing All Six Packing Bays",
+            "opts": [
+              "Let shifts pick custom labels",
+              "Post one label rule everywhere",
+              "Remove labels from quiet zones"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Running Two-Bin Kanban for Bolts",
+            "opts": [
+              "Count every bolt every morning",
+              "Wait until both bins empty",
+              "Refill bin one when empty"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Search time dropped 85%, carton stockouts hit zero, and daily Kaizen cut 12 min/shift!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Without \"Sustain\" (the 5th S), messy habits creep right back in 2 weeks!"
       },
       "liveJigsaw": {
@@ -7660,8 +7689,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "لوحة تحديد مواقع الأدوات من خطوة الترتيب 5S.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must teams finish Sort before building shadow boards in Set in order?",
+            "stretchAns": "Sorting first removes broken or unused items so you only build labeled homes for tools you truly need."
           },
           {
             "key": "B",
@@ -7681,8 +7710,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التنظيف يكشف الأعطال والتسريبات مبكراً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How can cleaning a packing bench prevent costly equipment downtime?",
+            "stretchAns": "Wiping machines daily exposes oil leaks, frayed cords, and loose bolts before they cause breakdowns."
           },
           {
             "key": "C",
@@ -7723,8 +7752,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "كايزن تحسينات صغيرة يومية من الجميع.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do small daily Kaizen fixes often beat one giant annual redesign?",
+            "stretchAns": "Tiny low-cost changes happen immediately, face less resistance, and compound every single shift."
           }
         ],
         "twist": "⚡ LIVE UPDATE: A temp worker joins tomorrow — 5S labels let them pack accurately in 10 minutes!",
@@ -7925,6 +7954,18 @@ export const CURRICULUM = {
         {
           "q": "Share 1 tiny 5-SAR Kaizen idea that would make class or work faster.",
           "clue": "Explain the seconds saved."
+        },
+        {
+          "q": "Which 5S step slips fastest at home or at a busy warehouse?",
+          "clue": "Suggest a 2-minute habit fix."
+        },
+        {
+          "q": "Where have you seen a visual Kanban signal in a store or café?",
+          "clue": "Describe the refill trigger."
+        },
+        {
+          "q": "Would you rather have messy fast workers or a neat 5S team?",
+          "clue": "Explain safety and speed."
         }
       ],
       "halfSentences": [
@@ -7935,13 +7976,31 @@ export const CURRICULUM = {
         [
           "A visual Kanban red line tells teams...",
           "...exactly when to pull refill stock before running out."
+        ],
+        [
+          "5S Set in order uses shadow boards...",
+          "...so any worker finds and returns tools fast."
+        ],
+        [
+          "During 5S Shine, cleaning also inspects...",
+          "...for leaks, loose bolts, and damaged cords."
+        ],
+        [
+          "Standardize locks the same visual rule...",
+          "...across every shift and every packing bay."
+        ],
+        [
+          "Kaizen builds a culture where everyone...",
+          "...suggests small daily improvements that compound."
         ]
       ],
       "bingoPrompts": [
         "Name all 5S steps.",
         "Define Kanban.",
         "Define Kaizen.",
-        "Explain Two-Bin system."
+        "Explain Two-Bin system.",
+        "Give 1 Shine safety catch.",
+        "Why is Sustain hardest?"
       ]
     },
     {
