@@ -8534,20 +8534,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:49",
-          "title": "L12 Video #1",
+          "title": "First Conditional in Workplace English",
           "youtubeId": "kpDaqFQ1YCM"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:30",
-          "title": "L12 Video #2",
+          "title": "Polite Questions & Formal Call Tone (BBC)",
           "youtubeId": "mqp-LF6GelY"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غير الرسمية في المكالمات.",
-        "points": []
+        "points": [
+          "جملة الشرط (If-Clause): If + فاعل + مضارع بسيط V1/V-s بدون will داخل جملة if.",
+          "جواب الشرط (Main Clause): فاعل + will / can + الفعل الأساسي V1 مثل: we will refund.",
+          "عبارة الانتظار المهذبة: .One moment, please, while I verify your record",
+          "قاعدة النبرة الهاتفية: العميل الخارجي = لغة رسمية مهذبة؛ الزميل القريب = ودّية مهذبة."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L12 — Technical Terminology & formal tone Blueprint",
@@ -8576,33 +8581,51 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "If + [Subject] + [Present Simple V1 / V-s], ... — e.g. If the payment fails, ...",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "If you will confirm your address, we will re-deliver tonight.",
+              "isError": true,
+              "fix": "Remove \"will\" from the if-clause: \"If you confirm your address, we will re-deliver tonight.\""
             },
             {
               "label": "Check 2",
-              "text": "... [we / I] + will / can + [Base Verb V1] — e.g. ... we will contact you immediately.",
+              "text": "If the van arrives before 6 PM, we will deliver today.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Correct First Conditional: Present Simple in if-clause + \"will + V1\"."
             },
             {
               "label": "Check 3",
-              "text": "One moment, please, while I verify your record. — e.g. Let me check the live GPS status for you",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "If the driver hit traffic, our app send a new ETA.",
+              "isError": true,
+              "fix": "Use singular \"hits\" and \"will send\": \"If the driver hits traffic, our app will send a new ETA.\""
             },
             {
               "label": "Check 4",
-              "text": "External Client = Formal • Close Teammate = Polite Informal — e.g. Good afternoon, Ms. Dana. Ho",
+              "text": "One moment, please, while I verify your live GPS record.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Polite, professional hold phrase for external corporate callers."
             },
             {
               "label": "Check 5",
-              "text": "If + [Subject] + [Present Simple V1 / V-s], ... — e.g. If the payment fails, ...",
+              "text": "Yo pal, chill a sec while I look at the screen!",
+              "isError": true,
+              "fix": "Replace slang with formal tone: \"One moment, please, while I check your order.\""
+            },
+            {
+              "label": "Check 6",
+              "text": "If any item arrives damaged, we can send a replacement.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Correct First Conditional using \"can + base verb\" for a polite offer."
+            },
+            {
+              "label": "Check 7",
+              "text": "If the cooling unit failing, sensors alert dispatch.",
+              "isError": true,
+              "fix": "Use Present Simple + \"will\": \"If the cooling unit fails, sensors will alert dispatch.\""
+            },
+            {
+              "label": "Check 8",
+              "text": "Good afternoon, Ms. Dana. How may I assist you today?",
+              "isError": false,
+              "fix": "Respectful formal opening suitable for an external client call."
             }
           ]
         }
@@ -8617,16 +8640,16 @@ export const CURRICULUM = {
             "opts": [
               "If it will fail, we call.",
               "If it fails, we will call.",
-              "If it failed, we will call."
+              "If it failed, we will call"
             ],
             "best": 1
           },
           {
             "label": "2. Phone hold phrase: Ask a client to pause while you check GPS data.",
             "opts": [
-              "Hang on while I dig around.",
+              "Hang on while I look fast.",
               "Stay quiet, I am looking.",
-              "One moment while I check GPS."
+              "One moment, I check GPS."
             ],
             "best": 2
           },
@@ -8634,23 +8657,50 @@ export const CURRICULUM = {
             "label": "3. Call tone rule: Greet a new corporate client in formal English.",
             "opts": [
               "How may I assist you today?",
-              "Hey team, what is the error?",
+              "Hey team, what is the issue",
               "Hi Ali, need help with it?"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Main clause offer: Complete \"If items arrive wet, we ___ refund you.\"",
+            "opts": [
+              "will refund the order",
+              "refunded the orders.",
+              "are refunding orders"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Singular verb: Complete \"If the cooling unit ___, dispatch alerts.\"",
+            "opts": [
+              "cooling fails early",
+              "fails during transit",
+              "failing near Jeddah."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Internal vs. external: Which tone fits a close shift teammate?",
+            "opts": [
+              "Formal customs warning",
+              "Strict legal notice",
+              "Polite informal chat"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You kept 'will' out of the if-clause and picked the right tone.",
+        "goodOutcome": "6/6 right! You kept 'will' out of the if-clause and picked the right tone.",
         "trapNote": "Check the red box — If + Present Simple (no 'will'!), then will/can + V1."
       },
       "liveJigsaw": {
         "title": "De-Escalating a High-Stakes Call Using Formal Tone & 2 First-Conditional Promises",
-        "mission": "Resolve the live logistics scenario (De-Escalating a High-Stakes Call Using Formal Tone & 2.",
+        "mission": "De-escalate Order #8810 using calm formal tone, a polite hold phrase, and 2 clear First-Conditional guarantees.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Jeddah Islamic Port: we use 🟢 if-clause.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "One moment, please, while I verify your live GPS record.",
+          "If the truck misses 6:00 PM, we will refund delivery charges.",
+          "If any item arrives damaged, we can dispatch replacements today."
         ],
         "gapSummary": "Best team plan: Stay formal, check GPS, then give two if/will fixes.",
         "roles": [
@@ -8665,17 +8715,17 @@ export const CURRICULUM = {
               "Required Starter: \"Good afternoon. Order #8810 has not arrived yet, and our launch opens...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What metric reflects how pleased buyers feel about delivery speed and parcel condition?",
+            "verifyPrompt": "Which First-Conditional sentence promises a fast replacement correctly?",
             "verifyOptions": [
-              "Gross container tare weight",
-              "Overall customer satisfaction score",
-              "Harmonized tariff duty code",
-              "Robotic arm grip torque"
+              "If it will break, we swap.",
+              "If it breaks, we will swap",
+              "If it broke, we will swap.",
+              "If it breaking, we swap."
             ],
             "verifyAns": 1,
-            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غي",
-            "stretchTrap": "One moment, please, while I verify your record. — e.g. Let me check the live GPS status for you right now.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غير الرسمية في المكالمات.",
+            "stretchTrap": "Why must we never put 'will' inside the 'if' clause of a First-Conditional promise?",
+            "stretchAns": "Standard English uses Present Simple for the condition (\"If it arrives\") and \"will\" only in the result clause."
           },
           {
             "key": "role_b",
@@ -8683,20 +8733,20 @@ export const CURRICULUM = {
             "color": "#0D9488",
             "title": "Partner B — Senior Hotline Specialist (60 Seconds after chime)",
             "facts": [
-              "Your Desk Brief: Maintain calm formal phone formal tone, verify the tracking status politely, and give 2 clean First-Conditional ('If..., we will/can...') guarantees!",
+              "Your Desk Brief: Maintain calm formal phone tone, verify the tracking status politely, and give 2 clean First-Conditional (\"If..., we will/can...\") guarantees!",
               "Your Record Note: Dammam Freight Support: Bilingual agents switch effortlessly into formal English when international shipping managers call.",
               "Required Starter: \"I understand your concern and apologize for the delay. One moment while I...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Why do logistics hubs collect short post-delivery customer rating surveys every week?",
+            "verifyPrompt": "Which polite phone phrase asks an external client to pause briefly?",
             "verifyOptions": [
-              "Feedback drives service improvements",
-              "Surveys replace customs forms",
-              "Ratings waive import taxes",
-              "Polls charge extra freight"
+              "One moment, I check.",
+              "Hold tight right now.",
+              "Just hang on quickly.",
+              "Wait a sec, looking."
             ],
             "verifyAns": 0,
-            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غي",
+            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غير الرسمية في المكالمات.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -8710,15 +8760,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which customer service verb means checking progress two days later to ensure resolution?",
+            "verifyPrompt": "Which status term means cargo is currently moving between two hubs?",
             "verifyOptions": [
-              "Give up on ticket",
-              "Break down at dock",
-              "Run out of stock",
-              "Follow up with caller"
+              "Cargo is obsolete.",
+              "Cargo is embargoed.",
+              "Cargo is refunded.",
+              "Cargo is in transit"
             ],
             "verifyAns": 3,
-            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غي",
+            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غير الرسمية في المكالمات.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -8732,15 +8782,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "A client calls asking where Order #640 is right now. Which task applies?",
+            "verifyPrompt": "Which call setting is appropriate for polite informal workplace English?",
             "verifyOptions": [
-              "Annual vendor contract bid",
-              "Forklift tire pressure test",
-              "Live order tracking check",
-              "Warehouse rack bolt check"
+              "Customs penalty claim",
+              "Hospital CEO escalation",
+              "Close teammate chat",
+              "Formal vendor dispute"
             ],
             "verifyAns": 2,
-            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غي",
+            "arHint": "نتدرب على تقديم الحلول باستخدام الجملة الشرطية الأولى (First Conditional) والتمييز بين النبرة الرسمية المهذبة والنبرة غير الرسمية في المكالمات.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -8759,9 +8809,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word formal phone resolution script covering: [1] polite hold/tracking check in formal tone, [2] First-Conditional promise if the order is delayed past 6:00 PM, and [3] First-Conditional replacement promise if damaged.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Open with a polite formal hold/tracking check.",
+          "Include a First-Conditional promise if delayed past 6:00 PM.",
+          "Add a replacement promise if damaged (30–40 words)."
         ],
         "keywords": "One moment while I check, If + Present, we will..., If you upload..., I can..., Does that reassure you?",
         "modelAnswer": "Thank you for holding; our system shows your consignment is currently approaching Jeddah. If the driver does not arrive by six tonight, we will refund delivery charges, and if any item arrives damaged, we will send replacements.",
@@ -8769,9 +8819,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Zero \"will\" placed inside either if-clause.",
+          "Polite formal tone with zero casual slang.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -8898,55 +8948,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟢 If-Clause\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a First-Conditional condition using \"If + Present Simple\" (no \"will\").",
+          "clue": "Check singular subjects add -s (e.g. \"If the truck arrives…\")."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🔵 Main Clause\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Finish a partner's \"If…\" clause using a polite Main Clause (\"we will / can + V1\").",
+          "clue": "Make sure the promise is realistic and specific."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟠 Phone Hold\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask a caller to wait using a formal Phone Hold & Check line.",
+          "clue": "Listen for \"One moment, please, while I verify…\"."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟣 Phone Tone\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Upgrade \"Yeah, driver is super late\" into formal Phone Tone.",
+          "clue": "Replace slang with calm, objective wording."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "If the payment clears today...",
+          "...we will dispatch your order tonight."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "If the driver misses 6:00 PM...",
+          "...we will refund the delivery fee."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "If any carton arrives damaged...",
+          "...we can send a replacement immediately."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "One moment, please, while I...",
+          "...verify your live GPS tracking status."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Good afternoon, Ms. Dana...",
+          "...how may I assist you today?"
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Thank you for holding...",
+          "...our records show your order is in transit."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L12 example aloud.",
-        "Find someone who knows 2 technical words from L12.",
-        "Find someone who can write a 1-line Jeddah Islamic Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can spot why \"If you will call\" is wrong.",
+        "Find someone who can say a polite phone hold phrase aloud.",
+        "Find someone who can promise a refund using First Conditional.",
+        "Find someone who knows when polite informal tone is okay at work.",
+        "Find someone who can upgrade \"Hold on, checking\" to formal English.",
+        "Find someone who can explain what \"in transit\" means in 5 words."
       ]
     },
     {
