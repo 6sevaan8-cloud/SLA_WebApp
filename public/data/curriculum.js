@@ -8354,6 +8354,33 @@ export const CURRICULUM = {
               "Labeled ML + Encryption"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Predict Exact SAR Cost",
+            "opts": [
+              "Unsupervised clustering",
+              "Supervised regression",
+              "Generative summarization"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Clean 15k CSV + Train ML",
+            "opts": [
+              "Seaborn plus Matplotlib",
+              "Vision and order bots",
+              "Pandas and Scikit-learn"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Old Logs Favor One City",
+            "opts": [
+              "Audit model for bias",
+              "Keep ranking as built",
+              "Hide city column only"
+            ],
+            "best": 0
           }
         ],
         "trapNote": "Midterm Tip: Labeled history = Supervised; Unlabeled groups = Unsupervised; Probability = 0 to 1!",
@@ -8364,9 +8391,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Write 3 short exam-ready rules on paper (10–18 words each).",
         "phrases": [
-          "With a 40-day outlier, the fairer typical number is [state your specific workplace choice].",
-          "To scan all 500 rows automatically, pair a Loop with [state your specific workplace choice].",
-          "Before banning a supplier, Human-in-the-Loop requires [state your specific workplace choice]."
+          "With a 40-day outlier, the fairer typical number is ___.",
+          "To scan all 500 rows automatically, pair a Loop with ___.",
+          "Before banning a supplier, Human-in-the-Loop requires ___."
         ],
         "gapSummary": "Fixed all three Units 4–6 traps: Median over skewed Mean, Loop + If/Else rule, and human bias review.",
         "resolutionPoints": [
@@ -8467,48 +8494,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Nine trucks arrive in 2–3 days and one port strike holds a truck for 34 days. Which metric shows normal service?",
+          "stem": "Nine trucks arrive in 2–3 days and one strike holds a truck 34 days. Which metric shows normal service?",
           "options": [
-            "The high standard deviation",
-            "The outlier-safe median",
-            "The skewed mean average",
-            "The maximum delay"
-          ],
-          "ans": 1,
-          "rationale": "Median ignores the 34-day extreme outlier and reflects typical 2–3 day service."
-        },
-        {
-          "stem": "A team wants to clean a 15,000-row shipping CSV and then train a delay prediction model. Which two tools fit?",
-          "options": [
-            "Supervised delay labels",
-            "Live AI route planning",
-            "Pandas and Scikit-learn",
-            "Overhead vision cameras"
-          ],
-          "ans": 2,
-          "rationale": "Pandas cleans DataFrame tables and Scikit-learn builds ML prediction models."
-        },
-        {
-          "stem": "In a stock rule 'IF qty < 25 -> Reorder; ELSE -> OK', current qty is 60. Which result occurs?",
-          "options": [
-            "The IF branch orders stock",
-            "The CSV file erases row 60",
-            "The Boolean stays permanently True",
-            "The ELSE branch marks OK"
+            "Wide full-day range",
+            "Skewed mean average",
+            "High variance total",
+            "Outlier-safe median"
           ],
           "ans": 3,
-          "rationale": "Since 60 < 25 is False, the ELSE branch executes."
+          "rationale": "The Median resists the extreme 34-day delay and captures typical 2–3 day service."
         },
         {
-          "stem": "An AI model trained on biased city data scores rural suppliers poorly, and nobody can explain why. Name both risks.",
+          "stem": "A team cleans a 15,000-row shipping CSV and trains a delay model. Which two Python tools fit?",
           "options": [
-            "Bias and black-box opacity",
-            "Low SD and clean data",
-            "Encryption and access control",
-            "Median and normal curve"
+            "Pandas and Scikit-learn",
+            "Seaborn and Matplotlib",
+            "Vision and order bots",
+            "Loops and RFID readers"
           ],
           "ans": 0,
-          "rationale": "Skewed past data causes algorithmic bias, while hidden reasoning is a black-box problem."
+          "rationale": "Pandas cleans large CSV DataFrames, and Scikit-learn trains Machine Learning models."
+        },
+        {
+          "stem": "In a rule \"IF qty < 25 -> Reorder; ELSE -> OK\", current qty is 60. Which outcome runs?",
+          "options": [
+            "Script drops row 60",
+            "Test stays stuck True",
+            "ELSE branch marks OK",
+            "IF branch orders now"
+          ],
+          "ans": 2,
+          "rationale": "Because 60 < 25 is False, the rule follows the ELSE branch and marks stock OK."
+        },
+        {
+          "stem": "A model trained on biased city data scores rural vendors poorly, with no reason shown. Name both risks.",
+          "options": [
+            "Bias and opaque logic",
+            "Median and steady range",
+            "Low SD and clean logs",
+            "Encryption and access lock"
+          ],
+          "ans": 0,
+          "rationale": "Unfair past data causes bias, while hidden reasoning creates black-box opacity."
         }
       ],
       "deliverable": {
@@ -8684,7 +8711,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–17",
         "DELIVERABLE": "Slides 18–19",
         "ARENA": "Slides 20–22"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain why Median beats Mean when one truck has a 45-day outlier delay.",
+          "clue": "Extreme outliers pull the Mean up, while Median stays at normal delivery time."
+        },
+        {
+          "q": "Match each Python tool to its job: Pandas, Matplotlib, and Scikit-learn.",
+          "clue": "Pandas cleans tables, Matplotlib draws charts, Scikit-learn trains ML models."
+        },
+        {
+          "q": "Walk a partner through IF qty < 25 -> Reorder; ELSE -> OK when qty is 60.",
+          "clue": "60 < 25 is False, so the ELSE branch runs and marks stock OK."
+        },
+        {
+          "q": "Contrast Supervised Regression, Unsupervised Clustering, and GenAI.",
+          "clue": "Regression predicts numbers, Clustering groups unlabeled rows, GenAI drafts text."
+        }
+      ],
+      "halfSentences": [
+        [
+          "When one extreme outlier appears...",
+          "...use the Median instead of Mean."
+        ],
+        [
+          "Lower Standard Deviation shows...",
+          "...a steadier, more reliable supplier."
+        ],
+        [
+          "Valid probability scores always...",
+          "...stay strictly between 0 and 1."
+        ],
+        [
+          "A Boolean flag stores strictly...",
+          "...True or False for If/Else checks."
+        ],
+        [
+          "Predicting exact SAR shipping cost...",
+          "...is a Supervised Regression task."
+        ],
+        [
+          "Encryption plus human-in-the-loop...",
+          "...keeps data private and decisions fair."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows Median vs. Mean with a 45-day delay.",
+        "Find someone who knows what Low SD tells you about a carrier.",
+        "Find someone who can match Pandas, Matplotlib, and Scikit-learn.",
+        "Find someone who knows why BLANK stock must not become 0.",
+        "Find someone who can explain Regression vs. Clustering.",
+        "Find someone who knows 2 rules that stop AI bias and data leaks."
+      ]
     },
     {
       "index": 13,
