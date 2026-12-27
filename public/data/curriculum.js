@@ -2745,6 +2745,33 @@ export const CURRICULUM = {
               "Fixed belts across dock doors"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Data Silo Risk",
+            "opts": [
+              "Faster truck border gates",
+              "Missed live delay alerts",
+              "Instant shared port syncs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Digital Twin Data Input",
+            "opts": [
+              "Outdated local Excel files",
+              "Unlinked shift paper notes",
+              "Connected live hub data"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Combined Tool Rule",
+            "opts": [
+              "Tower tracks; Twin tests",
+              "Tower tests; Twin tracks",
+              "Twin replaces live eSIMs"
+            ],
+            "best": 0
           }
         ],
         "trapNote": "Watch out: Moving real steel racks without a Digital Twin test caused a 3-hour aisle jam!",
@@ -2755,9 +2782,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch 2 columns on paper: [Today's Live Delays → Control Tower] and [Next Quarter Rebuild → Digital Twin].",
         "phrases": [
-          "For today's live gate delays, we need [state your specific workplace choice].",
-          "Before we spend 3 million SAR on real lanes, let's test with [state your specific workplace choice].",
-          "This saves money and stops floor shutdowns because [state your specific workplace choice]."
+          "For today's live gate delays, we need ___.",
+          "Before we spend 3 million SAR on real lanes, let's test with ___.",
+          "This saves money and stops floor shutdowns because ___."
         ],
         "gapSummary": "Use a Control Tower for live daily gate visibility and a Digital Twin to test the 3M SAR lane redesign safely first.",
         "resolutionPoints": [
@@ -2861,46 +2888,46 @@ export const CURRICULUM = {
         {
           "stem": "What is the main job of a Supply Chain Control Tower?",
           "options": [
-            "Using a single Boolean flag for prices",
-            "Uniting live supply data on one screen",
-            "Printing paper receipts for truck drivers",
-            "Testing virtual layouts inside a digital twin"
-          ],
-          "ans": 1,
-          "rationale": "A Control Tower brings live data from suppliers, warehouses, and trucks onto one central dashboard."
-        },
-        {
-          "stem": "Before spending SAR 3 million on new sorting belts, a director tests box flow in a virtual depot copy. Which tool is this?",
-          "options": [
-            "A paper shift schedule",
-            "A manual barcode sticker",
-            "A digital twin simulation",
-            "An unstructured voice log"
+            "Printing pallet labels in bulk",
+            "Storing old payroll files safely",
+            "Uniting live supply data online",
+            "Testing depot layouts virtually"
           ],
           "ans": 2,
-          "rationale": "A Digital Twin lets teams test layout or process changes virtually before spending real money."
+          "rationale": "A Control Tower brings live feeds from ships, depots, and trucks onto one shared dashboard."
         },
         {
-          "stem": "Why do separate department spreadsheets ('data silos') hurt customer delivery speed?",
+          "stem": "Before spending SAR 3 million on sorting belts, a director tests box flow in a virtual depot copy. Which tool is this?",
           "options": [
-            "They cool fresh fruit too quickly",
-            "They drive delivery vans too fast",
-            "They print labels in large fonts",
-            "Teams cannot see live delays across steps"
+            "Automated reorder script",
+            "Digital twin simulation",
+            "Control tower dashboard",
+            "Supplier risk scorecard"
           ],
-          "ans": 3,
-          "rationale": "Data silos block shared visibility, so one team misses delays happening in another team."
+          "ans": 1,
+          "rationale": "A Digital Twin lets teams test layout changes virtually before spending real capital."
         },
         {
-          "stem": "A Control Tower alert shows a port delay in Jeddah, so a planner tests two backup truck routes in a Digital Twin first. Why combine both?",
+          "stem": "Why do separate department spreadsheets (\"data silos\") hurt delivery speed?",
           "options": [
-            "Spot live risk and test safe fixes",
-            "Using a single Boolean flag for prices",
-            "Replace all cloud screens with paper",
-            "Stop drivers from using GPS maps"
+            "Servers lose older backup PDFs",
+            "Teams miss live delay alerts",
+            "Trucks miss highway toll gates",
+            "Port apps skip barcode scans"
           ],
-          "ans": 0,
-          "rationale": "The Control Tower spots the live problem early, and the Digital Twin tests the safest recovery plan."
+          "ans": 1,
+          "rationale": "Data silos block shared visibility, so one team reacts too late to another team’s delay."
+        },
+        {
+          "stem": "A Control Tower flags a Jeddah port delay, so planners test two backup routes in a Digital Twin. Why use both?",
+          "options": [
+            "Hide delays and cut reporting",
+            "Clear logs and drop live feeds",
+            "Spot risk and test safe fixes",
+            "Freeze stock and skip routing"
+          ],
+          "ans": 2,
+          "rationale": "The Control Tower detects live delays early, while the Digital Twin tests recovery options safely."
         }
       ],
       "deliverable": {
@@ -3076,7 +3103,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–25",
         "ARENA": "Slides 26–28"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain the difference between a Control Tower and a Digital Twin.",
+          "clue": "Listen for: Control Tower tracks live; Digital Twin tests safely."
+        },
+        {
+          "q": "Give 1 reason why separate Excel files (data silos) slow down ports.",
+          "clue": "Check they mention missed delay alerts across teams."
+        },
+        {
+          "q": "Tell a partner what AGV carts do inside an automated warehouse.",
+          "clue": "Listen for carrying racks/pallets to speed up packing."
+        },
+        {
+          "q": "Explain why a Digital Twin needs connected live data before testing.",
+          "clue": "Old hidden files produce wrong virtual test results."
+        }
+      ],
+      "halfSentences": [
+        [
+          "A Supply Chain Control Tower...",
+          "...unites ships, depots, and trucks live."
+        ],
+        [
+          "A Digital Twin tests layouts...",
+          "...virtually before moving real steel racks."
+        ],
+        [
+          "Separate Excel data silos...",
+          "...hide live delays from other teams."
+        ],
+        [
+          "Automated AGV carts carry...",
+          "...heavy shelving pods directly to packers."
+        ],
+        [
+          "Connecting live port feeds...",
+          "...prevents wrong Digital Twin test results."
+        ],
+        [
+          "Smart hubs combine both tools...",
+          "...to spot risk and test fixes safely."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain Control Tower vs. Digital Twin.",
+        "Find someone who knows what a \"data silo\" does to delays.",
+        "Find someone who can give 1 reason to test before Ramadan.",
+        "Find someone who knows how AGVs speed up warehouse packing.",
+        "Find someone who can spot a fake Digital Twin use case.",
+        "Find someone who knows why connected data feeds matter."
+      ]
     },
     {
       "index": 3,
