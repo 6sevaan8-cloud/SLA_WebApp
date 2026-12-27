@@ -11304,7 +11304,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "Environmental Safety, ISO 14001 PDCA & Hazardous Waste Control",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_L20_Audio.wav",
       "videos": [
         {
           "slot": 1,
@@ -11828,7 +11828,7 @@ export const CURRICULUM = {
       "era": 2,
       "eraTitle": "Part 2: PTW, Auditing, Fire/LOTO & ISO 14001",
       "title": "ESG, Accident Environmental Impact (AIE), Pitch & Final Review",
-      "audioFile": "",
+      "audioFile": "assets/audio/HSE215_R02_Audio.wav",
       "videos": [
         {
           "slot": 1,
