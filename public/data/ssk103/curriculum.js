@@ -8859,8 +8859,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل ووقت الراحة لحماية صحتك واستمرار أدائك العالي.",
-        "points": []
+        "bigIdea": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، وترتيب المهام قبل تراكمها، واستخدام التنفس الهادئ والاستراحات القصيرة، ووضع حدود صحية بين وقت العمل ووقت الراحة.",
+        "points": [
+          "الضغط المعتدل القصير ينشّط التركيز، بينما الضغط المزمن يضعف الذاكرة ويسبب أخطاء مكلفة وعلامات إرهاق مبكرة.",
+          "التنفس الهادئ لا يعالج فوضى المهام وحده؛ ابدأ أولاً بترتيب الأولويات وتفويض الأعمال الروتينية.",
+          "الاستراحات القصيرة لمدة 5 دقائق واليقظة الذهنية والنوم الكافي والمشي تعيد طاقة الدماغ والهدوء.",
+          "الحدود المهنية الواضحة واللطيفة بعد الساعة 6:00 مساءً تحمي راحتك وتحافظ على جودة عملك غداً."
+        ],
+        "activityTip": "في تدريب الجوال: طبّق قاعدة (رتّب المهام، خذ استراحة قصيرة، وحدّد وقت إغلاق العمل بلطف) في كل موقف."
       },
       "stage1": {
         "blueprintTitle": "L12 Key Ideas Blueprint",
@@ -8892,29 +8898,34 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Prioritizing high-value work sustainably rather than rushing.",
+              "text": "Mute non-urgent work chats after 6:00 PM to protect sleep and recovery.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L12 lesson rule."
+              "why": "Clear evening boundaries help your mind recover and prevent next-day mistakes."
             },
             {
-              "text": "Not urgent today, suitable for next month.",
+              "text": "Skip lunch and answer routine work texts at 11:30 PM every night.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L12 lesson rule."
+              "why": "Working through lunch and late at night drains energy and drives burnout errors."
             },
             {
-              "text": "Not urgent and not important, so eliminate it.",
+              "text": "Take four slow deep breaths before answering a tense customer call.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L12 lesson rule."
+              "why": "Brief mindful breathing calms stress signals and steadies your tone and focus."
             },
             {
-              "text": "Work until midnight daily doing every clerk job.",
+              "text": "Multitask across four chat windows while hiding heavy overload.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L12 lesson rule."
+              "why": "Constant task-switching and silent overload increase stress and costly mistakes."
             },
             {
-              "text": "Important tasks without immediate today-only urgency.",
+              "text": "Walk for ten minutes at lunch and drink water during a busy shift.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L12 lesson rule."
+              "why": "Short physical breaks lower cortisol and restore clear attention for afternoon work."
+            },
+            {
+              "text": "Drink extra energy drinks instead of sleeping after a long shift.",
+              "bin": 1,
+              "why": "Caffeine cannot replace sleep; low sleep weakens judgment and self-control."
             }
           ]
         }
@@ -8922,37 +8933,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L12 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Chronic stress & avoidable shift errors",
         "controls": [
           {
-            "label": "1. What is the central goal of effective workplace time management?",
+            "label": "1. What early sign warns a dispatcher is heading toward workplace burnout?",
             "opts": [
-              "Prioritizing high-value work sustainably.",
-              "Multitasking four chat windows during safety checks.",
-              "Skipping sleep to answer low-priority midnight mail."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
-            "opts": [
-              "Not urgent today, suitable for next month.",
-              "Urgent and important,.",
-              "Neither urgent nor important, suitable for deletion."
+              "Fast task completion with calm shift handovers.",
+              "Rising errors, poor sleep, and flat daily mood.",
+              "Short breaks taken before peak morning rushes."
             ],
             "best": 1
           },
           {
-            "label": "3. In the Eisenhower Matrix, scrolling unrelated industry memes during peak morning dispatch belongs in which quadrant?",
+            "label": "2. Before a hard customer call, what does 4 slow deep breaths do?",
             "opts": [
-              "Urgent, not important: pass it to a peer.",
-              "Urgent and important: do it right now.",
-              "Not urgent, not important: drop it now."
+              "It calms body tension and resets sharp focus.",
+              "It deletes the overdue client report cleanly.",
+              "It replaces nightly sleep across a busy week."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. A peer texts about non-urgent slides at 11:00 PM. What is the healthiest reply?",
+            "opts": [
+              "Finish every slide tonight and skip rest time.",
+              "Ignore the peer all week with no clear update.",
+              "Say you unplug now; offer 9:00 AM tomorrow."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Why is deep breathing alone not enough for a chaotic, unsorted desk?",
+            "opts": [
+              "Breathing only works during annual paid leave.",
+              "You also need clear task sorting and limits.",
+              "Deep breaths double the speed of cargo ships."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. What happens when a shift clerk skips lunch and sleeps 4 hours?",
+            "opts": [
+              "Invoice accuracy improves during peak rushes.",
+              "Team conflict drops across all night shifts.",
+              "Focus drops and costly errors happen fast."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Which habit protects daily energy during a busy Riyadh warehouse week?",
+            "opts": [
+              "Take a 10-minute lunch walk and drink water.",
+              "Open four chat apps during every safety talk.",
+              "Skip weekend rest to answer low-value emails."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -8960,9 +8998,9 @@ export const CURRICULUM = {
         "mission": "5:30 PM Shift Wrap-Up — setting a polite, professional boundary while protecting tomorrow's top priority!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "I'd be glad to help — can we book 9:00 AM tomorrow?",
+          "To stay sharp, I unplug from non-urgent chats at 6:00 PM.",
+          "Since that task is Quadrant 2, fresh morning focus works best."
         ],
         "gapSummary": "Best team plan: Set limits and rest well.",
         "roles": [
@@ -8977,15 +9015,15 @@ export const CURRICULUM = {
               "Start Like This: \"I am happy to help with those slides. Since next week is open, let us do 9 AM.\""
             ],
             "spokenStarter": "I want to help well. Can we review those slides at 9:00 AM?",
-            "verifyPrompt": "What is the central goal of effective workplace time management?",
+            "verifyPrompt": "How should you set an evening boundary for non-urgent slides?",
             "verifyOptions": [
-              "Prioritizing high-value work sustainably rather than rushing.",
-              "Multitasking four chat windows during safety checks.",
-              "Skipping sleep to answer low-priority midnight mail.",
-              "Cramming random tasks into every waking minute."
+              "Protect 6 PM rest; offer 9 AM tomorrow.",
+              "Work past midnight; skip rest for slides.",
+              "Ignore the peer; hide from the meeting.",
+              "Reply angrily; refuse any future team help."
             ],
             "verifyAns": 0,
-            "arHint": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل",
+            "arHint": "دورك: ضع حدوداً مهنية لطيفة بعد الساعة 6:00 مساءً واعرض وقتاً واضحاً في الصباح.",
             "stretchTrap": "What mistake happens if teams skip Workplace Stress Management, Mindfulness & Healthy Boundaries?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -9000,15 +9038,15 @@ export const CURRICULUM = {
               "Start Like This: \"You are right. This task is Box 2, and fresh morning focus works better.\""
             ],
             "spokenStarter": "Fair point! Fresh eyes at 9:00 AM will make the deck sharper.",
-            "verifyPrompt": "In the Eisenhower Matrix, a sudden cold-room cooling alarm threatening fresh medicine belongs in which quadrant?",
+            "verifyPrompt": "Which task belongs in Quadrant 2 instead of a midnight crisis?",
             "verifyOptions": [
-              "Urgent and important, requiring immediate focused action.",
-              "Not urgent today, suitable for next month.",
-              "Neither urgent nor important, suitable for deletion.",
-              "Urgent yet unimportant, suitable for casual delay."
+              "Active fire alarm inside the main cold store.",
+              "Polishing slides for next week's team briefing.",
+              "Scrolling funny videos during peak morning rush.",
+              "Urgent medical cargo held at Jeddah customs."
             ],
-            "verifyAns": 0,
-            "arHint": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل",
+            "verifyAns": 1,
+            "arHint": "دورك: احترم حدود زميلك، وتأكد من أن المهمة غير عاجلة الليلة، واتفق على الصباح.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -9023,15 +9061,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "In the 4-box task grid, watching unrelated funny clips during morning rush goes in which box?",
+            "verifyPrompt": "What is the best quick mindfulness reset between tough calls?",
             "verifyOptions": [
-              "Urgent, not important: pass it to a peer.",
-              "Urgent and important: do it right now.",
-              "Not urgent, important: plan it for later.",
-              "Not urgent, not important: drop it now."
+              "Open three more chats to stay busy nonstop.",
+              "Skip lunch and answer emails at fast speed.",
+              "Take four slow breaths and check top tasks.",
+              "Drink extra coffee and rush the next call."
             ],
-            "verifyAns": 3,
-            "arHint": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل",
+            "verifyAns": 2,
+            "arHint": "دورك: راجع أن كل جملة تستخدم أسلوباً هادئاً وواضحاً يحمي التركيز والطاقة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -9046,15 +9084,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "How should a supervisor treat tasks that feel urgent—like routine supply requests—but do not require leadership judgment?",
+            "verifyPrompt": "How does a team lead help prevent burnout during peak season?",
             "verifyOptions": [
-              "Work until midnight daily doing every clerk job.",
-              "Drop every strategic goal to type them personally.",
-              "Hide them inside a drawer until clients complain.",
-              "Delegate them clearly to capable team members."
+              "Expect instant replies to midnight group chats.",
+              "Cancel short breaks until shipping volume drops.",
+              "Add extra checklists for tired night-shift staff.",
+              "Balance workloads fairly and protect real breaks."
             ],
             "verifyAns": 3,
-            "arHint": "إدارة ضغط العمل تبدأ بتمييز علامات الإرهاق المبكرة، واستخدام التنفس الهادئ واليقظة الذهنية، ووضع حدود صحية بين وقت العمل",
+            "arHint": "دورك: نظّم الحوار وساعد الفريق على اختيار خطوتين عمليتين للحد من الإرهاق.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -9118,9 +9156,9 @@ export const CURRICULUM = {
         "prompt": "A dedicated logistics team faces rising errors and exhaustion because members multitask through lunch, answer routine 11:00 PM chats, and hide overload. Write a 30–40 word team wellness & productivity plan covering: (1) prioritization/delegation, (2) daytime micro-breaks & mindfulness, and (3) evening boundaries & support.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Prioritizes high-value tasks and delegates balanced workloads.",
+          "Protects real lunch breaks, micro-breaks, and mindful breathing.",
+          "Sets clear evening chat boundaries and encourages open peer support."
         ],
         "keywords": "Since this is Quadrant 2..., To stay sharp tomorrow..., I unplug at 6:00 PM..., Let's block 9:00 AM...",
         "modelAnswer": "Prioritize high-value tasks and delegate workloads fairly to stop frantic multitasking. Protect real lunch breaks and five-minute mindful breathing pauses during shifts. Finally, set firm after-hours chat boundaries and encourage open team support before burnout hits.",
@@ -9128,9 +9166,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include prioritizing or fair delegation to cut overload?",
+          "Did I protect lunch breaks or 5-minute mindful pauses?",
+          "Did I state an evening boundary and team support step in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -9241,47 +9279,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 sign that shows you are getting tired or stressed at work.",
+          "clue": "Listen calmly and suggest 1 short recovery habit."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Practice saying 'no' politely to a 5:30 PM non-urgent request.",
+          "clue": "Use: 'I unplug at 6:00 PM — let's book 9:00 AM tomorrow.'"
         },
         {
-          "q": "Act out a quick 20s Riyadh Shift Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "What 5-minute break habit helps you reset fastest during a busy shift?",
+          "clue": "Compare breathing, walking, stretching, or drinking water."
         },
         {
-          "q": "Share 1 habit from Workplace Stress Management, Mindfulness & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 evening boundary you want to protect during peak work or study weeks.",
+          "clue": "Ask: 'How will you remind yourself to stick to it?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When work stress stays chronic...",
+          "...focus drops and burnout risk rises."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Before a tense customer call...",
+          "...take four slow deep breaths first."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Breathing alone cannot fix...",
+          "...an unsorted, impossible workload."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "For a 5:30 PM non-urgent task...",
+          "...offer a clear 9:00 AM morning slot."
+        ],
+        [
+          "A ten-minute lunch walk...",
+          "...lowers stress and restores focus."
+        ],
+        [
+          "Muting late-night work chats...",
+          "...protects sleep and tomorrow's accuracy."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L12.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who takes a real break away from screens at lunch.",
+        "Find someone who can name 2 early warning signs of burnout.",
+        "Find someone who uses slow breathing to stay calm before big tasks.",
+        "Find someone who mutes non-urgent notifications at night.",
+        "Find someone who walks or exercises to clear work stress.",
+        "Find someone who can give 1 polite evening boundary sentence."
       ]
     },
     {
