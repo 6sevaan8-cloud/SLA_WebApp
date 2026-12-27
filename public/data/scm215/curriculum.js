@@ -9667,7 +9667,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 7 (pp. 93–99) • CLOs 2.2, 3.1",
       "title": "Quality Control Tools: Pareto, Fishbone & Control Charts",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9735,8 +9735,10 @@ export const CURRICULUM = {
         "points": [
           "باريتو (Pareto): ركّز على أهم سببين يسببان 80% من العيوب.",
           "عظم السمكة (Fishbone): يصنّف الأسباب (أشخاص، آلات، طرق، مواد، بيئة).",
-          "خريطة الضبط (Control Chart): تنبهك فوراً إذا خرجت النقطة خارج حدّي الأمان!"
-        ]
+          "خريطة الضبط (Control Chart): تنبهك فوراً إذا خرجت النقطة خارج حدّي الأمان!",
+          "الترتيب الذهبي: باريتو يحدد ماذا نصلح، عظم السمكة يكشف لماذا، وخريطة الضبط تضمن استمرار الحل."
+        ],
+        "activityTip": "اختر أداة الجودة البصرية المناسبة لكل تحدٍ في المستودع السعودي دون تخمين."
       },
       "stage1": {
         "blueprintTitle": "L14 Key Lesson Points",
@@ -9835,9 +9837,36 @@ export const CURRICULUM = {
               "Fishbone diagram of staff ideas"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Gathering Clean Floor Defect Counts",
+            "opts": [
+              "Use a tally check sheet",
+              "Plot a monthly sales chart",
+              "Ask drivers after each shift"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Responding to a Point Above UCL",
+            "opts": [
+              "Wait until next month closes",
+              "Check special cause right now",
+              "Ignore spikes as normal noise"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Testing Speed vs. Carton Damage",
+            "opts": [
+              "Sort items by annual value",
+              "Count boxes once each quarter",
+              "Plot a scatter link chart"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Classic 3-tool chain cut complaints 72% and locked steady weekly control!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Pick the tool matching the question: Rank = Pareto, Brainstorm Why = Fishbone, Watch Time = Control Chart!"
       },
       "liveJigsaw": {
@@ -9869,8 +9898,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "ابدأ بالسبب الأكبر الذي يمثل 65% من الشكاوى.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does the Pareto cumulative line help managers allocate budget faster?",
+            "stretchAns": "It shows immediately when the top 1–2 causes already explain roughly 80% of defects, preventing wasted effort."
           },
           {
             "key": "B",
@@ -9890,8 +9919,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "صنف الأسباب عبر الأشخاص والآلات والطرق والمواد.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why use 6M branches instead of writing a flat brainstorm list?",
+            "stretchAns": "Grouping causes across People, Machine, Method, and Material prevents blind spots and stops blaming one person."
           },
           {
             "key": "C",
@@ -9932,8 +9961,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الترتيب: باريتو ثم عظم السمكة ثم خريطة الضبط.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should teams chain Pareto before Fishbone instead of the reverse?",
+            "stretchAns": "Pareto narrows down WHICH vital defect matters most; Fishbone then digs deeply into WHY that top issue happens."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Week 10 shows a single red point above UCL — traced to wet monsoon cardboard batch!",
@@ -9960,7 +9989,7 @@ export const CURRICULUM = {
           "Control Chart shows UCL/LCL limit lines."
         ],
         "keywords": "Pareto, Fishbone, Control Chart, UCL, 80/20",
-        "modelAnswer": "Pareto (ranked bars): spot the vital few 80/20 causes. Fishbone (6M bones): brainstorm root causes. Control Chart (UCL/LCL over time): catch abnormal spikes early.",
+        "modelAnswer": "Start with a Pareto Chart to rank the vital few 80/20 defects first. Next, draw a Fishbone Diagram across 6M categories to brainstorm root causes. Finally, use a Control Chart with UCL and LCL limits to catch spikes early.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -10134,6 +10163,18 @@ export const CURRICULUM = {
         {
           "q": "Name 1 Fishbone category (People/Machine/Method/Material) for late coffee.",
           "clue": "Suggest 1 realistic cause."
+        },
+        {
+          "q": "If 100 complaints have 8 causes, why fix the top 2 Pareto bars first?",
+          "clue": "Mention the 80/20 rule."
+        },
+        {
+          "q": "What should an operator do the minute a freezer chart jumps above UCL?",
+          "clue": "Think special cause."
+        },
+        {
+          "q": "Put Check Sheet, Pareto, Fishbone, and Control Chart in order for a real hub.",
+          "clue": "Collect → Rank → Why → Watch."
         }
       ],
       "halfSentences": [
@@ -10144,13 +10185,31 @@ export const CURRICULUM = {
         [
           "A point crossing UCL on a Control Chart...",
           "...signals an abnormal issue needing immediate action."
+        ],
+        [
+          "A simple floor tally check sheet...",
+          "...gathers honest defect counts to feed Pareto analysis."
+        ],
+        [
+          "Fishbone diagrams branch into 6M groups...",
+          "...so teams brainstorm root causes without blaming one person."
+        ],
+        [
+          "Scatter plots help quality engineers test...",
+          "...whether two numeric variables move together."
+        ],
+        [
+          "Chaining Pareto, Fishbone, and Control Chart...",
+          "...turns raw counts into lasting quality improvements."
         ]
       ],
       "bingoPrompts": [
         "Define Pareto.",
         "Name 4 Fishbone Ms.",
         "Define UCL/LCL.",
-        "Chain all 3 QC tools."
+        "Chain all 3 QC tools.",
+        "Define Scatter Plot.",
+        "Role of Check Sheet."
       ]
     },
     {
