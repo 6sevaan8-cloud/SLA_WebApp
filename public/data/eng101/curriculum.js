@@ -13931,7 +13931,7 @@ export const CURRICULUM = {
           "slot": 2,
           "slide": 12,
           "duration": "1:59",
-          "title": "How to Admit a Mistake at Work Without Sounding Weak. Open on YouTube: yout",
+          "title": "How to Admit a Mistake at Work Without Sounding Weak",
           "youtubeId": "4UTrIlxj8DY"
         }
       ],
@@ -13981,19 +13981,39 @@ export const CURRICULUM = {
             {
               "text": "While Leila was rushing to finish her morning notes, she accidentally spilled hot coffee.",
               "bin": 0,
-              "why": "Correct! \"was rushing\" matches the sentence."
+              "why": "Correct! Past continuous \"was rushing\" matches the interrupted action."
+            },
+            {
+              "text": "Before the online meeting last month, Noura didn't tested her microphone carefully.",
+              "bin": 1,
+              "why": "Needs a fix — keep the base verb after \"didn't\": \"didn't test\"."
             },
             {
               "text": "Tariq drinks the same coffee at 7:00 a.m. every day; he is a creature of habit.",
               "bin": 0,
               "why": "Correct! \"creature of habit\" matches the sentence."
+            },
+            {
+              "text": "After reflecting on the mistake, Sami always checked his audio ten minutes early now.",
+              "bin": 1,
+              "why": "Needs a fix — use present simple for a current habit: \"always checks\"."
+            },
+            {
+              "text": "Honest reflection after a small mistake helps teams build safer habits for next time.",
+              "bin": 0,
+              "why": "Correct! Honest reflection leads to safer workplace habits."
+            },
+            {
+              "text": "While Huda is scanning the pallet sheet yesterday, the handheld screen suddenly froze.",
+              "bin": 1,
+              "why": "Needs a fix — use past continuous for the background action: \"was scanning\"."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S23 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 NEOM Green Port checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -14022,9 +14042,36 @@ export const CURRICULUM = {
               "Now I have verified last week."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Choose the correct negative past sentence about testing a meeting microphone.",
+            "opts": [
+              "I didn't tested my mic.",
+              "I didn't test my mic.",
+              "I wasn't test my mic."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which small action helps a shy trainee step outside their comfort zone safely?",
+            "opts": [
+              "Practicing aloud in pairs",
+              "Skipping every speaking day",
+              "Staying silent every class"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. What turns a workplace error into lasting growth for the whole team?",
+            "opts": [
+              "Hiding every small mistake",
+              "Blaming the morning crew",
+              "Building a short checklist"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great growth-story structure.",
+        "goodOutcome": "6/6 right! Great growth-story structure.",
         "trapNote": "Use 'was/were + verb-ing' for the longer background action in a past story."
       },
       "liveJigsaw": {
@@ -14032,8 +14079,8 @@ export const CURRICULUM = {
         "mission": "Tell a real 60-second personal growth story shifting cleanly from Past Simple/Continuous to Present Habit!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about safe vs. growth?",
-          "Sure! At NEOM Green Port, we usually use managing phobias.",
+          "Excuse me, could you share how you stepped outside your safe zone into your growth zone?",
+          "Sure! At NEOM Green Port, we manage fears step by step with breathing and team support.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Move from a 'While I was' mistake to a present habit.",
@@ -14048,7 +14095,7 @@ export const CURRICULUM = {
               "Clue: Practice 60 seconds in pairs before addressing thirty people.",
               "Use: 2 phrases (comfort zone, step by step, While I was)."
             ],
-            "spokenStarter": "Excuse me — Giving your first English talk expands your limits.",
+            "spokenStarter": "At first, I felt nervous about speaking aloud, so I started with small steps!",
             "verifyPrompt": "A trainee only accepts easy packing lists she already knows well. Which zone keeps her skills flat?",
             "verifyOptions": [
               "Her steady growth zone",
@@ -14058,8 +14105,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الخروج من منطقة الراحة والتعلم من الأخطاء (الماضي البسيط)",
-            "stretchTrap": "Past Error (V2) -> Reflection -> New Habit (V1) — e.g. \"Leila reflected and now tests her mic early.\"",
-            "stretchAns": "Anxiety is strong nervousness or worry before a frightening or demanding event."
+            "stretchTrap": "Fix this sentence: 'Before the meeting, Noura didn't tested her mic.'",
+            "stretchAns": "Say 'didn't test' — 'didn't' already carries the past tense."
           },
           {
             "key": "role_b",
@@ -14069,9 +14116,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Tell 1 real past mistake ('While I was...-ing, I...'), what reflection taught you, and the preventive habit you follow today!",
               "Clue: Test your microphone and screen-share ten minutes early.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key times and habits aloud before finishing."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "While I was rushing last month, I forgot to test my mic — now I test ten minutes early!",
             "verifyPrompt": "Nasser freezes when a forklift lifts pallets high near him. Which step helps him manage this fear?",
             "verifyOptions": [
               "Face it step by step",
@@ -14282,8 +14329,8 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about NEOM Green Port using \"Safe vs. Growth\".",
-          "clue": "Answer in 2 clear sentences using \"Safe vs. Growth\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about NEOM Green Port using \"Safe vs. Growth Zone\".",
+          "clue": "Answer in 2 clear sentences using \"Safe vs. Growth Zone\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about NEOM Green Port using \"Managing Phobias\".",
@@ -14294,8 +14341,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Mistakes as Teachers\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about NEOM Green Port using \"Project Slides 3\".",
-          "clue": "Answer in 2 clear sentences using \"Project Slides 3\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about NEOM Green Port using \"Project Slides 3 & 4\".",
+          "clue": "Answer in 2 clear sentences using \"Project Slides 3 & 4\", then ask \"And you?\""
         }
       ],
       "halfSentences": [
@@ -14313,7 +14360,7 @@ export const CURRICULUM = {
         ],
         [
           "Save your complete 4-slide...",
-          "...draft in the App today!."
+          "...draft in the App today!"
         ],
         [
           "Before climbing the tall wall, Ali practiced...",
@@ -14325,7 +14372,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Safe vs. Growth\".",
+        "Find someone who can say 1 sentence with \"Safe vs. Growth Zone\".",
         "Find someone who knows 2 words from S23.",
         "Find someone who can ask a polite question about NEOM Green Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
