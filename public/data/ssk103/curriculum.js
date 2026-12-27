@@ -10976,8 +10976,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن المسؤول عن كل مهمة وترتيب الاعتماد بينها.",
-        "points": []
+        "bigIdea": "الإبداع في العمل يجمع بين الخبرة ومهارات التفكير الإبداعي والحماس الداخلي (نموذج أمابيل). ومخطط جانت (Gantt Chart) يعرض المهام والمسؤولين وترتيب الاعتماد بينها على جدول زمني مرن.",
+        "points": [
+          "نموذج أمابيل للإبداع: يحتاج الفريق إلى مهارة في العمل، وتفكير فضولي مفتوح، ودافع داخلي بدون خوف من السخرية.",
+          "القيم الإنسانية مثل العدالة والشفافية والاحترام توجه قرارات توزيع الموارد وتحافظ على ثقة الفريق.",
+          "مخطط جانت يوضح بداية كل مهمة ومدتها ونهايتها، ويبيّن الاعتمادية بين المهام (مثل إنهاء التدقيق قبل التنفيذ).",
+          "اجعل مخطط جانت مرناً: عند تأخر مورد لعدة أيام، حدّث الأشرطة التالية وأبلغ الجميع فوراً."
+        ],
+        "activityTip": "في تدريب الجوال: اجمع بين فكرة إبداعية آمنة وخطة جانت واضحة تتضمن المسؤول والموعد والتحديث المرن."
       },
       "stage1": {
         "blueprintTitle": "L16 Key Ideas Blueprint",
@@ -11009,29 +11015,34 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Independent reflection prevents groupthink and protects honesty.",
+              "text": "Run five minutes of quiet solo idea-writing so every teammate shares bold ideas.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L16 lesson rule."
+              "why": "Silent idea-writing keeps loud voices from dominating and surfaces creative frontline tips."
             },
             {
-              "text": "Impossible goals punished harshly whenever missed.",
+              "text": "Mock unusual crew suggestions in front of the shift during morning huddles.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L16 lesson rule."
+              "why": "Fear of ridicule shuts down risk-taking and crushes Amabile's inner creative drive."
             },
             {
-              "text": "An ambitious target balanced carefully to avoid burnout.",
+              "text": "Publish fair scoring rules before dividing a shared training budget between teams.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L16 lesson rule."
+              "why": "Transparent fairness and respect protect team trust and long-term buy-in."
             },
             {
-              "text": "Diverse cross-functional perspectives during ideation labs.",
+              "text": "Freeze old Gantt dates and push tired crews when a supplier slips four days.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L16 lesson rule."
+              "why": "Gantt charts must flex when real delays hit; ignoring ripples wrecks launch day."
             },
             {
-              "text": "A task dependency governing logical learning order.",
+              "text": "Link Task B after Task A on a Gantt chart with clear owners and dates.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L16 lesson rule."
+              "why": "Clear task dependencies and named owners prevent bottlenecks and missed deadlines."
+            },
+            {
+              "text": "Micromanage every tiny step of a creative pilot to stop workers from choosing how.",
+              "bin": 1,
+              "why": "Over-controlling every step kills autonomy and shrinks inner creative motivation."
             }
           ]
         }
@@ -11039,37 +11050,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L16 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Stifled ideas & rigid missed schedules",
         "controls": [
           {
-            "label": "1. Why should teams run individual SWOT drafts silently BEFORE sharing in a group SWOT workshop?",
+            "label": "1. Which three parts form Teresa Amabile's workplace creativity model?",
             "opts": [
-              "Solo drafts stop group bias and keep honesty.",
-              "Solo drafts save time by cutting team talks.",
-              "Silent writing stops staff from sharing ideas."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
-            "opts": [
-              "Impossible goals punished harshly whenever missed.",
-              "Specific, challenging goals.",
-              "Secret goals never reviewed after January first."
+              "Strict rules, fast fines, and overtime.",
+              "Skills, creative thinking, inner drive.",
+              "Anchoring quotes and quick group votes."
             ],
             "best": 1
           },
           {
-            "label": "3. What is a 'stretch goal' in professional self-development, and how must it be balanced?",
+            "label": "2. Which team climate kills creative logistics ideas fastest?",
             "opts": [
-              "A trivial daily chore requiring zero new learning.",
-              "A flexible wish lacking measurable completion signs.",
-              "An ambitious target balanced."
+              "Mocking rough ideas in public.",
+              "Testing small pilots on one bay.",
+              "Giving quiet time to sketch fixes."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. An analyst skips a flashy cost cut that hurts safety. What guides that?",
+            "opts": [
+              "Gantt bars on late launch dates.",
+              "Anchoring bias on lowest bids.",
+              "Core values of safety and care."
             ],
             "best": 2
+          },
+          {
+            "label": "4. On a Gantt chart, what does a horizontal bar show clearly?",
+            "opts": [
+              "Total profit earned by one firm.",
+              "A task's start, length, and end.",
+              "Staff stress scores each Monday."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Task B starts only after Task A finishes. What is that link called?",
+            "opts": [
+              "A loose wish lacking due dates.",
+              "A hidden risk delaying the bid.",
+              "A task dependency fixing order."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. A supplier delay shifts Week 4 testing by 4 days. What should you do?",
+            "opts": [
+              "Shift later bars and tell teams.",
+              "Freeze the plan and hide delays.",
+              "Keep old dates and rush crews."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -11077,9 +11115,9 @@ export const CURRICULUM = {
         "mission": "Innovation & Gantt Pitch Desk — presenting a creative eco/efficiency upgrade + 4-milestone Gantt roadmap!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "What if we test color-coded return bins on one bay first?",
+          "Milestone 2 depends on finishing Milestone 1 (Audit, owned by Sara).",
+          "If bins slip 3 days, we'll shift the next Gantt bar and brief the team."
         ],
         "gapSummary": "Best team plan: Test small pilots with dates.",
         "roles": [
@@ -11094,15 +11132,15 @@ export const CURRICULUM = {
               "Start Like This: \"Our fresh idea is color-coded return bins, built from floor crew tips.\""
             ],
             "spokenStarter": "Here are our three Gantt steps, owners, and target dates.",
-            "verifyPrompt": "Why should each person write a SWOT draft alone before group sharing?",
+            "verifyPrompt": "Why run quiet solo idea-writing before open group brainstorming?",
             "verifyOptions": [
-              "Solo drafts save time by cutting team talks.",
-              "Silent writing stops staff from sharing ideas.",
-              "Group talks first bring more honest weak spots.",
-              "Solo drafts stop group bias and keep honesty."
+              "Quiet voices share bold ideas.",
+              "Senior leads skip crew input.",
+              "Teams copy the first loud tip.",
+              "Meetings rush past hard facts."
             ],
-            "verifyAns": 3,
-            "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
+            "verifyAns": 0,
+            "arHint": "دورك: اعرض فكرة الصناديق الملوّنة واربطها بالعدالة وبثلاث خطوات واضحة على مخطط جانت.",
             "stretchTrap": "What mistake happens if teams skip Workplace Creativity (Amabile), Human Values & Gantt Chart Planning?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -11117,15 +11155,15 @@ export const CURRICULUM = {
               "Start Like This: \"Your owners and steps are super clear. Quick test: bins arrive 3 days late.\""
             ],
             "spokenStarter": "Nice plan! If bins slip three days, which step moves next?",
-            "verifyPrompt": "According to Locke and Latham's goal-setting research, which type of goal produces higher performance than 'Do your best'?",
+            "verifyPrompt": "What does a diamond milestone mark on a warehouse Gantt chart?",
             "verifyOptions": [
-              "Specific, challenging goals paired with regular feedback.",
-              "Impossible goals punished harshly whenever missed.",
-              "Secret goals never reviewed after January first.",
-              "Vague, effortless goals without any target date."
+              "A long vendor build stage.",
+              "A key zero-day checkpoint.",
+              "A holiday block for teams.",
+              "A risk note lacking dates."
             ],
-            "verifyAns": 0,
-            "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
+            "verifyAns": 1,
+            "arHint": "دورك: اثنِ على وضوح المهام والمسؤولين، واختبر مرونة الخطة عند تأخر التوريد ثلاثة أيام.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -11140,15 +11178,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What is a 'stretch goal' in job growth, and how should you balance it?",
+            "verifyPrompt": "Why do core human values matter when picking a creative project?",
             "verifyOptions": [
-              "An easy daily task with no new skill.",
-              "A loose wish with no clear finish date.",
-              "A hard but fair goal that avoids stress.",
-              "A fast target with no plan for checks."
+              "Values replace tracking real dates.",
+              "Fairness slows all team schedules.",
+              "Fair choices earn lasting trust.",
+              "Shortcuts always win big praise."
             ],
             "verifyAns": 2,
-            "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
+            "arHint": "دورك: تأكد أن الخطة عادلة وتحترم الفريق وتستخدم شروط الاعتمادية بشكل منطقي.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -11163,15 +11201,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+            "verifyPrompt": "How does running two independent tasks in parallel help a Gantt plan?",
             "verifyOptions": [
-              "Safe-to-speak trust welcoming small pilot experiments.",
-              "Curious 'What if?' questions during team huddles.",
-              "Fear of criticism inside rigid zero-safety hierarchies.",
-              "Diverse cross-functional perspectives during ideation labs."
+              "It hides late vendor deliveries.",
+              "It removes all task dependencies.",
+              "It cuts quality on safety checks.",
+              "It saves total schedule time."
             ],
-            "verifyAns": 2,
-            "arHint": "الإبداع في العمل يجمع بين الخبرة والمهارة والحماس الداخلي. ومخطط جانت (Gantt Chart) يعرض المهام على خط زمني واضح يبيّن ا",
+            "verifyAns": 3,
+            "arHint": "دورك: وجّه الفريق للاتفاق على خطوتين عمليتين تحافظان على الإبداع والالتزام بالجدول.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -11235,9 +11273,9 @@ export const CURRICULUM = {
         "prompt": "Your team wants to launch a creative 8-week warehouse waste-reduction project, but members fear criticism and past projects missed deadlines due to unclear task order. Write a 30–40 word launch plan covering: (1) safe quantity-first brainstorming, (2) fair human values, and (3) a flexible Gantt chart with dependencies.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Opens with safe, judgment-free quantity-first creative brainstorming.",
+          "Distributes duties fairly and openly guided by core human values.",
+          "Plots Gantt milestones, owners, dependencies, and weekly bar updates."
         ],
         "keywords": "What if we..., Dependent on Milestone 1..., Owned by..., We'll flex the bar and update...",
         "modelAnswer": "Open with judgment-free brainstorming prioritizing idea quantity so everyone contributes creatively without fear. Distribute duties fairly and openly in line with core human values. Plot critical milestones, owners, and dependencies on a Gantt chart, updating bars weekly.",
@@ -11245,9 +11283,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include safe brainstorming without fear of criticism?",
+          "Did I link fair, transparent ownership to core human values?",
+          "Did I use a flexible Gantt chart with dependencies in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -11259,7 +11297,7 @@ export const CURRICULUM = {
             "Rules, strict scripts, bonus fines.",
             "Budget, senior rank, fast slogans.",
             "Speed, overtime hours, solo desks.",
-            "Skills, thinking style, inner drive."
+            "Skills, thinking, inner drive."
           ],
           "ans": 3,
           "rationale": "Amabile shows workplace creativity needs domain expertise, creative thinking skills, and inner drive."
@@ -11307,7 +11345,7 @@ export const CURRICULUM = {
             "A long vendor build phase.",
             "A risk note with no date.",
             "A holiday block for staff.",
-            "A milestone with zero duration."
+            "A milestone mark, 0 days."
           ],
           "ans": 3,
           "rationale": "Milestones mark major checkpoints or sign-offs (such as 'Go-Live Approved') with zero duration."
@@ -11341,7 +11379,7 @@ export const CURRICULUM = {
           "q": "Under Amabile's framework, why does controlling every tiny step crush inner creative drive?",
           "options": [
             "High trust makes work slow.",
-            "Lost choice shrinks curiosity.",
+            "Lost choice cuts curiosity.",
             "Skill checks drop safety.",
             "Clear goals slow task ends."
           ],
@@ -11358,47 +11396,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Pitch 1 simple 'What if?' improvement to make a warehouse or classroom better.",
+          "clue": "Listener: say 1 thing you like BEFORE asking any question!"
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Name the 3 parts of Amabile's creativity model in your own words.",
+          "clue": "Which 1 part is easiest for a boss to accidentally break?"
         },
         {
-          "q": "Act out a quick 20s NEOM Talent Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Give 1 real example of Task Dependency (Task B must wait for Task A).",
+          "clue": "Then share 1 pair of tasks that can run in parallel to save time."
         },
         {
-          "q": "Share 1 habit from Workplace Creativity, Human Values & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Why does publishing fair scoring rules build trust across shift teams?",
+          "clue": "Connect your answer to fairness, transparency, and respect."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Amabile's creativity model combines...",
+          "...skills, creative thinking, and inner drive."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Fear of being mocked quickly...",
+          "...silences creative ideas from junior staff."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "On a Gantt chart, each bar shows...",
+          "...when a task starts, lasts, and finishes."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A diamond symbol on a Gantt chart...",
+          "...marks a key zero-duration milestone."
+        ],
+        [
+          "A task dependency means Task B...",
+          "...cannot start until Task A is complete."
+        ],
+        [
+          "When a supplier slips three days...",
+          "...update the Gantt bars and brief the team."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L16.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name all 3 parts of Amabile's creativity model.",
+        "Find someone who has sketched a timeline or Gantt chart before.",
+        "Find someone who can explain 'Task Dependency' in 1 sentence.",
+        "Find someone who prefers quiet idea-writing before group brainstorming.",
+        "Find someone who can give 1 fair human value for leading a team.",
+        "Find someone who has a creative 'What if?' tip for Saudi logistics."
       ]
     },
     {
