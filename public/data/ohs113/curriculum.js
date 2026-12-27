@@ -5205,8 +5205,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
-        "points": []
+        "bigIdea": "قواعد الإخلاء ومسارات الهروب الآمنة وأبواب الحريق، وتأمين مسرح الحادث وجمع الأدلة السريعة عبر نموذج الـ 4 P's.",
+        "points": [
+          "مسارات الهروب (Means of Escape): يجب أن تبقى خالية ومضاءة ومفتوحة بأشرطة دفع خارجية، ويُمنع قفلها بالأقفال نهائيًا أثناء الوردية.",
+          "أبواب الحريق ومشرفو الإخلاء: أبواب الحريق ذاتية الإغلاق تحجز الدخان السام فلا تسندها مفتوحة أبدًا. يمشّط المشرف المنطقة ويحصي الموظفين في نقطة التجمع.",
+          "أولوية ما بعد الحادث: سلامة المصاب والمنقذ تأتي أولًا مع الإسعافات الأولية والاتصال بالطوارئ، ثم تطويق الموقع وإيقاف التنظيف.",
+          "أدلة الـ 4 P's: صوّر الموقع (Position)، واحفظ القطع التالفة (Parts)، وسجّل أقوال الشهود (People)، واجمع السجلات وخطط JSA (Paper) قبل إزالة أي شيء."
+        ],
+        "activityTip": "تذكّر دائمًا الترتيب الصحيح: إنقاذ الأرواح وتأمين المكان أولًا، ثم تطويق المسرح، ثم تصوير وجمع الأدلة قبل أن تتغيّر."
       },
       "stage1": {
         "blueprintTitle": "Means of Escape & 4 P's Investigation Blueprint",
@@ -5259,7 +5265,7 @@ export const CURRICULUM = {
             "label": "2. You cordon a forklift crash and bag a snapped steering bolt right away. Which of the 4 P's is this?",
             "opts": [
               "Parts physical evidence",
-              "Paper training log proof",
+              "Paper training log file",
               "People witness accounts"
             ],
             "best": 0
@@ -5272,6 +5278,33 @@ export const CURRICULUM = {
               "Check headcount outside"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Security padlocks an outward push-bar exit at night to stop theft. Why is this a fatal breach?",
+            "opts": [
+              "Staff get trapped in fire",
+              "Locks scratch paint doors",
+              "Alarms drain door power"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Right after a crate injures a picker's leg, a cleaner starts sweeping wood. What must happen first?",
+            "opts": [
+              "Scan last week's JSA file",
+              "Make safe and stop cleanup",
+              "Move the truck to charging"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Investigators pull 5-week-overdue lift logs and driver licenses from the office. Which P is this?",
+            "opts": [
+              "Position photo sketches",
+              "Paper maintenance logs",
+              "People shift interviews"
+            ],
+            "best": 1
           }
         ],
         "goodOutcome": "Solid scene command at Dammam Cold Store—you protected escape routes, life safety, and the 4 P's order.",
@@ -5279,7 +5312,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Tipped Scissor-Lift Investigation",
-        "mission": "Combine Investigator A's physical clues with Investigator B's witness/paper clues to complete a full.",
+        "mission": "Combine Investigator A's physical clues with Investigator B's witness and paper clues to complete a full 4 P's Evidence Log and flag the exit breach.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -5307,7 +5340,7 @@ export const CURRICULUM = {
               "So drivers finish pallet logs"
             ],
             "verifyAns": 0,
-            "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "شارك أدلة الموقع والقطع (Position & Parts): ميل الأرضية 12 درجة وتعطيل سلك جرس الإنذار.",
             "stretchTrap": "Human life always comes before paperwork: make the scene safe for rescuers, provide First Aid, and call emergency services.",
             "stretchAns": "Clean-As-You-Go prevents slips and trips by clearing waste immediately."
           },
@@ -5330,7 +5363,7 @@ export const CURRICULUM = {
               "Packing loose paper binders"
             ],
             "verifyAns": 2,
-            "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "شارك أدلة الشهود والأوراق (People & Paper): الفحص متأخر 5 أسابيع وعدم وجود رخصة وإغلاق مخرج الطوارئ.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -5352,7 +5385,7 @@ export const CURRICULUM = {
               "Alarms silence lift speakers"
             ],
             "verifyAns": 1,
-            "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "تأكد من فرز كل دليل تحت الفئة الصحيحة في الـ 4 P's قبل كتابة التقرير النهائي.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -5374,7 +5407,7 @@ export const CURRICULUM = {
               "People witness statements"
             ],
             "verifyAns": 3,
-            "arHint": "Fire Evacuation (EAP), Means of Escape & 4 P's Scene Investigation — Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "نظّم النقاش في 3 دقائق وقدّم خطة موحّدة تشمل توثيق الأدلة وفتح مخرج الطوارئ فورًا.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -5387,7 +5420,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 0
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "L07_Q1",
+          "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
+          "stem": "During an alarm evacuation, why must staff gather at the marked outdoor assembly point?",
+          "options": [
+            "So wardens count every person",
+            "So crews park closer to bays",
+            "So loaders collect spare vests",
+            "So drivers finish pallet logs"
+          ],
+          "ans": 0,
+          "rationale": "Assembly points let wardens take a fast roll call and tell rescuers if anyone is missing."
+        },
+        {
+          "id": "L07_Q2",
+          "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
+          "stem": "While alarms ring, a trained Fire Warden checks toilets and break rooms before leaving. What is the goal?",
+          "options": [
+            "Closing every active window",
+            "Locking side office drawers",
+            "Confirming empty room sweep",
+            "Packing loose paper binders"
+          ],
+          "ans": 2,
+          "rationale": "Wardens sweep their zone quickly when safe so no staff or visitors are left behind."
+        },
+        {
+          "id": "L07_Q3",
+          "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
+          "stem": "Why are lifts banned during a warehouse office fire evacuation?",
+          "options": [
+            "Lifts drain sprinkler pressure",
+            "Power loss can trap riders",
+            "Stairs hold fewer staff fast",
+            "Alarms silence lift speakers"
+          ],
+          "ans": 1,
+          "rationale": "Fire can cut power or fill shafts with smoke, trapping people inside stalled lifts."
+        },
+        {
+          "id": "L07_Q4",
+          "tag": "Units 5B & 6A (pp. 92–109) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
+          "stem": "Right after a bay incident, the investigator notes names of injured staff and nearby witnesses. Which of the 4 P's is this?",
+          "options": [
+            "Position scene layout data",
+            "Parts broken gear items",
+            "Paper signed log files",
+            "People witness statements"
+          ],
+          "ans": 3,
+          "rationale": "People evidence covers everyone who saw, experienced, or supervised the event."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #07 — Immediate Scene & 4 P's Protocol",
         "prompt": "A reach-truck drops a crate, injuring a picker's leg. While paramedics arrive, a team leader orders loaders to sweep away broken wood and drive the truck back to charging. Write a 30–40 word intervention on blank paper.",
@@ -5399,7 +5485,7 @@ export const CURRICULUM = {
         ],
         "keywords": "First aid, cordon scene, stop cleanup, Position, Parts, 4 P's",
         "modelAnswer": "Isolate aisle traffic to protect paramedics treating the injured picker first. Stop loaders from sweeping or moving the reach-truck and cordon off the bay immediately. We must photograph Position and bag broken Parts under the 4 P's protocol.",
-        "whyWorks": "38 words; put firsts injured person/your own safety, halts scene destruction, and names Position & Parts under the 4 P's.",
+        "whyWorks": "38 words; puts casualty/rescuer safety first, halts scene destruction, and names Position & Parts under the 4 P's.",
         "ccq": "Why must the reach-truck stay parked right where it stopped until photographed?",
         "matchers": [],
         "selfChecks": [
@@ -5536,55 +5622,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Dammam Cold Store and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Give 2 strict rules for keeping warehouse Means of Escape safe during every shift.",
+          "clue": "Mention unlocked push-bars, clear paths, and battery exit lights."
         },
         {
-          "q": "Tell your partner 1 rule from Fire Evacuation, Means of that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Why must a self-closing fire door NEVER be wedged open with a box or extinguisher?",
+          "clue": "Explain how smoke spreads into stairwells during an alarm."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "An accident just happened in Aisle 5. Name the first two priorities in exact order.",
+          "clue": "Say life safety / First Aid first, then cordon before cleanup."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Name all 4 P's of incident evidence and give one quick example of each.",
+          "clue": "Use Position, Parts, People, and Paper."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Means of Escape Rules...",
-          "...Exit doors must open outward via single-push panic bars (nev"
+          "Emergency exit doors along escape routes...",
+          "...must open outward with unlocked panic bars."
         ],
         [
-          "When inspecting Fire Doors & Wardens...",
-          "...Self-closing fire doors trap and block deadly smoke"
+          "Self-closing corridor fire doors...",
+          "...block deadly smoke and must never be wedged."
         ],
         [
-          "When inspecting Accident Priority #1...",
-          "...Human life always comes before paperwork: make the scene saf"
+          "After the fire alarm rings in the bay...",
+          "...wardens sweep rooms and count staff outside."
         ],
         [
-          "When inspecting The 4 P's Evidence...",
-          "...Once injured people are cared for, cordon the scene and capt"
+          "The first priority at any accident scene...",
+          "...is rescuer safety, First Aid, and calling 997."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Before cleaners sweep broken wood or oil...",
+          "...cordon the scene and photograph Position."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "Inspection logs, JSAs, and driver licenses...",
+          "...are saved as Paper evidence in the 4 P's."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L07.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows why lifts are banned during a fire alarm.",
+        "Find someone who can name all 4 P's of accident scene evidence.",
+        "Find someone who can explain what a Fire Warden checks at the assembly point.",
+        "Find someone who knows why wedging a fire door open is deadly.",
+        "Find someone who knows what must happen BEFORE anyone cleans up an accident.",
+        "Find someone who can give one example of Parts evidence after a crash."
       ],
       "googleSlidesId": "1oVE3iXo5rUkCDBd7pX11cGWQ9sq2bofDZsmTGK84qcU"
     },
