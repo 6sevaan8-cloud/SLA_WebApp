@@ -2850,20 +2850,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:04",
-          "title": "L03 Video #1",
+          "title": "Last-Mile Delivery & E-Commerce Fulfillment",
           "youtubeId": "eKK_r2UcWDM"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:47",
-          "title": "L03 Video #2",
+          "title": "What Is an English Phrasal Verb?",
           "youtubeId": "Op0UETzQ6g0"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف بدقة.",
-        "points": []
+        "points": [
+          "أفعال الحركة المركبة: pick up (استلام) ↔ drop off (تسليم للعميل) ↔ ship out (شحن).",
+          "أفعال حل المشكلات: track down (تتبع/إيجاد) • look into (فحص) • sort out (حل المشكلة).",
+          "أسئلة الطلب المهذبة: ?Could you please confirm / spell + [Noun] لتأكيد التهجئة والكمية.",
+          "أسلوب إعادة التأكيد: ?Just to confirm, you ordered [X] to [Y], correct لمنع أخطاء الطلبات."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L03 — Technical Terminology & formal tone Blueprint",
@@ -2895,36 +2900,51 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "pick up (collect) ↔ drop off (deliver) ↔ ship out — e.g. Drivers pick up parcels at dawn and dr",
+              "text": "Drivers pick up parcels at dawn and drop off orders by noon.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct movement phrasal verbs with no extra \"are/is\"."
             },
             {
-              "text": "track down (find) • look into (check) • sort out (solve) — e.g. I will track down the van and s",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Our vans are ship out two thousand parcels every evening.",
+              "bin": 1,
+              "why": "Remove \"are\" before the base action verb \"ship out\"."
             },
             {
-              "text": "Could you please confirm / spell + [Noun]? — e.g. Could you please confirm the exact quantity?",
+              "text": "Could you please spell your street name slowly?",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Polite order question using base verb \"spell\" after \"please\"."
             },
             {
-              "text": "Just to confirm, you ordered [X] to [Y], correct? — e.g. Just to confirm, forty boxes to Jeddah",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Could you please spelling your district name slowly?",
+              "bin": 1,
+              "why": "Use base verb \"spell\", not \"-ing\", after \"Could you please\"."
             },
             {
-              "text": "pick up (collect) ↔ drop off (deliver) ↔ ship out — e.g. Drivers pick up parcels at dawn and dr",
+              "text": "I will look into the delay and track down the missing van.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Clear problem-solving phrasals with polite future tone."
+            },
+            {
+              "text": "She used drop shipping to collect her box at the counter.",
+              "bin": 1,
+              "why": "That is Click and Collect (BOPIS), not drop shipping."
+            },
+            {
+              "text": "Just to confirm, forty boxes to Jeddah, correct?",
+              "bin": 0,
+              "why": "Accurate echo-check repeating quantity and destination."
+            },
+            {
+              "text": "Spell your road faster because I am busy.",
+              "bin": 1,
+              "why": "Rude tone — say \"Could you spell your road, please?\""
             }
           ]
         }
       },
       "aiSim": {
         "title": "L03 Order Desk & Phrasal Verbs",
-        "brief": "Pick the best phrasal verb, polite question, or echo-check for each call task.",
+        "brief": "Pick the best phrasal verb, polite question, or echo-check for each of the 6 order-desk & phrasal tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -2953,19 +2973,46 @@ export const CURRICULUM = {
               "We will guess forty boxes."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Movement phrasal: Tell the buyer when the courier leaves the parcel at their door.",
+            "opts": [
+              "Drivers pick up at noon.",
+              "Drivers drop off at noon.",
+              "Drivers sort out at noon."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Solve phrasal: Promise the client you will fix a wrong-address mistake.",
+            "opts": [
+              "We will sort out the error.",
+              "We will ship out the error.",
+              "We will pick up the error."
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Street spelling: Ask a new caller politely to spell an unfamiliar road name.",
+            "opts": [
+              "Spell that road faster now.",
+              "Could you spell that road?",
+              "Why spell that road aloud?"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Your phrasal verbs and order echo-checks are clear and accurate.",
-        "trapNote": "Check the red box — match pick up/drop off/track down and echo-check frames."
+        "goodOutcome": "6/6 right! Your phrasal verbs, polite requests, and order echo-checks are clear and accurate.",
+        "trapNote": "Check the red box — match pick up/drop off/track down/sort out and echo-check frames."
       },
       "liveJigsaw": {
         "title": "Live Order Desk Phone Call & Missing-Parcel Follow-Up",
-        "mission": "Resolve the live logistics scenario (Live Order Desk Phone Call & Missing-Parcel Follow-Up) by.",
+        "mission": "Take the phone order, spell the street aloud, echo-check the quantity, and agree on a plan to track down the delayed parcel.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Dammam Gulf Terminal: we use 🟢 movement phrasals.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Thank you for calling — could you spell your street name, please?",
+          "Just to confirm, you ordered 25 PPE kits to Riyadh, correct?",
+          "I will look into that delay and track down the van right away."
         ],
         "gapSummary": "Best team plan: Echo the order details, then trace the missing stop.",
         "roles": [
@@ -2980,17 +3027,17 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for calling... How may I help you today?\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Which electronic message warns a receiving hub ahead of time about incoming pallets?",
+            "verifyPrompt": "Which phrasal verb means dispatching ready parcels from a fulfillment center?",
             "verifyOptions": [
-              "Expired Stock Write-Off slip",
-              "Advance Shipping Notice alert",
-              "Employee Vacation Request card",
-              "Broken Forklift Tag note"
+              "Look into the box",
+              "Ship out the box",
+              "Sort out the box",
+              "Pick up the call"
             ],
             "verifyAns": 1,
-            "arHint": "نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف ",
-            "stretchTrap": "Could you please confirm / spell + [Noun]? — e.g. Could you please confirm the exact quantity?",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "في هذا الدرس نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف بدقة.",
+            "stretchTrap": "Why should order agents echo-check quantity and address before ending a call?",
+            "stretchAns": "Echo-checking catches spelling or number errors before the parcel ships out."
           },
           {
             "key": "role_b",
@@ -3003,15 +3050,15 @@ export const CURRICULUM = {
               "Required Starter: \"I'd like to order... delivered to... — spelled...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "An agent repeats 'Twenty cartons of gloves, correct?' on a call. Why do this?",
+            "verifyPrompt": "An agent repeats \"Twenty cartons of gloves, correct?\" on a call. Why?",
             "verifyOptions": [
-              "Confirming exact order quantity",
-              "Ending call without sale",
-              "Complaining about buyer voice",
-              "Asking for bank loan"
+              "Confirming exact order count",
+              "Closing the call very fast",
+              "Canceling the pickup today",
+              "Checking the driver badge"
             ],
             "verifyAns": 0,
-            "arHint": "نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف ",
+            "arHint": "في هذا الدرس نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف بدقة.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3030,10 +3077,10 @@ export const CURRICULUM = {
               "Orders close in 4:00 PM.",
               "Orders close on 4:00 PM.",
               "Orders close at 4:00 PM.",
-              "Orders close since 4:00 PM."
+              "Orders close by 4:00 PM."
             ],
             "verifyAns": 2,
-            "arHint": "نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف ",
+            "arHint": "في هذا الدرس نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف بدقة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3047,15 +3094,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "What kind of specialized facility processes thousands of individual online retail parcels daily?",
+            "verifyPrompt": "Which facility picks, packs, and dispatches thousands of online orders daily?",
             "verifyOptions": [
-              "A bulk coal mining pit",
-              "An e-commerce fulfillment center",
-              "A maritime lighthouse tower",
-              "A passenger airline lounge"
+              "A bulk ocean depot",
+              "A cold meat depot",
+              "A truck repair bay",
+              "A fulfillment hub"
             ],
-            "verifyAns": 1,
-            "arHint": "نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف ",
+            "verifyAns": 3,
+            "arHint": "في هذا الدرس نتعرف على التجارة الإلكترونية (E-Commerce) وتوصيل الميل الأخير (Last-Mile Delivery) وطريقة أخذ طلبات العملاء عبر الهاتف بدقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3074,9 +3121,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word e-commerce order story covering: [1] fulfilling an online order at a fulfillment center, [2] shipping out for last-mile delivery, and [3] tracking down and sorting out a delayed parcel.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Mention fulfilling an online order at a fulfillment center.",
+          "Use \"ship out\" or \"drop off\" for last-mile delivery.",
+          "Include \"track down\" and \"sort out\" for a delay; 30–40 words."
         ],
         "keywords": "last-mile delivery, spell that, please, just to confirm, track down & sort out",
         "modelAnswer": "Once a customer places an online order, our fulfillment center picks the items and ships out parcels for last-mile delivery. If a driver misses an address, agents quickly track down the van and sort out doorstep drop-off.",
@@ -3084,9 +3131,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Online order at a fulfillment center included.",
+          "Last-mile delivery uses clear movement phrasals.",
+          "Delay fix uses track down & sort out; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -3213,55 +3260,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟢 Movement Phrasals\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Dammam Gulf Terminal update using Movement Phrasals (pick up / drop off / ship out).",
+          "clue": "Listen, repeat 1 key detail (time/zone/parcel count), and ask 1 check question."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟠 Problem Phrasals\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Dammam Gulf Terminal update using Problem Phrasals (track down / look into / sort out).",
+          "clue": "Name the problem clearly and say which action fixes it."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🔵 Polite Order\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask a partner to confirm or spell a street using the Polite Order Question.",
+          "clue": "Use \"Could you please confirm / spell...?\" calmly and clearly."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟣 Echo-Check Frame\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Repeat a partner order aloud using the Echo-Check Frame (\"Just to confirm...\").",
+          "clue": "Check that both item count and city match accurately."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Drivers pick up parcels at dawn...",
+          "...and drop off doorstep orders by noon."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Could you please spell your street...",
+          "...so our courier avoids a missed stop?"
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "I will track down the missing van...",
+          "...and sort out the delivery delay today."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Just to confirm your phone order...",
+          "...forty boxes shipped to Jeddah, correct?"
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "In drop shipping, online stores...",
+          "...send orders straight to the supplier."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Geofencing sends an arrival alert...",
+          "...when a delivery van nears your street."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L03 example aloud.",
-        "Find someone who knows 2 technical words from L03.",
-        "Find someone who can write a 1-line Dammam Gulf Terminal update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can use \"pick up\" and \"drop off\" in one sentence.",
+        "Find someone who can spell their street name aloud clearly.",
+        "Find someone who can give 1 polite echo-check (\"Just to confirm...\").",
+        "Find someone who can explain what drop shipping means simply.",
+        "Find someone who can use \"track down\" or \"sort out\" for a delay.",
+        "Find someone who knows what last-mile delivery means."
       ]
     },
     {
