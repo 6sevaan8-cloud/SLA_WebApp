@@ -2512,7 +2512,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "اختر قناة التواصل المناسبة للموقف: وجهاً لوجه للمواضيع الحساسة، والبريد الإلكتروني للتوثيق الرسمي. انتبه للغة الجسد ونبرة الصوت، وتخلّص من عوائق التواصل مثل الضوضاء والمصطلحات المعقّدة والافتراضات السريعة.",
-        "points": []
+        "points": [
+          "اختيار القناة المناسبة: القضايا الحساسة والعاطفية تحتاج لقاءً مباشرًا أو مرئيًا، أما الأرقام والسياسات فيناسبها البريد الإلكتروني مع رسم بياني واضح.",
+          "توافق لغة الجسد: النبرة الهادئة والوضعية المفتوحة والابتسامة تبني الثقة؛ وعند تعارض الكلمات مع لغة الجسد يصدّق الناس الإشارات غير اللفظية.",
+          "العوائق الأربعة الأساسية: عائق مادي (ضوضاء/إنترنت)، لغوي (مصطلحات واختصارات غير مفهومة)، نفسي (خوف/قلق)، وثقافي (اختلاف أسلوب النقد والاحترام).",
+          "آداب التواصل الرقمي: احترم وقت الرد، واستخدم عنوان بريد واضحًا، وأرفق ملخصًا مكتوبًا بعد الاجتماعات الصاخبة أو المرئية."
+        ],
+        "activityTip": "إذا لم يفهم الزميل مصطلحًا أو اختصارًا، لا تكرّره بصوت أعلى؛ بل اشرحه بكلمات يومية بسيطة وأكّد الفهم بسؤال لطيف."
       },
       "stage1": {
         "blueprintTitle": "L02 Key Ideas Blueprint",
@@ -2546,27 +2552,27 @@ export const CURRICULUM = {
             {
               "text": "Correctness through accurate facts and clean language.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L02 lesson rule."
+              "why": "Pro habit — Checking tracking numbers and spelling prevents costly customs delays (Correctness)."
             },
             {
               "text": "Avoidance designed to shorten morning shift talks.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L02 lesson rule."
+              "why": "Red flag — Avoiding key morning updates creates guesswork and missed shift priorities."
             },
             {
               "text": "A clean line chart or infographic summary.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L02 lesson rule."
+              "why": "Pro habit — A clean line chart shows monthly delay trends in seconds better than dense prose."
             },
             {
               "text": "Word-meaning slang confusing international freight partners.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L02 lesson rule."
+              "why": "Red flag — Rare slang and acronyms create word-meaning barriers for international partners."
             },
             {
               "text": "Digital etiquette across modern workplace messaging tools.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L02 lesson rule."
+              "why": "Pro habit — Polite timing, clear subjects, and respectful tone build trust in online work tools."
             }
           ]
         }
@@ -2577,34 +2583,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Before sending a client customs letter, Hind checks all tracking digits and spelling carefully. Which Seven Cs principle is she practicing?",
+            "label": "1. Khalid must deliver sensitive performance feedback to an anxious analyst. Which channel fits best?",
             "opts": [
-              "Correctness through accurate facts and clean.",
-              "Loafing through minimal effort inside group tasks.",
-              "Competing through strict tone and urgent threats."
+              "Private face-to-face chat",
+              "Midnight group chat note",
+              "Printed hallway wall note"
             ],
             "best": 0
           },
           {
-            "label": "2. A supervisor uses plain everyday words instead of complex jargon when briefing new warehouse trainees. Which Seven Cs rule is this?",
+            "label": "2. A manager says 'Great idea' while checking her phone with crossed arms. Which cue do staff trust?",
             "opts": [
-              "Avoidance designed to shorten morning shift talks.",
-              "Clarity tailored to the audience knowledge level.",
-              "Rigidity designed to block trainee safety questions."
+              "Her polite opening phrase",
+              "Her closed body posture",
+              "Her printed shift agenda"
             ],
             "best": 1
           },
           {
-            "label": "3. Which visual communication tool works best for showing monthly parcel delay trends at a glance?",
+            "label": "3. Which visual communication tool shows monthly Riyadh-to-Jeddah delay trends fastest for leaders?",
             "opts": [
-              "A three-page unformatted block of dense prose.",
-              "A handwritten sticky note without any numbers.",
-              "A clean line chart or infographic summary."
+              "A long voicemail message",
+              "A dense four-page email",
+              "A clean trend line chart"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Loud forklift engines drown out a supervisor's radio call at Bay 4. Which barrier is active?",
+            "opts": [
+              "Physical noise barrier",
+              "Cultural norm barrier",
+              "Status title barrier"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A senior lead texts 'CHK ASN @ BAY4 ASAP' and confuses a Day-1 trainee. Which barrier caused it?",
+            "opts": [
+              "Physical dock distance",
+              "Word-meaning jargon gap",
+              "Slow laptop Wi-Fi speed"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A nervous junior clerk hides a small packing error out of fear of anger. Which barrier is this?",
+            "opts": [
+              "Technical printer fault",
+              "Physical lighting glare",
+              "Psychological fear gap"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -2616,7 +2649,7 @@ export const CURRICULUM = {
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Best team plan: Use noisy radio calls for all news.",
+        "gapSummary": "Best team plan: Pick the right channel, use plain English, and confirm understanding calmly.",
         "roles": [
           {
             "key": "role_a",
@@ -2637,7 +2670,7 @@ export const CURRICULUM = {
               "Procrastination through slow replies and late drafts."
             ],
             "verifyAns": 1,
-            "arHint": "اختر قناة التواصل المناسبة للموقف: وجهاً لوجه للمواضيع الحساسة، والبريد الإلكتروني للتوثيق الرسمي. انتبه للغة الجسد ونبر",
+            "arHint": "رحّب بالمتدرب الجديد بلطف، حوّل الاختصارين إلى كلمات بسيطة، وأشر إلى بطاقة الخطوات المصوّرة.",
             "stretchTrap": "What mistake happens if teams skip Communication Channels, Non-Verbal Cues & Breaking Barriers?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -2660,7 +2693,7 @@ export const CURRICULUM = {
               "Secrecy designed to hide daily team targets."
             ],
             "verifyAns": 0,
-            "arHint": "اختر قناة التواصل المناسبة للموقف: وجهاً لوجه للمواضيع الحساسة، والبريد الإلكتروني للتوثيق الرسمي. انتبه للغة الجسد ونبر",
+            "arHint": "اذكر قلقك بصدق، أعد قاعدة السلامة بكلماتك، واسأل عن القناة المناسبة للحالات العاجلة.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2683,7 +2716,7 @@ export const CURRICULUM = {
               "A whispered rumour near the breakroom sink."
             ],
             "verifyAns": 2,
-            "arHint": "اختر قناة التواصل المناسبة للموقف: وجهاً لوجه للمواضيع الحساسة، والبريد الإلكتروني للتوثيق الرسمي. انتبه للغة الجسد ونبر",
+            "arHint": "تأكد من اختيار القناة المناسبة وإزالة العوائق اللغوية أو المادية في جملة زميلك.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2706,7 +2739,7 @@ export const CURRICULUM = {
               "Physical noise disrupting microphone audio clarity."
             ],
             "verifyAns": 0,
-            "arHint": "اختر قناة التواصل المناسبة للموقف: وجهاً لوجه للمواضيع الحساسة، والبريد الإلكتروني للتوثيق الرسمي. انتبه للغة الجسد ونبر",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب 3 جمل واضحة تتفق عليها المجموعة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2717,7 +2750,7 @@ export const CURRICULUM = {
           "Use noisy radio calls for all news.",
           "Skip non-verbal cues on video calls."
         ],
-        "bestDecision": 1
+        "bestDecision": 0
       },
       "cases": [
         {
@@ -2770,9 +2803,9 @@ export const CURRICULUM = {
         "prompt": "A remote cross-cultural logistics team suffers repeated errors because video calls have loud background noise, heavy acronyms, and nervous junior staff. Write a 30–40 word fix covering: (1) Physical barrier removal, (2) Word-meaning/cultural simplicity, and (3) Safe-to-speak trust.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Fixes physical noise/audio",
+          "Plain jargon-free cross-cultural language",
+          "Calms nerves / invites questions safely"
         ],
         "keywords": "In plain words..., Don't worry..., Just to check..., Face-to-face or chat?",
         "modelAnswer": "Require noise-canceling headsets and send visual written summaries to beat physical audio drops. Replace heavy acronyms with plain, culturally inclusive English. Finally, invite junior teammates warmly by name so nervous staff ask clarifying questions safely.",
@@ -2780,9 +2813,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Fixes physical noise/audio",
+          "Plain jargon-free cross-cultural language",
+          "Calms nerves / invites questions safely"
         ]
       },
       "projectMilestone": null,
@@ -2893,47 +2926,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Pick the best channel for a sensitive pay issue: group chat, email, or private talk — and say why.",
+          "clue": "Link channel richness to tone, care, and instant feedback."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Turn 'CHK ASN @ BAY4 ASAP' into plain English a Day-1 trainee can understand right away.",
+          "clue": "Remove every acronym and add a clear time or place."
         },
         {
-          "q": "Act out a quick 20s Riyadh Shift Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Show your partner one positive non-verbal cue and one negative cue during a handover.",
+          "clue": "Compare crossed arms vs. open posture and eye contact."
         },
         {
-          "q": "Share 1 habit from Communication Channels, Non-Verbal Cues & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Name the 4 core communication barriers and give 1 Saudi warehouse example of any barrier.",
+          "clue": "Physical, Word-meaning, Psychological, or Cultural."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When sharing sensitive or emotional news...",
+          "...choose a private face-to-face meeting."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "When spoken words clash with body language...",
+          "...listeners trust the non-verbal cues more."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "To show monthly parcel delay trends fast...",
+          "...use a clean visual chart, not dense prose."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Rare acronyms like 'CHK ASN' create...",
+          "...a word-meaning barrier for new trainees."
+        ],
+        [
+          "When loud forklifts drown out your radio...",
+          "...move somewhere quiet and confirm facts."
+        ],
+        [
+          "Strong digital etiquette in work chats means...",
+          "...clear subjects, polite tone, and timely replies."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L02.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who knows when to use face-to-face instead of email.",
+        "Find someone who can name all 4 core communication barriers.",
+        "Find someone who noticed mixed body-language cues at work or school.",
+        "Find someone who can replace 1 confusing acronym with plain English.",
+        "Find someone who prefers visual charts over long text reports.",
+        "Find someone who can share 1 rule of polite digital etiquette."
       ]
     },
     {
