@@ -3043,7 +3043,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 29–35) • CLOs 1.1, 3.1",
       "title": "Stakeholder Mapping & Clear Communication Plans",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -3107,12 +3107,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "خريطة أصحاب المصلحة تصنف كل جهة حسب القوة والاهتمام (Power / Interest) لتختار أسلوب التواصل المناسب.",
+        "bigIdea": "خريطة أصحاب المصلحة تصنّف كل جهة حسب القوة والاهتمام (Power × Interest) لتختار أسلوب التواصل المناسب.",
         "points": [
-          "قوة عالية + اهتمام عالٍ: إدارة وثيقة وتواصل مستمر.",
-          "قوة عالية + اهتمام منخفض: أبقهم راضين واطلعهم على الخلاصة.",
-          "قوة منخفضة + اهتمام عالٍ: أبقهم على علم بانتظام."
-        ]
+          "قوة عالية + اهتمام عالٍ (مثل الجمارك والعميل الرئيسي): إدارة وثيقة وتواصل أسبوعي مباشر.",
+          "قوة عالية + اهتمام منخفض (مثل مجلس الإدارة والبنك): أبقهم راضين بتقارير شهرية مختصرة للمؤشرات.",
+          "قوة منخفضة + اهتمام عالٍ (مثل الجيران وطاقم المستودع): أبقهم على علم بانتظام، وراقب الفئة المنخفضة فقط.",
+          "خصّص الرسالة لكل جمهور وأشركهم مبكراً قبل التغيير لمنع الشائعات والرفض المفاجئ."
+        ],
+        "activityTip": "في نشاط مصفوفة أصحاب المصلحة: اختر قناة وطول رسالة مختلفين للرئيس التنفيذي مقارنة بسائقي الشاحنات."
       },
       "stage1": {
         "blueprintTitle": "L04 Key Lesson Points",
@@ -3205,14 +3207,41 @@ export const CURRICULUM = {
           {
             "label": "3. When to Engage Floor Crew",
             "opts": [
-              "Only during the yearly audit check",
-              "One week after the new rule starts",
-              "Before launch to gather floor ideas"
+              "Only at the yearly audit check.",
+              "One week after the rule starts.",
+              "Before launch for floor input."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. High Power / Low Interest Board",
+            "opts": [
+              "Keep satisfied with brief KPIs.",
+              "Send hourly dock gate messages.",
+              "Hold daily shift-handover calls."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Low Power / High Interest Neighbors",
+            "opts": [
+              "Ignore all night-noise concerns.",
+              "Keep informed on quiet hours.",
+              "Give full port veto authority."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Truck Driver Delay Update",
+            "opts": [
+              "Forty-page annual audit report.",
+              "Full HS-code tariff spreadsheet.",
+              "Brief gate-door slot text alert."
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "Zero surprise vetoes — regulators, buyers, board, and crew backed launch smoothly!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Never treat a busy CEO like a customs clerk — tailor channel and detail to each stakeholder!"
       },
       "liveJigsaw": {
@@ -3220,9 +3249,9 @@ export const CURRICULUM = {
         "mission": "Map all 4 stakeholders onto the Power/Interest grid to unlock night permits.",
         "paperGoal": "Draw 2×2 Grid: Manage Closely | Keep Satisfied | Keep Informed | Monitor.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, this stakeholder belongs in the quadrant...",
+          "Let us compare what message style fits each group best.",
+          "So our best comms plan briefs high-power groups early."
         ],
         "gapSummary": "Map all 4 stakeholders onto the Power/Interest grid to unlock night permits.",
         "roles": [
@@ -3244,8 +3273,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "البلدية ذات قوة واهتمام عالٍ: أدرها عن قرب.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can ignoring a High Power / High Interest agency like ZATCA stop a warehouse launch?",
+            "stretchAns": "They hold direct permit and clearance authority, so early weekly alignment prevents costly halts."
           },
           {
             "key": "B",
@@ -3265,8 +3294,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الممول ذو قوة عالية واهتمام يومي منخفض: أبقه راضياً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should you avoid sending hourly dock emails to a bank lender?",
+            "stretchAns": "High-power, low-daily-interest lenders prefer concise monthly KPI and risk highlights."
           },
           {
             "key": "C",
@@ -3307,13 +3336,13 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "خصّص الرسالة والقناة لكل فئة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does one 40-page email fail CEOs, customs, and truck drivers alike?",
+            "stretchAns": "Each group needs different facts, tone, and length to act quickly without overload."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Switching city night vans to quiet electric drops wins BOTH neighbors AND municipality!",
         "decisions": [
-          "Map Power and Interest, tailor updates, and engage early.",
+          "Map grid boxes, tailor updates, and engage early.",
           "Send one detailed report to every city group daily.",
           "Start night trucks first and ask city halls later."
         ],
@@ -3335,7 +3364,7 @@ export const CURRICULUM = {
           "Different message style for CEO vs. crew."
         ],
         "keywords": "stakeholder, power, interest, manage closely, tailor",
-        "modelAnswer": "High P/H I: ZATCA & Key Buyer (weekly sync). High P/L I: Bank/Board (monthly KPI). Low P/H I: Staff/Neighbors (clear regular info). Low P/L I: General public (monitor).",
+        "modelAnswer": "High Power/High Interest: meet ZATCA and key buyers weekly. High Power/Low Interest: send board concise monthly KPIs. Low Power/High Interest: share clear quiet-hours updates with neighbors. Low Power/Low Interest: monitor general public lightly.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -3507,8 +3536,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Name 1 stakeholder who stopped a project you heard about.",
-          "clue": "Place them on the Power/Interest grid."
+          "q": "Name 1 stakeholder who could slow down or stop a Jeddah port project.",
+          "clue": "Place them in the right Power × Interest box."
+        },
+        {
+          "q": "Give 1 example of a message tailored for a CEO vs. a truck driver.",
+          "clue": "Keep both updates short and clear."
+        },
+        {
+          "q": "Act out a 20s quiet-hours promise to a worried neighborhood resident.",
+          "clue": "Share 1 concrete step to cut night noise."
+        },
+        {
+          "q": "Why is briefing dock crews BEFORE a shift change smarter than after?",
+          "clue": "Ask: 'What rumors or pushback does it stop?'"
         }
       ],
       "halfSentences": [
@@ -3517,15 +3558,33 @@ export const CURRICULUM = {
           "...must be managed closely before big changes."
         ],
         [
+          "High-power, low-interest executives...",
+          "...need brief monthly KPIs to stay satisfied."
+        ],
+        [
+          "Low-power, high-interest neighbors...",
+          "...should be kept informed with regular updates."
+        ],
+        [
+          "Low-power, low-interest groups...",
+          "...need only light monitoring with low effort."
+        ],
+        [
           "Tailor every update message...",
           "...so each stakeholder gets the exact facts they need."
+        ],
+        [
+          "Engaging crews before a change...",
+          "...stops rumors and builds smooth buy-in."
         ]
       ],
       "bingoPrompts": [
-        "Name 4 matrix boxes.",
-        "Give 1 High-P/Low-I example.",
-        "Give 1 KSA regulator.",
-        "Explain why tailor messages."
+        "Find someone who can name all 4 Power × Interest boxes.",
+        "Find someone who can give 1 High-P / Low-I example.",
+        "Find someone who can name 1 KSA logistics regulator.",
+        "Find someone who can explain why one email fails all.",
+        "Find someone who knows the best update for truck drivers.",
+        "Find someone who knows when to brief crews on changes."
       ]
     },
     {
