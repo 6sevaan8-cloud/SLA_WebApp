@@ -10213,14 +10213,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:49",
-          "title": "Conditionals in English - English grammar lessons Open on YouTube: youtu.be",
+          "title": "Conditionals in English – Grammar Lesson",
           "youtubeId": "NFH82ahH9TA"
         },
         {
           "slot": 2,
           "slide": 9,
           "duration": "2:02",
-          "title": "Communication Tips for Non-Native English Speakers Open on YouTube: youtu.b",
+          "title": "Communication Tips for Non-Native English Speakers",
           "youtubeId": "5LOSNDJgkFs"
         }
       ],
@@ -10251,39 +10251,54 @@ export const CURRICULUM = {
         "lab": {
           "type": "compare",
           "title": "Myth vs. Fact Buzzer (R01)",
-          "prompt": "Tap MYTH or FACT for each workplace English sentence:",
+          "prompt": "Tap MYTH or FACT for each Units 1–3 English sentence:",
           "cards": [
             {
-              "claim": "Please rinse empty milk bottles \"thoroughly\" with warm water before recycling them.",
+              "claim": "All safety forms \"are checked\" daily by the port supervisor.",
               "isFact": true,
-              "why": "FACT: Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
+              "why": "FACT: Plural subject 'forms' takes passive 'are + past participle (checked)'."
             },
             {
-              "claim": "The customer was upset, yet the helpdesk agent answered every question \"polite\".",
+              "claim": "New drivers \"must to sign\" the gate log before unloading cargo.",
               "isFact": false,
-              "why": "MYTH: Use \"politely\" instead of \"polite\"."
+              "why": "MYTH: Never add 'to' after 'must' — say \"must sign\"."
             },
             {
-              "claim": "If our study group \"finishes dinner\" early tonight, we will review Unit 3 together.",
+              "claim": "Please rinse empty bottles \"thoroughly\" before placing them in recycling bins.",
               "isFact": true,
-              "why": "FACT: Singular collective subject 'group' in a first conditional 'if' clause takes present simple 'finishes'."
+              "why": "FACT: Action verb 'rinse' pairs with the '-ly' adverb 'thoroughly'."
             },
             {
-              "claim": "You \"got yesterday\" strained eyes if you stare at a bright laptop screen all night.",
+              "claim": "Could you tell me where \"does the shuttle leave\" from?",
               "isFact": false,
-              "why": "MYTH: Use \"will get\" instead of \"got yesterday\"."
+              "why": "MYTH: Drop 'does' in indirect questions — say \"where the shuttle leaves\"."
             },
             {
-              "claim": "\"Someone\" left a blue notebook on the front desk; let us ask the instructor.",
+              "claim": "If our study group \"finishes dinner\" early, we will review Unit 3 together.",
               "isFact": true,
-              "why": "FACT: In a positive statement referring to one unknown person, use 'Someone'."
+              "why": "FACT: First conditional uses present simple ('finishes') inside the 'If' clause."
+            },
+            {
+              "claim": "If Nadia \"will wake up\" early tomorrow, she will check her notes.",
+              "isFact": false,
+              "why": "MYTH: Never put 'will' inside the 'If' clause — say \"If Nadia wakes up\"."
+            },
+            {
+              "claim": "\"Everyone\" in our shift group needs a valid ID badge at the gate.",
+              "isFact": true,
+              "why": "FACT: 'Everyone' is grammatically singular, so it takes 'needs'."
+            },
+            {
+              "claim": "The helpdesk agent answered every angry caller very \"polite\".",
+              "isFact": false,
+              "why": "MYTH: Action verb 'answered' needs the '-ly' adverb \"politely\"."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R01 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 Units 1–3 revision checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -10312,10 +10327,37 @@ export const CURRICULUM = {
               "quick"
             ],
             "best": 1
+          },
+          {
+            "label": "4. The seminar is voluntary, so you ________ attend today.",
+            "opts": [
+              "don't have to",
+              "must not ever",
+              "cannot really"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. All yard staff ________ wear safety vests near active forklifts.",
+            "opts": [
+              "might",
+              "need",
+              "must"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. ________ in our morning group needs an ID badge at the gate.",
+            "opts": [
+              "Nowhere",
+              "Everyone",
+              "Anything"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Units 1 to 3 are solid for Yanbu Industrial City.",
-        "trapNote": "Re-check passive 'be + V3', dropping do/does/did, and '-ly' adverbs."
+        "goodOutcome": "6/6 right! Units 1–3 verbs, modals, indirect questions & conditionals are solid for Yanbu.",
+        "trapNote": "Re-check passive 'be + V3', dropping do/does/did, 'must' vs 'don't have to', and '-ly' adverbs."
       },
       "liveJigsaw": {
         "title": "Units 1–3 Speed Quiz & Repair Relay",
@@ -10338,7 +10380,7 @@ export const CURRICULUM = {
               "Clue: Start with a capital, answer both parts directly, and end with one period.",
               "Use: 2 phrases (don't have to, Could you tell me, durable)."
             ],
-            "spokenStarter": "Excuse me — Forms are checked daily. You must bring ID.",
+            "spokenStarter": "You must bring ID, and could you tell me when the shuttle leaves?",
             "verifyPrompt": "All yard staff ________ wear high-visibility vests whenever forklifts operate in Bay 3.",
             "verifyOptions": [
               "might",
@@ -10348,8 +10390,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 1 (الوحدات 1–3)",
-            "stretchTrap": "durable <-> fragile • congestion • fumes • shortage — e.g. \"Bamboo is durable. Congestion slows city buses.\"",
-            "stretchAns": "Action verb 'rinse' is modified by the '-ly' adverb of manner 'thoroughly'."
+            "stretchTrap": "Fix this indirect question: 'Could you tell me when does the shuttle leave?'",
+            "stretchAns": "Drop 'does' and keep statement order: 'Could you tell me when the shuttle leaves?'"
           },
           {
             "key": "role_b",
@@ -10359,9 +10401,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer Partner A's indirect question, describe 1 city traffic problem ('congestion / fumes'), make 1 'If..., will...' prediction with an '-ly' adverb, and share 1 proverb!",
               "Clue: Check subject-verb agreement (-s) and hidden 'to / will / inversion' traps!",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Confirm key times and details aloud using echo-confirmation."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "The shuttle leaves at eight. If everyone works carefully, we will finish on time!",
             "verifyPrompt": "Which polite indirect question correctly asks when the morning shuttle bus leaves?",
             "verifyOptions": [
               "Do you know when does it go?",
@@ -10580,30 +10622,30 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Indirect Questions\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Materials & Urban\".",
-          "clue": "Answer in 2 clear sentences using \"Materials & Urban\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Materials & Urban Lexis\".",
+          "clue": "Answer in 2 clear sentences using \"Materials & Urban Lexis\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Adverbs, 1st Cond\".",
-          "clue": "Answer in 2 clear sentences using \"Adverbs, 1st Cond\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Adverbs & 1st Conditional\".",
+          "clue": "Answer in 2 clear sentences using \"Adverbs & 1st Conditional\", then ask \"And you?\""
         }
       ],
       "halfSentences": [
         [
-          "Forms are checked daily....",
-          "...You must bring ID."
+          "All safety forms are checked daily...",
+          "...and every driver must bring ID."
         ],
         [
-          "Could you tell me...",
-          "...when the shuttle leaves??"
+          "Could you tell me what time...",
+          "...the morning shuttle bus leaves?"
         ],
         [
-          "Bamboo is durable....",
-          "...Congestion slows city buses."
+          "Bamboo crates are durable, while...",
+          "...thin glass jars are very fragile."
         ],
         [
-          "If everyone works carefully,...",
-          "...no one will fail."
+          "If everyone packs boxes carefully,...",
+          "...zero fragile items will break today."
         ],
         [
           "Please rinse empty milk bottles thoroughly...",
