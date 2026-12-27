@@ -6740,7 +6740,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الراجعة البنّاءة تركز على السلوك والحقائق وليس على الشخص نفسه.",
-        "points": []
+        "points": [
+          "مراحل تاكمان الأربع: التشكيل (Forming)، العصف/الاختلاف (Storming)، التنظيم (Norming)، والأداء العالي (Performing).",
+          "المشاركة الفعّالة مقابل السلوك المعطّل: توزيع فرص الحديث بين الجميع يكشف المخاطر مبكراً ويبني التزاماً حقيقياً.",
+          "القواعد الذهبية للتغذية الراجعة: قدّمها على انفراد وبأسلوب فوري وموازن، وصف السلوك المحدد بدلاً من الحكم على الشخصية.",
+          "أخطاء التغذية الراجعة ومؤشرات الأداء: تجنّب التأجيل للمراجعة السنوية أو المديح الدائم دون توجيه، ووازن بين مؤشرات الأرقام والروح المعنوية."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع وفرز العادات في الخطوة 1، ثم أكمل 6 أسئلة في الخطوة 2، وتدرّب على جلسة التوجيه الفردي في الخطوة 3، واكتب خطة التغذية الراجعة (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L10 Key Ideas Blueprint",
@@ -6772,29 +6778,34 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Completing assigned work reliably and communicating openly.",
+              "text": "Set clear rules and calm check-ins to guide a team through Storming.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L10 lesson rule."
+              "why": "Clear shared norms help teams turn normal early friction into smooth Norming teamwork."
             },
             {
-              "text": "Dissolving as contracts expire after final audits.",
+              "text": "Scold a clerk publicly on the warehouse floor after a missed radio check.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L10 lesson rule."
+              "why": "Public criticism sparks embarrassment and defensiveness instead of real improvement."
             },
             {
-              "text": "Performing with autonomous high-trust collective excellence.",
+              "text": "Balance real praise with one specific behavior tip in a private 1-on-1.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L10 lesson rule."
+              "why": "Private, balanced, behavior-based feedback makes coaching safe and actionable."
             },
             {
-              "text": "When dominant speakers silence quieter peers daily.",
+              "text": "Save all performance feedback until the annual review four months later.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the L10 lesson rule."
+              "why": "Delayed feedback feels like an ambush after key details fade from memory."
             },
             {
-              "text": "Balance airtime by inviting quieter members directly.",
+              "text": "Track both on-time dispatch numbers and team morale scores together.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the L10 lesson rule."
+              "why": "Healthy teams monitor hard output KPIs alongside people trust and energy."
+            },
+            {
+              "text": "Give only constant praise and hide real skill gaps from the worker.",
+              "bin": 1,
+              "why": "Imbalanced praise without honest guidance stalls learning and career growth."
             }
           ]
         }
@@ -6805,34 +6816,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Which responsibility belongs directly to every effective team member during daily operations?",
+            "label": "1. After early friction, a Riyadh team sets shared rules and works with trust. Which Tuckman stage is this?",
             "opts": [
-              "Completing assigned work reliably.",
-              "Changing project scope unilaterally without leader input.",
-              "Approving annual company-wide executive bonus policies."
+              "Norming with steady team rules.",
+              "Forming with unsure first days.",
+              "Storming with open role fights."
             ],
             "best": 0
           },
           {
-            "label": "2. After resolving early disagreements, a Riyadh project team agrees on shared rules and collaborates smoothly with growing trust. Which Tuckman stage is this?",
+            "label": "2. A veteran port crew solves sudden delays smoothly and beats KPIs monthly. Which stage have they reached?",
             "opts": [
-              "Forming as strangers meet with polite uncertainty.",
-              "Norming as shared habits and cohesion solidify.",
-              "Storming as heated style clashes first erupt."
+              "Storming over daily shift leads.",
+              "Performing with high team trust.",
+              "Forming with polite first talks."
             ],
             "best": 1
           },
           {
-            "label": "3. A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
+            "label": "3. Which approach follows the Six Golden Rules of constructive workplace feedback?",
             "opts": [
-              "Storming with daily arguments over shift authority.",
-              "Forming with hesitant questions about basic duties.",
-              "Performing with autonomous high-trust collective."
+              "Public notes inside group chats.",
+              "Long lists of old past mistakes.",
+              "Private talk on clear behavior."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Why does saving critical feedback for an annual review rarely fix a daily habit?",
+            "opts": [
+              "Teams never need clear rules.",
+              "Facts fade and trust drops.",
+              "Managers stop checking logs."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Why can giving ONLY constant praise—while hiding skill gaps—hurt a worker's growth?",
+            "opts": [
+              "Kind words break safety rules.",
+              "Praise slows down shift clocks.",
+              "No honest tips stall learning."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Which KPI pair tracks BOTH hard output numbers and qualitative team health?",
+            "opts": [
+              "On-time rate and trust score.",
+              "Truck count and fuel totals.",
+              "Email speed and chat volume."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -6859,13 +6897,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us talk privately about one strength and one habit fix.",
             "verifyPrompt": "Which responsibility belongs directly to every effective team member during daily operations?",
             "verifyOptions": [
-              "Changing project scope unilaterally without leader input.",
-              "Approving annual company-wide executive bonus policies.",
-              "Ignoring peer questions outside narrow personal tasks.",
-              "Completing assigned work reliably and communicating openly."
+              "Changing plans without any check.",
+              "Setting yearly executive bonuses.",
+              "Ignoring peers on nearby lanes.",
+              "Finishing tasks with open news."
             ],
             "verifyAns": 3,
-            "arHint": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الر",
+            "arHint": "دور قائد الفريق (أ): اجتمع بزميلك على انفراد، وامدح نقطة قوة حقيقية، ثم اذكر سلوكاً محدداً (عدم تسجيل الراديو الساعة 4) واسأل سؤالاً مفتوحاً.",
             "stretchTrap": "What mistake happens if teams skip Tuckman's 4 Team Stages, Constructive Feedback & Team KPIs?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -6882,13 +6920,13 @@ export const CURRICULUM = {
             "spokenStarter": "Thanks for the tip. I will set a 3:55 PM alarm today.",
             "verifyPrompt": "After early clashes, a Riyadh team sets shared rules and works together with trust. Which Tuckman stage is this?",
             "verifyOptions": [
-              "Forming: new members meet with polite care.",
-              "Storming: style clashes show up in talks.",
-              "Norming: shared rules build smooth teamwork.",
-              "Performing: teams hit goals at top speed."
+              "Forming: first polite team days.",
+              "Storming: role clashes show up.",
+              "Norming: shared rules build trust.",
+              "Performing: smooth top-speed work."
             ],
             "verifyAns": 2,
-            "arHint": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الر",
+            "arHint": "دور عضو الفريق (ب): تقبّل الملاحظة بهدوء دون دفاعية، واشرح ضغط الساعة الرابعة بصدق، واتفق على منبّه الساعة 3:55 ومتابعة أسبوعية.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -6905,13 +6943,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "A veteran port crew coordinates seamlessly with high trust, minimal friction, and mutual ownership of targets. Which Tuckman stage have they reached?",
             "verifyOptions": [
-              "Storming with daily arguments over shift authority.",
-              "Forming with hesitant questions about basic duties.",
-              "Stalling with chronic disengagement and missed cutoffs.",
-              "Performing with autonomous high-trust collective excellence."
+              "Storming with open shift fights.",
+              "Forming with hesitant questions.",
+              "Stalling with missed shift goals.",
+              "Performing with high team trust."
             ],
             "verifyAns": 3,
-            "arHint": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الر",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس العاشر (مراحل تاكمان أو التغذية الراجعة البنّاءة)، وساعد زميلك بلطف على توضيحها.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -6928,13 +6966,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "According to Hackman and Katz, when do team members show the highest active involvement and ownership?",
             "verifyOptions": [
-              "When they see their work serving meaningful purpose.",
-              "When dominant speakers silence quieter peers daily.",
-              "When leaders punish every honest question severely.",
-              "When tasks lack clear goals or feedback loops."
+              "They see work serving real goals.",
+              "Loud talkers silence quiet peers.",
+              "Leads punish each honest error.",
+              "Tasks lack goals or any checks."
             ],
             "verifyAns": 0,
-            "arHint": "يمر كل فريق بأربع مراحل في نموذج تاكمان: التشكيل، العصف (الاختلاف)، التنظيم (وضع القواعد)، ثم الأداء العالي. التغذية الر",
+            "arHint": "دور منسق الفريق: حافظ على استمرار النقاش الواضح لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -6998,9 +7036,9 @@ export const CURRICULUM = {
         "prompt": "A hard-working customs clerk met 100% of weekly targets, but twice interrupted a quieter teammate harshly during today's Storming debate. Write a 30–40 word constructive feedback plan covering: (1) prompt private setting & praise, (2) objective behavior description, and (3) two-way norm follow-up.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Prompt private talk + strengths praise",
+          "2. Objective behavior (interruptions, not traits)",
+          "3. Two-way dialogue & follow-up check"
         ],
         "keywords": "First, I appreciate..., Specifically on Tuesday..., What got in the way?, Let's check in on...",
         "modelAnswer": "Meet the clerk privately today and praise their excellent 100% weekly customs output first. Objectively describe how interrupting a quieter teammate twice blocked shared ideas. Invite their perspective, agree on respectful turn-taking norms, and follow up Friday.",
@@ -7008,9 +7046,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I start with a prompt, private meeting and real strengths praise?",
+          "Did I describe the exact interruption behavior rather than judging character?",
+          "Did I invite their view and set a follow-up check within 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -7121,47 +7159,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Which Tuckman stage (Forming, Storming, Norming, Performing) feels hardest at work?",
+          "clue": "Explain 1 thing a good team leader should do in that stage."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Rewrite this harsh line kindly: 'You are sloppy with the radio log!'",
+          "clue": "Keep it private, specific to behavior, and open to a quick fix."
         },
         {
-          "q": "Act out a quick 20s Yanbu Client Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20s private 1-on-1 feedback check at Yanbu Client Desk.",
+          "clue": "Share 1 strength, 1 exact gap, and 1 open question."
         },
         {
-          "q": "Share 1 habit from Tuckman's 4 Team Stages, Constructive you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 feedback or team-KPI habit from L10 you will practice this week.",
+          "clue": "Ask: 'How will you check if the habit actually worked?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When a new team enters the Storming stage...",
+          "...stay calm, reset roles, and build shared norms."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Before giving critical performance feedback...",
+          "...move to a private 1-on-1 space promptly."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "To keep feedback respectful and clear...",
+          "...describe specific behavior, not personal traits."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Why constant praise alone hurts growth...",
+          "...it hides real skill gaps that need coaching."
+        ],
+        [
+          "To turn feedback into two-way coaching...",
+          "...ask their view and agree on one follow-up date."
+        ],
+        [
+          "To measure healthy long-term team success...",
+          "...pair hard output KPIs with morale and trust scores."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L10.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name all 4 Tuckman team stages in order.",
+        "Find someone who moved a tough talk to a private 1-on-1 space.",
+        "Find someone who received helpful feedback that improved a habit.",
+        "Find someone who knows why Storming is a normal team stage.",
+        "Find someone who can name 1 hard KPI and 1 people KPI.",
+        "Find someone who can turn a harsh label into a specific behavior tip."
       ]
     },
     {
