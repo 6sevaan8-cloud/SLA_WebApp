@@ -6984,20 +6984,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:09",
-          "title": "R01 Video #1",
+          "title": "Warehouse Operations & Fulfillment Review",
           "youtubeId": "VqJ9JeibqJM"
         },
         {
           "slot": 2,
           "slide": 9,
           "duration": "2:11",
-          "title": "R01 Video #2",
+          "title": "English for Emails: Organising Your Writing",
           "youtubeId": "nPc9LI2Yq9A"
         }
       ],
       "arabicGuide": {
         "bigIdea": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN/POD)، وإيميلات التأخير الرسمية.",
-        "points": []
+        "points": [
+          "الفعل والفعل المساعد: العمال يلتقطون البضائع Staff pick (بدون are)؛ ويجب ارتداء معدات السلامة must wear (بدون to).",
+          "الوقت والمسار: الساعة الدقيقة at 4:00 PM، اليوم on Tuesday، والمسار from X to Y via Z.",
+          "المستندات: أمر الشراء PO (شراء) ← أمر البيع SO (تأكيد) ← إشعار الشحن ASN (مسبق) ← إثبات التسليم POD (موقع).",
+          "الإيميل الرسمي: ,Dear Mr./Ms. ← ...We regret to inform ← ...Please find attached ← ,Kind regards."
+        ]
       },
       "stage1": {
         "blueprintTitle": "R01 — Technical Terminology & formal tone Blueprint",
@@ -7029,36 +7034,51 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Staff pick (NO 'are') • must wear (NO 'to') — e.g. Visitors must keep badges visible; clerks sc",
+              "text": "Visitors must wear PPE and keep badges visible in aisles.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct modal rule: must + bare base verb \"wear\"."
             },
             {
-              "text": "AT 4:00 PM • ON Tuesday • FROM X TO Y VIA Z — e.g. Freight sailed from Busan to Jeddah on Monda",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Clerks are scan every SKU before boxes are packing.",
+              "bin": 1,
+              "why": "Remove \"are\" and use active verb: \"Clerks scan every SKU before packing.\""
             },
             {
-              "text": "PO (buy) vs. SO (confirm) vs. ASN (pre-alert) vs. POD (signed) — e.g. EDI sends the ASN before ",
+              "text": "Freight sailed from Busan to Jeddah on Monday at noon.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct route (from/to) and time (on Monday at noon)."
             },
             {
-              "text": "Dear Mr./Ms. -> We regret to inform -> Kind regards, — e.g. Please find attached the AWB for yo",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Your parcel arrives in Tuesday in 4:00 PM.",
+              "bin": 1,
+              "why": "Use \"on Tuesday at 4:00 PM\" (day = on, clock time = at)."
             },
             {
-              "text": "Staff pick (NO 'are') • must wear (NO 'to') — e.g. Visitors must keep badges visible; clerks sc",
+              "text": "EDI sends the ASN before drivers collect the signed POD.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct acronym sequence: pre-alert ASN comes before signed POD."
+            },
+            {
+              "text": "The buyer issued an ASN to place a new order.",
+              "bin": 1,
+              "why": "Buyers issue a Purchase Order (PO), not an Advance Shipping Notice (ASN)."
+            },
+            {
+              "text": "Dear Mr. Al-Harbi, please find attached AWB #7740. Kind regards,",
+              "bin": 0,
+              "why": "Formal B2B greeting, attachment phrase, reference #, and sign-off."
+            },
+            {
+              "text": "Hey bro, ur box is stuck at port, sorry!",
+              "bin": 1,
+              "why": "Too casual: use \"We regret to inform you of a customs delay.\""
             }
           ]
         }
       },
       "aiSim": {
         "title": "R01 Units 1–3 Revision Check",
-        "brief": "Spot the grammar trap, acronym match, and formal email step for Units 1–3.",
+        "brief": "Spot the grammar trap, time/route rule, acronym match, and formal email step for Units 1–3.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -7066,7 +7086,7 @@ export const CURRICULUM = {
             "opts": [
               "Clerks are scan every SKU.",
               "Clerks must to scan SKUs.",
-              "Clerks must scan every SKU."
+              "Clerks must scan a SKU."
             ],
             "best": 2
           },
@@ -7075,31 +7095,58 @@ export const CURRICULUM = {
             "opts": [
               "ASN pre-arrival alert",
               "POD signed proof slip",
-              "PO buyer order sheet"
+              "PO buyer order sheets"
             ],
             "best": 0
           },
           {
-            "label": "3. Trap 4 (email tone): Choose the formal opening after 'Dear Mr. Ali,'",
+            "label": "3. Trap 4 (email tone): Choose the formal opening after \"Dear Mr. Ali,\"",
             "opts": [
               "Hey, just checking your box.",
-              "We are writing to inform you.",
-              "Quick note about your stuff."
+              "We write to inform you now.",
+              "Quick note about your box."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Trap 2 (time): Pick the accurate cut-off and dispatch schedule.",
+            "opts": [
+              "Ships on Tuesday at noon.",
+              "Ships in Tuesday at noon.",
+              "Ships at Tuesday on noon."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Trap 2 (route): Select the correct air cargo route wording.",
+            "opts": [
+              "Shipped at Seoul to Jeddah.",
+              "Shipped via Dubai to Riyadh.",
+              "Shipped on Riyadh via Dubai."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Trap 4 (subject line): Choose the clearest delay email subject.",
+            "opts": [
+              "Big port delay problems",
+              "Quick update about box",
+              "Delay Alert - AWB #7740"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You beat all three Midterm Revision 1 grammar and acronym traps.",
-        "trapNote": "Check the red box — review action verbs, PO/SO/ASN/POD, and formal openings."
+        "goodOutcome": "6/6 right! You beat all Units 1–3 Midterm Revision 1 traps.",
+        "trapNote": "Check the red box — review action verbs, time/route, PO/SO/ASN/POD, and formal openings."
       },
       "liveJigsaw": {
         "title": "60s + 60s Units 1–3 Speed Quiz & Role-Play Relay",
-        "mission": "Resolve the live logistics scenario (60s + 60s Units 1–3 Speed Quiz & Role-Play.",
+        "mission": "Run a 60s + 60s Units 1–3 speed relay: quiz visitor PPE, 4:00 PM cut-off, PO/ASN/POD, and deliver a formal tracking update.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Yanbu Industrial Port: we use 🟢 trap 1:.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Visitors must wear PPE and sign in at reception.",
+          "Orders placed after 4:00 PM roll to the next business day.",
+          "Please find attached AWB #7740. Your ETA is Tuesday morning."
         ],
         "gapSummary": "Best team plan: Pair each acronym fast, then run the 60s email relay.",
         "roles": [
@@ -7117,14 +7164,14 @@ export const CURRICULUM = {
             "verifyPrompt": "During order assembly, which task retrieves specific requested items from storage bins?",
             "verifyOptions": [
               "Truck lashing with chains",
-              "Vendor sourcing by email",
-              "Tariff coding at port",
-              "Order picking from shelves"
+              "Vendor sourcing by emails",
+              "Tariff coding at the port",
+              "Order picking from racks"
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN",
-            "stretchTrap": "PO (buy) vs. SO (confirm) vs. ASN (pre-alert) vs. POD (signed) — e.g. EDI sends the ASN before drivers collect the POD.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN/POD)، وإيميلات التأخير الرسمية.",
+            "stretchTrap": "Why must buyers and sellers distinguish PO, SO, ASN, and POD clearly?",
+            "stretchAns": "Each document marks a different stage, preventing missed dispatches and billing errors."
           },
           {
             "key": "role_b",
@@ -7137,15 +7184,15 @@ export const CURRICULUM = {
               "Required Starter: \"Good morning. Your consignment travelled from... to... via... under AWB...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Why do workers place bubble wrap around fragile bottles before sealing shipping cartons?",
+            "verifyPrompt": "Why do workers place bubble wrap around fragile bottles before sealing cartons?",
             "verifyOptions": [
-              "Loose stacking saves tape",
-              "Safe packing prevents breakage",
-              "Heavy boxes skip customs",
-              "Open lids cool air"
+              "Loose stacking saves tape.",
+              "Safe packing stops damage.",
+              "Heavy boxes skip customs.",
+              "Open lids cool the cargo."
             ],
             "verifyAns": 1,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN",
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN/POD)، وإيميلات التأخير الرسمية.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -7159,15 +7206,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which radio-wave tag tracks pallet movement automatically without direct line-of-sight laser scanning?",
+            "verifyPrompt": "Which wireless tag tracks pallet movement automatically without line-of-sight scanning?",
             "verifyOptions": [
               "RFID smart wireless tag",
               "Paper visitor sign-in slip",
-              "Manual wooden hand ramp",
+              "Manual barcode sticker",
               "Printed highway toll pass"
             ],
             "verifyAns": 0,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN",
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN/POD)، وإيميلات التأخير الرسمية.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -7181,15 +7228,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Choose the STEP-accurate sentence describing a Riyadh forklift operator's daily safety routine.",
+            "verifyPrompt": "Choose the accurate sentence describing a Riyadh forklift operator daily routine.",
             "verifyOptions": [
-              "Omar is check brakes.",
+              "Omar is check brakes daily.",
               "Omar checking brakes daily.",
-              "Omar are checks brakes.",
-              "Omar checks brakes daily."
+              "Omar checks brakes daily.",
+              "Omar are check brakes now."
             ],
-            "verifyAns": 3,
-            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN",
+            "verifyAns": 2,
+            "arHint": "مراجعة سريعة للاختبار النصفي (الوحدات 1–3): مناطق المستودع، السلامة PPE، التجارة الإلكترونية ومستندات الطلبات (PO/SO/ASN/POD)، وإيميلات التأخير الرسمية.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -7208,9 +7255,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word formal order and dispatch email covering: [1] confirming PO #219 after yesterday's 4:00 PM cut-off, [2] dispatch today under AWB #7740 from Riyadh to Jeddah, and [3] Tuesday ETA with polite close.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Confirm PO #219 arrived after yesterday's 4:00 PM cut-off.",
+          "State dispatch today under AWB #7740 from Riyadh to Jeddah.",
+          "Give Tuesday ETA with a polite formal close (30–40 words)."
         ],
         "keywords": "must wear PPE, cut-off at 4:00 PM, PO -> ASN -> POD, Please find attached",
         "modelAnswer": "Because Purchase Order #219 arrived after yesterday's 4:00 PM cut-off, processing began this morning. Your consignment was dispatched under AWB #7740 from Riyadh to Jeddah, with an ETA on Tuesday morning. Thank you for your cooperation.",
@@ -7218,9 +7265,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Zero \"are scan / must to\" grammar errors.",
+          "Uses at/on/from/to accurately with PO and AWB #.",
+          "Polite formal tone hitting 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -7347,55 +7394,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟢 Trap 1:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give a visitor PPE safety command using Trap 1 (must + bare verb).",
+          "clue": "Check there is no \"to\" after \"must\" (e.g. must wear PPE)."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🔵 Trap 2:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Share a shipment route and time using Trap 2 (from/to/via + on/at).",
+          "clue": "Listen for \"on [day] at [clock time]\"."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟠 Trap 3:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain the 4-document order chain using Trap 3 (PO, SO, ASN, POD).",
+          "clue": "Confirm buyer PO comes first and signed POD comes last."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟣 Trap 4:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Turn \"ur box is delayed\" into a formal B2B sentence using Trap 4.",
+          "clue": "Listen for \"We regret to inform...\" and a polite sign-off."
         }
       ],
       "halfSentences": [
         [
-          "Complete the safety modal rule cleanly: 'Pedestrians...",
-          "...must not cross active forklift loading lanes.'"
+          "Visitors inside active forklift lanes...",
+          "...must wear approved safety PPE."
         ],
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Orders received after 4:00 PM...",
+          "...roll to the next business day."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Your air cargo travelled from Riyadh...",
+          "...to Jeddah under AWB #7740."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "After receiving the buyer PO...",
+          "...the seller issues a Sales Order."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "EDI sends the pre-alert ASN...",
+          "...before drivers collect the POD."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Please find attached the invoice...",
+          "...for fast customs clearance."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 R01 example aloud.",
-        "Find someone who knows 2 technical words from R01.",
-        "Find someone who can write a 1-line Yanbu Industrial Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain PO vs. SO in one clear sentence.",
+        "Find someone who knows 2 safety rules using \"must + base verb\".",
+        "Find someone who can say a route using \"from... to... via...\".",
+        "Find someone who can name the document sent before truck arrival.",
+        "Find someone who can upgrade \"sorry bro, late box\" into formal English.",
+        "Find someone who knows the difference between AWB and BOL."
       ]
     },
     {
