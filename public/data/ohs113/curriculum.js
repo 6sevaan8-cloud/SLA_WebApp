@@ -2541,8 +2541,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
-        "points": []
+        "bigIdea": "التعرّف الاستباقي على المخاطر (JSA والجولات اليومية) يمنع الإصابات قبل وقوعها، مع تصنيف المخاطر إلى ٥ فئات، وتطبيق قاعدة «نظّف أولاً بأول»، وفصل المشاة عن الرافعات بحواجز فولاذية مثبّتة.",
+        "points": [
+          "الاستباقي مقابل التفاعلي (Proactive vs. Reactive): أدوات الاستباقية (JSA والتفتيش) تكتشف الخطر قبل الإصابة؛ والتفاعلية تحصي الحوادث بعد وقوعها.",
+          "فئات المخاطر الخمس: فيزيائية (ضوضاء/رافعات)، كيميائية (أحماض/أبخرة)، بيولوجية (عفن/بكتيريا)، إرجونومية (رفع خاطئ)، نفسية اجتماعية (ضغط/تنمر).",
+          "قاعدة التنظيف الفوري (Clean-As-You-Go): إزالة البلاستيك والأحزمة والانسكابات فوراً يمنع الانزلاق والتعثر.",
+          "الفصل المادي (Physical Segregation): حواجز فولاذية مثبّتة وأبواب منفصلة تفصل المشاة عن الرافعات—الخطوط المرسومة وحدها لا تكفي."
+        ],
+        "activityTip": "رتّب خطوات تحليل سلامة المهمة (JSA) الخمس، ثم صنّف كل خطر في ساحة الدمام."
       },
       "stage1": {
         "blueprintTitle": "4-Pillar Hazard Identification Blueprint",
@@ -2578,12 +2584,12 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L03 Quick Check",
+        "title": "L03 Safety Risk Lab — 6 Quick Checks",
         "brief": "Pick 1 best answer in each box.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Jeddah Dock Yard, a team walks each aisle to spot frayed cords before any injury. What approach is this?",
+            "label": "1. Pre-Shift Aisle Hazard Walk",
             "opts": [
               "Proactive hazard spot walk",
               "Reactive crash investigation",
@@ -2592,7 +2598,7 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "2. Workers twist their backs lifting heavy cartons onto high shelves all shift. Which hazard class is this?",
+            "label": "2. Twisting Back With Heavy Boxes",
             "opts": [
               "Biological mold exposure",
               "Chemical vapor exposure",
@@ -2601,21 +2607,48 @@ export const CURRICULUM = {
             "best": 2
           },
           {
-            "label": "3. Fast forklifts cross the same door where staff walk out at shift change. What fix works best?",
+            "label": "3. Forklifts Crossing Staff Door",
             "opts": [
               "Bolt steel rail barriers",
               "Paint fresh yellow lines",
               "Post louder horn signs"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Moldy Thawed Poultry Crates",
+            "opts": [
+              "Physical traffic hazard",
+              "Biological germ hazard",
+              "Psychosocial shift risk"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Loose Shrink-Wrap on Floor",
+            "opts": [
+              "Wait for Friday cleaning",
+              "Clear scrap right away",
+              "Kick wrap under pallet"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. 14-Hour Shifts & Bullying",
+            "opts": [
+              "Chemical solvent exposure",
+              "Biological spore exposure",
+              "Psychosocial stress risk"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Sharp spot-check at Jeddah Dock Yard—you nailed proactive walks, hazard classes, and steel segregation.",
-        "trapNote": "Re-check the L03 rule that paint lines fail and physical steel barriers must separate people from trucks."
+        "goodOutcome": "Sharp spot-check at Jeddah Dock Yard—you nailed proactive walks, all 5 hazard classes, Clean-As-You-Go, and steel segregation.",
+        "trapNote": "Re-check the L03 rules: JSAs are proactive, paint lines fail, and steel barriers must separate people from trucks."
       },
       "liveJigsaw": {
         "title": "Cross-Dock Traffic & JSA Redesign",
-        "mission": "Combine your floor clues to eliminate the 07:30 pedestrian-forklift collision risk and fix the.",
+        "mission": "Read both role cards openly side-by-side to eliminate the 07:30 pedestrian-forklift collision risk and fix the strap trip hazard proactively.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -2643,7 +2676,7 @@ export const CURRICULUM = {
               "A post-crash cost sheet"
             ],
             "verifyAns": 2,
-            "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+            "arHint": "مع ضوضاء 86 ديسيبل لا يسمع العمال صفارات الرجوع؛ استخدم الحواجز الفولاذية المثبّتة بطول 24 متراً لفصل المسارين.",
             "stretchTrap": "Slips, trips, and falls cause top warehouse injuries—clear shrink-wrap, broken slats, and spills immediately.",
             "stretchAns": "Abuse, lone-work stress, and fatigue are Psychosocial hazards."
           },
@@ -2666,7 +2699,7 @@ export const CURRICULUM = {
               "A psychosocial shift hazard"
             ],
             "verifyAns": 0,
-            "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+            "arHint": "الممر الشرقي يصل إلى المقصف بدون أي رافعات شوكية—أفرغه من الصناديق الفارغة وأضف سلالاً لأحزمة البلاستيك.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2688,7 +2721,7 @@ export const CURRICULUM = {
               "An ergonomic body hazard"
             ],
             "verifyAns": 3,
-            "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+            "arHint": "تأكد من ذكر فئة الخطر (فيزيائي / إرجونومي / بيولوجي) ووسيلة الفصل المادي الموثوقة قبل الخطوط المرسومة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2710,7 +2743,7 @@ export const CURRICULUM = {
               "Adding a second tape stand"
             ],
             "verifyAns": 1,
-            "arHint": "Proactive Hazard Identification (JSA), 5 Categories & Transport Safety — Unit 3A (pp. 46–54) • CLOs 2.1, 2.2",
+            "arHint": "ارسم مع فريقك ٣ إجراءات واضحة: تحويل المشاة للممر الشرقي، تثبيت الحواجز الفولاذية، وتوفير سلال التنظيف الفوري.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2723,7 +2756,52 @@ export const CURRICULUM = {
         ],
         "bestDecision": 2
       },
-      "cases": [],
+      "cases": [
+        {
+          "stem": "A team lists each step of changing a forklift tire, spots pinch points, and picks controls before starting. What is this tool?",
+          "options": [
+            "A reactive loss register",
+            "A yellow warning notice",
+            "A job safety analysis",
+            "A post-crash cost sheet"
+          ],
+          "ans": 2,
+          "rationale": "A Job Safety Analysis breaks a task into steps to spot and control hazards before work begins."
+        },
+        {
+          "stem": "Open drums of strong degreaser release stinging fumes inside a packing room at Khobar Depot. Which hazard class applies?",
+          "options": [
+            "A chemical exposure hazard",
+            "A physical noise hazard",
+            "A biological mold hazard",
+            "A psychosocial shift hazard"
+          ],
+          "ans": 0,
+          "rationale": "Toxic fumes, solvents, and corrosive liquids belong to the chemical hazard category."
+        },
+        {
+          "stem": "Pickers reach high above shoulder level four hundred times per shift to scan parcels. Which hazard class is this?",
+          "options": [
+            "A biological germ hazard",
+            "A chemical vapor hazard",
+            "A physical traffic hazard",
+            "An ergonomic body hazard"
+          ],
+          "ans": 3,
+          "rationale": "Poor workstation height and repetitive awkward reaches create ergonomic hazards."
+        },
+        {
+          "stem": "Stretch-film scraps and broken wood strips pile up next to Packing Table 4. Which habit prevents trips right away?",
+          "options": [
+            "Waiting for Friday cleaners",
+            "Clearing waste as you work",
+            "Moving pallets to exit lanes",
+            "Adding a second tape stand"
+          ],
+          "ans": 1,
+          "rationale": "Clean-As-You-Go keeps aisles clear by removing scraps as soon as they appear."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #03 — 3-Step Mini Job Safety Analysis (JSA)",
         "prompt": "A team must manually unload shrink-wrapped cartons of liquid detergent from a hot container trailer onto pallets at Dock 2. On blank paper, write a concise 30–40 word JSA briefing.",
@@ -2868,55 +2946,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Jeddah Dock Yard and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Explain Proactive vs. Reactive safety monitoring using one Dammam Cross-Dock example.",
+          "clue": "Proactive: pre-shift JSA or aisle walk. Reactive: counting accidents after harm happens."
         },
         {
-          "q": "Tell your partner 1 rule from Proactive Hazard Identification, 5 that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Name all 5 workplace hazard categories and give one warehouse example for two of them.",
+          "clue": "Physical, Chemical, Biological, Ergonomic, and Psychosocial."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Why do bolted steel guardrails beat painted yellow floor lines in noisy 86 dB bays?",
+          "clue": "Physical barriers stop a 3-ton forklift and protect walkers who cannot hear beeps."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "How does Clean-As-You-Go prevent the #1 cause of warehouse injuries?",
+          "clue": "Removing shrink-wrap, broken slats, and spills immediately stops slips, trips, and falls."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Proactive vs. Reactive...",
-          "...Proactive tools (JSAs, safety walks) catch hazards BEFORE in"
+          "Proactive tools like JSAs catch...",
+          "...hazards before any worker gets injured."
         ],
         [
-          "When inspecting 5 Hazard Classes...",
-          "...Physical (noise/vehicles), Chemical (acid/fumes), Biological"
+          "Reactive safety monitoring only counts...",
+          "...accidents and losses after harm occurs."
         ],
         [
-          "When inspecting Clean-As-You-Go...",
-          "...Slips, trips, and falls cause top warehouse injuries"
+          "Fungal spores, mold, and bacteria...",
+          "...belong to the Biological hazard category."
         ],
         [
-          "When inspecting Physical Segregation...",
-          "...Separate pedestrians and forklifts with bolted steel barrier"
+          "Awkward twisting and heavy lifting...",
+          "...create Ergonomic back-strain hazards."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Clean-As-You-Go stops warehouse trips...",
+          "...by clearing wrap and straps immediately."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "Bolted steel barriers beat floor paint...",
+          "...for separating pedestrians from forklifts."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L03.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who can name all 5 Hazard Classes.",
+        "Find someone who knows Proactive vs. Reactive monitoring.",
+        "Find someone who knows what JSA stands for.",
+        "Find someone who can give 1 Biological hazard example.",
+        "Find someone who knows why steel barriers beat floor paint.",
+        "Find someone who can explain Clean-As-You-Go in one line."
       ],
       "googleSlidesId": "1A5a348Fcqvpz6euf7G2zsXowph59_x0BDKWsKrMhE9Y"
     },
