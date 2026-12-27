@@ -12673,20 +12673,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:35",
-          "title": "R04 Video #1",
+          "title": "International Trade, Customs & HS Codes",
           "youtubeId": "ZLUuYZljzR4"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:15",
-          "title": "R04 Video #2",
+          "title": "Smart Supply Chains: AI, IoT & Robotics",
           "youtubeId": "a77zpmCbCI4"
         }
       ],
       "arabicGuide": {
         "bigIdea": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطناعي وروبوتات AMR وإنترنت الأشياء والتوأم الرقمي.",
-        "points": []
+        "points": [
+          "الاستيراد والتصدير والزمن: bring in FROM / send out TO، وبعد Once / As soon as نستخدم المضارع البسيط بدون will.",
+          "حرف الجر + -ing: نستخدم Before / After + الفعل مع ing، و is/are used FOR + الفعل مع ing.",
+          "تمييز الاختصارات: AMR (روبوت أرضي يتحرك بالحساسات) ≠ RPA (برنامج مكتبي)، و HS Code (تصنيف جمركي) ≠ SaaS.",
+          "توزيع الاختبار النهائي (40 درجة): 20 سؤال اختياري (20د) + 5 قصيرة (10–20 كلمة) + 2 طويلة (30–40 كلمة) للوحدات 8–11 فقط."
+        ]
       },
       "stage1": {
         "blueprintTitle": "R04 — Technical Terminology & formal tone Blueprint",
@@ -12711,44 +12716,62 @@ export const CURRICULUM = {
         "lab": {
           "type": "clinic",
           "title": "Spot-the-Mistake Clinic (R04)",
-          "prompt": "Tap each broken sentence to see the fix:",
+          "prompt": "Tap each sentence to check if it is accurate or needs a fix:",
           "rows": [
             {
-              "label": "Check 5",
-              "text": "Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots so that to reduce worker strain.'",
+              "label": "Check 1",
+              "text": "We buy electronics to China and sell them from local shops.",
               "isError": true,
-              "fix": "Use \"in order to\" instead of \"so that to\"."
+              "fix": "Flip prepositions: \"We buy electronics from China and sell them to local shops.\""
             },
             {
               "label": "Check 2",
-              "text": "Before / After + [V-ing] • is/are used FOR + [V-ing] — e.g. Before exporting, verify weights. A",
+              "text": "Once customs verifies the HS Code, our vans will depart.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Accurate time clause: \"Once + Present Simple\" followed by \"will + V1\"."
             },
             {
               "label": "Check 3",
-              "text": "AMR (floor robot) ≠ RPA (office software) • HS Code ≠ SaaS — e.g. AMRs move boxes on floors, wh",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "The Packing List shows monetary USD prices for customs taxes.",
+              "isError": true,
+              "fix": "Packing List shows weights and carton counts; the Commercial Invoice lists prices."
             },
             {
               "label": "Check 4",
-              "text": "20 MCQs (1pt) + 5 SAQs (10–20w) + 2 LAQs (30–40w) = 40 Marks — e.g. Non-cumulative Units 8–11 o",
+              "text": "Before exporting, verify gross weights and carton counts.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Accurate subjectless phrase: \"Before + V-ing\"."
             },
             {
               "label": "Check 5",
-              "text": "bring in FROM / send out TO • Once [Present], will [V1] — e.g. Once customs verifies the HS cod",
+              "text": "When customs will approve the HS code, our forwarder calls.",
+              "isError": true,
+              "fix": "Remove \"will\" after \"When\": \"When customs approves the HS code, our forwarder calls.\""
+            },
+            {
+              "label": "Check 6",
+              "text": "AMRs move pods on warehouse floors; RPA automates invoices.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Accurate contrast between physical AMR robots and digital RPA software."
+            },
+            {
+              "label": "Check 7",
+              "text": "Drones are used for deliver urgent medical parcels safely.",
+              "isError": true,
+              "fix": "Use verb-ing after \"for\": \"Drones are used for delivering urgent medical parcels.\""
+            },
+            {
+              "label": "Check 8",
+              "text": "A Certificate of Origin proves the country making the goods.",
+              "isError": false,
+              "fix": "Clear definition of Certificate of Origin."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R04 Units 10–11 Revision Check",
-        "brief": "Check trade clauses, preposition + V-ing, and AMR vs. RPA contrasts.",
+        "brief": "Check trade clauses, preposition + V-ing, AMR vs. RPA, and Final Exam pacing.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -12777,19 +12800,46 @@ export const CURRICULUM = {
               "AMRs haul racks; RPA types."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Trade direction: Pick the correct export phrase for Saudi goods.",
+            "opts": [
+              "send out TO foreign markets",
+              "bring in TO foreign markets",
+              "send out FROM foreign hubs."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Packing List role: What does a Packing List verify for customs?",
+            "opts": [
+              "States USD customs duty rate",
+              "Lists weights & box counts.",
+              "Proves country of assembly."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Final paper format: How is the 40-mark non-cumulative Final structured?",
+            "opts": [
+              "Units 1–11 full final review",
+              "30 MCQs, 2 short lines",
+              "20 MCQs, 5 SAQ, 2 LAQ"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You locked trade clauses, V-ing slots, and AMR/RPA distinctions.",
+        "goodOutcome": "6/6 right! You are ready for the Units 8–11 Final Exam.",
         "trapNote": "Check the red box — check Once+Present, After+V-ing, and AMR vs. RPA roles."
       },
       "liveJigsaw": {
         "title": "Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete Summary!)",
-        "mission": "Resolve the live logistics scenario (Grand Finale 2-Minute Oral Mastery Relay (Units 8–11 Complete.",
+        "mission": "Complete the Grand Finale 2-minute oral relay: link Units 10–11 customs docs (HS Code, Origin, Packing List) with smart-hub tech (AMR, RPA, IoT, Cloud SaaS).",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from King Khalid Air Cargo: we use 🟢 trade &.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Before clearing customs, verify the Packing List, HS Code, and Certificate of Origin.",
+          "Once customs clears the cargo, IoT sensors feed our cloud SaaS dashboard.",
+          "AMRs move pallets across the floor, whereas RPA automates billing."
         ],
         "gapSummary": "Best team plan: Review Units 10–11 terms, then finish the 2-min pitch.",
         "roles": [
@@ -12806,15 +12856,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "What software coordinates battery charging and task assignment across fifty warehouse robots?",
             "verifyOptions": [
-              "Paper Visitor Sign-In Book",
-              "Manual Customs Tariff Binder",
-              "Printed Packing List Stamp",
-              "Robot Fleet Management System"
+              "Fleet management system.",
+              "Warehouse dock calendar.",
+              "Customs tariff database.",
+              "Invoice approval portal."
             ],
-            "verifyAns": 3,
-            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطن",
-            "stretchTrap": "AMR (floor robot) ≠ RPA (office software) • HS Code ≠ SaaS — e.g. AMRs move boxes on floors, whereas RPA automates invoice entry.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "verifyAns": 0,
+            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطناعي وروبوتات AMR وإنترنت الأشياء والتوأم الرقمي.",
+            "stretchTrap": "Why must Final Exam students keep track of SAQ (10–20w) and LAQ (30–40w) word counts?",
+            "stretchAns": "Concise active answers inside the target word range hit every grading checkpoint cleanly."
           },
           {
             "key": "role_b",
@@ -12829,13 +12879,13 @@ export const CURRICULUM = {
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
             "verifyPrompt": "What term describes massive streams of GPS, scanner, and weather records analyzed for trends?",
             "verifyOptions": [
+              "Single shift handover.",
               "Supply chain Big Data",
-              "Single Sticky Note memo",
-              "Manual Wheel Chock block",
-              "Empty Cardboard Dunnage pad"
+              "Printed manifest log.",
+              "Manual pallet tally."
             ],
-            "verifyAns": 0,
-            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطن",
+            "verifyAns": 1,
+            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطناعي وروبوتات AMR وإنترنت الأشياء والتوأم الرقمي.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -12849,15 +12899,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What benefit does Cloud Computing offer growing Saudi third-party logistics providers?",
+            "verifyPrompt": "What benefit does Cloud SaaS offer growing Saudi third-party logistics providers?",
             "verifyOptions": [
-              "Heavier wooden warehouse pallets",
-              "Zero need for internet",
-              "On-demand scalable online servers",
-              "Free diesel highway fuel"
+              "Offline server rack rooms",
+              "Fixed annual server caps.",
+              "Scalable online software.",
+              "Manual backup tape drives"
             ],
             "verifyAns": 2,
-            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطن",
+            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطناعي وروبوتات AMR وإنترنت الأشياء والتوأم الرقمي.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -12873,13 +12923,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
             "verifyPrompt": "Why might smaller logistics firms hesitate before installing full robotic warehouse systems?",
             "verifyOptions": [
-              "Robots lower picking speed",
-              "Automation increases human fatigue",
-              "Scanners erase product barcodes",
-              "High upfront installation costs"
+              "Limited dock door height.",
+              "Slow barcode scan speeds.",
+              "Short pallet rack widths.",
+              "High upfront setup costs."
             ],
             "verifyAns": 3,
-            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطن",
+            "arHint": "المراجعة الختامية الشاملة للاختبار النهائي (الوحدات 10–11): الاستيراد والتصدير، التخليص الجمركي ورموز HS، والذكاء الاصطناعي وروبوتات AMR وإنترنت الأشياء والتوأم الرقمي.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -12898,9 +12948,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word end-to-end global smart-logistics summary covering: [1] verifying the Packing List, HS Code, and Certificate of Origin before customs clearance, [2] using IoT sensors and cloud SaaS in transit, and [3] deploying AMRs and RPA once cargo arrives.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Verify Packing List, HS Code & Origin before clearance.",
+          "Use IoT sensors and cloud SaaS during transit.",
+          "Deploy AMRs and RPA once cargo arrives (30–40w)."
         ],
         "keywords": "Packing List + HS Code, Once customs clears, AMR vs. RPA & SaaS, In conclusion + 1st Conditional",
         "modelAnswer": "Before clearing customs, our freight forwarder verifies every Packing List, HS code, and Certificate of Origin. During transit, IoT sensors stream temperatures to cloud SaaS dashboards, and once cargo arrives, AMRs move pallets while RPA automates billing.",
@@ -12908,9 +12958,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses \"Before + V-ing\" and \"once + Present\" cleanly.",
+          "Separates AMR (robot) from RPA (software) accurately.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -13037,55 +13087,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟢 Trade &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 import/export example using \"bring in FROM / send out TO\".",
+          "clue": "Listen for the right preposition paired with source or market."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🔵 Preposition +\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say 1 customs check using \"Before + V-ing\" and \"Once + Present\".",
+          "clue": "Check there is NO \"will\" immediately after \"Once\"."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟠 Acronym Contrast\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Contrast 2 acronyms aloud: AMR vs. RPA, or HS Code vs. Cloud SaaS.",
+          "clue": "State which one is physical/tax vs. digital software."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟣 Final Paper\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Share the 40-mark Final Exam layout (MCQs + SAQs + LAQs).",
+          "clue": "20 MCQs (1pt) + 5 SAQs (10–20w) + 2 LAQs (30–40w), Units 8–11."
         }
       ],
       "halfSentences": [
         [
-          "Choose the STEP-accurate purpose phrase: 'Warehouses deploy...",
-          "...cobots in order to reduce worker strain.'"
+          "Before clearing customs at Jeddah...",
+          "...verify the HS Code and Origin PDF."
         ],
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Once customs clears the container...",
+          "...our Riyadh trucks will depart."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "The Packing List lists carton weights...",
+          "...while the Invoice lists USD prices."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "AMRs haul racks across warehouse floors...",
+          "...whereas RPA automates office billing."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "During transit, IoT sensors stream...",
+          "...live temperatures to cloud SaaS apps."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Our 40-mark Final Exam covers...",
+          "...Units 8–11 only (non-cumulative)."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 R04 example aloud.",
-        "Find someone who knows 2 technical words from R04.",
-        "Find someone who can write a 1-line King Khalid Air Cargo update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain Packing List vs. Commercial Invoice.",
+        "Find someone who can make a line with \"Once customs clears…\".",
+        "Find someone who knows the difference between AMR and RPA.",
+        "Find someone who knows what a Certificate of Origin proves.",
+        "Find someone who can say 1 \"used for + V-ing\" robotics line.",
+        "Find someone who knows the exact word count for Final Exam LAQs."
       ]
     }
   ]
