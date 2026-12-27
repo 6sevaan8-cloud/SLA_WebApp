@@ -9744,44 +9744,59 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "sorter",
-          "title": "Sort It: Present Perfect Since vs. Count vs. Non-Count",
-          "prompt": "Tap the best box for each workplace example:",
+          "title": "Sort It: Present Perfect (Since / For) vs. Count / Non-Count",
+          "prompt": "Tap the best box for each S15 sentence:",
           "bins": [
-            "Present Perfect Since",
+            "Present Perfect (Since / For)",
             "Count vs. Non-Count"
           ],
           "items": [
             {
-              "text": "Waving your hand or nodding your head without speaking is an example of a non-verbal gesture.",
-              "bin": 1,
-              "why": "A gesture is a body, hand, or head movement that communicates meaning without words."
-            },
-            {
-              "text": "Countable plural: many parks, a few buses, several cafés. Non-count: much traffic, a little noi",
-              "bin": 1,
-              "why": "Count vs. Non-Count Nouns"
-            },
-            {
-              "text": "State 1 clear strength, then contrast smoothly: 'On the other hand, parking is tight near downt",
+              "text": "Riyadh has built six new metro lines since 2020.",
               "bin": 0,
-              "why": "Balanced Pros & Cons"
+              "why": "'Since 2020' connects a past start point to now using Present Perfect."
             },
             {
-              "text": "Finish every review with 'Overall, I recommend...' so the reader knows who will enjoy the place",
+              "text": "There are several clean metro stations near the district.",
               "bin": 1,
-              "why": "Clear Final Verdict"
+              "why": "'Several' modifies plural countable nouns like 'stations'."
             },
             {
-              "text": "Connect past to now: 'Riyadh has built six metro lines since 2020' / 'We have worked here for t",
+              "text": "Jeddah has improved its waterfront walking path since 2021.",
               "bin": 0,
-              "why": "Present Perfect Since / For"
+              "why": "Past-to-present change with 'since 2021' uses 'has improved'."
+            },
+            {
+              "text": "There is very little street noise in the car-free zone.",
+              "bin": 1,
+              "why": "'Noise' is uncountable, so it pairs with 'little' (never 'few')."
+            },
+            {
+              "text": "Dammam Port has operated automated cranes for five years.",
+              "bin": 0,
+              "why": "'For five years' marks a total length of time continuing to now."
+            },
+            {
+              "text": "We received useful travel information before our trip.",
+              "bin": 1,
+              "why": "'Information' is non-count and never takes '-s' or 'many'."
+            },
+            {
+              "text": "Our team has been comparing Saudi city maps all morning.",
+              "bin": 0,
+              "why": "'Have been + V-ing' describes ongoing recent work up to now."
+            },
+            {
+              "text": "City planners planted many shaded trees along the track.",
+              "bin": 1,
+              "why": "'Trees' is plural countable, so it takes 'many' (never 'much')."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S15 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 city transformation & review checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -9810,14 +9825,41 @@ export const CURRICULUM = {
               "As a clear result,"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Dammam Port has operated modern cranes ________ five years now.",
+            "opts": [
+              "from",
+              "since",
+              "for"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Which closing phrase clearly starts a final balanced review verdict?",
+            "opts": [
+              "Overall, it is great.",
+              "First, I saw a park.",
+              "Finally, go home now."
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Which sentence uses a non-count noun accurately?",
+            "opts": [
+              "New lanes cut many traffic.",
+              "New lanes cut much traffic.",
+              "New lanes cut two traffics."
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Your city update brief is sharp for Dammam Port.",
-        "trapNote": "Re-check present perfect with 'since' and balanced contrast linkers."
+        "goodOutcome": "6/6 right! Present Perfect, quantifiers, contrast linkers & verdicts are sharp for Dammam Port.",
+        "trapNote": "Re-check present perfect with 'since/for', count vs non-count nouns, and balanced contrast linkers."
       },
       "liveJigsaw": {
         "title": "Saudi City Transformation & Visitor Recommendation Brief",
-        "mission": "Partner A shares 2 new city improvements using Present Perfect + quantifiers; Partner B.",
+        "mission": "Partner A shares 2 city improvements using Present Perfect + quantifiers; Partner B asks about traffic and agrees on a balanced plan.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about present perfect since?",
@@ -9836,7 +9878,7 @@ export const CURRICULUM = {
               "There are many local cafés and very little noise in the evening walking zones.",
               "One small drawback: rush-hour highway traffic is still busy between 4:00 PM and 6:00 PM."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Since 2022, our city has opened many parks and clean metro stations.",
             "verifyPrompt": "Jeddah Islamic Port has operated modern automated cranes ________ nearly five years now.",
             "verifyOptions": [
               "for",
@@ -9846,8 +9888,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — معمل تطور المدن السعودية والمراجعة المتوازنة (الوحدتان 5 و 6)",
-            "stretchTrap": "State 1 clear strength, then contrast smoothly: 'On the other hand, parking is tight near downtown.'",
-            "stretchAns": "Accommodation means a place where travelers stay overnight."
+            "stretchTrap": "Fix this city update: 'Jeddah improves its waterfront walking path since 2021.'",
+            "stretchAns": "'Since 2021' requires Present Perfect: 'Jeddah has improved its waterfront walking path since 2021.'"
           },
           {
             "key": "role_b",
@@ -9859,7 +9901,7 @@ export const CURRICULUM = {
               "You need to ask about public transport, walking safety, and one honest drawback to plan around.",
               "You want to write a short balanced recommendation for your visiting colleagues."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "What has changed since 2022? Overall, would you recommend the metro?",
             "verifyPrompt": "Which sentence correctly treats a non-count urban noun in a city progress report?",
             "verifyOptions": [
               "New lanes cut many traffic.",
@@ -10078,8 +10120,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Count vs. Non-Count\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Dammam Port using \"Balanced Pros &\".",
-          "clue": "Answer in 2 clear sentences using \"Balanced Pros &\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Dammam Port using \"Balanced Pros & Cons\".",
+          "clue": "Answer in 2 clear sentences using \"Balanced Pros & Cons\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Dammam Port using \"Clear Final Verdict\".",
@@ -10088,28 +10130,28 @@ export const CURRICULUM = {
       ],
       "halfSentences": [
         [
-          "Our quality team has already completed three...",
-          "...safety audits at the warehouse this month."
+          "Since 2022, Riyadh has opened several...",
+          "...modern metro lines and shaded parks."
         ],
         [
-          "Nadia's eyes look red because she has...",
-          "...been checking shipping tables since seven o'clock."
+          "Jeddah has improved its wide waterfront...",
+          "...walking path over the past few years."
         ],
         [
-          "Could you please tell me...",
-          "...what time the morning shift starts?"
+          "There are many local cafés and very...",
+          "...little noise in the car-free zones."
         ],
         [
-          "Every driver inside the warehouse...",
-          "...must wear a safety helmet."
+          "Parks are peaceful; on the other hand,...",
+          "...parking fills fast near downtown."
         ],
         [
-          "Our Riyadh team has already...",
-          "...checked all twenty cargo boxes."
+          "Dammam Port has operated modern cranes...",
+          "...for nearly five years now."
         ],
         [
-          "Do you know where...",
-          "...the new training room is located?"
+          "Overall, I strongly recommend riding...",
+          "...the clean new metro during workdays."
         ]
       ],
       "bingoPrompts": [
