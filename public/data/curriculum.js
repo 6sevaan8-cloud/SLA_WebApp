@@ -1,3 +1,4 @@
+// Auto-cleaned SLA Curriculum
 export const CURRICULUM = {
   "courseCode": "AIS215",
   "courseName": "AIS215 — AI & Automation in Supply Chains",
@@ -2145,7 +2146,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "Test 100 Cold Medicine Trucks (Jeddah → Riyadh)",
-        "brief": "Pick the 3 right IoT parts so medicine stays cool at 2–4°C all the way to Riyadh.",
+        "brief": "Pick the 6 right IoT parts and rules so medicine stays cool at 2–4°C all the way to Riyadh.",
         "baselineLabel": "Old Paper Log: 5 hours late • 18 boxes spoiled",
         "controls": [
           {
@@ -2174,9 +2175,36 @@ export const CURRICULUM = {
               "Pause GPS pings overnight"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Dock Scanning",
+            "opts": [
+              "Handwritten pallet tally",
+              "RFID dock gate reader",
+              "Single paper checklist"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Predictive Maintenance",
+            "opts": [
+              "Wait for belt breakdown",
+              "Mute odd shake warnings",
+              "Fix early shake alerts"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Tags Without Network",
+            "opts": [
+              "Zero live manager alerts",
+              "Instant live cloud syncs",
+              "Automatic SMS heat pings"
+            ],
+            "best": 0
           }
         ],
-        "trapNote": "Watch out: One city SIM loses signal near Taif, and locking brakes on a highway is unsafe!",
+        "trapNote": "Watch out: One city SIM loses signal near Taif, and tags alone send zero alerts without a network!",
         "goodOutcome": "99 of 100 trucks stay cool at 2–4°C! One warm truck is fixed in 2 minutes (+80,000 SAR saved)."
       },
       "liveJigsaw": {
@@ -2184,9 +2212,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch 4 boxes on blank paper: [1 Sensor] → [2 Network] → [3 Alert Rule] → [4 Human Action].",
         "phrases": [
-          "Our biggest headache on the road is [state your specific workplace choice].",
-          "With zero coding, the right IoT part for that step is [state your specific workplace choice].",
-          "When the alert fires above 4°C, the driver or supervisor should [state your specific workplace choice]."
+          "Our biggest headache on the road is ___.",
+          "With zero coding, the right IoT part for that step is ___.",
+          "When the alert fires above 4°C, the driver or supervisor should ___."
         ],
         "gapSummary": "Paired cold-truck sensors + roaming eSIM + 4°C alert app so the driver fixes cooling hours before spoilage.",
         "resolutionPoints": [
@@ -2288,48 +2316,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Which three parts are required for a working IoT system in a supply chain?",
+          "stem": "Which three parts make a working IoT system in a supply chain?",
           "options": [
-            "Separate department Excel data silos",
-            "Sensors, networks, and analytics apps",
-            "Skipping manager human review checks",
-            "Reactive fixes after machine failure"
+            "Spreadsheets, emails, and PDFs",
+            "Sensors, networks, and cloud apps",
+            "Servers, cables, and local drives",
+            "Barcodes, clipboards, and ledgers"
           ],
           "ans": 1,
-          "rationale": "IoT needs devices to gather data, networks to send it, and apps to analyze it."
+          "rationale": "IoT links field sensors to networks and analytics apps so teams act on live alerts."
         },
         {
-          "stem": "Why do cross-border refrigerated trucks use eSIMs inside their IoT trackers?",
+          "stem": "Why do cross-border cold trucks use eSIMs in their IoT trackers?",
           "options": [
-            "To cool fresh fruit without power",
-            "Manual checks on fast pack lines",
-            "To switch mobile networks across borders",
-            "To replace human truck drivers completely"
+            "To print port permits onboard",
+            "To replace route tracking maps",
+            "To switch carrier signals live",
+            "To chill fresh pallet loads fast"
           ],
           "ans": 2,
-          "rationale": "An eSIM switches mobile networks automatically across borders so live alerts never drop."
+          "rationale": "An eSIM swaps mobile networks across borders automatically so live temperature alerts never drop."
         },
         {
-          "stem": "A sensor on a packing belt feels strange shaking four days early, so mechanics fix it during a quiet break. What is this?",
+          "stem": "A belt sensor detects odd shaking four days early, so crews fix it during a quiet break. What is this?",
           "options": [
-            "Slow manual stock counting",
-            "Late emergency towing service",
-            "Random worker shift swapping",
-            "Early predictive maintenance care"
+            "Reactive breakdown servicing",
+            "Late emergency belt repair",
+            "Fixed monthly service checks",
+            "Early predictive maintenance"
           ],
           "ans": 3,
-          "rationale": "Predictive maintenance fixes worn parts early using sensor warnings before breakdowns stop work."
+          "rationale": "Predictive maintenance uses early sensor warnings to fix worn parts before sudden stops happen."
         },
         {
-          "stem": "A depot puts 400 RFID tags on pallets, but buys no reader network and no software screen. What happens?",
+          "stem": "A depot puts 400 RFID tags on pallets but buys no reader network or alert screen. What happens?",
           "options": [
-            "Managers still get zero live alerts",
-            "Manual checks on fast pack lines",
-            "Unstructured voice notes and photos",
-            "Static variables holding one number"
+            "Managers get zero live alerts",
+            "Tags upload stock via Bluetooth",
+            "Forklifts pick doors by radio",
+            "Screens refresh live in cloud"
           ],
           "ans": 0,
-          "rationale": "Without connectivity and analytics software, tags alone cannot send useful warnings to managers."
+          "rationale": "Tags alone cannot warn staff without reader connectivity and analytics software."
         }
       ],
       "deliverable": {
@@ -2505,7 +2533,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slides 22–23",
         "ARENA": "Slides 24–26"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Name the 3 parts every working IoT system needs on a cold truck.",
+          "clue": "Listen for: smart sensor + live network + alert app."
+        },
+        {
+          "q": "Explain why cross-border medicine trucks use a roaming eSIM.",
+          "clue": "Check they mention switching mobile networks automatically."
+        },
+        {
+          "q": "Give 1 example of predictive maintenance inside a Saudi depot.",
+          "clue": "Listen for catching odd shaking or heat early before breakdown."
+        },
+        {
+          "q": "Explain why 400 RFID tags alone fail without a reader network.",
+          "clue": "Tags cannot send live alerts without connectivity and software."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Smart IoT sensors measure...",
+          "...live cabin temperature, vibration, and GPS."
+        ],
+        [
+          "A roaming eSIM automatically...",
+          "...switches carrier signals across desert borders."
+        ],
+        [
+          "The cloud analytics app sends...",
+          "...an instant red alert above 4°C."
+        ],
+        [
+          "An RFID dock gate scans...",
+          "...40 moving cartons in two seconds."
+        ],
+        [
+          "Predictive maintenance catches...",
+          "...early motor vibration before sudden stops."
+        ],
+        [
+          "Buying tags without a network...",
+          "...gives managers zero live warning alerts."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can name all 3 parts of a working IoT system.",
+        "Find someone who knows what a roaming eSIM does on highways.",
+        "Find someone who can explain RFID vs. hand barcode scanning.",
+        "Find someone who can give 1 predictive maintenance example.",
+        "Find someone who knows why medicine must stay below 4°C.",
+        "Find someone who knows what happens to tags with no network."
+      ]
     },
     {
       "index": 2,
