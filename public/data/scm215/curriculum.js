@@ -3596,7 +3596,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 36–41) • CLO 1.1",
       "title": "Supply Chains in the Global Economy & Trade Flows",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3662,10 +3662,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "التجارة العالمية تربط المصانع في دول مختلفة لأن كل دولة تتميز بموارد أو تكلفة أو مهارة خاصة.",
         "points": [
-          "الدول تصدّر ما تتفوق فيه وتستورد ما تحتاجه (الميزة التنافسية).",
-          "الترابط الاقتصادي يعني أن أزمة في مصنع بعيد قد تؤخر السوق المحلي.",
-          "الممرات البحرية (مثل البحر الأحمر وقناة السويس) شرايين التجارة العالمية."
-        ]
+          "الدول تصدّر ما تتفوق فيه وتستورد ما تحتاجه؛ السعودية تصدّر البتروكيماويات والتمور وتستورد السيارات والأجهزة.",
+          "الممرات البحرية الضيقة (السويس، باب المندب، ملقا، هرمز) شرايين التجارة وأي إغلاق يؤخر العالم كله.",
+          "الترابط الاقتصادي يعني أن تأخر معدن أو رقاقة في دولة بعيدة يوقف خطوط الإنتاج في الرياض وجدة.",
+          "التقريب الإقليمي (Nearshoring) ومخزون الأمان يحميان السلسلة عند إغلاق الممرات البحرية."
+        ],
+        "activityTip": "في نشاط خريطة الترابط العالمي: ارسم 3 دول متصلة وحدد خطراً بحرياً واحداً وحلاً بديلاً قريباً."
       },
       "stage1": {
         "blueprintTitle": "L05 Key Lesson Points",
@@ -3757,9 +3759,36 @@ export const CURRICULUM = {
               "Raise order size from the same vendor"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Sea Chokepoint Vulnerability",
+            "opts": [
+              "Blocked lane delays global cargo.",
+              "Blocked lane lowers freight rates.",
+              "Blocked lane speeds port clearance."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Saudi Export Specialization",
+            "opts": [
+              "Tropical cocoa and raw rubber.",
+              "Petrochemicals, oil, and dates.",
+              "Cold-climate timber and pulp."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Benefit of Regional Nearshoring",
+            "opts": [
+              "Raises reliance on far canals.",
+              "Doubles ocean transit lead time.",
+              "Cuts lane risk and lead time."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Critical lines stayed running while regional dual-sourcing lowered future global exposure!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Global efficiency saves pennies in calm years but exposes single-source chains in global shocks!"
       },
       "liveJigsaw": {
@@ -3767,9 +3796,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 country links to show how one small halt slows Riyadh retail.",
         "paperGoal": "Draw 4-country map showing Chokepoint + Backup.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, this global bottleneck hits our lane by...",
+          "Let us compare the distant delay with our local stock.",
+          "So our best backup plan blends regional supply and buffers."
         ],
         "gapSummary": "Combine 4 country links to show how one small halt slows Riyadh retail.",
         "roles": [
@@ -3791,8 +3820,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الترابط الاقتصادي ينقل التأخير بين الدول.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does a 2-week mine delay affect chip plants thousands of miles away?",
+            "stretchAns": "Tight interdependence pushes every upstream shortage directly downstream across countries."
           },
           {
             "key": "B",
@@ -3812,8 +3841,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "إغلاق الممرات يرفع الزمن وتكلفة الشحن.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do ships detouring around Africa raise both lead time and freight rates?",
+            "stretchAns": "Longer voyages burn extra fuel, tie up ships, and shrink available container capacity."
           },
           {
             "key": "C",
@@ -3854,14 +3883,14 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "التنويع الإقليمي ومخزون الأمان يحميان السلسلة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should firms add a regional backup instead of quitting global sourcing completely?",
+            "stretchAns": "Dual sourcing keeps low global costs during calm times while protecting supply during shocks."
           }
         ],
         "twist": "⚡ LIVE UPDATE: KSA industrial incentive lowers land cost for local assembly — boosting resilience!",
         "decisions": [
           "Buy 100% from one distant plant to hold low unit prices.",
-          "Map global links, fly urgent parts, and add local backups.",
+          "Map global links, fly urgent SKUs, and add local hubs.",
           "Stop overseas buying and rely only on small local stocks."
         ],
         "bestDecision": 1
@@ -3882,7 +3911,7 @@ export const CURRICULUM = {
           "Adds 1 practical resilience/local backup fix."
         ],
         "keywords": "global trade, interdependence, chokepoint, nearshoring, backup",
-        "modelAnswer": "Phone example: minerals (Africa) → chips (Taiwan) → assembly (Asia) → Red Sea → Jeddah. Chokepoint risk: canal delay (+12 days). Fix: safety stock + regional warehouse hub.",
+        "modelAnswer": "A smartphone links African minerals, Taiwan chips, and Asian assembly before sailing through the Red Sea to Jeddah. A Suez or Bab al-Mandab chokepoint adds twelve days, so safety stock and Gulf nearshoring protect shelves.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -4055,7 +4084,19 @@ export const CURRICULUM = {
       "mixerPrompts": [
         {
           "q": "Check the label on 1 item you own — where was it made?",
-          "clue": "Guess how it reached Saudi Arabia."
+          "clue": "Trace how it reached Saudi Arabia."
+        },
+        {
+          "q": "Name 1 global sea chokepoint and what happens if it closes.",
+          "clue": "Mention Suez, Bab al-Mandab, Malacca, or Hormuz."
+        },
+        {
+          "q": "Give 1 Saudi export and 1 item KSA usually imports.",
+          "clue": "Explain why each country specializes."
+        },
+        {
+          "q": "Why are more firms adding Gulf or local backup factories today?",
+          "clue": "Use the word 'nearshoring' in your answer."
         }
       ],
       "halfSentences": [
@@ -4066,13 +4107,31 @@ export const CURRICULUM = {
         [
           "Nearshoring reduces global risk by...",
           "...bringing key supply closer to final markets."
+        ],
+        [
+          "Bab al-Mandab and Suez Canal...",
+          "...carry vital Europe–Asia ships past the Red Sea."
+        ],
+        [
+          "Saudi Arabia specializes in exporting...",
+          "...petrochemicals, oil products, and dates."
+        ],
+        [
+          "Single-country distant sourcing...",
+          "...leaves zero backup when sea lanes close down."
+        ],
+        [
+          "Flying only top 5% urgent parts...",
+          "...keeps factories running during long sea delays."
         ]
       ],
       "bingoPrompts": [
-        "Define Interdependence.",
-        "Name 1 sea chokepoint.",
-        "Define Nearshoring.",
-        "Name 1 KSA export."
+        "Find someone who can define interdependence.",
+        "Find someone who can name 1 global sea chokepoint.",
+        "Find someone who can explain nearshoring clearly.",
+        "Find someone who can name 2 Saudi exports.",
+        "Find someone who checked a 'Made in...' label today.",
+        "Find someone who knows which sea borders Jeddah Port."
       ]
     },
     {
