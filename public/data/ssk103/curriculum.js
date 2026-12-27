@@ -7800,7 +7800,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام العمل السعودي، القيادة والأمان النفسي، مراحل تاكمان، ومهارة كتابة فقرة من 30 إلى 40 كلمة.",
-        "points": []
+        "points": [
+          "مراجعة عمودي نظام العمل السعودي: صاحب العمل يضمن العقد والأجر في موعده والسلامة، والموظف يلتزم بالأمانة وحفظ السرية واستخدام الأصول للعمل فقط.",
+          "علاج تعثّر الفريق: الأمان النفسي يزيل الخوف من الإبلاغ، والأدوار الواضحة تقضي على التكاسل الجماعي (رينجلمان).",
+          "التغذية الراجعة البنّاءة: النقد العلني يدمر الثقة؛ التوجيه الخاص السريع والمرتبط بسلوك محدد يسرّع انتقال الفريق إلى مرحلة التنظيم (Norming).",
+          "تنظيم وقت الاختبار النصفي (90 دقيقة): راقب الوقت حتى لا تضيع وقتاً طويلاً في أسئلة الاختيار من متعدد على حساب فقرات 30–40 كلمة."
+        ],
+        "activityTip": "في المراجعة النهائية قبل الاختبار النصفي (60 دقيقة): ابدأ بالاستماع وبطاقات صح/خطأ في الخطوة 1، ثم أكمل 6 أسئلة للوحدتين 3 و4 في الخطوة 2، وتدرّب على دور الممتحِن والمتدرّب في الخطوة 3، واكتب الملاحظة التطبيقية في الخطوة 4، ثم شارك في المسابقة."
       },
       "stage1": {
         "blueprintTitle": "R02 Key Ideas Blueprint",
@@ -7828,29 +7834,34 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace tip:",
           "cards": [
             {
-              "claim": "In R02, the best move is: \"Use company resources diligently for legitimate duties.\"",
+              "claim": "Under Saudi Labor Law, written contracts, timely pay, and safe gear are core employer duties.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the R02 lesson rule."
+              "why": "FACT: Employers must honor clear contracts, pay on schedule, and protect worker safety."
             },
             {
-              "claim": "In R02, the best move is: \"A physical barrier requiring quieter headset speakers.\"",
+              "claim": "Accepting a vendor gift is harmless if you still try to score the freight tender fairly.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"An ethical dilemma requiring structured principled reasoning.\". Correct answer matches the R02 lesson rule."
+              "why": "MYTH: Even the appearance of favoritism creates a conflict of interest and breaks trust."
             },
             {
-              "claim": "In R02, the best move is: \"Disclose the tie immediately and step aside.\"",
+              "claim": "Giving each worker a named lane and deadline stops Ringelmann loafing on busy shifts.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the R02 lesson rule."
+              "why": "FACT: Clear individual ownership cures anonymity and boosts pride and speed."
             },
             {
-              "claim": "In R02, the best move is: \"Avoidance created through postponed conflict discussions.\"",
+              "claim": "Scolding a struggling clerk publicly speeds up the team's move from Storming to Norming.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Strong teamwork created through aligned collaborative team effort.\". Correct answer matches the R02 lesson rule."
+              "why": "MYTH: Public criticism destroys safe-to-speak trust; private coaching speeds Norming."
             },
             {
-              "claim": "In R02, the best move is: \"Integrity by modeling fairness and core values.\"",
+              "claim": "Balanced team KPIs track both hard output numbers and qualitative trust or morale scores.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the R02 lesson rule."
+              "why": "FACT: Tracking people health alongside dispatch numbers prevents quiet burnout."
+            },
+            {
+              "claim": "If a boss delays overtime clarity, leaking private client logs is an acceptable protest.",
+              "isFact": false,
+              "why": "MYTH: Retaliation breaks confidentiality law; report facts through official HR channels."
             }
           ]
         }
@@ -7861,34 +7872,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+            "label": "1. Which pair balances employer and employee ethical duties under Saudi Labor Law?",
             "opts": [
-              "Use company resources diligently.",
-              "Run a private side business using office printers.",
-              "Leave shift posts early whenever supervisors travel."
+              "Safe gear given; tools cared for.",
+              "Extra hours forced; safety skipped.",
+              "Vague pay terms; side van trips."
             ],
             "best": 0
           },
           {
-            "label": "2. What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
+            "label": "2. A bidding vendor offers a gift and asks for rival freight rates. What must you do?",
             "opts": [
-              "A physical barrier requiring quieter headset speakers.",
-              "An ethical dilemma.",
-              "A Gantt dependency requiring updated bar dates."
+              "Send rough hints to stay friendly.",
+              "Decline gift and report the offer.",
+              "Keep the gift and score solo."
             ],
             "best": 1
           },
           {
-            "label": "3. While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
+            "label": "3. Eight workers share one vague task, loaf, and hide small errors. Which fix solves both?",
             "opts": [
-              "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone.",
-              "Disclose the tie immediately and step aside."
+              "Ignore errors till monthly audits.",
+              "Cut breaks and add stricter fines.",
+              "Name owners and invite risk flags."
             ],
             "best": 2
+          },
+          {
+            "label": "4. After Week-2 debates, a team sets shared ground rules and trust rises. Which shift happened?",
+            "opts": [
+              "Dropping from Performing to Forming.",
+              "Moving from Storming to Norming.",
+              "Skipping straight past key rules."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which coaching move follows the Golden Rules of constructive workplace feedback?",
+            "opts": [
+              "Shouting inside the loading yard.",
+              "Waiting till next year's review.",
+              "Private talk on clear behavior."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Why should leaders track on-time dispatch alongside safe-to-speak survey scores?",
+            "opts": [
+              "To pair output with team health.",
+              "To add extra weekly paper forms.",
+              "To hide slow dock times easily."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -7915,13 +7953,13 @@ export const CURRICULUM = {
             "spokenStarter": "Case One: a vendor offers a gift for prices. What do you do?",
             "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
             "verifyOptions": [
-              "Run a private side business using office printers.",
-              "Use company resources diligently for legitimate duties.",
-              "Leave shift posts early whenever supervisors travel.",
-              "Share internal security codes with former staff."
+              "Run side errands with office gear.",
+              "Use firm assets strictly for work.",
+              "Leave shift posts early each week.",
+              "Share gate codes with past staff."
             ],
             "verifyAns": 1,
-            "arHint": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام ا",
+            "arHint": "دور الممتحِن (أ): اطرح على زميلك حالتين: (1) مورد يقدم هدية ويطلب أسعار المنافسين، (2) فريق من 8 أفراد يتكاسل ويخفي الأخطاء.",
             "stretchTrap": "What mistake happens if teams skip Midterm Revision 2: Saudi Work Ethics, Leadership, Teams & 30–40W Clinic?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -7938,13 +7976,13 @@ export const CURRICULUM = {
             "spokenStarter": "Now put Tuckman's four team stages in the right order.",
             "verifyPrompt": "What term describes a situation where an employee must choose between two competing moral duties with no easy answer?",
             "verifyOptions": [
-              "A physical barrier requiring quieter headset speakers.",
-              "A Gantt dependency requiring updated bar dates.",
-              "A Pomodoro sprint requiring five-minute rest.",
-              "An ethical dilemma requiring structured principled reasoning."
+              "A physical wall at the main gate.",
+              "A Gantt bar needing new dates.",
+              "A break timer set for ten mins.",
+              "An ethical dilemma at work today."
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام ا",
+            "arHint": "دور المتدرب (ب): حلّ الحالتين بوضوح، ثم اختبر زميلك في ترتيب مراحل تاكمان الأربع وقواعد التغذية الراجعة الخاصة.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -7961,13 +7999,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "While reviewing freight bids, Noura discovers her brother owns one bidding firm. What is Noura's ethical move?",
             "verifyOptions": [
-              "Delete competing bids from the shared folder.",
-              "Score her brother highest without telling anyone.",
-              "Disclose the tie immediately and step aside.",
-              "Tell her brother rival prices before Friday."
+              "Delete other bids from folders.",
+              "Score her cousin first quietly.",
+              "Declare the tie and step aside.",
+              "Send rival prices to her cousin."
             ],
             "verifyAns": 2,
-            "arHint": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام ا",
+            "arHint": "دور المراجع: تأكد أن كل إجابة تستخدم القاعدة الصحيحة من الوحدتين 3 أو 4، وساعد زميلك بلطف على توضيح أي عبارة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -7984,13 +8022,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which idea shows a team getting better results together than working alone?",
             "verifyOptions": [
-              "Avoiding talks so small problems stay hidden.",
-              "First-number bias that shapes early choices.",
-              "Less effort when group roles stay unclear.",
-              "Strong teamwork where staff lift each other."
+              "Silence hiding small dock errors.",
+              "Bias tied to first rough guesses.",
+              "Low effort from unclear team jobs.",
+              "Synergy lifting total team output."
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة نصف الفصل الثانية تغطي الوحدتين 3 و4: أخلاقيات العمل الإيجابية مقابل السلبية، واجبات صاحب العمل والموظف في نظام ا",
+            "arHint": "دور قائد الفريق: حافظ على سرعة المراجعة ووضوحها لمدة 3 دقائق، واختر مع الفريق 3 جمل مراجعة متفق عليها لكتابتها.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -8013,7 +8051,7 @@ export const CURRICULUM = {
             "Skipped safety boots during urgent peak-season nights."
           ],
           "ans": 2,
-          "rationale": "Saudi Labor Law and ethical leadership require honored contracts, timely wages, safety, and fairity."
+          "rationale": "Saudi Labor Law and ethical leadership require honored contracts, timely wages, safety, and fairness."
         },
         {
           "stem": "While preparing an urgent freight tender, Analyst Reem realizes an old classmate manages one competing vendor and just messaged asking for rival rates. What must Reem do?",
@@ -8054,9 +8092,9 @@ export const CURRICULUM = {
         "prompt": "In a new seven-person Riyadh customs team, two members argue during Storming, one procrastinates on manifests, and the supervisor criticizes people publicly. Write a 30–40 word leadership turnaround covering: (1) guiding Storming to Norming, (2) private SMART ownership, and (3) safe-to-speak trust.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Guides Storming into shared Norming rules",
+          "2. Private behavior coaching + SMART ownership",
+          "3. Builds safe-to-speak trust & follow-up trust"
         ],
         "keywords": "Conflict of interest..., Safe-to-speak trust..., Named solo roles..., Privately on behavior...",
         "modelAnswer": "Clarify individual duties and agree on shared rules to guide the team from Storming into Norming. Coach the delaying clerk privately using specific daily SMART manifest targets. Replace public criticism with respectful two-way dialogue that protects safe-to-speak trust.",
@@ -8064,9 +8102,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I clarify duties and shared rules to guide Storming into Norming?",
+          "Did I coach the delaying clerk privately with daily SMART targets?",
+          "Did I replace public criticism with safe-to-speak trust in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -8087,7 +8125,7 @@ export const CURRICULUM = {
           "id": "R02_Q2",
           "q": "Under Saudi Labor Law standards, which pair balances employer and employee ethical duties properly?",
           "options": [
-            "Safe gear provided; tools cared for.",
+            "Safe gear given; tools cared for.",
             "Extra hours forced; safety skipped.",
             "Private bids hidden; errors silent.",
             "Vague pay terms; side van trips."
@@ -8101,7 +8139,7 @@ export const CURRICULUM = {
           "options": [
             "Daily attendance and early arrival.",
             "Keeping pay slip data private.",
-            "Openly sharing family tie conflicts.",
+            "Openly sharing family conflicts.",
             "Digital tone in vendor emails."
           ],
           "ans": 2,
@@ -8126,7 +8164,7 @@ export const CURRICULUM = {
             "Cut weekly meetings shorter.",
             "Add stricter brief dress rules.",
             "Shift feedback to annual forms.",
-            "Build safe-to-speak team habits."
+            "Build open trust on teams."
           ],
           "ans": 3,
           "rationale": "Safe-to-speak trust grows when leaders welcome early questions instead of punishing honest guesses."
@@ -8177,47 +8215,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Give 1 employer duty and 1 employee duty under Saudi Labor Law.",
+          "clue": "Link both to a real shift situation at NEOM Talent Hub."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Put Tuckman's 4 stages in order and describe what a leader does in Storming.",
+          "clue": "Use: Forming → Storming → Norming → Performing."
         },
         {
-          "q": "Act out a quick 20s NEOM Talent Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20s private coaching fix for a clerk who procrastinates on manifests.",
+          "clue": "Praise 1 strength, give 1 daily SMART step, keep it private."
         },
         {
-          "q": "Share 1 habit from Midterm Revision 2: Saudi Work you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 Units 3–4 topic from R02 you want to double-check before the Midterm.",
+          "clue": "Ask your partner to quiz you with 1 quick 20-second question!"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Under Saudi Labor Law, employers owe...",
+          "...written contracts, timely pay, and safe gear."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "When a vendor offers a gift before bidding...",
+          "...refuse politely and report the conflict."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "To defeat Ringelmann loafing on a shift...",
+          "...give every worker a named lane and target."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When a team hits early Storming clashes...",
+          "...set clear shared rules to reach Norming."
+        ],
+        [
+          "When delivering corrective feedback...",
+          "...speak privately and focus on clear behavior."
+        ],
+        [
+          "To avoid quiet burnout on high-output teams...",
+          "...pair dispatch numbers with trust and morale KPIs."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from R02.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name 2 employer + 2 employee Saudi Labor Law duties.",
+        "Find someone who knows how to handle a vendor gift offer.",
+        "Find someone who can explain the Ringelmann effect in 1 sentence.",
+        "Find someone who can put Tuckman's 4 stages in order.",
+        "Find someone who can turn public blame into private coaching.",
+        "Find someone who can name 1 hard KPI and 1 people KPI."
       ]
     },
     {
