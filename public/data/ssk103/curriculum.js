@@ -3561,7 +3561,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "الموقف الإيجابي ينتقل بسرعة إلى الفريق ويرفع الروح المعنوية (العدوى العاطفية). في العروض التقديمية، استخدم شرائح بسيطة ووقفة واثقة وتواصلاً بصرياً واضحاً لإيصال فكرتك بقوة واحترام.",
-        "points": []
+        "points": [
+          "الموقف والعدوى العاطفية: الفريق يلتقط نبرة القائد ومزاجه بسرعة؛ فالهدوء والتركيز على الحلول يرفعان الثقة والإنتاجية.",
+          "هيكل العرض من 3 أجزاء: ابدأ بخطّاف قوي (رقم أو قصة قصيرة)، واعرض 3 نقاط واضحة، واختم بطلب محدد وتاريخ.",
+          "فكرة واحدة + شكل بصري واحد: تجنّب الشرائح المزدحمة بالنص لأن الدماغ لا يستطيع قراءة فقرات طويلة والاستماع في الوقت نفسه.",
+          "الصوت والقصص والتفاعل: نوّع نبرة صوتك، وخذ وقفة ثانية بعد الأرقام المهمة، واستخدم تشبيهًا يوميًا وسؤالًا للجمهور."
+        ],
+        "activityTip": "إذا سألك عميل عن رقم لا تعرفه تمامًا أثناء العرض، لا تخمّن؛ قل بصدق إنك ستتحقق منه وترد بموعد محدد."
       },
       "stage1": {
         "blueprintTitle": "L04 Key Ideas Blueprint",
@@ -3589,29 +3595,29 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace tip:",
           "cards": [
             {
-              "claim": "In L04, the best move is: \"Compromising to reach a quick middle ground.\"",
+              "claim": "A leader who sighs and complains all morning lowers the energy of the entire shift crew.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L04 lesson rule."
+              "why": "FACT: Emotions spread rapidly through teams (emotional contagion), especially from supervisors."
             },
             {
-              "claim": "In L04, the best move is: \"Competing to enforce personal taste over peers.\"",
+              "claim": "Putting 180 words of tiny text on one slide helps busy managers understand your pitch faster.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Accommodating to preserve goodwill on small matters.\". Correct answer matches the L04 lesson rule."
+              "why": "MYTH: Crowded slides overload attention; use one clear point and one clean visual chart instead."
             },
             {
-              "claim": "In L04, the best move is: \"Competing with decisive authority for urgent safety.\"",
+              "claim": "Pausing for two seconds after a key SAR savings number helps listeners absorb the result.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L04 lesson rule."
+              "why": "FACT: Strategic pauses spotlight important facts and give the audience time to process them."
             },
             {
-              "claim": "In L04, the best move is: \"Stereotyping to judge drivers before hearing facts.\"",
+              "claim": "If a client asks a tariff question you do not know, guess a rough figure to sound confident.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Paraphrasing to confirm accurate active listening.\". Correct answer matches the L04 lesson rule."
+              "why": "MYTH: Guessing damages trust; admit it honestly and promise a timed follow-up reply."
             },
             {
-              "claim": "In L04, the best move is: \"The contagious nature of workplace attitudes.\"",
-              "isFact": true,
-              "why": "FACT: Correct answer matches the L04 lesson rule."
+              "claim": "Reading your slide word-for-word while facing the projector builds strong eye contact.",
+              "isFact": false,
+              "why": "MYTH: Facing the screen disconnects you from the room; speak to your audience with calm posture."
             }
           ]
         }
@@ -3622,34 +3628,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Two coordinators both give up one minor preference so a routine roster can publish on time today. Which Thomas-Kilmann mode is this?",
+            "label": "1. One supervisor complains bitterly every morning, and three upbeat interns soon lose energy. What explains this?",
             "opts": [
-              "Compromising to reach a quick middle ground.",
-              "Blaming to push roster duties onto HR.",
-              "Competing to win every single roster slot."
+              "Emotional contagion flow",
+              "Formal written dock rule",
+              "Scheduled shift rotation"
             ],
             "best": 0
           },
           {
-            "label": "2. During a minor uniform colour debate, Rashed lets his teammate choose because Rashed cares far more about harmony. Which conflict mode is this?",
+            "label": "2. Khaled has a 90-word text slide 10 minutes before pitching a safety upgrade. What improves it fastest?",
             "opts": [
-              "Auditing to penalize minor style preferences harshly.",
-              "Accommodating to preserve goodwill on small matters.",
-              "Sabotaging to delay uniform orders for months."
+              "Read every word faster now",
+              "Use one clean chart + tip",
+              "Shrink text to 8pt italic"
             ],
             "best": 1
           },
           {
-            "label": "3. When an emergency fire alarm sounds in a depot, the safety officer gives firm instant evacuation orders without debate. Which mode fits emergencies?",
+            "label": "3. Why should a presenter pause for two full seconds after sharing a major SAR cost-saving result?",
             "opts": [
-              "Journaling quietly about personal feelings for hours.",
-              "Avoiding the alarm until afternoon meetings end.",
-              "Competing with decisive authority for urgent safety."
+              "So slides move by timer",
+              "So guests skip questions",
+              "So people absorb the tip"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Midway through a talk, three managers frown at a complex term. What should a high-EI speaker do?",
+            "opts": [
+              "Pause and give an analogy",
+              "Talk louder and skip over",
+              "Read the slide note again"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A client asks for an exact customs tariff figure you do not have memorized. What builds the most trust?",
+            "opts": [
+              "Guess a rough tariff rate",
+              "Admit it and set a reply",
+              "Skip straight to the end"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Which closing gives a 5-minute warehouse pitch the strongest finish for busy Riyadh managers?",
+            "opts": [
+              "A blank slide with no ask",
+              "A soft hope they liked it",
+              "One clear ask with a date"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -3682,7 +3715,7 @@ export const CURRICULUM = {
               "Compromising to reach a quick middle ground."
             ],
             "verifyAns": 3,
-            "arHint": "الموقف الإيجابي ينتقل بسرعة إلى الفريق ويرفع الروح المعنوية (العدوى العاطفية). في العروض التقديمية، استخدم شرائح بسيطة و",
+            "arHint": "قف أو اجلس بثقة، وابدأ بنبرة إيجابية، واستخدم تشبيهًا يوميًا بسيطًا لفكرة التحسين، واختم بسؤال للجمهور.",
             "stretchTrap": "What mistake happens if teams skip Positive Attitude, Emotional Contagion & High-Impact Presentations?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -3705,7 +3738,7 @@ export const CURRICULUM = {
               "Competing to enforce personal taste over peers."
             ],
             "verifyAns": 2,
-            "arHint": "الموقف الإيجابي ينتقل بسرعة إلى الفريق ويرفع الروح المعنوية (العدوى العاطفية). في العروض التقديمية، استخدم شرائح بسيطة و",
+            "arHint": "أجب عن السؤال، وامدح عادة صوتية أو بصرية قوية عند زميلك، واطرح سؤال متابعة لطيفًا.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3728,7 +3761,7 @@ export const CURRICULUM = {
               "Brainstorming twenty exit routes inside smoke zones."
             ],
             "verifyAns": 0,
-            "arHint": "الموقف الإيجابي ينتقل بسرعة إلى الفريق ويرفع الروح المعنوية (العدوى العاطفية). في العروض التقديمية، استخدم شرائح بسيطة و",
+            "arHint": "تأكد من استخدام شريحة فكرة واحدة وموقف إيجابي في جملة زميلك.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3751,7 +3784,7 @@ export const CURRICULUM = {
               "Stonewalling to block further schedule complaints."
             ],
             "verifyAns": 1,
-            "arHint": "الموقف الإيجابي ينتقل بسرعة إلى الفريق ويرفع الروح المعنوية (العدوى العاطفية). في العروض التقديمية، استخدم شرائح بسيطة و",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب 3 جمل تساعد على تقديم عرض واثق وواضح.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3815,9 +3848,9 @@ export const CURRICULUM = {
         "prompt": "A smart logistics trainee knows her project numbers well, but negative self-talk, crowded text slides, and zero audience interaction make her practice talk fall flat. Write a 30–40 word presentation makeover covering: (1) calming attitude/anxiety, (2) visual slide cleanup, and (3) audience engagement.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Positive self-talk & breathing",
+          "Single-point visual charts",
+          "Analogy / poll / interactive question"
         ],
         "keywords": "Imagine..., In practical terms..., The data shows..., What do you think?",
         "modelAnswer": "Practice slow deep breathing and positive self-talk to project calm, solution-focused confidence onstage. Replace crowded text slides with clean single-point charts. Finally, add a relatable warehouse analogy and one brief audience question to spark active engagement.",
@@ -3825,9 +3858,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Positive self-talk & breathing",
+          "Single-point visual charts",
+          "Analogy / poll / interactive question"
         ]
       },
       "projectMilestone": null,
@@ -3938,47 +3971,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Give your partner a 15-second pitch for 1 improvement at SLA using a simple everyday analogy.",
+          "clue": "Try: 'Imagine a highway with no lane signs...'"
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Share 1 real example of emotional contagion — positive or negative — from work or class.",
+          "clue": "Say how one person's tone changed the room's energy."
         },
         {
-          "q": "Act out a quick 20s Yanbu Client Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "How would you fix a crowded 180-word presentation slide in under 2 minutes?",
+          "clue": "Keep 1 clear point and 1 simple visual chart."
         },
         {
-          "q": "Share 1 habit from Positive Attitude, Emotional Contagion & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "What is your best calm trick before speaking in front of a group?",
+          "clue": "Mention slow breathing, posture, or rehearsing your hook."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Because workplace moods spread quickly...",
+          "...a leader's calm attitude lifts the whole crew."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Instead of crowding 180 words on one slide...",
+          "...use one clear point with one visual chart."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "After sharing a major SAR savings number...",
+          "...pause two seconds so listeners absorb it."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When managers frown at a hard work term...",
+          "...pause, simplify it, and give an analogy."
+        ],
+        [
+          "If you do not know an exact Q&A figure...",
+          "...admit it honestly and promise a timed reply."
+        ],
+        [
+          "Every high-impact pitch should finish with...",
+          "...one clear call to action and target date."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L04.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can explain emotional contagion in one sentence.",
+        "Find someone who prefers clean chart slides over text-heavy slides.",
+        "Find someone who takes a slow breath before presenting.",
+        "Find someone who can share a 1-line everyday analogy for a messy desk.",
+        "Find someone who knows what to say if they do not know a Q&A answer.",
+        "Find someone who pauses after an important number when speaking."
       ]
     },
     {
