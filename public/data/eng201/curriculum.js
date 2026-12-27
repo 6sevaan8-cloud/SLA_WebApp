@@ -5423,20 +5423,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:35",
-          "title": "L08 Video #1",
+          "title": "FTL vs. LTL & Container Units (TEU / FEU)",
           "youtubeId": "lcVGa9cPPMo"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:22",
-          "title": "L08 Video #2",
+          "title": "Passive Voice in Technical English",
           "youtubeId": "wxIvJtb_iPk"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة إلى المبني للمجهول + المرحلة الأولى من المشروع.",
-        "points": []
+        "points": [
+          "المبني للمجهول (المضارع): [الشحنة] + is / are + التصريف الثالث V3 مثل Fragile crates are padded.",
+          "المبني للمجهول (الماضي): [الشحنة] + was / were + التصريف الثالث V3 مثل Forty TEUs were unloaded.",
+          "حساب سعة الحاويات: 1 FEU (40 قدم) = 2 TEU (20 قدم) • FTL (شاحنة كاملة) مقابل LTL (حمولة جزئية).",
+          "ثلاثي سلامة الرصيف: Chocks (مصدات الإطارات) → Dunnage (مواد التبطين) → Lashing (أحزمة التثبيت)."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L08 — Technical Terminology & formal tone Blueprint",
@@ -5464,44 +5469,59 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each technical sentence:",
           "cards": [
             {
-              "claim": "Rule check: [Cargo] + is / are + [Past Participle V3] — e.g. Fragile crates are padded with dunnage.",
+              "claim": "One 40-foot FEU container equals two 20-foot TEU units.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: 1 FEU = 2 TEUs, so 5 FEUs hold 10 TEUs of cargo."
             },
             {
-              "claim": "Rule check: [Cargo] + was / were + [Past Participle V3] — e.g. Forty TEUs were unloaded at Jeddah Port",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "A TEU is a forty-foot ocean shipping container.",
+              "isFact": false,
+              "why": "MYTH: A TEU is a twenty-foot unit; a forty-foot unit is an FEU."
             },
             {
-              "claim": "Rule check: 1 FEU (40-ft) = 2 TEUs (2 × 20-ft) • FTL vs. LTL — e.g. Five FEU containers equal ten TEUs",
+              "claim": "Fragile crates are padded with dunnage to stop shifting.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Correct Present Passive (are + V3) and accurate dock term."
             },
             {
-              "claim": "Rule check: Chocks (wheels) -> Dunnage (padding) -> Lashing (straps) — e.g. Wheels are chocked before ",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "All export containers loaded every morning at six.",
+              "isFact": false,
+              "why": "MYTH: Passive needs \"are\": \"are loaded every morning\"."
             },
             {
-              "claim": "Rule check: [Cargo] + is / are + [Past Participle V3] — e.g. Fragile crates are padded with dunnage.",
+              "claim": "LTL lets smaller shippers share one trailer and split cost.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Less Than Truckload combines partial freight from buyers."
+            },
+            {
+              "claim": "Shrinkage is placed between crates to prevent damage.",
+              "isFact": false,
+              "why": "MYTH: Padding is called \"dunnage\" (shrinkage means inventory loss)."
+            },
+            {
+              "claim": "Wheel chocks stop parked trailers from rolling at the dock.",
+              "isFact": true,
+              "why": "FACT: Chocks wedge behind rear tires before loading begins."
+            },
+            {
+              "claim": "Forty TEUs was unloaded at Jeddah Port yesterday.",
+              "isFact": false,
+              "why": "MYTH: Plural \"Forty TEUs\" takes \"were\": \"were unloaded\"."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L08 Containers & Passive Voice",
-        "brief": "Select the correct passive verb, container math, or dock safety term.",
+        "brief": "Select the correct passive verb, container math, or dock safety term for each of the 6 container & passive-voice items.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Present passive: Say how fragile crates are protected every shift.",
             "opts": [
               "Crates are pad with foam.",
-              "Crates padded with foam.",
-              "Crates are padded with foam."
+              "Crates padded using foam.",
+              "Crates are padded daily."
             ],
             "best": 2
           },
@@ -5522,19 +5542,46 @@ export const CURRICULUM = {
               "Padding called dunnage"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Past passive: Report yesterday's unloading of forty TEUs.",
+            "opts": [
+              "Forty TEUs were unloaded.",
+              "Forty TEUs was unloading.",
+              "Forty TEUs did unloaded."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Load type: Small orders from three shops share one trailer.",
+            "opts": [
+              "Full FTL trailer load",
+              "Shared LTL truck load",
+              "Single AWB air parcel"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Cargo padding: What fills gaps inside crates to stop shifting?",
+            "opts": [
+              "Rubber wheel chocks",
+              "Heavy steel anchors",
+              "Foam cargo dunnage"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your passive forms, TEU/FEU math, and dock safety terms are exact.",
+        "goodOutcome": "6/6 right! Your passive forms, TEU/FEU math, and dock safety terms are exact.",
         "trapNote": "Check the red box — passive needs be + V3, and 1 FEU equals 2 TEUs."
       },
       "liveJigsaw": {
         "title": "Loading Dock Supervisor Briefing & Active-to-Passive Safety Check",
-        "mission": "Resolve the live logistics scenario (Loading Dock Supervisor Briefing & Active-to-Passive Safety Check) by.",
+        "mission": "Explain FTL vs. LTL and 2 FEUs = 4 TEUs aloud, confirm wheel chocks, dunnage, and lashing in passive voice, and draft 3 lines.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Jeddah Islamic Port: we use 🟢 present passive.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "On our loading dock, we handle both FTL and LTL trailers.",
+          "Wheels are chocked and fragile crates are padded with dunnage.",
+          "Just to confirm, both forty-foot FEUs were secured with lashing."
         ],
         "gapSummary": "Best team plan: Chock wheels and pad loads, then lash straps tight.",
         "roles": [
@@ -5549,17 +5596,17 @@ export const CURRICULUM = {
               "Required Starter: \"On our loading dock, we handle both FTL and LTL...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What inclined metal plate bridges a height gap between ground level and a van?",
+            "verifyPrompt": "Which service combines partial orders from several buyers into one shared truck?",
             "verifyOptions": [
-              "A barcode label printer",
-              "A digital twin screen",
-              "A financial audit sheet",
-              "A sloped loading ramp"
+              "FTL full trailer",
+              "AWB air shipment",
+              "BOL ocean freight",
+              "LTL shared load"
             ],
             "verifyAns": 3,
-            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة",
-            "stretchTrap": "1 FEU (40-ft) = 2 TEUs (2 × 20-ft) • FTL vs. LTL — e.g. Five FEU containers equal ten TEUs of cargo.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة إلى المبني للمجهول والمرحلة الأولى من المشروع.",
+            "stretchTrap": "Why do warehouse safety SOPs use passive voice (\"are chocked / are secured\")?",
+            "stretchAns": "Passive voice keeps focus on the cargo and required safety steps, not individual workers."
           },
           {
             "key": "role_b",
@@ -5572,15 +5619,15 @@ export const CURRICULUM = {
               "Required Starter: \"Just to confirm, both forty-foot FEUs were loaded at...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which loading term describes tying cargo firmly with straps or chains inside containers?",
+            "verifyPrompt": "Which term describes tying heavy cargo firmly with straps inside a container?",
             "verifyOptions": [
-              "Secure cargo lashing straps",
-              "Random loose box tossing",
-              "Quarterly supplier price bidding",
-              "Automated invoice data entry"
+              "Cargo lashing straps",
+              "Pallet shrink wrap",
+              "Foam dunnage pads",
+              "Rubber wheel chocks"
             ],
             "verifyAns": 0,
-            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة",
+            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة إلى المبني للمجهول والمرحلة الأولى من المشروع.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -5602,7 +5649,7 @@ export const CURRICULUM = {
               "One standard TEU unit"
             ],
             "verifyAns": 2,
-            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة",
+            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة إلى المبني للمجهول والمرحلة الأولى من المشروع.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -5616,15 +5663,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Choose the STEP-accurate comparative sentence comparing rail freight and road trucks.",
+            "verifyPrompt": "Choose the accurate Present Passive rewrite of \"Staff inspect every seal.\"",
             "verifyOptions": [
-              "Rail is more greener.",
-              "Rail is greener than trucks.",
-              "Rail greener from road trucks.",
-              "Rail is greenest than trucks."
+              "Every seal are inspect.",
+              "Every seal is inspected.",
+              "Every seal inspecting.",
+              "Every seal were inspect."
             ],
             "verifyAns": 1,
-            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة",
+            "arHint": "نتعرف على اختصارات الحاويات والشحن: FTL (حمولة شاحنة كاملة)، LTL (حمولة جزئية مشتركة)، TEU (وحدة حاوية 20 قدم)، بالإضافة إلى المبني للمجهول والمرحلة الأولى من المشروع.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -5643,9 +5690,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word loading dock safety SOP covering: [1] locking trailers with wheel chocks at the loading dock, [2] balancing stowage and adding dunnage, and [3] securing FTL or LTL pallets with lashing (use passive voice!).",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "State that trailer tires are blocked with wheel chocks.",
+          "Include balanced stowage and protective dunnage.",
+          "Secure FTL/LTL pallets with lashing in passive voice; 30–40w."
         ],
         "keywords": "FTL vs. LTL, TEU & FEU, wheel chocks & dunnage, are loaded / were secured",
         "modelAnswer": "At our loading dock, trailer tires are blocked firmly with wheel chocks before ramps are lowered. Inside every FTL trailer, stowage is balanced carefully, gaps are filled with dunnage, and pallets are secured tightly with lashing.",
@@ -5653,9 +5700,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Wheel chocks mentioned at the loading dock.",
+          "Stowage & dunnage padding described clearly.",
+          "Uses passive voice (are + V3); 30–40 words."
         ]
       },
       "projectMilestone": {
@@ -5786,55 +5833,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟢 Present Passive\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Jeddah Islamic Port dock rule using Present Passive (is / are + V3).",
+          "clue": "Listen and check for the be-verb plus past participle V3."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🔵 Past Passive\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Report 1 completed container task using Past Passive (was / were + V3).",
+          "clue": "Make sure plural subjects take \"were\" (not \"was\")."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟠 Capacity Math\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask a partner a Capacity Math question (FEU to TEU, or FTL vs. LTL).",
+          "clue": "Check the answer: 1 FEU (40-ft) = 2 TEUs (20-ft)."
         },
         {
-          "q": "Give 1 Jeddah Islamic Port update using \"🟣 Dock Safety\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain the Dock Safety Trio (chocks → dunnage → lashing) in order.",
+          "clue": "Name what each item protects: wheels, gaps, and cargo."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "One 40-foot FEU sea container...",
+          "...equals two standard 20-foot TEUs."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "An LTL shared truckload lets...",
+          "...small shippers split trailer costs."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Rubber wheel chocks are placed...",
+          "...behind tires before loading begins."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Fragile crates are padded with...",
+          "...protective dunnage to stop shifting."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Heavy pallets are secured tightly...",
+          "...with tension lashing straps inside."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Forty TEUs were unloaded quickly...",
+          "...at Jeddah Islamic Port yesterday."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L08 example aloud.",
-        "Find someone who knows 2 technical words from L08.",
-        "Find someone who can write a 1-line Jeddah Islamic Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who knows how many TEUs equal 5 FEUs.",
+        "Find someone who can explain FTL vs. LTL simply.",
+        "Find someone who can say 1 Present Passive dock rule.",
+        "Find someone who knows what wheel chocks stop.",
+        "Find someone who can explain dunnage vs. lashing.",
+        "Find someone who knows 1 passive sentence using \"were\"."
       ]
     },
     {
