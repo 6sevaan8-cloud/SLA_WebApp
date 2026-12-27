@@ -11116,20 +11116,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:43",
-          "title": "L17 Video #1",
+          "title": "Warehouse Robotics: AGVs vs. AMRs",
           "youtubeId": "qahujJ-8vdk"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "1:24",
-          "title": "L17 Video #2",
+          "title": "AI & Logistics and Supply Chain",
           "youtubeId": "mF15lACNaEg"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مستقل وذكي بالحساسات).",
-        "points": []
+        "points": [
+          "وظيفة الأداة (FOR): نستخدم is/are used FOR + الفعل مع ing مثل: End effectors are used for gripping cartons.",
+          "بيان الغرض (IN ORDER TO): نستخدم in order to / to + الفعل المجرد (V1) مثل: in order to prevent stock-outs.",
+          "عادة الماضي (used to): نستخدم used to + الفعل المجرد (V1) لوصف عمل كان يتم سابقًا فقط.",
+          "عرض تقني متوازن: اذكر التحدي (التكلفة، التدريب، الأمن السيبراني) ثم وضّح فائدة AMRs والذكاء الاصطناعي."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L17 — Technical Terminology & formal tone Blueprint",
@@ -11154,50 +11159,65 @@ export const CURRICULUM = {
         "lab": {
           "type": "sorter",
           "title": "Sort It: Ready to Send vs. Needs a Fix (L17)",
-          "prompt": "Decide if each work message is ready or needs a fix:",
+          "prompt": "Decide if each robotics or AI update is ready to send or needs a fix:",
           "bins": [
             "Ready to Send",
             "Needs a Fix"
           ],
           "items": [
             {
-              "text": "Choose the STEP-accurate purpose phrase: 'Warehouses deploy cobots so that to reduce worker strain.'",
+              "text": "End effectors are used for gripping fragile cartons.",
+              "bin": 0,
+              "why": "Correct tool-function pattern: \"are used for + V-ing\"."
+            },
+            {
+              "text": "Drones are used for deliver small medical parcels.",
               "bin": 1,
-              "why": "Needs a fix — use \"in order to\" instead of \"so that to\"."
+              "why": "Needs a fix — use verb-ing after \"for\": \"used for delivering\"."
             },
             {
-              "text": "... in order to / to + [Base Verb V1] — e.g. We use ML forecasting in order to prevent stock-ou",
+              "text": "We use ML forecasting in order to prevent stock-outs.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Accurate purpose clause: \"in order to + base verb V1\"."
             },
             {
-              "text": "[People] + used to + [Base Verb V1] (past only!) — e.g. Pickers used to walk fifteen kilometers",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "We installed AI in order for reducing picking errors.",
+              "bin": 1,
+              "why": "Needs a fix — use \"in order to reduce\" instead of \"in order for reducing\"."
             },
             {
-              "text": "Although [installation cost / training]..., [Tech] delivers... — e.g. Although installation cos",
+              "text": "Pickers used to walk fifteen kilometers every shift.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct past-habit contrast: \"used to + base verb V1\"."
             },
             {
-              "text": "[Tech] + is / are used FOR + [Verb-ing] — e.g. End effectors are used for gripping fragile cart",
+              "text": "AMRs must stay locked onto painted magnetic floor tracks.",
+              "bin": 1,
+              "why": "Needs a fix — fixed tracks describe AGVs, whereas AMRs steer via sensors."
+            },
+            {
+              "text": "Although installation costs are high, AMRs speed up picking.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Balanced tech pitch weighing upfront cost against real hub gains."
+            },
+            {
+              "text": "Let us deploy fifty AMRs tomorrow with zero staff training.",
+              "bin": 1,
+              "why": "Needs a fix — realistic rollouts budget for staff training and cybersecurity."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L17 Robotics & Purpose Grammar",
-        "brief": "Pick the correct 'used for + V-ing', 'in order to + V1', or past habit line.",
+        "brief": "Choose the right 'used for + V-ing', 'in order to + V1', past habit, or AMR/ML decision.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Tool function (FOR): Say what robotic end effectors do on shelves.",
             "opts": [
               "Used for gripping cartons.",
-              "Used for grip cartons.",
+              "Used for grip the cartons.",
               "Used to gripping cartons."
             ],
             "best": 0
@@ -11219,19 +11239,46 @@ export const CURRICULUM = {
               "Pickers used to walk far."
             ],
             "best": 2
+          },
+          {
+            "label": "4. AMR vs. AGV: How does an AMR navigate around people on the floor?",
+            "opts": [
+              "Steers via onboard sensors",
+              "Follows fixed magnetic tape",
+              "Requires manual hand levers"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. ML forecasting: How does Machine Learning support warehouse stock?",
+            "opts": [
+              "Replaces dock crane hooks",
+              "Predicts peak order spikes",
+              "Locks warehouse dock gates"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Balanced tech pitch: Which line weighs robotics cost honestly?",
+            "opts": [
+              "Zero setup cost, instant ROI",
+              "Costs too much, skip all bots",
+              "High cost, yet faster picking"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You separated used for, in order to, and past habit 'used to'.",
+        "goodOutcome": "6/6 right! Your robotics terms, purpose clauses, and balanced pitch are spot on.",
         "trapNote": "Check the red box — used FOR + V-ing, in order TO + V1, used TO + V1 (past)."
       },
       "liveJigsaw": {
         "title": "Pitching AMRs & AI Demand Forecasting to a Cautious Warehouse Director",
-        "mission": "Resolve the live logistics scenario (Pitching AMRs & AI Demand Forecasting to a Cautious.",
+        "mission": "Pitch AMRs, Fleet Management, and ML forecasting to a cautious director — address setup costs, staff training, and cybersecurity for a 20-robot pilot.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Riyadh Fulfillment Hub: we use 🟢 tool function.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Previously, pickers used to walk far, whereas AMRs are used for moving racks.",
+          "We use ML forecasting in order to predict demand spikes accurately.",
+          "With staff training and cybersecurity, let us approve a 20-robot pilot."
         ],
         "gapSummary": "Best team plan: Weigh cost versus speed, then pitch a pilot.",
         "roles": [
@@ -11248,15 +11295,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "Why might smaller logistics firms hesitate before installing full robotic warehouse systems?",
             "verifyOptions": [
-              "Robots lower picking speed",
-              "Automation increases human fatigue",
-              "Scanners erase product barcodes",
-              "High upfront installation costs"
+              "High upfront setup costs.",
+              "Slow barcode scan speeds.",
+              "Limited dock door height.",
+              "Short pallet rack widths."
             ],
-            "verifyAns": 3,
-            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مست",
-            "stretchTrap": "[People] + used to + [Base Verb V1] (past only!) — e.g. Pickers used to walk fifteen kilometers every shift.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "verifyAns": 0,
+            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مستقل وذكي بالحساسات).",
+            "stretchTrap": "Why should a robotics pitch start with a 20-robot pilot instead of replacing the whole hub at once?",
+            "stretchAns": "A smaller pilot tests ROI, staff training, and cybersecurity before spending the full budget."
           },
           {
             "key": "role_b",
@@ -11274,10 +11321,10 @@ export const CURRICULUM = {
               "in order for",
               "in order to",
               "so that to",
-              "for to"
+              "for aim to"
             ],
             "verifyAns": 1,
-            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مست",
+            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مستقل وذكي بالحساسات).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -11291,15 +11338,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Choose the STEP-accurate contrast between past habit and tool function with 'used to'.",
+            "verifyPrompt": "What is the gripping or suction tool attached to the end of a robotic arm?",
             "verifyOptions": [
-              "Clerks used to type invoices.",
-              "Clerks used to typing invoices.",
-              "Clerks are used to type.",
-              "Clerks use to typed invoices."
+              "Magnetic track rail.",
+              "Battery dock charger",
+              "End effector gripper",
+              "Wireless RFID reader"
             ],
-            "verifyAns": 0,
-            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مست",
+            "verifyAns": 2,
+            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مستقل وذكي بالحساسات).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -11313,15 +11360,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "During a technical pitch, which signpost cleanly introduces your first main argument?",
+            "verifyPrompt": "Choose the accurate 'used to' sentence describing old manual warehouse logging.",
             "verifyOptions": [
-              "In conclusion, welcome everyone",
-              "Finally, let us start",
-              "By the way, goodbye",
-              "To begin with, sensors save"
+              "Staff are used to type.",
+              "Staff used to typing it.",
+              "Staff use to typed logs.",
+              "Staff used to type logs."
             ],
             "verifyAns": 3,
-            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مست",
+            "arHint": "نتعرف على الذكاء الاصطناعي (AI) وتعلم الآلة (Machine Learning) وروبوتات المستودعات: الفرق بين AGV (مسار ثابت) و AMR (مستقل وذكي بالحساسات).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -11340,9 +11387,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word smart-warehouse proposal covering: [1] deploying AMRs and robotic arms with end effectors, [2] using AI/ML in order to improve demand forecasting, and [3] addressing staff training and cybersecurity.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Deploy AMRs and robotic arms with end effectors.",
+          "Use AI/ML in order to improve demand forecasting.",
+          "Address staff training and cybersecurity (30–40w)."
         ],
         "keywords": "are used for + -ing, AMR vs. AGV, end effector & Fleet System, cybersecurity & training",
         "modelAnswer": "In our smart hub, AMRs and robotic arms with precision end effectors are used for handling heavy cartons. Meanwhile, Machine Learning improves demand forecasting, while staff training and strong cybersecurity protect our interconnected operations.",
@@ -11350,9 +11397,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses \"used for + V-ing\" and \"in order to + V1\".",
+          "Zero \"for + V1\" or \"in order for + V-ing\" errors.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -11479,55 +11526,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟢 Tool Function\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Describe 1 warehouse tool using \"is / are used for + V-ing\".",
+          "clue": "Example: End effectors are used for gripping fragile cartons."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🔵 Purpose\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain 1 AI or ML benefit using \"in order to + base verb\".",
+          "clue": "Check there is NO -ing verb after \"in order to\"."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟠 Past Habit\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Compare old vs. new hubs using \"Pickers used to + V1\".",
+          "clue": "Keep \"used to\" strictly for past habits no longer done."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟣 Balanced Tech\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 balanced AMR pitch naming a risk and a benefit.",
+          "clue": "Mention cost, training, or cybersecurity alongside picking speed."
         }
       ],
       "halfSentences": [
         [
-          "Choose the STEP-accurate purpose phrase: 'Warehouses deploy...",
-          "...cobots in order to reduce worker strain.'"
+          "End effectors are used for...",
+          "...gripping fragile cartons safely."
         ],
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "We apply ML forecasting in order to...",
+          "...prevent peak-season stock-outs."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Pickers used to walk long aisles...",
+          "...before sensor-guided AMRs arrived."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Traditional AGVs follow fixed tracks...",
+          "...whereas AMRs dodge obstacles freely."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Although setup costs are high...",
+          "...AMRs cut picker walking by 70%."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "A smart 20-robot pilot checks...",
+          "...ROI, staff training, and cybersecurity."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L17 example aloud.",
-        "Find someone who knows 2 technical words from L17.",
-        "Find someone who can write a 1-line Riyadh Fulfillment Hub update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain AGV vs. AMR in one sentence.",
+        "Find someone who can make a line with \"are used for + V-ing\".",
+        "Find someone who knows what an end effector does on a robot arm.",
+        "Find someone who can give 1 Machine Learning forecasting benefit.",
+        "Find someone who can share 1 past-habit \"used to\" hub example.",
+        "Find someone who knows 2 risks to budget before buying AMRs."
       ]
     },
     {
