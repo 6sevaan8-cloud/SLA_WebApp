@@ -6669,6 +6669,33 @@ export const CURRICULUM = {
               "Regression on word totals"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Predict 'Late' vs. 'On-Time' Label",
+            "opts": [
+              "Unsupervised cluster jobs",
+              "Supervised classification",
+              "Generative summarization"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Predict Exact Box Count (480 Units)",
+            "opts": [
+              "Supervised regression",
+              "Unsupervised clustering",
+              "Supervised classification"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. GenAI Invents a ZATCA Rule",
+            "opts": [
+              "Send draft straight away",
+              "Lower chat creativity dial",
+              "Verify official ZATCA code"
+            ],
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Asking Generative AI to guess ship weights with no data gave smooth, wrong numbers!",
@@ -6679,9 +6706,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Draw a 3-row match chart on paper: [Job] → [AI Type] → [Human Check].",
         "phrases": [
-          "Because those 4,000 trips already have Late/On-Time labels, we use [state your specific workplace choice].",
-          "For the unlabeled customer logs, the right fit is [state your specific workplace choice].",
-          "Before sending a Generative AI email to VIP clients, we must [state your specific workplace choice]."
+          "Because those 4,000 trips already have Late/On-Time labels, we use ___.",
+          "For the unlabeled customer logs, the right fit is ___.",
+          "Before sending a Generative AI email to VIP clients, we must ___."
         ],
         "gapSummary": "Matched Supervised ML to labeled delay prediction, Unsupervised ML to unlabeled grouping, and GenAI + human review to emails.",
         "resolutionPoints": [
@@ -6709,7 +6736,7 @@ export const CURRICULUM = {
               "(2) Find hidden customer clusters inside 3,000 unlabeled order logs.",
               "(3) Draft polite delay apology emails in 30 seconds."
             ],
-            "spokenStarter": "My card shows our main problem: Your hub wants AI for three jobs: (1) Predict if tomorrow's parcels will be Late or.",
+            "spokenStarter": "My card shows our main problem: Your hub needs AI to predict late parcels, group orders, and draft emails.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Hub needs faster forklifts in lane three on peak shift.",
@@ -6783,48 +6810,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "An algorithm trains on 4,000 past shipments labeled 'Late' or 'On-Time' to predict future delays. Which ML type is this?",
-          "options": [
-            "Unsupervised clustering",
-            "Supervised classification",
-            "Supervised regression",
-            "Label prediction"
-          ],
-          "ans": 1,
-          "rationale": "Training on labeled category data ('Late'/'On-Time') is Supervised Classification."
-        },
-        {
-          "stem": "A planner wants to predict the exact numeric delivery time (e.g., 6.5 hours) for a Jeddah-to-Taif van. Which task fits?",
-          "options": [
-            "Email classification",
-            "Unsupervised clustering",
-            "Supervised regression",
-            "GenAI summarization"
-          ],
-          "ans": 2,
-          "rationale": "Predicting a continuous number (6.5 hours) is a Regression task."
-        },
-        {
-          "stem": "A marketing team feeds 8,000 unlabeled customer orders into ML to discover natural buyer groups. Which type is this?",
+          "stem": "An algorithm trains on 4,000 past shipments labeled \"Late\" or \"On-Time\". Which ML type is this?",
           "options": [
             "Supervised classification",
-            "GenAI extraction",
-            "Label prediction",
-            "Unsupervised clustering"
+            "GenAI summarization",
+            "Unsupervised clustering",
+            "Supervised regression"
+          ],
+          "ans": 0,
+          "rationale": "Training on past records with named category labels (\"Late\"/\"On-Time\") is Supervised Classification."
+        },
+        {
+          "stem": "A planner predicts the exact numeric delivery time (e.g., 6.5 hours) for Jeddah-to-Taif vans. Which task fits?",
+          "options": [
+            "Supervised classification",
+            "Unsupervised clustering",
+            "Document extraction",
+            "Supervised regression"
           ],
           "ans": 3,
+          "rationale": "Predicting a continuous numeric quantity like 6.5 hours is a Supervised Regression task."
+        },
+        {
+          "stem": "A team feeds 8,000 unlabeled customer orders into ML to find natural buyer groups. Which type is this?",
+          "options": [
+            "Supervised regression",
+            "Contract summarization",
+            "Unsupervised clustering",
+            "Supervised classification"
+          ],
+          "ans": 2,
           "rationale": "Grouping unlabeled records by similarity without preset answers is Unsupervised Clustering."
         },
         {
-          "stem": "An office receives 200 messy PDF manifests daily and long 30-page vendor contracts. Which two GenAI skills save hours?",
+          "stem": "An office receives 200 messy PDF manifests and 30-page contracts daily. Which two GenAI skills save hours?",
           "options": [
+            "Encryption and access control",
             "Extraction and summarization",
-            "Unsupervised cluster groups",
-            "Historical training bias",
-            "Manual spreadsheet silos"
+            "Classification and regression",
+            "Clustering and route planning"
           ],
-          "ans": 0,
-          "rationale": "GenAI Extraction pulls invoice fields out of PDFs while Summarization condenses long contracts fast."
+          "ans": 1,
+          "rationale": "GenAI extraction pulls fields out of PDFs while summarization condenses long contracts quickly."
         }
       ],
       "deliverable": {
@@ -7000,7 +7027,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slide 24",
         "ARENA": "Slides 25–27"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Compare Supervised vs. Unsupervised ML in one short workplace example.",
+          "clue": "Supervised uses labeled past data (Late/On-Time); Unsupervised groups unlabeled orders."
+        },
+        {
+          "q": "Is predicting \"480 boxes\" Classification or Regression? Explain why.",
+          "clue": "Regression predicts a continuous number; Classification predicts a named category."
+        },
+        {
+          "q": "Name two document tasks where Generative AI saves office hours.",
+          "clue": "Examples: summarizing long contracts, extracting invoice fields, drafting delay emails."
+        },
+        {
+          "q": "Why must staff check every ZATCA code that Generative AI writes?",
+          "clue": "GenAI can invent confident fake rules, so humans must verify official codes first."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Supervised learning trains on...",
+          "...past records with known labels."
+        ],
+        [
+          "Classification predicts named labels...",
+          "...like Late or On-Time parcels."
+        ],
+        [
+          "Regression predicts continuous numbers...",
+          "...like 6.5 hours or 480 boxes."
+        ],
+        [
+          "Unsupervised clustering groups...",
+          "...unlabeled orders without preset answers."
+        ],
+        [
+          "Generative AI saves office hours...",
+          "...by summarizing and extracting PDFs."
+        ],
+        [
+          "Before sending any GenAI draft...",
+          "...a human must verify facts and codes."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can contrast Supervised vs. Unsupervised ML.",
+        "Find someone who knows Classification vs. Regression examples.",
+        "Find someone who can name two GenAI document tasks.",
+        "Find someone who knows why GenAI should not guess container weights.",
+        "Find someone who knows what Unsupervised Clustering does with GPS pins.",
+        "Find someone who knows why staff check GenAI ZATCA codes."
+      ]
     },
     {
       "index": 10,
