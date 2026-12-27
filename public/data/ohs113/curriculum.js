@@ -3054,8 +3054,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
-        "points": []
+        "bigIdea": "تقييم المخاطر يمشي في ٥ خطوات قانونية بالترتيب: حدد الخطر ← من قد يتضرر ← احسب المخاطرة (الاحتمال × الشدة) وضع الضوابط ← وثّق النتائج ← راجع عند أي تغيير.",
+        "points": [
+          "الخطوتان ١ و٢: رصد المخاطر وتحديد المتضررين خصوصاً الفئات الأكثر عرضة (العمال الجدد، المتدربين، المقاولين، الزوار، الحوامل، والعاملين بمفردهم).",
+          "مصفوفة المخاطر ٥×٥: المخاطرة = الاحتمال (١–٥) × الشدة (١–٥). الدرجات من ١٥ إلى ٢٥ تعني خطراً حرجاً يتطلب إيقاف العمل فوراً.",
+          "الخطوة ٤ (التوثيق): تدوين النتائج والضوابط ومشاركتها مع جميع المناوبات لإثبات الامتثال القانوني.",
+          "الخطوة ٥ (المراجعة): إعادة التقييم عند إدخال آلة جديدة، تغيير التخطيط، أو وقوع أي حادث أو شبه حادث."
+        ],
+        "activityTip": "احسب حاصل ضرب (الاحتمال × الشدة) للمهام الثلاث، وأوقف المهمة التي تصل إلى المنطقة الحمراء الحرجة (١٥–٢٥)."
       },
       "stage1": {
         "blueprintTitle": "5-Step Risk Assessment & Matrix Blueprint",
@@ -3066,7 +3072,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Step 3: Evaluate (L × S)",
-            "body": "Multiply Likelihood (1–5) × Severity (1–5). Put first Critical (15–25) and High (8–12) risks first."
+            "body": "Multiply Likelihood (1–5) × Severity (1–5). Prioritize Critical (15–25) and High (8–12) risks first."
           },
           {
             "title": "Step 4: Record Findings",
@@ -3111,12 +3117,12 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L04 Quick Check",
+        "title": "L04 Safety Risk Lab — 6 Quick Checks",
         "brief": "Pick 1 best answer in each box.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Yanbu Loading Gate, two new trainees join a busy dock with zero induction. How should you treat them?",
+            "label": "1. New Trainees on Busy Dock",
             "opts": [
               "Pair them on night solo work",
               "Flag them as vulnerable staff",
@@ -3125,30 +3131,57 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. A cracked steel rack leg scores Likelihood 3 and Severity 4. Which 5x5 priority band is 12?",
+            "label": "2. Cracked Rack: L=3 × S=4",
             "opts": [
               "Low watch-list score band",
-              "Critical stop-work band",
-              "High urgent-fix score band"
+              "Critical red stop-work band",
+              "High priority score band"
             ],
             "best": 2
           },
           {
-            "label": "3. Management installs a faster shrink-wrap machine in Bay 2. Which Risk Assessment step runs next?",
+            "label": "3. New Wrap Machine Installed",
             "opts": [
               "Step 2: list injured staff",
               "Step 5: review and update",
               "Step 1: erase old records"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Unguarded Edge: L=4 × S=4",
+            "opts": [
+              "Critical 16: stop work now",
+              "Medium 16: check next week",
+              "Low 16: add painted stripes"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Guard Fitted on Saw (S=4)",
+            "opts": [
+              "Likelihood drops, S stays 4",
+              "Severity drops, L stays 4",
+              "Both numbers drop right to 0"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Depot With 5+ Staff (Step 4)",
+            "opts": [
+              "Keep spoken plans unwritten",
+              "Skip sharing with night crew",
+              "Write and share signed plan"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Accurate risk scoring at Yanbu Loading Gate—you protected trainees and prioritized the 5x5 matrix cleanly.",
+        "goodOutcome": "Accurate risk scoring at Yanbu Loading Gate—you protected vulnerable staff and nailed all 6 checks on the 5×5 matrix.",
         "trapNote": "Re-check L04 matrix bands (8–12 High vs 15–25 Critical) and when Step 5 requires a full review."
       },
       "liveJigsaw": {
         "title": "Vulnerable Workers & Budget Triage Matrix",
-        "mission": "Combine Assessor A's Severity ratings with Supervisor B's Likelihood & vulnerable-worker facts to compute.",
+        "mission": "Read both role cards openly side-by-side to combine Severity (A) and Likelihood (B), compute L × S for X, Y, and Z, and halt the critical risk.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -3176,7 +3209,7 @@ export const CURRICULUM = {
               "Steps one and two"
             ],
             "verifyAns": 3,
-            "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
+            "arHint": "الشدة (Severity) وحدها لا تكفي لترتيب الأولويات—اجمعها مع الاحتمالية (Likelihood) من زميلك لحساب الدرجة النهائية.",
             "stretchTrap": "Write down significant hazards, affected groups, and controls so every shift follows the exact same safe plan.",
             "stretchAns": "Step 1 = Identify hazards; Step 2 = Identify who might be harmed."
           },
@@ -3199,7 +3232,7 @@ export const CURRICULUM = {
               "Full-time bay planners"
             ],
             "verifyAns": 1,
-            "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
+            "arHint": "المهمة Z كُلِّف بها متدربان جدد بدون حزام أمان؛ وجود فئة ضعيفة يرفع احتمالية السقوط إلى ٤ فتصبح الدرجة ٢٠ (حرجة)!",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3221,7 +3254,7 @@ export const CURRICULUM = {
               "Score twelve, trivial band"
             ],
             "verifyAns": 0,
-            "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
+            "arHint": "اضرب (L × S) لكل مهمة: X = ١×٤ = ٤، Y = ٤×١ = ٤، Z = ٤×٥ = ٢٠ (منطقة حمراء حرجة تتطلب إيقافاً فورياً).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3243,7 +3276,7 @@ export const CURRICULUM = {
               "To pause Step 5 updates"
             ],
             "verifyAns": 2,
-            "arHint": "5-Step Risk Assessment, Vulnerable Groups & The 5×5 Risk Matrix — Unit 3B (pp. 55–58) • CLOs 2.1, 2.2",
+            "arHint": "رتّب المهام الثلاث مع فريقك من الأخطر للأقل، وأوقف مهمة السلّم Z فوراً قبل بدء العمل.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3256,7 +3289,52 @@ export const CURRICULUM = {
         ],
         "bestDecision": 1
       },
-      "cases": [],
+      "cases": [
+        {
+          "stem": "An assessor walks a fuel bay, lists every leak source, and names drivers, cleaners, and guests nearby. Which steps are complete?",
+          "options": [
+            "Steps three and four",
+            "Steps four and five",
+            "Steps two and three",
+            "Steps one and two"
+          ],
+          "ans": 3,
+          "rationale": "Step 1 identifies hazards and Step 2 identifies who might be harmed and how."
+        },
+        {
+          "stem": "Which worker group requires closer checks during Step 2 because they often lack site experience?",
+          "options": [
+            "Senior licensed riggers",
+            "First-week teen interns",
+            "Day-shift audit leads",
+            "Full-time bay planners"
+          ],
+          "ans": 1,
+          "rationale": "New and young interns are vulnerable because they have less hazard awareness and training."
+        },
+        {
+          "stem": "An assessor rates a low step slip at Likelihood 2 and Severity 3 using the five-by-five chart. What result applies?",
+          "options": [
+            "Score six, medium band",
+            "Score five, critical band",
+            "Score nine, stop-work band",
+            "Score twelve, trivial band"
+          ],
+          "ans": 0,
+          "rationale": "Likelihood 2 times Severity 3 equals 6, which falls in the medium scheduled-control band."
+        },
+        {
+          "stem": "Why must a depot with five or more staff save signed copies of its main risk-assessment findings?",
+          "options": [
+            "To skip future inspections",
+            "To replace worker induction",
+            "To prove Step 4 control",
+            "To pause Step 5 updates"
+          ],
+          "ans": 2,
+          "rationale": "Step 4 requires recording main hazards, controls, and sharing them so compliance is clear."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #04 — Risk Matrix Justification",
         "prompt": "An outside welding contractor arrives to repair high racking while newly hired pickers walk underneath (Likelihood = 4, Severity = 5). Write a 30–40 word risk assessment entry on blank paper.",
@@ -3405,55 +3483,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Yanbu Loading Gate and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Say all 5 legal Risk Assessment steps in exact order.",
+          "clue": "Identify hazards → Who harmed → Evaluate & Control → Record → Review."
         },
         {
-          "q": "Tell your partner 1 rule from 5-Step Risk Assessment, Vulnerable that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Name 3 vulnerable worker groups who need extra protection in Step 2.",
+          "clue": "New trainees, outside contractors, visitors, pregnant workers, or lone workers."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Score a loose rack bolt (L=3, S=5) on the 5×5 matrix and name the action.",
+          "clue": "3 × 5 = 15 (Critical red band) — stop work and control immediately."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "When you bolt a steel guard onto a saw (Severity = 4), which number drops?",
+          "clue": "Likelihood drops (e.g., L4 → L1), while Severity stays 4 because the blade is still sharp."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Steps 1 & 2:...",
-          "...Step 1: Identify hazards. Step 2: Decide who might be harmed"
+          "Step 2 of a Risk Assessment names...",
+          "...who may be harmed, especially vulnerable staff."
         ],
         [
-          "When inspecting Step 3: Evaluate...",
-          "...Multiply Likelihood (1–5) × Severity (1–5). Put first Critic"
+          "The 5×5 Risk Matrix multiplies...",
+          "...Likelihood (1–5) by Severity (1–5)."
         ],
         [
-          "When inspecting Step 4: Record Findings...",
-          "...Write down significant hazards, affected groups, and control"
+          "A risk score between 15 and 25...",
+          "...demands immediate Stop-Work controls."
         ],
         [
-          "When inspecting Step 5: Review &...",
-          "...Re-assess whenever new machines arrive, layouts change, or a"
+          "Adding a guard onto a sharp saw...",
+          "...lowers Likelihood while Severity stays fixed."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Step 4 requires depots with 5+ staff...",
+          "...to save written records of main findings."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "Whenever new machines arrive, Step 5...",
+          "...requires a fresh risk assessment review."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L04.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows all 5 Risk Assessment steps in order.",
+        "Find someone who can name 3 vulnerable worker groups.",
+        "Find someone who can score L=4 × S=5 on the 5×5 matrix.",
+        "Find someone who knows what scores 15–25 require.",
+        "Find someone who knows when Step 5 triggers a review.",
+        "Find someone who knows which number drops when adding a guard."
       ],
       "googleSlidesId": "12wWNS2XPdnTttejMmyzTs5ipRfzz0ZH1cF0SCGaz3iE"
     },
