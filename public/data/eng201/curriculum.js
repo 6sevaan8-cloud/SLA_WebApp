@@ -6473,20 +6473,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:49",
-          "title": "L10 Video #1",
+          "title": "RFQ, Procurement & Supplier Selection",
           "youtubeId": "Hsq-oqlLP0A"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:05",
-          "title": "L10 Video #2",
+          "title": "Negotiating Volume Discounts & SLAs",
           "youtubeId": "xnG57RzZoIo"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتكلفة الإجمالية للملكية (TCO).",
-        "points": []
+        "points": [
+          "الأسماء المعدودة الجمع: many / several / a few + اسم جمع مثل: Only a few suppliers meet our SLA targets.",
+          "فخ الأسماء غير المعدودة: much / a little / some + اسم مفرد غير معدود (مثل equipment و information بدون s).",
+          "أسلوب التفاوض المهذب: ?Are you open to negotiating [payment terms / volume pricing]",
+          "عرض القيمة المالية: مقارنة التكلفة الإجمالية للملكية (TCO) والعائد على الاستثمار (ROI) مقابل السعر المبدئي."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L10 — Technical Terminology & formal tone Blueprint",
@@ -6514,41 +6519,59 @@ export const CURRICULUM = {
           "prompt": "Tap each broken sentence to see the fix:",
           "rows": [
             {
-              "label": "Check 5",
-              "text": "Complete the Present Perfect dispatch update: 'Your medical consignment is / clear already is / clear customs.'",
+              "label": "Check 1",
+              "text": "Our company bought three new forklift equipments yesterday.",
               "isError": true,
-              "fix": "Use \"has / cleared\" instead of \"is / clear\"."
+              "fix": "\"Equipment\" is uncountable — write \"three new forklifts\" or \"new equipment\"."
             },
             {
               "label": "Check 2",
-              "text": "much / a little / some + [Singular Uncountable] — e.g. New warehouse equipment lowers maintenan",
+              "text": "Only a few suppliers meet our 98% OTD SLA target.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "\"A few\" pairs correctly with countable plural \"suppliers\"."
             },
             {
               "label": "Check 3",
-              "text": "Are you open to negotiating [payment terms / volume pricing]? — e.g. What is your best offer fo",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "Only a little vendors answered our RFQ before Friday.",
+              "isError": true,
+              "fix": "Use \"a few\" (not \"a little\") with countable plural \"vendors\"."
             },
             {
               "label": "Check 4",
-              "text": "Although upfront cost is [X], lower TCO delivers strong ROI. — e.g. Lower energy costs deliver ",
+              "text": "New warehouse equipment lowers yearly maintenance cost.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Uncountable \"equipment\" takes singular verb \"lowers\"."
             },
             {
               "label": "Check 5",
-              "text": "many / several / a few + [Plural Noun -s] — e.g. Only a few suppliers meet our SLA targets.",
+              "text": "Give us a five percent discount right now or we cancel.",
+              "isError": true,
+              "fix": "Use polite negotiation: \"Are you open to a five percent volume discount?\""
+            },
+            {
+              "label": "Check 6",
+              "text": "Are you open to negotiating 30-day payment terms?",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Polite, professional B2B negotiation frame."
+            },
+            {
+              "label": "Check 7",
+              "text": "Purchasing is broader than procurement and covers all legal contracts.",
+              "isError": true,
+              "fix": "Swap terms: Procurement is broader than purchasing (sourcing, contracts, SLAs)."
+            },
+            {
+              "label": "Check 8",
+              "text": "Although upfront cost is higher, lower TCO delivers strong ROI.",
+              "isError": false,
+              "fix": "Clear financial pitch balancing initial price with lifetime TCO."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L10 Sourcing, SLA & TCO Check",
-        "brief": "Pick the accurate quantifier, polite negotiation line, or TCO/ROI pitch.",
+        "brief": "Pick the accurate quantifier, polite negotiation line, RFQ/SLA term, or TCO/ROI pitch.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -6577,19 +6600,46 @@ export const CURRICULUM = {
               "No warranty cuts all TCO."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Uncountable noun: Choose the grammatically accurate warehouse update.",
+            "opts": [
+              "New equipments save power.",
+              "Many equipment saves power.",
+              "New equipment saves power."
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Formal document: Which file asks vendors to quote prices and terms?",
+            "opts": [
+              "Request for Quote (RFQ)",
+              "Proof of Delivery (POD)",
+              "Warehouse Bin Log (WBL)"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Supplier contract: Which agreement locks in a 98% OTD target?",
+            "opts": [
+              "Commercial Invoice (CI)",
+              "Advance Notice (ASN)",
+              "Service Level Pact (SLA)"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your quantifiers, RFQ/SLA negotiation tone, and TCO logic are sharp.",
+        "goodOutcome": "6/6 right! Your quantifiers, RFQ/SLA negotiation tone, and TCO logic are sharp.",
         "trapNote": "Check the red box — 'a few' takes plural nouns; 'equipment' stays singular."
       },
       "liveJigsaw": {
         "title": "Live Supplier Price & TCO/ROI Negotiation + Project Team Check",
-        "mission": "Resolve the live logistics scenario (Live Supplier Price & TCO/ROI Negotiation + Project Team.",
+        "mission": "Negotiate a 5% volume discount, 30-day payment terms, and a 98% OTD SLA using 5-year TCO and 18-month ROI facts.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from King Khalid Air Cargo: we use 🟢 countable plural.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Thank you for your quotation on our RFQ.",
+          "Are you open to negotiating volume pricing with a 98% OTD SLA?",
+          "Although upfront cost is higher, lower TCO delivers strong ROI."
         ],
         "gapSummary": "Best team plan: Compare TCO and SLA terms, then ask for volume rates.",
         "roles": [
@@ -6604,17 +6654,17 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for your quotation on our RFQ. For a larger volume...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Which unique code lets both shipper and buyer monitor parcel location online?",
+            "verifyPrompt": "Which document invites competing vendors to submit formal price quotes?",
             "verifyOptions": [
-              "Assigned parcel tracking number",
-              "Forklift engine serial plate",
-              "Warehouse aisle paint code",
-              "Monthly utility meter reading"
+              "Request for Quotation",
+              "Proof of Delivery Log",
+              "Commercial Pack List",
+              "Warehouse Cycle Count"
             ],
             "verifyAns": 0,
-            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتك",
-            "stretchTrap": "Are you open to negotiating [payment terms / volume pricing]? — e.g. What is your best offer for five hundred units?",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتكلفة الإجمالية للملكية (TCO).",
+            "stretchTrap": "Why should buyers compare 5-year TCO instead of only the sticker price?",
+            "stretchAns": "Low sticker prices often hide high repair, energy, and downtime costs over five years."
           },
           {
             "key": "role_b",
@@ -6627,15 +6677,15 @@ export const CURRICULUM = {
               "Required Starter: \"While a few competitors offer lower upfront prices, our equipment...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+            "verifyPrompt": "Which sentence uses an uncountable logistics noun without a plural error?",
             "verifyOptions": [
-              "Office desk paper clips",
-              "Commercial transported cargo freight",
-              "Staff cafeteria lunch menu",
-              "Visitor lobby sofa set"
+              "New equipments save time.",
+              "New equipment saves time.",
+              "Many equipments save it.",
+              "A few equipment save it."
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتك",
+            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتكلفة الإجمالية للملكية (TCO).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -6649,15 +6699,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Choose the formal phone inquiry asking a carrier for a consignment status check.",
+            "verifyPrompt": "Choose the polite phrase for asking a supplier about bulk discounts.",
             "verifyOptions": [
-              "Where is my stuff?",
-              "Say that street faster!",
-              "Could you update Shipment #52?",
-              "You lost our boxes?"
+              "Cut your price now.",
+              "Send it cheaper today.",
+              "Open to volume rates?",
+              "Give free units fast."
             ],
             "verifyAns": 2,
-            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتك",
+            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتكلفة الإجمالية للملكية (TCO).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -6671,15 +6721,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Select the formal email sentence notifying a client about an unexpected port postponement.",
+            "verifyPrompt": "Which target belongs inside a formal supplier Service Level Agreement (SLA)?",
             "verifyOptions": [
-              "We regret the unforeseen delay.",
-              "Too bad ships moved slow.",
-              "Sorry, the port was busy.",
-              "Boats got stuck again today."
+              "Office parking spaces",
+              "Staff break durations",
+              "Warehouse paint color",
+              "On-time delivery rate"
             ],
-            "verifyAns": 0,
-            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتك",
+            "verifyAns": 3,
+            "arHint": "نتعلم المشتريات والتفاوض مع الموردين: طلب عرض السعر (RFQ)، اتفاقية مستوى الخدمة (SLA)، العائد على الاستثمار (ROI)، والتكلفة الإجمالية للملكية (TCO).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -6698,9 +6748,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word procurement recommendation for new cold-room sensors covering: [1] comparing quotations from a few suppliers via RFQ, [2] evaluating TCO and maintenance costs, and [3] expected ROI under a strict SLA.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Mention comparing quotations from a few suppliers via RFQ.",
+          "Include evaluating 5-year TCO and maintenance costs.",
+          "State expected ROI under a strict SLA in 30–40 words."
         ],
         "keywords": "RFQ & quotation, TCO & ROI, Service Level Agreement, volume discount",
         "modelAnswer": "After sending an RFQ to several suppliers, we compared quotations for smart cold-room equipment. Evaluating Total Cost of Ownership shows low maintenance expenditure, delivering strong Return on Investment within one year under a strict SLA.",
@@ -6708,9 +6758,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Zero \"equipments / informations\" pluralization errors.",
+          "Uses RFQ, TCO, ROI, and SLA accurately.",
+          "Formal B2B tone hitting 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -6837,55 +6887,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟢 Countable Plural\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a purchasing update using \"a few / several\" with a Countable Plural noun.",
+          "clue": "Check that the noun takes -s (e.g. a few suppliers / several bids)."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🔴 Uncountable Trap\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Share a maintenance fact using \"equipment\" or \"information\" accurately.",
+          "clue": "Ensure zero -s is added and a singular verb is used."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🔵 Negotiation Frame\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask your partner politely for a 5% discount using a Negotiation Frame.",
+          "clue": "Listen for \"Are you open to negotiating...?\" or \"Could we adjust...?\"."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟣 Financial Pitch\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Defend a higher-price tool using a Financial Pitch (TCO + ROI).",
+          "clue": "Check for \"Although upfront cost is higher, lower TCO gives strong ROI.\""
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Thank you for sending your quotation...",
+          "...in response to our cold-room RFQ."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Only a few competing suppliers...",
+          "...meet our 98% on-time delivery SLA."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "New warehouse equipment lowers...",
+          "...yearly repair and energy expenditure."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Are you open to negotiating...",
+          "...a five percent volume discount today?"
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Although upfront cost is higher...",
+          "...lower TCO delivers strong ROI."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "If you issue the PO this week...",
+          "...we will lock in 30-day payment terms."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L10 example aloud.",
-        "Find someone who knows 2 technical words from L10.",
-        "Find someone who can write a 1-line King Khalid Air Cargo update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain RFQ vs. PO in one clear sentence.",
+        "Find someone who knows 2 uncountable nouns used in procurement.",
+        "Find someone who can ask politely for 30-day payment terms.",
+        "Find someone who can explain what TCO adds beyond sticker price.",
+        "Find someone who can give a 1-line ROI pitch aloud.",
+        "Find someone who can name 1 target inside a supplier SLA."
       ]
     },
     {
