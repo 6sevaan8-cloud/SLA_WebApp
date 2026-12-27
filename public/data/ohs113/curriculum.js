@@ -2003,8 +2003,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
-        "points": []
+        "bigIdea": "معيار ISO 45001 ينظم السلامة بدورة مستمرة (خطط ← نفّذ ← افحص ← طوّر)، بينما تمنح إشعارات التحسين الصفراء مهلة للإصلاح، وتوقف إشعارات الإيقاف الحمراء العمل الخطير فوراً، والقاعدة القانونية: ما لم يوثَّق ويوقَّع لم يحدث.",
+        "points": [
+          "معيار ISO 45001: إطار عالمي يحوّل السلامة من ردود فعل عشوائية إلى نظام إدارة منظّم وقابل للتدقيق.",
+          "محرّك PDCA: خطط (Plan: الأهداف والسياسات) ← نفّذ (Do: التدريب والضوابط) ← افحص (Check: التدقيق والمؤشرات) ← طوّر (Act: مراجعة الإدارة والتحسين).",
+          "البطاقة الصفراء مقابل الحمراء: إشعار التحسين (Yellow) يحدد مهلة لإصلاح المخالفات غير المميتة، وإشعار الإيقاف (Red) يوقف الخطر القاتل فوراً.",
+          "قاعدة الإثبات المكتوب: السجلات الموقّعة للتدريب والصيانة والتفتيش هي الدليل القانوني الوحيد أمام مفتش HRSD."
+        ],
+        "activityTip": "فرّق بين الملاحظات التي تستحق بطاقة صفراء والتي تستوجب بطاقة حمراء لإيقاف العمل فوراً، ثم تأكد من وجود سجل موقّع."
       },
       "stage1": {
         "blueprintTitle": "4-Pillar SMS & Regulatory Blueprint",
@@ -2065,44 +2071,71 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L02 Quick Check",
+        "title": "L02 Safety Risk Lab — 6 Quick Checks",
         "brief": "Pick 1 best answer in each box.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Dammam Cold Store, a hoist wire is badly frayed above live walkways. What notice applies?",
+            "label": "1. Frayed Hoist Wire Above Aisle",
             "opts": [
-              "Yellow 14-day notice to fix",
+              "Yellow 14-day repair notice",
               "Routine memo for next audit",
-              "Red notice to stop all lifts"
+              "Red notice to stop lifting"
             ],
             "best": 2
           },
           {
-            "label": "2. Your safety team checks weekly training logs and audit KPIs under ISO 45001. Which PDCA step is this?",
+            "label": "2. Checking Monthly Audit KPIs",
             "opts": [
-              "Act step reviewing policy",
-              "Check step tracking results",
+              "Act step updating policies",
+              "Check step tracking KPIs",
               "Plan step setting targets"
             ],
             "best": 1
           },
           {
-            "label": "3. An inspector asks to verify forklift brake checks, yet the supervisor has no signed log. What happens?",
+            "label": "3. Missing Signed Brake Log",
             "opts": [
               "Unwritten checks fail proof",
               "Verbal checks pass the audit",
               "Old emails replace logbooks"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Outdated Poster — Low Risk",
+            "opts": [
+              "Immediate red stop-work order",
+              "Yellow 14-day fix notice",
+              "Close the entire depot today"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Writing Safety Goals (Q1)",
+            "opts": [
+              "The Plan setup stage",
+              "The Check audit stage",
+              "The Act review stage"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Upgrading Rules After Audit",
+            "opts": [
+              "The Plan policy phase",
+              "The Do training phase",
+              "The Act upgrade phase"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Strong audit judgment at Dammam Cold Store—you matched PDCA steps, HRSD notices, and written proof.",
-        "trapNote": "Re-check when L02 requires a Red Prohibition Notice, the PDCA Check phase, and signed written proof."
+        "goodOutcome": "Strong audit judgment at Dammam Cold Store—you matched PDCA steps, HRSD notices, and written proof across all 6 checks.",
+        "trapNote": "Re-check when L02 requires a Red Prohibition Notice, each PDCA stage, and signed written proof."
       },
       "liveJigsaw": {
         "title": "ISO 45001 Audit Trail & HRSD Notice Triage",
-        "mission": "Speak together to decide: (1) Which notice hits Crane #2, (2) How to complete.",
+        "mission": "Read both role cards openly side-by-side to decide: (1) Crane #2's notice, (2) how to complete the 12-ton lift safely, and (3) the unfiled training sheet's notice.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -2130,7 +2163,7 @@ export const CURRICULUM = {
               "Eliminates every warehouse dock risk"
             ],
             "verifyAns": 1,
-            "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+            "arHint": "تأكد من الفرق: الخطر القاتل يستوجب إشعار إيقاف فوري (أحمر)، أما نقص الأوراق دون خطر فوري فيحصل على مهلة ١٤ يوماً (أصفر).",
             "stretchTrap": "Improvement Notice sets a deadline to fix a breach; Prohibition Notice halts right-now deadly work immediately.",
             "stretchAns": "Imminent risk of losing a hand or finger triggers immediate Prohibition stop-work."
           },
@@ -2153,7 +2186,7 @@ export const CURRICULUM = {
               "The Check review stage"
             ],
             "verifyAns": 3,
-            "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+            "arHint": "الرافعة #1 اجتازت الفحص وشهادتها موقّعة في الدرج B؛ استخدامها ينقذ الرفع بأمان بينما يُوقف عمل الرافعة #2.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2175,7 +2208,7 @@ export const CURRICULUM = {
               "Formal audit sign-off log"
             ],
             "verifyAns": 0,
-            "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+            "arHint": "اربط كل مخالفة بإشعارها الصحيح: أحمر للخطر المباشر (حبل مقطوع ٤٠٪)، وأصفر لسجل التدريب غير الملفوف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2197,7 +2230,7 @@ export const CURRICULUM = {
               "Ladders bypass ISO reviews"
             ],
             "verifyAns": 2,
-            "arHint": "Safety Management Systems (ISO 45001), PDCA & HRSD Enforcement — Unit 2 (pp. 30–45) • CLOs 1.1, 2.2",
+            "arHint": "لخّص القرار مع فريقك: إيقاف الرافعة #2 فوراً، والتحويل للرافعة #1 المعتمدة، وأرشفة سجل التدريب الموقّع.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2210,7 +2243,52 @@ export const CURRICULUM = {
         ],
         "bestDecision": 0
       },
-      "cases": [],
+      "cases": [
+        {
+          "stem": "What main benefit does ISO 45001 give a warehouse network across Riyadh and Dammam?",
+          "options": [
+            "Cancels national labor inspections",
+            "Structures safety inside one system",
+            "Replaces required worker PPE checks",
+            "Eliminates every warehouse dock risk"
+          ],
+          "ans": 1,
+          "rationale": "ISO 45001 gives a clear global management system that works alongside national HRSD law."
+        },
+        {
+          "stem": "A safety lead compares monthly slip totals against last year's target. Which PDCA step is this task?",
+          "options": [
+            "The Plan policy setting",
+            "The Do training rollout",
+            "The Act upgrade action",
+            "The Check review stage"
+          ],
+          "ans": 3,
+          "rationale": "Tracking data and measuring results against targets belong to the Check step of PDCA."
+        },
+        {
+          "stem": "An inspector notes two torn floor signs with low danger and gives twenty-one days to fix them. What notice fits?",
+          "options": [
+            "Yellow improvement notice",
+            "Red prohibition shutdown",
+            "Annual PDCA policy update",
+            "Formal audit sign-off log"
+          ],
+          "ans": 0,
+          "rationale": "A Yellow Improvement Notice sets a deadline to fix non-critical gaps without stopping work."
+        },
+        {
+          "stem": "During an audit, a supervisor claims weekly ladder checks happen, but no sheet is signed. What does the auditor conclude?",
+          "options": [
+            "Oral claims prove safe work",
+            "Signed sheets are optional",
+            "Compliance cannot be proven",
+            "Ladders bypass ISO reviews"
+          ],
+          "ans": 2,
+          "rationale": "Under the written proof rule, an undocumented check counts as no proof of compliance."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #02 — HRSD Notice & PDCA Action Plan",
         "prompt": "During an audit at Dammam Hub, an inspector finds an unguarded conveyor belt running near packers' sleeves AND unsigned monthly fire-extinguisher tags. Write a 30–40 word compliance response on blank paper.",
@@ -2355,55 +2433,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Dammam Cold Store and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Say the 4 PDCA steps in order and give one warehouse example of Check.",
+          "clue": "Plan → Do → Check → Act. Check means monthly audits or tracking near-miss KPIs."
         },
         {
-          "q": "Tell your partner 1 rule from Safety Management Systems, PDCA that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "When does an HRSD inspector issue a Yellow Notice vs. a Red Notice?",
+          "clue": "Yellow sets a deadline for non-urgent gaps; Red stops deadly work immediately."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Why does \"I checked the brakes verbally\" fail a legal HRSD safety audit?",
+          "clue": "If an inspection or training session is not signed and filed, it legally never happened."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "What is the main difference between OSHA and ISO 45001?",
+          "clue": "OSHA is US national law; ISO 45001 is a global voluntary safety system standard."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting ISO 45001 Standard...",
-          "...Global framework turning safety from ad-hoc fire-fighting in"
+          "ISO 45001 organizes safety around...",
+          "...the continuous Plan–Do–Check–Act loop."
         ],
         [
-          "When inspecting PDCA Engine...",
-          "...Plan (policy/goals) → Do (train/controls) → Check (audits/KP"
+          "During the Check phase, teams...",
+          "...run floor audits and track safety KPIs."
         ],
         [
-          "When inspecting Yellow vs. Red Card...",
-          "...Improvement Notice sets a deadline to fix a breach; Prohibit"
+          "A Yellow Improvement Notice sets...",
+          "...a deadline to fix low-risk compliance gaps."
         ],
         [
-          "When inspecting Written Proof Rule...",
-          "...Signed training logs, JSA sheets, and maintenance checks pro"
+          "A Red Prohibition Notice immediately...",
+          "...stops dangerous work with fatal risk."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Signed training and inspection logs...",
+          "...prove legal due diligence during audits."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "When managers upgrade next year’s rules...",
+          "...they complete the Act step of PDCA."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L02.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows all 4 steps of PDCA in order.",
+        "Find someone who can explain Yellow vs. Red HRSD Notices.",
+        "Find someone who knows the Written Proof Rule.",
+        "Find someone who knows what ISO 45001 stands for.",
+        "Find someone who knows the difference between OSHA and ISO 45001.",
+        "Find someone who can give 1 warehouse example of the Act step."
       ],
       "googleSlidesId": "1xz63PjDJ-qrSdbxIavGnPrZZaWMjGFW3YpC2YTW-OU8"
     },
