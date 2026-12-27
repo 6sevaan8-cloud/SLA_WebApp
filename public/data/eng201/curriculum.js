@@ -3357,20 +3357,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:50",
-          "title": "L04 Video #1",
+          "title": "Order Fulfillment & Delivery Windows",
           "youtubeId": "qhLqu6M7lcA"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:34",
-          "title": "L04 Video #2",
+          "title": "Time Prepositions (at / on / in / within)",
           "youtubeId": "UYjd9AU9jU8"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستندات الطلبات: PO و SO و ASN و POD.",
-        "points": []
+        "points": [
+          "الوقت المحدد بالساعة: نستخدم at + الساعة (at 4:00 PM) و between [T1] and [T2] لنوافذ التوصيل.",
+          "الأيام والتواريخ المحددة: نستخدم on + اليوم أو التاريخ (on Monday morning).",
+          "المدة والأشهر: نستخدم within + عدد أيام العمل، و in + الشهر.",
+          "تسلسل المستندات: أمر الشراء PO (المشتري) → أمر البيع SO (البائع) → إشعار الشحن ASN → إثبات التسليم POD."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L04 — Technical Terminology & formal tone Blueprint",
@@ -3398,36 +3403,51 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each technical sentence:",
           "cards": [
             {
-              "claim": "Rule check: at + [Clock Time] • between [T1] and [T2] — e.g. Same-day cut-off closes at 4:00 PM.",
+              "claim": "Same-day dispatch cut-off closes at 4:00 PM.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: Exact clock times always take \"at\"."
             },
             {
-              "claim": "Rule check: on + [Day / Exact Date] — e.g. Your van arrives on Monday morning.",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "Your pallets will arrive in Monday in 3:00 PM.",
+              "isFact": false,
+              "why": "MYTH: Days take \"on\" (on Monday) and clock times take \"at\" (at 3:00 PM)."
             },
             {
-              "claim": "Rule check: within + [X business days] • in + [Month] — e.g. Orders arrive within three business days.",
+              "claim": "Orders arrive within three business days.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: \"Within\" expresses a maximum business-day duration."
             },
             {
-              "claim": "Rule check: Buyer [PO] -> Seller [SO] -> Pre-Alert [ASN] -> Signed [POD] — e.g. EDI sent the ASN befor",
-              "isFact": true,
-              "why": "FACT: Core technical rule."
+              "claim": "A buyer signs the PO when the courier delivers the box.",
+              "isFact": false,
+              "why": "MYTH: The buyer signs the Proof of Delivery (POD), not the Purchase Order (PO)."
             },
             {
-              "claim": "Rule check: at + [Clock Time] • between [T1] and [T2] — e.g. Same-day cut-off closes at 4:00 PM.",
+              "claim": "EDI sends the ASN before collecting the signed POD.",
               "isFact": true,
-              "why": "FACT: Core technical rule."
+              "why": "FACT: The ASN pre-alerts the dock before final delivery proof (POD)."
+            },
+            {
+              "claim": "An order sent at 4:30 PM makes a 4:00 PM cut-off.",
+              "isFact": false,
+              "why": "MYTH: After 4:00 PM, dispatch moves to the next business day."
+            },
+            {
+              "claim": "High OTD means orders arrive inside the promised window.",
+              "isFact": true,
+              "why": "FACT: On-Time Delivery tracks deliveries hitting promised times."
+            },
+            {
+              "claim": "The seller sends a Purchase Order (PO) to confirm stock.",
+              "isFact": false,
+              "why": "MYTH: The buyer sends the PO; the seller replies with a Sales Order (SO)."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L04 Delivery Times & Doc Flow",
-        "brief": "Pick the exact time preposition or document sequence for each fulfillment item.",
+        "brief": "Pick the exact time preposition or document sequence for each of the 6 fulfillment items.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -3456,19 +3476,46 @@ export const CURRICULUM = {
               "PO, SO, ASN, then POD."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Delivery window: Give a clear 3-hour window on Wednesday morning.",
+            "opts": [
+              "Between nine and twelve.",
+              "Within nine until twelve.",
+              "Across nine toward twelve."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Pre-alert doc: Which notice warns the warehouse before arrival?",
+            "opts": [
+              "Signed delivery proof POD.",
+              "Advance notice called ASN.",
+              "Buyer request called a PO."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. OTD rate: 190 of 200 orders arrived on time. What is the OTD?",
+            "opts": [
+              "Eighty-five percent rate.",
+              "Ninety percent exact rate.",
+              "Ninety-five percent rate."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You matched at/on/within and the PO-SO-ASN-POD document chain.",
-        "trapNote": "Check the red box — use 'at' for clock times, 'on' for days, and check PO→POD."
+        "goodOutcome": "6/6 right! You matched at/on/within/between and the PO-SO-ASN-POD chain.",
+        "trapNote": "Check the red box — use \"at\" for clock times, \"on\" for days, and check PO→POD."
       },
       "liveJigsaw": {
         "title": "Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery Window",
-        "mission": "Resolve the live logistics scenario (Explaining a Missed 4:00 PM Cut-Off & Scheduling Delivery.",
+        "mission": "Explain the missed 4:00 PM cut-off politely, book Monday's delivery window, confirm monthly OTD and ASN/POD, and write 3 lines on paper.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from King Khalid Air Cargo: we use 🟢 exact clock.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Thank you for your PO — our cut-off closes at 4:00 PM.",
+          "We can dispatch on Monday between 9:00 AM and noon.",
+          "We will send the electronic ASN and collect signed POD."
         ],
         "gapSummary": "Best team plan: Explain the cut-off, then book tomorrow's window.",
         "roles": [
@@ -3483,17 +3530,17 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for your PO. Because our cut-off closes at 4:00 PM...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What kind of specialized facility processes thousands of individual online retail parcels daily?",
+            "verifyPrompt": "Which preposition fits an exact daily dispatch cut-off clock time?",
             "verifyOptions": [
-              "A bulk coal mining pit",
-              "An e-commerce fulfillment center",
-              "A maritime lighthouse tower",
-              "A passenger airline lounge"
+              "Closes in 4:00 PM",
+              "Closes at 4:00 PM",
+              "Closes on 4:00 PM",
+              "Closes by 4:00 PM"
             ],
             "verifyAns": 1,
-            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستن",
-            "stretchTrap": "within + [X business days] • in + [Month] — e.g. Orders arrive within three business days.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستندات الطلبات: PO و SO و ASN و POD.",
+            "stretchTrap": "Why must dispatchers state exact \"on [day] at [time]\" windows after a missed cut-off?",
+            "stretchAns": "Exact day and clock-time details prevent missed dock slots and keep OTD high."
           },
           {
             "key": "role_b",
@@ -3506,15 +3553,15 @@ export const CURRICULUM = {
               "Required Starter: \"So in business days, our lead time is... Could you share your OTD...?\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "In which retail model does an online seller forward orders directly to manufacturers?",
+            "verifyPrompt": "Which document does a seller send back to confirm a buyer Purchase Order?",
             "verifyOptions": [
-              "Cash store shelf pickup",
-              "In-house cold room aging",
-              "Annual cycle count check",
-              "Direct vendor drop shipping"
+              "Purchase Order (PO)",
+              "Proof of Delivery",
+              "Shipping Alert ASN",
+              "Sales Order (SO)"
             ],
             "verifyAns": 3,
-            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستن",
+            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستندات الطلبات: PO و SO و ASN و POD.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3528,15 +3575,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which virtual GPS boundary triggers an automatic phone alert when a van approaches?",
+            "verifyPrompt": "Which digital alert notifies a warehouse ahead of incoming pallet arrival?",
             "verifyOptions": [
-              "Smart delivery zone geofencing",
-              "Manual wooden pallet stacking",
-              "Fixed quarterly budget cap",
-              "Paper customs stamp seal"
+              "Advance Shipping Notice",
+              "Signed Delivery Receipt",
+              "Buyer Purchase Contract",
+              "Monthly Freight Invoice"
             ],
             "verifyAns": 0,
-            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستن",
+            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستندات الطلبات: PO و SO و ASN و POD.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3550,15 +3597,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which phrasal verb means resolving an unexpected address mix-up for an online shopper?",
+            "verifyPrompt": "What does a signed Proof of Delivery (POD) confirm at the buyer dock?",
             "verifyOptions": [
-              "Give away the truck",
-              "Sort out the error",
-              "Turn down the radio",
-              "Throw away the invoice"
+              "Future order pricing",
+              "Final goods handover",
+              "Dock shift scheduling",
+              "Warehouse rent terms"
             ],
             "verifyAns": 1,
-            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستن",
+            "arHint": "نركز على مواعيد التوصيل (Delivery Windows)، وقت الإغلاق اليومي (Cut-Off Time)، نسبة التسليم في الوقت المحدد (OTD)، ومستندات الطلبات: PO و SO و ASN و POD.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3577,9 +3624,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word dispatch confirmation note covering: [1] confirming the buyer's PO with a Sales Order, [2] delivery window on Wednesday between 9:00 AM and noon, and [3] sending an ASN and collecting POD.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Confirm the buyer PO with a Sales Order (SO).",
+          "State the window on Wednesday between 9:00 AM and noon.",
+          "Mention sending ASN & collecting POD; 30–40 words."
         ],
         "keywords": "cut-off at 4:00 PM, on Monday between..., PO -> SO -> ASN, digital POD & OTD",
         "modelAnswer": "Our OPD team has confirmed your Purchase Order with Sales Order #512 for dispatch tomorrow. Your pallets will arrive on Wednesday between nine and noon, after we transmit an electronic ASN and collect signed Proof of Delivery.",
@@ -3587,9 +3634,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "PO confirmed clearly with a Sales Order (SO).",
+          "Uses \"on Wednesday\" and \"between\" correctly.",
+          "Includes ASN & signed POD; 30–40 formal words."
         ]
       },
       "projectMilestone": null,
@@ -3716,55 +3763,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟢 Exact Clock\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 King Khalid Air Cargo cut-off update using Exact Clock Time (at / between).",
+          "clue": "Listen, repeat the exact clock time, and ask 1 check question."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🔵 Specific Days\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 delivery promise using Specific Days & Dates (on + weekday/date).",
+          "clue": "Make sure the speaker uses \"on\" rather than \"in\" before the day."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟠 Duration &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "State a lead-time promise using Duration & Months (within X days / in Month).",
+          "clue": "Repeat the exact business-day count back to confirm."
         },
         {
-          "q": "Give 1 King Khalid Air Cargo update using \"🟣 Doc Direction\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain the Doc Direction Rule (PO → SO → ASN → POD) in 1 short line.",
+          "clue": "Check who sends each document: buyer vs. seller."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Same-day dispatch cut-off closes...",
+          "...at 4:00 PM every business day."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Orders placed after the cut-off...",
+          "...ship out on Monday morning."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Standard pallets arrive reliably...",
+          "...within three business days."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "The buyer sends a Purchase Order...",
+          "...and the seller confirms with an SO."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "EDI sends an electronic ASN...",
+          "...before incoming trucks hit the gate."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "A signed digital Proof of Delivery...",
+          "...confirms final handover at the dock."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L04 example aloud.",
-        "Find someone who knows 2 technical words from L04.",
-        "Find someone who can write a 1-line King Khalid Air Cargo update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can use \"on Monday at 9:00 AM\" in one sentence.",
+        "Find someone who can name PO, SO, ASN, and POD in exact order.",
+        "Find someone who knows how to calculate 190 ÷ 200 OTD%.",
+        "Find someone who can explain what a daily cut-off time means.",
+        "Find someone who can use \"within three business days\" aloud.",
+        "Find someone who knows what EDI replaces in fulfillment offices."
       ]
     },
     {
