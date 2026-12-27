@@ -15508,14 +15508,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:31",
-          "title": "Linking words of contrast: BBC English Class Open on YouTube: youtu.be/PccE",
+          "title": "Linking Words of Contrast: BBC English Class",
           "youtubeId": "PccESvY9H58"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:45",
-          "title": "Greg's Tips for the Business Report Open on YouTube: youtu.be/LgLq_xEX62c  ",
+          "title": "Greg's Tips for the Business Report",
           "youtubeId": "LgLq_xEX62c"
         }
       ],
@@ -15549,41 +15549,59 @@ export const CURRICULUM = {
           "prompt": "Tap the broken sentences below to reveal the exact fix:",
           "rows": [
             {
-              "label": "Check 5",
-              "text": "Trainees practiced mock talks weekly; although, their final speaking scores rose sharply.",
+              "label": "Check 1",
+              "text": "Although the new software is costly, but it saves hours every week.",
               "isError": true,
-              "fix": "Use \"as a result\" instead of \"although\". 'As a result' links a clear cause (weekly practice) to its positive measurable outcome."
+              "fix": "Remove \"but\". Never pair 'Although' and 'but' inside the same sentence."
             },
             {
               "label": "Check 2",
-              "text": "Most participants noted... (strengths vs. risks) — e.g. \"Many interviewees gained skills, thoug",
+              "text": "This report is based on eighty surveys collected from Riyadh trainees.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Clean formal opening stating the neutral data source clearly."
             },
             {
               "label": "Check 3",
-              "text": "Although • Also • So • As a result • Finally — e.g. \"Although costs are high, overseas work bui",
-              "isError": false,
-              "fix": "Correct workplace rule."
+              "text": "Trainees practiced mock talks weekly; although, their final speaking scores rose sharply.",
+              "isError": true,
+              "fix": "Use \"as a result\" instead of \"although\". 'As a result' links cause (weekly practice) to outcome."
             },
             {
               "label": "Check 4",
-              "text": "In conclusion, it is advised / suggested that... — e.g. \"It is suggested that trainees research",
+              "text": "Most participants noted strong language gains, though visa approvals took extra time.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Balanced, objective finding presenting both a strength and a challenge."
             },
             {
               "label": "Check 5",
-              "text": "The purpose of this report is to... / After collecting data... — e.g. \"Research was carried out",
+              "text": "You guys must read the culture handbook before flying next month!",
+              "isError": true,
+              "fix": "Use impersonal register: \"It is advised that trainees read the culture handbook before traveling.\""
+            },
+            {
+              "label": "Check 6",
+              "text": "Although travel costs are high, overseas placements build lasting workplace confidence.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Accurate concession sentence using 'Although' with ZERO 'but'."
+            },
+            {
+              "label": "Check 7",
+              "text": "My best friend guesses that night-shift clerks dislike the new barcode scanner.",
+              "isError": true,
+              "fix": "Replace personal guesses with survey evidence: \"Most night-shift clerks reported concerns about the scanner.\""
+            },
+            {
+              "label": "Check 8",
+              "text": "In conclusion, it is recommended that new staff attend a pre-travel briefing.",
+              "isError": false,
+              "fix": "Clear, impersonal recommendation ready for a formal committee report."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S26 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 report checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -15612,9 +15630,36 @@ export const CURRICULUM = {
               "It is advised to take short breaks."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which Main Findings line keeps an objective, evidence-based tone?",
+            "opts": [
+              "Most staff noted steady gains.",
+              "All workers hated the new app.",
+              "My friend loved that old tool."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Pick the linker that shows a clear cause-and-effect outcome:",
+            "opts": [
+              "Staff trained; although, errors fell.",
+              "Staff trained; so their errors fell.",
+              "Staff trained; despite, errors fell."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Which editing choice keeps a formal report well-organized?",
+            "opts": [
+              "Add personal jokes in the heading.",
+              "Skip survey numbers in your draft.",
+              "Place action steps in Conclusion."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Balanced, objective report writing.",
+        "goodOutcome": "6/6 right! Balanced, objective report writing.",
         "trapNote": "Never pair 'Although' and 'but' in the same sentence."
       },
       "liveJigsaw": {
@@ -15622,8 +15667,8 @@ export const CURRICULUM = {
         "mission": "Debate screen balance vs. traditional habits, then deliver an objective 3-part spoken committee report!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about purpose & data?",
-          "Sure! At Riyadh Logistics Hub, we usually use objective pros &.",
+          "Excuse me, could I ask about the Purpose & Data Source?",
+          "Sure! At Riyadh Logistics Hub, we balance Objective Pros & Cons neutrally.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Share the survey source, balanced views, and clear advice.",
@@ -15638,7 +15683,7 @@ export const CURRICULUM = {
               "Clue: After collecting data from 60 clerks, two training gaps emerged.",
               "Use: 2 phrases (Although, Most participants, As a result)."
             ],
-            "spokenStarter": "Excuse me — Research was carried out through 80 student surveys.",
+            "spokenStarter": "Excuse me — research was carried out through 80 student surveys.",
             "verifyPrompt": "Which line properly states both purpose and data source in a formal report introduction?",
             "verifyOptions": [
               "I think delays happen.",
@@ -15648,8 +15693,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — كتابة التقارير الرسمية والحجج المتوازنة (Although & Formal Reports)",
-            "stretchTrap": "Although • Also • So • As a result • Finally — e.g. \"Although costs are high, overseas work builds confidence.\"",
-            "stretchAns": "'I am writing to request...' states the purpose of a formal business email clearly and politely."
+            "stretchTrap": "Fix this sentence: \"Although travel costs are high, but overseas work builds confidence.\"",
+            "stretchAns": "Remove 'but': \"Although travel costs are high, overseas work builds confidence.\""
           },
           {
             "key": "role_b",
@@ -15659,9 +15704,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Deliver a 3-sentence spoken report on working or training abroad: (1) Aim & survey source, (2) 1 strength + 1 challenge, (3) 'In conclusion, it is advised that...'!",
               "Clue: Digital tools teach strategy, yet staff need active screen breaks.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: State survey numbers neutrally and end with impersonal advice."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "In conclusion, it is advised that staff take short active screen breaks.",
             "verifyPrompt": "Which wording presents survey pros and cons objectively inside a Main Findings section?",
             "verifyOptions": [
               "Staff loved the change.",
@@ -15872,12 +15917,12 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Purpose & Data\".",
-          "clue": "Answer in 2 clear sentences using \"Purpose & Data\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Purpose & Data Source\".",
+          "clue": "Answer in 2 clear sentences using \"Purpose & Data Source\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Objective Pros &\".",
-          "clue": "Answer in 2 clear sentences using \"Objective Pros &\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Objective Pros & Cons\".",
+          "clue": "Answer in 2 clear sentences using \"Objective Pros & Cons\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Cohesive Report Flow\".",
@@ -15915,7 +15960,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Purpose & Data\".",
+        "Find someone who can say 1 sentence with \"Purpose & Data Source\".",
         "Find someone who knows 2 words from S26.",
         "Find someone who can ask a polite question about Riyadh Logistics Hub.",
         "Find someone who wakes up before 6:30 AM on class days.",
