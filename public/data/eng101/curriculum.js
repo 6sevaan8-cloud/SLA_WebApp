@@ -18106,14 +18106,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:01",
-          "title": "The 3rd conditional: What is it? How to use it! - English Open on YouTube: ",
+          "title": "The 3rd Conditional: What Is It? How to Use It!",
           "youtubeId": "YdCsmuBXahw"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:11",
-          "title": "Understanding communication for the workplace Open on YouTube: youtu.be/erd",
+          "title": "Understanding Communication for the Workplace",
           "youtubeId": "erdLGyEliEg"
         }
       ],
@@ -18143,44 +18143,59 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "sorter",
-          "title": "Sort It: 2nd vs. 3rd vs. Phrasal Verbs &",
+          "title": "Sort It: Conditionals vs. Phrasal Verbs",
           "prompt": "Tap the best box for each workplace example:",
           "bins": [
-            "2nd vs. 3rd",
-            "Phrasal Verbs &"
+            "2nd / 3rd Conditional",
+            "Phrasal Verbs"
           ],
           "items": [
             {
-              "text": "Complete the polite favour request: 'Would you mind plugging in the projector cable?'",
+              "text": "If I were branch manager, I would test new alerts early.",
               "bin": 0,
-              "why": "'Would you mind...' is always followed by the gerund ('verb-ing')."
+              "why": "2nd conditional uses 'If + past simple, would + V1' for present unreal advice."
             },
             {
-              "text": "take it on • figure it out • set up • get over — e.g. \"Don't give it up—overcome early setbacks",
+              "text": "If Omar had read the manual, he wouldn't have pressed that switch.",
+              "bin": 0,
+              "why": "3rd conditional uses 'If + had + V3, wouldn't have + V3' for past events."
+            },
+            {
+              "text": "If we had checked the address, we would have arrived on time.",
+              "bin": 0,
+              "why": "3rd conditional links a missed past condition to its imagined result."
+            },
+            {
+              "text": "If our office had a quiet room, staff would focus better.",
+              "bin": 0,
+              "why": "2nd conditional imagines a different present situation using simple past 'had'."
+            },
+            {
+              "text": "The printer error looked hard, yet Maha figured it out calmly.",
               "bin": 1,
-              "why": "Phrasal Verbs & Risks"
+              "why": "'Figure it out' is a separable phrasal verb with 'it' placed in the middle."
             },
             {
-              "text": "misunderstanding -> prevent | Would you mind + V-ing — e.g. \"Would you mind helping? — I don't ",
-              "bin": 0,
-              "why": "Problems & Favours"
-            },
-            {
-              "text": "phobia • anxiety • reflection • creature of habit — e.g. \"Reflecting on mistakes builds lasting",
+              "text": "The internship offered strong coaching, so Laila took it on.",
               "bin": 1,
-              "why": "Comfort Zone & Reflection"
+              "why": "'Take it on' means accepting a new role or challenge."
             },
             {
-              "text": "V2 -> would V1 (Now) | had V3 -> would have V3 (Past) — e.g. \"If I were you, I'd ask. If he'd l",
-              "bin": 0,
-              "why": "2nd vs. 3rd Conditional"
+              "text": "The contract had hidden risks, so our director turned it down.",
+              "bin": 1,
+              "why": "'Turn it down' means politely refusing an offer or contract."
+            },
+            {
+              "text": "When early setbacks appear, don't give it up — work through them!",
+              "bin": 1,
+              "why": "'Give it up' is a separable phrasal verb meaning quitting too soon."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R04 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 Units 7–9 checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -18204,14 +18219,41 @@ export const CURRICULUM = {
           {
             "label": "3. Spot the accurate third conditional sentence about a missed morning ferry.",
             "opts": [
-              "If he left early, he would have boarded.",
-              "If he would leave early, he had boarded.",
-              "If he had left early, he would have boarded."
+              "If he left now, he'd have boarded.",
+              "If he would leave, he had boarded.",
+              "If he had left, he'd have boarded."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Pick the accurate 2nd conditional advice line for a trainee:",
+            "opts": [
+              "If I were you, I'd check twice.",
+              "If I would be you, check twice.",
+              "If I am you, I will check twice."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Complete the sentence: 'Sami apologized ________ missing the call.'",
+            "opts": [
+              "to",
+              "for",
+              "from"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Which phrase politely declines a request when you are on deadline?",
+            "opts": [
+              "I am busy; ask someone else.",
+              "Send it later; I am busy.",
+              "Sorry, I can't do today."
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Units 7 to 9 locked in.",
+        "goodOutcome": "6/6 right! Units 7 to 9 locked in.",
         "trapNote": "Watch 'Would you mind + V-ing', pronoun splitting, and 'If + had + V3'."
       },
       "liveJigsaw": {
@@ -18219,8 +18261,8 @@ export const CURRICULUM = {
         "mission": "Test each other aloud across Unreal Conditionals, Phrasal Verbs, Workplace Requests & Comfort Zones!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about 2nd vs. 3rd?",
-          "Sure! At Jeddah Islamic Port, we usually use phrasal verbs &.",
+          "Excuse me, could I ask about 2nd vs. 3rd Conditional?",
+          "Sure! At Jeddah Islamic Port, we use separable phrasal verbs like 'figure it out'.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Drill conditionals, phrasal verbs, and polite requests.",
@@ -18235,7 +18277,7 @@ export const CURRICULUM = {
               "Clue: Cross out any option that puts 'would' right after 'If'!",
               "Use: 2 phrases (If I had, figure it out, Would you mind)."
             ],
-            "spokenStarter": "Excuse me — If I were you, I'd ask. If he'd left, he'd have caught it.",
+            "spokenStarter": "If I had seen the calendar alert earlier, I would have called ahead.",
             "verifyPrompt": "Pick the accurate 3rd conditional condition for a missed shipment from yesterday:",
             "verifyOptions": [
               "If he left earlier,",
@@ -18245,8 +18287,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 1 (الوحدات 7–9)",
-            "stretchTrap": "misunderstanding -> prevent | Would you mind + V-ing — e.g. \"Would you mind helping? — I don't mind at all!\"",
-            "stretchAns": "'What if we try this instead?' invites collaborative problem solving politely."
+            "stretchTrap": "Fix this sentence: \"If I would have known, I figured out it.\"",
+            "stretchAns": "Use 'had known' and split 'figured it out': \"If I had known, I would have figured it out.\""
           },
           {
             "key": "role_b",
@@ -18256,9 +18298,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Ask 1 polite 'Would you mind + V-ing...?' favour, propose 1 deadline-prevention rule, and share how you overcame 1 comfort-zone fear!",
               "Clue: 'Turned down the offer' -> 'She turned it down politely.'",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Pair 'Would you mind + V-ing?' with 'No, not at all!' and name 1 prevention rule."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Would you mind checking my summary note before tomorrow's call?",
             "verifyPrompt": "Replace 'the meeting' with 'it' inside a separable phrasal verb accurately:",
             "verifyOptions": [
               "They put off it.",
@@ -18469,30 +18511,30 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"2nd vs. 3rd\".",
-          "clue": "Answer in 2 clear sentences using \"2nd vs. 3rd\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"2nd vs. 3rd Conditional\".",
+          "clue": "Answer in 2 clear sentences using 'If + past / had + V3', then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Phrasal Verbs &\".",
-          "clue": "Answer in 2 clear sentences using \"Phrasal Verbs &\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Phrasal Verbs & Risks\".",
+          "clue": "Answer in 2 clear sentences using 'figure it out / take it on', then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Problems & Favours\".",
-          "clue": "Answer in 2 clear sentences using \"Problems & Favours\", then ask \"And you?\""
+          "clue": "Answer in 2 clear sentences using 'Would you mind + -ing?', then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Comfort Zone &\".",
-          "clue": "Answer in 2 clear sentences using \"Comfort Zone &\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Comfort Zone & Reflection\".",
+          "clue": "Answer in 2 clear sentences about learning from a mistake, then ask \"And you?\""
         }
       ],
       "halfSentences": [
         [
-          "Don't give it...",
-          "...up—overcome early setbacks!."
+          "Don't give it up —",
+          "...overcome early setbacks!"
         ],
         [
-          "Would you mind helping? —...",
-          "...I don't mind at all!."
+          "Would you mind helping? —",
+          "...I don't mind at all!"
         ],
         [
           "Reflecting on mistakes...",
@@ -18512,7 +18554,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"2nd vs. 3rd\".",
+        "Find someone who can say 1 sentence with \"2nd vs. 3rd Conditional\".",
         "Find someone who knows 2 words from R04.",
         "Find someone who can ask a polite question about Jeddah Islamic Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
