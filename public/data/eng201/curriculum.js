@@ -4405,20 +4405,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:17",
-          "title": "L06 Video #1",
+          "title": "Professional Business Emails in Logistics",
           "youtubeId": "amJZXjxnhTI"
         },
         {
           "slot": 2,
           "slide": 13,
           "duration": "2:55",
-          "title": "L06 Video #2",
+          "title": "English for Emails: Formal vs. Informal",
           "youtubeId": "3-QoPcJHQws"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتدرب على كتابة رسائل البريد الإلكتروني المهنية لإبلاغ العملاء بتأخير الشحنات بأسلوب رسمي ومهذب وواضح.",
-        "points": []
+        "points": [
+          "عنوان رسالة واضح: [الغرض المحدد] - [رقم الطلب / التتبع] مثل Delay Notification - Order #ABC123.",
+          "افتتاحية رسمية: ,Dear [Mr./Ms. Last Name] متبوعة بـ ...We are writing to.",
+          "إشارة المرفقات والطلب المهذب: ...Please find attached و ...Kindly confirm receipt.",
+          "الاعتذار الرسمي والخاتمة: ...We sincerely apologize متبوعة بـ ,Kind regards أو ,Sincerely."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L06 — Technical Terminology & formal tone Blueprint",
@@ -4447,40 +4452,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "Complete the route description: 'Chilled lamb travelled under / ago Riyadh under / ago Dammam port.'",
+              "text": "Subject: hello friend / Hi Ali, we sent your stuff, cheers!",
               "isError": true,
-              "fix": "Use \"to / via\" instead of \"under / ago\"."
+              "fix": "Use a clear subject + ref #: Dispatch Notice - Order #302."
             },
             {
               "label": "Check 2",
-              "text": "Dear [Mr./Ms. Last Name], + We are writing to... — e.g. Dear Mr. Al-Harbi, We are writing to in",
+              "text": "Dear Mr. Al-Harbi, We are writing to confirm Order #ABC123.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Clear formal opening with title, surname, and purpose."
             },
             {
               "label": "Check 3",
-              "text": "Please find attached... • Kindly confirm receipt... — e.g. Please find attached the BOL for you",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "Please find attaching the commercial invoice for customs.",
+              "isError": true,
+              "fix": "Use past participle \"attached\": Please find attached the invoice."
             },
             {
               "label": "Check 4",
-              "text": "We sincerely apologize... • Kind regards, / Sincerely, — e.g. We sincerely apologize for any in",
+              "text": "Please find attached the Bill of Lading for your reference.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Standard B2B attachment phrasing."
             },
             {
               "label": "Check 5",
-              "text": "[Exact Purpose] - [Order / Tracking #] — e.g. Delay Notification - Order #ABC123 to Riyadh",
+              "text": "Kindly confirming receipt of the attached shipping files.",
+              "isError": true,
+              "fix": "Use base verb after \"Kindly\": Kindly confirm receipt..."
+            },
+            {
+              "label": "Check 6",
+              "text": "We sincerely apologize for the brief delay. Kind regards,",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Calm formal apology paired with a matching sign-off."
+            },
+            {
+              "label": "Check 7",
+              "text": "Your boxes are stuck at port again, sorry bro.",
+              "isError": true,
+              "fix": "Upgrade tone: We regret to inform you of a customs delay."
+            },
+            {
+              "label": "Check 8",
+              "text": "Further to our call, your updated ETA is Monday morning.",
+              "isError": false,
+              "fix": "Professional follow-up line linking back to a phone call."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L06 Formal Shipment Email Check",
-        "brief": "Pick the most professional B2B subject line, attachment phrase, or apology.",
+        "brief": "Pick the most professional B2B subject line, attachment phrase, or apology for each of the 6 email tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -4509,19 +4532,46 @@ export const CURRICULUM = {
               "My bad on delays. Cheers,"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Formal greeting: Open an email to client Mr. Al-Harbi.",
+            "opts": [
+              "Dear Mr. Al-Harbi,",
+              "Hey friend Al-Harbi,",
+              "Hi there Al-Harbi,"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Receipt request: Ask the client to confirm the attached file.",
+            "opts": [
+              "Confirming receipt fast.",
+              "Kindly confirm receipt.",
+              "Kindly to confirm file."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Call follow-up: Connect your email smoothly to an earlier call.",
+            "opts": [
+              "About that quick chat,",
+              "Like I said earlier,",
+              "Further to our call,"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your subject line, attachment cue, and formal closing fit B2B tone.",
+        "goodOutcome": "6/6 right! Your subject line, attachment cue, and formal closing fit B2B tone.",
         "trapNote": "Check the red box — include the order ID, polite request, and formal apology."
       },
       "liveJigsaw": {
         "title": "Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call",
-        "mission": "Resolve the live logistics scenario (Live Tone-Makeover Relay & Urgent Customs-Hold Follow-Up Call) by.",
+        "mission": "Upgrade 3 sloppy chat lines into a formal delay email aloud, include the reference # and Wednesday ETA, and confirm receipt politely.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from NEOM Logistics Zone: we use 🟢 crisp subject.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Delay Notification - Order #ABC123 to Riyadh.",
+          "Please find attached the Bill of Lading for your reference.",
+          "Further to our call, kindly confirm receipt. Kind regards,"
         ],
         "gapSummary": "Best team plan: Verify customs status, then send a calm delay email.",
         "roles": [
@@ -4536,17 +4586,17 @@ export const CURRICULUM = {
               "Required Starter: \"First, change the subject line to... and open with Dear...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Complete the route description: 'Chilled lamb travelled ___ Riyadh ___ Dammam port.'",
+            "verifyPrompt": "Which subject line gives a customs broker the clearest action?",
             "verifyOptions": [
-              "into / since",
-              "at / during",
-              "to / via",
-              "under / ago"
+              "Hello from shipping",
+              "Customs Hold #8840",
+              "Urgent mail for you",
+              "Box issue right now"
             ],
-            "verifyAns": 2,
+            "verifyAns": 1,
             "arHint": "نتدرب على كتابة رسائل البريد الإلكتروني المهنية لإبلاغ العملاء بتأخير الشحنات بأسلوب رسمي ومهذب وواضح.",
-            "stretchTrap": "Please find attached... • Kindly confirm receipt... — e.g. Please find attached the BOL for your reference.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "stretchTrap": "Why must a delay email include an Order or Tracking # in the subject line?",
+            "stretchAns": "Clear subject lines let clients and brokers find and act on the right shipment fast."
           },
           {
             "key": "role_b",
@@ -4559,12 +4609,12 @@ export const CURRICULUM = {
               "Required Starter: \"Good afternoon. Further to our email regarding Order...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "What does the acronym ETD indicate on an ocean vessel schedule from Dammam?",
+            "verifyPrompt": "Which phrase formally introduces an attached PDF Bill of Lading?",
             "verifyOptions": [
-              "Exact duty tax owed",
-              "Empty trailer door width",
-              "Emergency tire repair kit",
-              "Expected departure time out"
+              "Check the BOL here.",
+              "Read this PDF fast.",
+              "Grab attached file.",
+              "Please find attached."
             ],
             "verifyAns": 3,
             "arHint": "نتدرب على كتابة رسائل البريد الإلكتروني المهنية لإبلاغ العملاء بتأخير الشحنات بأسلوب رسمي ومهذب وواضح.",
@@ -4581,12 +4631,12 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which unique code lets both shipper and buyer monitor parcel location online?",
+            "verifyPrompt": "Choose the accurate phrase asking a buyer to confirm received files.",
             "verifyOptions": [
-              "Assigned parcel tracking number",
-              "Forklift engine serial plate",
-              "Warehouse aisle paint code",
-              "Monthly utility meter reading"
+              "Kindly confirm receipt.",
+              "Kindly confirms receipt.",
+              "Kindly to confirm file.",
+              "Kindly confirming file."
             ],
             "verifyAns": 0,
             "arHint": "نتدرب على كتابة رسائل البريد الإلكتروني المهنية لإبلاغ العملاء بتأخير الشحنات بأسلوب رسمي ومهذب وواضح.",
@@ -4603,14 +4653,14 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which term refers to bulk commercial goods moved by truck, train, ship, or plane?",
+            "verifyPrompt": "Which sign-off matches a formal email opened with \"Dear Ms. Mansour,\"?",
             "verifyOptions": [
-              "Office desk paper clips",
-              "Commercial transported cargo freight",
-              "Staff cafeteria lunch menu",
-              "Visitor lobby sofa set"
+              "Talk soon,",
+              "See ya later,",
+              "Kind regards,",
+              "Cheers bro,"
             ],
-            "verifyAns": 1,
+            "verifyAns": 2,
             "arHint": "نتدرب على كتابة رسائل البريد الإلكتروني المهنية لإبلاغ العملاء بتأخير الشحنات بأسلوب رسمي ومهذب وواضح.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
@@ -4630,9 +4680,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word formal shipment email body to a client covering: [1] Order #ABC123 dispatch under Tracking #TRK456789, [2] attached Bill of Lading and Monday ETA, and [3] polite closing invitation for questions.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Confirm Order #ABC123 dispatch under Tracking #TRK456789.",
+          "Mention the attached BOL and estimated Monday arrival.",
+          "Close politely inviting questions; 30–40 formal words."
         ],
         "keywords": "Please find attached, unforeseen delay, Kindly confirm receipt, Kind regards",
         "modelAnswer": "We are pleased to confirm that Order #ABC123 was dispatched today under tracking number TRK456789. Please find attached the Bill of Lading, with an estimated arrival on Monday. Please do not hesitate to contact us with questions.",
@@ -4640,9 +4690,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Order #ABC123 and Tracking #TRK456789 included.",
+          "Uses \"Please find attached\" + Monday ETA.",
+          "Polite formal close with zero slang; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -4769,55 +4819,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟢 Crisp Subject\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a Crisp Subject Line for a NEOM Logistics Zone delay email.",
+          "clue": "Check that both exact purpose and Order/Ref # are included."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🔵 Formal Opening\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Open a formal email to a client using Formal Opening (\"Dear Mr./Ms...\").",
+          "clue": "Add \"We are writing to inform you...\" clearly."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟠 Formal Attachment\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Introduce an attached PDF invoice using Formal Attachment (\"Please find attached...\").",
+          "clue": "Make sure the speaker uses \"attached\" (not \"attaching\")."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟣 Formal Apology\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give a polite delay apology and sign-off using Formal Apology & Close.",
+          "clue": "Listen for \"We sincerely apologize...\" and \"Kind regards,\"."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Delay Notification - Order #ABC123...",
+          "...is a crisp, searchable subject line."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Dear Mr. Al-Harbi, we are writing...",
+          "...to inform you of a brief port delay."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Please find attached the Bill of Lading...",
+          "...along with the commercial invoice."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Further to our phone conversation...",
+          "...your updated ETA is Monday morning."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Kindly confirm receipt of the files...",
+          "...so we can release the shipment slot."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "We sincerely apologize for the delay...",
+          "...and truly appreciate your patience."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L06 example aloud.",
-        "Find someone who knows 2 technical words from L06.",
-        "Find someone who can write a 1-line NEOM Logistics Zone update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can write a clear subject line with an Order #.",
+        "Find someone who knows 2 formal replacements for \"Hi bro / cheers\".",
+        "Find someone who can say \"Please find attached...\" correctly aloud.",
+        "Find someone who can open a follow-up email with \"Further to...\".",
+        "Find someone who can name the 2 details needed after a delay apology.",
+        "Find someone who knows when to use \"Kind regards,\" vs. \"Sincerely,\"."
       ]
     },
     {
