@@ -11292,14 +11292,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:09",
-          "title": "Writing Concisely - UNC Writing Center Open on YouTube: youtu.be/CHgdvQYXQC",
+          "title": "Writing Concisely – UNC Writing Center",
           "youtubeId": "CHgdvQYXQCk"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:53",
-          "title": "EASY 3-Step Exercise To INSTANTLY Improve Your Open on YouTube: youtu.be/S5",
+          "title": "3-Step Exercise to Improve Your Speaking",
           "youtubeId": "S5f0FKhPax0"
         }
       ],
@@ -11336,38 +11336,56 @@ export const CURRICULUM = {
               "label": "Check 1",
               "text": "Every morning before six, all forklifts have inspected by the shift mechanic.",
               "isError": true,
-              "fix": "Use \"are\" instead of \"have\". Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' us"
+              "fix": "Use \"are\" instead of \"have\". Present passive ('inspected by...') with plural 'forklifts' uses 'are'."
             },
             {
               "label": "Check 2",
               "text": "Does the new warehouse trainee speak fluent English during phone calls?",
               "isError": false,
-              "fix": "Correct! \"Does\" fits here."
+              "fix": "Correct! Present simple question with singular subject uses 'Does' + base verb."
             },
             {
               "label": "Check 3",
-              "text": "Our supervisor was not approve overtime hours yesterday because the shipment arrived early.",
+              "text": "Could you tell me where does the midterm exam hall open on Thursday?",
               "isError": true,
-              "fix": "Use \"did not\" instead of \"was not\". Past simple negative before base verb 'approve' with 'yesterday' uses 'did not'."
+              "fix": "Drop \"does\" and use statement order: \"where the midterm exam hall opens on Thursday\"."
             },
             {
               "label": "Check 4",
-              "text": "Wait—I do want to join the speaking team, even though I look nervous!",
+              "text": "All trainees must bring an official SLA ID badge to enter the testing hall.",
               "isError": false,
-              "fix": "Correct! \"do\" fits here."
+              "fix": "Correct! 'Must' + base verb expresses a mandatory exam rule (no 'to')."
             },
             {
               "label": "Check 5",
-              "text": "Every trainee cannot show an official SLA ID badge to enter the testing hall.",
+              "text": "If trainees will check their word count carefully, they will score full marks.",
               "isError": true,
-              "fix": "Use \"must\" instead of \"cannot\". 'Must' expresses a mandatory entry rule for all exam candidates."
+              "fix": "Remove \"will\" inside the If-clause: \"If trainees check their word count carefully...\"."
+            },
+            {
+              "label": "Check 6",
+              "text": "Our class has studied Units 1 to 6 carefully since the start of January.",
+              "isError": false,
+              "fix": "Correct! 'Since' pairs with an exact starting point ('the start of January')."
+            },
+            {
+              "label": "Check 7",
+              "text": "We received many useful informations about the exam pacing from our coach.",
+              "isError": true,
+              "fix": "Use \"useful information\" (no '-s', no 'many') because 'information' is uncountable."
+            },
+            {
+              "label": "Check 8",
+              "text": "On the other hand, do not spend too much time on one hard question.",
+              "isError": false,
+              "fix": "Correct! Exact contrast linker 'On the other hand,' + uncountable 'much time'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R03 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 integrated Units 1–6 midterm checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -11396,14 +11414,41 @@ export const CURRICULUM = {
               "On the other hand,"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Could you tell me when the midterm hall ________?",
+            "opts": [
+              "does open",
+              "opens",
+              "open"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. There is only ________ time left before the bell rings.",
+            "opts": [
+              "a little",
+              "a few",
+              "many"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Our class has studied Units 1 to 6 ________ January.",
+            "opts": [
+              "during",
+              "for",
+              "since"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You are ready for the Units 1 to 6 check at Madinah Airport Cargo.",
-        "trapNote": "Re-check prohibition 'must not', instant 'will' offers, and contrast linkers."
+        "goodOutcome": "6/6 right! You are fully ready for the Units 1–6 Midterm at Madinah Airport Cargo.",
+        "trapNote": "Re-check prohibition 'must not', indirect Q order, 'a little' (non-count), and 'since'."
       },
       "liveJigsaw": {
         "title": "Midterm Exam Readiness Coaching Clinic (Units 1–6)",
-        "mission": "Partner A shares exam rules and the 60-minute pacing plan; Partner B asks 2.",
+        "mission": "Partner A shares exam rules and the 60-minute pacing plan; Partner B asks 2 polite indirect questions and confirms 3 grammar traps.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about units 1–2 check?",
@@ -11422,7 +11467,7 @@ export const CURRICULUM = {
               "Strict rule: trainees must bring an official SLA ID badge and must not use phones.",
               "Writing tip: stay strictly between 30 and 40 words and cover all 3 numbered points."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "You must bring your SLA ID, and you must not open your phone.",
             "verifyPrompt": "Before locking the dock at night, ________ the supervisor sign the daily safety sheet?",
             "verifyOptions": [
               "is",
@@ -11432,8 +11477,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — البروفة النهائية للاختبار النصفي (الوحدات 1–6 وكتابة 30–40 كلمة)",
-            "stretchTrap": "Present Perfect (have/has + V3 + since/for), count vs non-count quantifiers, and balanced pros/cons ('On the other hand' / 'Overall').",
-            "stretchAns": "Present passive ('inspected by...') with plural 'forklifts' and routine 'Every morning' uses 'are'."
+            "stretchTrap": "Fix this exam paragraph plan: 'Although traffic is busy, but the metro is fast.'",
+            "stretchAns": "Never use 'although' and 'but' together — drop 'but' or use 'On the other hand,'."
           },
           {
             "key": "role_b",
@@ -11445,7 +11490,7 @@ export const CURRICULUM = {
               "You sometimes mix up 'since/for' and forget statement order in indirect questions.",
               "You will repeat the timing plan back aloud and promise to double-check your word count."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Could you tell me what time the exam hall opens?",
             "verifyPrompt": "Workers must handle glass lab jars ________ so nothing cracks on the steel bench.",
             "verifyOptions": [
               "gentle",
@@ -11674,28 +11719,28 @@ export const CURRICULUM = {
       ],
       "halfSentences": [
         [
-          "Every morning before six, all forklifts...",
-          "...are inspected by the shift mechanic."
+          "All visitors must wear safety vests...",
+          "...inside the busy port yard."
         ],
         [
-          "Does the new warehouse trainee...",
-          "...speak fluent English during phone calls?"
+          "Could you tell me what time...",
+          "...the midterm exam hall opens?"
         ],
         [
-          "Our supervisor did not approve overtime...",
-          "...hours yesterday because the shipment arrived early."
+          "If I check my verb tenses slowly,...",
+          "...I will avoid easy exam mistakes."
         ],
         [
-          "Wait—I do want to join the...",
-          "...speaking team, even though I look nervous!"
+          "Sixty minutes total and thirty to...",
+          "...forty words per paragraph — got it!"
         ],
         [
-          "Every trainee must show an official SLA...",
-          "...ID badge to enter the testing hall."
+          "Our class has studied Units 1 to 6...",
+          "...carefully since the start of January."
         ],
         [
-          "After forty years of hospital service,...",
-          "...Dr. Mansour celebrated his official career retirement."
+          "On the other hand, do not spend...",
+          "...too much time on one hard question."
         ]
       ],
       "bingoPrompts": [
