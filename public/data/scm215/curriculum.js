@@ -8012,7 +8012,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 12–47)",
       "title": "Midterm Revision 1: SCOR, SRM/CRM & Global Flows",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "60 min • 20 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -8080,8 +8080,10 @@ export const CURRICULUM = {
         "points": [
           "SCOR: Plan, Source, Make, Deliver, Return + 3 تدفقات.",
           "SRM للموردين، CRM للعملاء، وخريطة القوة × الاهتمام.",
-          "قارن دائماً التكلفة الكلية عند الوصول (Total Landed Cost) لا سعر المصنع فقط!"
-        ]
+          "قارن دائماً التكلفة الكلية عند الوصول (Total Landed Cost) لا سعر المصنع فقط!",
+          "تذكّر دائماً ربط قرارات SCOR وSRM/CRM بوعد الشركة وتوقعات العميل في السوق السعودي."
+        ],
+        "activityTip": "اربط كل حالة مراجعة بمرحلة SCOR الصحيحة وتحقق من التكلفة الكلية عند الوصول."
       },
       "stage1": {
         "blueprintTitle": "R01 Key Lesson Points",
@@ -8139,7 +8141,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "boardroom_sim",
         "title": "Midterm Executive Review — Units 1–3",
-        "brief": "Solve 3 core strategy, stakeholder, and global landed-cost checks.",
+        "brief": "Solve 6 core strategy, stakeholder, and global landed-cost checks.",
         "briefMeta": {
           "Exam": "Midterm Rev 1",
           "Units": "1–3",
@@ -8173,9 +8175,36 @@ export const CURRICULUM = {
               "Shared forecasts and clear trust"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Protecting Red Sea Chokepoint Supply",
+            "opts": [
+              "Add a regional nearshore hub",
+              "Keep one distant ocean plant",
+              "Hold zero backup vendor bids"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Handling Reverse Warranty Returns",
+            "opts": [
+              "Delay returns until next quarter",
+              "Run fast SCOR Return care",
+              "Drop CRM buyer claim logs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Aligning Strategy With Operations",
+            "opts": [
+              "Cut safety stock during peaks",
+              "Ship cheap goods by air",
+              "Match speed to buyer promise"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Strong Units 1–3 seminar mastery! Ready for Network, Ops & Lean review.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Double-check Total Landed Cost and Power/Interest quadrants!"
       },
       "liveJigsaw": {
@@ -8207,8 +8236,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "العودة والضمان في Return.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do many students forget the Return step inside the SCOR model?",
+            "stretchAns": "They focus only on forward deliveries, forgetting that fast warranty returns protect CRM buyer trust."
           },
           {
             "key": "B",
@@ -8228,8 +8257,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "CRM للعملاء والولاء.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should a firm avoid deep SRM partnerships with every small vendor?",
+            "stretchAns": "Teams have limited time, so deep collaboration must focus on critical, high-risk suppliers."
           },
           {
             "key": "C",
@@ -8270,13 +8299,13 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "التكلفة الكلية عند الوصول هي المقياس الصادق.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can the cheapest factory price still be the most expensive buying option?",
+            "stretchAns": "Long freight, customs duty, cargo insurance, and delay risk can push Total Landed Cost above local options."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Quick drill — name 1 Saudi port benefiting from Vision 2030!",
         "decisions": [
-          "Use full SCOR, group SRM/CRM, tailor updates, check cost.",
+          "Use SCOR, group SRM/CRM, tailor notes, and check cost.",
           "Check unit price only and send one memo to everyone.",
           "Run spot bids with key vendors and keep plans internal."
         ],
@@ -8298,7 +8327,7 @@ export const CURRICULUM = {
           "Clear active A2–B1 English."
         ],
         "keywords": "SCOR, SRM, CRM, stakeholder, landed cost",
-        "modelAnswer": "SCOR runs P-S-M-D-R with two-way info. SRM aligns key vendors; CRM retains buyers. Tailor updates via Power/Interest. Always compare Total Landed Cost (price+freight+duty+ins).",
+        "modelAnswer": "SCOR connects Plan, Source, Make, Deliver, and Return with two-way information flow. Deep SRM aligns critical suppliers, while CRM builds buyer loyalty. Tailor executive updates by Power and Interest, and always compare full Total Landed Cost.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -8437,10 +8466,10 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–3 (pp. 12–47) • ROUND #10",
           "stem": "Which cost belongs inside Total Landed Cost besides item price and freight?",
           "options": [
-            "Annual logo design fees",
+            "Local retail ad spend",
             "Customs duty and risk",
-            "Local showroom paint cost",
-            "Office staff break snacks"
+            "Storefront rent bills",
+            "Branch staff salaries"
           ],
           "ans": 1,
           "rationale": "True landed cost includes duty, cargo insurance, and delay risk alongside unit price."
@@ -8472,6 +8501,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on 1 SRM habit and 1 Landed Cost item.",
           "clue": "Check both answers."
+        },
+        {
+          "q": "Which SCOR stage is easiest to forget in real Saudi logistics?",
+          "clue": "Think about warranty returns."
+        },
+        {
+          "q": "How do you update a busy CEO vs. a daily warehouse supervisor?",
+          "clue": "Use Power × Interest."
+        },
+        {
+          "q": "Name 1 global chokepoint risk and 1 Vision 2030 advantage for Saudi ports.",
+          "clue": "Connect to nearshoring."
         }
       ],
       "halfSentences": [
@@ -8482,13 +8523,31 @@ export const CURRICULUM = {
         [
           "High-power, low-interest stakeholders...",
           "...need concise KPI updates to stay satisfied."
+        ],
+        [
+          "Information flows in both directions...",
+          "...connecting customer orders back and ETAs forward."
+        ],
+        [
+          "Deep SRM partnerships focus on...",
+          "...critical high-risk suppliers rather than commodity sellers."
+        ],
+        [
+          "Nearshoring brings production closer...",
+          "...to cut lead times and chokepoint exposure."
+        ],
+        [
+          "Strategic Fit means operations must...",
+          "...match the exact speed or cost promised to buyers."
         ]
       ],
       "bingoPrompts": [
         "Name SCOR 5 steps.",
         "SRM vs. CRM.",
         "Define Landed Cost.",
-        "Name 1 chokepoint."
+        "Name 1 chokepoint.",
+        "Explain Strategic Fit.",
+        "Name 1 Return step."
       ]
     },
     {
