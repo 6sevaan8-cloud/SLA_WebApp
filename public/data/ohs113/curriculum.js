@@ -1466,8 +1466,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
-        "points": []
+        "bigIdea": "السلامة تبدأ قبل وقوع الحادث: فرّق بين الخطر والمخاطرة والحادث وشبه الحادث، والتزم بواجبات نظام العمل السعودي (HRSD)، وتذكّر أن التكاليف الخفية غير المؤمَّن عليها تصل إلى ٤ أضعاف التكاليف المباشرة.",
+        "points": [
+          "الخطر مقابل المخاطرة (Hazard vs. Risk): الخطر هو مصدر الضرر (مثل بقعة زيت)، والمخاطرة هي احتمالية وقوع الضرر × شدته.",
+          "الحادث مقابل شبه الحادث (Accident vs. Near Miss): الحادث يسبب إصابة أو تلفاً، أما شبه الحادث فهو تحذير مجاني بدون إصابة.",
+          "واجبات نظام العمل السعودي (HRSD): يوفّر صاحب العمل موقعاً آمناً ومعدات وقاية مجانية (PPE)، ويلتزم العامل بارتدائها وعدم تعطيل الحواجز.",
+          "جبل التكاليف (Cost Iceberg): يغطي التأمين التكاليف المباشرة الظاهرة فقط، بينما تبقى التكاليف غير المباشرة (توقف العمل، الغرامات، السمعة) مخفية وأكبر بـ ٤ مرات."
+        ],
+        "activityTip": "صنّف كل موقف في المستودع إلى آمن أو إيقاف عمل، ثم احسب التكاليف المباشرة وغير المباشرة مع زميلك."
       },
       "stage1": {
         "blueprintTitle": "4-Pillar OHS Foundation Blueprint",
@@ -1527,12 +1533,12 @@ export const CURRICULUM = {
         }
       },
       "aiSim": {
-        "title": "L01 Quick Check",
+        "title": "L01 Safety Risk Lab — 6 Quick Checks",
         "brief": "Pick 1 best answer in each box.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At Riyadh Hub Bay 3, a leaking roof wets the ramp, but nobody has slipped yet. What is this?",
+            "label": "1. Wet Ramp — No Fall Yet",
             "opts": [
               "An insured direct loss claim",
               "An active slip hazard today",
@@ -1541,7 +1547,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. A stacked carton drops beside a loader and cracks zero goods. How should you record it?",
+            "label": "2. Falling Carton — Zero Injury",
             "opts": [
               "Log a free near miss warning",
               "File a lost-time injury claim",
@@ -1550,21 +1556,48 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. A forklift hits a rack and shuts the bay for six hours. Which cost stays hidden from insurance?",
+            "label": "3. 6-Hour Bay Shutdown Cost",
             "opts": [
               "The driver clinic bill",
               "The bent steel beam",
               "The lost bay downtime"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Free Safety Boots Duty",
+            "opts": [
+              "Employer legal HRSD duty",
+              "Worker monthly pay deduct",
+              "Optional shift supervisor tip"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Taped-Off Machine Sensor",
+            "opts": [
+              "Safe shortcut for peak shift",
+              "Worker breaks safety duty",
+              "Insured direct equipment loss"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Positive Safety Culture",
+            "opts": [
+              "Hide faults from supervisors",
+              "Wait for yearly ministry visit",
+              "Report near misses blame-free"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 3 safety basics are solid at Riyadh Hub Bay 3—you separated hazards, near misses, and hidden costs.",
-        "trapNote": "Re-check the L01 rule separating hazards, near misses, and uninsured indirect costs before trying again."
+        "goodOutcome": "All 6 safety basics are solid at Riyadh Hub Bay 3—you separated hazards, near misses, HRSD duties, and hidden costs.",
+        "trapNote": "Re-check the L01 rule separating hazards, near misses, HRSD duties, and uninsured indirect costs before trying again."
       },
       "liveJigsaw": {
         "title": "Dual-Account Forklift Collision & Cost Audit",
-        "mission": "Combine your financial and floor facts without looking at each other's notes to calculate.",
+        "mission": "Read both role cards openly side-by-side, then calculate Direct vs. Indirect SAR costs and agree on 1 safety culture fix.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -1592,7 +1625,7 @@ export const CURRICULUM = {
               "A closed near-miss event log"
             ],
             "verifyAns": 0,
-            "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+            "arHint": "التكاليف المباشرة (يغطيها التأمين) هي المستشفى وإصلاح الرف. أما الغرامات وتوقف الرصيف فهي تكاليف غير مباشرة.",
             "stretchTrap": "Saudi HRSD requires Employers to provide safe sites and free PPE, while Employees must wear PPE and never disable guards.",
             "stretchAns": "Any condition with the potential to cause harm is a Hazard."
           },
@@ -1615,7 +1648,7 @@ export const CURRICULUM = {
               "A hidden overtime replacement"
             ],
             "verifyAns": 2,
-            "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+            "arHint": "إغلاق الرصيف ٩ ساعات أدى لغرامة التأخير، وعدم الإبلاغ عن شبه الحادث بسبب الخوف من اللوم تسبب في الحادث.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -1637,7 +1670,7 @@ export const CURRICULUM = {
               "Optional insurance bonus plan"
             ],
             "verifyAns": 1,
-            "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+            "arHint": "تأكد من تصنيف كل تكلفة إلى مباشرة أو غير مباشرة، واذكر واجب صاحب العمل والعامل حسب نظام HRSD.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -1659,7 +1692,7 @@ export const CURRICULUM = {
               "Lost orders from late trucks"
             ],
             "verifyAns": 3,
-            "arHint": "Foundations, Safety Culture, HRSD Law & The Cost Iceberg — Unit 1 (pp. 16–29) • CLOs 1.1, 3.1",
+            "arHint": "اجمع قائمتي التكاليف مع فريقك واتفق على ٣ خطوات واضحة لنشر ثقافة الإبلاغ عن شبه الحوادث بدون لوم.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -1672,7 +1705,52 @@ export const CURRICULUM = {
         ],
         "bestDecision": 1
       },
-      "cases": [],
+      "cases": [
+        {
+          "stem": "A cracked pallet edge sticks out into Aisle 3 before any worker walks past it. How should a team classify it?",
+          "options": [
+            "A physical workplace hazard",
+            "A recorded medical claim case",
+            "An indirect financial expense",
+            "A closed near-miss event log"
+          ],
+          "ans": 0,
+          "rationale": "A hazard is any object or condition that has the potential to cause harm."
+        },
+        {
+          "stem": "A loose strap snaps near a loader's face at Yanbu Hub, leaving zero injury and zero damage. What is this event?",
+          "options": [
+            "A direct insured clinic loss",
+            "A minor lost-time accident",
+            "A reportable near-miss event",
+            "A hidden overtime replacement"
+          ],
+          "ans": 2,
+          "rationale": "A near miss involves no injury or damage, yet it warns that harm nearly happened."
+        },
+        {
+          "stem": "In a cold-store hub, management supplies safe racking while staff wear issued coats and report loose bolts. What HRSD principle fits?",
+          "options": [
+            "Unpaid contractor shift rule",
+            "Shared workplace safety duty",
+            "Single-owner manager liability",
+            "Optional insurance bonus plan"
+          ],
+          "ans": 1,
+          "rationale": "Saudi HRSD safety works as a partnership: employers provide safe gear and sites, while workers follow rules and report faults."
+        },
+        {
+          "stem": "After a rack scrape halts loading at Jeddah Port, which expense sits below the Cost Iceberg waterline?",
+          "options": [
+            "First-aid dressing for a cut",
+            "Hospital x-ray billing fees",
+            "Insured vehicle repair bill",
+            "Lost orders from late trucks"
+          ],
+          "ans": 3,
+          "rationale": "Lost orders, delays, and extra training are uninsured indirect costs hidden below the waterline."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #01 — Cost Iceberg & HRSD Memo",
         "prompt": "A Dammam cold-store manager refuses to stop work to fix a loose dock plate, saying 'Our insurance covers injuries anyway.' On blank paper, write a 30–40 word safety memo advising the manager.",
@@ -1817,55 +1895,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Riyadh Hub Bay 3 and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Explain the difference between a Hazard and a Risk using one Riyadh Hub example.",
+          "clue": "A hazard is the source of harm (oil spill); risk is likelihood × severity of injury."
         },
         {
-          "q": "Tell your partner 1 rule from Foundations, Safety Culture, HRSD that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Why must workers report a Near Miss right away even when nobody was hurt?",
+          "clue": "Near misses are free warnings—fixing them early prevents serious future injuries."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Under Saudi HRSD law, name one Employer duty and one Worker duty.",
+          "clue": "Employers provide safe sites and free PPE; workers wear PPE and keep guards intact."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "A forklift hit stops Bay 2 for 9 hours. Name one Direct Cost and two Indirect Costs.",
+          "clue": "Direct: hospital/rack bill. Indirect: late delivery penalties, HRSD fines, lost clients."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Hazard vs. Risk...",
-          "...A Hazard is anything that can hurt you (an oil spill); Risk "
+          "A workplace Hazard is anything...",
+          "...with the potential to cause harm."
         ],
         [
-          "When inspecting Accident vs. Near Miss...",
-          "...An Accident causes actual injury or damage; a Near Miss is a"
+          "Risk measures two factors together...",
+          "...likelihood multiplied by severity."
         ],
         [
-          "When inspecting HRSD Legal Partnership...",
-          "...Saudi HRSD requires Employers to provide safe sites and free"
+          "A Near Miss gives teams...",
+          "...a free warning before anyone gets hurt."
         ],
         [
-          "When inspecting The Cost Iceberg...",
-          "...Insurance covers visible Direct Costs, but hidden Indirect C"
+          "Under Saudi HRSD law, employers...",
+          "...must give safe sites and free PPE."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Hidden indirect accident costs...",
+          "...can reach four times insured direct bills."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "A positive safety culture encourages...",
+          "...blame-free reporting of hazards early."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L01.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who can define Hazard vs. Risk.",
+        "Find someone who knows why a Near Miss matters.",
+        "Find someone who can name one HRSD employer duty.",
+        "Find someone who can name one HRSD worker duty.",
+        "Find someone who can give 2 hidden Indirect Costs.",
+        "Find someone who can describe a positive safety culture."
       ],
       "googleSlidesId": "1WFn0KZM2yrIMADANgPO3lBLyZaBwbGtC5scn58Ztwgk"
     },
