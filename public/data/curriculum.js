@@ -12807,9 +12807,36 @@ export const CURRICULUM = {
           {
             "label": "3. Process & Security",
             "opts": [
-              "APIs, Encryption, gates",
-              "Separate Excel silos",
-              "Open shared folders"
+              "APIs + encrypted gates",
+              "Separate Excel spreadsheets",
+              "Unsecured shared folders"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Partner Traceability",
+            "opts": [
+              "Single-team email thread",
+              "Shared blockchain ledger",
+              "Weekly scanned PDF files"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Bounce Back From Shocks",
+            "opts": [
+              "Keep rigid paper chains",
+              "Ignore disruption plans",
+              "Build agile resilience"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Stop Return to Paper",
+            "opts": [
+              "Train floor champions",
+              "Fine clerks for errors",
+              "Hide software feedback"
             ],
             "best": 0
           }
@@ -12822,9 +12849,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Draw 3 action columns: [People Training] + [Simpler Process] + [Clear Tech Habit].",
         "phrases": [
-          "Buying the cloud WMS alone failed because [state your specific workplace choice].",
-          "To help floor staff drop paper clipboards, we should [state your specific workplace choice].",
-          "We will know the change succeeded when [state your specific workplace choice]."
+          "Buying the cloud WMS alone failed because ___.",
+          "To help floor staff drop paper clipboards, we should ___.",
+          "We will know the change succeeded when ___."
         ],
         "gapSummary": "Paired the cloud WMS with floor-champion training and simplified 4-step routines so People, Process, and Tech align.",
         "resolutionPoints": [
@@ -12891,7 +12918,7 @@ export const CURRICULUM = {
               "Digital Transformation needs 3 equal parts: People (training), Process (clean flow, no silos), and Tech.",
               "Staff welcome new bots when trained hands-on and shown how bots remove boring typing."
             ],
-            "spokenStarter": "My card has an important safety rule: Digital Transformation needs 3 equal parts: People (training), Process (clean flow, no.",
+            "spokenStarter": "My card has an important safety rule: Digital Transformation needs 3 equal parts: People (training), Process (clean flow), and Tech.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Transformation needs new software alone; old Excel silos stay.",
@@ -12926,48 +12953,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Besides Technology, which two elements must change for successful Digital Transformation?",
+          "stem": "Alongside Technology, which two pillars must align for lasting Digital Transformation?",
           "options": [
-            "An unattended night bot",
-            "People and business processes",
-            "Static monthly KPI sheets",
-            "A manager approval gate"
-          ],
-          "ans": 1,
-          "rationale": "Digital transformation requires aligning Technology, People, and Processes together."
-        },
-        {
-          "stem": "A 15-depot logistics firm wants to adopt AI picking without risking an expensive company-wide failure. What is Stage 3 of the roadmap?",
-          "options": [
-            "Switch all 15 depots blindly",
-            "Delete every manual checklist",
-            "Run a small-scale pilot first",
-            "Fire experienced shift leads"
-          ],
-          "ans": 2,
-          "rationale": "Starting with a small Pilot / Proof of Concept tests real results cheaply before scaling."
-        },
-        {
-          "stem": "Food exporters, port customs, and retail buyers want a shared, tamper-proof record of every handoff. Which technology provides this?",
-          "options": [
-            "Static monthly KPI sheets",
-            "Offline local text files",
-            "Static weekly PDFs",
-            "A shared Blockchain ledger"
-          ],
-          "ans": 3,
-          "rationale": "Blockchain offers decentralized, transparent, traceable shared records across partners."
-        },
-        {
-          "stem": "Workers fear a new automation tool and secretly return to manual Excel sheets, while sales and warehouse files stay separate. Name both barriers.",
-          "options": [
-            "Change resistance and data silos",
-            "Excess training and agility",
-            "Pilot success and resilience",
-            "Strong security and clear team rules"
+            "People and processes",
+            "Macros and local folders",
+            "Static PDFs and printers",
+            "Data silos and overtime"
           ],
           "ans": 0,
-          "rationale": "Staff hesitation is Resistance to Change, and unshared systems are Data Silos."
+          "rationale": "Real transformation succeeds only when Technology, People, and Processes change together."
+        },
+        {
+          "stem": "A 15-depot firm wants to test AI picking without risking a network-wide failure. What step comes first?",
+          "options": [
+            "Switch all 15 depots now",
+            "Drop all backup manuals",
+            "Run one depot pilot",
+            "Cut veteran floor leads"
+          ],
+          "ans": 2,
+          "rationale": "A small pilot proves value and exposes glitches safely before scaling across all depots."
+        },
+        {
+          "stem": "Exporters, customs, and buyers need one shared, tamper-proof record of every cargo handoff. What fits best?",
+          "options": [
+            "Isolated local CSV files",
+            "Shared blockchain ledger",
+            "Weekly scanned PDF logs",
+            "Single-team email threads"
+          ],
+          "ans": 1,
+          "rationale": "Blockchain gives multiple partners a shared, traceable record that resists silent edits."
+        },
+        {
+          "stem": "Staff secretly return to old Excel files, and sales and depot data never connect. Name both barriers.",
+          "options": [
+            "Agility and high accuracy",
+            "Pilot KPIs and resilience",
+            "Strong roles and clear APIs",
+            "Resistance and data silos"
+          ],
+          "ans": 3,
+          "rationale": "Returning to old habits shows change resistance; unshared systems are data silos."
         }
       ],
       "deliverable": {
@@ -13143,7 +13170,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slide 22",
         "ARENA": "Slides 23–25"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Why can two firms buy the exact same cloud WMS and get completely different results?",
+          "clue": "Real Digital Transformation unites Technology, People (training), and Processes (simple routines)."
+        },
+        {
+          "q": "What is the difference between Agility and Resilience in a Saudi supply chain?",
+          "clue": "Agility means adapting fast to market shifts; Resilience means bouncing back fast from shocks."
+        },
+        {
+          "q": "Why should a 14-depot firm run a 2-week Pilot in 1 depot before scaling wide?",
+          "clue": "A small pilot catches bugs cheaply, measures real KPIs, and builds staff trust safely."
+        },
+        {
+          "q": "How do floor champions reduce resistance to change and stop return to Excel?",
+          "clue": "They coach peers hands-on in plain daily workflows and gather quick feedback on bugs."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Real Digital Transformation unites...",
+          "...Technology, People, and clean Processes."
+        ],
+        [
+          "Agility lets a supply chain...",
+          "...adapt quickly to sudden demand shifts."
+        ],
+        [
+          "Resilience helps a supply chain...",
+          "...bounce back fast after major shocks."
+        ],
+        [
+          "A shared blockchain ledger gives...",
+          "...partners one tamper-proof handoff record."
+        ],
+        [
+          "A 2-week pilot in one depot...",
+          "...proves value and finds bugs cheaply."
+        ],
+        [
+          "Training floor champions helps...",
+          "...stop staff returning to old spreadsheets."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows the 3 pillars of Digital Transformation.",
+        "Find someone who can explain Agility vs. Resilience.",
+        "Find someone who knows why a 1-depot pilot comes first.",
+        "Find someone who knows what a shared blockchain ledger does.",
+        "Find someone who can name 2 barriers to change.",
+        "Find someone who knows what floor champions do."
+      ]
     },
     {
       "index": 21,
