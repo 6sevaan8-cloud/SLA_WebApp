@@ -4696,7 +4696,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1",
       "title": "Network Design, Facility Allocation & Capacity Planning",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4760,12 +4760,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "تصميم الشبكة يحدد عدد المستودعات ومواقعها وسعتها لتقليل تكلفة النقل والوفاء بزمن التسليم.",
+        "bigIdea": "تصميم الشبكة يحدد عدد المستودعات ومواقعها وسعتها لتقليل التكلفة الكلية والوفاء بزمن التسليم.",
         "points": [
-          "مستودع مركزي واحد: مخزون أقل وإيجار أقل، لكن توصيل أبطأ للمدن البعيدة.",
-          "عدة مستودعات إقليمية: توصيل أسرع، لكن مخزون وإيجار أعلى.",
-          "خطط السعة للطلب الطبيعي والذروة دون بناء مساحات مهدرة!"
-        ]
+          "مستودع مركزي واحد (الرياض): يجمع مخزون الأمان ويخفض الإيجار، لكنه يبطئ التوصيل للمدن الساحلية.",
+          "ثلاثة مستودعات إقليمية (جدة، الرياض، الدمام): تسرّع التسليم وتخفض تكلفة النقل النهائي مقابل إيجار أعلى.",
+          "اختيار الموقع يعتمد على القرب من العملاء والموانئ والطرق السريعة والعمالة، لا على أرخص أرض فقط.",
+          "استخدم مستودعات 3PL المرنة في مواسم الذروة مثل رمضان بدلاً من دفع إيجار مساحات فارغة طوال العام."
+        ],
+        "activityTip": "في نشاط مقارنة الشبكة: اجمع الإيجار + النقل + المخزون معاً لتعرف أقل تكلفة كلية، وليس بنداً واحداً فقط."
       },
       "stage1": {
         "blueprintTitle": "L07 Key Lesson Points",
@@ -4863,9 +4865,36 @@ export const CURRICULUM = {
               "Lowest tax rate inside a remote zone"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Risk Pooling Benefit (1 Hub)",
+            "opts": [
+              "Lowers total safety stock.",
+              "Doubles final truck miles.",
+              "Raises fixed site leases."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Effect of Too Little Capacity",
+            "opts": [
+              "Drops rent costs per box.",
+              "Crowds docks and orders.",
+              "Speeds all dock turns."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Supply Chain Footprint Review",
+            "opts": [
+              "Tracks daily truck tires.",
+              "Sets annual staff pay.",
+              "Maps plants, hubs, lanes."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3-hub network + 3PL peak overflow hit 97% 24-hr SLA while cutting outbound transport 32%!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "More warehouses raise inventory & rent — balance total cost (Rent + Stock + Transport)!"
       },
       "liveJigsaw": {
@@ -4873,9 +4902,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 cost/speed clues to pick the lowest TOTAL network cost.",
         "paperGoal": "Draw 1-Hub (Riyadh) vs. 3-Hub (JED/RYD/DMM) trade-off.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, adding regional hubs affects our cost by...",
+          "Let us compare rent and stock against outbound trucking.",
+          "So our best footprint balances 3 hubs with 3PL overflow."
         ],
         "gapSummary": "Combine 4 cost/speed clues to pick the lowest TOTAL network cost.",
         "roles": [
@@ -4897,8 +4926,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "تعدد المستودعات يرفع تكلفة الإيجار.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does moving from 1 hub to 3 hubs increase fixed lease costs?",
+            "stretchAns": "You pay separate rent, utilities, and management overhead at three sites instead of one."
           },
           {
             "key": "B",
@@ -4918,8 +4947,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "المستودعات الإقليمية تخفض تكلفة النقل للمستفيد.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do 3 regional hubs save 3.5M SAR in outbound trucking each year?",
+            "stretchAns": "Shorter last-mile routes from nearby coastal hubs replace expensive cross-country long hauls."
           },
           {
             "key": "C",
@@ -4960,8 +4989,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "3 مستودعات تحقق التسليم اليومي بنسبة 97%.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why use temporary 3PL overflow during Ramadan instead of building a bigger hub?",
+            "stretchAns": "It absorbs the 2-month peak without paying rent for empty racks the other 10 months."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Peak Ramadan volume jumps +35% — add temporary 3PL overflow instead of building permanent concrete!",
@@ -4988,7 +5017,7 @@ export const CURRICULUM = {
           "Notes transport cost/speed win."
         ],
         "keywords": "network design, capacity, risk pooling, 3PL, footprint",
-        "modelAnswer": "1 Central hub pools safety stock and cuts rent, but slows distant deliveries. 3 Regional hubs (JED/RYD/DMM) slash outbound transport and hit next-day SLA; use 3PL overflow for peaks.",
+        "modelAnswer": "One central Riyadh hub pools safety stock and cuts rent, yet slows distant coastal deliveries. Three regional hubs in Jeddah, Riyadh, and Dammam slash outbound trucking and hit next-day SLAs using 3PL peak overflow.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -5160,8 +5189,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Would you use 1 hub or 3 hubs for luxury diamonds? What about water?",
-          "clue": "Explain using speed & stock value."
+          "q": "Would you use 1 hub or 3 hubs for luxury watches? What about bottled water?",
+          "clue": "Explain using value, weight, and delivery speed."
+        },
+        {
+          "q": "Name 2 key factors when picking a new Jeddah warehouse plot.",
+          "clue": "Compare highway access vs. cheap remote land."
+        },
+        {
+          "q": "How should a Saudi retailer handle a 2-month Ramadan demand spike?",
+          "clue": "Suggest 1 flexible option without empty rent."
+        },
+        {
+          "q": "Which city should get a 4th hub as NEOM and Tabuk grow?",
+          "clue": "Ask: 'What lane cost would that hub save?'"
         }
       ],
       "halfSentences": [
@@ -5170,15 +5211,33 @@ export const CURRICULUM = {
           "...but slows delivery to distant cities."
         ],
         [
+          "Three regional hubs cut truck miles...",
+          "...but raise fixed lease and staff costs."
+        ],
+        [
           "Flexible 3PL overflow storage handles...",
           "...short peak seasons without year-round rent waste."
+        ],
+        [
+          "Good site selection puts hubs near...",
+          "...highways, ports, buyers, and skilled staff."
+        ],
+        [
+          "Risk pooling inside one central hub...",
+          "...lets high-demand cities offset low-demand ones."
+        ],
+        [
+          "Reviewing your supply chain footprint yearly...",
+          "...keeps hubs aligned with new city growth."
         ]
       ],
       "bingoPrompts": [
-        "Define Risk Pooling.",
-        "Name 3 KSA hub cities.",
-        "Explain 3PL overflow.",
-        "Name 2 site factors."
+        "Find someone who can define Risk Pooling.",
+        "Find someone who can name the 3 main KSA hub cities.",
+        "Find someone who can explain 3PL peak overflow.",
+        "Find someone who can name 2 warehouse site factors.",
+        "Find someone who knows the downside of empty space.",
+        "Find someone who knows what a footprint map shows."
       ]
     },
     {
