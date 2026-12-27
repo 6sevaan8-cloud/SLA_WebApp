@@ -14937,7 +14937,7 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:55",
-          "title": "English for Emails: Formal and informal language Open on YouTube: youtu.be/",
+          "title": "English for Emails: Formal and Informal Language",
           "youtubeId": "3-QoPcJHQws"
         },
         {
@@ -14978,7 +14978,7 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
           "items": [
             {
-              "prompt": "Build a correct S25 sentence:",
+              "prompt": "Build a career power-word sentence:",
               "words": [
                 "Proactive",
                 "leaders",
@@ -14990,7 +14990,7 @@ export const CURRICULUM = {
               "answer": "Proactive leaders mitigate project risks early."
             },
             {
-              "prompt": "Build a correct S25 sentence:",
+              "prompt": "Build a formal email style rule:",
               "words": [
                 "Formal",
                 "emails",
@@ -15002,7 +15002,7 @@ export const CURRICULUM = {
               "answer": "Formal emails avoid slang and contractions."
             },
             {
-              "prompt": "Build a correct S25 sentence:",
+              "prompt": "Build a polite application closing:",
               "words": [
                 "Thank",
                 "you",
@@ -15014,24 +15014,80 @@ export const CURRICULUM = {
               "answer": "Thank you for considering my application."
             },
             {
-              "prompt": "Build a correct S25 sentence:",
+              "prompt": "Build a Present Perfect experience line:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "I",
+                "have",
+                "volunteered",
+                "at",
+                "two",
+                "career",
+                "fairs."
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "I have volunteered at two career fairs."
+            },
+            {
+              "prompt": "Build a formal application opener:",
+              "words": [
+                "Dear",
+                "Sir",
+                "or",
+                "Madam,",
+                "I",
+                "am",
+                "applying",
+                "today."
+              ],
+              "answer": "Dear Sir or Madam, I am applying today."
+            },
+            {
+              "prompt": "Build a 'because' sentence (NO comma!):",
+              "words": [
+                "I",
+                "speak",
+                "Arabic",
+                "because",
+                "I",
+                "grew",
+                "up",
+                "here."
+              ],
+              "answer": "I speak Arabic because I grew up here."
+            },
+            {
+              "prompt": "Build a ', so' sentence (YES comma!):",
+              "words": [
+                "I",
+                "work",
+                "hard,",
+                "so",
+                "I",
+                "meet",
+                "every",
+                "deadline."
+              ],
+              "answer": "I work hard, so I meet every deadline."
+            },
+            {
+              "prompt": "Build a polite formal request line:",
+              "words": [
+                "I",
+                "am",
+                "writing",
+                "to",
+                "request",
+                "the",
+                "updated",
+                "schedule."
+              ],
+              "answer": "I am writing to request the updated schedule."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S25 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 Jeddah Islamic Port checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -15060,9 +15116,36 @@ export const CURRICULUM = {
               "Yo manager, I want work next week."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Which closing matches an email that begins with 'Dear Sir or Madam,'?",
+            "opts": [
+              "Yours faithfully,",
+              "Yours sincerely,",
+              "See you tomorrow!"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Which line proves relevant experience up to today inside a personal statement?",
+            "opts": [
+              "I am volunteer last year.",
+              "I have volunteered twice.",
+              "I volunteering next week."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Choose the clean sentence about a cross-functional logistics team.",
+            "opts": [
+              "They use slang in emails.",
+              "They hide every schedule.",
+              "They work across teams."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Polished formal profile style.",
+        "goodOutcome": "6/6 right! Polished formal profile style.",
         "trapNote": "Put a comma before 'so' or 'but', never before 'because', and avoid casual slang."
       },
       "liveJigsaw": {
@@ -15070,8 +15153,8 @@ export const CURRICULUM = {
         "mission": "Deliver your 4-sentence professional profile out loud—then challenge your partner with a quick tone upgrade!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about 8 career power?",
-          "Sure! At Jeddah Islamic Port, we usually use formal vs. informal.",
+          "Excuse me, could I practice using two career power words in my profile?",
+          "Sure! At Jeddah Islamic Port, we always match formal openings and closings.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Give a four-line profile and fix one casual line.",
@@ -15086,7 +15169,7 @@ export const CURRICULUM = {
               "Clue: I have experience in dispatch, and I plan ahead well.",
               "Use: 2 phrases (I have experience in, plan ahead, In the future, I would like to)."
             ],
-            "spokenStarter": "Hello — Good leaders plan ahead and lower project risks early.",
+            "spokenStarter": "I have experience in dispatch, and my strength is proactive planning.",
             "verifyPrompt": "Staff from sales, finance, and shipping solve a port delay together. Which term fits this team?",
             "verifyOptions": [
               "Short-term team",
@@ -15096,8 +15179,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الملف المهني والبريد الرسمي (Formal Emails) والمرحلة الثالثة للمشروع",
-            "stretchTrap": "Motivation + Present Perfect + Strengths + Thanks — e.g. \"Thank you for considering my application.\"",
-            "stretchAns": "'Cross-functional' describes collaboration across several different departments in an organization."
+            "stretchTrap": "Fix this email closing after 'Dear Sir or Madam,': 'Yours sincerely, Ali'",
+            "stretchAns": "Pair 'Dear Sir or Madam,' with 'Yours faithfully,' (save 'sincerely' for named people)."
           },
           {
             "key": "role_b",
@@ -15107,9 +15190,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Upgrade Partner A's slang line into a formal email sentence, then pitch why you suit an Event Guide or Coordinator role!",
               "Clue: I am writing to request the updated deliverable schedule.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Check matching openings/closings and zero slang before replying."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Formally, we say: 'Dear Manager, I am writing to request the updated schedule.'",
             "verifyPrompt": "Which opening line suits a formal email to a Yanbu operations manager you do not know?",
             "verifyOptions": [
               "Hey boss, quick ask:",
@@ -15324,8 +15407,8 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"8 Career Power\".",
-          "clue": "Answer in 2 clear sentences using \"8 Career Power\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"8 Career Power Words\".",
+          "clue": "Answer in 2 clear sentences using \"8 Career Power Words\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Formal vs. Informal\".",
@@ -15336,8 +15419,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Application Persuasion\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Capitals & Comma\".",
-          "clue": "Answer in 2 clear sentences using \"Capitals & Comma\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Jeddah Islamic Port using \"Capitals & Comma Rule\".",
+          "clue": "Answer in 2 clear sentences using \"Capitals & Comma Rule\", then ask \"And you?\""
         }
       ],
       "halfSentences": [
@@ -15367,7 +15450,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"8 Career Power\".",
+        "Find someone who can say 1 sentence with \"8 Career Power Words\".",
         "Find someone who knows 2 words from S25.",
         "Find someone who can ask a polite question about Jeddah Islamic Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
