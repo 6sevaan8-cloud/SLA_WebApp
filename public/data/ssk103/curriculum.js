@@ -3036,7 +3036,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة الظاهرة صغيرة بينما الأسباب الحقيقية مخفية، وأفضل حل للخلافات هو التعاون للوصول إلى حل يربح فيه الجميع.",
-        "points": []
+        "points": [
+          "أنماط توماس-كيلمان الخمسة: التنافس (للطوارئ السريعة)، التعاون (حل يربح فيه الجميع)، الحل الوسط (تنازلات سريعة)، التكيّف (لحفظ الود في الأمور الصغيرة)، والتجنّب (مؤقتًا لتهدئة الأعصاب).",
+          "دورة الاستماع الفعّال: استمع بتركيز كامل دون مقاطعة أو هاتف، افهم المعنى والشعور، وأعد الصياغة للتحقق من الدقة.",
+          "نموذج الجبل الجليدي (Iceberg): الغضب الظاهر على السطح صغير، بينما المشاعر والمخاوف والاحتياجات الحقيقية مخفية تحت السطح.",
+          "عكس المعنى والشعور قبل الحل: جملة قصيرة تُظهر الفهم والاحترام تفتح الباب للتعاون وتمنع الرفض الدفاعي."
+        ],
+        "activityTip": "قبل أن تعطي أي حل سريع أثناء الخلاف، أعد صياغة قلق زميلك بكلمات لطيفة واسأل: (كيف نحلها معًا؟)."
       },
       "stage1": {
         "blueprintTitle": "L03 Key Ideas Blueprint",
@@ -3102,34 +3108,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. During a video call, Adel smiles, nods attentively, and keeps an open posture. Which communication channel is reinforcing his respect?",
+            "label": "1. A cold-chain leak threatens medicine in Bay 2 right now. Which Thomas-Kilmann mode fits an urgent safety stop?",
             "opts": [
-              "Nonverbal body language supporting spoken listening cues.",
-              "Word-meaning slang confusing international freight partners.",
-              "Written legal contracts enforcing strict wage rules."
+              "Competing with firm order",
+              "Avoiding talks until noon",
+              "Accommodating slow crews"
             ],
             "best": 0
           },
           {
-            "label": "2. Knowing the proper formality, response speed, and respectful tone on work chat apps is called what?",
+            "label": "2. Dispatch and Quality need a lasting win-win rule for hospital truck checks. Which TKI mode fits best?",
             "opts": [
-              "Team mood spreading in work meetings.",
-              "Digital manners for polite work chats.",
-              "First-number bias during price talks."
+              "Avoiding the check today",
+              "Collaborating on one plan",
+              "Competing over dock times"
             ],
             "best": 1
           },
           {
-            "label": "3. A multinational call fails because a direct critique felt polite to one manager but disrespectful to another culture. Which barrier occurred?",
+            "label": "3. Two shift leads each trade one small preference to finish a roster in 10 minutes. Which TKI mode is this?",
             "opts": [
-              "A physical barrier from faulty fiber cables.",
-              "A hardware barrier from dead laptop batteries.",
-              "A cultural barrier in feedback style norms."
+              "Avoiding all shift schedules",
+              "Competing for every bay slot",
+              "Compromising in the middle"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. A clerk snaps 'I hate this schedule!' while secretly worrying about his sick father. On the Iceberg Model, what is this?",
+            "opts": [
+              "Hidden root need inside",
+              "Public wall shift notice",
+              "Surface volume complaint"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Before giving advice, a lead says 'It sounds like the scanner freeze cost you 30 minutes.' Which skill is this?",
+            "opts": [
+              "Interrupting to speed up",
+              "Paraphrasing to show care",
+              "Avoiding the main problem"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A minor folder-color choice does not matter to you, so you let your teammate pick. Which TKI mode builds goodwill?",
+            "opts": [
+              "Competing over every detail",
+              "Avoiding team color talks",
+              "Accommodating small picks"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -3162,7 +3195,7 @@ export const CURRICULUM = {
               "Physical noise disrupting microphone audio clarity."
             ],
             "verifyAns": 0,
-            "arHint": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة ال",
+            "arHint": "تحدّث بهدوء، وقدّر دقة زميلك، واشرح موعد شحنة المستشفى الساعة 16:00 وادعه إلى حل تعاوني.",
             "stretchTrap": "What mistake happens if teams skip Thomas-Kilmann Conflict Modes & Active Listening (Iceberg Model)?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -3185,7 +3218,7 @@ export const CURRICULUM = {
               "Digital manners for polite work chats."
             ],
             "verifyAns": 3,
-            "arHint": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة ال",
+            "arHint": "شارك قلقك الحقيقي بعد خطأ أمس، وأعد ذكر الموعد النهائي واقترح فحصًا سريعًا مشتركًا.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -3208,7 +3241,7 @@ export const CURRICULUM = {
               "A lighting barrier inside the conference room."
             ],
             "verifyAns": 0,
-            "arHint": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة ال",
+            "arHint": "تحقّق من استخدام الاستماع الفعّال وأسلوب حل الخلاف المناسب في جملة زميلك.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -3231,7 +3264,7 @@ export const CURRICULUM = {
               "Compromising to reach a quick middle ground."
             ],
             "verifyAns": 3,
-            "arHint": "الاستماع الفعّال يعني التركيز الكامل وإعادة صياغة ما قاله الزميل للتأكد من الفهم. نموذج الجبل الجليدي يوضح أن المشكلة ال",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب 3 جمل تعكس حلًا تعاونيًا واضحًا يرضي الطرفين.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -3295,9 +3328,9 @@ export const CURRICULUM = {
         "prompt": "A veteran technician reacts defensively whenever a new planner suggests schedule edits, slowing morning dispatch. Write a 30–40 word conflict-and-listening plan covering: (1) Iceberg active listening, (2) empathetic paraphrasing, and (3) a Collaborating workflow.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Iceberg active listening beneath defense",
+          "Empathetic paraphrasing / respect",
+          "Collaborating win-win schedule rule"
         ],
         "keywords": "Help me understand..., It sounds like..., How can we both..., Win-win plan",
         "modelAnswer": "Listen actively using the Iceberg Model to uncover the veteran technician's past experiences and pride in reliability. Paraphrase his workload concerns empathetically to build mutual respect. Then collaborate on a shared morning cutoff rule protecting both planning and field realities.",
@@ -3305,9 +3338,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Iceberg active listening beneath defense",
+          "Empathetic paraphrasing / respect",
+          "Collaborating win-win schedule rule"
         ]
       },
       "projectMilestone": null,
@@ -3418,47 +3451,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Name a time you disagreed with a teammate. Which Thomas-Kilmann mode would solve it best?",
+          "clue": "Compare Collaborating, Compromising, and Accommodating."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Practice paraphrasing: echo your partner's last weekend story in 1 short sentence.",
+          "clue": "Start with 'It sounds like...' or 'So what you mean is...'"
         },
         {
-          "q": "Act out a quick 20s Dammam Express Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Explain the Iceberg Model to your partner using one angry workplace comment.",
+          "clue": "Say what appears on top vs. the hidden worry underneath."
         },
         {
-          "q": "Share 1 habit from Thomas-Kilmann Conflict Modes & Active you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "When is Competing (giving firm quick orders) the RIGHT conflict mode at a Saudi port?",
+          "clue": "Think about urgent safety stops or emergencies."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When both sides' goals and teamwork matter...",
+          "...use Collaborating for a win-win solution."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "When a roster is due in ten minutes...",
+          "...use Compromising to meet in the middle."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "During an urgent cold-chain safety leak...",
+          "...use Competing with firm quick orders."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "On the Iceberg Model of active listening...",
+          "...hidden fears sit beneath angry words."
+        ],
+        [
+          "Before proposing any quick workplace fix...",
+          "...paraphrase the speaker's concern calmly."
+        ],
+        [
+          "When tempers flare right before a client tour...",
+          "...use Avoiding briefly so emotions cool."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L03.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name all 5 Thomas-Kilmann conflict modes.",
+        "Find someone who knows when Competing is the right choice at work.",
+        "Find someone who can explain the Iceberg Model of listening.",
+        "Find someone who can paraphrase a partner's sentence without interrupting.",
+        "Find someone who chooses Accommodating to keep goodwill on small issues.",
+        "Find someone who knows why tempers cooling helps before solving a clash."
       ]
     },
     {
