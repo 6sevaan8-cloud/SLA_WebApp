@@ -11630,7 +11630,7 @@ export const CURRICULUM = {
           },
           {
             "title": "Threshold Triggers",
-            "body": "Business Intelligence (BI) Dashboards. Power BI and Tableau turn clean cloud tables into live KPI visuals."
+            "body": "Insight -> Power Automate / Zapier. Fires instant reorder or manager alert when a KPI crosses its limit."
           },
           {
             "title": "Feedback Loop",
@@ -11659,17 +11659,17 @@ export const CURRICULUM = {
             "label": "1. Clean Data Pipe (ETL)",
             "opts": [
               "Extract, Transform, then Load",
-              "Load mixed °F/°C raw data",
-              "Merge CSV files manually"
+              "Load raw mixed °F/°C tables",
+              "Merge messy Excel tabs weekly"
             ],
             "best": 0
           },
           {
             "label": "2. Manager Dashboard Screen",
             "opts": [
-              "40 charts on one view",
-              "5 KPIs with limits",
-              "Raw grid, no summary"
+              "40 tiny charts on one view",
+              "5 clear KPIs with limits",
+              "Raw data grid, no summary"
             ],
             "best": 1
           },
@@ -11679,6 +11679,33 @@ export const CURRICULUM = {
               "Ping every normal trip",
               "Weekly note for faults",
               "Alert on broken limits"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. US Sensor Sends 39°F",
+            "opts": [
+              "Convert °F to °C in ETL",
+              "Plot raw °F on °C chart",
+              "Drop all cold sensor data"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Cold Stock < 100 Cases",
+            "opts": [
+              "Wait for Sunday Excel",
+              "Fire instant buyer alert",
+              "Check shelves next Friday"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Predicted Truck Fault",
+            "opts": [
+              "Freeze all depot routes",
+              "Turn off IoT trip logs",
+              "Book service + backup"
             ],
             "best": 2
           }
@@ -11691,9 +11718,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Draw 4 connected boxes: [Extract] → [Transform/Clean] → [Cloud Load] → [BI Live Alert <100].",
         "phrases": [
-          "We stop duplicate numbers from breaking charts during [state your specific workplace choice].",
-          "Instead of 3-hour Sunday slides, Power BI updates [state your specific workplace choice].",
-          "The automatic alert fires the moment stock drops below [state your specific workplace choice]."
+          "We stop duplicate numbers from breaking charts during ___.",
+          "Instead of 3-hour Sunday slides, Power BI updates ___.",
+          "The automatic alert fires the moment stock drops below ___."
         ],
         "gapSummary": "Replaced manual Sunday slides with an Extract-Transform-Load pipeline feeding a live BI dashboard and <100 auto-alert.",
         "resolutionPoints": [
@@ -11721,7 +11748,7 @@ export const CURRICULUM = {
               "Because the data has duplicate rows and arrives 2 days late, cold-stock drops go unnoticed until shelves are empty.",
               "You want one live screen that warns buyers the moment stock falls below 100 cartons."
             ],
-            "spokenStarter": "My card shows our main problem: Every Sunday, managers waste 3 hours copying numbers from 4 depot spreadsheets into.",
+            "spokenStarter": "My card shows our main problem: Every Sunday, managers waste 3 hours copying numbers from 4 depot spreadsheets into static slides.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Drivers swap expired trailer plates inside Dammam maintenance yard.",
@@ -11760,7 +11787,7 @@ export const CURRICULUM = {
               "ETL = Extract (pull data), Transform (clean duplicates, convert °F to °C and USD to SAR), Load (into BI).",
               "One US cold sensor sends 39°F (safe 3.9°C)—without Transform, the screen shows a fake 39°C fire!"
             ],
-            "spokenStarter": "My card has an important safety rule: ETL = Extract (pull data), Transform (clean duplicates, convert °F to °C and USD to.",
+            "spokenStarter": "My card has an important safety rule: ETL runs Extract, Transform (clean duplicates, °F to °C, USD to SAR), then Load.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Transform keeps mixed °F and °C values inside BI charts.",
@@ -11795,48 +11822,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "What does the 'Transform' stage of an ETL pipeline do before loading data into a warehouse?",
+          "stem": "What does the Transform stage of an ETL pipeline do before data enters the warehouse?",
           "options": [
-            "Deletes all valid customer names",
-            "Cleans and standardizes raw formats",
-            "Draws Power BI pie charts",
-            "Drives backup delivery vans"
-          ],
-          "ans": 1,
-          "rationale": "Transform fixes errors, removes duplicates, and converts disparate files into one consistent format."
-        },
-        {
-          "stem": "Why do logistics hubs connect Power BI dashboards to Power Automate or Zapier instead of printing weekly KPI PDFs?",
-          "options": [
-            "To hide low stock until Friday",
-            "To increase manual typing work",
-            "To trigger instant automated actions",
-            "To turn off cloud storage"
+            "Plots final KPI trend charts",
+            "Exports raw logs with errors",
+            "Cleans raw data formats",
+            "Triggers fleet truck routing"
           ],
           "ans": 2,
-          "rationale": "Linking BI threshold alerts to automation platforms triggers fast reorders or alerts right away."
+          "rationale": "Transform removes duplicates, fixes blanks, and converts units so all rows match one standard."
         },
         {
-          "stem": "In the textbook's automated fleet example, cloud ML predicts a truck part will fail next week. What happens automatically next?",
+          "stem": "Why do depots link Power BI dashboards to Power Automate instead of mailing weekly KPI PDFs?",
           "options": [
-            "Accepting first AI drafts unedited",
-            "All deliveries cancel for a month",
-            "The sensor disconnects its SIM",
-            "Service books and backup assigns"
+            "To delay low-stock warnings",
+            "To fire instant rule actions",
+            "To keep spreadsheets offline",
+            "To skip ETL data cleaning"
+          ],
+          "ans": 1,
+          "rationale": "Connecting BI thresholds to automation triggers instant reorder requests and alerts."
+        },
+        {
+          "stem": "Cloud ML warns that a fleet truck part may fail next week. What can an integrated workflow trigger next?",
+          "options": [
+            "Freeze all depot deliveries",
+            "Turn off live sensor feeds",
+            "Delete last month trip logs",
+            "Book service and backup van"
           ],
           "ans": 3,
-          "rationale": "The workflow alerts the manager, schedules quiet-hour maintenance, and assigns a backup truck."
+          "rationale": "An automated workflow notifies the manager, books quiet-hour repair, and assigns a backup truck."
         },
         {
-          "stem": "A multi-branch retailer wants one scalable cloud hub storing clean ERP + IoT logs plus live threshold reorder charts. Pick the right combo.",
+          "stem": "A retailer needs one cloud hub combining clean ERP plus IoT logs with live reorder charts. Pick the right stack.",
           "options": [
-            "ETL, Cloud Platform, and BI",
-            "Accepting first AI drafts unedited",
-            "Data silos and weekly guessing",
-            "Static past averages without signals"
+            "ETL, cloud hub, BI alerts",
+            "RPA screen bots on files",
+            "Weekly PDFs and phone logs",
+            "Flat past sales averages"
           ],
           "ans": 0,
-          "rationale": "ETL cleans and loads data into a Cloud Data Platform, where BI dashboards monitor and trigger reorders."
+          "rationale": "ETL cleans ERP and IoT feeds into a cloud hub where BI dashboards monitor and alert."
         }
       ],
       "deliverable": {
@@ -12012,7 +12039,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slides 22–23",
         "ARENA": "Slides 24–26"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Say the 3 ETL steps in exact order and explain what happens in Transform.",
+          "clue": "Extract raw files, Transform (clean duplicates and convert units), then Load to cloud storage."
+        },
+        {
+          "q": "A US container sensor sends 39°F. What breaks if you skip Transform before Power BI?",
+          "clue": "Power BI could plot 39°F as 39°C hot—causing a false emergency alarm!"
+        },
+        {
+          "q": "Why is a 5-KPI dashboard better than 40 tiny charts on a manager screen?",
+          "clue": "4–6 clear KPIs show real risks fast; 40 charts hide problems during a 5-minute check."
+        },
+        {
+          "q": "What happens if a BI app sends \"all normal\" alerts every 2 minutes?",
+          "clue": "Alert fatigue—staff mute their phones and miss the one real cold-chain crisis."
+        }
+      ],
+      "halfSentences": [
+        [
+          "An ETL pipeline runs in exact order...",
+          "...Extract, Transform, then Load."
+        ],
+        [
+          "During the Transform step, teams...",
+          "...clean duplicates and unify °C or SAR."
+        ],
+        [
+          "Power BI and Tableau turn clean tables...",
+          "...into live KPI dashboards and charts."
+        ],
+        [
+          "Showing 4–6 clear KPIs on one screen...",
+          "...helps managers spot real risks fast."
+        ],
+        [
+          "Threshold alerts fire instantly when...",
+          "...cold stock drops below 100 cases."
+        ],
+        [
+          "Sending \"all normal\" pings every minute...",
+          "...causes alert fatigue and muted phones."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows the exact order of E-T-L.",
+        "Find someone who can explain why Transform converts °F to °C.",
+        "Find someone who can name 2 BI dashboard tools.",
+        "Find someone who knows why 5 KPIs beat 40 charts.",
+        "Find someone who knows what causes alert fatigue.",
+        "Find someone who knows what happens when stock drops below 100."
+      ]
     },
     {
       "index": 19,
