@@ -5795,7 +5795,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 62–68) • CLO 2.2",
       "title": "Logistics Operations: Cost vs. Service & KSA/GCC Constraints",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -5861,10 +5861,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "رفع مستوى الخدمة (مثل التسليم الفوري) يرفع التكلفة، ويجب تكييف العمليات مع ظروف المملكة والخليج (الحرارة، المسافات، المواسم).",
         "points": [
-          "مقايضة التكلفة والخدمة: ابحث عن \"النقطة المثلى\" التي ترضي العميل دون إفلاس الشركة.",
-          "قيود المملكة: حرارة الصيف، المسافات الشاسعة بين المدن، وذروة رمضان والحج.",
-          "التخطيط المسبق للتبريد وساعات الليل يتغلب على تحدي الحرارة."
-        ]
+          "نقطة التوازن (Sweet Spot): القفز من 95% إلى 99.9% خدمة قد يضاعف تكلفة المخزون والشحن دون عائد مجدٍ.",
+          "حرارة الصيف (45–50°م) ترهق المبردات والبطاريات والعمال؛ انقل التحميل الثقيل إلى ساعات الليل والفجر.",
+          "المسافات الطويلة (جدة–الرياض 950 كم، جدة–الدمام 1,350 كم) تتطلب نقاط راحة ومخزوناً إقليمياً.",
+          "جهّز مخزون رمضان والحج والعيد قبل الذروة بثلاثة أسابيع لتفادي نقص الشاحنات وازدحام الحدود."
+        ],
+        "activityTip": "في نشاط مقارنة التكلفة والخدمة: حدد نسبة SLA المربحة (مثل 97%) وأضف حلاً عملياً لكل قيد سعودي."
       },
       "stage1": {
         "blueprintTitle": "L09 Key Lesson Points",
@@ -5962,9 +5964,36 @@ export const CURRICULUM = {
               "Hold normal monthly reorder lot sizes"
             ],
             "best": 1
+          },
+          {
+            "label": "4. 1,350 km Jeddah–Dammam Haul",
+            "opts": [
+              "Relay stops and rest bays.",
+              "Single nonstop 20-hr runs.",
+              "No pre-trip tire checks."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 48°C Summer Cold-Chain Risk",
+            "opts": [
+              "Slower customs duty forms.",
+              "Strains chillers and crew.",
+              "Cuts diesel use by half."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Jumping SLA 95% to 99.9%",
+            "opts": [
+              "Cuts safety buffer stock.",
+              "Simplifies yearly hiring.",
+              "Doubles stock and cost."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "97% SLA achieved cleanly inside budget with safe crews and unbroken 4°C cold chain!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Chasing 99.99% blindly doubles costs — find the profitable sweet spot!"
       },
       "liveJigsaw": {
@@ -5972,9 +6001,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 KSA operations clues to protect BOTH profit and summer cold quality.",
         "paperGoal": "Draw Cost vs. Service curve marking the Sweet Spot.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the hidden KSA operations constraint is...",
+          "Let us compare 97% service against the cost of 99.9%.",
+          "So our best plan shifts loading times and stages stock early."
         ],
         "gapSummary": "Combine 4 KSA operations clues to protect BOTH profit and summer cold quality.",
         "roles": [
@@ -5996,8 +6025,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "النسبة المثلى 97% تحقق رضا العميل دون مضاعفة التكلفة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is chasing 99.9% service level risky when buyers only require 97%?",
+            "stretchAns": "Covering rare extreme spikes doubles buffer and air-freight bills without extra buyer revenue."
           },
           {
             "key": "B",
@@ -6017,8 +6046,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "التحميل الليلي يحمي المبرد والعمال من الحرارة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does shifting heavy dock loading to cool night hours save money?",
+            "stretchAns": "It protects worker safety, slows food spoilage, and cuts reefer compressor diesel burn."
           },
           {
             "key": "C",
@@ -6059,8 +6088,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "التجهيز قبل الذروة بـ 3 أسابيع يوفر التكلفة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why stage Ramadan stock three weeks early instead of ordering in week one?",
+            "stretchAns": "Early staging beats peak truck shortages, +40% spot rates, and border queues."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Retail client confirms 97% OTIF is gold-tier — saves 180k SAR/month in rush flights!",
@@ -6087,7 +6116,7 @@ export const CURRICULUM = {
           "Gives 1 practical fix for each constraint."
         ],
         "keywords": "trade-off, sweet spot, heat, distance, pre-position",
-        "modelAnswer": "97% SLA hits the profitable Cost-vs-Service sweet spot. KSA constraints: 48°C heat (fix: night/dawn shaded loading) and long 950 km distances/peaks (fix: pre-positioned regional buffers).",
+        "modelAnswer": "A 97% SLA hits the profitable Cost-vs-Service sweet spot without doubling freight bills. To beat 48°C summer heat, shift heavy dock loading to cool night hours; for 950 km corridors and Ramadan peaks, pre-position regional buffers.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -6171,7 +6200,7 @@ export const CURRICULUM = {
           "stem": "Why is 48°C heat a technical warehousing constraint?",
           "options": [
             "It forces longer border customs",
-            "It strains chillers, seals & staff",
+            "It strains chillers and staff",
             "It lowers sea container supply",
             "It raises pallet wood prices"
           ],
@@ -6201,7 +6230,7 @@ export const CURRICULUM = {
             "Printed paper packing lists",
             "Plastic dock door curtains",
             "Wooden warehouse pallet tags",
-            "Reefer chillers and batteries"
+            "Reefer units and batteries"
           ],
           "ans": 3,
           "rationale": "Extreme Gulf heat pushes truck reefers, batteries, tires, and dock crews hard."
@@ -6227,7 +6256,7 @@ export const CURRICULUM = {
           "stem": "When should a Saudi grocer pre-position juice and dates near Jeddah ahead of Ramadan peaks?",
           "options": [
             "Two days after Eid ends",
-            "Three weeks before Ramadan",
+            "Weeks before Ramadan peak",
             "On the first peak evening",
             "After trucks turn scarce"
           ],
@@ -6260,7 +6289,19 @@ export const CURRICULUM = {
       "mixerPrompts": [
         {
           "q": "Tell your partner 1 clever way Saudi hubs beat 48°C summer heat.",
-          "clue": "Mention timing, shade, or cooling."
+          "clue": "Mention timing, shade, or cooling maintenance."
+        },
+        {
+          "q": "Why do retail chains often choose 97% SLA instead of 99.99%?",
+          "clue": "Explain the cost jump in 1 short sentence."
+        },
+        {
+          "q": "How do you keep a 1,350 km Jeddah–Dammam haul safe and punctual?",
+          "clue": "Name 2 habits like relays or pre-trip checks."
+        },
+        {
+          "q": "When should a Saudi supermarket stage dates and juice for Ramadan?",
+          "clue": "Ask: 'What goes wrong if you wait until Week 1?'"
         }
       ],
       "halfSentences": [
@@ -6271,13 +6312,31 @@ export const CURRICULUM = {
         [
           "Shifting summer dock loading to night...",
           "...protects workers and slashes cooling strain."
+        ],
+        [
+          "A 97% service target hits...",
+          "...the profitable Cost-vs-Service sweet spot."
+        ],
+        [
+          "Long 1,000+ km Saudi corridors need...",
+          "...relay stops, rest bays, and regional buffers."
+        ],
+        [
+          "Extreme 48°C summer sun strains...",
+          "...truck reefers, batteries, tires, and dock crews."
+        ],
+        [
+          "Staging Ramadan stock 3 weeks early...",
+          "...beats truck shortages and peak rate spikes."
         ]
       ],
       "bingoPrompts": [
-        "Define Trade-Off.",
-        "Name 2 KSA constraints.",
-        "Define Sweet Spot.",
-        "Give 1 Ramadan prep rule."
+        "Find someone who can define the Cost-vs-Service Sweet Spot.",
+        "Find someone who can name 2 KSA logistics constraints.",
+        "Find someone who knows when to load reefers in July.",
+        "Find someone who knows the Jeddah–Riyadh road distance.",
+        "Find someone who can give 1 Ramadan staging rule.",
+        "Find someone who knows what 48°C heat strains on trucks."
       ]
     },
     {
