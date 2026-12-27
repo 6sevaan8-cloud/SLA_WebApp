@@ -3860,20 +3860,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:12",
-          "title": "L05 Video #1",
+          "title": "Air Waybill (AWB) vs. Bill of Lading (BOL)",
           "youtubeId": "sGFy1zJNoIU"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:01",
-          "title": "L05 Video #2",
+          "title": "Prepositions of Movement (from / to / via)",
           "youtubeId": "ZYl5WQCvLoU"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشحن الجوي (AWB) والبحري/البري (BOL).",
-        "points": []
+        "points": [
+          "حروف جر المسار: shipped FROM [نقطة الانطلاق] TO [الوجهة] VIA [محطة العبور].",
+          "المضارع التام للحالة: has / have + already + V3، وللنفي has not + V3 + yet.",
+          "الفرق بين عقود الشحن: AWB (بوليصة الشحن الجوي) و BOL (بوليصة الشحن البحري/البري).",
+          "صيغة إبلاغ التأخير بهدوء: ...We regret to inform you that مع تحديد موعد وصول ETA جديد."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L05 — Technical Terminology & formal tone Blueprint",
@@ -3901,68 +3906,97 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear L05 sentence:",
+              "prompt": "Build a shipping route sentence using from / to / via:",
               "words": [
-                "Inspect",
-                "every",
-                "pallet",
-                "before",
-                "loading",
-                "the",
-                "truck."
-              ],
-              "answer": "Inspect every pallet before loading the truck."
-            },
-            {
-              "prompt": "Build a clear L05 sentence:",
-              "words": [
-                "Our",
-                "team",
-                "moved",
-                "twenty",
-                "boxes",
+                "Meters",
+                "shipped",
+                "from",
+                "France",
                 "to",
-                "Zone",
-                "B."
+                "Dammam",
+                "via",
+                "Dubai."
               ],
-              "answer": "Our team moved twenty boxes to Zone B."
+              "answer": "Meters shipped from France to Dammam via Dubai."
             },
             {
-              "prompt": "Build a clear L05 sentence:",
+              "prompt": "Build a Present Perfect customs question:",
               "words": [
-                "Please",
-                "sign",
+                "Has",
                 "the",
-                "handover",
-                "note",
+                "consignment",
+                "cleared",
+                "ZATCA",
+                "customs",
+                "yet?"
+              ],
+              "answer": "Has the consignment cleared ZATCA customs yet?"
+            },
+            {
+              "prompt": "Build an Air Waybill verification sentence:",
+              "words": [
+                "Verify",
+                "the",
+                "AWB",
                 "before",
-                "leaving."
+                "the",
+                "cargo",
+                "jet",
+                "departs."
               ],
-              "answer": "Please sign the handover note before leaving."
+              "answer": "Verify the AWB before the cargo jet departs."
             },
             {
-              "prompt": "Build a clear L05 sentence:",
+              "prompt": "Build a calm delay opening sentence:",
               "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
-                "and",
-                "delivery",
-                "date."
+                "We",
+                "regret",
+                "to",
+                "inform",
+                "you",
+                "of",
+                "a",
+                "delay."
               ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "We regret to inform you of a delay."
+            },
+            {
+              "prompt": "Build a negative Present Perfect status line:",
+              "words": [
+                "The",
+                "vessel",
+                "has",
+                "not",
+                "departed",
+                "Dubai",
+                "yet."
+              ],
+              "answer": "The vessel has not departed Dubai yet."
+            },
+            {
+              "prompt": "Build a Bill of Lading sea freight sentence:",
+              "words": [
+                "Ocean",
+                "cargo",
+                "always",
+                "uses",
+                "a",
+                "Bill",
+                "of",
+                "Lading."
+              ],
+              "answer": "Ocean cargo always uses a Bill of Lading."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L05 Routes, Status & Waybills",
-        "brief": "Choose the right route prepositions, Present Perfect form, or transport doc.",
+        "brief": "Choose the right route prepositions, Present Perfect form, or transport doc for each of the 6 route & status items.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Route movement: Complete 'Goods moved ___ Busan ___ Jeddah ___ Dubai.'",
+            "label": "1. Route movement: Complete \"Goods moved ___ Busan ___ Jeddah ___ Dubai.\"",
             "opts": [
               "to / from / via",
               "from / to / via",
@@ -3971,7 +4005,7 @@ export const CURRICULUM = {
             "best": 1
           },
           {
-            "label": "2. Present Perfect status: Complete '___ the shipment ___ customs yet?'",
+            "label": "2. Present Perfect status: Complete \"___ the shipment ___ customs yet?\"",
             "opts": [
               "Have / clearing",
               "Did / cleared",
@@ -3987,19 +4021,46 @@ export const CURRICULUM = {
               "Packing List (PL) form"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Transit hub preposition: The ship stopped briefly at Singapore.",
+            "opts": [
+              "Sailed via Singapore Port.",
+              "Sailed ago Singapore Port.",
+              "Sailed for Singapore Port."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Schedule acronym: Tell the dock crew when the vessel leaves port.",
+            "opts": [
+              "Check the new ETA time.",
+              "Check the new ETD time.",
+              "Check the new OTD rate."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Calm delay frame: Open a client update after a customs hold.",
+            "opts": [
+              "Bad news, ships stopped.",
+              "Sorry, customs are slow.",
+              "We regret this delay."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your route phrasing, Present Perfect, and AWB/BOL choice are spot on.",
+        "goodOutcome": "6/6 right! Your route phrasing, Present Perfect, and AWB/BOL choice are spot on.",
         "trapNote": "Check the red box — use from/to/via, has/have + V3, and AWB (air) vs. BOL (sea)."
       },
       "liveJigsaw": {
         "title": "International Shipment Tracking & Customs Delay Phone Call",
-        "mission": "Resolve the live logistics scenario (International Shipment Tracking & Customs Delay Phone Call) by.",
+        "mission": "Request a status update on TRK-920, explain the from/to/via route and AWB/BOL, handle the customs hold calmly, and write 3 lines.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Yanbu Industrial Port: we use 🟢 route movement.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Good morning — could you update me on consignment TRK-920?",
+          "Your freight shipped from Singapore to Dammam via Dubai.",
+          "We regret a brief customs hold; your updated ETA is Sunday."
         ],
         "gapSummary": "Best team plan: Share AWB status calmly, then state the next update.",
         "roles": [
@@ -4016,15 +4077,15 @@ export const CURRICULUM = {
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
             "verifyPrompt": "Select the formal email sentence notifying a client about an unexpected port postponement.",
             "verifyOptions": [
-              "We regret the unforeseen delay.",
+              "We regret the brief delay.",
               "Too bad ships moved slow.",
               "Sorry, the port was busy.",
-              "Boats got stuck again today."
+              "Boats got stuck all day."
             ],
             "verifyAns": 0,
-            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشح",
-            "stretchTrap": "AWB = Air Waybill (Air) • BOL = Bill of Lading (Sea/Land) — e.g. Verify the AWB before the cargo jet departs.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشحن الجوي (AWB) والبحري/البري (BOL).",
+            "stretchTrap": "Why must shipping agents use \"We regret...\" plus a new ETA during a customs delay?",
+            "stretchAns": "Calm polite wording plus a clear new ETA keeps client trust high during delays."
           },
           {
             "key": "role_b",
@@ -4045,7 +4106,7 @@ export const CURRICULUM = {
               "has / cleared"
             ],
             "verifyAns": 3,
-            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشح",
+            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشحن الجوي (AWB) والبحري/البري (BOL).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -4063,11 +4124,11 @@ export const CURRICULUM = {
             "verifyOptions": [
               "Stop emailing our desk.",
               "Please contact us anytime.",
-              "Figure out the rest.",
-              "Never write back here."
+              "Figure out the rest now.",
+              "Never write back to us."
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشح",
+            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشحن الجوي (AWB) والبحري/البري (BOL).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -4089,7 +4150,7 @@ export const CURRICULUM = {
               "under / ago"
             ],
             "verifyAns": 2,
-            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشح",
+            "arHint": "نتعلم مصطلحات الشحن وحروف الجر الخاصة بالحركة والمسار (from / to / via / through / into / out of) والفرق بين بوليصة الشحن الجوي (AWB) والبحري/البري (BOL).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -4108,9 +4169,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word shipping status summary covering: [1] consignment route using from/to/via, [2] brief customs clearance delay, and [3] updated ETA and polite appreciation for patience.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "State the full route using from / to / via.",
+          "Explain the brief customs clearance delay calmly.",
+          "Include updated ETA & thanks; 30–40 words."
         ],
         "keywords": "from... to... via..., AWB / BOL number, customs clearance, updated ETA",
         "modelAnswer": "Consignment #410 was shipped from Seoul to Dammam via Singapore earlier this week. Unfortunately, a routine customs clearance inspection postponed departure slightly. Your updated ETA is Tuesday afternoon, and we truly appreciate your patience.",
@@ -4118,9 +4179,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Full consignment route uses from / to / via.",
+          "Customs clearance delay explained politely.",
+          "Updated ETA & patience thanks; 30–40 words."
         ]
       },
       "projectMilestone": null,
@@ -4247,55 +4308,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟢 Route Movement\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Yanbu Industrial Port route update using from / to / via (Route Movement).",
+          "clue": "Listen, repeat the origin, destination, and transit hub aloud."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🔵 Present Perfect\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Ask a status question using Present Perfect (\"Has the cargo... yet?\").",
+          "clue": "Check that the speaker uses has/have + V3 clearly."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟠 Air vs.\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Contrast Air vs. Sea Contracts (AWB vs. BOL) for a cargo shipment.",
+          "clue": "Name which mode uses Air Waybill and which uses Bill of Lading."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟣 Calm Delay\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Open a calm delay message using \"We regret to inform you...\" (Calm Delay Frame).",
+          "clue": "Add a brief reason and a clear updated ETA."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Meters were shipped from France...",
+          "...to Dammam via Dubai hub."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Has the consignment departed yet...",
+          "...and what is the updated ETA?"
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "An Air Waybill (AWB) covers...",
+          "...cargo transported by international jet."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "A Bill of Lading (BOL) covers...",
+          "...ocean container and land freight."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "We regret to inform you that...",
+          "...customs held Container 8 briefly."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Your updated ETD tells dispatch...",
+          "...when the vessel leaves port."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L05 example aloud.",
-        "Find someone who knows 2 technical words from L05.",
-        "Find someone who can write a 1-line Yanbu Industrial Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can say a route using \"from... to... via...\".",
+        "Find someone who knows the difference between AWB and BOL.",
+        "Find someone who can ask a \"Has it... yet?\" status question.",
+        "Find someone who can explain ETD vs. ETA in one sentence.",
+        "Find someone who can open a delay update politely with \"We regret...\".",
+        "Find someone who knows what a tracking number lets buyers see."
       ]
     },
     {
