@@ -16023,14 +16023,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:34",
-          "title": "Signposting in presentations Open on YouTube: youtu.be/6CrXDCXflXU  (RMIT U",
+          "title": "Signposting in Presentations",
           "youtubeId": "6CrXDCXflXU"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:37",
-          "title": "How to use Pacing for smooth, easy speech Open on YouTube: youtu.be/PlJaaUY",
+          "title": "How to Use Pacing for Smooth, Easy Speech",
           "youtubeId": "PlJaaUYIwIM"
         }
       ],
@@ -16068,44 +16068,59 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "That cannot be Manager Khaled at the gate—he flew to London this morning!",
+              "text": "First of all, clear updates save hours during morning shift changes.",
               "bin": 0,
-              "why": "When a guess is logically impossible, English uses 'cannot / can't + base verb' (not 'mustn't')."
+              "why": "'First of all,' is a signpost that opens your first main point."
             },
             {
-              "text": "Many administrative tasks can be completed remotely today thanks to secure cloud software.",
+              "text": "Now let's move on to the Dammam Port safety numbers for March.",
               "bin": 0,
-              "why": "Modal passive structure follows 'modal + be + past participle' ('can be completed')."
+              "why": "'Now let's move on to...' guides listeners to the next section."
             },
             {
-              "text": "Person + who + Verb | Thing + which + Verb — e.g. \"This museum, which was built in 1985, attrac",
+              "text": "For example, bilingual clerks answered customs calls twice as fast.",
               "bin": 0,
-              "why": "Who & Which (Zero Extra He/It!)"
+              "why": "'For example,' signals a concrete case supporting your point."
             },
             {
-              "text": "must (sure) • might/could (maybe) • can't + V1 — e.g. \"He hasn't answered—he might be in a meet",
+              "text": "In conclusion, short pauses help international teams follow every step.",
+              "bin": 0,
+              "why": "'In conclusion,' marks the final summary of a presentation."
+            },
+            {
+              "text": "English is spoken across international shipping ports and airports.",
               "bin": 1,
-              "why": "Logical Spoken Guesses"
+              "why": "Present passive ('is spoken') puts focus on the action, not the person."
             },
             {
-              "text": "First of all • Moving on • For example • In conclusion — e.g. \"Now let's move on to our second ",
-              "bin": 0,
-              "why": "5 Listener GPS Signals"
+              "text": "This new freight terminal was built in 2022 to handle larger vessels.",
+              "bin": 1,
+              "why": "Past passive ('was built') highlights what happened to the terminal."
+            },
+            {
+              "text": "All urgent export parcels can be sorted before twelve o'clock noon.",
+              "bin": 1,
+              "why": "Modal passive ('can be sorted') follows 'modal + be + V3'."
+            },
+            {
+              "text": "Daily safety checklists are reviewed before trucks enter Gate 3.",
+              "bin": 1,
+              "why": "Present passive ('are reviewed') focuses on the routine safety result."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S27 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 briefing checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Choose the accurate passive sentence for a Dammam Port briefing slide.",
             "opts": [
-              "All export crates are checked daily.",
-              "All export crates are check daily.",
-              "All export crates checking daily."
+              "All crates are checked daily.",
+              "All crates are check everyday.",
+              "All crates checking every day."
             ],
             "best": 0
           },
@@ -16126,9 +16141,36 @@ export const CURRICULUM = {
               "The scanner which broke was sent."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which signpost moves a talk smoothly to your second point?",
+            "opts": [
+              "Now let's move to point two.",
+              "In conclusion, thanks a lot.",
+              "For example, take one chart."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Pick the clean relative clause for a person (no extra pronoun):",
+            "opts": [
+              "The clerk who he helped me.",
+              "The clerk who helped us.",
+              "The clerk which helped me."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. The gate is locked and dark; what is the best logical guess?",
+            "opts": [
+              "Staff must to be inside now.",
+              "Staff can't being here now.",
+              "Staff can't be inside now."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Clear signposts and accurate clauses.",
+        "goodOutcome": "6/6 right! Clear signposts and accurate clauses.",
         "trapNote": "Check for passive 'be + V3', bare verb after modals, and no extra 'it/he' after 'which/who'."
       },
       "liveJigsaw": {
@@ -16136,8 +16178,8 @@ export const CURRICULUM = {
         "mission": "Deliver a complete 60-second signposted mini-talk on 1 future skill or city upgrade—then swap constructive feedback!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about 5 listener gps?",
-          "Sure! At Dammam Port, we usually use focus on action/result.",
+          "Excuse me, could I ask about the 5 Listener GPS Signals?",
+          "Sure! At Dammam Port, we use passive voice to focus on the action or result.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Deliver a signposted talk using passive and relative cues.",
@@ -16152,7 +16194,7 @@ export const CURRICULUM = {
               "Clue: First of all, safety checks passed; now let's move on to Gate 3.",
               "Use: 2 phrases (First of all, For example, which)."
             ],
-            "spokenStarter": "Excuse me — Now let's move on to our second main benefit.",
+            "spokenStarter": "First of all, safety checks passed; now let's move on to our second benefit.",
             "verifyPrompt": "Which signpost phrase guides listeners from point one smoothly into point two?",
             "verifyOptions": [
               "In final summary,",
@@ -16162,8 +16204,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — العروض التقديمية المنظمة وعبارات الانتقال (Signposting)",
-            "stretchTrap": "Person + who + Verb | Thing + which + Verb — e.g. \"This museum, which was built in 1985, attracts tourists.\"",
-            "stretchAns": "When a guess is logically impossible, English uses 'cannot / can't + base verb' (not 'mustn't')."
+            "stretchTrap": "Fix this clause: \"The clerk who he helped me at Gate 3 was polite.\"",
+            "stretchAns": "Drop 'he': \"The clerk who helped me at Gate 3 was polite.\""
           },
           {
             "key": "role_b",
@@ -16173,9 +16215,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Give 15s feedback ('I liked the way you...'), then deliver a 45s signposted talk using 1 passive ('should be expanded') and 1 relative clause ('which')!",
               "Clue: The audit, which was completed Monday, showed zero delays.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Pause 1 second after each signpost and invite questions at the end."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I liked the way you used signposts! Now let's turn to city transport.",
             "verifyPrompt": "Complete the passive line that focuses on the result: All parcels ________ before noon.",
             "verifyOptions": [
               "can be sorted",
@@ -16386,16 +16428,16 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Dammam Port using \"5 Listener GPS\".",
-          "clue": "Answer in 2 clear sentences using \"5 Listener GPS\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Dammam Port using \"5 Listener GPS Signals\".",
+          "clue": "Answer in 2 clear sentences using \"5 Listener GPS Signals\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Dammam Port using \"Focus on Action/Result\".",
           "clue": "Answer in 2 clear sentences using \"Focus on Action/Result\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Dammam Port using \"Who & Which\".",
-          "clue": "Answer in 2 clear sentences using \"Who & Which\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Dammam Port using \"Who & Which Clauses\".",
+          "clue": "Answer in 2 clear sentences using \"Who & Which Clauses\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Dammam Port using \"Logical Spoken Guesses\".",
@@ -16429,7 +16471,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"5 Listener GPS\".",
+        "Find someone who can say 1 sentence with \"5 Listener GPS Signals\".",
         "Find someone who knows 2 words from S27.",
         "Find someone who can ask a polite question about Dammam Port.",
         "Find someone who wakes up before 6:30 AM on class days.",
