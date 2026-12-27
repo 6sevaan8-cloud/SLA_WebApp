@@ -18612,14 +18612,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:16",
-          "title": "Writing a Formal Business Letter Open on YouTube: youtu.be/7xUTguLaaXI  (Le",
+          "title": "Writing a Formal Business Letter",
           "youtubeId": "7xUTguLaaXI"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:15",
-          "title": "Job Interview Open on YouTube: youtu.be/ExJZAegsOis  (Project IDEA • 2:15) ",
+          "title": "Job Interview Skills",
           "youtubeId": "ExJZAegsOis"
         }
       ],
@@ -18653,36 +18653,51 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace English sentence:",
           "cards": [
             {
-              "claim": "Working smoothly with staff from finance, IT, and dispatch requires \"fragile ceramic\" teamwork.",
+              "claim": "Formal application emails open politely with 'I am writing to apply for...' and close with 'Yours sincerely,' when using a name.",
+              "isFact": true,
+              "why": "FACT: Formal emails state purpose clearly and match 'Dear Ms. Hind,' with 'Yours sincerely,'."
+            },
+            {
+              "claim": "In formal reports, you should pair 'Although' and 'but' together to double the contrast.",
               "isFact": false,
-              "why": "MYTH: Use \"cross-functional\" instead of \"fragile ceramic\"."
+              "why": "MYTH: Never put 'Although' and 'but' inside the same sentence."
             },
             {
-              "claim": "Installing backup generators helps warehouses \"effectively mitigate\" the risk of sudden power cuts.",
+              "claim": "Installing backup generators helps warehouses effectively mitigate the risk of sudden power cuts.",
               "isFact": true,
-              "why": "FACT: To 'mitigate' a risk means taking action to reduce its severity or negative impact."
+              "why": "FACT: 'Mitigate' means taking early action to reduce risk severity."
             },
             {
-              "claim": "Rule check: First/In conclusion • Passive • who/which • might be — e.g. \"The survey, which was done in",
-              "isFact": true,
-              "why": "FACT: Key rule for Signposts & Grammar."
+              "claim": "Place a comma before 'because' and drop the comma before 'so' in personal statements.",
+              "isFact": false,
+              "why": "MYTH: Put a comma before 'so' (result) and ZERO comma before 'because' (reason)."
             },
             {
-              "claim": "Rule check: Action Bullets • One of my strengths IS • by + V-ing — e.g. \"• Coordinate stock. I solved ",
+              "claim": "Formal reports follow three clean headings: Introduction, Main Findings, and Conclusion & Recommendations.",
               "isFact": true,
-              "why": "FACT: Key rule for CVs & Mock."
+              "why": "FACT: That 3-drawer order guides busy managers from aim to facts to action."
             },
             {
-              "claim": "Rule check: proactive • mitigate | Dear..., I am writing to... — e.g. \"I speak Arabic, so I assist gue",
+              "claim": "Write 'One of my main strengths are calm teamwork' inside mock job interviews.",
+              "isFact": false,
+              "why": "MYTH: Singular subject 'One' always takes singular 'is' ('One of my main strengths is...')."
+            },
+            {
+              "claim": "Action-verb CV bullets drop 'I' and use past simple verbs for finished past roles.",
               "isFact": true,
-              "why": "FACT: Key rule for Profiles & Formal."
+              "why": "FACT: Starting with 'Assisted' or 'Sorted' makes finished roles crisp and scannable."
+            },
+            {
+              "claim": "Write 'The report, which it was printed Monday, helps visitors' for extra clarity.",
+              "isFact": false,
+              "why": "MYTH: Drop the redundant 'it' — write 'The report, which was printed Monday, helps visitors.'"
             }
           ]
         }
       },
       "aiSim": {
         "title": "R05 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 Units 10–12 checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -18697,9 +18712,9 @@ export const CURRICULUM = {
           {
             "label": "2. Choose the interview sentence using 'by + verb-ing' accurately.",
             "opts": [
-              "I fixed delays by call backup vans.",
-              "I fixed delays by calling backup vans.",
-              "I fixed delays by called backup vans."
+              "I fixed it by call our van.",
+              "I fixed it by calling vans.",
+              "I fixed it by called a van."
             ],
             "best": 1
           },
@@ -18711,9 +18726,36 @@ export const CURRICULUM = {
               "might"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Pick the clean punctuation sentence for a personal statement:",
+            "opts": [
+              "I train hard, so I pass.",
+              "I train hard so, I pass.",
+              "I train hard, So I grow."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Pick the accurate report order from opening to closing:",
+            "opts": [
+              "Advice, Findings, Intro",
+              "Intro, Findings, Advice",
+              "Findings, Advice, Intro"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Complete the formal report slide: 'New tags ________ every Friday.'",
+            "opts": [
+              "are scanning",
+              "is scanned",
+              "are scanned"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Ready for the Final Exam.",
+        "goodOutcome": "6/6 right! Ready for the Final Exam.",
         "trapNote": "Keep reports impersonal, use 'by + verb-ing', and drop 'to' after 'might/could'."
       },
       "liveJigsaw": {
@@ -18721,8 +18763,8 @@ export const CURRICULUM = {
         "mission": "Finish ENG101 strong! Run a 60-second signposted report/presentation + 60-second mock interview finale!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about profiles & formal?",
-          "Sure! At Riyadh Logistics Hub, we usually use objective 3-part reports.",
+          "Excuse me, could I ask about Profiles & Formal Emails?",
+          "Sure! At Riyadh Logistics Hub, we use Objective 3-Part Reports with balanced views.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Pair a signposted report with a crisp profile pitch.",
@@ -18737,7 +18779,7 @@ export const CURRICULUM = {
               "Clue: Check verb tense, polite tone, pronoun order, and 30–40 word count",
               "Use: 2 phrases (First of all, Although, One of my strengths is)."
             ],
-            "spokenStarter": "Excuse me — I speak Arabic, so I assist guests because I care.",
+            "spokenStarter": "First of all, international experience is valued across Saudi ports.",
             "verifyPrompt": "Which line accurately states why you are emailing an HR office about an open role?",
             "verifyOptions": [
               "Hey, send me that job.",
@@ -18747,8 +18789,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة الاختبار النهائي 2 (الوحدات 10–12 والاستعداد للامتحان)",
-            "stretchTrap": "First/In conclusion • Passive • who/which • might be — e.g. \"The survey, which was done in 2024, guides HR.\"",
-            "stretchAns": "Strong candidates name a manageable skill area and show concrete active steps taken to improve it."
+            "stretchTrap": "Fix this sentence: \"Although costs are high, but the guide who it was printed helps.\"",
+            "stretchAns": "Drop 'but' and 'it': \"Although costs are high, the guide, which was printed Monday, helps.\""
           },
           {
             "key": "role_b",
@@ -18758,9 +18800,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Deliver a 60s dream-job pitch answering 'Tell me about your profile, 1 strength, and 1 challenge solved' using 'proactive', 'One of my strengths is', and 'by + V-ing'!",
               "Clue: Write ONE crisp sentence with capital start and final period.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Pair 'One of my strengths is...' with one real 'by + V-ing' fix."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "One of my main strengths is staying organized during busy shifts.",
             "verifyPrompt": "A safety officer drafted Advice first, Findings next, and Intro last. Which order fixes the flow?",
             "verifyOptions": [
               "Intro, Findings, Advice",
@@ -18971,20 +19013,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Profiles & Formal\".",
-          "clue": "Answer in 2 clear sentences using \"Profiles & Formal\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Profiles & Formal Emails\".",
+          "clue": "Answer in 2 clear sentences with formal email tone, then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Objective 3-Part Reports\".",
-          "clue": "Answer in 2 clear sentences using \"Objective 3-Part Reports\", then ask \"And you?\""
+          "clue": "Answer in 2 clear sentences using 'Although' (zero 'but'), then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Signposts & Grammar\".",
-          "clue": "Answer in 2 clear sentences using \"Signposts & Grammar\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Signposts & Grammar Trio\".",
+          "clue": "Answer in 2 clear sentences using passive or 'which', then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"CVs & Mock\".",
-          "clue": "Answer in 2 clear sentences using \"CVs & Mock\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"CVs & Mock Interviews\".",
+          "clue": "Answer in 2 clear sentences using 'One of my strengths IS', then ask \"And you?\""
         }
       ],
       "halfSentences": [
@@ -19001,8 +19043,8 @@ export const CURRICULUM = {
           "...done in 2024, guides HR."
         ],
         [
-          "• Coordinate stock. I...",
-          "...solved it by calling early."
+          "I fixed the schedule clash...",
+          "...by creating shared team reminders."
         ],
         [
           "Working smoothly with staff from finance,...",
@@ -19014,7 +19056,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Profiles & Formal\".",
+        "Find someone who can say 1 formal sentence starting with \"I am writing to apply...\".",
         "Find someone who knows 2 words from R05.",
         "Find someone who can ask a polite question about Riyadh Logistics Hub.",
         "Find someone who wakes up before 6:30 AM on class days.",
