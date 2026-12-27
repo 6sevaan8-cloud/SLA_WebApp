@@ -10013,7 +10013,7 @@ export const CURRICULUM = {
             "opts": [
               "Let bot guess handwriting",
               "Post unclear bills as zero",
-              "Queue messy scans for staff"
+              "Send messy scans to staff"
             ],
             "best": 2
           },
@@ -10023,6 +10023,33 @@ export const CURRICULUM = {
               "Auto-pay all with no cap",
               "Hold >25k SAR bills",
               "Retype all clean bills"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. 15-Year-Old ERP (No APIs)",
+            "opts": [
+              "Run non-invasively on UI",
+              "Rewrite core server code",
+              "Erase old order history"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. IT Moves 'Total SAR' Box",
+            "opts": [
+              "Keep running live bot",
+              "Mute field error alerts",
+              "Pause and remap fields"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Lifting 50-kg Warehouse Tires",
+            "opts": [
+              "Buy RPA office software",
+              "Use physical floor AGV",
+              "Upgrade office screen PC"
             ],
             "best": 1
           }
@@ -10035,9 +10062,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch 4 boxes on paper: [1 Invoice Email] → [2 RPA Screen Bot] → [3 Exception Flag] → [4 Clerk Review].",
         "phrases": [
-          "First, let's clarify that RPA is software on screens, not [state your specific workplace choice].",
-          "The best repetitive task to hand to the bot is [state your specific workplace choice].",
-          "Clerks still stay essential because they handle [state your specific workplace choice]."
+          "First, let's clarify that RPA is software on screens, not ___.",
+          "The best repetitive task to hand to the bot is ___.",
+          "Clerks still stay essential because they handle ___."
         ],
         "gapSummary": "Clarified RPA software bots vs. physical arms and automated 250 routine invoice transfers with clerk review on errors.",
         "resolutionPoints": [
@@ -10065,7 +10092,7 @@ export const CURRICULUM = {
               "Tired eyes cause 15 typing errors a week, delaying carrier payments.",
               "The boss thinks 'RPA' means buying huge robot arms for the office and rejected the idea!"
             ],
-            "spokenStarter": "My card shows our main problem: Three clerks spend 4 hours every morning copying 250 carrier invoices from emails into.",
+            "spokenStarter": "My card shows our main problem: Three clerks spend 4 hours every morning copying 250 carrier invoices from emails into an old ERP screen.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "One sales lead negotiates custom annual pricing with key clients.",
@@ -10139,48 +10166,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "How does an RPA bot move data between two office software programs?",
+          "stem": "How does a software RPA bot move order data between two office applications?",
           "options": [
-            "Easy-to-break screen bots after UI shifts",
-            "It mimics human clicks on screens",
-            "It prints and mails paper forms",
-            "It deletes old company databases"
-          ],
-          "ans": 1,
-          "rationale": "RPA interacts with applications through the visual User Interface just like a human clerk."
-        },
-        {
-          "stem": "An office uses a 15-year-old ERP system with zero modern APIs and no budget to rebuild it. Why is RPA helpful here?",
-          "options": [
-            "RPA requires rewriting every line",
-            "Accepting first AI drafts unedited",
-            "RPA works non-invasively on screens",
-            "RPA erases all historical orders"
-          ],
-          "ans": 2,
-          "rationale": "Because RPA clicks on top of the existing UI, it integrates non-invasively without changing core IT."
-        },
-        {
-          "stem": "Which supply chain office task is a POOR fit for pure rule-based RPA?",
-          "options": [
-            "Entering standard SKU quantities",
-            "Updating daily order status codes",
-            "Matching identical PO numbers",
-            "Negotiating sensitive supplier terms"
+            "It rewrites server code",
+            "It builds a cloud API",
+            "It trains a neural net",
+            "It mimics screen clicks"
           ],
           "ans": 3,
-          "rationale": "Negotiating custom terms requires human judgment and flexibility, unlike rule-based form entry."
+          "rationale": "RPA interacts through the visual user interface just like a human clerk typing and clicking."
         },
         {
-          "stem": "During Ramadan, daily order entries jump 4× while human clerks make late-night typos. Which two RPA traits solve both issues?",
+          "stem": "A depot uses a 15-year-old ERP with no APIs and no budget to rebuild it. Why does RPA help here?",
           "options": [
-            "24/7 scalability and rule accuracy",
-            "Accepting first AI drafts unedited",
-            "Unstructured audio and guesses",
-            "Static monthly charts after stockouts"
+            "It rebuilds core ERP servers",
+            "It runs on existing screens",
+            "It skips all input testing",
+            "It clears legacy databases"
+          ],
+          "ans": 1,
+          "rationale": "RPA works non-invasively on top of existing screens without changing core legacy code."
+        },
+        {
+          "stem": "Which supply chain office task is a POOR match for rule-only RPA?",
+          "options": [
+            "Settling angry vendor terms",
+            "Copying SKU count columns",
+            "Updating daily status codes",
+            "Matching identical PO IDs"
           ],
           "ans": 0,
-          "rationale": "RPA scales smoothly for seasonal spikes and follows exact rules without tired typos."
+          "rationale": "Negotiating vendor terms needs judgment and empathy, which rule-based RPA cannot provide."
+        },
+        {
+          "stem": "During Ramadan, daily orders jump 4x and night staff make typing errors. Which two RPA traits help most?",
+          "options": [
+            "Open chat and creative tone",
+            "Data silos and manual checks",
+            "24/7 scale and rule accuracy",
+            "Slow batches and static PDFs"
+          ],
+          "ans": 2,
+          "rationale": "RPA scales fast for seasonal spikes and repeats fixed rules 24/7 without tired typos."
         }
       ],
       "deliverable": {
@@ -10360,7 +10387,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 15–25",
         "DELIVERABLE": "Slides 26–28",
         "ARENA": "Slides 29–31"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain the difference between an RPA software bot and a physical AGV robot.",
+          "clue": "RPA automates clicks/typing on computer screens; AGVs carry physical pallets on floors."
+        },
+        {
+          "q": "Why does RPA help an office with a 15-year-old ERP that has no modern APIs?",
+          "clue": "It sits non-invasively on top of existing visual screens without rebuilding core IT."
+        },
+        {
+          "q": "Name one great job for RPA and one job that MUST stay with humans.",
+          "clue": "RPA: copying 250 routine invoices. Human: settling supplier disputes or price deals."
+        },
+        {
+          "q": "IT changed the billing screen layout last night. What must you do before running the bot?",
+          "clue": "Pause the bot and remap the moved field selectors so values go in the right box."
+        }
+      ],
+      "halfSentences": [
+        [
+          "An RPA software bot works inside...",
+          "...computer screens copying repeat fields."
+        ],
+        [
+          "Physical AGV warehouse robots...",
+          "...carry heavy pallets across depot floors."
+        ],
+        [
+          "RPA integrates non-invasively...",
+          "...without rewriting old legacy ERP servers."
+        ],
+        [
+          "The best jobs for RPA bots are...",
+          "...high-volume, fixed-rule, clean digital tasks."
+        ],
+        [
+          "When IT moves a screen button...",
+          "...pause the bot and remap the selectors."
+        ],
+        [
+          "Complex supplier disputes stay...",
+          "...with human staff for empathy and judgment."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain RPA vs. a physical warehouse robot.",
+        "Find someone who knows why RPA works on 15-year-old ERP screens.",
+        "Find someone who can name the 3 RPA fit rules.",
+        "Find someone who knows what to do when IT shifts a screen layout.",
+        "Find someone who knows what happens to blurry handwritten bills.",
+        "Find someone who can name 1 job RPA should NEVER do alone."
+      ]
     },
     {
       "index": 16,
