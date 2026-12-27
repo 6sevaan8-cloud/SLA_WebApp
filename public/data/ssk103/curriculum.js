@@ -12030,8 +12030,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترام داخل فرق متعددة الثقافات مفاتيح النجاح في مشاريع رؤية السعودية 2030.",
-        "points": []
+        "bigIdea": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد الذكي. والمرونة والتكيّف مع التغيير والعمل باحترام داخل فرق متعددة الثقافات مفاتيح النجاح في مشاريع رؤية السعودية 2030.",
+        "points": [
+          "المرونة تعني تعديل خطواتك بسرعة وهدوء عند تغيّر الأنظمة أو المهام، أما الصمود فيعني التعافي السريع بعد العقبات.",
+          "العقلية النامية تستبدل عبارة «لا أجيد التقنية» بعبارة «لم أتقنها بعد — ما الطريقة الأفضل للتعلّم؟».",
+          "تنوّع الثقافات يكشف النقاط العمياء في القرارات بشرط احترام اختلاف أساليب التواصل وتجنّب الصور النمطية.",
+          "رسم خريطة الثقافات (Cultural Mapping) يضع قواعد واضحة ومشتركة للعمل والأسئلة والتغذية الراجعة."
+        ],
+        "activityTip": "في تدريب الجوال: استخدم كلمة «بعد» (yet) للتدرّب على العقلية النامية وتعلّم أدوات جديدة بثقة."
       },
       "stage1": {
         "blueprintTitle": "L18 Key Ideas Blueprint",
@@ -12055,33 +12061,33 @@ export const CURRICULUM = {
         ],
         "lab": {
           "type": "compare",
-          "title": "People Myth vs. Fact (L18)",
+          "title": "Mindset & Culture Myth vs. Fact (L18)",
           "prompt": "Tap MYTH or FACT for each workplace tip:",
           "cards": [
             {
-              "claim": "In L18, the best move is: \"Unconscious stereotyping twisting fair workplace judgment.\"",
+              "claim": "Diverse team backgrounds catch blind spots that uniform groups often miss during complex port projects.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L18 lesson rule."
+              "why": "FACT: Varied experiences challenge old habits and spark better, more inclusive solutions."
             },
             {
-              "claim": "In L18, the best move is: \"Uniform habits spot global client needs faster.\"",
+              "claim": "Assuming a quiet colleague from another country cannot lead — without asking — is fair judgment.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Varied life perspectives challenge blind spots creatively.\". Correct answer matches the L18 lesson rule."
+              "why": "MYTH: That is unconscious stereotyping based on group labels instead of real individual facts."
             },
             {
-              "claim": "In L18, the best move is: \"Stay calm, clarify shared norms, and welcome questions.\"",
+              "claim": "A true growth mindset pairs steady effort with feedback, coaching, and trying smarter new methods.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L18 lesson rule."
+              "why": "FACT: Repeating the same failed method is not growth; reflecting and adjusting builds skill."
             },
             {
-              "claim": "In L18, the best move is: \"Waiting for peers to handle digital orders.\"",
+              "claim": "Waiting for teammates to learn every new software update keeps your shift running smoothly.",
               "isFact": false,
-              "why": "MYTH: Better choice is \"Learning a revised customs portal and adjusting workflows.\". Correct answer matches the L18 lesson rule."
+              "why": "MYTH: Workplace flexibility means learning revised tools early and adapting your workflow calmly."
             },
             {
-              "claim": "In L18, the best move is: \"Emotional regulation, purpose, problem-solving, and support networks.\"",
+              "claim": "Mapping unspoken communication habits openly prevents silent friction inside mixed-culture teams.",
               "isFact": true,
-              "why": "FACT: Correct answer matches the L18 lesson rule."
+              "why": "FACT: Shared team norms help everyone know how to ask questions and give respectful feedback."
             }
           ]
         }
@@ -12089,37 +12095,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L18 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Fixed-mindset fear & silent cultural friction",
         "controls": [
           {
-            "label": "1. Assuming a quiet colleague from another background lacks leadership ambition—without ever asking—exemplifies which diversity barrier?",
+            "label": "1. Saying 'I cannot do this YET — show me step 2' models which mindset?",
             "opts": [
-              "Unfair label based on group, not real facts.",
-              "Deep listening to find a person's real need.",
-              "Fair network building across busy work teams."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
-            "opts": [
-              "Uniform habits spot global client needs faster.",
-              "Varied life perspectives challenge blind spots creatively.",
-              "Identical backgrounds generate wider unconventional ideas."
+              "Fixed mindset hiding weak spots.",
+              "Growth mindset ready to improve.",
+              "Anchoring bias on first quotes."
             ],
             "best": 1
           },
           {
-            "label": "3. During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
+            "label": "2. Which action shows healthy flexibility during a sudden portal upgrade?",
             "opts": [
-              "Favor home-office staff during every role discussion.",
-              "Hide merger updates and demand silent obedience.",
-              "Stay calm, clarify shared norms,."
+              "Learn it and adapt your steps.",
+              "Keep old paper forms all summer.",
+              "Wait silently for peer updates."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Assuming a quiet peer cannot lead without asking shows which barrier?",
+            "opts": [
+              "Deep listening to real needs.",
+              "Fair mapping of team habits.",
+              "Unfair group label, no facts."
             ],
             "best": 2
+          },
+          {
+            "label": "4. How do diverse, mixed-culture teams solve hard port problems better?",
+            "opts": [
+              "Same habits cut open team debate.",
+              "Varied views catch blind spots.",
+              "Quiet rooms speed silent votes."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. What does a team lead do FIRST when a key supplier suddenly fails?",
+            "opts": [
+              "Blame juniors and freeze work.",
+              "Hide bad news for two weeks.",
+              "Stay calm and plan next steps."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. How can leaders accidentally weaken growth mindset on a shift?",
+            "opts": [
+              "Punish honest early mistakes.",
+              "Praise coaching and new tries.",
+              "Share lessons from small pilots."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -12127,9 +12160,9 @@ export const CURRICULUM = {
         "mission": "Tech Rollout + Mixed-Culture Huddle — guiding an international teammate through a sudden software curveball!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "I haven't mastered this screen YET — let's try three practice scans.",
+          "On our team, asking early questions shows smart ownership, not weakness.",
+          "Let's agree on clear shared norms for feedback across our global crew."
         ],
         "gapSummary": "Best team plan: Stay calm and learn new systems.",
         "roles": [
@@ -12144,15 +12177,15 @@ export const CURRICULUM = {
               "Start Like This: \"This new app tripped me up twice. In my old job, asking looked weak.\""
             ],
             "spokenStarter": "I made two errors on the new app and felt nervous to ask.",
-            "verifyPrompt": "You assume a quiet peer from another country cannot lead, without asking. Which barrier is this?",
+            "verifyPrompt": "How should you reframe 'I am not a tech person' using Dweck's mindset?",
             "verifyOptions": [
-              "Deep listening to find a person's real need.",
-              "Unfair label based on group, not real facts.",
-              "Fair network building across busy work teams.",
-              "Clear SWOT check built on true work proof."
+              "I have not learned this yet.",
+              "I quit trying new apps now.",
+              "I leave tech jobs to peers.",
+              "I avoid hard updates always."
             ],
-            "verifyAns": 1,
-            "arHint": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترا",
+            "verifyAns": 0,
+            "arHint": "دورك: عبّر عن إحباطك من الأخطاء الأولى بصدق، ثم انتقل إلى عقلية النمو عند تلقي الدعم.",
             "stretchTrap": "What mistake happens if teams skip Flexibility, Bounce-Back Skill, Growth Mindset & Mixed-Culture Teams?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -12167,15 +12200,15 @@ export const CURRICULUM = {
               "Start Like This: \"Day-One slips happen to everyone. Here, asking questions shows smart ownership!\""
             ],
             "spokenStarter": "Questions are always welcome here. Let us check it together.",
-            "verifyPrompt": "How does cultural diversity strengthen problem-solving and innovation when led inclusively?",
+            "verifyPrompt": "Which lead behavior helps mixed-culture teams speak up safely?",
             "verifyOptions": [
-              "Varied life perspectives challenge blind spots creatively.",
-              "Uniform habits spot global client needs faster.",
-              "Identical backgrounds generate wider unconventional ideas.",
-              "Cultural silos eliminate every need for dialogue."
+              "Favor one single home style.",
+              "Map norms; welcome questions.",
+              "Hide changes from new staff.",
+              "Laugh at slow learning slips."
             ],
-            "verifyAns": 0,
-            "arHint": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترا",
+            "verifyAns": 1,
+            "arHint": "دورك: طمئن زميلك بأن الأسئلة مرحّب بها، واتفق معه على تدريب عملي مشترك لمدة 10 دقائق.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -12190,15 +12223,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "During an international logistics merger, a strong under change and culturally competent team leader should model which behavior first?",
+            "verifyPrompt": "What proves a team truly has bounce-back skill after a setback?",
             "verifyOptions": [
-              "Stay calm, clarify shared norms, and welcome questions.",
-              "Favor home-office staff during every role discussion.",
-              "Hide merger updates and demand silent obedience.",
-              "Dismiss staff anxieties as weak personal complaints."
+              "Shut down plans for one month.",
+              "Blame outside crews in emails.",
+              "Review lessons and pivot fast.",
+              "Keep repeating the failed step."
             ],
-            "verifyAns": 0,
-            "arHint": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترا",
+            "verifyAns": 2,
+            "arHint": "دورك: راجع أن الحوار يركز على الحلول المرنة والاحترام المتبادل بين الثقافات.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -12213,15 +12246,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
+            "verifyPrompt": "Why pair steady effort with new methods in a growth mindset?",
             "verifyOptions": [
-              "Insisting paper forms beat every new system.",
-              "Complaining for weeks whenever shift software updates.",
-              "Learning a revised customs portal and adjusting workflows.",
-              "Waiting for peers to handle digital orders."
+              "Effort alone deletes all risk.",
+              "Feedback slows down new staff.",
+              "Old methods fix every new bug.",
+              "New methods turn slips to wins."
             ],
-            "verifyAns": 2,
-            "arHint": "العقلية النامية (كارول دويك) تؤمن بأن المهارات تتطور بالتدريب والجهد المستمر. والمرونة والتكيّف مع التغيير والعمل باحترا",
+            "verifyAns": 3,
+            "arHint": "دورك: ساعد الفريق على الاتفاق على خطوتين واضحتين للتكيّف مع النظام الجديد.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -12229,7 +12262,7 @@ export const CURRICULUM = {
         "twist": "⚡ LIVE UPDATE at Riyadh Shift Desk: The deadline just moved 30 minutes earlier! Keep your team plan safe and clear.",
         "decisions": [
           "Keep old habits during changes.",
-          "Stay calm and learn new systems.",
+          "Stay calm; learn new tools.",
           "Complain loudly about updates."
         ],
         "bestDecision": 1
@@ -12285,9 +12318,9 @@ export const CURRICULUM = {
         "prompt": "During an international company merger and new software rollout, some employees resist the tool saying 'We lack tech talent,' while cultural feedback differences cause friction. Write a 30–40 word leadership plan covering: (1) growth-mindset coaching, (2) adaptable/steady buddy practice, and (3) cultural mapping.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Reframes fixed tech fear into a growth mindset ('not yet').",
+          "Plans adaptable hands-on steps with steady buddy practice.",
+          "Uses cultural mapping to build inclusive shared feedback norms."
         ],
         "keywords": "Not mastered YET..., Asking questions is respected..., Let's pivot together..., Inclusive team norm...",
         "modelAnswer": "Coach a growth mindset so staff treat software errors as normal learning steps rather than fixed limits. Pair adaptable buddies to build calm, steady confidence through short daily practice. Finally, run cultural mapping to establish respectful, inclusive feedback norms.",
@@ -12295,9 +12328,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I reframe 'no tech talent' using a growth mindset?",
+          "Did I add adaptable buddy practice and steady support?",
+          "Did I include cultural mapping/shared norms in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -12408,47 +12441,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Share 1 skill you once thought was too hard — and how you learned it.",
+          "clue": "Listener: spot whether they used a Growth Mindset strategy!"
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Reframe 'I am bad at speaking English' using Carol Dweck's word 'YET'.",
+          "clue": "Add 1 small practice method you will try this week."
         },
         {
-          "q": "Act out a quick 20s Riyadh Shift Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Give 1 example of a difference in communication style across cultures.",
+          "clue": "Suggest 1 fair, inclusive team norm so nobody feels judged."
         },
         {
-          "q": "Share 1 habit from Flexibility, Bounce-Back Skill, Growth Mindset you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "When a big plan fails suddenly, what is your FIRST calm bounce-back step?",
+          "clue": "Compare emotional control, lessons learned, and asking for support."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "A growth mindset replaces 'I can't'...",
+          "...with 'I haven't learned this YET.'"
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Workplace flexibility means...",
+          "...adapting your workflow calmly when rules change."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Bounce-back skill helps teams...",
+          "...recover calm focus after tough setbacks."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Cultural mapping helps diverse crews...",
+          "...agree on respectful, shared feedback norms."
+        ],
+        [
+          "True growth pairs hard effort...",
+          "...with coaching, reflection, and new methods."
+        ],
+        [
+          "Punishing honest early mistakes...",
+          "...pushes staff into fixed-mindset fear."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L18.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can explain Carol Dweck's Growth Mindset in 1 line.",
+        "Find someone who learned a new digital app or tool quickly this year.",
+        "Find someone who bounced back from a setback with a smart pivot.",
+        "Find someone who worked in a mixed-culture team or group project.",
+        "Find someone who knows why adding 'YET' changes your attitude.",
+        "Find someone who can name 1 inclusive norm for respectful feedback."
       ]
     },
     {
