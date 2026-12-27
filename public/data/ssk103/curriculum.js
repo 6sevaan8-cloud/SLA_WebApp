@@ -11505,8 +11505,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "بناء المسار المهني الحديث يبدأ بتحديد المهارات المطلوبة في سوق اللوجستيات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقية، والتواصل المهني المتبادل المبني على الفضول والاحترام.",
-        "points": []
+        "bigIdea": "بناء المسار المهني الحديث يبدأ بفحص فجوة المهارات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقية وتوصيات مشرفيك، وبناء علاقات مهنية متبادلة عبر مقابلات الاستطلاع المهنية.",
+        "points": [
+          "المسار المهني الحديث يشبه شبكة مهارات مرنة تتطور بالتعلم المستمر والتطوير المهني (CPD).",
+          "ملف LinkedIn القوي يعتمد على المصداقية: عنوان مهني واضح، مشاريع حقيقية، وتوصيات موثوقة.",
+          "المقابلة الاستطلاعية (Informational Interview) تهدف للاستفادة من الخبرة لمدة 15 دقيقة بأدب لا لطلب وظيفة فوراً.",
+          "المرشد (Mentor) يقدّم النصيحة والتوجيه، بينما الداعم (Sponsor) يرشّحك لفرص العمل والمشاريع الجديدة."
+        ],
+        "activityTip": "في تدريب الجوال: ابدأ بالتعريف الصادق بمهاراتك، ثم اطرح سؤالاً ذكياً واختم برسالة شكر متبادلة."
       },
       "stage1": {
         "blueprintTitle": "L17 Key Ideas Blueprint",
@@ -11535,33 +11541,33 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Habit 1",
-              "text": "Diverse cross-functional perspectives during ideation labs.",
+              "text": "Apply to sixty job portals with a blank LinkedIn profile and zero project proof.",
               "isError": true,
-              "fix": "Better habit: \"Fear of criticism inside rigid zero-safety hierarchies.\""
+              "fix": "Better habit: Showcase verified SLA projects, a clear headline, and supervisor recommendations."
             },
             {
               "label": "Habit 2",
-              "text": "A task dependency governing logical learning order.",
+              "text": "Run a skill-gap check comparing your current skills to your target Vision 2030 role.",
               "isError": false,
               "fix": "Good! Keep doing this."
             },
             {
               "label": "Habit 3",
-              "text": "They guarantee one identical desk job for forty years.",
+              "text": "Ask a stranger on LinkedIn for a job offer inside your very first message.",
               "isError": true,
-              "fix": "Better habit: \"They combine flexible lateral skill moves and continuous learning.\""
+              "fix": "Better habit: Mention their work politely and ask for a short 15-minute advice chat."
             },
             {
               "label": "Habit 4",
-              "text": "A skill-gap analysis guiding targeted CPD training.",
+              "text": "Send a warm thank-you note and share a helpful logistics article after networking.",
               "isError": false,
               "fix": "Good! Keep doing this."
             },
             {
               "label": "Habit 5",
-              "text": "They allow exaggerating degrees you never earned.",
+              "text": "Exaggerate job titles or skills you have never used to look bigger online.",
               "isError": true,
-              "fix": "Better habit: \"They provide trusted third-party proof of competence.\""
+              "fix": "Better habit: Keep your LinkedIn authentic so recruiters trust your real shift results."
             }
           ]
         }
@@ -11569,37 +11575,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L17 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Blank profiles & one-way job pleas",
         "controls": [
           {
-            "label": "1. Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+            "label": "1. How do modern logistics careers differ from old 40-year ladders?",
             "opts": [
-              "Fear of criticism inside rigid zero-safety hierarchies.",
-              "Safe-to-speak trust welcoming small pilot experiments.",
-              "Curious 'What if?' questions during team huddles."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
-            "opts": [
-              "A conflict of interest violating company ethics.",
-              "A task dependency governing logical learning order.",
-              "An emotional trigger disrupting calm self-regulation."
+              "They lock one desk job forever.",
+              "They mix side moves and study.",
+              "They need zero networking proof."
             ],
             "best": 1
           },
           {
-            "label": "3. How do modern career paths typically differ from traditional twentieth-century career ladders?",
+            "label": "2. Comparing target role skills with your current skills is called what?",
             "opts": [
-              "They require zero networking or digital self-branding.",
-              "They guarantee one identical desk job for forty years.",
-              "They combine flexible lateral skill moves and continuous learning."
+              "A skill-gap analysis for growth.",
+              "A Pareto chart for truck delays.",
+              "A Gantt chart for shift budgets."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Which LinkedIn headline sounds strongest for a new SLA graduate?",
+            "opts": [
+              "Open to any entry job today.",
+              "Future CEO winning huge deals.",
+              "SLA Grad | Cold-Chain & Port."
             ],
             "best": 2
+          },
+          {
+            "label": "4. What is a polite 15-minute career advice chat called?",
+            "opts": [
+              "A formal hiring panel interview.",
+              "An informational interview chat.",
+              "A cold sales message pitch."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. How does a career sponsor differ from a career mentor?",
+            "opts": [
+              "Sponsors give pay; mentors test.",
+              "Mentors hire; sponsors mark KPIs.",
+              "Sponsors open real job doors."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Why send a thank-you note after meeting a port manager?",
+            "opts": [
+              "It builds honest network trust.",
+              "It skips all hiring interviews.",
+              "It replaces your LinkedIn page."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -11607,9 +11640,9 @@ export const CURRICULUM = {
         "mission": "Vision 2030 Logistics Career Forum — 60-Second Self-Brand Intro + Live Informational Interview!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "I'm an SLA trainee focusing on cold-chain and warehouse operations.",
+          "I'd love your quick insight: which skill matters most in your role?",
+          "Thank you for your time — may we stay connected on LinkedIn?"
         ],
         "gapSummary": "Best team plan: Build honest skills and networks.",
         "roles": [
@@ -11624,15 +11657,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good afternoon! I am an SLA trainee focused on cold-chain warehouse work.\""
             ],
             "spokenStarter": "Hello! What daily habit helps junior staff grow fast here?",
-            "verifyPrompt": "Which workplace climate factor most strongly stifles employee creativity according to Unit 7?",
+            "verifyPrompt": "What should go into a 20-second self-brand introduction?",
             "verifyOptions": [
-              "Safe-to-speak trust welcoming small pilot experiments.",
-              "Curious 'What if?' questions during team huddles.",
-              "Fear of criticism inside rigid zero-safety hierarchies.",
-              "Diverse cross-functional perspectives during ideation labs."
+              "Your role focus and 1 real skill.",
+              "Your full life story from school.",
+              "A request for any open job now.",
+              "A list of old titles you lack."
             ],
-            "verifyAns": 2,
-            "arHint": "بناء المسار المهني الحديث يبدأ بتحديد المهارات المطلوبة في سوق اللوجستيات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقي",
+            "verifyAns": 0,
+            "arHint": "دورك: قدّم تعريفاً صادقاً من 20 ثانية يذكر تخصصك ومهارة حقيقية، ثم اطرح سؤالاً مهنياً ذكياً.",
             "stretchTrap": "What mistake happens if teams skip Modern Career Paths, Authentic LinkedIn Branding & Networking?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -11647,15 +11680,15 @@ export const CURRICULUM = {
               "Start Like This: \"Great question! Tools change fast, so clear updates set strong staff apart.\""
             ],
             "spokenStarter": "Clear updates and steady ownership stand out on every shift.",
-            "verifyPrompt": "On a career-planning Gantt chart, completing an introductory Excel course BEFORE starting power-dashboard analytics illustrates what concept?",
+            "verifyPrompt": "Why do supervisor recommendations on LinkedIn carry high trust?",
             "verifyOptions": [
-              "A conflict of interest violating company ethics.",
-              "A task dependency governing logical learning order.",
-              "An emotional trigger disrupting calm self-regulation.",
-              "A word-meaning barrier confusing non-technical readers."
+              "They hide empty work history.",
+              "Others prove your real work.",
+              "They replace a college degree.",
+              "They unlock paid job listings."
             ],
             "verifyAns": 1,
-            "arHint": "بناء المسار المهني الحديث يبدأ بتحديد المهارات المطلوبة في سوق اللوجستيات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقي",
+            "arHint": "دورك: شارك نصيحتين عمليتين لنمو المسار المهني، واقترح مورداً لسد فجوة المهارات.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -11670,15 +11703,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "How do modern career paths typically differ from traditional twentieth-century career ladders?",
+            "verifyPrompt": "What shows authentic LinkedIn branding instead of hype?",
             "verifyOptions": [
-              "They require zero networking or digital self-branding.",
-              "They combine flexible lateral skill moves and continuous learning.",
-              "They guarantee one identical desk job for forty years.",
-              "They forbid switching specialties across supply-chain teams."
+              "Posting copied viral slogans.",
+              "Claiming titles you never held.",
+              "Sharing real SLA project proof.",
+              "Posting private client files."
             ],
-            "verifyAns": 1,
-            "arHint": "بناء المسار المهني الحديث يبدأ بتحديد المهارات المطلوبة في سوق اللوجستيات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقي",
+            "verifyAns": 2,
+            "arHint": "دورك: تأكد أن الحديث يعرض مهارات حقيقية دون مبالغة أو طلب وظيفة مباشرة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -11693,15 +11726,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Comparing the skills required by your next target role against your current abilities is called what?",
+            "verifyPrompt": "Which first message builds goodwill with a logistics manager?",
             "verifyOptions": [
-              "A Ringelmann audit shrinking oversized work groups.",
-              "A cultural map listing holiday calendar dates.",
-              "An Eisenhower drop box removing low-value mail.",
-              "A skill-gap analysis guiding targeted CPD training."
+              "Send a blank invite with no note.",
+              "Ask for a job in message one.",
+              "Paste your full resume into chat.",
+              "Cite her talk and ask 1 question."
             ],
             "verifyAns": 3,
-            "arHint": "بناء المسار المهني الحديث يبدأ بتحديد المهارات المطلوبة في سوق اللوجستيات، وإنشاء ملف LinkedIn صادق يعرض مشاريعك الحقيقي",
+            "arHint": "دورك: ساعد الفريق على الاتفاق على خطوتين واضحتين لبناء تواصل مهني مستمر.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -11735,7 +11768,7 @@ export const CURRICULUM = {
             "Faster approval to skip team review meetings."
           ],
           "ans": 1,
-          "rationale": "Consistent, authentic self-branding increases visibility, trust, and trust."
+          "rationale": "Consistent, authentic self-branding increases visibility, credibility, and trust."
         },
         {
           "stem": "Huda wants her LinkedIn profile to stand out credibly to Riyadh logistics recruiters. Which combination builds genuine trust?",
@@ -11765,9 +11798,9 @@ export const CURRICULUM = {
         "prompt": "An SLA trainee wants to transition into customs coordination upon graduation next trimester, but has no career roadmap, an empty LinkedIn page, and zero industry contacts. Write a 30–40 word career-planning roadmap covering: (1) skill-gap SMART goals, (2) authentic LinkedIn self-branding, and (3) informational interviews/networking.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Completes a customs skill-gap check with a SMART training goal.",
+          "Builds an authentic LinkedIn profile with projects and recommendations.",
+          "Plans short informational interviews and two-way networking follow-ups."
         ],
         "keywords": "Focusing on..., I'd love your insight..., What habit helped most?, Let's connect on LinkedIn...",
         "modelAnswer": "Complete a customs skill-gap check and set a SMART goal for broker basics certification. Build an authentic LinkedIn profile featuring verified SLA projects and instructor recommendations. Request short informational interviews with customs specialists and maintain ties through two-way sharing.",
@@ -11775,9 +11808,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include a skill-gap check and a clear SMART goal?",
+          "Did I mention authentic LinkedIn proof and recommendations?",
+          "Did I plan informational interviews/networking in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -11888,47 +11921,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Practice a 20-second introduction with your partner: role focus + 1 verified skill.",
+          "clue": "Listener: give 1 compliment and ask 1 smart follow-up question."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Write a short, honest LinkedIn headline for your future Saudi logistics role.",
+          "clue": "Include your target area + 2 real skills — zero hype!"
         },
         {
-          "q": "Act out a quick 20s Jeddah Dock Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "What is 1 good question to ask during a 15-minute informational interview?",
+          "clue": "Ask about daily skills or lessons learned — never beg for a job."
         },
         {
-          "q": "Share 1 habit from Modern Career Paths, Authentic LinkedIn you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "How can you give value back to a mentor or classmate in your network?",
+          "clue": "Suggest 1 small, thoughtful way to stay connected long-term."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "A skill-gap analysis compares...",
+          "...target role duties with your current skills."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "An authentic LinkedIn headline shows...",
+          "...your target field and real logistics skills."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Supervisor recommendations build trust...",
+          "...by proving your real work results."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "In an informational interview...",
+          "...ask for advice first, never beg for a job."
+        ],
+        [
+          "A mentor gives advice, while...",
+          "...a sponsor actively opens real job doors."
+        ],
+        [
+          "After meeting a port manager...",
+          "...send a polite thank-you note right away."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L17.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can give a 20-second self-brand intro smoothly.",
+        "Find someone who knows the difference between a mentor and a sponsor.",
+        "Find someone who has a LinkedIn profile or wants to build one.",
+        "Find someone who can write a sharp 1-line LinkedIn headline.",
+        "Find someone who knows what an Informational Interview is.",
+        "Find someone who shared a helpful tip or article with a classmate."
       ]
     },
     {
