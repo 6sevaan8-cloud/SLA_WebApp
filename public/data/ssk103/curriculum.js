@@ -12550,8 +12550,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (لماذا الخمس)، والتفكير النقدي وجداول القرار مع عرض متوازن للمشروع.",
-        "points": []
+        "bigIdea": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: فرّق بدقة بين مربعات أيزنهاور، وميّز الضغط المعتدل من المزمن، وعالج السبب الجذري بأسلوب «لماذا الخمس»، وافحص الانحيازات الفكرية قبل اتخاذ القرار.",
+        "points": [
+          "مصفوفة أيزنهاور: المربع 2 (مهم وغير عاجل) للتخطيط والتدريب، والمربع 3 (عاجل وغير مهم) للتفويض.",
+          "إدارة الضغط: الاستراحات القصيرة والحدود المسائية بعد 6:00 مساءً تحمي النوم والتركيز وتمنع الإرهاق.",
+          "حل المشكلات: عالج السبب الجذري باستخدام «لماذا الخمس» ومخطط باريتو بدلاً من الحلول السطحية المؤقتة.",
+          "رادار الانحيازات: راقب الترسيخ (Anchoring) والانحياز التأكيدي والتفكير الجماعي واستخدم جدول القرار الموزون."
+        ],
+        "activityTip": "في مراجعة الوحدتين 5 و6: طبّق الفروق الأربعة (Q2 مقابل Q3، العرض مقابل الجذر، والانحيازات الثلاثة) في كل موقف."
       },
       "stage1": {
         "blueprintTitle": "R03 Key Ideas Blueprint",
@@ -12624,37 +12630,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "R03 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Mixed-up Q2/Q3, burnout & biased picks",
         "controls": [
           {
-            "label": "1. Turning off non-emergency work notifications after 6:00 PM so your mind recovers for tomorrow exemplifies which stress strategy?",
+            "label": "1. Next-month safety coaching (important, not urgent) sits in which box?",
             "opts": [
-              "Setting clear work-life limits.",
-              "Checking work chats late to stay alert.",
-              "Doing small tasks now to skip big ones."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
-            "opts": [
-              "Single-tasking wastes memory and slows every brain.",
-              "Fragmented attention increases errors.",
-              "Focused sprints prevent tasks from ever finishing."
+              "Q1 Do Now: urgent crisis action.",
+              "Q2 Schedule: plan key growth.",
+              "Q3 Delegate: routine quick job."
             ],
             "best": 1
           },
           {
-            "label": "3. Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+            "label": "2. Which daily habit protects sleep and prevents shift burnout?",
             "opts": [
-              "Spreading toxic gossip to undermine team leaders.",
-              "Anchoring decisions on emotional rumors alone.",
-              "Seeking social support for perspective and advice."
+              "Mute work chats after 6:00 PM.",
+              "Check inbox alerts at midnight.",
+              "Skip lunch during busy rushes."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Mopping leaking water every Monday without fixing the pipe treats what?",
+            "opts": [
+              "The deep root-cause process.",
+              "A weighted Decision Matrix.",
+              "Only the surface symptom."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Asking 'Why?' five times in a row helps teams find what?",
+            "opts": [
+              "The loudest room speaker.",
+              "The true root-cause gap.",
+              "A quick surface patch."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Fixating on the very first vendor quote heard is which thinking trap?",
+            "opts": [
+              "Groupthink in silent votes.",
+              "Confirmation bias on proof.",
+              "Anchoring bias on quotes."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. How does a weighted Decision Matrix help choose between 3 bids?",
+            "opts": [
+              "Scores bids on clear goals.",
+              "Locks in the first low bid.",
+              "Picks the shiniest ad photo."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -12662,9 +12695,9 @@ export const CURRICULUM = {
         "mission": "2-Minute Final Revision Relay (Units 5 & 6) — rapid oral Sorting & Detective drill!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "Cold alarm is Q1 Do Now, study is Q2 Schedule, and copying is Q3 Delegate.",
+          "Mopping water only patches symptoms — let's ask 'Why?' to find the root.",
+          "To beat anchoring and groupthink, score all three bids in a matrix."
         ],
         "gapSummary": "Best team plan: Pair matrix, rest, and root cause.",
         "roles": [
@@ -12679,15 +12712,15 @@ export const CURRICULUM = {
               "Start Like This: \"Task sort: cold alarm, next-month study, and routine copies. Where do they go?\""
             ],
             "spokenStarter": "Sort these three tasks and name two ways to stop burnout.",
-            "verifyPrompt": "You mute non-urgent work chats after 6:00 PM so your mind can rest. Which skill is this?",
+            "verifyPrompt": "Where does routine copying that feels urgent belong on Eisenhower?",
             "verifyOptions": [
-              "Checking work chats late to stay alert.",
-              "Setting clear work-life limits to rest well.",
-              "Doing small tasks now to skip big ones.",
-              "Sharing team news through short daily notes."
+              "Q3 Delegate to trained peers.",
+              "Q1 Do Now like real crises.",
+              "Q2 Schedule for next month.",
+              "Q4 Drop from busy shift work."
             ],
-            "verifyAns": 1,
-            "arHint": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (ل",
+            "verifyAns": 0,
+            "arHint": "دورك: اختبر زميلك في فرز 3 مهام داخل مصفوفة أيزنهاور وتسمية طريقتين لمنع الإرهاق.",
             "stretchTrap": "What mistake happens if teams skip Final Revision 1: Eisenhower Matrix, Stress, 6-Step Fixes & Biases?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -12702,15 +12735,15 @@ export const CURRICULUM = {
               "Start Like This: \"Cold alarm is Box 1, study is Box 2, and copying is Box 3 to pass on.\""
             ],
             "spokenStarter": "Now compare first-number bias, group bias, and proof bias.",
-            "verifyPrompt": "Why does constant multitasking across emails, calls, and spreadsheets raise workplace stress?",
+            "verifyPrompt": "Which trap makes everyone nod yes fast to avoid arguing?",
             "verifyOptions": [
-              "Single-tasking wastes memory and slows every brain.",
-              "Focused sprints prevent tasks from ever finishing.",
-              "Fragmented attention increases errors and cognitive overload.",
-              "Clear priorities remove useful adrenaline from work."
+              "Anchoring bias on first price.",
+              "Groupthink hiding clear risks.",
+              "Confirmation bias on old data.",
+              "Pareto ranking of top defects."
             ],
-            "verifyAns": 2,
-            "arHint": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (ل",
+            "verifyAns": 1,
+            "arHint": "دورك: أجب بوضوح ثم اختبر زميلك في الانحيازات الثلاثة ودور جدول القرار الموزون.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -12725,15 +12758,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Talking through overwhelming workload pressure with a trusted mentor or colleague illustrates which healthy coping buffer?",
+            "verifyPrompt": "Why write a crisp Step 1 problem statement before brainstorming?",
             "verifyOptions": [
-              "Spreading toxic gossip to undermine team leaders.",
-              "Seeking social support for perspective and advice.",
-              "Anchoring decisions on emotional rumors alone.",
-              "Avoiding personal ownership through dishonest excuses."
+              "To skip checking real data.",
+              "To blame one shift worker.",
+              "To target the real cause.",
+              "To pick the fastest patch."
             ],
-            "verifyAns": 1,
-            "arHint": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (ل",
+            "verifyAns": 2,
+            "arHint": "دورك: راجع أن الإجابات تفرّق بوضوح بين الأعراض السطحية والسبب الجذري.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -12748,15 +12781,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Why is writing a precise, specific problem statement the vital first step of structured problem-solving?",
+            "verifyPrompt": "How do moderate stress and chronic stress differ at work?",
             "verifyOptions": [
-              "Exact problem statements skip data gathering steps.",
-              "Broad vague complaints guarantee instant root fixes.",
-              "Vague problem definitions waste effort on wrong fixes.",
-              "Problem definitions replace post-launch outcome reviews."
+              "Both ruin focus all shift.",
+              "Chronic stress lifts mood.",
+              "Moderate stress hurts rest.",
+              "Chronic stress fuels harm."
             ],
-            "verifyAns": 2,
-            "arHint": "مراجعة النهائي الأولى (الوحدتان 5 و6) وعرض المشروع: مصفوفة أيزنهاور، بومودورو، إدارة الضغط، حل المشكلات بالسبب الجذري (ل",
+            "verifyAns": 3,
+            "arHint": "دورك: وجّه المراجعة لتثبيت أهم فكرتين من الوحدتين 5 و6 قبل الاختبار النهائي.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -12765,7 +12798,7 @@ export const CURRICULUM = {
         "decisions": [
           "Multitask chats during audits.",
           "Delay hard work until Friday.",
-          "Pair matrix, rest, and root cause."
+          "Use matrix, rest, and 5-Whys."
         ],
         "bestDecision": 2
       },
@@ -12820,9 +12853,9 @@ export const CURRICULUM = {
         "prompt": "An operations team works exhausted midnight overtime patching recurring invoice errors while rushing to buy the first software tool pitched to their director. Write a 30–40 word turnaround plan covering: (1) stress boundaries & prioritization, (2) 5-Whys root-cause analysis, and (3) an unbiased decision matrix.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Prioritizes daytime focus blocks and enforces off-hour boundaries.",
+          "Applies Five-Whys analysis to find the root cause of invoice errors.",
+          "Defeats anchoring and groupthink using a weighted Decision Matrix."
         ],
         "keywords": "Q1 Do Now vs. Q2 Schedule..., Root cause stops recurrence..., Anchoring vs. Confirmation..., Weighted Decision Matrix...",
         "modelAnswer": "Prioritize daytime focus blocks and enforce healthy evening boundaries to stop exhausting overtime burnout. Apply Five-Whys analysis to uncover the true root cause of recurring invoice errors. Finally, defeat anchoring and groupthink by scoring software options on a decision matrix.",
@@ -12830,15 +12863,15 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include focus prioritization and evening stress boundaries?",
+          "Did I use Five-Whys to target the true root cause?",
+          "Did I include a Decision Matrix to beat bias in 30–40 words?"
         ]
       },
       "projectMilestone": {
-        "tag": "GRADED SHOWCASE (WEEK 12 • 20 MARKS: 0T / 20P (100% Practical))",
+        "tag": "GRADED SHOWCASE (WEEK 12 • 20 MARKS: 0T / 20P — 100% Practical)",
         "title": "5-Minute Equal-Voice Workplace Playbook & Vision 2030 CPD Pitch Showcase",
-        "instructions": "First 40 mins: Teams deliver their 5-minute Equal-Voice Playbook & Live De-Escalation Showcase (`5T` Ethics/Concept + `15P` Dialogue, 5-Whys/Gantt & CPD Pitch). Remaining 50 mins: Units 5–6 Final Revision!"
+        "instructions": "First 40 mins: Teams deliver their 5-minute Equal-Voice Playbook & Live De-Escalation Showcase (0T / 20P: 10M Applied Audit & Dialogue + 5M Gantt & SMART Plan + 5M Equal-Voice Pitch). Remaining 50 mins: Units 5–6 Final Revision!"
       },
       "arenaItems": [
         {
@@ -12947,47 +12980,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Quick sort: live cold alarm, next-month study, routine copying. Place each in Q1–Q3!",
+          "clue": "Explain why Q2 Schedule prevents tomorrow's Q1 crises."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Compare Anchoring Bias, Confirmation Bias, and Groupthink in 1 sentence each.",
+          "clue": "Give 1 quick Saudi logistics example for your favorite one."
         },
         {
-          "q": "Act out a quick 20s Dammam Express Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Share 1 boundary or micro-break habit that protects focus during Final Exam week.",
+          "clue": "Ask: 'How does it prevent burnout?'"
         },
         {
-          "q": "Share 1 habit from Final Revision 1: Eisenhower Matrix, you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Tell your partner why mopping water puddles is a symptom patch, not a 5-Whys fix.",
+          "clue": "Name 1 Step 6 check to make sure a fix stays working."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Important, not urgent training sits...",
+          "...in Q2 Schedule to prevent future crises."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Routine urgent copying sits...",
+          "...in Q3 Delegate for a trained teammate."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Moderate stress sharpens focus briefly...",
+          "...while chronic stress harms memory and health."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Fixing only surface symptoms means...",
+          "...the same problem keeps coming back."
+        ],
+        [
+          "Anchoring bias happens when teams...",
+          "...fixate on the first number or quote heard."
+        ],
+        [
+          "A weighted Decision Matrix defeats...",
+          "...groupthink and gut-feel vendor choices."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from R03.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can explain Q2 Schedule vs. Q3 Delegate clearly.",
+        "Find someone who can name 2 burnout warning signs.",
+        "Find someone who remembers all 6 steps of the problem-solving cycle.",
+        "Find someone who can explain Anchoring Bias vs. Confirmation Bias.",
+        "Find someone who can explain why Step 6 monitoring matters.",
+        "Find someone who feels ready for the Units 5–6 part of the Final Exam."
       ]
     },
     {
