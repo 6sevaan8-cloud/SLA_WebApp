@@ -5145,7 +5145,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "أخلاقيات العمل الإيجابية مثل الالتزام بالوقت والأمانة وتحمّل المسؤولية تبني ثقة سريعة مع المديرين والعملاء. أما العادات السلبية مثل الغيبة والتأخير وإلقاء اللوم فتدمّر روح الفريق وتبطئ العمل.",
-        "points": []
+        "points": [
+          "سبع أخلاقيات إيجابية تبني الثقة المهنية: الانضباط بالوقت، الموثوقية، الأمانة، المبادرة، تحمّل المسؤولية، الاحترام، وجودة العمل.",
+          "الاعتراف السريع بالخطأ مقابل الأعذار: إبلاغ المشرف فوراً عن خطأ صغير مع خطة تصحيح يحمي ثقة العميل وسمعتك.",
+          "العادات السلبية تفرض ضريبة خفية على الفريق: إهمال المهام أو الغيبة أو التأخير يجبر الزملاء الملتزمين على تعويض النقص.",
+          "تشخيص سبب التقصير: قبل لوم الموظف، تحقق إن كان السبب أولويات غير واضحة أو خوفاً أو عادة تحتاج تدريباً عملياً."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع واكتشاف العادات الخاطئة في الخطوة 1، ثم أكمل 6 أسئلة في الخطوة 2، وتدرّب على دور تحمّل المسؤولية في الخطوة 3، واكتب خطة التحسّن (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L07 Key Ideas Blueprint",
@@ -5174,33 +5180,39 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Habit 1",
-              "text": "Secret verbal promises without written safety rules.",
+              "text": "Hide a wrong barcode scan and blame the warehouse Wi-Fi.",
               "isError": true,
-              "fix": "Better habit: \"Safe working conditions and clear hazard training.\""
+              "fix": "Better habit: \"Admit the scan error fast and prepare the corrected manifest.\""
             },
             {
               "label": "Habit 2",
-              "text": "Apply fair, fair coaching and transparent procedures.",
+              "text": "Arrive five minutes early with logs ready for the 7:00 AM briefing.",
               "isError": false,
-              "fix": "Good! Keep doing this."
+              "fix": "Good! Punctuality builds instant team trust."
             },
             {
               "label": "Habit 3",
-              "text": "To eliminate safety training budgets next trimester.",
+              "text": "Spend 30 minutes spreading gossip about a new hire in the breakroom.",
               "isError": true,
-              "fix": "Better habit: \"To spot policy gaps early and strengthen trust.\""
+              "fix": "Better habit: \"Welcome the new hire and speak directly about any work question.\""
             },
             {
               "label": "Habit 4",
-              "text": "Use company resources diligently for legitimate duties.",
+              "text": "Report a booking slip right away along with a practical backup plan.",
               "isError": false,
-              "fix": "Good! Keep doing this."
+              "fix": "Good! Fast ownership keeps small errors cheap."
             },
             {
               "label": "Habit 5",
-              "text": "A physical barrier requiring quieter headset speakers.",
+              "text": "Take credit for a route spreadsheet that your quiet teammate built.",
               "isError": true,
-              "fix": "Better habit: \"An ethical dilemma requiring structured principled reasoning.\""
+              "fix": "Better habit: \"Give honest credit to the teammate who created the sheet.\""
+            },
+            {
+              "label": "Habit 6",
+              "text": "Spot low packing tape before Ramadan peak and alert purchasing early.",
+              "isError": false,
+              "fix": "Good! Proactivity prevents costly packing delays."
             }
           ]
         }
@@ -5211,39 +5223,66 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
+            "label": "1. Why do supervisors promote reliable, punctual workers faster in busy Saudi logistics hubs?",
             "opts": [
-              "Safe working conditions and clear hazard training.",
-              "Secret verbal promises without written safety rules.",
-              "Personal deductions for normal equipment wear."
+              "They reduce team doubt each shift.",
+              "They skip written handovers daily.",
+              "They silence quiet junior helpers."
             ],
             "best": 0
           },
           {
-            "label": "2. How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
+            "label": "2. A clerk catches a barcode mistake two minutes after scanning. What is the smartest ethical move?",
             "opts": [
-              "Ignore errors for friends while firing others.",
-              "Apply fair, fair coaching and transparent procedures.",
-              "Deduct half his salary without warning today."
+              "Hide the tag till next month.",
+              "Report it fast with a fix plan.",
+              "Blame the scanner for poor Wi-Fi."
             ],
             "best": 1
           },
           {
-            "label": "3. Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
+            "label": "3. Reem spots low tape stock before Ramadan peak and warns purchasing with usage counts. Which ethic is this?",
             "opts": [
-              "To identify whistleblowers for harsh public punishment.",
-              "To eliminate safety training budgets next trimester.",
-              "To spot policy gaps early and strengthen trust."
+              "Passive delay on key dock tasks.",
+              "Quiet silence during peak rush.",
+              "Proactive care for low supplies."
             ],
             "best": 2
+          },
+          {
+            "label": "4. What hidden 'team tax' happens when one coworker regularly arrives late and leaves work unfinished?",
+            "opts": [
+              "Morning briefs finish much faster.",
+              "Reliable peers cover extra work.",
+              "New hires learn safety rules sooner."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Which toxic habit breaks team trust even when the worker still finishes daily orders quickly?",
+            "opts": [
+              "Logging late trucks on shift boards.",
+              "Checking pallet labels before loading.",
+              "Spreading rumors and stealing credit."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. A skilled clerk suddenly submits manifests late after rules change four times a day. What should a lead check first?",
+            "opts": [
+              "Unclear tasks before blaming effort.",
+              "Harsh fines before asking any facts.",
+              "Public notes on the corridor screen."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
         "title": "Hidden-Agenda Negotiation (L07)",
-        "mission": "Jeddah Dispatch Desk — taking clean ownership after a real mistake + presenting a early-action safeguard!",
+        "mission": "Jeddah Dispatch Desk — taking clean ownership after a real mistake and presenting an early-action safeguard!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "I hear your point — let's check the facts calmly.",
@@ -5263,15 +5302,15 @@ export const CURRICULUM = {
               "Start Like This: \"I want to report a booking error right away. I own this mistake fully.\""
             ],
             "spokenStarter": "I made a booking error, and here is my fix plan.",
-            "verifyPrompt": "Under Saudi Labor Law ethics, what must an employer ensure before workers operate heavy warehouse machinery?",
+            "verifyPrompt": "Why is admitting a two-minute booking mistake immediately better than waiting until customs flags it?",
             "verifyOptions": [
-              "Safe working conditions and clear hazard training.",
-              "Secret verbal promises without written safety rules.",
-              "Personal deductions for normal equipment wear.",
-              "Unpaid overtime whenever trucks arrive after midnight."
+              "Early honesty keeps fix costs low.",
+              "Quiet secrecy builds faster trust.",
+              "Blaming Wi-Fi clears dock delays.",
+              "Delayed notes help client planning."
             ],
             "verifyAns": 0,
-            "arHint": "أخلاقيات العمل الإيجابية مثل الالتزام بالوقت والأمانة وتحمّل المسؤولية تبني ثقة سريعة مع المديرين والعملاء. أما العادات ",
+            "arHint": "دور المنسّق (أ): أخبر مشرفك فوراً بأنك حجزت حاوية ليوم الغد بدلاً من اليوم، وتحمّل المسؤولية بدون أعذار وقدّم خطة تصحيح.",
             "stretchTrap": "What mistake happens if teams skip Positive Work Ethics to Build vs. Toxic Habits to Eliminate?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -5286,15 +5325,15 @@ export const CURRICULUM = {
               "Start Like This: \"Thank you for telling me fast with a fix. Honesty protects client trust.\""
             ],
             "spokenStarter": "Thanks for owning that fast. When will we tell the client?",
-            "verifyPrompt": "How should an ethical manager handle repeated data-entry errors by a junior coordinator under Saudi workplace standards?",
+            "verifyPrompt": "How should a supervisor respond when a clerk reports their own error fast with a fix plan?",
             "verifyOptions": [
-              "Ignore errors for friends while firing others.",
-              "Deduct half his salary without warning today.",
-              "Apply fair, fair coaching and transparent procedures.",
-              "Mock his mistakes loudly inside the cafeteria."
+              "Mock the slip in the breakroom.",
+              "Hide the report from the client.",
+              "Praise honesty, check the fix.",
+              "Ignore the fix and issue fines."
             ],
             "verifyAns": 2,
-            "arHint": "أخلاقيات العمل الإيجابية مثل الالتزام بالوقت والأمانة وتحمّل المسؤولية تبني ثقة سريعة مع المديرين والعملاء. أما العادات ",
+            "arHint": "دور المشرف (ب): اشكر زميلك على أمانته وسرعة إبلاغه، وتحقق من توقيت إخبار العميل، واعتمد خطوة التحقق لمنع التكرار.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -5309,15 +5348,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Why should organizations conduct periodic HR audits and invite anonymous employee ethics feedback?",
+            "verifyPrompt": "Which habit quietly destroys trust even if a teammate finishes their own orders fast?",
             "verifyOptions": [
-              "To identify whistleblowers for harsh public punishment.",
-              "To spot policy gaps early and strengthen trust.",
-              "To eliminate safety training budgets next trimester.",
-              "To replace written employment contracts with rumours."
+              "Checking labels before dispatch.",
+              "Gossiping and stealing credit.",
+              "Joining morning briefs on time.",
+              "Flagging low stock early today."
             ],
             "verifyAns": 1,
-            "arHint": "أخلاقيات العمل الإيجابية مثل الالتزام بالوقت والأمانة وتحمّل المسؤولية تبني ثقة سريعة مع المديرين والعملاء. أما العادات ",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس السابع (الصدق، الالتزام، أو تحمّل المسؤولية)، وساعد زميلك بلطف على توضيحها.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -5332,15 +5371,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Under Saudi Labor Law, when an employee signs an employment contract, what ethical duty governs company tools and time?",
+            "verifyPrompt": "Before scolding a strong clerk for a late report, what should a good team lead check first?",
             "verifyOptions": [
-              "Run a private side business using office printers.",
-              "Use company resources diligently for legitimate duties.",
-              "Leave shift posts early whenever supervisors travel.",
-              "Share internal security codes with former staff."
+              "Whether pay fines can go up.",
+              "Whether tasks were clear today.",
+              "Whether rumors match shift logs.",
+              "Whether breaks lasted too long."
             ],
             "verifyAns": 1,
-            "arHint": "أخلاقيات العمل الإيجابية مثل الالتزام بالوقت والأمانة وتحمّل المسؤولية تبني ثقة سريعة مع المديرين والعملاء. أما العادات ",
+            "arHint": "دور قائد الفريق: حافظ على استمرار النقاش الواضح لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -5404,9 +5443,9 @@ export const CURRICULUM = {
         "prompt": "In a client-facing logistics team, one coordinator submits manifests late, blames scanners, and complains negatively every morning. Write a 30–40 word ethical turnaround plan covering: (1) honest reflection/ownership, (2) SMART task priorities, and (3) EI/mentorship support.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Shifts blame/negativity to ownership",
+          "2. Sets chunked SMART deadlines/priorities",
+          "3. Mentorship & EI self-regulation coaching"
         ],
         "keywords": "I take full ownership..., No excuses—here is the fix..., To prevent repeats..., Thank you for flagging early...",
         "modelAnswer": "Guide honest self-reflection so the coordinator replaces scanner blame and negativity with personal ownership. Break weekly manifests into specific daily SMART deadlines to stop task delay. Pair them with a supportive mentor to reinforce positive emotional regulation.",
@@ -5414,9 +5453,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I replace scanner blame and negativity with honest personal ownership?",
+          "Did I break weekly manifests into clear daily SMART deadlines?",
+          "Did I include mentor/EI support within 30–40 clear words?"
         ]
       },
       "projectMilestone": null,
@@ -5449,7 +5488,7 @@ export const CURRICULUM = {
           "id": "L07_Q3",
           "q": "Reem delivers steady, error-free shipping reports every week so planners never worry about quality drops. Which ethic fits?",
           "options": [
-            "Reliability across weekly outputs.",
+            "Reliability in weekly outputs.",
             "Charisma during large town talks.",
             "Ambition for quick yearly raises.",
             "Courage rejecting unsafe loads."
@@ -5474,7 +5513,7 @@ export const CURRICULUM = {
           "q": "Which toxic workplace habit quietly destroys team trust even if the worker still finishes daily tasks quickly?",
           "options": [
             "Checking pallet tags carefully.",
-            "Spreading gossip about teammates.",
+            "Gossiping about close teammates.",
             "Asking questions in team briefs.",
             "Logging late trucks on boards."
           ],
@@ -5510,7 +5549,7 @@ export const CURRICULUM = {
           "q": "A capable clerk keeps submitting manifests late because his manager changes priority orders four times daily. What drives this?",
           "options": [
             "Fixed refusal to use web portals.",
-            "Unclear orders shifting every hour.",
+            "Unclear orders shifting each hour.",
             "Low integrity in contract signing.",
             "Strong inner drive for extra work."
           ],
@@ -5527,47 +5566,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 time owning a small mistake quickly saved bigger trouble.",
+          "clue": "Name the fix step you brought when you reported it."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Which toxic work habit hurts Jeddah Dock Team morale the most: gossip, lateness, or blame?",
+          "clue": "Give 1 real reason and 1 simple positive replacement."
         },
         {
-          "q": "Act out a quick 20s Jeddah Dock Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20s mistake-ownership report with your partner.",
+          "clue": "Say: 'I own this slip. Here is my fix and next check.'"
         },
         {
-          "q": "Share 1 habit from Positive Work Ethics to Build you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Share 1 positive work ethic from L07 you want teammates to trust in you every week.",
+          "clue": "Ask: 'How will you show that habit on your very next shift?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When you catch your own booking error...",
+          "...admit it fast and bring a clear fix plan."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "To build instant trust every morning...",
+          "...arrive on time with your shift logs ready."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When one coworker leaves tasks undone...",
+          "...reliable peers burn out covering extra work."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "Instead of stealing a teammate's credit...",
+          "...name honestly who built the report or idea."
+        ],
+        [
+          "Before Ramadan peak packing begins...",
+          "...flag low tape or supplies with usage numbers."
+        ],
+        [
+          "Before lecturing a good clerk who slipped...",
+          "...check if shifting priorities caused the delay."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L07.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who arrives 5 minutes early to class or work.",
+        "Find someone who owned up to a mistake fast and fixed it.",
+        "Find someone who can name 3 positive work ethics from L07.",
+        "Find someone who can name 2 toxic habits that destroy trust.",
+        "Find someone who credited a teammate for a good idea.",
+        "Find someone who flagged a problem early before it got big."
       ]
     },
     {
