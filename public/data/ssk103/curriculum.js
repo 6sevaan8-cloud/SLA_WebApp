@@ -10437,8 +10437,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMART (محددة، قابلة للقياس، ممكنة، واقعية، ومؤقتة بتاريخ) تحوّل الطموح إلى إنجاز حقيقي.",
-        "points": []
+        "bigIdea": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ويحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMART (محددة، قابلة للقياس، ممكنة، واقعية، ومؤقتة بتاريخ) تحوّل الطموح إلى إنجاز حقيقي.",
+        "points": [
+          "الثقة المهنية (Self-Efficacy) تنمو بالإنجازات الصغيرة المتدرجة والتغذية الراجعة الصادقة لا بالكلام العام.",
+          "تحليل SWOT الشخصي يبدأ بأدلة حقيقية: تقييمات العمل، الأرقام، وملاحظات الزملاء.",
+          "القوة والضعف عوامل داخلية تتحكم فيها، بينما الفرص والتهديدات عوامل خارجية في السوق.",
+          "أهداف SMART تحدّد رقماً وموعداً واضحاً، وتُراجع كل ربع سنة مع مصفوفة TOWS."
+        ],
+        "activityTip": "في تدريب الجوال: حوّل كل عبارة عامة مثل «أريد التحسن» إلى هدف SMART يحتوي على رقم وتاريخ واضحين."
       },
       "stage1": {
         "blueprintTitle": "L15 Key Ideas Blueprint",
@@ -10511,37 +10517,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L15 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Vague wishes & unmeasured career goals",
         "controls": [
           {
-            "label": "1. When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
+            "label": "1. What should you collect BEFORE filling in a personal SWOT chart?",
             "opts": [
-              "Appraisal notes, project metrics, and peer feedback.",
-              "Only positive compliments while hiding skill gaps.",
-              "Idealized wishes copied from celebrity biographies."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
-            "opts": [
-              "Threats as an obstacle blocking career progress.",
-              "Opportunities as a favorable external growth condition.",
-              "Strengths as an internal personal character habit."
+              "Only warm praise from close friends.",
+              "Reviews, metrics, and peer feedback.",
+              "Hopes copied from famous biographies."
             ],
             "best": 1
           },
           {
-            "label": "3. In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
+            "label": "2. Where does 'Company opening two new Riyadh hubs' sit in a personal SWOT?",
             "opts": [
-              "Strengths as a proven internal leadership asset.",
-              "Values as an unchanging moral integrity rule.",
-              "Threats as an external shift."
+              "Opportunities: outside growth chance.",
+              "Strengths: inner daily speaking habit.",
+              "Weaknesses: personal planning error."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. For a manual clerk, where does 'New auto-scan portals' sit in SWOT?",
+            "opts": [
+              "Strengths: proven inner leadership.",
+              "Opportunities: easy zero-effort win.",
+              "Threats: outside job-market shift."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which goal meets every part of the SMART rule?",
+            "opts": [
+              "Get much better at speaking soon.",
+              "Lead 4 team huddles by June 30.",
+              "Try harder on every work shift."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. How does a TOWS matrix improve a basic personal SWOT chart?",
+            "opts": [
+              "It hides weak spots to lift pride.",
+              "It skips dates on future goals.",
+              "It links traits to clear actions."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. According to Bandura, what builds strong workplace self-belief fastest?",
+            "opts": [
+              "Small wins with honest feedback.",
+              "Skipping hard talks all year long.",
+              "Empty praise without real practice."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -10549,9 +10582,9 @@ export const CURRICULUM = {
         "mission": "Peer CPD Coaching Clinic — validating an Evidence-Based SWOT + upgrading a SMART Goal.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "My strength is backed by real proof: 99% accuracy across weekly logs.",
+          "Pairing my strength with this Vision 2030 opening, my SMART goal is...",
+          "By June 30, I will lead 4 briefings and review feedback quarterly."
         ],
         "gapSummary": "Best team plan: Map SWOT using real shift notes.",
         "roles": [
@@ -10566,15 +10599,15 @@ export const CURRICULUM = {
               "Start Like This: \"For my 6-month plan, one proven strength is accuracy, and one gap is pacing.\""
             ],
             "spokenStarter": "My 6-month SMART goal uses one strength and one real gap.",
-            "verifyPrompt": "When preparing an evidence-based personal SWOT analysis, what should you gather BEFORE filling the four boxes?",
+            "verifyPrompt": "Which input makes a personal SWOT honest and believable?",
             "verifyOptions": [
-              "Only positive compliments while hiding skill gaps.",
-              "Idealized wishes copied from celebrity biographies.",
-              "Random guesses written without checking past work.",
-              "Appraisal notes, project metrics, and peer feedback."
+              "Real metrics and feedback notes.",
+              "Hopes with zero real past proof.",
+              "Only kind words from best pals.",
+              "Guesses written in five minutes."
             ],
-            "verifyAns": 3,
-            "arHint": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMAR",
+            "verifyAns": 0,
+            "arHint": "دورك: قدّم نقطة قوة مدعومة بدليل رقمي، وفجوة صادقة، وهدف SMART واضح بتاريخ محدد.",
             "stretchTrap": "What mistake happens if teams skip Personality Development, Self-Belief, SWOT/TOWS & SMART Goals?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -10589,15 +10622,15 @@ export const CURRICULUM = {
               "Start Like This: \"Your proof makes that strength clear, and your date checks the Time box.\""
             ],
             "spokenStarter": "Your date is clear! What small step will you try this week?",
-            "verifyPrompt": "In a personal SWOT for promotion readiness, where does 'Company opening two new Riyadh cold-chain hubs next quarter' belong?",
+            "verifyPrompt": "Which pair of SWOT boxes covers factors INSIDE your control?",
             "verifyOptions": [
-              "Threats as an obstacle blocking career progress.",
-              "Opportunities as a favorable external growth condition.",
-              "Strengths as an internal personal character habit.",
-              "Weaknesses as a personal technical skill deficit."
+              "Opportunities and Threats only.",
+              "Strengths and Weaknesses only.",
+              "Strengths and market Threats.",
+              "Weaknesses and job Openings."
             ],
             "verifyAns": 1,
-            "arHint": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMAR",
+            "arHint": "دورك: تحقق من وجود دليل على نقطة القوة، وراجع الحروف الخمسة لهدف SMART واقترح خطوة صغيرة.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -10612,15 +10645,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "In a personal SWOT, where does 'Growing automation replacing purely manual data-entry roles' belong for a manual clerk?",
+            "verifyPrompt": "What turns 'improve speaking' into a SMART target?",
             "verifyOptions": [
-              "Strengths as a proven internal leadership asset.",
-              "Values as an unchanging moral integrity rule.",
-              "Opportunities if ignored without learning new tools.",
-              "Threats as an external shift requiring upskilling."
+              "Adding vague praise like 'soon'.",
+              "Keeping the goal secret forever.",
+              "Adding a clear count and date.",
+              "Dropping all feedback from peers."
             ],
-            "verifyAns": 3,
-            "arHint": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMAR",
+            "verifyAns": 2,
+            "arHint": "دورك: تأكد أن كل هدف واضح ومحدد برقم وموعد نهائي بدلاً من العبارات العامة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -10635,15 +10668,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Why should each person write a SWOT draft alone before group sharing?",
+            "verifyPrompt": "Why should a clerk revisit SWOT every quarter?",
             "verifyOptions": [
-              "Solo drafts save time by cutting team talks.",
-              "Silent writing stops staff from sharing ideas.",
-              "Group talks first bring more honest weak spots.",
-              "Solo drafts stop group bias and keep honesty."
+              "To keep old goals frozen forever.",
+              "To skip tracking real work wins.",
+              "To hide weak spots from bosses.",
+              "To update plans as skills grow."
             ],
             "verifyAns": 3,
-            "arHint": "تحليل SWOT يكشف نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية، ثم يحوّلها نموذج TOWS إلى خطوات عملية. أهداف SMAR",
+            "arHint": "دورك: ساعد الفريق على صياغة خطوتين عمليتين لمراجعة التقدم وبناء الثقة تدريجياً.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -10707,19 +10740,19 @@ export const CURRICULUM = {
         "prompt": "An early-career warehouse clerk wants a team-lead promotion next year, has strong client accuracy (99%), but fears presenting and has no written plan. Write a 30–40 word CPD plan covering: (1) evidence-based SWOT/TOWS, (2) a specific SMART goal, and (3) quarterly review/self-belief.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Pairs evidence-based SWOT/TOWS (99% accuracy + speaking gap).",
+          "Sets a specific, time-bound SMART speaking/leadership goal.",
+          "Uses small mastery feedback and quarterly SWOT review."
         ],
         "keywords": "Backed by evidence..., Pairing Strength with Opportunity..., Within eight weeks..., First mastery step...",
-        "modelAnswer": "Use TOWS to use 99% client accuracy toward leadership openings while addressing presentation anxiety. Set a SMART goal to deliver four five-minute team briefings within eight weeks. Gather peer feedback to build self-belief and review progress quarterly.",
+        "modelAnswer": "Use TOWS to apply 99% client accuracy toward leadership openings while addressing presentation anxiety. Set a SMART goal to deliver four five-minute team briefings within eight weeks. Gather peer feedback to build self-belief and review progress quarterly.",
         "whyWorks": "Full-mark 37-word workplace memo hitting all 3 behavioral checkpoints.",
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include 99% accuracy and the speaking gap using TOWS?",
+          "Did I write a clear SMART goal with a count and deadline?",
+          "Did I mention feedback/quarterly review in 30–40 words?"
         ]
       },
       "projectMilestone": {
@@ -10746,7 +10779,7 @@ export const CURRICULUM = {
           "options": [
             "Weakness: inner gap needing work.",
             "Strength: strong inner skill set.",
-            "Opportunity: outside growth chance.",
+            "Opportunity: new outside chance.",
             "Threat: outside risk to growth."
           ],
           "ans": 2,
@@ -10759,7 +10792,7 @@ export const CURRICULUM = {
             "Opportunity: extra shift hours.",
             "Strength: calm paper accuracy.",
             "Weakness: slow personal typing.",
-            "Threat: external shift to adapt."
+            "Threat: outside skill shift."
           ],
           "ans": 3,
           "rationale": "Automation is an external trend posing risk to manual-only jobs, so it belongs under Threats."
@@ -10769,7 +10802,7 @@ export const CURRICULUM = {
           "q": "How does a TOWS strategy pair turn SWOT boxes into concrete action plans?",
           "options": [
             "Lists extra strengths without goals.",
-            "Links inner traits to outside trends.",
+            "Links inner traits to actions.",
             "Replaces metrics with short slogans.",
             "Drops threats to keep mood upbeat."
           ],
@@ -10804,7 +10837,7 @@ export const CURRICULUM = {
           "id": "L15_Q7",
           "q": "A trainee sets a bold stretch goal to lead a client brief in six months. How must it be managed wisely?",
           "options": [
-            "Pair it with coaching and rest.",
+            "Match it with steady support.",
             "Expect zero slips on try one.",
             "Hide progress until month six.",
             "Drop daily work for the pitch."
@@ -10834,47 +10867,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Share 1 personal strength and 1 real number or example that proves it.",
+          "clue": "Avoid vague adjectives like 'good' or 'hardworking' alone!"
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Upgrade 'I want to improve my English' into a clear SMART goal.",
+          "clue": "Add a specific count, measure, and deadline date."
         },
         {
-          "q": "Act out a quick 20s Madinah Ops Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Name 1 Vision 2030 logistics Opportunity for graduates in Saudi Arabia.",
+          "clue": "Pair it with 1 Strength you already have (S-O strategy)."
         },
         {
-          "q": "Share 1 habit from Personality Development, Self-Belief, SWOT/TOWS & you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Tell your partner 1 small win this month that boosted your confidence.",
+          "clue": "Explain how repeating small wins builds Bandura's self-belief."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "Strengths and Weaknesses are...",
+          "...internal factors inside your control."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Opportunities and Threats are...",
+          "...external factors in the job market."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "A real SWOT begins with...",
+          "...metrics, reviews, and peer feedback."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A SMART goal always includes...",
+          "...a clear number and a firm deadline."
+        ],
+        [
+          "TOWS turns your SWOT into...",
+          "...practical action strategies to follow."
+        ],
+        [
+          "Small completed weekly wins...",
+          "...build lasting confidence and self-belief."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L15.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can turn a vague wish into a SMART goal.",
+        "Find someone who knows the 2 internal SWOT boxes.",
+        "Find someone who can name 1 Strength backed by real proof.",
+        "Find someone who knows what the 'M' and 'T' in SMART mean.",
+        "Find someone who builds confidence through small weekly wins.",
+        "Find someone who plans to review their career goals every quarter."
       ]
     },
     {
