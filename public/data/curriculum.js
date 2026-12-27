@@ -4422,6 +4422,33 @@ export const CURRICULUM = {
               "Copy arrival dates twice"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Before Picking a Model",
+            "opts": [
+              "Deploy live API endpoint",
+              "Explore peaks with EDA.",
+              "Erase late delivery rows"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. After 6 Months Live",
+            "opts": [
+              "Freeze old model weights",
+              "Drop all new road records",
+              "Retrain with fresh data"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Handling Real Late Trips",
+            "opts": [
+              "Keep real late rows.",
+              "Erase late KPI rows.",
+              "Swap delays to zero."
+            ],
+            "best": 0
           }
         ],
         "trapNote": "Watch out: Skipping Data Wrangling counted 18 trucks twice and wasted money renting extra trucks!",
@@ -4432,9 +4459,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch a 5-step arrow path: [1 Goal] → [2 Collect] → [3 Clean] → [4 Explore] → [5 Act].",
         "phrases": [
-          "Our last project stalled because we skipped [state your specific workplace choice].",
-          "Before we make any bar chart, we must fix [state your specific workplace choice].",
-          "The final chart should help managers decide [state your specific workplace choice]."
+          "Our last project stalled because we skipped ___.",
+          "Before we make any bar chart, we must fix ___.",
+          "The final chart should help managers decide ___."
         ],
         "gapSummary": "Set a clear late-delivery goal first, collected matching logs, cleaned typos/duplicates, then charted real delay causes.",
         "resolutionPoints": [
@@ -4538,46 +4565,46 @@ export const CURRICULUM = {
         {
           "stem": "What must happen in Stage 1 of every supply chain data science project?",
           "options": [
-            "Buy 100 robotic arms immediately",
-            "Define the clear business problem",
-            "Delete historical order logs first",
-            "Virtual digital twin floor models"
-          ],
-          "ans": 1,
-          "rationale": "Business Understanding / Problem Definition aligns the team on the exact goal before collecting data."
-        },
-        {
-          "stem": "An analyst plots boxplots and bar charts to understand delay peaks before choosing a model. Which stage is this?",
-          "options": [
-            "Final live deployment",
-            "Hardware belt replacement",
-            "Exploratory data analysis",
-            "Cybersecurity password reset"
+            "Retrain forecast models",
+            "Buy extra GPU servers",
+            "Define business problem",
+            "Deploy final live API"
           ],
           "ans": 2,
-          "rationale": "EDA uses visual charts and summary stats to explore patterns before building models."
+          "rationale": "Defining the business problem first keeps data collection and modeling focused on a real goal."
         },
         {
-          "stem": "A logistics expert turns raw GPS timestamps into a new 'Idle_Minutes_At_Gate' column. Why do this?",
+          "stem": "An analyst plots boxplots and bar charts to inspect delay peaks before picking a model. Which stage is this?",
           "options": [
-            "To hide gate waits from directors",
-            "To erase truck driver shift logs",
-            "To slow down warehouse scanners",
-            "To improve model prediction quality"
-          ],
-          "ans": 3,
-          "rationale": "Feature engineering uses domain know-how to build meaningful clues that improve model accuracy."
-        },
-        {
-          "stem": "A forecast model scored 94% on old data, so a team skipped testing unseen data and deployed it. Later, errors doubled. Why?",
-          "options": [
-            "They skipped evaluation and monitoring",
-            "They cleaned duplicate SKUs too well",
-            "They defined the business goal clearly",
-            "They used neat structured CSV tables"
+            "Exploratory data analysis",
+            "Role-based access control",
+            "Automated live deployment",
+            "Predictive belt servicing"
           ],
           "ans": 0,
-          "rationale": "Skipping unseen-data evaluation and live monitoring hides overfitting and changing real-world trends."
+          "rationale": "Exploratory Data Analysis (EDA) uses charts and stats to uncover patterns before modeling."
+        },
+        {
+          "stem": "A logistics expert turns raw GPS timestamps into a new \"Idle_Minutes_At_Gate\" column. Why do this?",
+          "options": [
+            "Hide long waits from leaders",
+            "Improve model clue quality",
+            "Shrink cloud storage totals",
+            "Encrypt private driver names"
+          ],
+          "ans": 1,
+          "rationale": "Feature engineering builds meaningful input columns that help models predict delays more accurately."
+        },
+        {
+          "stem": "A model hit 94% on old data, skipped unseen tests, and doubled errors live. What went wrong?",
+          "options": [
+            "Set clear goals early",
+            "Saved neat CSV format",
+            "Cleaned duplicates properly",
+            "Skipped tests and monitors"
+          ],
+          "ans": 3,
+          "rationale": "Skipping unseen-data testing and live monitoring hides overfitting and shifting road trends."
         }
       ],
       "deliverable": {
@@ -4612,7 +4639,7 @@ export const CURRICULUM = {
           "tag": "SAUDI ROUTE CASE #1",
           "stem": "What must happen in Stage 1 of every supply chain data science project?",
           "options": [
-            "Retrain forecast model",
+            "Retrain forecast models",
             "Buy extra GPU servers",
             "Define business problem",
             "Deploy final live API"
@@ -4657,7 +4684,7 @@ export const CURRICULUM = {
             "Set clear goals early",
             "Saved neat CSV format",
             "Cleaned duplicates properly",
-            "Skipped tests and monitoring"
+            "Skipped tests and monitors"
           ],
           "ans": 3,
           "rationale": "Skipping unseen-data testing and live monitoring hides overfitting and shifting road trends."
@@ -4753,7 +4780,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 15–25",
         "DELIVERABLE": "Slides 26–27",
         "ARENA": "Slides 28–30"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Say all 5 steps of a data project in the right order.",
+          "clue": "Goal → Collect → Clean → Explore (EDA) → Share / Act."
+        },
+        {
+          "q": "Give 2 messy errors Data Wrangling fixes before charting.",
+          "clue": "Listen for: blanks, spelling typos, mixed dates, or duplicates."
+        },
+        {
+          "q": "Explain 1 useful Feature Engineering column for late trucks.",
+          "clue": "Example: Transit_Hours or Idle_Minutes_At_Gate."
+        },
+        {
+          "q": "Tell a partner why live models need monitoring and retraining.",
+          "clue": "New highways and shifting demand make old weights stale."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Every data project begins by...",
+          "...defining one clear business problem."
+        ],
+        [
+          "Data wrangling cleans raw tables...",
+          "...by fixing blanks, typos, and duplicates."
+        ],
+        [
+          "Exploratory Data Analysis uses...",
+          "...simple charts to spot peaks early."
+        ],
+        [
+          "Feature engineering turns raw dates...",
+          "...into smart clues like Transit_Hours."
+        ],
+        [
+          "Before trusting a model live...",
+          "...test it on unseen order records."
+        ],
+        [
+          "After new highways open up...",
+          "...retrain the model with fresh data."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can list all 5 data project steps in order.",
+        "Find someone who knows why duplicate scans break forecasts.",
+        "Find someone who can explain EDA in one plain sentence.",
+        "Find someone who can invent 1 Feature Engineering column.",
+        "Find someone who knows why we never erase real late trips.",
+        "Find someone who knows when to retrain a live AI model."
+      ]
     },
     {
       "index": 6,
