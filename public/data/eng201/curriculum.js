@@ -12126,20 +12126,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:29",
-          "title": "R03 Video #1",
+          "title": "Customer Service Calls & Conditional Promises",
           "youtubeId": "3dGAQ_GegxU"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:27",
-          "title": "R03 Video #2",
+          "title": "Review of Conditionals (BBC English)",
           "youtubeId": "uDoBdq0s8eY"
         }
       ],
       "arabicGuide": {
         "bigIdea": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير الفنية، وأضرار البضائع ومطالبات التأمين.",
-        "points": []
+        "points": [
+          "الشرط الأول (If-Clause Law): نستخدم If + مضارع بسيط (بدون will)، وفي الجزء الثاني will / can + الفعل المجرد.",
+          "أقسام التقرير الفني: Method (طريقة الجمع)، Findings (حقائق فقط)، Recommendations (recommend + الفعل مع ing).",
+          "كلمات وصف الضرر الخمس: dented (منبعج)، crushed (مسحوق)، cracked (مشروخ)، torn (ممزق)، leaking (متسرب).",
+          "خطوات التعامل مع الأزمة الأربع: تعاطف ← اعتذار رسمي ← طمأنة (Rest assured) ← إجراء فوري ومطالبة تأمين."
+        ]
       },
       "stage1": {
         "blueprintTitle": "R03 — Technical Terminology & formal tone Blueprint",
@@ -12167,64 +12172,91 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear R03 sentence:",
+              "prompt": "Build a First-Conditional customer promise:",
               "words": [
-                "Inspect",
-                "every",
-                "pallet",
-                "before",
-                "loading",
-                "the",
-                "truck."
+                "If",
+                "cargo",
+                "arrives",
+                "damaged,",
+                "we",
+                "will",
+                "replace",
+                "it."
               ],
-              "answer": "Inspect every pallet before loading the truck."
+              "answer": "If cargo arrives damaged, we will replace it."
             },
             {
-              "prompt": "Build a clear R03 sentence:",
+              "prompt": "Build a formal apology for a delay:",
               "words": [
-                "Our",
-                "team",
-                "moved",
-                "twenty",
-                "boxes",
-                "to",
-                "Zone",
-                "B."
-              ],
-              "answer": "Our team moved twenty boxes to Zone B."
-            },
-            {
-              "prompt": "Build a clear R03 sentence:",
-              "words": [
-                "Please",
-                "sign",
+                "We",
+                "sincerely",
+                "apologize",
+                "for",
                 "the",
-                "handover",
-                "note",
-                "before",
-                "leaving."
-              ],
-              "answer": "Please sign the handover note before leaving."
-            },
-            {
-              "prompt": "Build a clear R03 sentence:",
-              "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
-                "and",
                 "delivery",
-                "date."
+                "delay."
               ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "We sincerely apologize for the delivery delay."
+            },
+            {
+              "prompt": "Build a report recommendation using -ing:",
+              "words": [
+                "We",
+                "recommend",
+                "upgrading",
+                "our",
+                "route",
+                "tracking",
+                "software."
+              ],
+              "answer": "We recommend upgrading our route tracking software."
+            },
+            {
+              "prompt": "Build a precise damage inspection line:",
+              "words": [
+                "Three",
+                "cardboard",
+                "sacks",
+                "arrived",
+                "torn",
+                "and",
+                "wet."
+              ],
+              "answer": "Three cardboard sacks arrived torn and wet."
+            },
+            {
+              "prompt": "Build a calming crisis reassurance line:",
+              "words": [
+                "Rest",
+                "assured,",
+                "our",
+                "team",
+                "is",
+                "fixing",
+                "this",
+                "now."
+              ],
+              "answer": "Rest assured, our team is fixing this now."
+            },
+            {
+              "prompt": "Build a cargo insurance claim step:",
+              "words": [
+                "Attach",
+                "dock",
+                "photos",
+                "before",
+                "filing",
+                "your",
+                "claim."
+              ],
+              "answer": "Attach dock photos before filing your claim."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R03 Units 8–9 Revision Check",
-        "brief": "Beat the Final Revision 1 traps on if-clauses, reports, and damage words.",
+        "brief": "Beat the Final Revision 1 traps on if-clauses, reports, damage words, and claims.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -12232,7 +12264,7 @@ export const CURRICULUM = {
             "opts": [
               "If cargo lags, we called.",
               "If cargo will lag, we call.",
-              "If cargo lags, we will call."
+              "If cargo lags, I will call."
             ],
             "best": 2
           },
@@ -12249,23 +12281,50 @@ export const CURRICULUM = {
             "label": "3. Trap 3 (5 damage words): Describe paper cargo sacks ripped open.",
             "opts": [
               "Sacks arrived leaking",
-              "Sacks arrived torn",
+              "Sacks arrived torn.",
               "Sacks arrived dented"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Formal apology: Pick the right preposition after \"apologize\".",
+            "opts": [
+              "We apologize on the wait",
+              "We apologize at the wait",
+              "We apologize for delays."
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Report grammar: Complete the formal recommendation line.",
+            "opts": [
+              "We recommend adding tags.",
+              "We recommend to add tags.",
+              "We recommend added tags."
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Cargo insurance: What formal request asks the insurer to pay for loss?",
+            "opts": [
+              "Annual policy premium",
+              "Formal damage claim",
+              "Fixed policy deductible"
             ],
             "best": 1
           }
         ],
-        "goodOutcome": "3/3 right! Your Unit 8–9 grammar, report buckets, and damage terms hold up.",
-        "trapNote": "Check the red box — no 'will' in if-clause; match crushed/torn/cracked/dented."
+        "goodOutcome": "6/6 right! Your Units 8–9 grammar, report buckets, damage words, and claims are ready.",
+        "trapNote": "Check the red box — no 'will' in if-clause; match crushed/torn/cracked/dented/leaking."
       },
       "liveJigsaw": {
         "title": "60s + 60s Units 8–9 Hotline, Report & Insurance Claim Relay",
-        "mission": "Resolve the live logistics scenario (60s + 60s Units 8–9 Hotline, Report & Insurance.",
+        "mission": "Run a Units 8–9 hotline + report + insurance claim relay: use 4 Crisis Moves, First Conditional, Findings vs. Recs, and claim steps.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Dammam Gulf Terminal: we use 🟢 trap 1:.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "I understand how frustrating this is; please accept our sincere apologies.",
+          "If you email inspection photos, we will dispatch replacements today.",
+          "Findings show crushed cartons, so we recommend upgrading strapping."
         ],
         "gapSummary": "Best team plan: Follow 4 crisis moves, log damage, then share report.",
         "roles": [
@@ -12280,17 +12339,17 @@ export const CURRICULUM = {
               "Required Starter: \"I understand how frustrating... Please accept our sincere apologies for the...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.'",
+            "verifyPrompt": "Select the accurate preposition after 'apologize' in a formal delay message.",
             "verifyOptions": [
-              "will be / will",
-              "is / will",
-              "was / are",
-              "be / would"
+              "We apologize for the delay.",
+              "We apologize on the delay.",
+              "We apologize at the delay.",
+              "We apologize with the delay."
             ],
-            "verifyAns": 1,
-            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير",
-            "stretchTrap": "dented (hollow) • crushed (flat) • cracked (glass) • torn (paper) • leaking (liquid) — e.g. Drums arrived dented; cardboard sacks arrived torn.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "verifyAns": 0,
+            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير الفنية، وأضرار البضائع ومطالبات التأمين.",
+            "stretchTrap": "Why must personal opinions stay out of the Findings section of a technical report?",
+            "stretchAns": "Findings state verified facts and numbers only; advice belongs in Recommendations."
           },
           {
             "key": "role_b",
@@ -12303,15 +12362,15 @@ export const CURRICULUM = {
               "Required Starter: \"In our Executive Summary, data was collected from... Findings show..., so we recommend...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which polite closing question checks if a caller needs extra help?",
+            "verifyPrompt": "Complete the first-conditional customer resolution: 'If the item ___ faulty, we ___ refund you.'",
             "verifyOptions": [
-              "Should I send this email?",
-              "Have you called last week?",
-              "Did your truck leave yet?",
-              "May I assist further today?"
+              "will be / will",
+              "is / will",
+              "was / are",
+              "be / would"
             ],
-            "verifyAns": 3,
-            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير",
+            "verifyAns": 1,
+            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير الفنية، وأضرار البضائع ومطالبات التأمين.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -12325,15 +12384,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Select the accurate preposition after 'apologize' in a formal delay message.",
+            "verifyPrompt": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
             "verifyOptions": [
-              "We apologize for the delay.",
-              "We apologize on the delay.",
-              "We apologize at the delay.",
-              "We apologize with the delay."
+              "Hold the shipment ticket",
+              "Offer a late dock slot",
+              "Issue a full refund now",
+              "Send a duplicate invoice"
             ],
-            "verifyAns": 0,
-            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير",
+            "verifyAns": 2,
+            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير الفنية، وأضرار البضائع ومطالبات التأمين.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -12347,15 +12406,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
+            "verifyPrompt": "Which polite closing question checks if a caller needs extra help?",
             "verifyOptions": [
-              "Block their phone number",
-              "Charge double return freight",
-              "Issue a full refund",
-              "Delete their order history"
+              "Should I send this email?",
+              "Have you called last week?",
+              "Did your truck leave yet?",
+              "May I assist further now?"
             ],
-            "verifyAns": 2,
-            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير",
+            "verifyAns": 3,
+            "arHint": "عرض المشروع النهائي المقيم + المراجعة الأولى للاختبار النهائي (الوحدات 8–9): مكالمات خدمة العملاء، الشرط الأول، التقارير الفنية، وأضرار البضائع ومطالبات التأمين.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -12374,9 +12433,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word formal B2B crisis response covering: [1] empathy and sincere apology for crushed and water-damaged cartons, [2] initiating a cargo insurance claim under Policy #CG-19, and [3] First-Conditional promise to dispatch replacements today.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Show empathy + sincere apology for crushed wet cartons.",
+          "Initiate a cargo insurance claim under Policy #CG-19.",
+          "Give a First-Conditional replacement promise (30–40w)."
         ],
         "keywords": "If + Present, we will, Executive Summary -> Recs, dented / crushed / leaking, Rest assured + claim",
         "modelAnswer": "We understand how frustrating this is and sincerely apologize for the crushed, water-damaged cartons. Rest assured, we have initiated a cargo insurance claim under Policy #CG-19, and if you confirm dock hours, we will dispatch replacements today.",
@@ -12384,15 +12443,15 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses all 4 Crisis Moves in polite formal tone.",
+          "Zero \"If + will\" or \"apologize on/at\" errors.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": {
         "tag": "GRADED SHOWCASE (WEEK 12 • 20 MARKS: 0T / 20P • 100% PRACTICAL)",
         "title": "5-Minute Equal-Voice Live Logistics Crisis & Client Resolution Showcase",
-        "instructions": "First 40 mins: Teams present their 3-Milestone Operations & Client Crisis Brief (`8T` Terminology/formal tone + `12P` Report, Live Call & Q&A). Remaining 50 mins: Units 8–9 Final Revision!"
+        "instructions": "First 40 mins: Teams present their 3-Milestone Operations & Client Crisis Brief (20 Marks 100% Practical [0T / 20P]: Logistics Report, Live Call & Equal-Voice Q&A). Remaining 50 mins: Units 8–9 Final Revision!"
       },
       "arenaItems": [
         {
@@ -12517,55 +12576,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟢 Trap 1:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 First-Conditional promise using \"If + Present Simple, we will…\".",
+          "clue": "Check your partner drops \"will\" inside the If-clause."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🔵 Trap 2:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Contrast Findings vs. Recommendations using \"recommend + V-ing\".",
+          "clue": "Listen for pure facts first, then an -ing recommendation."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟠 Trap 3:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Describe 2 cargo damage types (dented, crushed, cracked, torn, leaking).",
+          "clue": "Check the word matches the exact material (glass, metal, paper)."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟣 Trap 4:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say all 4 Crisis Moves aloud for a late medical shipment call.",
+          "clue": "Empathize → Apologize → Rest assured → Immediate Action."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "If you email damage photos...",
+          "...we will dispatch replacements today."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Please accept our sincere apologies...",
+          "...for the crushed, water-damaged cartons."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "The Methodology section explains...",
+          "...how WMS data was collected."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "In our Recommendations, we...",
+          "...recommend upgrading route tracking software."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "A glass panel with a thin split...",
+          "...should be logged as cracked."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "After paying the policy deductible...",
+          "...we file a formal cargo claim."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 R03 example aloud.",
-        "Find someone who knows 2 technical words from R03.",
-        "Find someone who can write a 1-line Dammam Gulf Terminal update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can spot why \"If it will rain, we wait\" is wrong.",
+        "Find someone who can say all 4 Crisis Moves in exact order.",
+        "Find someone who knows 4 of the 5 damage words aloud.",
+        "Find someone who can give a \"recommend + V-ing\" example.",
+        "Find someone who can explain Findings vs. Recommendations.",
+        "Find someone who knows the difference between deductible and claim."
       ]
     },
     {
