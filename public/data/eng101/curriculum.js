@@ -12318,14 +12318,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:54",
-          "title": "Work: Phrasal verbs with Georgie Open on YouTube: youtu.be/7FJNBRuwbPU  (BB",
+          "title": "Work: Phrasal Verbs with Georgie",
           "youtubeId": "7FJNBRuwbPU"
         },
         {
           "slot": 2,
           "slide": 9,
           "duration": "0:52",
-          "title": "How to Take Intelligent Risks (and Why You Should) Open on YouTube: youtu.b",
+          "title": "How to Take Intelligent Risks",
           "youtubeId": "1M2joak-PJ0"
         }
       ],
@@ -12366,29 +12366,44 @@ export const CURRICULUM = {
             {
               "claim": "Your speaking fluency improved this month—\"break down\" the great daily practice!",
               "isFact": false,
-              "why": "MYTH: Use \"keep up\" instead of \"break down\"."
+              "why": "MYTH: Use \"keep up\" (continue strong effort) instead of \"break down\" (stop working)."
             },
             {
               "claim": "Every major career decision involves weighing positive rewards against possible \"future risks\".",
               "isFact": true,
-              "why": "FACT: Decision-making balances opportunities and rewards against potential risks."
+              "why": "FACT: Smart decision-making balances opportunities and rewards against potential risks."
             },
             {
-              "claim": "If I \"would speak\" five languages fluently, I would guide international port delegations.",
+              "claim": "The shipping app froze at noon, so our supervisor \"figured out it\" in ten minutes.",
               "isFact": false,
-              "why": "MYTH: Use \"spoke\" instead of \"would speak\"."
+              "why": "MYTH: 'Figure out' is separable, so the pronoun 'it' goes in the middle: \"figured it out\"."
             },
             {
-              "claim": "What \"would\" you change first if you became director of our training center?",
+              "claim": "With separable phrasal verbs, short pronouns like 'it' or 'them' go in the middle: \"take it on\".",
               "isFact": true,
-              "why": "FACT: Questions about a hypothetical 'if + past simple' situation use 'would + subject + base verb'."
+              "why": "FACT: Separable verbs split around short object pronouns ('take it on', 'turn it down')."
+            },
+            {
+              "claim": "New trainees need coaching this week, so mentors should \"look them after\" carefully.",
+              "isFact": false,
+              "why": "MYTH: 'Look after' is inseparable, so keep 'them' after the particle: \"look after them\"."
+            },
+            {
+              "claim": "Two SLA graduates decided to \"set up\" a local courier service in Riyadh last spring.",
+              "isFact": true,
+              "why": "FACT: To 'set up' means to start or establish a business, project, or system."
+            },
+            {
+              "claim": "Our delivery van \"worked out\" on the highway, so the driver called for roadside help.",
+              "isFact": false,
+              "why": "MYTH: Use \"broke down\" when a vehicle or machine stops working; 'work out' means solve."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S20 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 Riyadh Logistics Hub checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -12417,9 +12432,36 @@ export const CURRICULUM = {
               "break off"
             ],
             "best": 0
+          },
+          {
+            "label": "4. The new safety supervisor asked the crew to ________ the broken printer quickly.",
+            "opts": [
+              "set up it",
+              "sort it out",
+              "give it up"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. The morning shift offered overtime on Friday, but Sami politely decided to ________.",
+            "opts": [
+              "turn it down",
+              "give it over",
+              "keep it down"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. With steady teamwork, the night crew managed to ________ the schedule glitch.",
+            "opts": [
+              "give out",
+              "drop off",
+              "work out"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great phrasal verb control.",
+        "goodOutcome": "6/6 right! Great phrasal verb control.",
         "trapNote": "Check pronoun order: separable verbs split around 'it', inseparable ones keep 'it' after."
       },
       "liveJigsaw": {
@@ -12427,8 +12469,8 @@ export const CURRICULUM = {
         "mission": "Coach your partner through a tough new career opportunity using phrasal verbs and decision vocabulary!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about pronoun in the?",
-          "Sure! At Riyadh Logistics Hub, we usually use pronoun after particle.",
+          "Excuse me, should I put the pronoun in the middle of this phrasal verb?",
+          "Sure! With inseparable verbs at Riyadh Logistics Hub, the pronoun stays after the particle.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Use 'take it on' and 'stand out' to coach growth.",
@@ -12443,7 +12485,7 @@ export const CURRICULUM = {
               "Clue: The scanner froze, but we figured it out in five minutes.",
               "Use: 2 phrases (take it on, figure it out, overcome)."
             ],
-            "spokenStarter": "Excuse me — The offer was weak, so she turned it down.",
+            "spokenStarter": "It's a tough assignment, yet I'm ready to take it on!",
             "verifyPrompt": "The client sent a new contract today. Please read the clauses and ________ carefully.",
             "verifyOptions": [
               "fill out it",
@@ -12453,8 +12495,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "شرح بالعربية — الأفعال المركبة للنجاح والمخاطر (Phrasal Verbs)",
-            "stretchTrap": "set up • work out • stand out • keep up — e.g. \"They set up an online store and stood out.\"",
-            "stretchAns": "To 'stand out' means to be easily visible or noticeable in a crowd or busy area."
+            "stretchTrap": "Fix this sentence: 'Our team figured out it in five minutes.'",
+            "stretchAns": "Say 'figured it out' — separable verbs put 'it' in the middle."
           },
           {
             "key": "role_b",
@@ -12464,9 +12506,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Encourage Partner A using 'stand out', 'get over', 'work out', and 'keep up', plus 1 'If I were you...' tip!",
               "Clue: It's a tough assignment, yet I'm ready to take it on.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key times and details aloud before agreeing."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Keep up the good work — you can get over that setback and stand out!",
             "verifyPrompt": "Two new interns need safety coaching today. Which mentor sentence places 'them' right?",
             "verifyOptions": [
               "Please look them after.",
@@ -12677,8 +12719,8 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Pronoun in the\".",
-          "clue": "Answer in 2 clear sentences using \"Pronoun in the\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Pronoun in the Middle\".",
+          "clue": "Answer in 2 clear sentences using \"Pronoun in the Middle\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Riyadh Logistics Hub using \"Pronoun After Particle\".",
@@ -12720,7 +12762,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Pronoun in the\".",
+        "Find someone who can say 1 sentence with \"Pronoun in the Middle\".",
         "Find someone who knows 2 words from S20.",
         "Find someone who can ask a polite question about Riyadh Logistics Hub.",
         "Find someone who wakes up before 6:30 AM on class days.",
