@@ -14435,14 +14435,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:15",
-          "title": "Narrative tenses: BBC English Class Open on YouTube: youtu.be/Mvot-o5BXS0  ",
+          "title": "Narrative Tenses: BBC English Class",
           "youtubeId": "Mvot-o5BXS0"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:54",
-          "title": "Fear of Speaking? - Overcome Your Fear of Public Speaking Open on YouTube: ",
+          "title": "Fear of Speaking? Overcome Your Fear of Public Speaking",
           "youtubeId": "BVIWqp7I6bE"
         }
       ],
@@ -14491,21 +14491,36 @@ export const CURRICULUM = {
               "why": "MYTH: Use \"your comfort zone\" instead of \"your career peak\"."
             },
             {
-              "claim": "Rule check: Now I always + Present Simple (V1) — e.g. \"Now I always rehearse my opening minute out lou",
+              "claim": "Past Continuous (\"While I was speaking\") describes the longer background action in a past story.",
               "isFact": true,
-              "why": "FACT: Key rule for Present Habit Close."
+              "why": "FACT: 'While + was/were + verb-ing' sets the ongoing scene before a Past Simple event."
             },
             {
-              "claim": "Rule check: While + S + was/were + V-ing, S + V2 — e.g. \"While I was speaking to clients, my tablet ba",
+              "claim": "After \"didn't\", use the past form with \"-ed\": \"He didn't saved his report last night.\"",
+              "isFact": false,
+              "why": "MYTH: 'Didn't' already carries the past tense — use the base verb: \"didn't save\"."
+            },
+            {
+              "claim": "Honest reflection helps learners turn past mistakes into stronger daily habits.",
               "isFact": true,
-              "why": "FACT: Key rule for While + Past."
+              "why": "FACT: Reflecting on what went wrong leads to practical preventive habits."
+            },
+            {
+              "claim": "To close a resilience story with a current habit, say: \"Now I always practiced early.\"",
+              "isFact": false,
+              "why": "MYTH: Use present simple for a current habit: \"Now I always practice early.\""
+            },
+            {
+              "claim": "Small daily steps outside your comfort zone gradually build lasting speaking confidence.",
+              "isFact": true,
+              "why": "FACT: Gradual practice reduces speaking anxiety safely over time."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S24 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 Madinah Airport Cargo checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -14534,18 +14549,45 @@ export const CURRICULUM = {
               "Today I always check my list."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Complete the interrupted past story: 'While Sara ________ the chart, the screen dimmed.'",
+            "opts": [
+              "was explaining",
+              "is explaining",
+              "has explained"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Which coaching tip helps a nervous teammate prepare for a group presentation?",
+            "opts": [
+              "Memorize ten long pages",
+              "Practice three key points",
+              "Skip the speaking session"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Choose the accurate active past sentence about Ali's first English interview.",
+            "opts": [
+              "Ali was felt very proud.",
+              "Ali has feel very proud.",
+              "Ali felt very proud."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Clean resilience storytelling.",
+        "goodOutcome": "6/6 right! Clean resilience storytelling.",
         "trapNote": "After 'didn't', always return to the bare base verb (V1)."
       },
       "liveJigsaw": {
         "title": "Fear-to-Confidence Coaching Carousel",
-        "mission": "Share a real 60-second Mistake-to-Mastery story, then switch roles to coach your partner with.",
+        "mission": "Share a 60-second Mistake-to-Mastery story, then switch roles to coach your partner with calm resilience tips.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about while + past?",
-          "Sure! At Madinah Airport Cargo, we usually use clean 'didn't +.",
+          "Excuse me, could you share a story using 'While I was...' + Past Simple?",
+          "Sure! At Madinah Airport Cargo, we always keep the base verb after 'didn't'.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Share a past story, coach gently, and add a habit.",
@@ -14560,7 +14602,7 @@ export const CURRICULUM = {
               "Clue: I once missed a deadline, yet reflection taught me to build daily checklists.",
               "Use: 2 phrases (While I was, didn't, comfort zone)."
             ],
-            "spokenStarter": "Excuse me — While I was speaking to clients, my tablet battery died.",
+            "spokenStarter": "While I was preparing my first talk, I didn't rehearse aloud — now I always practice early!",
             "verifyPrompt": "Pick the accurate opening for a past story about an interrupted warehouse phone call:",
             "verifyOptions": [
               "While I walked home,",
@@ -14570,8 +14612,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "شرح بالعربية — سرد قصص الصمود والتغلب على التوتر (Past Continuous + Past Simple)",
-            "stretchTrap": "overcome fear/anxiety | reflect on mistakes — e.g. \"Honest reflection helped me overcome public-speaking anxiety.\"",
-            "stretchAns": "Mistakes drive improvement only when we reflect on the cause and adopt a preventive habit."
+            "stretchTrap": "Fix this sentence: 'While I waiting backstage, my coach smiled.'",
+            "stretchAns": "Add 'was' after 'I' — 'While I was waiting backstage, my coach smiled.'"
           },
           {
             "key": "role_b",
@@ -14581,9 +14623,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Praise 1 strength from Partner A's story, give 1 comfort-zone coaching tip, then share your own short growth story!",
               "Clue: Stepping outside your comfort zone in small steps builds real confidence.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Praise 1 strength and echo their new daily habit aloud."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I love how you turned that mistake into a habit — small steps really build confidence!",
             "verifyPrompt": "Which past-negative line correctly tells how Tariq responded to a late delivery slip?",
             "verifyOptions": [
               "He didn't gave up.",
@@ -14794,12 +14836,12 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"While + Past\".",
-          "clue": "Answer in 2 clear sentences using \"While + Past\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"While + Past Continuous\".",
+          "clue": "Answer in 2 clear sentences using \"While + Past Continuous\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Clean 'Didn't +\".",
-          "clue": "Answer in 2 clear sentences using \"Clean 'Didn't +\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Clean 'Didn't + Base V1'\".",
+          "clue": "Answer in 2 clear sentences using \"Clean 'Didn't + Base V1'\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Overcome & Reflect\".",
@@ -14821,7 +14863,7 @@ export const CURRICULUM = {
         ],
         [
           "Now I always rehearse my...",
-          "...opening minute out loud twice!."
+          "...opening minute out loud twice!"
         ],
         [
           "The training lab is temporarily closed...",
@@ -14837,7 +14879,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"While + Past\".",
+        "Find someone who can say 1 sentence with \"While + Past Continuous\".",
         "Find someone who knows 2 words from S24.",
         "Find someone who can ask a polite question about Madinah Airport Cargo.",
         "Find someone who wakes up before 6:30 AM on class days.",
