@@ -10715,7 +10715,7 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:40",
-          "title": "Past Simple VS Present Perfect Open on YouTube: youtu.be/BzrkTrP8fKc  (Engl",
+          "title": "Past Simple vs. Present Perfect",
           "youtubeId": "BzrkTrP8fKc"
         },
         {
@@ -10753,10 +10753,79 @@ export const CURRICULUM = {
         "lab": {
           "type": "builder",
           "title": "Build the Sentence (R02)",
-          "prompt": "Tap the word tiles in exact order to build each workplace sentence:",
+          "prompt": "Tap the word tiles in exact order to build each Units 4–6 sentence:",
           "items": [
             {
-              "prompt": "Build a correct R02 sentence:",
+              "prompt": "Build an echo-confirmation reply:",
+              "words": [
+                "Opposite",
+                "the",
+                "library",
+                "at",
+                "ten",
+                "—",
+                "got",
+                "it!"
+              ],
+              "answer": "Opposite the library at ten — got it!"
+            },
+            {
+              "prompt": "Build a spontaneous 'will' offer:",
+              "words": [
+                "Your",
+                "bag",
+                "tore!",
+                "I",
+                "will",
+                "fetch",
+                "a",
+                "box."
+              ],
+              "answer": "Your bag tore! I will fetch a box."
+            },
+            {
+              "prompt": "Build a booked future arrangement:",
+              "words": [
+                "We",
+                "are",
+                "meeting",
+                "the",
+                "trainers",
+                "at",
+                "nine",
+                "today."
+              ],
+              "answer": "We are meeting the trainers at nine today."
+            },
+            {
+              "prompt": "Build a Present Perfect count:",
+              "words": [
+                "She",
+                "has",
+                "sent",
+                "four",
+                "files",
+                "since",
+                "seven."
+              ],
+              "answer": "She has sent four files since seven."
+            },
+            {
+              "prompt": "Build a Present Perfect Continuous line:",
+              "words": [
+                "He",
+                "has",
+                "been",
+                "studying",
+                "English",
+                "for",
+                "two",
+                "years."
+              ],
+              "answer": "He has been studying English for two years."
+            },
+            {
+              "prompt": "Build a quantifier sentence:",
               "words": [
                 "Many",
                 "commuters",
@@ -10770,52 +10839,38 @@ export const CURRICULUM = {
               "answer": "Many commuters ride subways with very little noise."
             },
             {
-              "prompt": "Build a correct R02 sentence:",
+              "prompt": "Build a balanced contrast line:",
               "words": [
-                "3",
-                "clean",
-                "12-word",
-                "sentences",
-                "=",
-                "36",
-                "words",
-                "(5."
-              ],
-              "answer": "3 clean 12-word sentences = 36 words (5."
-            },
-            {
-              "prompt": "Build a correct R02 sentence:",
-              "words": [
-                "Could",
-                "you",
-                "tell",
-                "me",
-                "where",
+                "On",
                 "the",
-                "gate",
-                "is?"
+                "other",
+                "hand,",
+                "parking",
+                "is",
+                "tight",
+                "downtown."
               ],
-              "answer": "Could you tell me where the gate is?"
+              "answer": "On the other hand, parking is tight downtown."
             },
             {
-              "prompt": "Build a correct R02 sentence:",
+              "prompt": "Build a clear final verdict:",
               "words": [
-                "All",
-                "drivers",
-                "must",
-                "wear",
-                "safety",
-                "helmets",
-                "inside."
+                "Overall,",
+                "I",
+                "recommend",
+                "riding",
+                "the",
+                "new",
+                "metro."
               ],
-              "answer": "All drivers must wear safety helmets inside."
+              "answer": "Overall, I recommend riding the new metro."
             }
           ]
         }
       },
       "aiSim": {
         "title": "R02 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 Units 4–6 revision checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -10844,18 +10899,45 @@ export const CURRICULUM = {
               "Two lines"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Look — the screen is blank! Wait, I ________ plug in the cable.",
+            "opts": [
+              "am",
+              "was",
+              "will"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Our team has shipped solar panels ________ early last summer.",
+            "opts": [
+              "until",
+              "since",
+              "while"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. We have ________ spare helmets in the locker for visitors.",
+            "opts": [
+              "only a few",
+              "very little",
+              "too much"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Directions, perfect tenses, and pacing fit NEOM Green Port.",
-        "trapNote": "Re-check active present perfect 'has sent' versus passive 'has been sent'."
+        "goodOutcome": "6/6 right! Directions, perfect tenses, quantifiers & pacing fit NEOM Green Port.",
+        "trapNote": "Re-check active present perfect 'has sent', 'since' vs 'for', and 'only a few' for count nouns."
       },
       "liveJigsaw": {
         "title": "Midterm Dress-Rehearsal Speaking Challenge!",
         "mission": "Combine directions, perfect tenses, quantifiers, and pros/cons in one seamless 2-minute exchange!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about directions & future?",
-          "Sure! At NEOM Green Port, we usually use perfect tenses &.",
+          "Excuse me, could I ask about directions & future plans?",
+          "Sure! At NEOM Green Port, we usually use perfect tenses with for/since.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Link directions, 'since' updates, and a short 3-line review.",
@@ -10870,7 +10952,7 @@ export const CURRICULUM = {
               "Clue: Since + start point (2022); For + duration (3 years); never 'knowing'.",
               "Use: 2 phrases (opposite, have been studying, very little)."
             ],
-            "spokenStarter": "Excuse me — Floor two, got it! We're meeting at 9; I'll bring pens.",
+            "spokenStarter": "Walk straight ahead — it is opposite the library. We are meeting at nine!",
             "verifyPrompt": "The printer just ran out of paper! Which reply shows a spontaneous offer?",
             "verifyOptions": [
               "I grabbed a fresh box.",
@@ -10880,8 +10962,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — مراجعة منتصف الفصل 2 (الوحدات 4–6)",
-            "stretchTrap": "many/a few (count) vs. much/a little (non-count) — e.g. \"Many commuters ride subways with very little noise.\"",
-            "stretchAns": "'Turn left at the traffic lights' uses 'at' with a clear intersection landmark."
+            "stretchTrap": "Fix this duration sentence: 'Our subway station has operated smoothly for December.'",
+            "stretchAns": "'December' is a start point, so use 'since': 'has operated smoothly since December.'"
           },
           {
             "key": "role_b",
@@ -10891,9 +10973,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Echo-confirm the location, state how long you've been studying ('have been...-ing since'), and give a balanced 3-sentence review of the cafe/app!",
               "Clue: Count your words once: 12–16 words with 1 period is ideal!",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Confirm key times and details aloud using echo-confirmation."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Opposite the library at nine — got it! I have been studying since January.",
             "verifyPrompt": "Our Yanbu logistics team has shipped solar panels abroad ________ early last summer.",
             "verifyOptions": [
               "since",
@@ -11108,8 +11190,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"Directions & Future\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about NEOM Green Port using \"Perfect Tenses &\".",
-          "clue": "Answer in 2 clear sentences using \"Perfect Tenses &\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about NEOM Green Port using \"Perfect Tenses & For/Since\".",
+          "clue": "Answer in 2 clear sentences using \"Perfect Tenses & For/Since\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about NEOM Green Port using \"Quantifiers & Cities\".",
@@ -11122,28 +11204,28 @@ export const CURRICULUM = {
       ],
       "halfSentences": [
         [
-          "Many commuters ride subways...",
-          "...with very little noise."
+          "Opposite the central library at ten —",
+          "...got it! I will bring cold water."
         ],
         [
-          "3 clean 12-word sentences...",
-          "...= 36 words (5."
+          "Many commuters ride the new metro...",
+          "...with very little traffic noise today."
         ],
         [
-          "Everything is booked: our department is...",
-          "...having dinner at the seafront restaurant tonight."
+          "She has already sent four files...",
+          "...and has been working since seven."
         ],
         [
-          "Could you please tell me...",
-          "...what time the morning shift starts?"
+          "Our subway station has operated smoothly...",
+          "...since December with few delays."
         ],
         [
-          "Every driver inside the warehouse...",
-          "...must wear a safety helmet."
+          "One good thing about the metro...",
+          "...is fast travel past highway jams."
         ],
         [
-          "Our Riyadh team has already...",
-          "...checked all twenty cargo boxes."
+          "Overall, I strongly recommend riding...",
+          "...it during busy morning commutes."
         ]
       ],
       "bingoPrompts": [
