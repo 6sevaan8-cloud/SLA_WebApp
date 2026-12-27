@@ -9388,8 +9388,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "حل المشكلات الفعّال يتبع خطوات منظمة تبدأ بتحديد المشكلة بدقة والبحث عن السبب الجذري باستخدام أسلوب «لماذا الخمس؟» بدلاً من الاكتفاء بحلول مؤقتة للأعراض السطحية.",
-        "points": []
+        "bigIdea": "حل المشكلات الفعّال يتبع خطوات منظمة: حدّد الفجوة بدقة بالأرقام، واجمع البيانات للوصول إلى السبب الجذري باستخدام «لماذا الخمس؟» بدلاً من الحلول السطحية المؤقتة، ثم نفّذ الحل وراقب النتائج.",
+        "points": [
+          "الخطوة 1: اكتب بيان مشكلة واضحاً يصف الفجوة بالأرقام والحقائق دون القفز إلى حل مبكر أو لوم الأشخاص.",
+          "الخطوة 2: استخدم أسلوب «لماذا الخمس؟» ومخطط باريتو (80/20) لكشف السبب الجذري خلف الأعراض المتكررة.",
+          "الخطوة 3–4: ولّد أكبر عدد من الأفكار أولاً دون حكم مسبق، ثم قيّم الخيارات وفق التكلفة والسلامة والجدوى.",
+          "الخطوة 5–6: عيّن مسؤولاً وموعداً للتنفيذ، ثم راقب المؤشرات بعد أسبوعين للتأكد من عدم عودة المشكلة."
+        ],
+        "activityTip": "في تدريب الجوال: فرّق دائماً بين علاج العرض السطحي (مثل مسح الماء) ومعالجة السبب الجذري (مثل إصلاح الأنبوب)."
       },
       "stage1": {
         "blueprintTitle": "L13 Key Ideas Blueprint",
@@ -9418,33 +9424,33 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Habit 1",
-              "text": "Procrastination delaying urgent safety repairs indefinitely.",
+              "text": "Mopping water puddles every Monday without checking why the pipe leaks.",
               "isError": true,
-              "fix": "Better habit: \"Inference grounded in available facts and caution.\""
+              "fix": "Better habit: Ask 'Why?' five times to locate and fix the real root cause."
             },
             {
               "label": "Habit 2",
-              "text": "Reflection to catch personal biases and improve.",
+              "text": "Write a clear Step 1 gap statement using real shift numbers and facts.",
               "isError": false,
               "fix": "Good! Keep doing this."
             },
             {
               "label": "Habit 3",
-              "text": "State the boss's favorite answer at minute one.",
+              "text": "Judge and reject wild brainstorming ideas during the first two minutes.",
               "isError": true,
-              "fix": "Better habit: \"Invite dissenting views before sharing leader preferences.\""
+              "fix": "Better habit: Collect many ideas first, then evaluate options in Step 4."
             },
             {
               "label": "Habit 4",
-              "text": "Weighing expected gains fairly against full costs.",
+              "text": "Assign an owner and due date in Step 5, then check results two weeks later.",
               "isError": false,
               "fix": "Good! Keep doing this."
             },
             {
               "label": "Habit 5",
-              "text": "Trigger mapping to calm stage speaking nerves.",
+              "text": "Blame Wednesday drivers publicly before reading packing-table error logs.",
               "isError": true,
-              "fix": "Better habit: \"Decision journaling to build owning your work and judgment.\""
+              "fix": "Better habit: Gather frontline data first to spot the process gap fairly."
             }
           ]
         }
@@ -9452,37 +9458,64 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "L13 Quick Check",
         "brief": "Pick 1 best answer in each box.",
-        "baselineLabel": "Unclear steps & avoidable delays",
+        "baselineLabel": "Repeated quick fixes & unsolved root causes",
         "controls": [
           {
-            "label": "1. Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
+            "label": "1. What should a team do in Step 1 before spending money on a fix?",
             "opts": [
-              "Inference grounded in available facts and caution.",
-              "Stereotyping aimed at night-shift driver nationalities.",
-              "Procrastination delaying urgent safety repairs indefinitely."
-            ],
-            "best": 0
-          },
-          {
-            "label": "2. Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
-            "opts": [
-              "Multitasking to finish three reports at once.",
-              "Reflection to catch personal biases and improve.",
-              "Competing to silence colleagues who ask questions."
+              "Approve extra staff before checking real logs.",
+              "Define the exact gap with clear shift numbers.",
+              "Pick the loudest opinion in the morning room."
             ],
             "best": 1
           },
           {
-            "label": "3. How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
+            "label": "2. Water puddles ruin boxes every Monday. What does mopping them treat?",
             "opts": [
-              "Frown whenever analysts mention potential budget risks.",
-              "Rush a unanimous vote within sixty seconds.",
-              "Invite dissenting views."
+              "Only the surface symptom, not the cause.",
+              "The hidden pipe fault behind the puddle.",
+              "The full six-step root-cause team cycle."
+            ],
+            "best": 0
+          },
+          {
+            "label": "3. Asking 'Why?' five times until you find a broken charger dock uses which tool?",
+            "opts": [
+              "Pareto chart ranking weekly error types.",
+              "Gantt bar tracking monthly launch dates.",
+              "Five-Whys drill finding the root cause."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Two defect codes cause 80% of 200 warehouse errors. Which tool shows this?",
+            "opts": [
+              "Five-Whys tracing one broken barcode jam.",
+              "Pareto chart spotting vital few causes.",
+              "Empathy map charting driver shift moods."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. During Step 3 brainstorming, why should teams wait before judging ideas?",
+            "opts": [
+              "Early limits lock in the fastest habits.",
+              "Critiquing first builds loud room debate.",
+              "Waiting sparks more fresh team options."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. What makes Step 5 implementation turn a good plan into real change?",
+            "opts": [
+              "Clear owners, tools, and due dates.",
+              "Quick rumors shared in morning chats.",
+              "Long slides sent with no next step."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -9490,9 +9523,9 @@ export const CURRICULUM = {
         "mission": "Operations Detective Briefing — pitching a 5-Whys Root-Cause Fix instead of a wasteful quick patch!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "Instead of blaming drivers, let's check the logs and ask three Whys.",
+          "What is the real root cause behind the cracked parcels on Wednesdays?",
+          "Let's assign an owner today and review results in two weeks (Step 6)."
         ],
         "gapSummary": "Best team plan: Use 6 steps and check hard facts.",
         "roles": [
@@ -9507,15 +9540,15 @@ export const CURRICULUM = {
               "Start Like This: \"Instead of blaming drivers, we checked the data and asked three Whys.\""
             ],
             "spokenStarter": "Three Whys showed missing foam dividers on Packing Table 3.",
-            "verifyPrompt": "Drawing a logical, evidence-backed conclusion from warehouse delay logs while noting remaining data gaps demonstrates which critical-thinking skill?",
+            "verifyPrompt": "Why trace three 'Whys' past driver blame when fragile boxes crack?",
             "verifyOptions": [
-              "Stereotyping aimed at night-shift driver nationalities.",
-              "Inference grounded in available facts and caution.",
-              "Procrastination delaying urgent safety repairs indefinitely.",
-              "Anchoring locked onto one casual hallway rumor."
+              "To find the real process root cause.",
+              "To skip checking warehouse error logs.",
+              "To repeat the same quick tape patch.",
+              "To delay solving the damage problem."
             ],
-            "verifyAns": 1,
-            "arHint": "حل المشكلات الفعّال يتبع خطوات منظمة تبدأ بتحديد المشكلة بدقة والبحث عن السبب الجذري باستخدام أسلوب «لماذا الخمس؟» بدلاً",
+            "verifyAns": 0,
+            "arHint": "دورك: اعرض السبب الجذري الحقيقي بعد طرح سؤال «لماذا؟» ثلاث مرات، وتجنّب إلقاء اللوم على السائقين.",
             "stretchTrap": "What mistake happens if teams skip Problem-Solving Concepts & The 6-Step Root-Cause Process?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -9530,15 +9563,15 @@ export const CURRICULUM = {
               "Start Like This: \"Great job finding the real cause. What will auto-restocking foam cost?\""
             ],
             "spokenStarter": "Good detective work! Let us check crack rates in two weeks.",
-            "verifyPrompt": "Stepping back after a tough decision to examine your own reasoning for hidden assumptions illustrates which critical-thinking habit?",
+            "verifyPrompt": "What should a hub manager ask in Step 4 before approving a fix?",
             "verifyOptions": [
-              "Multitasking to finish three reports at once.",
-              "Reflection to catch personal biases and improve.",
-              "Competing to silence colleagues who ask questions.",
-              "Perfectionism to stall every future team choice."
+              "Which driver deserves loud blame today?",
+              "Is this fix safe, fair, and workable?",
+              "Can we ignore costs for three months?",
+              "Should we skip testing the root fix?"
             ],
             "verifyAns": 1,
-            "arHint": "حل المشكلات الفعّال يتبع خطوات منظمة تبدأ بتحديد المشكلة بدقة والبحث عن السبب الجذري باستخدام أسلوب «لماذا الخمس؟» بدلاً",
+            "arHint": "دورك: اثنِ على البحث عن السبب الجذري، واسأل عن التكلفة والجدوى، وحدّد مراجعة النتائج بعد أسبوعين.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -9553,15 +9586,15 @@ export const CURRICULUM = {
               "Start Like This: \"Good try! Please say that sentence again clearly.\""
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "How can a team leader actively prevent groupthink during a high-stakes operational decision meeting?",
+            "verifyPrompt": "Which wording is a strong Step 1 problem statement?",
             "verifyOptions": [
-              "Frown whenever analysts mention potential budget risks.",
-              "Rush a unanimous vote within sixty seconds.",
-              "Invite dissenting views before sharing leader preferences.",
-              "State the boss's favorite answer at minute one."
+              "Buy ten new scanners by next Friday.",
+              "Replace the night-shift lead this week.",
+              "Damaged boxes rose 15% on Wednesdays.",
+              "Stop using cheap brown packing tape."
             ],
             "verifyAns": 2,
-            "arHint": "حل المشكلات الفعّال يتبع خطوات منظمة تبدأ بتحديد المشكلة بدقة والبحث عن السبب الجذري باستخدام أسلوب «لماذا الخمس؟» بدلاً",
+            "arHint": "دورك: تأكد أن بيان المشكلة يصف الأرقام والحقائق بوضوح دون القفز إلى حل مبكر.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -9576,15 +9609,15 @@ export const CURRICULUM = {
               "Start Like This: \"Let us pick our 3 best sentences and write them down.\""
             ],
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
-            "verifyPrompt": "What is the practical value of cost-benefit analysis during Step 4 of structured decision-making?",
+            "verifyPrompt": "Why does a team schedule a 2-week check in Step 6?",
             "verifyOptions": [
-              "Ignoring long-term safety risks to save minutes.",
-              "Choosing whichever option costs zero riyals today.",
-              "Weighing expected gains fairly against full costs.",
-              "Replacing ethical rules with pure profit targets."
+              "To ignore new defects after Friday.",
+              "To drop old data from shift reports.",
+              "To stop assigning clear task owners.",
+              "To confirm real damage rates fell."
             ],
-            "verifyAns": 2,
-            "arHint": "حل المشكلات الفعّال يتبع خطوات منظمة تبدأ بتحديد المشكلة بدقة والبحث عن السبب الجذري باستخدام أسلوب «لماذا الخمس؟» بدلاً",
+            "verifyAns": 3,
+            "arHint": "دورك: ساعد الفريق على الاتفاق على خطوتين واضحتين مع مسؤول وموعد لمراجعة النتائج.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -9648,9 +9681,9 @@ export const CURRICULUM = {
         "prompt": "Every Sunday morning, warehouse scanners fail to sync for an hour, and staff simply write manual paper tags each week without investigating. Write a 30–40 word Six-Step fix covering: (1) problem definition & data logs, (2) root-cause analysis, and (3) assigned implementation plus Step 6 monitoring.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Defines the one-hour Sunday sync gap and gathers overnight server logs.",
+          "Identifies the true root cause beyond the weekly paper-tag patch.",
+          "Assigns an owner to implement the fix and monitors the next Sundays."
         ],
         "keywords": "Instead of patching symptoms..., Tracing three Whys..., The true root cause is..., In Step 6 we'll monitor...",
         "modelAnswer": "Define the one-hour Sunday sync gap clearly and gather overnight server logs instead of relying on paper patches. Use Five-Whys analysis to uncover Saturday firewall resets blocking Wi-Fi. Assign IT to reschedule updates and monitor next three Sundays.",
@@ -9658,9 +9691,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I state the Sunday sync gap using clear facts and logs?",
+          "Did I go beyond paper tags to name the real root cause?",
+          "Did I assign an owner and a Step 6 check in 30–40 words?"
         ]
       },
       "projectMilestone": {
@@ -9700,7 +9733,7 @@ export const CURRICULUM = {
             "Pomodoro focus timing cycle.",
             "SWOT four-box career review.",
             "Pareto 80/20 defect ranking.",
-            "Five-Whys root-cause analysis."
+            "Five-Whys root-cause drill."
           ],
           "ans": 3,
           "rationale": "Asking 'Why?' repeatedly peels past surface symptoms down to the hidden process root cause."
@@ -9709,7 +9742,7 @@ export const CURRICULUM = {
           "id": "L13_Q4",
           "q": "A Dammam log shows 2 out of 10 delay reasons cause 80% of late trucks. Which problem-solving tool reveals that?",
           "options": [
-            "Pareto spotting vital few causes.",
+            "Pareto chart on vital causes.",
             "Five-Whys tracing one print jam.",
             "Gantt chart mapping month bars.",
             "Empathy Map tracking crew mood."
@@ -9723,7 +9756,7 @@ export const CURRICULUM = {
           "options": [
             "All ideas need full consensus.",
             "Quick cuts lock oldest habits.",
-            "Early doubt stops fresh options.",
+            "Early doubt blocks new ideas.",
             "Silent critique saves writing."
           ],
           "ans": 2,
@@ -9746,7 +9779,7 @@ export const CURRICULUM = {
           "q": "Two weeks after adding a scanner check, why must the team complete Step 6 (Evaluate Results)?",
           "options": [
             "To skip coaching on new checks.",
-            "To confirm real errors went down.",
+            "To verify real errors dropped.",
             "To prove old plans looked clean.",
             "To stop weekly dock defect logs."
           ],
@@ -9775,47 +9808,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 problem you saw fixed at the symptom level only.",
+          "clue": "Ask 1 'Why?' question together to get closer to the root cause."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Practice saying a crisp Step 1 problem statement using real numbers.",
+          "clue": "Avoid blaming a person or jumping straight to a solution."
         },
         {
-          "q": "Act out a quick 20s Dammam Express Hub problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Share 1 creative brainstorming idea for reducing late deliveries at Dammam Hub.",
+          "clue": "Do NOT judge the idea yet — add 1 second idea to build on it!"
         },
         {
-          "q": "Share 1 habit from Problem-Solving Concepts & The 6-Step you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Why do teams forget Step 6 (Evaluate Results) after a busy fix week?",
+          "clue": "Suggest 1 simple reminder to check results two weeks later."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "A good Step 1 statement...",
+          "...describes the gap with clear facts and numbers."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Mopping water every Monday...",
+          "...treats only the symptom, not the root cause."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "Asking 'Why?' five times...",
+          "...peels past blame to find the process fault."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A Pareto 80/20 chart...",
+          "...spots the vital few causes driving most errors."
+        ],
+        [
+          "In Step 3 brainstorming...",
+          "...collect many ideas first before judging cost."
+        ],
+        [
+          "In Step 6 evaluation...",
+          "...check real numbers so the issue never returns."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L13.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name all 6 steps of the problem-solving cycle.",
+        "Find someone who has used 'Why?' 3 times to find a real cause.",
+        "Find someone who knows the difference between symptom and root cause.",
+        "Find someone who can explain the Pareto 80/20 rule in 1 sentence.",
+        "Find someone who enjoys brainstorming wild ideas before judging them.",
+        "Find someone who remembers to check if a fix worked two weeks later."
       ]
     },
     {
