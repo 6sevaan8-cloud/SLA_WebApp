@@ -7994,20 +7994,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:44",
-          "title": "L11 Video #1",
+          "title": "Customer Service & Tracking in Logistics",
           "youtubeId": "uaQkJjyNJj0"
         },
         {
           "slot": 2,
           "slide": 10,
           "duration": "2:47",
-          "title": "L11 Video #2",
+          "title": "Dealing with an Angry Customer Training",
           "youtubeId": "T20hV4ynU7o"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعامل الهادئ مع مكالمات العملاء.",
-        "points": []
+        "points": [
+          "الفعل مع حرف الجر: apologize FOR (يعتذر عن)، assist WITH (يساعد في)، escalate TO (يرفع لـ)، follow up ON (يتابع).",
+          "الخطوة 1–2 (التهدئة والسؤال): تعاطف مع العميل أولاً ثم اطلب رقم الطلب بلطف.",
+          "الخطوة 3–4 (التحقق والحل): راجع سجل التتبع وقدّم حلاً واضحاً (استبدال أو استرداد).",
+          "الخطوة 5 (الإغلاق): أكّد الإجراء المتفق عليه واسأل العميل إن كان الحل مناسباً له."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L11 — Technical Terminology & formal tone Blueprint",
@@ -8035,71 +8040,95 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear L11 sentence:",
+              "prompt": "Apologize politely for a late shipment:",
               "words": [
-                "Inspect",
-                "every",
-                "pallet",
-                "before",
-                "loading",
+                "We",
+                "apologize",
+                "for",
                 "the",
-                "truck."
+                "delay."
               ],
-              "answer": "Inspect every pallet before loading the truck."
+              "answer": "We apologize for the delay."
             },
             {
-              "prompt": "Build a clear L11 sentence:",
+              "prompt": "Ask politely to help the caller:",
+              "words": [
+                "How",
+                "may",
+                "I",
+                "assist",
+                "with",
+                "your",
+                "order?"
+              ],
+              "answer": "How may I assist with your order?"
+            },
+            {
+              "prompt": "Move a serious claim to a manager:",
+              "words": [
+                "I",
+                "will",
+                "escalate",
+                "this",
+                "case",
+                "to",
+                "my",
+                "supervisor."
+              ],
+              "answer": "I will escalate this case to my supervisor."
+            },
+            {
+              "prompt": "Promise to check back on the ticket:",
               "words": [
                 "Our",
                 "team",
-                "moved",
-                "twenty",
-                "boxes",
-                "to",
-                "Zone",
-                "B."
+                "will",
+                "follow",
+                "up",
+                "on",
+                "your",
+                "case."
               ],
-              "answer": "Our team moved twenty boxes to Zone B."
+              "answer": "Our team will follow up on your case."
             },
             {
-              "prompt": "Build a clear L11 sentence:",
+              "prompt": "Open Step 1 with calm empathy:",
               "words": [
-                "Please",
-                "sign",
-                "the",
-                "handover",
-                "note",
-                "before",
-                "leaving."
+                "I",
+                "understand",
+                "your",
+                "concern",
+                "about",
+                "Order",
+                "#5520."
               ],
-              "answer": "Please sign the handover note before leaving."
+              "answer": "I understand your concern about Order #5520."
             },
             {
-              "prompt": "Build a clear L11 sentence:",
+              "prompt": "Confirm the agreed solution cleanly:",
               "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
-                "and",
-                "delivery",
-                "date."
+                "Does",
+                "that",
+                "replacement",
+                "plan",
+                "sound",
+                "suitable?"
               ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "Does that replacement plan sound suitable?"
             }
           ]
         }
       },
       "aiSim": {
         "title": "L11 Hotline 5-Step Check",
-        "brief": "Pick the exact verb preposition, calm opening, or clean close for a hotline call.",
+        "brief": "Pick the exact verb preposition, calm opening, tracking step, or clean close for a hotline call.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Verb + preposition: Choose the correct apology line for a late load.",
             "opts": [
               "We apologize for this delay.",
-              "We apologize about this delay.",
+              "We apologize about a delay.",
               "We apologize at this delay."
             ],
             "best": 0
@@ -8108,8 +8137,8 @@ export const CURRICULUM = {
             "label": "2. Step 1–2 (calm & ask): Respond calmly to a missing-carton report.",
             "opts": [
               "Wait and check it yourself.",
-              "I understand; share Order #?",
-              "Stop calling until tomorrow."
+              "I understand; share Order#?",
+              "Stop calling until morning."
             ],
             "best": 1
           },
@@ -8118,22 +8147,49 @@ export const CURRICULUM = {
             "opts": [
               "Your case is closed now.",
               "That is all we can offer.",
-              "Does this plan sound fair?"
+              "Does this plan look fair?"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Escalation phrase: Move an urgent claim up to a senior manager.",
+            "opts": [
+              "Escalate it to a supervisor",
+              "Escalate it at a supervisor",
+              "Escalate it on a supervisor"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Follow-up action: Check back later to confirm final delivery.",
+            "opts": [
+              "Follow up at your ticket",
+              "Follow up on your ticket",
+              "Follow up by your ticket"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Proactive alert: Warn a hospital before a highway delay hits.",
+            "opts": [
+              "Wait for angry callers",
+              "Ignore the delay alert",
+              "Notify the buyer early"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You used apologize for, escalate to, and polite 5-step closing.",
+        "goodOutcome": "6/6 right! You mastered apologize for, escalate to, follow up on, and calm 5-step calls.",
         "trapNote": "Check the red box — pair verb + preposition (for / with / to / on) accurately."
       },
       "liveJigsaw": {
         "title": "Missing or Late Medical Delivery",
-        "mission": "Resolve the live logistics scenario (Live 5-Step Customer Hotline Call: Missing or Late Medical.",
+        "mission": "Run the 5-step hotline call for Order #5520: empathize first, trace tracking, dispatch 4 missing mask boxes, and confirm follow-up.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Riyadh Fulfillment Hub: we use 🟢 verb +.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "I understand your concern and apologize for the delay.",
+          "Our tracking records show four cartons remained at the hub.",
+          "We will dispatch them today and follow up on delivery."
         ],
         "gapSummary": "Best team plan: Calm caller, check Order #, then offer options.",
         "roles": [
@@ -8151,14 +8207,14 @@ export const CURRICULUM = {
             "verifyPrompt": "Select the accurate preposition after 'apologize' in a formal delay message.",
             "verifyOptions": [
               "We apologize for the delay.",
-              "We apologize on the delay.",
-              "We apologize at the delay.",
-              "We apologize with the delay."
+              "We apologize on the delays.",
+              "We apologize at the delays.",
+              "We apologize with a delay."
             ],
             "verifyAns": 0,
-            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعام",
-            "stretchTrap": "Our records show... + We can offer [refund / replacement] — e.g. We will dispatch the missing cartons immediately.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعامل الهادئ مع مكالمات العملاء.",
+            "stretchTrap": "Why must support agents empathize BEFORE asking for the Order # or tracking code?",
+            "stretchAns": "Empathy lowers caller frustration first so they share accurate order facts calmly."
           },
           {
             "key": "role_b",
@@ -8171,15 +8227,15 @@ export const CURRICULUM = {
               "Required Starter: \"I understand your concern and apologize for the delay. Let me check the tracking now.\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to confirm.",
-            "verifyPrompt": "A customer rejects a replacement because the event passed. What alternative resolution fits?",
+            "verifyPrompt": "A customer rejects a replacement because the event passed. What fits best?",
             "verifyOptions": [
-              "Block their phone number",
-              "Charge double return freight",
-              "Issue a full refund",
-              "Delete their order history"
+              "Delay the reply longer.",
+              "Charge double freight.",
+              "Offer a full refund.",
+              "Close the ticket now."
             ],
             "verifyAns": 2,
-            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعام",
+            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعامل الهادئ مع مكالمات العملاء.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -8193,15 +8249,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which tone rule applies when speaking with a first-time corporate logistics client?",
+            "verifyPrompt": "Which tone rule applies when speaking with a corporate logistics client?",
             "verifyOptions": [
-              "Use casual text abbreviations",
-              "Maintain respectful polite formal tone",
-              "Drop greetings to hurry",
-              "Joke about late drivers"
+              "Use casual text slang.",
+              "Keep calm polite tone.",
+              "Skip greetings to rush.",
+              "Blame the late driver."
             ],
             "verifyAns": 1,
-            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعام",
+            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعامل الهادئ مع مكالمات العملاء.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -8215,15 +8271,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "What metric reflects how pleased buyers feel about delivery speed and parcel condition?",
+            "verifyPrompt": "What metric reflects how pleased buyers feel about delivery and support?",
             "verifyOptions": [
-              "Gross container tare weight",
-              "Overall customer satisfaction score",
-              "Harmonized tariff duty code",
-              "Robotic arm grip torque"
+              "Container tare weight",
+              "Pallet racking height",
+              "Customs duty rate code",
+              "Customer loyalty score"
             ],
-            "verifyAns": 1,
-            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعام",
+            "verifyAns": 3,
+            "arHint": "نبدأ الجزء الثاني من المقرر بخدمة عملاء اللوجستيات: متابعة الشحنات، التحديث الاستباقي (Proactive Communication)، والتعامل الهادئ مع مكالمات العملاء.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -8242,9 +8298,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word customer service call summary covering: [1] empathizing and apologizing for missing items on Order #615, [2] checking tracking records, and [3] dispatching replacements and following up on delivery.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Empathize and apologize for missing items on Order #615.",
+          "Reference checking tracking records at the hub.",
+          "Promise replacement dispatch and delivery follow-up (30–40w)."
         ],
         "keywords": "apologize for, in transit, escalate to / follow up on, Does that suit you?",
         "modelAnswer": "I understand your concern and sincerely apologize for the missing items on Order #615. Our tracking records show two cartons remained at the hub, so we will dispatch replacements today and follow up on final delivery.",
@@ -8252,9 +8308,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses \"apologize for\" and \"follow up on\" correctly.",
+          "Calm, polite B2B tone with zero blame or slang.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -8381,55 +8437,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟢 Verb +\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a hotline sentence using apologize FOR, assist WITH, escalate TO, or follow up ON.",
+          "clue": "Check the exact preposition matches the verb."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🔵 Step 1–2:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Practice Step 1–2 (Calm & Ask) for a shipment missing two cartons.",
+          "clue": "Empathize FIRST, then ask politely for the Order #."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟠 Step 3–4:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Practice Step 3–4 (Check & Fix) using \"Our records show…\" and a clear solution.",
+          "clue": "Offer either a same-day replacement or a full refund."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟣 Step 5:\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Practice Step 5 (Close Cleanly) to confirm the agreed next step.",
+          "clue": "End with \"Does that sound suitable?\" or a polite thank-you."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "I understand your concern...",
+          "...and apologize for the missing items."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Could you please provide...",
+          "...your Order # so I can check tracking?"
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "Our tracking records show...",
+          "...two cartons remained at Bay 2."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "If we cannot solve it here...",
+          "...I will escalate it to my supervisor."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "We will dispatch replacements...",
+          "...and follow up on final delivery."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Thank you for your patience...",
+          "...does this solution sound suitable?"
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L11 example aloud.",
-        "Find someone who knows 2 technical words from L11.",
-        "Find someone who can write a 1-line Riyadh Fulfillment Hub update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can say all 4 verb+preposition pairs from memory.",
+        "Find someone who knows Step 1 before asking for an Order #.",
+        "Find someone who can explain \"proactive communication\" in 1 line.",
+        "Find someone who knows when to offer a refund vs. replacement.",
+        "Find someone who can escalate a case politely using \"escalate to\".",
+        "Find someone who can close a hotline call politely aloud."
       ]
     },
     {
