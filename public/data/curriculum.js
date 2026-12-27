@@ -5540,19 +5540,46 @@ export const CURRICULUM = {
             "label": "2. Tool to Filter 5,000 Rows",
             "opts": [
               "Pandas table tool",
-              "Matplotlib chart tool",
-              "Manual row calculator"
+              "Matplotlib charts",
+              "Manual calculator"
             ],
             "best": 0
           },
           {
             "label": "3. Morning Manager View",
             "opts": [
-              "90-page raw Pandas printout",
-              "Plain text of ship IDs",
+              "Raw 5,000-row CSV printout",
+              "Plain ship ID printout",
               "Matplotlib risk bar chart"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Meaning of 0.85 Fog Risk",
+            "opts": [
+              "Very likely (85% chance)",
+              "Zero chance of fog delay",
+              "Guaranteed 100% late ship"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Broken Score (-0.30 Risk)",
+            "opts": [
+              "Treat as extra safe ship",
+              "Keep for weekly averages",
+              "Flag and fix the formula"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Train Late-Parcel Model",
+            "opts": [
+              "Matplotlib chart library",
+              "Scikit-learn model suite",
+              "Seaborn heatmap library"
+            ],
+            "best": 1
           }
         ],
         "trapNote": "Watch out: A probability of 1.45 (145%) is impossible—valid probability always sits from 0 to 1!",
@@ -5563,9 +5590,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch the 3-step fix: [Clean 0–1 Risk] → [Pandas Filter] → [Matplotlib Bar Chart].",
         "phrases": [
-          "We must fix the '3.5 risk' score because probability [state your specific workplace choice].",
-          "Instead of pasting 5,000 rows, Pandas helps us [state your specific workplace choice].",
-          "Managers will spot busy delay days fast using [state your specific workplace choice]."
+          "We must fix the '3.5 risk' score because probability ___.",
+          "Instead of pasting 5,000 rows, Pandas helps us ___.",
+          "Managers will spot busy delay days fast using ___."
         ],
         "gapSummary": "Corrected risk to a valid 0–1 probability (0.35), cleaned 5,000 rows with Pandas, and summarized peaks in a Matplotlib chart.",
         "resolutionPoints": [
@@ -5667,48 +5694,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A dispatcher sees a 0.90 probability of severe fog delaying Jeddah port unloading tomorrow. What does 0.90 mean?",
+          "stem": "A dispatcher sees a 0.90 probability of Jeddah fog delay tomorrow. What does 0.90 mean?",
           "options": [
-            "Fog is completely impossible tomorrow",
-            "Fog delay is very highly likely",
-            "Nine trucks broke down yesterday",
-            "Exactly ninety boxes went missing"
+            "Fog delay cannot happen",
+            "Fog delay is likely",
+            "Nine vans stalled today",
+            "Ninety boxes were lost"
           ],
           "ans": 1,
-          "rationale": "On a 0-to-1 probability scale, 0.90 (90%) means the delay is very likely to occur."
+          "rationale": "On a 0-to-1 probability scale, 0.90 equals a 90% chance that the delay will happen."
         },
         {
-          "stem": "An operations analyst wants to clean blank rows and filter low-stock SKUs inside a 40,000-row CSV table. Pick the best tool.",
+          "stem": "An analyst cleans blanks and filters low stock in a 40,000-row CSV. Which Python tool fits best?",
           "options": [
-            "A virtual digital twin",
-            "An unstructured voice log",
-            "The Pandas DataFrame library",
-            "A truck eSIM antenna"
+            "Seaborn heatmap toolkit",
+            "Scikit-learn model suite",
+            "Pandas DataFrame library",
+            "Matplotlib chart library"
           ],
           "ans": 2,
-          "rationale": "Pandas provides fast DataFrame tables built for cleaning, filtering, and summarizing CSV records."
+          "rationale": "Pandas DataFrames are built for cleaning, filtering, and grouping large CSV tables fast."
         },
         {
-          "stem": "After cleaning stock numbers, a supervisor needs clear statistical heatmaps and distribution charts for leaders. Which pair fits?",
+          "stem": "After cleaning stock data, a supervisor needs clear heatmaps and boxplots. Which pair fits?",
           "options": [
-            "Role-based login rules",
-            "Exploratory bar charts",
-            "Seasonal demand models",
+            "APIs and SQL queries",
+            "Pandas and Scikit-learn",
+            "Macros and JSON files",
             "Matplotlib and Seaborn"
           ],
           "ans": 3,
-          "rationale": "Matplotlib and Seaborn turn clean data tables into clear business and statistical visualizations."
+          "rationale": "Matplotlib and Seaborn turn clean tables into clear charts and statistical heatmaps."
         },
         {
-          "stem": "An analyst cleans a 30,000-row table, draws delay bar charts, and trains a late-parcel model. Which 3 tools fit in order?",
+          "stem": "An analyst cleans a 30,000-row CSV, draws delay bars, and trains a late-parcel model. Pick 3 tools in order.",
           "options": [
-            "Pandas, Matplotlib, and Scikit-learn",
-            "Single Boolean True-False switches",
-            "Storing private prices unencrypted",
-            "Digital twins, chatbots, and cameras"
+            "Pandas, Matplotlib, Scikit-learn",
+            "Scikit-learn, Pandas, Matplotlib",
+            "Matplotlib, Seaborn, Pandas",
+            "Seaborn, Scikit-learn, Pandas"
           ],
           "ans": 0,
-          "rationale": "Pandas cleans big tables, Matplotlib plots clear visual charts, and Scikit-learn builds prediction models."
+          "rationale": "Pandas cleans tables, Matplotlib plots charts, and Scikit-learn trains prediction models."
         }
       ],
       "deliverable": {
@@ -5720,7 +5747,7 @@ export const CURRICULUM = {
           "My sketch shows how pandas and numpy work together.",
           "My sketch includes a clear human manager or safety check."
         ],
-        "keywords": "pandas, numpy, matplotlib, seaborn, scikit-learn, probabilit",
+        "keywords": "pandas, numpy, matplotlib, seaborn, scikit-learn, probability",
         "modelAnswer": "First, Pandas and NumPy clean shipping tables and run fast array math. Next, Matplotlib and Seaborn draw clear charts of slow routes. Finally, Scikit-learn trains prediction models that output delay probabilities between zero and one.",
         "whyWorks": "Clear 30–40 word plain-English summary covering the right tool, benefit, and human safety check.",
         "ccq": "Check your partner's summary: plain A2–B1 English, 30–40 words, and a clear human safety check!",
@@ -5884,7 +5911,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slide 22",
         "ARENA": "Slides 23–25"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain what a 0.90 delay probability means without saying \"90%.\"",
+          "clue": "Listen for: very likely to happen on a 0 (never) to 1 (certain) scale."
+        },
+        {
+          "q": "A sheet shows storm risk = 1.45 or -0.30. Tell your partner how to respond.",
+          "clue": "Flag and fix the broken formula—valid probability stays between 0 and 1."
+        },
+        {
+          "q": "Pick the right Python tool: clean a 40,000-row CSV vs. plot a delay bar chart.",
+          "clue": "Pandas cleans and filters tables; Matplotlib (or Seaborn) draws visual charts."
+        },
+        {
+          "q": "Put the 3 no-coding Python tools in order to predict late parcels.",
+          "clue": "1. Pandas (clean data) → 2. Matplotlib (chart peaks) → 3. Scikit-learn (train model)."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Valid probability scores always...",
+          "...sit strictly between 0 and 1."
+        ],
+        [
+          "A 0.50 delay probability means...",
+          "...a 50-50 even chance of delay."
+        ],
+        [
+          "Pandas DataFrames help analysts...",
+          "...clean and filter large CSV tables."
+        ],
+        [
+          "Matplotlib and Seaborn turn tables...",
+          "...into clear charts and heatmaps."
+        ],
+        [
+          "Scikit-learn is the Python library...",
+          "...that trains ML prediction models."
+        ],
+        [
+          "A negative risk score like -0.30...",
+          "...proves there is a formula error."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain why probability never exceeds 1.0.",
+        "Find someone who knows which tool cleans 40,000-row CSV files.",
+        "Find someone who can name two Python chart libraries.",
+        "Find someone who knows which library trains ML prediction models.",
+        "Find someone who can explain why charts beat raw tables in briefings.",
+        "Find someone who knows whether 0.85 risk guarantees a late ship."
+      ]
     },
     {
       "index": 8,
