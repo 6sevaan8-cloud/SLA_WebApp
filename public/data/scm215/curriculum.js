@@ -9113,7 +9113,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 7 (pp. 88–93) • CLOs 2.2, 3.1",
       "title": "Quality Management, Six Sigma & The DMAIC Cycle",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -9181,8 +9181,10 @@ export const CURRICULUM = {
         "points": [
           "الهدف: 3.4 عيب فقط لكل مليون فرصة.",
           "تقليل التباين (Variation) أهم من مجرد حساب المتوسط.",
-          "لا تقفز للحل قبل قياس وتحليل السبب الجذري بالأرقام!"
-        ]
+          "لا تقفز للحل قبل قياس وتحليل السبب الجذري بالأرقام!",
+          "مرحلة الضبط (Control) تثبّت التحسن عبر مؤشرات أسبوعية وتعليمات عمل محدثة."
+        ],
+        "activityTip": "طابق كل خطوة في مشروع الجودة بمرحلة DMAIC الصحيحة ولا تقفز للتحسين قبل القياس."
       },
       "stage1": {
         "blueprintTitle": "L13 Key Lesson Points",
@@ -9281,9 +9283,36 @@ export const CURRICULUM = {
               "Check output once at quarter end"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Fixing Wild 1–7 Day Delivery Swings",
+            "opts": [
+              "Cut delivery time variation first",
+              "Keep tracking simple mean numbers",
+              "Send monthly apology credit notes"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Piloting a Verified Slot-Booking Fix",
+            "opts": [
+              "Force change on every dock",
+              "Pilot fix on one gate",
+              "Skip testing across all bays"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Choosing Six Sigma Priority Lanes",
+            "opts": [
+              "Empty pallet yard repair lanes",
+              "Local sand truck hauling trips",
+              "Cold chain pharma export lanes"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "DMAIC cut variation sharply and held label defects under 0.3% month after month!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Skipping Measure & Analyze turns Six Sigma into expensive guesswork!"
       },
       "liveJigsaw": {
@@ -9315,8 +9344,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "التباين الكبير (1–7 أيام) يزعج العملاء.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must Define state a measurable goal like 2.5–3.5 days?",
+            "stretchAns": "Clear numeric targets let the whole team measure whether the fix actually solved customer pain."
           },
           {
             "key": "B",
@@ -9336,8 +9365,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "قس البيانات الأساسية قبل اقتراح الحلول.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens if a team skips baseline data collection in Measure?",
+            "stretchAns": "Without honest starting numbers, you cannot prove later whether your fix actually improved performance."
           },
           {
             "key": "C",
@@ -9378,8 +9407,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "مرحلة الضبط Control تحافظ على النتيجة للأبد.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should teams keep the Control KPI chart live after two good weeks?",
+            "stretchAns": "Early wins fade when staff rotate or volume spikes; Control catches drift before defects return."
           }
         ],
         "twist": "⚡ LIVE UPDATE: One new manager wants to drop the Control chart after 2 good weeks — keep Control live!",
@@ -9406,7 +9435,7 @@ export const CURRICULUM = {
           "Control locks the win long-term."
         ],
         "keywords": "Six Sigma, DMAIC, variation, defect, baseline, control",
-        "modelAnswer": "D: cut late orders 15%→3%. M: log 4 wks exact timestamps. A: trace #1 bottleneck gate. I: pilot slot booking. C: weekly chart + SOP keeps gains permanent.",
+        "modelAnswer": "Define: cut late Riyadh orders from 15% to 3%. Measure: log four weeks of exact dock timestamps. Analyze: prove the main bottleneck gate. Improve: pilot digital slot booking. Control: run weekly KPI charts and updated SOPs.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -9580,6 +9609,18 @@ export const CURRICULUM = {
         {
           "q": "Share 1 service where you hate wild variation (food delivery, airport, wifi).",
           "clue": "Tell your partner the 1st DMAIC step."
+        },
+        {
+          "q": "Why can a 3-day average delivery still upset Saudi online shoppers?",
+          "clue": "Mention 1–7 day swings."
+        },
+        {
+          "q": "Which Saudi sector needs Six Sigma precision most: pharma or bulk sand?",
+          "clue": "Think about defect risk."
+        },
+        {
+          "q": "What happens if a manager jumps straight to Improve without data?",
+          "clue": "Name 1 wasted cost."
         }
       ],
       "halfSentences": [
@@ -9590,13 +9631,31 @@ export const CURRICULUM = {
         [
           "Always Measure and Analyze data...",
           "...before jumping into the Improve phase."
+        ],
+        [
+          "Define sets a clear project goal...",
+          "...so teams agree on scope before starting."
+        ],
+        [
+          "A wide delivery swing hides behind...",
+          "...a simple average that misleads managers."
+        ],
+        [
+          "Analyze uses real evidence to prove...",
+          "...the true root cause instead of guesses."
+        ],
+        [
+          "Control keeps DMAIC wins permanent...",
+          "...using updated SOPs and weekly KPI charts."
         ]
       ],
       "bingoPrompts": [
         "Spell out DMAIC.",
         "Define Variation.",
         "Name Six Sigma target.",
-        "Lean vs. Six Sigma."
+        "Lean vs. Six Sigma.",
+        "Give 1 Measure metric.",
+        "Why keep Control live?"
       ]
     },
     {
