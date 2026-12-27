@@ -13350,7 +13350,7 @@ export const CURRICULUM = {
             "label": "1. Unit 7 Prompts",
             "opts": [
               "Role, Context, Few-Shot",
-              "Vague prompt, tax IDs",
+              "Vague prompt, ZATCA IDs",
               "Draft 1 sent unchecked"
             ],
             "best": 0
@@ -13367,11 +13367,38 @@ export const CURRICULUM = {
           {
             "label": "3. Unit 9 End-to-End Flow",
             "opts": [
-              "Automate dupes as-is",
-              "Cut waste, API, retry",
+              "Automate messy steps",
+              "Cut waste, use APIs",
               "Click bots over APIs"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Lock Pipe Table Layout",
+            "opts": [
+              "Add 2 few-shot examples",
+              "Use 2-word vague prompt",
+              "Drop every format rule"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 100,000 SAR Refund Flow",
+            "opts": [
+              "Auto-pay with zero check",
+              "Pause at human HITL gate",
+              "Email weekly refund logs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. 20-Mark Team Showcase",
+            "opts": [
+              "One member speaks 5 mins",
+              "Read raw Python code out",
+              "Equal 75s pitch per peer"
+            ],
+            "best": 2
           }
         ],
         "trapNote": "Final Tip: Few-Shot = 2–3 examples; RPA = screen software; always cut wasted steps BEFORE automating!",
@@ -13382,9 +13409,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Check off all 4 rubric boxes on paper and assign each teammate a 75-second speaking part.",
         "phrases": [
-          "Our manual slow step is clear, and our human safety gate is [state your specific workplace choice].",
-          "We chose RPA/API for Step 2 because [state your specific workplace choice].",
-          "To earn full Equal-Voice marks, each member will present [state your specific workplace choice]."
+          "Our manual slow step is clear, and our human safety gate is ___.",
+          "We chose RPA/API for Step 2 because ___.",
+          "To earn full Equal-Voice marks, each member will present ___."
         ],
         "gapSummary": "Verified all 4 project rubric criteria, balanced team speaking times (~75s each), and locked in Units 7–9 exam rules.",
         "resolutionPoints": [
@@ -13412,7 +13439,7 @@ export const CURRICULUM = {
               "You want to make sure your AI prompt has Role+Context+Format and your workflow cleanly distinguishes RPA vs. API.",
               "You also need a quick Final Exam check on Units 7–9 traps."
             ],
-            "spokenStarter": "My card shows our main problem: Your team has 5 minutes to present your 4-Part Smart Workflow Project (every member.",
+            "spokenStarter": "My card shows our main problem: Your team has 5 minutes to present your 4-Part Smart Workflow Project (every member speaks equally).",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Team needs to print fifty extra attendance sheets before class.",
@@ -13485,48 +13512,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A prompt asks an AI to list carrier delays in a strict 'Carrier | Hours | Action' pipe format, and keeps drifting. What fixes it fast?",
+          "stem": "An AI keeps drifting from your required \"Carrier | Hours | Action\" pipe layout. What fixes it fast?",
           "options": [
-            "Remove all context details",
-            "Add 2 few-shot sample pairs",
-            "Make the prompt 2 words long",
-            "Delete all formatting rules"
+            "Remove all route context",
+            "Add 2 few-shot examples",
+            "Cut prompt to two words",
+            "Drop every format limit"
           ],
           "ans": 1,
-          "rationale": "Adding 2–3 input-output sample pairs locks output formatting cleanly."
+          "rationale": "Showing two or three sample pairs locks the AI onto your exact pipe-separated layout."
         },
         {
-          "stem": "Why do managers choose low-code tools like Power Automate or UiPath for supply chain analysts?",
+          "stem": "Why do operations teams choose low-code platforms like Power Automate or UiPath?",
           "options": [
-            "They force analysts to code C++",
-            "They replace physical cargo trucks",
-            "Visual blocks let non-coders build",
-            "They erase old Excel inventory"
-          ],
-          "ans": 2,
-          "rationale": "Drag-and-drop visual blocks and Recorders empower non-programmers to automate workflows."
-        },
-        {
-          "stem": "A clerk checks 400 standard customs receipts daily on an old portal with no APIs, while settling rare damage disputes. What handles the 400 receipts?",
-          "options": [
-            "Creative human negotiation",
-            "An unattended night bot",
-            "Physical floor AGVs",
-            "Non-invasive RPA screen bots"
-          ],
-          "ans": 3,
-          "rationale": "High-volume, rule-based clicks on legacy screens fit non-invasive RPA."
-        },
-        {
-          "stem": "A team maps its Order-to-Cash steps, uses APIs between modern apps, and adds a pause for orders above SAR 75,000. Which two Unit 9 concepts protect quality?",
-          "options": [
-            "Process mapping and Human-in-the-Loop",
-            "Data silos and manual retyping",
-            "Skipping tests and blind auto-pay",
-            "Unguided two-word zero-shot prompts"
+            "Visual blocks suit non-coders",
+            "They eliminate all KPI reviews",
+            "They rewrite legacy ERP cores",
+            "They block all email alerts"
           ],
           "ans": 0,
-          "rationale": "Process Mapping cuts workflow waste upfront, while HITL prevents costly high-value errors."
+          "rationale": "Drag-and-drop blocks and recorders let non-programmers build useful workflows safely."
+        },
+        {
+          "stem": "A clerk checks 400 standard customs receipts daily on an old portal with no API. Which tool handles that volume?",
+          "options": [
+            "Human vendor negotiation",
+            "Creative zero-shot drafts",
+            "Rule-based RPA screen bots",
+            "Ensemble demand forecasts"
+          ],
+          "ans": 2,
+          "rationale": "High-volume, fixed-rule checks on legacy portals without APIs fit RPA screen bots."
+        },
+        {
+          "stem": "A team maps Order-to-Cash, connects modern apps with APIs, and pauses orders over SAR 75,000 for review. Name the two key controls.",
+          "options": [
+            "Data silos and retyping",
+            "Auto-pay and skipped tests",
+            "Zero-shot and no checks",
+            "Process map and HITL gate"
+          ],
+          "ans": 3,
+          "rationale": "Process mapping removes waste early, and Human-in-the-Loop protects high-value orders."
         }
       ],
       "deliverable": {
@@ -13556,7 +13583,7 @@ export const CURRICULUM = {
       "projectMilestone": {
         "tag": "GRADED SHOWCASE (WEEK 12 • 20 MARKS: 0T / 20P (100% Practical))",
         "title": "5-Minute Equal-Voice Smart Workflow Blueprint Showcase",
-        "instructions": "First 40 mins: Teams walk through their 4-Part Before-vs-After Automation Blueprint (5T Concept/Risk + 15P Workflow, Prompt & Delivery). Remaining 50 mins: Units 7–9 Final Revision!"
+        "instructions": "First 40 mins: Teams walk through their 4-Part Before-vs-After Automation Blueprint (0T/20P Practical: Problem Data 5m + After Flow 6m + Prompt & Gate 5m + Team Pitch 4m). Remaining 50 mins: Units 7–9 Final Revision!"
       },
       "arenaItems": [
         {
@@ -13706,7 +13733,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–26",
         "ARENA": "Slides 27–29"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "When should teams pick Few-Shot prompting instead of Zero-Shot prompting?",
+          "clue": "Use Few-Shot (2–3 examples) whenever an exact table layout or code format matters."
+        },
+        {
+          "q": "Explain the difference between an RPA screen bot and a physical warehouse robot.",
+          "clue": "RPA is software that clicks inside computer screens; physical robots move real cargo."
+        },
+        {
+          "q": "In Unit 9, what must happen BEFORE connecting APIs or launching an RPA bot?",
+          "clue": "Map the As-Is workflow and delete duplicate manual waste steps first."
+        },
+        {
+          "q": "How does every team earn full Equal-Voice marks in the 5-minute Showcase?",
+          "clue": "Split the 4 project parts so every member speaks ~75 seconds with a clear human gate."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Few-shot prompting adds 2–3 examples...",
+          "...to lock exact table or code formats."
+        ],
+        [
+          "Rule-based RPA software bots work...",
+          "...inside old screens that lack APIs."
+        ],
+        [
+          "Before automating any slow workflow...",
+          "...map As-Is steps and cut duplicates."
+        ],
+        [
+          "A visual Recorder captures clicks...",
+          "...to draft repeatable starter bot steps."
+        ],
+        [
+          "High-value refunds over 100,000 SAR...",
+          "...must pause at a human HITL gate."
+        ],
+        [
+          "In the 20-mark practical showcase...",
+          "...every teammate speaks equally (~75s)."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows when to use Few-Shot vs. Zero-Shot.",
+        "Find someone who can explain why RPA is NOT a metal arm.",
+        "Find someone who knows what a visual Recorder captures.",
+        "Find someone who knows why we cut waste before automating.",
+        "Find someone who knows the 4 parts of the 20-mark Showcase.",
+        "Find someone who knows why 100,000 SAR refunds need a gate."
+      ]
     },
     {
       "index": 22,
