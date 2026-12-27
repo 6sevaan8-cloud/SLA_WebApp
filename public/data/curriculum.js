@@ -10572,9 +10572,9 @@ export const CURRICULUM = {
           {
             "label": "1. Visual Trigger Block",
             "opts": [
-              "Clerk checks inbox 5m",
+              "Clerk checks inbox daily",
               "Claim form Trigger block",
-              "Write 500 lines of C++"
+              "Write 500 lines of code"
             ],
             "best": 1
           },
@@ -10591,8 +10591,35 @@ export const CURRICULUM = {
             "label": "3. Safe Test Before Launch",
             "opts": [
               "Test 10 fake rows first",
-              "Launch on live payouts",
+              "Launch live bank payouts",
               "Skip logs to go faster"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Manage 35 Bots Centrally",
+            "opts": [
+              "Single Excel workbook tab",
+              "Orchestrator Control Hub",
+              "Shared inbox email folder"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Capture First Screen Clicks",
+            "opts": [
+              "Static SQL backup drive",
+              "Manual EDI batch sheet",
+              "Visual Screen Recorder"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Stop 900 Pen-Order Alerts",
+            "opts": [
+              "Add a SAR filter rule",
+              "Edit the email subject",
+              "Keep all alerts active"
             ],
             "best": 0
           }
@@ -10605,9 +10632,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Draw 4 visual drag-and-drop blocks: [Email Arrives] → [Check Qty] → [Manager Approves] → [Post Alert].",
         "phrases": [
-          "We do not need programmers because no-code tools use [state your specific workplace choice].",
-          "To stop the bot from sending wrong orders, we insert [state your specific workplace choice].",
-          "Before going live, we test the bot on [state your specific workplace choice]."
+          "We do not need programmers because no-code tools use ___.",
+          "To stop the bot from sending wrong orders, we insert ___.",
+          "Before going live, we test the bot on ___."
         ],
         "gapSummary": "Designed a drag-and-drop Power Automate flow with a mandatory Manager Approval gate and 5-email pilot test.",
         "resolutionPoints": [
@@ -10635,7 +10662,7 @@ export const CURRICULUM = {
               "You have zero IT programmers free this month, and your team worries a bot might send wrong orders.",
               "You also need to link this tool cleanly into your team's Milestone 2 Course Project."
             ],
-            "spokenStarter": "My card shows our main problem: You want a simple bot that reads daily stock emails and posts low-stock alerts to your.",
+            "spokenStarter": "My card shows our main problem: You want a simple bot that reads daily stock emails and posts low-stock alerts to your team chat.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Hire drivers to move pallets between Riyadh and Dammam hubs.",
@@ -10709,48 +10736,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Why do platforms like UiPath and Power Automate include pre-built Excel and email activity blocks?",
+          "stem": "Why do tools like UiPath and Power Automate offer pre-built Excel and email blocks?",
           "options": [
-            "To force staff to memorize code",
-            "To help users build bots faster",
-            "To hide bot schedules from IT",
-            "To erase company invoices daily"
-          ],
-          "ans": 1,
-          "rationale": "Pre-built modules eliminate coding common steps from scratch, speeding up delivery."
-        },
-        {
-          "stem": "A coordinator has never built a bot before and wants the tool to copy her exact mouse clicks on an order screen. Which feature helps?",
-          "options": [
-            "The disk formatter",
-            "The physical crane",
-            "The visual Recorder",
-            "Few-shot sample pairs"
-          ],
-          "ans": 2,
-          "rationale": "The RPA Recorder captures real screen actions automatically to generate the initial bot steps."
-        },
-        {
-          "stem": "A company now runs 35 RPA bots across billing, customs, and stock teams. What manages schedules, failures, and logs centrally?",
-          "options": [
-            "Static monthly KPI sheets",
-            "Separate email drafts",
-            "An unattended night bot",
-            "An Orchestrator Control Room"
-          ],
-          "ans": 3,
-          "rationale": "An Orchestrator centrally schedules, deploys, monitors, and audits multiple bots."
-        },
-        {
-          "stem": "An office already uses Microsoft Outlook, Excel, and Teams daily and wants a code-free tool to connect them fast. Pick the best match.",
-          "options": [
-            "Microsoft Power Automate",
-            "Physical warehouse AGVs",
-            "Unsupervised clustering",
-            "Manual data silos"
+            "To build bots much faster",
+            "To force low-level coding",
+            "To block IT audit logging",
+            "To replace live cloud APIs"
           ],
           "ans": 0,
-          "rationale": "Power Automate integrates seamlessly across Microsoft Office apps using no-code visual flows."
+          "rationale": "Pre-built activity blocks save staff from coding common actions from scratch."
+        },
+        {
+          "stem": "A new coordinator wants the tool to copy her exact mouse clicks on an order screen. Which feature does this?",
+          "options": [
+            "The prompt template",
+            "The cloud warehouse",
+            "The ensemble engine",
+            "The visual Recorder"
+          ],
+          "ans": 3,
+          "rationale": "The Recorder watches real screen clicks and turns them into starter bot steps automatically."
+        },
+        {
+          "stem": "A firm runs 35 RPA bots across billing, customs, and stock. Which tool manages schedules, errors, and logs in one place?",
+          "options": [
+            "Single Excel tab",
+            "Shared email box",
+            "Orchestrator hub",
+            "Zero-shot prompt"
+          ],
+          "ans": 2,
+          "rationale": "An Orchestrator schedules, deploys, monitors, and audits many bots from one control screen."
+        },
+        {
+          "stem": "An office uses Outlook, Excel, and Teams daily and wants a code-free tool to link them. Which fits best?",
+          "options": [
+            "Unsupervised text clusters",
+            "Power Automate flows",
+            "Manual CSV email handoffs",
+            "Custom C++ desktop modules"
+          ],
+          "ans": 1,
+          "rationale": "Microsoft Power Automate links Outlook, Excel, and Teams easily with visual no-code flows."
         }
       ],
       "deliverable": {
@@ -10926,7 +10953,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slides 22–24",
         "ARENA": "Slides 25–27"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain how a Screen Recorder helps non-coders build a starter bot.",
+          "clue": "It watches your clicks and typing once and turns them into reusable bot steps."
+        },
+        {
+          "q": "Tell a partner what an Orchestrator Control Room does when running 35 bots.",
+          "clue": "Schedules, deploys, monitors health, catches errors, and keeps audit logs in one hub."
+        },
+        {
+          "q": "A new bot sends 900 red alerts an hour for 5-SAR pen orders. How do you fix it?",
+          "clue": "Add a value filter rule (for example, alert only when orders exceed 10,000 SAR)."
+        },
+        {
+          "q": "Why must teams test a new no-code flow on 5–10 fake rows before launch?",
+          "clue": "Catches field or loop mistakes safely before touching real customer or bank data."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Drag-and-drop no-code blocks let...",
+          "...ops staff build simple bots fast."
+        ],
+        [
+          "A visual Screen Recorder captures...",
+          "...routine clicks into starter bot steps."
+        ],
+        [
+          "An Orchestrator Control Room helps...",
+          "...schedule, monitor, and log many bots."
+        ],
+        [
+          "Microsoft Power Automate connects...",
+          "...Outlook, Excel, and Teams without code."
+        ],
+        [
+          "Before launching on live bank data...",
+          "...test 5–10 fake sample rows first."
+        ],
+        [
+          "Adding a SAR threshold filter...",
+          "...stops alert spam and protects focus."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can name 2 no-code RPA tools.",
+        "Find someone who knows what a visual Screen Recorder does.",
+        "Find someone who can explain what an Orchestrator manages.",
+        "Find someone who knows why we test 5–10 fake rows first.",
+        "Find someone who knows how to stop 900 pen-order alerts.",
+        "Find someone who knows why high-value claims need approval gates."
+      ]
     },
     {
       "index": 17,
