@@ -9192,14 +9192,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:48",
-          "title": "Giving directions – A2 English Listening Test Open on YouTube: youtu.be/Av-",
+          "title": "Giving Directions – A2 English Listening",
           "youtubeId": "Av-vwHXF6_U"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:58",
-          "title": "How Outbound Logistics Works: From Warehouse to Your Open on YouTube: youtu",
+          "title": "How Outbound Logistics Works: Warehouse to Door",
           "youtubeId": "3yLM0sfrixs"
         }
       ],
@@ -9234,40 +9234,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "Did everywhere from the morning logistics group call while I was in the lab?",
+              "text": "If the delivery van will leave now, it will beat the Dammam rush hour.",
               "isError": true,
-              "fix": "Use \"anyone\" instead of \"everywhere\". Open neutral questions checking whether any person called use 'anyone'."
+              "fix": "Use \"leaves\" instead of \"will leave\". Never put 'will' inside the If-clause; use present simple."
             },
             {
-              "label": "Check 3",
-              "text": "Winning the national skills medal after six months of practice was a proud broken ceramic cup.",
-              "isError": true,
-              "fix": "Use \"personal achievement\" instead of \"broken ceramic cup\". An achievement is a meaningful goal reached through sustained effort and skill."
-            },
-            {
-              "label": "Check 3",
-              "text": "Someone (positive), Anyone (questions/negatives), Everyone (all + singular verb: 'Everyone arri",
+              "label": "Check 2",
+              "text": "Please carry the two heavy projector boxes carefully up to Hall C.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! Action verb 'carry' takes the '-ly' adverb 'carefully'."
+            },
+            {
+              "label": "Check 3",
+              "text": "Please stack the cold-chain cartons careful near Bay 3 before noon.",
+              "isError": true,
+              "fix": "Use \"carefully\" instead of \"careful\". Action verbs like 'stack' need an '-ly' adverb."
             },
             {
               "label": "Check 4",
-              "text": "Give 3 clear steps (go straight, turn left at..., opposite the...) and repeat key turns aloud t",
+              "text": "Everyone in the morning training hall has a printed campus map today.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! 'Everyone' is grammatically singular, so it takes 'has'."
             },
             {
               "label": "Check 5",
-              "text": "Describe how staff move and work: drive slowly, check labels carefully, speak clearly (verb + -",
+              "text": "Did everywhere from the morning logistics group call while I was in the lab?",
+              "isError": true,
+              "fix": "Use \"anyone\" instead of \"everywhere\". Open questions about a person use 'anyone'."
+            },
+            {
+              "label": "Check 6",
+              "text": "Walk straight past the library, turn left at the coffee shop, and Hall C is opposite the lift.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct! Clear directions name exact actions and permanent landmarks."
+            },
+            {
+              "label": "Check 7",
+              "text": "Everyone in Bay 4 have checked their barcode scanner before the shift.",
+              "isError": true,
+              "fix": "Use \"has\" instead of \"have\". 'Everyone' always takes a singular verb."
+            },
+            {
+              "label": "Check 8",
+              "text": "If you arrive before nine-ten, I will help you connect the laptop right away.",
+              "isError": false,
+              "fix": "Correct! First conditional pairs 'If + Present Simple' with 'will + Base Verb'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S14 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 wayfinding & conditional checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -9296,14 +9314,41 @@ export const CURRICULUM = {
               "someone"
             ],
             "best": 0
+          },
+          {
+            "label": "4. If the delivery van ________ now, it will arrive early.",
+            "opts": [
+              "will leave",
+              "had left",
+              "leaves"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Which sentence gives clear wayfinding directions?",
+            "opts": [
+              "Go past the big boxes.",
+              "Turn left at Gate Two.",
+              "Walk somewhere near it"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Choose the accurate sentence with 'Everyone':",
+            "opts": [
+              "Everyone has a map.",
+              "Everyone have maps.",
+              "Everyone are ready."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Directions and setup promises fit Riyadh Logistics Hub.",
-        "trapNote": "Re-check '-ly' adverbs, 'will' in promises, and 'anyone' in questions."
+        "goodOutcome": "6/6 right! Wayfinding, '-ly' adverbs, pronouns & conditional promises fit Riyadh Logistics Hub.",
+        "trapNote": "Re-check '-ly' adverbs, 'will' in the result clause only, and 'anyone' in questions."
       },
       "liveJigsaw": {
         "title": "Campus Wayfinding & Urgent Workshop Setup Relay",
-        "mission": "Partner A guides Partner B from the Main Gate to Hall C with 3.",
+        "mission": "Partner A guides Partner B from the Main Gate to Hall C with 3 clear landmarks; Partner B echoes the route and makes 1 'If' promise.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Excuse me, could I ask about action adverbs?",
@@ -9322,7 +9367,7 @@ export const CURRICULUM = {
               "Hall C is right opposite the Floor 2 lift, next to the safety display board.",
               "If the trainee arrives before 9:10 AM, you will help connect the laptop and projector immediately."
             ],
-            "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
+            "spokenStarter": "Walk straight past the library and turn left at the coffee shop.",
             "verifyPrompt": "Fragile medical cartons break easily, so forklift drivers must lift every pallet ________.",
             "verifyOptions": [
               "confident",
@@ -9332,8 +9377,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل الاتجاهات والوعود الشرطية (مراجعة الوحدتين 3 و 4)",
-            "stretchTrap": "Someone (positive), Anyone (questions/negatives), Everyone (all + singular verb: 'Everyone arrives on time').",
-            "stretchAns": "Open neutral questions checking whether any person called use 'anyone'."
+            "stretchTrap": "Fix this conditional promise: 'If the van will leave now, it arrives early.'",
+            "stretchAns": "Keep 'will' out of the If-clause: 'If the van leaves now, it will arrive early.'"
           },
           {
             "key": "role_b",
@@ -9345,7 +9390,7 @@ export const CURRICULUM = {
               "You do not know which floor Hall C is on or which way to turn after the library.",
               "You need to repeat the directions back to confirm and promise to set up carefully if you arrive early."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "Excuse me, how do I get to Hall C from the Main Gate?",
             "verifyPrompt": "Choose the accurate first conditional promise to send a worried warehouse client.",
             "verifyOptions": [
               "If it ships now, it will arrive.",
@@ -9574,28 +9619,28 @@ export const CURRICULUM = {
       ],
       "halfSentences": [
         [
-          "Did anyone from the morning logistics group...",
-          "...call while I was in the lab?"
+          "Walk straight past the library and turn...",
+          "...left at the coffee shop toward Hall C."
         ],
         [
-          "Could you please tell me...",
-          "...what time the morning shift starts?"
+          "Please carry both projector boxes...",
+          "...carefully up the lift to Floor 2."
         ],
         [
-          "Every driver inside the warehouse...",
-          "...must wear a safety helmet."
+          "If you arrive before nine-ten, I...",
+          "...will help you connect the laptop."
         ],
         [
-          "Our Riyadh team has already...",
-          "...checked all twenty cargo boxes."
+          "Everyone in the morning training hall...",
+          "...has a printed campus map today."
         ],
         [
-          "Do you know where...",
-          "...the new training room is located?"
+          "Did anyone leave the spare HDMI...",
+          "...cable near the Floor Two lift?"
         ],
         [
-          "Right now, two technicians are...",
-          "...testing the main gate scanner."
+          "Straight past the library, left at the café...",
+          "...and opposite the lift — got it!"
         ]
       ],
       "bingoPrompts": [
