@@ -5730,8 +5730,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
-        "points": []
+        "bigIdea": "إجراء مقابلات الشهود بهدوء للوصول للحقائق بلا لوم، والتمييز بين السبب المباشر والسبب الجذري عبر 5 لماذا، وكتابة خطة تصحيح SMART.",
+        "points": [
+          "البحث عن الحقائق لا اللوم: قابل الشهود بشكل فردي وسري بعد الحادث مباشرة بنبرة هادئة حتى يشاركوا الحقيقة دون خوف.",
+          "الأسئلة المفتوحة مقابل الموجّهة: اسأل (ماذا حدث؟ صف ما رأيت؟) وتجنّب الأسئلة الاتهامية التي تدفع الشاهد لإجابة محددة.",
+          "السبب المباشر مقابل الجذري: المباشر هو الفعل غير الآمن أو السطح المبلل، أما الجذري فهو خلل إداري أعمق مثل غياب الصيانة أو التدريب.",
+          "5 لماذا وخطة SMART CAPA: اسأل (لماذا؟) خمس مرات للوصول إلى خلل النظام، ثم اكتب خطة تصحيح واضحة: إجراء محدد + مسؤول معيّن + موعد نهائي."
+        ],
+        "activityTip": "الإجراء السريع مثل مسح الزيت هو تصحيح مؤقت فقط، أما تغيير الأختام التالفة وإعداد جدول صيانة فهذا هو الإجراء التصحيحي والوقائي الحقيقي."
       },
       "stage1": {
         "blueprintTitle": "Witness Interview & 5-Whys RCA Blueprint",
@@ -5799,8 +5805,8 @@ export const CURRICULUM = {
             "label": "1. At Jeddah Dock Yard, a supervisor blames a loader before reading maintenance logs. What is the risk?",
             "opts": [
               "Staff hide system flaws",
-              "Auditors close the case",
-              "Repairs finish two days fast"
+              "Auditors close the file",
+              "Crews finish repairs fast"
             ],
             "best": 0
           },
@@ -5816,11 +5822,38 @@ export const CURRICULUM = {
           {
             "label": "3. A belt bites a sleeve because night shifts skipped lockout padlocks for months. Which action is SMART?",
             "opts": [
-              "Tell staff to stay careful",
-              "Issue locks by Friday 15:00",
-              "Discuss belt safety sometime"
+              "Remind staff to stay careful",
+              "Discuss belt safety sometime",
+              "Issue locks by Friday 15:00"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Why should an investigator interview four shift witnesses one-by-one in a private room?",
+            "opts": [
+              "Stops stories mixing up",
+              "Saves chairs in the hall",
+              "Skips writing field logs"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A loader slips on oil from a pump overdue for seals by six months. What is the Root Cause?",
+            "opts": [
+              "Worn boot sole tread",
+              "Missing PM seal schedule",
+              "Spilled oil on bay floor"
             ],
             "best": 1
+          },
+          {
+            "label": "6. Mopping up a leaking hydraulic puddle is a quick Correction. What makes it a Preventive CAPA?",
+            "opts": [
+              "Mop bay floors every shift",
+              "Hang yellow wet floor signs",
+              "Swap all worn pump seals"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Sharp detective work at Jeddah Dock Yard—you chose open prompts, system root causes, and SMART fixes.",
@@ -5828,7 +5861,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Dual-Witness 5-Whys Root Cause Detective Lab",
-        "mission": "Connect Investigator A's Whys 1–2 with Investigator B's Whys 3–5 to map the complete.",
+        "mission": "Connect Investigator A's Whys 1–2 with Investigator B's Whys 3–5 to map the complete 5-Why chain and write two SMART Corrective Actions.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -5856,7 +5889,7 @@ export const CURRICULUM = {
               "Facts replace written site logs"
             ],
             "verifyAns": 1,
-            "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "شارك نتائج مقابلة سامي (لماذا 1 و2): غياب الواقي الجانبي، كسر العصا، والعمل 13 ساعة متواصلة.",
             "stretchTrap": "Immediate Cause = the final unsafe act or wet floor. Root Cause = the deeper management failure (no training, broken SOP, bad KPIs).",
             "stretchAns": "Sharing root-cause fixes prevents sibling warehouses from repeating the accident."
           },
@@ -5879,7 +5912,7 @@ export const CURRICULUM = {
               "How did the truck slow down?"
             ],
             "verifyAns": 3,
-            "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "شارك نتائج الصيانة والموارد البشرية (لماذا 3–5): عدم وجود أقفال LOTO وسماح النظام بالدوام المرهق.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -5901,7 +5934,7 @@ export const CURRICULUM = {
               "The hidden direct cost bill"
             ],
             "verifyAns": 0,
-            "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "تحقق من فصل السبب المباشر عن الأسباب الجذرية في السلسلة الخماسية قبل صياغة الحل.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -5923,7 +5956,7 @@ export const CURRICULUM = {
               "New client delivery deadlines"
             ],
             "verifyAns": 2,
-            "arHint": "Open Witness Interviews, Immediate vs. Root Causes & 5-Whys CAPA — Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب سلسلتَي الأسباب وخطتَي SMART CAPA باسم المسؤول والتاريخ.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -5936,7 +5969,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 2
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "L08_Q1",
+          "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #1",
+          "stem": "Why should an incident investigator focus on system facts instead of punishing one driver?",
+          "options": [
+            "Penalties prevent future hazards",
+            "Blame hides deeper system gaps",
+            "Rules forbid speaking to drivers",
+            "Facts replace written site logs"
+          ],
+          "ans": 1,
+          "rationale": "Blaming people hides broken processes and stops staff from reporting near misses honestly."
+        },
+        {
+          "id": "L08_Q2",
+          "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #2",
+          "stem": "Which interview prompt avoids pushing a witness toward one fixed answer?",
+          "options": [
+            "Did Ali skip his brake check?",
+            "Was the horn clearly broken?",
+            "You saw him speed, right?",
+            "How did the truck slow down?"
+          ],
+          "ans": 3,
+          "rationale": "Open questions starting with What, How, or Describe let witnesses give exact facts freely."
+        },
+        {
+          "id": "L08_Q3",
+          "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #3",
+          "stem": "A worker slips on oil leaked from an overdue seal replacement. What is the oil puddle itself?",
+          "options": [
+            "The immediate unsafe state",
+            "The root management failure",
+            "The final SMART CAPA plan",
+            "The hidden direct cost bill"
+          ],
+          "ans": 0,
+          "rationale": "The visible spill right before the fall is the Immediate Cause; missing maintenance is deeper."
+        },
+        {
+          "id": "L08_Q4",
+          "tag": "Unit 6B (pp. 110–121) • CLOs 2.1, 2.2, 3.1 • ROUND #4",
+          "stem": "A team gets a surface answer like 'driver slipped,' then keeps asking 'Why?' four more times. What do they uncover?",
+          "options": [
+            "Faster daily pick bonuses",
+            "Which worker to suspend next",
+            "The hidden root system cause",
+            "New client delivery deadlines"
+          ],
+          "ans": 2,
+          "rationale": "Repeating 'Why?' peels back surface symptoms to expose the underlying root cause in the system."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #08 — Root Cause & SMART CAPA Entry",
         "prompt": "A new forklift driver reverses into a shutter door because nobody trained him on the depot's new speed-limiter truck, and the supervisor blames 'careless driving.' Write a 30–40 word RCA & SMART fix on blank paper.",
@@ -6085,55 +6171,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Jeddah Dock Yard and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Turn this bad question into a calm Open Question: 'You saw him speeding, didn't you?'",
+          "clue": "Start with 'What', 'How', or 'Please describe...'"
         },
         {
-          "q": "Tell your partner 1 rule from Open Witness Interviews, Immediate that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Why should witness interviews be held privately, one-by-one, soon after an incident?",
+          "clue": "Think about fresh memory and preventing story mixing."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Give 1 example of an Immediate Cause vs. its deeper management Root Cause.",
+          "clue": "Compare a wet floor or slip to missing maintenance or training."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Turn 'Be more careful with forklifts' into a real SMART CAPA sentence.",
+          "clue": "Add a specific fix, a named owner, and an exact deadline."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Fact-Finding, Not Blame...",
-          "...Interview witnesses privately, soon after the event, in a ca"
+          "During a witness interview, always focus on...",
+          "...fact-finding to fix systems, never blame."
         ],
         [
-          "When inspecting Open vs. Leading Questions...",
-          "...Ask Open questions ('Describe what happened next...')"
+          "Ask calm Open Questions starting with...",
+          "...What, How, or Describe what happened next."
         ],
         [
-          "When inspecting Immediate vs. Root Cause...",
-          "...Immediate Cause = the final unsafe act or wet floor. Root Ca"
+          "A wet puddle or final unsafe act...",
+          "...is only the Immediate Cause, not the root."
         ],
         [
-          "When inspecting 5-Whys → SMART CAPA...",
-          "...Ask 'Why?' ~5 times until you hit a broken management system"
+          "Asking 'Why?' about five linked times...",
+          "...reveals the deeper management Root Cause."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "Mopping an oil spill cleans the floor...",
+          "...while fixing the pump seal prevents repeats."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "Every true SMART CAPA must include...",
+          "...a clear fix, a named owner, and a deadline."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L08.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows why fact-finding beats fault-finding.",
+        "Find someone who can ask one good Open Question for a witness interview.",
+        "Find someone who can explain Immediate Cause vs. Root Cause.",
+        "Find someone who knows why you interview witnesses privately, one-by-one.",
+        "Find someone who can turn a vague fix into a SMART CAPA with owner and date.",
+        "Find someone who knows why mopping up a leak is only a Correction, not a CAPA."
       ],
       "googleSlidesId": "1ZWjtJqk5QRGhir_Zo85MOoQPHMujVx-errtcKik-WN8"
     },
