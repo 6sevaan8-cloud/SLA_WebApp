@@ -10605,20 +10605,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:01",
-          "title": "L16 Video #1",
+          "title": "Customs Clearance, HS Codes & Certificates",
           "youtubeId": "TMrWPWY_vVI"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:34",
-          "title": "L16 Video #2",
+          "title": "What Does a Freight Forwarder Do?",
           "youtubeId": "H0n3wmM9Zso"
         }
       ],
       "arabicGuide": {
         "bigIdea": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل الشحن (Freight Forwarder).",
-        "points": []
+        "points": [
+          "الروابط الزمنية: Once / As soon as / When + مضارع بسيط (بدون will)، ثم will + الفعل الأساسي.",
+          "العبارات بدون فاعل: Before / After + الفعل مع ing مثل: Before releasing cargo.",
+          "مفاتيح الجمارك: HS Code (تصنيف السلعة)، Certificate of Origin (بلد الصنع)، Duty (الرسوم الجمركية).",
+          "دور وكيل الشحن: Freight Forwarder ينسق شركات النقل والمستندات والتخليص الجمركي."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L16 — Technical Terminology & formal tone Blueprint",
@@ -10646,58 +10651,76 @@ export const CURRICULUM = {
           "prompt": "Tap each broken sentence to see the fix:",
           "rows": [
             {
-              "label": "Check 2",
-              "text": "Complete the trade verb sentence: 'Local date farms sell / to premium boxes sell / to European grocers.'",
-              "isError": false,
-              "fix": "Correct! \"sell / to\" fits cleanly."
-            },
-            {
-              "label": "Check 3",
-              "text": "Complete the sourcing verb sentence: 'Our bakery hubs send / from organic flour send / from local mills.'",
+              "label": "Check 1",
+              "text": "As soon as the ship will arrive, customs will inspect it.",
               "isError": true,
-              "fix": "Use \"buy / from\" instead of \"send / from\"."
+              "fix": "Remove \"will\" after \"As soon as\": \"As soon as the ship arrives, customs will inspect it.\""
+            },
+            {
+              "label": "Check 2",
+              "text": "Once customs clears the container, our trucks will depart.",
+              "isError": false,
+              "fix": "Correct time clause: \"Once + Present Simple\" + \"will + V1\"."
             },
             {
               "label": "Check 3",
-              "text": "HS Code (classifies) • Cert. of Origin (country) • Duty (tax) — e.g. Correct HS codes and Certi",
-              "isError": false,
-              "fix": "Clear technical rule."
+              "text": "Before submit the customs form, check the HS Code.",
+              "isError": true,
+              "fix": "Use verb-ing after \"Before\": \"Before submitting the customs form, check the HS Code.\""
             },
             {
               "label": "Check 4",
-              "text": "Freight forwarders coordinate carriers, docs & customs. — e.g. Our freight forwarder consolidat",
+              "text": "Before releasing cargo, officers verify the HS Code.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Accurate subjectless phrase: \"Before + V-ing\"."
             },
             {
               "label": "Check 5",
-              "text": "Once / As soon as / When + [Present Simple], ... will + V1 — e.g. As soon as customs clears the",
+              "text": "A deductible is a government tax charged on imported goods.",
+              "isError": true,
+              "fix": "That describes \"customs duty\"; a deductible is an insurance claim share."
+            },
+            {
+              "label": "Check 6",
+              "text": "A Certificate of Origin proves where goods were made.",
               "isError": false,
-              "fix": "Clear technical rule."
+              "fix": "Clear definition of Certificate of Origin."
+            },
+            {
+              "label": "Check 7",
+              "text": "After to paying import duty, the port released our load.",
+              "isError": true,
+              "fix": "Remove \"to\": \"After paying import duty, the port released our load.\""
+            },
+            {
+              "label": "Check 8",
+              "text": "Our freight forwarder coordinates carriers, docs, and customs.",
+              "isError": false,
+              "fix": "Accurate summary of a freight forwarder role."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L16 Customs Clauses & Forwarders",
-        "brief": "Choose the clean time clause, V-ing phrase, or customs document function.",
+        "brief": "Choose the clean time clause, V-ing phrase, customs document, or forwarder role.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Time connector: Complete 'Once customs ___ cargo, vans will depart.'",
             "opts": [
               "will clear",
-              "cleared",
-              "clears"
+              "cleared at",
+              "clears all"
             ],
             "best": 2
           },
           {
             "label": "2. Subjectless V-ing: Pick the accurate line for checking HS codes.",
             "opts": [
-              "Before loading, check HS code.",
-              "Before to load, check HS code.",
-              "Before loaded, check HS code."
+              "Before loading, check HS.",
+              "Before to load, check HS.",
+              "Before loaded, check HS."
             ],
             "best": 0
           },
@@ -10706,22 +10729,49 @@ export const CURRICULUM = {
             "opts": [
               "HS Tariff Code number",
               "Certificate of Origin",
-              "Import Duty receipt"
+              "Import Duty receipt."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Import tax: What official fee is levied on goods entering a port?",
+            "opts": [
+              "Import customs duty.",
+              "Policy deductible sum",
+              "Ocean fuel rebate fee"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Freight forwarder: Who coordinates carriers, docs, and customs?",
+            "opts": [
+              "Shelf cycle clerk.",
+              "Freight forwarder.",
+              "Dock crane driver."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. HS code role: Why do customs desks require an exact HS Code?",
+            "opts": [
+              "Tracks trailer tires",
+              "Prints driver badges",
+              "Sets exact duty rate"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Your time connectors, before+V-ing, and customs docs are accurate.",
+        "goodOutcome": "6/6 right! Your time connectors, before+V-ing, and customs docs are accurate.",
         "trapNote": "Check the red box — Once + Present Simple (no 'will'!), and Before + V-ing."
       },
       "liveJigsaw": {
         "title": "Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder vs. Exporter)",
-        "mission": "Resolve the live logistics scenario (Resolving a Jeddah Islamic Port Customs Hold (Freight Forwarder.",
+        "mission": "Resolve Container #815 hold at Jeddah Port: verify HS Code + Certificate of Origin, confirm duty payment, and release trucks once cleared.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from NEOM Logistics Zone: we use 🟢 time connector.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Before releasing Container #815, customs flagged an HS code issue.",
+          "Both the Certificate of Origin and Packing List are attached.",
+          "As soon as customs clears the load, our trucks will depart."
         ],
         "gapSummary": "Best team plan: Verify HS code and Origin paper, then release cargo.",
         "roles": [
@@ -10736,17 +10786,17 @@ export const CURRICULUM = {
               "Required Starter: \"Good morning. Before releasing Container #815 at Jeddah Port, customs flagged...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What official government permission is required before importing restricted medical chemicals?",
+            "verifyPrompt": "Which document proves the country where exported goods were made?",
             "verifyOptions": [
-              "Approved import licensing permit",
-              "Informal driver phone text",
-              "Standard wooden pallet tag",
-              "Monthly cafeteria meal card"
+              "Certificate of Origin",
+              "Commercial Invoice.",
+              "Outbound Packing List",
+              "Advance Alert Notice"
             ],
             "verifyAns": 0,
-            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل ا",
-            "stretchTrap": "HS Code (classifies) • Cert. of Origin (country) • Duty (tax) — e.g. Correct HS codes and Certificates of Origin prevent port holds.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل الشحن (Freight Forwarder).",
+            "stretchTrap": "Why does a wrong HS Code trigger an automatic port hold at ZATCA?",
+            "stretchAns": "Customs uses the HS Code to verify product rules and charge the correct duty rate."
           },
           {
             "key": "role_b",
@@ -10759,15 +10809,15 @@ export const CURRICULUM = {
               "Required Starter: \"Please find both documents sent now, matching our Packing List weights...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Complete the trade verb sentence: 'Local date farms ___ premium boxes ___ European grocers.'",
+            "verifyPrompt": "Choose the accurate time clause: 'Once the ship ___, crews unload.'",
             "verifyOptions": [
-              "buy / to",
-              "bring / into",
-              "sell / to",
-              "borrow / from"
+              "will dock soon",
+              "docked earlier",
+              "docks safely.",
+              "docking slowly"
             ],
             "verifyAns": 2,
-            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل ا",
+            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل الشحن (Freight Forwarder).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -10781,15 +10831,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Complete the sourcing verb sentence: 'Our bakery hubs ___ organic flour ___ local mills.'",
+            "verifyPrompt": "Choose the accurate phrase: '___ releasing cargo, verify HS Codes.'",
             "verifyOptions": [
-              "sell / from",
-              "buy / from",
-              "send / from",
-              "export / into"
+              "Before to file",
+              "Before filing",
+              "Before filed.",
+              "Once to file."
             ],
             "verifyAns": 1,
-            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل ا",
+            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل الشحن (Freight Forwarder).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -10803,15 +10853,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which trade phrase means two countries swap crude oil directly for machines?",
+            "verifyPrompt": "Who coordinates carriers, shipping docs, and customs clearance?",
             "verifyOptions": [
-              "Clear oil through customs",
-              "Strap oil onto pallets",
-              "Load oil with forklifts",
-              "Trade oil for machines"
+              "A dock forklift lead",
+              "A cycle count clerk.",
+              "A retail store clerk",
+              "A freight forwarder."
             ],
             "verifyAns": 3,
-            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل ا",
+            "arHint": "ندرس التخليص الجمركي (Customs Clearance)، رمز النظام المنسق (HS Code)، شهادة المنشأ (Certificate of Origin)، ودور وكيل الشحن (Freight Forwarder).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -10830,9 +10880,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word customs release update from a freight forwarder covering: [1] verifying the HS Code and Certificate of Origin before filing, [2] paying customs duty, and [3] dispatching trucks once customs clears the cargo.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Verify HS Code and Certificate of Origin before filing.",
+          "Confirm import customs duty has been paid.",
+          "Dispatch trucks once customs clears cargo (30–40w)."
         ],
         "keywords": "HS Code & Customs Duty, Certificate of Origin, Before releasing (+ -ing), As soon as customs clears",
         "modelAnswer": "Before submitting your port declaration, our freight forwarder verified every HS code and attached the stamped Certificate of Origin. Import customs duty has been paid, and once officers release the container, trucks will depart immediately.",
@@ -10840,9 +10890,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses \"Before + V-ing\" and \"Once + Present\" cleanly.",
+          "Zero \"Once customs will clear\" errors.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": null,
@@ -10969,55 +11019,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟢 Time Connector\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a Time Connector sentence using \"Once / As soon as + Present Simple\".",
+          "clue": "Check there is NO \"will\" after Once / As soon as."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🔵 Subjectless V-ing\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a customs rule using \"Before / After + Verb-ing\".",
+          "clue": "Verify no subject sits between Before/After and the -ing verb."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟠 Customs Key\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain HS Code, Certificate of Origin, and Customs Duty aloud.",
+          "clue": "One phrase each: classify / country / tax."
         },
         {
-          "q": "Give 1 NEOM Logistics Zone update using \"🟣 Forwarder Value\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Describe 2 jobs a freight forwarder does for exporters.",
+          "clue": "Listen for bookings, documents, or customs clearance."
         }
       ],
       "halfSentences": [
         [
-          "Choose the STEP-accurate subjectless time phrase:...",
-          "...'Before signing the BOL, check carton counts.'"
+          "As soon as customs clears cargo...",
+          "...our Riyadh trucks will depart."
         ],
         [
-          "Choose the STEP-accurate time clause: 'As soon...",
-          "...as the vessel docks, unloading will start.'"
+          "Before releasing the container...",
+          "...officers verify the exact HS Code."
         ],
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "The Certificate of Origin proves...",
+          "...the country where goods were made."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Customs duty is the border tax...",
+          "...charged on imported merchandise."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "After paying the import duty...",
+          "...the forwarder booked inland rail."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "A freight forwarder coordinates...",
+          "...carriers, paperwork, and customs."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L16 example aloud.",
-        "Find someone who knows 2 technical words from L16.",
-        "Find someone who can write a 1-line NEOM Logistics Zone update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can spot why \"Once it will dock\" is wrong.",
+        "Find someone who can make a sentence with \"Before releasing…\".",
+        "Find someone who knows what an HS Code does at customs.",
+        "Find someone who knows what a Certificate of Origin proves.",
+        "Find someone who can explain what a freight forwarder does.",
+        "Find someone who knows the difference between duty and deductible."
       ]
     },
     {
