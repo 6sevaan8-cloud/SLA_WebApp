@@ -1799,20 +1799,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:33",
-          "title": "L01 Video #1",
+          "title": "Warehouse Layout & U-Shape Flow",
           "youtubeId": "Db0GdHjDgQU"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:48",
-          "title": "L01 Video #2",
+          "title": "Present Simple vs. Present Continuous",
           "youtubeId": "GV9IFkjsQkE"
         }
       ],
       "arabicGuide": {
         "bigIdea": "في هذا الدرس نتعلم مناطق المستودع الأساسية (الاستلام Receiving، التسكين Put-Away، التخزين Storage، الالتقاط Picking، التغليف Packing) ومفردات الطبليات والرفوف والممرات ورمز الصنف (SKU).",
-        "points": []
+        "points": [
+          "خانة فعل العمل: الفاعل + الفعل المضارع (V1 / V-s) بدون am/is/are — مثال: Staff pick urgent SKUs.",
+          "خانة المكان: الفاعل + is/are + حرف الجر + المكان — مثال: Heavy pallets are on the bottom rack.",
+          "تسلسل العمليات: أولاً الاستلام (receiving)، ثم التسكين (put-away)، وأخيراً التغليف (packing).",
+          "قالب التحدث: In Zone [X], we [action verb]... لوصف وظيفة كل منطقة داخل المستودع بوضوح."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L01 — Technical Terminology & formal tone Blueprint",
@@ -1840,79 +1845,103 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear L01 sentence:",
+              "prompt": "Build a daily SKU picking sentence (no am/is/are):",
               "words": [
-                "Inspect",
+                "Staff",
+                "pick",
+                "urgent",
+                "SKUs",
                 "every",
-                "pallet",
-                "before",
-                "loading",
-                "the",
-                "truck."
+                "hour."
               ],
-              "answer": "Inspect every pallet before loading the truck."
+              "answer": "Staff pick urgent SKUs every hour."
             },
             {
-              "prompt": "Build a clear L01 sentence:",
+              "prompt": "Build a rack location sentence using \"are\":",
               "words": [
-                "Our",
-                "team",
-                "moved",
-                "twenty",
-                "boxes",
-                "to",
+                "Heavy",
+                "pallets",
+                "are",
+                "on",
+                "the",
+                "bottom",
+                "rack."
+              ],
+              "answer": "Heavy pallets are on the bottom rack."
+            },
+            {
+              "prompt": "Build a clear put-away sequence sentence:",
+              "words": [
+                "After",
+                "receiving,",
+                "workers",
+                "complete",
+                "put-away",
+                "into",
+                "racks."
+              ],
+              "answer": "After receiving, workers complete put-away into racks."
+            },
+            {
+              "prompt": "Build a zone tour sentence using \"In Zone B\":",
+              "words": [
+                "In",
                 "Zone",
-                "B."
+                "B,",
+                "we",
+                "store",
+                "fragile",
+                "electronics."
               ],
-              "answer": "Our team moved twenty boxes to Zone B."
+              "answer": "In Zone B, we store fragile electronics."
             },
             {
-              "prompt": "Build a clear L01 sentence:",
+              "prompt": "Build a forklift aisle safety sentence:",
               "words": [
-                "Please",
-                "sign",
+                "Forklifts",
+                "use",
                 "the",
-                "handover",
-                "note",
+                "wide",
+                "marked",
+                "main",
+                "aisle."
+              ],
+              "answer": "Forklifts use the wide marked main aisle."
+            },
+            {
+              "prompt": "Build an order packing sentence:",
+              "words": [
+                "Pickers",
+                "scan",
+                "each",
+                "SKU",
                 "before",
-                "leaving."
+                "carton",
+                "packing."
               ],
-              "answer": "Please sign the handover note before leaving."
-            },
-            {
-              "prompt": "Build a clear L01 sentence:",
-              "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
-                "and",
-                "delivery",
-                "date."
-              ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "Pickers scan each SKU before carton packing."
             }
           ]
         }
       },
       "aiSim": {
         "title": "L01 Warehouse Language Check",
-        "brief": "Pick the clearest technical English choice for each of the 3 warehouse tasks.",
+        "brief": "Pick the clearest technical English choice for each of the 6 warehouse tasks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Action verb slot: Pick the correct sentence for hourly SKU picking.",
             "opts": [
               "Staff are pick urgent SKUs.",
-              "Staff pick urgent SKUs.",
-              "Staff picks urgent SKUs."
+              "Staff pick urgent SKUs now.",
+              "Staff is pick urgent SKUs."
             ],
             "best": 1
           },
           {
             "label": "2. Location be-slot: Show where the heavy pallets sit inside Zone A.",
             "opts": [
-              "Heavy pallets on the rack.",
+              "Heavy pallets sits on racks.",
               "Heavy pallets is on the rack.",
               "Heavy pallets are on racks."
             ],
@@ -1926,19 +1955,46 @@ export const CURRICULUM = {
               "Packing, receiving, put-away."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Zone tour frame: Introduce Zone B clearly to a new trainee.",
+            "opts": [
+              "Zone B store fragile boxes.",
+              "In Zone B, we store items.",
+              "In Zone B, storing items."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Aisle rule: Describe daily forklift travel in the main lane.",
+            "opts": [
+              "Forklifts uses wide aisles.",
+              "Forklifts are use aisles.",
+              "Forklifts use wide aisles."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Dock check: Choose the right sentence for singular driver Ali.",
+            "opts": [
+              "Ali checks each rack label.",
+              "Ali check each rack label.",
+              "Ali are check rack labels."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! You used accurate action verbs, location be-verbs, and zone flow.",
+        "goodOutcome": "6/6 right! You used accurate action verbs, location be-verbs, and zone flow.",
         "trapNote": "Check the red box — compare action verbs, be-verbs, and the 3-step floor flow."
       },
       "liveJigsaw": {
         "title": "5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)",
-        "mission": "Resolve the live logistics scenario (5-Stage Warehouse Floor Handover Tour (Riyadh Distribution Hub)) by.",
+        "mission": "Tour Zone A and Zone B aloud together, agree on the safest dock-to-pack path, and write 3 short sentences on paper.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Riyadh Fulfillment Hub: we use 🟢 action verb.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Welcome to Zone A — first, our dock crew checks incoming pallets.",
+          "Let me repeat that rack zone and step to be sure.",
+          "Looks clear — let us write 3 short lines on paper."
         ],
         "gapSummary": "Best team plan: Walk the dock-to-pack path first, then check racks.",
         "roles": [
@@ -1956,14 +2012,14 @@ export const CURRICULUM = {
             "verifyPrompt": "Which vertical metal framework stores pallets in multiple tiers to save floor area?",
             "verifyOptions": [
               "Heavy steel storage rack",
-              "Printed buyer invoice sheet",
-              "Wooden wheel chock wedge",
-              "Digital customs duty rate"
+              "Marked pallet floor lane",
+              "Standard wooden dock pad",
+              "Barcode shelf label tag"
             ],
             "verifyAns": 0,
-            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية (الاستلام Receiving، التسكين Put-Away، التخزين Storage، الالتقاط Picking، الت",
-            "stretchTrap": "First [receiving] -> Next [put-away] -> Finally [packing] — e.g. After receiving, workers complete put-away.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية: الاستلام (Receiving)، التسكين (Put-Away)، التخزين (Storage)، الالتقاط (Picking)، والتغليف (Packing).",
+            "stretchTrap": "Why must we use \"receiving → put-away → picking → packing\" in exact order?",
+            "stretchAns": "Skipping the correct floor sequence causes lost pallets, wrong orders, and dock delays."
           },
           {
             "key": "role_b",
@@ -1978,13 +2034,13 @@ export const CURRICULUM = {
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
             "verifyPrompt": "What do warehouse staff call the clear walkway separating two rows of shelving?",
             "verifyOptions": [
-              "A sealed ocean container",
-              "A marked warehouse aisle",
-              "A signed supplier quote",
-              "A broken shrink-wrap roll"
+              "A sealed loading apron",
+              "A marked pallet aisle",
+              "A narrow packing desk",
+              "A raised dock leveler"
             ],
             "verifyAns": 1,
-            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية (الاستلام Receiving، التسكين Put-Away، التخزين Storage، الالتقاط Picking، الت",
+            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية: الاستلام (Receiving)، التسكين (Put-Away)، التخزين (Storage)، الالتقاط (Picking)، والتغليف (Packing).",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2000,13 +2056,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which initial stage accepts incoming supplier trucks and checks delivery paperwork at bays?",
             "verifyOptions": [
-              "The final parcel packing",
-              "The retail store checkout",
-              "The dock receiving stage",
-              "The annual budget audit"
+              "Order picking from bins",
+              "Carton packing at bay",
+              "Dock receiving check",
+              "Outbound van loading"
             ],
             "verifyAns": 2,
-            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية (الاستلام Receiving، التسكين Put-Away، التخزين Storage، الالتقاط Picking، الت",
+            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية: الاستلام (Receiving)، التسكين (Put-Away)، التخزين (Storage)، الالتقاط (Picking)، والتغليف (Packing).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2022,13 +2078,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
             "verifyPrompt": "During order assembly, which task retrieves specific requested items from storage bins?",
             "verifyOptions": [
-              "Truck lashing with chains",
-              "Vendor sourcing by email",
-              "Tariff coding at port",
-              "Order picking from shelves"
+              "Pallet wrap at dock",
+              "Truck seal check job",
+              "Rack beam safety fix",
+              "Order picking run"
             ],
             "verifyAns": 3,
-            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية (الاستلام Receiving، التسكين Put-Away، التخزين Storage، الالتقاط Picking، الت",
+            "arHint": "في هذا الدرس نتعلم مناطق المستودع الأساسية: الاستلام (Receiving)، التسكين (Put-Away)، التخزين (Storage)، الالتقاط (Picking)، والتغليف (Packing).",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2047,9 +2103,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word warehouse shift briefing covering: [1] receiving and put-away on racks, [2] scanning SKUs during picking, and [3] protective packing for dispatch.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Cover receiving and put-away onto storage racks.",
+          "Include scanning SKUs during order picking.",
+          "Mention protective packing and write 30–40 words."
         ],
         "keywords": "pallet & rack, marked aisle, put-away -> picking, unique SKU",
         "modelAnswer": "Every morning at our Riyadh hub, dock crews verify incoming pallets during receiving and complete put-away onto tall racks. Next, staff scan each SKU during order picking, and careful packing prepares every carton for safe dispatch.",
@@ -2057,9 +2113,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Receiving & put-away on racks included clearly.",
+          "SKU scanning during order picking included clearly.",
+          "Protective packing mentioned; 30–40 formal words."
         ]
       },
       "projectMilestone": null,
@@ -2186,55 +2242,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟢 Action Verb\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Riyadh Fulfillment Hub update using the Action Verb Slot.",
+          "clue": "Listen, repeat 1 key detail (zone/step/SKU), and ask 1 check question."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🔵 Location Be-Slot\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Riyadh Fulfillment Hub update using the Location Be-Slot.",
+          "clue": "Listen, repeat 1 key detail (zone/rack/aisle), and ask 1 check question."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟠 Process Sequence\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Give 1 Riyadh Fulfillment Hub update using Process Sequence words.",
+          "clue": "Use First / Next / Finally and confirm the exact floor order."
         },
         {
-          "q": "Give 1 Riyadh Fulfillment Hub update using \"🟣 Speaking Frame\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Describe one storage zone using \"In Zone [X], we [action verb]...\"",
+          "clue": "Listen, name the item stored there, and ask a follow-up question."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Forklifts move down the main aisle...",
+          "...to complete put-away onto high racks."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Heavy pallets are on the bottom rack...",
+          "...so staff keep upper shelves safe."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "First, dock crews finish receiving...",
+          "...before moving cartons into storage."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Order pickers scan every SKU...",
+          "...to build each customer box accurately."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "In Zone B, we store fragile electronics...",
+          "...on clearly marked padded shelves."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Protective packing prepares each carton...",
+          "...for safe outbound truck dispatch."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L01 example aloud.",
-        "Find someone who knows 2 technical words from L01.",
-        "Find someone who can write a 1-line Riyadh Fulfillment Hub update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can name all 5 warehouse steps in order.",
+        "Find someone who can say 1 Action Verb Slot sentence (no is/are).",
+        "Find someone who can say where heavy pallets sit using \"are on\".",
+        "Find someone who can explain what SKU stands for in plain English.",
+        "Find someone who can describe Zone B using \"In Zone B, we...\"",
+        "Find someone who can explain why aisles must stay completely clear."
       ]
     },
     {
