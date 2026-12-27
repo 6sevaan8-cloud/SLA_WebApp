@@ -9460,6 +9460,33 @@ export const CURRICULUM = {
               "Single sample, no review"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Fast 1-Sentence RFID Note",
+            "opts": [
+              "Build five sample tables",
+              "Split into four prompts",
+              "Run Zero-Shot direct ask"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Stop AI Inventing Blank Cells",
+            "opts": [
+              "Write UNKNOWN if blank",
+              "Let AI guess missing rows",
+              "Raise chat creativity dial"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Draft Missed SAR Cost Column",
+            "opts": [
+              "Retype 200 rows by hand",
+              "Refine prompt to add SAR",
+              "Export table without costs"
+            ],
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Skipping Chain-of-Thought on late-fee math missed the 4-hour free grace window!",
@@ -9470,9 +9497,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch 2 prompt cards on paper: [Job 1 → Few-Shot] and [Job 2 → Step-by-Step].",
         "phrases": [
-          "For an exact 3-column table every morning, use [state your specific workplace choice].",
-          "To prevent hidden math mistakes across quotes, ask AI to [state your specific workplace choice].",
-          "If the first output is too long, refine it by [state your specific workplace choice]."
+          "For an exact 3-column table every morning, use ___.",
+          "To prevent hidden math mistakes across quotes, ask AI to ___.",
+          "If the first output is too long, refine it by ___."
         ],
         "gapSummary": "Matched Few-Shot prompting to strict 3-column customs tables and Step-by-Step prompting to multi-fee carrier math.",
         "resolutionPoints": [
@@ -9520,7 +9547,7 @@ export const CURRICULUM = {
               "Chain-of-Thought ('think step by step') forces the AI to show each fee before adding the final quote.",
               "Follow-up refinement ('cut to 40 words', 'double-check SAR totals') polishes any draft fast."
             ],
-            "spokenStarter": "My card shows the smart tool: Few-Shot prompting gives 2–3 input/output examples so the AI copies your exact.",
+            "spokenStarter": "My card shows the smart tool: Few-Shot prompting gives 2–3 input/output examples so the AI copies your exact 3-column table every time.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
               "Few-Shot gives 2–3 examples to match your tag style.",
@@ -9574,48 +9601,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A clerk wants AI to pull product codes from messy emails in an exact 'SKU | Qty' line format. Which technique locks that format best?",
+          "stem": "A clerk needs the AI to pull codes from messy emails in the exact format \"SKU | Qty\". What locks that layout best?",
           "options": [
-            "Zero-shot three-word hint",
+            "Zero-shot short hint",
+            "Open brainstorming chat",
             "Few-shot sample pairs",
-            "Public chat without rules",
-            "Deleting all punctuation"
-          ],
-          "ans": 1,
-          "rationale": "Few-shot prompting gives 2–3 sample input-output pairs so the model follows the exact layout."
-        },
-        {
-          "stem": "A planner asks AI to compare three shipping carriers across transit days, customs fees, and late penalties—and keeps getting rushed math errors. What fixes this?",
-          "options": [
-            "Removing all carrier numbers",
-            "Automating duplicate steps",
-            "Adding step-by-step Chain-of-Thought",
-            "Switching to casual slang"
+            "Moving average table"
           ],
           "ans": 2,
-          "rationale": "Chain-of-Thought prompting makes the model verify each calculation step before the final pick."
+          "rationale": "Two or three sample input-output pairs show the exact layout you want the model to follow."
         },
         {
-          "stem": "Which prompt below is a clear Constraint-Based prompt for a warehouse report?",
+          "stem": "An AI rushes math when comparing three carriers across days, fees, and late penalties. What technique fixes this?",
           "options": [
-            "Tell me everything about ships",
-            "Write a fun warehouse story",
-            "Answer without reading data",
-            "100 words max, inventory only"
-          ],
-          "ans": 3,
-          "rationale": "Stating strict length (100 words) and scope (inventory only) defines constraint-based prompting."
-        },
-        {
-          "stem": "A single giant prompt asks AI to read 50 invoices, compute supplier averages, and draft 5 emails—and misses half the rules. What is the clean fix?",
-          "options": [
-            "Break into 3 sequential prompts",
-            "Remove every constraint rule",
-            "Paste raw passwords inside",
-            "Stop using AI altogether"
+            "Using Chain-of-Thought steps",
+            "Zero-shot short reply",
+            "Screen-click RPA macro",
+            "Batch ETL warehouse load"
           ],
           "ans": 0,
-          "rationale": "Breaking complex multi-step workflows into sequential sub-prompts prevents skipped instructions."
+          "rationale": "Chain-of-Thought tells the model to show each math step before choosing a carrier."
+        },
+        {
+          "stem": "Which request is a clear constraint-based prompt for a weekly depot report?",
+          "options": [
+            "Tell me about Saudi ports",
+            "Draft a broad shipping note",
+            "Guess next week port delays",
+            "Max 100 words on stock only"
+          ],
+          "ans": 3,
+          "rationale": "Setting a strict word cap and narrow topic makes a clear constraint-based prompt."
+        },
+        {
+          "stem": "One huge prompt asks AI to read 50 bills, average supplier scores, and write 5 emails, so it skips rules. How do you fix it?",
+          "options": [
+            "Remove all limit rules now",
+            "Split into 3 linked prompts",
+            "Retry the same long prompt",
+            "Drop the email summary step"
+          ],
+          "ans": 1,
+          "rationale": "Breaking a complex job into smaller ordered prompts stops the model from skipping rules."
         }
       ],
       "deliverable": {
@@ -9791,7 +9818,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–17",
         "DELIVERABLE": "Slides 18–19",
         "ARENA": "Slides 20–22"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain when to choose Zero-Shot vs. Few-Shot prompting at a logistics desk.",
+          "clue": "Zero-Shot for simple notes; Few-Shot (2–3 examples) for exact repeating tables or tags."
+        },
+        {
+          "q": "Tell a partner why Chain-of-Thought stops hidden math mistakes in carrier quotes.",
+          "clue": "Asking AI to show each step lets clerks verify fuel, customs, and late fees fast."
+        },
+        {
+          "q": "One giant prompt missed half the rules on a 50-invoice job. How do you fix it?",
+          "clue": "Task Breakdown: split into 3 smaller ordered prompts (pull → check → draft)."
+        },
+        {
+          "q": "Explain why writing \"Write UNKNOWN if blank\" stops invented shipping numbers.",
+          "clue": "Source grounding forces AI to rely only on real table values instead of guessing."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Zero-Shot prompting works best...",
+          "...for fast, simple notes with flexible format."
+        ],
+        [
+          "Few-Shot prompting uses 2–3 pairs...",
+          "...to lock exact columns and tag formats."
+        ],
+        [
+          "Chain-of-Thought reasoning asks AI...",
+          "...to show every fee step before totaling."
+        ],
+        [
+          "Task Breakdown splits giant jobs...",
+          "...into smaller ordered sub-prompts cleanly."
+        ],
+        [
+          "Strict constraint-based prompts set...",
+          "...clear word caps and narrow topic limits."
+        ],
+        [
+          "Writing UNKNOWN for blank cells...",
+          "...stops AI from inventing missing figures."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows Zero-Shot vs. Few-Shot with a table example.",
+        "Find someone who can explain Chain-of-Thought in plain English.",
+        "Find someone who knows how to fix a giant prompt that skips rules.",
+        "Find someone who can write 1 constraint-based prompt rule.",
+        "Find someone who knows why source grounding uses UNKNOWN.",
+        "Find someone who knows why clerks still check final SAR totals."
+      ]
     },
     {
       "index": 15,
