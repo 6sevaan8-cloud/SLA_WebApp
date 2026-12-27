@@ -17587,14 +17587,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:09",
-          "title": "TLT Symposium 2015 Elevator Pitch: GoAnimate Open on YouTube: youtu.be/qwPo",
+          "title": "Elevator Pitch: Career Showcase Model",
           "youtubeId": "qwPorT1bx48"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:29",
-          "title": "End With a Call To Action (Presentation Skills Technique) Open on YouTube: ",
+          "title": "End With a Call To Action (Presentation Skills)",
           "youtubeId": "XesyZ9r7NcA"
         }
       ],
@@ -17628,41 +17628,59 @@ export const CURRICULUM = {
           "prompt": "Tap the broken sentences below to reveal the exact fix:",
           "rows": [
             {
+              "label": "Check 1",
+              "text": "Port coordinators must to verify every ID badge before trucks enter the gate.",
+              "isError": true,
+              "fix": "Drop \"to\" after \"must\". Modals always take bare verb V1 ('must verify')."
+            },
+            {
               "label": "Check 2",
               "text": "This historic port, which was expanded in 2024, handles millions of containers.",
               "isError": false,
-              "fix": "Correct! \"which\" fits here."
+              "fix": "Clean non-defining relative clause + passive verb ('which was expanded')."
             },
             {
               "label": "Check 3",
               "text": "Reem worked a twelve-hour shift without a break; she must to feel exhausted right now!",
               "isError": true,
-              "fix": "Use \"must feel\" instead of \"must to feel\". Strong logical certainty from clear evidence uses modal of deduction 'must + base verb'."
+              "fix": "Use \"must feel\" instead of \"must to feel\". Strong logical certainty uses 'must + base verb'."
             },
             {
               "label": "Check 4",
               "text": "That cannot be Manager Khaled at the gate—he flew to London this morning!",
               "isError": false,
-              "fix": "Correct! \"cannot\" fits here."
-            },
-            {
-              "label": "Check 4",
-              "text": "Signposted Pitch (First / In conclusion) + Live Q&A — e.g. \"In conclusion, we are ready. Any qu",
-              "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Accurate logical deduction using 'cannot + base verb' for something impossible."
             },
             {
               "label": "Check 5",
-              "text": "Target Saudi Role + 3 Modal Duties + Profile — e.g. \"Port Clerks must verify IDs. I have studie",
+              "text": "If I am you, I would call dispatch immediately and prioritize the cold cargo.",
+              "isError": true,
+              "fix": "Use \"If I were you\" for 2nd conditional advice ('If + past, would + V1')."
+            },
+            {
+              "label": "Check 6",
+              "text": "Would you mind confirming the updated delivery slot before our panel Q&A starts?",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Polite request using 'Would you mind + Verb-ing' accurately."
+            },
+            {
+              "label": "Check 7",
+              "text": "Could you tell me when does the new coordinator onboarding training start?",
+              "isError": true,
+              "fix": "Use statement order: \"Could you tell me when the new coordinator onboarding training starts?\""
+            },
+            {
+              "label": "Check 8",
+              "text": "In conclusion, our team is ready to contribute calmly. Do you have any questions?",
+              "isError": false,
+              "fix": "Strong Slide 4 closing line that summarizes readiness and invites panel Q&A."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S30 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 showcase checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -17691,9 +17709,36 @@ export const CURRICULUM = {
               "In conclusion, ask us now."
             ],
             "best": 2
+          },
+          {
+            "label": "4. On Showcase Slide 2, which bullet fits action-verb CV style?",
+            "opts": [
+              "Sorted 40+ daily orders.",
+              "I helped sort all orders.",
+              "I was sorting the orders."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Which handover line passes the floor cleanly to Speaker 3?",
+            "opts": [
+              "Stop talking, next slide now.",
+              "Now over to Noura, Slide 3.",
+              "Skip ahead to the next page."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. How are the 20 marks for the ENG101 Project graded?",
+            "opts": [
+              "20 Theory / 0 Practical.",
+              "10 Theory / 10 Practical.",
+              "0 Theory / 20 Practical."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Ready for the live showcase.",
+        "goodOutcome": "6/6 right! Ready for the live showcase.",
         "trapNote": "Use 'must + base verb', 'If I were you, I would', and 'In conclusion' to close cleanly."
       },
       "liveJigsaw": {
@@ -17701,8 +17746,8 @@ export const CURRICULUM = {
         "mission": "Celebrate completing your live 5-minute showcase! Exchange specific praise and 1 growth takeaway in pairs.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about speaker 1 •?",
-          "Sure! At Madinah Airport Cargo, we usually use speaker 2 •.",
+          "Excuse me, could I ask about Speaker 1 • Slide 1 duties?",
+          "Sure! At Madinah Airport Cargo, Speaker 2 • Slide 2 covers CV bullets and formal email.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Share two specific compliments plus one final prep focus.",
@@ -17717,7 +17762,7 @@ export const CURRICULUM = {
               "Clue: When the 60-second chime sounds, wrap your sentence and pass the floor smoothly!",
               "Use: 2 phrases (I liked the way you, It was clear when, comfort zone)."
             ],
-            "spokenStarter": "Excuse me — Port Clerks must verify IDs. I have studied...",
+            "spokenStarter": "Congratulations! I really liked the way you spoke clearly during Q&A.",
             "verifyPrompt": "On Showcase Slide 1, what should Speaker 1 introduce clearly in the first 30 seconds?",
             "verifyOptions": [
               "Final Q&A wrap-up",
@@ -17727,8 +17772,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — العرض الحي لمشروع المادة والمقابلة التقييمية (20 درجة)",
-            "stretchTrap": "Calm Problem-Solving + Polite Request + 2nd Cond — e.g. \"Would you mind checking...? If I were you, I'd...\"",
-            "stretchAns": "Relative pronoun 'who' already acts as the subject—never add a redundant 'he' or 'she' after it!"
+            "stretchTrap": "Fix this Slide 3 advice line: \"If I am you, I check cold cargo first.\"",
+            "stretchAns": "Use 2nd conditional: \"If I were you, I would check cold cargo first.\""
           },
           {
             "key": "role_b",
@@ -17738,9 +17783,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Share what went well when stepping outside your comfort zone today, praise Partner A back, and name 1 focus for the Final Exam!",
               "Clue: Note 1 strong signpost and 1 impressive vocabulary word for each presenting team.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Name one strong moment and one Units 7–12 focus for the Final Exam."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "At first I felt nervous, yet practicing helped me speak confidently!",
             "verifyPrompt": "Which sentence helps Speaker 2 present strengths and skills cleanly on Slide 2?",
             "verifyOptions": [
               "One key skill is focus.",
@@ -17955,38 +18000,38 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 1 •\".",
-          "clue": "Answer in 2 clear sentences using \"Speaker 1 •\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 1 • Slide 1\".",
+          "clue": "Answer in 2 clear sentences about the target role and modal duties, then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 2 •\".",
-          "clue": "Answer in 2 clear sentences using \"Speaker 2 •\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 2 • Slide 2\".",
+          "clue": "Answer in 2 clear sentences about action-verb CV bullets, then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 3 •\".",
-          "clue": "Answer in 2 clear sentences using \"Speaker 3 •\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 3 • Slide 3\".",
+          "clue": "Answer in 2 clear sentences using 'If I were you, I'd...', then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 4 •\".",
-          "clue": "Answer in 2 clear sentences using \"Speaker 4 •\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Madinah Airport Cargo using \"Speaker 4 • Slide 4\".",
+          "clue": "Answer in 2 clear sentences closing with 'In conclusion,', then ask \"And you?\""
         }
       ],
       "halfSentences": [
         [
-          "Port Clerks must verify...",
-          "...IDs. I have studied."
+          "Port Clerks must verify IDs...",
+          "...before trucks enter the gate."
         ],
         [
-          "Dear Manager, I am...",
-          "...writing... Could you tell me...??"
+          "Dear Manager, I am writing...",
+          "...to apply for the coordinator role."
         ],
         [
-          "Would you mind checking...?...",
-          "...If I were you, I'd."
+          "If I were you, I would...",
+          "...check the cold cargo schedule first."
         ],
         [
-          "In conclusion, we...",
-          "...are ready. Any questions??"
+          "In conclusion, we are ready...",
+          "...— do you have any questions?"
         ],
         [
           "This historic port, which was expanded...",
@@ -17998,7 +18043,7 @@ export const CURRICULUM = {
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can say 1 sentence with \"Speaker 1 •\".",
+        "Find someone who can say 1 smooth handover line for Speaker 1 → Speaker 2.",
         "Find someone who knows 2 words from S30.",
         "Find someone who can ask a polite question about Madinah Airport Cargo.",
         "Find someone who wakes up before 6:30 AM on class days.",
