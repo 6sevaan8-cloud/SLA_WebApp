@@ -8559,8 +8559,8 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–6 (pp. 48–87)",
       "title": "Midterm Revision 2: Network, ABC Ops & Lean Tools",
-      "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
+      "standardNote": "60 min • 22 slides",
+      "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
       "era": 2,
@@ -8627,8 +8627,10 @@ export const CURRICULUM = {
         "points": [
           "1 مركزي (مخزون أقل) مقابل 3 إقليمية (أسرع توصيل).",
           "ركز الجرد الدوري على A (80% من القيمة).",
-          "الإنتاج الزائد أخطر هدر — والخطوة 5S الأصعب هي الاستدامة Sustain!"
-        ]
+          "الإنتاج الزائد أخطر هدر — والخطوة 5S الأصعب هي الاستدامة Sustain!",
+          "الجمع بين 3PL للمواسم وABC وKanban يمنحك إجابة كاملة وقوية في الاختبار النصفي."
+        ],
+        "activityTip": "اربط كل حالة عملية من الوحدات 4–6 بالأداة الصحيحة للشبكة أو المخزون أو Lean."
       },
       "stage1": {
         "blueprintTitle": "R02 Key Lesson Points",
@@ -8693,7 +8695,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "boardroom_sim",
         "title": "Midterm Dress Rehearsal — Units 4–6",
-        "brief": "Make 3 smart executive calls spanning Network, Inventory, and Lean.",
+        "brief": "Make 6 smart executive calls spanning Network, Inventory, and Lean.",
         "briefMeta": {
           "Exam": "Midterm Rev 2",
           "Units": "4–6",
@@ -8727,9 +8729,36 @@ export const CURRICULUM = {
               "Making too much stock"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Choosing 1 Central Hub vs. 3 Regional Hubs",
+            "opts": [
+              "Use one hub for pooling",
+              "Build six tiny city depots",
+              "Store slow stock near ports"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Picking the Smart Service-Level Target",
+            "opts": [
+              "Target 99.99% on every item",
+              "Aim for 97% balanced fill",
+              "Drop fill rates below 80%"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Keeping 5S Alive After Month One",
+            "opts": [
+              "Run one yearly deep clean",
+              "Clean only before VIP visits",
+              "Run daily 5S Sustain checks"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All Midterm Units 1–6 locked cleanly! Ready for Week 7 Midterm Exam.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Double-check Risk Pooling, ABC value %, and Overproduction!"
       },
       "liveJigsaw": {
@@ -8761,8 +8790,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "3PL المرن لمواسم الذروة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is flexible 3PL space safer than buying a new warehouse for Ramadan peaks?",
+            "stretchAns": "Peak demand lasts only a few weeks; 3PL avoids paying idle rent and fixed labor during quiet months."
           },
           {
             "key": "B",
@@ -8782,8 +8811,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الجرد الدوري يبقي المستودع مفتوحاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should Class A items be cycle-counted more often than Class C items?",
+            "stretchAns": "Class A holds roughly 80% of cash value, so small record errors there create huge financial losses."
           },
           {
             "key": "C",
@@ -8819,13 +8848,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Hardest S?",
             "verifyOptions": [
               "Shine",
-              "Sort",
+              "Standardize",
               "Sustain"
             ],
             "verifyAns": 2,
             "arHint": "الاستدامة أصعب خطوة في 5S.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What simple daily habit keeps 5S Sustain alive all year long?",
+            "stretchAns": "A 2-minute shift-end visual check led by the team keeps tools labeled and prevents clutter from returning."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 7 Midterm (Units 1–6 only)!",
@@ -8978,7 +9007,7 @@ export const CURRICULUM = {
           "stem": "How does cycle counting beat a full annual physical shutdown?",
           "options": [
             "Audits run once a decade",
-            "Daily operations stay open",
+            "Daily hub work stays open",
             "All bins stay fully empty",
             "Staff skip barcode scans"
           ],
@@ -9026,6 +9055,18 @@ export const CURRICULUM = {
         {
           "q": "Share your #1 favorite Lean tool and why.",
           "clue": "Give 1 real example."
+        },
+        {
+          "q": "When would you pick 1 central hub instead of 3 regional hubs in Saudi Arabia?",
+          "clue": "Use risk pooling."
+        },
+        {
+          "q": "Why should Class A items get weekly counts while Class C gets yearly counts?",
+          "clue": "Mention 80/20 value."
+        },
+        {
+          "q": "Transport vs. Motion: give one quick example of each inside a warehouse.",
+          "clue": "Cargo vs. worker."
         }
       ],
       "halfSentences": [
@@ -9036,13 +9077,31 @@ export const CURRICULUM = {
         [
           "ABC focuses frequent cycle counts...",
           "...on Class A items driving 80% of value."
+        ],
+        [
+          "One central warehouse lowers safety stock...",
+          "...through demand risk pooling across regions."
+        ],
+        [
+          "A 97% service-level target beats 99.99%...",
+          "...because extreme buffers spike holding costs fast."
+        ],
+        [
+          "Cycle counting improves stock accuracy...",
+          "...without shutting down daily shipping operations."
+        ],
+        [
+          "Killing Overproduction with Kanban pull...",
+          "...prevents excess stock, clutter, and expiry waste."
         ]
       ],
       "bingoPrompts": [
         "Define Risk Pooling.",
         "Define ABC.",
         "Name 4 wastes.",
-        "Define Kaizen."
+        "Define Kaizen.",
+        "3PL vs. Private hub.",
+        "Transport vs. Motion."
       ]
     },
     {
