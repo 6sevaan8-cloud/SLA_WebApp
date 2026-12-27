@@ -13405,14 +13405,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:26",
-          "title": "Conflict Resolution in the Workplace: 5 Strategies Open on YouTube: youtu.b",
+          "title": "Conflict Resolution in the Workplace: 5 Strategies",
           "youtubeId": "LIg8gQNuelU"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "1:54",
-          "title": "How to Handle Rude Customers Without Losing Your Cool.. Open on YouTube: yo",
+          "title": "How to Handle Rude Customers Without Losing Your Cool",
           "youtubeId": "A_jGcOe4S68"
         }
       ],
@@ -13447,40 +13447,58 @@ export const CURRICULUM = {
           "rows": [
             {
               "label": "Check 1",
-              "text": "Combining personal strengths with daily tasks you value helps create a repetitive typing error.",
+              "text": "There is seems a small mix-up with today's Dock 4 delivery.",
               "isError": true,
-              "fix": "Use \"meaningful career role\" instead of \"repetitive typing error\". A meaningful role aligns a worker's abilities and interests with purposeful work."
+              "fix": "Use \"There seems to be\" without \"is\" before \"seems\"."
             },
             {
               "label": "Check 2",
-              "text": "Would you mind + V-ing? -> Not at all! — e.g. \"Would you mind reviewing Page 2? — I don't mind ",
+              "text": "Would you mind reviewing Page 2 before lunch? — Not at all!",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct workplace rule: 'Would you mind + verb-ing?' answered warmly with 'Not at all!'."
             },
             {
               "label": "Check 3",
-              "text": "Verb + it/them + Particle (figure it out) — e.g. \"The barcode froze, yet our team figured it ou",
-              "isError": false,
-              "fix": "Correct workplace rule."
+              "text": "Would you mind to send the updated manifest to Gate 3?",
+              "isError": true,
+              "fix": "Always follow \"Would you mind\" with verb-ing: \"sending\"."
             },
             {
               "label": "Check 4",
-              "text": "If + Past Simple, S + would + Base Verb — e.g. \"If we shared one calendar, we would avoid doubl",
+              "text": "The barcode froze twice, yet our team figured it out quickly.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct workplace rule: separable verb 'figure out' splits around pronoun 'it'."
             },
             {
               "label": "Check 5",
-              "text": "There seems to be a misunderstanding about... — e.g. \"There seems to be a mix-up with today's d",
+              "text": "The schedule conflict looked tricky, yet we sorted out it fast.",
+              "isError": true,
+              "fix": "With separable \"sort out\", put \"it\" in the middle: \"sorted it out\"."
+            },
+            {
+              "label": "Check 6",
+              "text": "If we shared one calendar, we would avoid double bookings.",
               "isError": false,
-              "fix": "Correct workplace rule."
+              "fix": "Correct 2nd conditional: 'If + past simple, would + base verb'."
+            },
+            {
+              "label": "Check 7",
+              "text": "If we will swap bays now, both trucks would leave on time.",
+              "isError": true,
+              "fix": "Keep \"will/would\" out of the \"If\" clause: \"If we swapped bays now\"."
+            },
+            {
+              "label": "Check 8",
+              "text": "I understand your concern; let us check Dock 5 right away.",
+              "isError": false,
+              "fix": "Correct de-escalation: acknowledge calmly, then move straight to action."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S22 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick the 1 best answer in each of the 6 Yanbu Industrial City checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -13509,18 +13527,45 @@ export const CURRICULUM = {
               "If we would swap bays, both fit now."
             ],
             "best": 1
+          },
+          {
+            "label": "4. An upset driver arrives at Dock 4. Which opener lowers tension immediately?",
+            "opts": [
+              "There seems to be a mix-up.",
+              "You parked in the wrong bay.",
+              "Stop shouting at my desk."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Which polite request asks Huda to check Dock 5 for your cold-food cargo?",
+            "opts": [
+              "Would you mind to check Dock 5?",
+              "Would you mind checking Dock 5?",
+              "Would you mind checked Dock 5?"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. What simple safeguard stops double-booked loading bays from happening again?",
+            "opts": [
+              "Skipping all morning briefings",
+              "Hiding the delivery schedule",
+              "Sharing one digital calendar"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Smooth crisis negotiation.",
+        "goodOutcome": "6/6 right! Smooth crisis negotiation.",
         "trapNote": "Double-check: 'Not at all' accepts 'Would you mind', and 'it' sits between verb and particle."
       },
       "liveJigsaw": {
         "title": "Dispatch Crisis Hot-Seat & Prevention Pact",
-        "mission": "Two urgent pallets were booked for the same loading bay at 9:00 AM! Resolve.",
+        "mission": "Two urgent pallets share the same loading bay at 9:00 AM! Resolve it calmly and agree on a safeguard.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about de-escalation phrase?",
-          "Sure! At Yanbu Industrial City, we usually use would you mind.",
+          "Excuse me, could we use a calm de-escalation phrase for this mix-up?",
+          "Sure! At Yanbu Industrial City, we usually say 'Would you mind + V-ing?' to ask politely.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "De-escalate calmly, sort it out, and add one safeguard.",
@@ -13535,7 +13580,7 @@ export const CURRICULUM = {
               "Clue: There seems to be a slot mix-up; we'll sort it out in five minutes.",
               "Use: 2 phrases (misunderstanding, figure it out, Would you mind)."
             ],
-            "spokenStarter": "Excuse me — There seems to be a mix-up with today's delivery time.",
+            "spokenStarter": "There seems to be a slot mix-up at Bay 4 — would you mind checking Bay 5?",
             "verifyPrompt": "An upset client shouts about a missing box. Which reply de-escalates the call best?",
             "verifyOptions": [
               "Stop yelling at my desk.",
@@ -13545,8 +13590,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 3,
             "arHint": "شرح بالعربية — معمل التفاوض الهادئ في الأزمات (المرحلة الثانية للمشروع)",
-            "stretchTrap": "Verb + it/them + Particle (figure it out) — e.g. \"The barcode froze, yet our team figured it out quickly.\"",
-            "stretchAns": "A meaningful role aligns a worker's abilities and interests with purposeful work."
+            "stretchTrap": "Fix this sentence: 'The barcode froze, yet our team figured out it quickly.'",
+            "stretchAns": "Say 'figured it out' — separable verbs place 'it' between verb and particle."
           },
           {
             "key": "role_b",
@@ -13556,9 +13601,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Agree politely ('I don't mind at all!'), suggest a 2nd-Conditional fix ('If we moved..., we would...'), and propose 1 prevention safeguard!",
               "Clue: Would you mind proofreading my slides? — Not at all, happy to!",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Repeat key times and bay numbers aloud before agreeing."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "I don't mind at all! If we cleared Bay 5 first, both drivers would leave on time.",
             "verifyPrompt": "A partner asks, 'Would you mind holding Bay 2?' Which reply means 'Yes, happy to'?",
             "verifyOptions": [
               "Yes, I hate waiting.",
@@ -13777,8 +13822,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"De-Escalation Phrase\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Would You Mind\".",
-          "clue": "Answer in 2 clear sentences using \"Would You Mind\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Would You Mind + V-ing\".",
+          "clue": "Answer in 2 clear sentences using \"Would You Mind + V-ing\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Yanbu Industrial City using \"Separable Pronoun Rule\".",
