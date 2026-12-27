@@ -8894,6 +8894,33 @@ export const CURRICULUM = {
               "3 bullets + human edit"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Draft 1 Is Too Long (180w)",
+            "opts": [
+              "Send all 180 words out",
+              "Iterate: cut to 40 words",
+              "Erase facts and start over"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Copy Exact Workplace Style",
+            "opts": [
+              "Paste 2 past examples",
+              "Type two vague words",
+              "Skip audience and tone"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Match Tone & Detail Level",
+            "opts": [
+              "Hide who reads the note",
+              "Add random tax numbers",
+              "Name the target reader"
+            ],
+            "best": 2
           }
         ],
         "trapNote": "Watch out: Leaving out the real ETA made AI invent 'Arriving in 20 minutes' for a ship stuck at port!",
@@ -8904,9 +8931,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Write one complete 3-part prompt on blank paper ready to copy into any AI tool.",
         "phrases": [
-          "The vague prompt failed because it gave zero [state your specific workplace choice].",
-          "Let's set the Role as [state your specific workplace choice].",
-          "To stop the AI writing 300 words, add the Format rule [state your specific workplace choice]."
+          "The vague prompt failed because it gave zero ___.",
+          "Let's set the Role as ___.",
+          "To stop the AI writing 300 words, add the Format rule ___."
         ],
         "gapSummary": "Upgraded 'Write delay message' into a crisp Role + Context + Format prompt producing a 50-word polite update.",
         "resolutionPoints": [
@@ -9008,48 +9035,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A dispatcher types only 'Delay email' into an AI tool and gets a 300-word casual letter with wrong facts. Why?",
+          "stem": "A dispatcher types only \"Delay email\" into an AI chat and gets a long casual letter with wrong facts. Why?",
           "options": [
-            "Simple moving averages on past sales",
+            "The prompt used a role and audience",
             "The prompt lacked context and limits",
-            "The internet router ran too fast",
-            "Formal emails never use prompts"
+            "The model ran a strict ETL pipeline",
+            "The table used moving average math"
           ],
           "ans": 1,
-          "rationale": "Vague prompts without context, role, or length constraints force the AI to guess."
+          "rationale": "Without context, role, or length limits, the AI fills the gaps with guesses."
         },
         {
-          "stem": "Which addition turns a plain prompt into a Role Prompt for a logistics desk?",
+          "stem": "Which line turns a plain logistics request into a clear Role Prompt?",
           "options": [
-            "Delete every period and comma",
-            "Remove all order numbers first",
-            "Act as a port customs lead",
-            "Ignore who reads the message"
+            "Sort rows by delivery date",
+            "Load clean CSV to warehouse",
+            "Act as a Jeddah customs lead",
+            "Average sales for six months"
           ],
           "ans": 2,
-          "rationale": "Assigning a specific professional persona ('Act as a port customs lead') guides voice and focus."
+          "rationale": "Giving a clear job role (\"Act as a Jeddah customs lead\") sets the right tone and focus."
         },
         {
-          "stem": "Why should a supply chain prompt name the audience (e.g., 'for the executive board' vs. 'for truck drivers')?",
+          "stem": "Why should a supply chain prompt name the reader, like \"executive board\" or \"truck drivers\"?",
           "options": [
-            "To make outputs twice as long",
-            "To erase real SKU numbers",
-            "To slow down dashboard alerts",
-            "To match tone and detail cleanly"
+            "It runs an unattended bot",
+            "It builds a shared ledger",
+            "It aligns currency formats",
+            "It matches tone and detail"
           ],
           "ans": 3,
-          "rationale": "Defining output purpose and audience shapes length, vocabulary, and tone appropriately."
+          "rationale": "Naming the audience guides vocabulary, tone, and how much detail the AI includes."
         },
         {
-          "stem": "A planner writes a prompt with Role + Context + Format, gets a 90-word reply, and replies 'Cut to 40 words in 3 bullets.' What skill is this?",
+          "stem": "A planner gets a 90-word AI draft and replies, \"Cut to 40 words in 3 bullets.\" What skill is this?",
           "options": [
-            "Iterative refinement with constraints",
+            "Iterative prompt refinement",
             "Unsupervised data clustering",
-            "Unguided two-word zero-shot prompts",
-            "An unattended night bot"
+            "Single-pass zero-shot query",
+            "Rule-based RPA screen entry"
           ],
           "ans": 0,
-          "rationale": "Evaluating draft #1 and tightening format constraints in round #2 is iterative refinement."
+          "rationale": "Reviewing a first draft and tightening the rules in round two is iterative refinement."
         }
       ],
       "deliverable": {
@@ -9061,7 +9088,7 @@ export const CURRICULUM = {
           "My sketch shows how role and context work together.",
           "My sketch includes a clear human manager or safety check."
         ],
-        "keywords": "role, context, sku, lead time, iterat, refine",
+        "keywords": "role, context, sku, lead time, iterate, refine",
         "modelAnswer": "First, the prompt lacked a clear role, shipment context, and a strict word-count limit. Next, adding terms like SKU and lead time sharpens accuracy. Finally, iterative refinement lets the supervisor review draft one and tighten rules quickly.",
         "whyWorks": "Clear 30–40 word plain-English summary covering the right tool, benefit, and human safety check.",
         "ccq": "Check your partner's summary: plain A2–B1 English, 30–40 words, and a clear human safety check!",
@@ -9225,7 +9252,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–17",
         "DELIVERABLE": "Slides 18–19",
         "ARENA": "Slides 20–21"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Give the 3 building blocks of a clear AI prompt using a Jeddah delay example.",
+          "clue": "Role (dispatcher) + Context (2h fog delay, safe facts) + Format (50 words, 3 bullets)."
+        },
+        {
+          "q": "Draft 1 from AI is 180 words long. Give a 1-sentence Iterative Refinement prompt.",
+          "clue": "Example: \"Cut this to 40 words in 3 clear bullets and add the 4:00 PM ETA.\""
+        },
+        {
+          "q": "Explain Few-Shot Prompting in plain English with a logistics email example.",
+          "clue": "Paste 1–3 real past examples first so the AI copies your exact workplace style."
+        },
+        {
+          "q": "Why must staff keep client names and ZATCA tax IDs out of public prompts?",
+          "clue": "Never leak confidential data; share only safe order facts and review Draft 1."
+        }
+      ],
+      "halfSentences": [
+        [
+          "A clear Role persona tells AI...",
+          "...what voice and job focus to use."
+        ],
+        [
+          "Safe real Context stops AI from...",
+          "...inventing fake dates or promises."
+        ],
+        [
+          "Word caps and bullet rules are...",
+          "...Format limits that keep notes short."
+        ],
+        [
+          "Iterative refinement means you...",
+          "...check Draft 1 and tighten the rules."
+        ],
+        [
+          "Few-shot prompting gives examples...",
+          "...so AI matches your workplace style."
+        ],
+        [
+          "Before sending any AI delay note...",
+          "...a human checks order ID and tone."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can name all 3 parts of a clear AI prompt.",
+        "Find someone who can give a Role prompt example for Jeddah Port.",
+        "Find someone who knows how to shorten a 180-word draft in 1 turn.",
+        "Find someone who can explain Few-Shot Prompting simply.",
+        "Find someone who knows why naming the audience changes tone.",
+        "Find someone who knows what facts stay OUT of public prompts."
+      ]
     },
     {
       "index": 14,
