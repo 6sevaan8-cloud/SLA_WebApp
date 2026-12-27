@@ -1397,7 +1397,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 12–17) • CLOs 1.1, 3.1",
       "title": "SCM as a Core Business Enabler & The SCOR Model",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -1463,10 +1463,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "إدارة سلسلة التوريد تربط الموردين بالمصانع والمستودعات والعملاء عبر 5 عمليات أساسية في نموذج SCOR.",
         "points": [
-          "عمليات SCOR: خطط (Plan)، استقطب (Source)، اصنع (Make)، سلّم (Deliver)، أرجِع (Return).",
-          "السلسلة القوية تمنح الشركة ميزة تنافسية (سعر أقل أو سرعة أعلى).",
-          "إدارة السلسلة ليست مجرد شاحنات — بل تكامل للمال والمعلومات والبضائع."
-        ]
+          "عمليات SCOR الخمس: خطّط (Plan)، استقطب (Source)، اصنع (Make)، سلّم (Deliver)، وأرجِع (Return).",
+          "السلسلة القوية تخفض التكلفة، وترفع توفر المنتجات، وتمنح الشركة ميزة تنافسية (سلسلة مقابل سلسلة).",
+          "تتحرك 3 تدفقات معاً: البضائع للأمام، والمال للخلف، والمعلومات في الاتجاهين لمنع التأخير.",
+          "تطوير الموانئ والسكك والجمارك في رؤية 2030 يربط ثلاث قارات بسرعة عبر جدة والرياض والدمام."
+        ],
+        "activityTip": "في النشاط العملي: اربط كل مهمة سعودية بمرحلتها الصحيحة في SCOR، وتذكّر أن المعلومات تتدفق في الاتجاهين."
       },
       "stage1": {
         "blueprintTitle": "L01 Key Lesson Points",
@@ -1558,9 +1560,36 @@ export const CURRICULUM = {
               "Keep SCM separate from sales plans"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Plan vs. Source Boundary",
+            "opts": [
+              "Forecast demand; vet raw vendors.",
+              "Ship parcels; repair broken goods.",
+              "Pack yogurt; invoice retail stores."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Direction of the 3 Core Flows",
+            "opts": [
+              "Goods, cash, info all move forward.",
+              "Goods forward, cash back, info both.",
+              "Cash forward, goods back, info idle."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Vision 2030 Corridor Advantage",
+            "opts": [
+              "Close ports to block rival freight.",
+              "Use desert roads for every import.",
+              "Link three regions via fast hubs."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Aligned SCOR flows cut stockouts and unlocked faster, cheaper Saudi expansion!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Supply chains need ALL 3 flows (Goods, Cash, Info) and ALL 5 SCOR steps including Return!"
       },
       "liveJigsaw": {
@@ -1568,9 +1597,9 @@ export const CURRICULUM = {
         "mission": "Combine 4 department cards to fix which SCOR stage broke the product launch.",
         "paperGoal": "Draw Plan → Source → Make → Deliver → Return + 3 Flows.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the main breakdown happened in...",
+          "Let us compare our two clues to spot the root stage.",
+          "So our best SCOR fix connects goods, cash, and live info."
         ],
         "gapSummary": "Combine 4 department cards to fix which SCOR stage broke the product launch.",
         "roles": [
@@ -1592,8 +1621,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "نقص التنبؤ يحدث في مرحلة التخطيط PLAN.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens when Plan orders for a normal month during a +40% Ramadan spike?",
+            "stretchAns": "Stores run out of stock, losing sales and buyer trust across the chain."
           },
           {
             "key": "B",
@@ -1613,8 +1642,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "تأخر المورد في مرحلة الاستقطاب SOURCE.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is relying on a single packaging vendor risky in Source?",
+            "stretchAns": "One vendor delay halts the entire bottling line until backup supply arrives."
           },
           {
             "key": "C",
@@ -1655,8 +1684,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "إضافة مسار الإرجاع RETURN يحمي ثقة العملاء.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does ignoring Return damage a brand even when delivery is fast?",
+            "stretchAns": "Angry buyers cannot swap faulty items and post bad reviews that cut future sales."
           }
         ],
         "twist": "⚡ LIVE UPDATE: CEO realizes cash stayed stuck 60 days — Information flow synced invoicing too!",
@@ -1683,7 +1712,7 @@ export const CURRICULUM = {
           "Shows Goods, Cash, and Info arrows."
         ],
         "keywords": "SCOR, Plan, Source, Make, Deliver, Return, flow",
-        "modelAnswer": "Almarai: Plan (forecast milk demand), Source (feed & packaging), Make (bottling plant), Deliver (reefer vans to stores), Return (damaged crate/recall handling). Info flows both ways.",
+        "modelAnswer": "Almarai runs all five SCOR stages smoothly: Plan forecasts milk demand, Source buys feed and cartons, Make bottles fresh dairy, Deliver sends reefer vans to stores, and Return handles damaged crates while information flows both ways.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -1855,8 +1884,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Pick 1 Saudi brand and name its \"Source\" and \"Deliver\" steps.",
-          "clue": "Ask your partner to name \"Return\"."
+          "q": "Pick 1 Saudi brand and name its Source and Deliver steps.",
+          "clue": "Ask your partner to name its Return step."
+        },
+        {
+          "q": "Give 1 real example of Goods, Cash, and Info moving together.",
+          "clue": "Ask: 'Which way does Information flow?'"
+        },
+        {
+          "q": "Which SCOR stage causes the biggest headache at Jeddah Port?",
+          "clue": "Share 1 quick way to prevent that delay."
+        },
+        {
+          "q": "Why do companies compete 'Supply Chain vs. Supply Chain' today?",
+          "clue": "Name 1 Saudi dairy or retail example."
         }
       ],
       "halfSentences": [
@@ -1867,13 +1908,31 @@ export const CURRICULUM = {
         [
           "The 5 SCOR stages run from Plan...",
           "...through Source, Make, Deliver, and Return."
+        ],
+        [
+          "Signing vendor contracts sits in...",
+          "...the Source stage of the SCOR model."
+        ],
+        [
+          "Warranty repairs and refunds sit in...",
+          "...the Return stage (reverse logistics)."
+        ],
+        [
+          "Information flows both ways...",
+          "...to stop surprise stockouts and bullwhip swings."
+        ],
+        [
+          "Saudi Vision 2030 upgrades ports...",
+          "...to connect Asia, Europe, and Africa faster."
         ]
       ],
       "bingoPrompts": [
-        "Name all 5 SCOR stages.",
-        "Name the 3 chain flows.",
-        "Give 1 Vision 2030 hub.",
-        "Define Return step."
+        "Find someone who can name all 5 SCOR stages.",
+        "Find someone who knows the 3 core supply chain flows.",
+        "Find someone who can give 1 Vision 2030 logistics hub.",
+        "Find someone who can explain the Return stage.",
+        "Find someone who knows which way Cash flows.",
+        "Find someone who can give a real Almarai SCOR example."
       ]
     },
     {
