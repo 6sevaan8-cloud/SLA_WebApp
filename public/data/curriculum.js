@@ -13914,7 +13914,7 @@ export const CURRICULUM = {
             "opts": [
               "Raw load, 40 charts",
               "ETL, 5 KPIs, alerts",
-              "Sunday CSV + PDF"
+              "Sunday CSV exports"
             ],
             "best": 1
           },
@@ -13923,18 +13923,45 @@ export const CURRICULUM = {
             "opts": [
               "Flat Ramadan average",
               "Locked AI, no review",
-              "Signals + human edit"
+              "Signals, human edit"
             ],
             "best": 2
           },
           {
             "label": "3. Unit 12 Transformation",
             "opts": [
-              "Pilot, train, Encrypt",
-              "14-depot launch solo",
-              "AI on Excel silos"
+              "Pilot, train, encrypt",
+              "Launch 14 depots now",
+              "Keep local Excel silos"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Cold Room > 4.0°C",
+            "opts": [
+              "KPI threshold alert",
+              "Monthly PDF summary",
+              "Offline Excel sheet"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Cut Forecast Error",
+            "opts": [
+              "One flat past average",
+              "Blend ensemble models",
+              "Drop weather signals"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Legacy App + Cloud WMS",
+            "opts": [
+              "Manual retype daily",
+              "Turn off cloud APIs",
+              "Pair RPA, WMS API"
+            ],
+            "best": 2
           }
         ],
         "trapNote": "Final Tip: Transform fixes units in ETL; limit-only alerts stop fatigue; Pilots + training make rollouts succeed!",
@@ -13945,9 +13972,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Write 3 exam-ready 1-sentence answers (12–18 words each) on blank paper.",
         "phrases": [
-          "In ETL, Transform must happen before Load so [state your specific workplace choice].",
-          "For a brand-new product launch, AI forecasting beats moving averages because [state your specific workplace choice].",
-          "Real Digital Transformation needs three things working together [state your specific workplace choice]."
+          "In ETL, Transform must happen before Load so ___.",
+          "For a brand-new product launch, AI forecasting beats moving averages because ___.",
+          "Real Digital Transformation needs three things working together ___."
         ],
         "gapSummary": "Locked in Units 10–12 Final Exam mastery: clean ETL order, AI signals for new/seasonal demand, and People+Process+Tech.",
         "resolutionPoints": [
@@ -13974,7 +14001,7 @@ export const CURRICULUM = {
               "A student mixed up ETL order (put Load first), chose a moving average for a new product launch, and said buying software finishes Digital Transformation.",
               "Coach them through all three Final Exam fixes in plain A2–B1 English."
             ],
-            "spokenStarter": "My card shows our main problem: A student mixed up ETL order (put Load first), chose a moving average for a new.",
+            "spokenStarter": "My card shows our main problem: A student mixed up ETL order (put Load first) and picked a flat average for a new launch.",
             "verifyPrompt": "Quick Check — Tap your card's problem:",
             "verifyOptions": [
               "Student tested a new RPA flow on ten fake rows before launch.",
@@ -13994,7 +14021,7 @@ export const CURRICULUM = {
               "Unit 11: Simple moving averages fail on new items and spikes; Intelligent AI adds weather, holidays, and trends.",
               "Unit 12: Digital Transformation aligns Technology + People + Processes for Agility and Resilience."
             ],
-            "spokenStarter": "My card shows the smart tool: Unit 10: Always Extract → Transform (clean) → Load into Cloud → Live BI Dashboard +.",
+            "spokenStarter": "My card shows the smart tool: Unit 10 runs Extract → Transform (clean) → Load into Cloud → Live BI Dashboard + Alerts.",
             "verifyPrompt": "Quick Check — Tap your card's smart tool:",
             "verifyOptions": [
               "Unit 10: Skip Transform so mixed °F and °C hit live screens.",
@@ -14013,7 +14040,7 @@ export const CURRICULUM = {
               "Unit 10: ETL = Extract, Transform (clean °C/SAR & duplicates), Load into 5-KPI BI boards with limit-only alerts.",
               "Unit 11: Simple average for flat items; AI Forecasting blends history + Ramadan/weather/promos + human edits."
             ],
-            "spokenStarter": "My card has an important safety rule: Unit 10: ETL = Extract, Transform (clean °C/SAR & duplicates), Load into 5-KPI BI.",
+            "spokenStarter": "My card has an important safety rule: ETL cleans °C/SAR and duplicates before loading into 5-KPI BI boards.",
             "verifyPrompt": "Quick Check — Tap your card's safety rule:",
             "verifyOptions": [
               "Unit 10: Extract, Transform (°C/SAR), then Load to BI.",
@@ -14048,48 +14075,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Why do logistics analysts clean and standardize data during ETL Transform before loading into Power BI?",
+          "stem": "Why must analysts clean and match units during ETL Transform before loading Power BI?",
           "options": [
-            "To hide empty shelf warnings",
-            "So charts show accurate metrics",
-            "To increase duplicate order rows",
-            "To disable cloud data storage"
-          ],
-          "ans": 1,
-          "rationale": "Clean standardized ETL outputs guarantee BI dashboards and automated triggers act on reliable numbers."
-        },
-        {
-          "stem": "A grocery chain's 4-month moving average failed badly during a sudden heatwave and new product launch. Which upgrade fixes both?",
-          "options": [
-            "Static past averages without signals",
-            "Removing weather alerts entirely",
-            "AI forecasting with external signals",
-            "Static monthly charts after stockouts"
+            "To hide empty shelf alerts",
+            "To keep duplicate rows live",
+            "So KPIs stay true and clear",
+            "To block cloud sync feeds"
           ],
           "ans": 2,
-          "rationale": "AI intelligent forecasting incorporates external weather/market signals and complex patterns."
+          "rationale": "Clean, matched ETL data ensures BI boards and automated alerts act on trustworthy numbers."
         },
         {
-          "stem": "Why do data science teams combine multiple models using Ensemble Methods?",
+          "stem": "A grocer 4-month average failed during both a heatwave and a new item launch. Which upgrade fixes both?",
           "options": [
-            "To make predictions slower overall",
-            "To delete historical sales tables",
-            "To avoid checking test accuracy",
-            "To boost accuracy and stability"
+            "Static moving averages",
+            "Weekly manual tally log",
+            "Separate warehouse silos",
+            "AI with weather signals"
           ],
           "ans": 3,
-          "rationale": "Blending multiple base models reduces single-model errors and increases robustness."
+          "rationale": "AI forecasting brings in outside drivers like weather and launch traits to react faster."
         },
         {
-          "stem": "A 10-warehouse distributor launches new cloud AI tools across all sites on Day 1 without staff coaching, and workers return to paper. What two Unit 12 steps were skipped?",
+          "stem": "Why do forecasting teams combine several models using Ensemble methods?",
           "options": [
-            "Pilot testing and change management",
-            "Data silos and password sharing",
-            "Moving averages and paper logs",
-            "Ignoring cyber defenses completely"
+            "To drop old sales tables",
+            "To raise forecast accuracy",
+            "To slow down daily scoring",
+            "To skip accuracy checks"
+          ],
+          "ans": 1,
+          "rationale": "Blending diverse models smooths out single-model mistakes and stabilizes predictions."
+        },
+        {
+          "stem": "A firm launched cloud AI across 10 depots on Day 1 with no coaching, so staff went back to paper. What two steps were missed?",
+          "options": [
+            "Pilot and staff coaching",
+            "Data silos and shared keys",
+            "Paper logs and flat averages",
+            "Slow bots and manual typing"
           ],
           "ans": 0,
-          "rationale": "Starting with a small Pilot and supporting staff via Change Management & Training prevents rejection."
+          "rationale": "A small pilot plus change management and coaching stop rejection and shadow spreadsheets."
         }
       ],
       "deliverable": {
@@ -14265,7 +14292,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–19",
         "DELIVERABLE": "Slides 20–21",
         "ARENA": "Slides 22–24"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Say the 3 ETL steps in order and explain what breaks if you skip Transform.",
+          "clue": "Extract → Transform → Load. Skipping Transform mixes °F/°C or duplicates on live BI charts."
+        },
+        {
+          "q": "How does AI forecasting beat a 4-month moving average during Ramadan and heatwaves?",
+          "clue": "AI adds holiday calendars, weather heat, and promo signals instead of using flat past averages."
+        },
+        {
+          "q": "What are Ensemble methods and why do forecasting teams blend multiple models?",
+          "clue": "Combining several models smooths out single-model errors and raises forecast accuracy."
+        },
+        {
+          "q": "Connect a 1-depot Pilot, trained floor champions, and broken Excel silos into one rollout tip.",
+          "clue": "Test cheaply in 1 depot first, connect shared data, and coach staff before scaling to 10+ depots."
+        }
+      ],
+      "halfSentences": [
+        [
+          "In ETL, Transform cleans errors...",
+          "...before data loads into Power BI."
+        ],
+        [
+          "KPI threshold alerts ping managers...",
+          "...only when cold rooms pass 4.0°C."
+        ],
+        [
+          "Ensemble forecasting blends models...",
+          "...to raise accuracy and cut errors."
+        ],
+        [
+          "AI forecasting handles Ramadan peaks...",
+          "...using weather, holiday, and promo cues."
+        ],
+        [
+          "A legacy screen paired with cloud WMS...",
+          "...uses RPA for old UI and APIs for cloud."
+        ],
+        [
+          "Digital Transformation succeeds when...",
+          "...Technology, People, and Processes align."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows the exact order of E-T-L.",
+        "Find someone who knows what a KPI threshold alert does.",
+        "Find someone who can explain Ensemble forecasting in one line.",
+        "Find someone who knows why new launches break moving averages.",
+        "Find someone who knows why a 1-depot pilot comes before scaling.",
+        "Find someone who is ready for the Units 7–12 Final Exam!"
+      ]
     }
   ],
   "simTabLabel": "2. 100-Truck Test"
