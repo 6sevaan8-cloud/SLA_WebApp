@@ -6094,6 +6094,33 @@ export const CURRICULUM = {
               "Email one CSV each Friday"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Boolean Door Flag Value",
+            "opts": [
+              "True or False only",
+              "Full price list CSV",
+              "Twenty SKU numbers"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Timestamp Every Order",
+            "opts": [
+              "Hide slow shift delays",
+              "Delete old vendor logs",
+              "Audit exact step times"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. High-Value Order (>40k SAR)",
+            "opts": [
+              "Auto-send without review",
+              "Hold for manager sign-off",
+              "Delete high-cost order row"
+            ],
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Without a blank-cell check, an empty cell read as 0 and ordered 95,000 SAR of extra boxes!",
@@ -6104,9 +6131,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch 4 logic boxes: [1 CSV List] → [2 Loop] → [3 If/Else Rule] → [4 Human Check on Blank Row].",
         "phrases": [
-          "Checking 600 rows by hand is slow, so we use a [state your specific workplace choice].",
-          "The If/Else rule checks whether stock drops below [state your specific workplace choice].",
-          "If Row 85 has a blank field, the safe rule should [state your specific workplace choice]."
+          "Checking 600 rows by hand is slow, so we use a ___.",
+          "The If/Else rule checks whether stock drops below ___.",
+          "If Row 85 has a blank field, the safe rule should ___."
         ],
         "gapSummary": "Combined a CSV Loop + If/Else (<40) rule + blank-row exception flag so all 600 SKUs are checked safely in seconds.",
         "resolutionPoints": [
@@ -6208,48 +6235,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "A reorder rule checks: 'IF stock < 40 -> Order More; ELSE -> Sufficient'. Current stock is 32. What happens?",
+          "stem": "A rule checks: \"IF stock < 40 -> Order More; ELSE -> OK\". Current stock is 32. What happens?",
           "options": [
-            "The ELSE branch prints Sufficient",
-            "The IF branch triggers Order More",
-            "The CSV file deletes row 32",
-            "Both branches freeze the screen"
-          ],
-          "ans": 1,
-          "rationale": "Since 32 < 40 is True, the IF branch runs and triggers a reorder alert."
-        },
-        {
-          "stem": "Why do automated scripts pair a Loop with a CSV reader when checking daily warehouse inventory?",
-          "options": [
-            "To print 5,000 paper labels blindly",
-            "To turn True values into False",
-            "To scan every single row cleanly",
-            "To delete old supplier names fast"
+            "Script deletes SKU row 32",
+            "Loop skips threshold test",
+            "IF branch triggers order",
+            "ELSE branch marks OK"
           ],
           "ans": 2,
-          "rationale": "A Loop repeats the threshold check cleanly across every row of the CSV file in seconds."
+          "rationale": "Because 32 < 40 is True, the IF branch runs and sends a reorder request."
         },
         {
-          "stem": "Why does an automated warehouse workflow add a date-and-time timestamp to every finished order row?",
+          "stem": "Why do scripts pair a Loop with a CSV reader during daily warehouse stock checks?",
           "options": [
-            "To erase older supplier price tables",
-            "To store only True or False flags",
-            "To skip exception checks on blanks",
-            "To prove exact completion and delay times"
+            "To erase old vendor names",
+            "To check every row cleanly",
+            "To encrypt private tax IDs",
+            "To convert audio to charts"
           ],
-          "ans": 3,
-          "rationale": "Timestamps record the exact date and minute each order finished so teams audit delays accurately."
+          "ans": 1,
+          "rationale": "A Loop runs the exact same threshold check across every row of the CSV automatically."
         },
         {
-          "stem": "A modern carrier portal and a warehouse WMS need automatic live delay updates with zero manual clicks. What connects them?",
+          "stem": "Why does an automated workflow stamp each completed order row with a date and time?",
           "options": [
-            "A direct API live data bridge",
-            "An isolated department data silo",
-            "A single Boolean True-False switch",
-            "An unstructured driver voice memo"
+            "To store Boolean flags only",
+            "To audit exact delay times",
+            "To delete old price sheets",
+            "To skip blank-cell checks"
           ],
-          "ans": 0,
-          "rationale": "An API acts as a direct digital bridge letting two modern software apps exchange live structured updates."
+          "ans": 1,
+          "rationale": "Timestamps log when each step finished so managers can measure delays accurately."
+        },
+        {
+          "stem": "A carrier portal and a warehouse WMS exchange live delay updates with zero manual clicks. What links them?",
+          "options": [
+            "Manual email attachment",
+            "Single Boolean flag rule",
+            "Direct API data bridge",
+            "Shared local CSV folder"
+          ],
+          "ans": 2,
+          "rationale": "An API links two software apps directly so clean live updates move without manual retyping."
         }
       ],
       "deliverable": {
@@ -6429,7 +6456,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–27",
         "ARENA": "Slides 28–30"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain the difference between a Boolean flag and a CSV table.",
+          "clue": "Boolean holds strictly True or False; a CSV stores full tables of rows and prices."
+        },
+        {
+          "q": "Read this rule aloud: IF stock < 40 -> Order More; ELSE -> OK. Stock is 32.",
+          "clue": "32 < 40 is True, so the IF branch runs and triggers a reorder alert."
+        },
+        {
+          "q": "Tell a partner what happens if a script treats a BLANK stock cell as zero.",
+          "clue": "0 < min fires a false reorder and can buy huge unneeded stock automatically."
+        },
+        {
+          "q": "Why do automated workflows stamp every completed order row with date and time?",
+          "clue": "Timestamps let managers audit exact completion and delay times later."
+        }
+      ],
+      "halfSentences": [
+        [
+          "A Boolean flag stores strictly...",
+          "...True or False for rule checks."
+        ],
+        [
+          "A Loop repeats the same check...",
+          "...across all 600 CSV rows fast."
+        ],
+        [
+          "When stock drops below 40...",
+          "...the IF branch triggers a reorder."
+        ],
+        [
+          "A blank sensor cell should...",
+          "...flag a human instead of ordering."
+        ],
+        [
+          "An API links two apps directly...",
+          "...for live updates with zero retyping."
+        ],
+        [
+          "Datetime stamps on order logs...",
+          "...let teams audit exact delay times."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain True/False Boolean flags with an example.",
+        "Find someone who knows why a Loop beats checking 600 rows by hand.",
+        "Find someone who knows what happens when BLANK stock is read as 0.",
+        "Find someone who can explain what an API does between two apps.",
+        "Find someone who knows why timestamps matter in automated logs.",
+        "Find someone who knows why loops need a clear stop condition."
+      ]
     },
     {
       "index": 9,
