@@ -13090,7 +13090,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "مراجعة النهائي الثانية (الوحدتان 7 و8): تحليل SWOT وأهداف SMART، الإبداع ومخطط جانت، بناء ملف LinkedIn والتواصل المهني، العقلية النامية والمرونة، والعمل الجماعي في فرق متعددة الثقافات.",
-        "points": []
+        "points": [
+          "في تحليل SWOT: نقاط القوة (S) والضعف (W) داخلية، بينما الفرص (O) والتهديدات (T) خارجية. اربطها عبر TOWS لتحويلها إلى أهداف SMART محددة بزمن.",
+          "مخطط جانت (Gantt) يجب أن يبقى مرنًا وواضح المهام والمالكين والتبعيات؛ وإذا تأخرت خطوة، عدّل المهام المرتبطة وأبلغ الفريق فورًا.",
+          "ملف LinkedIn القوي يعتمد على المصداقية والأعمال الحقيقية والتوصيات الموثقة. المرشد (Mentor) يقدّم النصيحة، والداعم (Sponsor) يرشّحك للفرص.",
+          "العقلية النامية تجمع الجهد مع استراتيجيات جديدة وتقبّل الملاحظات. في الفرق المتنوعة، وضّح الأعراف المشتركة ورحّب بالأسئلة."
+        ],
+        "activityTip": "خطة الاختبار النهائي: 40 درجة تغطي الوحدات 5–8 فقط (غير تراكمي). اقرأ المشهد جيدًا، واستبعد خيارين ضعيفين، واكتب إجابات قصيرة واضحة."
       },
       "stage1": {
         "blueprintTitle": "R04 Key Ideas Blueprint",
@@ -13115,36 +13121,41 @@ export const CURRICULUM = {
         "lab": {
           "type": "sorter",
           "title": "Green Habit vs. Red Flag (R04)",
-          "prompt": "Sort each workplace habit into Pro Habit or Red Flag:",
+          "prompt": "Sort each Unit 7–8 career & teamwork habit into Pro Habit or Red Flag:",
           "bins": [
             "🟢 Pro Habit",
             "🔴 Red Flag"
           ],
           "items": [
             {
-              "text": "They provide trusted third-party proof of competence.",
+              "text": "Pair real SWOT strengths with Vision 2030 opportunities.",
               "bin": 0,
-              "why": "Green habit — Correct answer matches the R04 lesson rule."
+              "why": "TOWS S–O pairing turns real inner strengths into concrete growth goals."
             },
             {
-              "text": "Mentors pay salaries while sponsors grade exams.",
+              "text": "Flex dependent Gantt bars when a task slips.",
+              "bin": 0,
+              "why": "Updating dependent bars keeps team schedules honest and coordinated."
+            },
+            {
+              "text": "Pair effort with new strategies and feedback.",
+              "bin": 0,
+              "why": "True growth mindset combines steady effort with smarter methods and coaching."
+            },
+            {
+              "text": "Add fake titles or skills to your LinkedIn profile.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the R04 lesson rule."
+              "why": "Exaggerating qualifications breaks trust and destroys long-term credibility."
             },
             {
-              "text": "Learning a revised customs portal and adjusting workflows.",
-              "bin": 0,
-              "why": "Green habit — Correct answer matches the R04 lesson rule."
-            },
-            {
-              "text": "Perfectionism, blame, multitasking, and midnight worry.",
+              "text": "Block every team update until the old tool returns.",
               "bin": 1,
-              "why": "Red flag — Correct answer matches the R04 lesson rule."
+              "why": "Stubbornly resisting revised workflows slows operations and hurts morale."
             },
             {
-              "text": "True growth mindset pairs effort with new strategies.",
-              "bin": 0,
-              "why": "Green habit — Correct answer matches the R04 lesson rule."
+              "text": "Blame teammates publicly when an early pilot fails.",
+              "bin": 1,
+              "why": "Public blame kills psychological safety and stops honest learning."
             }
           ]
         }
@@ -13155,34 +13166,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
+            "label": "1. How do LinkedIn endorsements and recommendations help your brand?",
             "opts": [
-              "They provide trusted third-party proof of competence.",
-              "They allow exaggerating degrees you never earned.",
-              "They guarantee promotions without doing daily duties."
+              "They offer trusted peer proof.",
+              "They replace honest work habits.",
+              "They guarantee quick job offers."
             ],
             "best": 0
           },
           {
-            "label": "2. What is the key difference between a career mentor and a career sponsor?",
+            "label": "2. What separates a career mentor from a career sponsor?",
             "opts": [
-              "Mentors work externally while sponsors avoid meetings.",
-              "Mentors give guidance while sponsors advocate opportunities.",
-              "Mentors block transfers while sponsors enforce fines."
+              "Mentors pay staff; sponsors set shifts.",
+              "Mentors give advice; sponsors back you.",
+              "Mentors block moves; sponsors cut pay."
             ],
             "best": 1
           },
           {
-            "label": "3. Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
+            "label": "3. Which action shows true workplace flexibility?",
             "opts": [
-              "Insisting paper forms beat every new system.",
-              "Complaining for weeks whenever shift software updates.",
-              "Learning a revised customs portal."
+              "Refusing updates to old paper logs.",
+              "Ignoring software changes each week.",
+              "Learning the new portal smoothly."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. On a SWOT chart, which items are EXTERNAL factors?",
+            "opts": [
+              "Opportunities and market threats.",
+              "Personal skills and daily habits.",
+              "Core strengths and skill gaps."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. When a Gantt task slips, what must the lead update?",
+            "opts": [
+              "Delete owner names from the chart.",
+              "Shift linked bars and inform teams.",
+              "Hide delays with ninety daily rows."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Which behavior builds a strong growth mindset after failure?",
+            "opts": [
+              "Blaming tools for every missed target.",
+              "Quitting early to protect your pride.",
+              "Adjusting strategy using clear advice."
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -13190,9 +13228,9 @@ export const CURRICULUM = {
         "mission": "Course Finale 2-Minute Mock Interview & Final Readiness Relay (Units 5–8)!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "I hear your point — let's check the facts calmly.",
-          "What is the most urgent step we should do first?",
-          "Let's agree on 1 fair plan for the whole team."
+          "I pair SWOT strengths with clear SMART goals and due dates.",
+          "When a Gantt task slips, I flex linked bars and tell the team.",
+          "I welcome feedback, learn new tools, and respect diverse views."
         ],
         "gapSummary": "Best team plan: Link SWOT, SMART, and growth.",
         "roles": [
@@ -13209,13 +13247,13 @@ export const CURRICULUM = {
             "spokenStarter": "Tell me how you stay calm when deadlines and tools change.",
             "verifyPrompt": "On LinkedIn, how do peer skill endorsements and written supervisor recommendations help your self-brand?",
             "verifyOptions": [
-              "They allow exaggerating degrees you never earned.",
-              "They guarantee promotions without doing daily duties.",
-              "They replace honest work ethics inside real jobs.",
-              "They provide trusted third-party proof of competence."
+              "They let you invent missing job titles.",
+              "They guarantee raises without hard work.",
+              "They replace real ethics on busy shifts.",
+              "They offer trusted peer proof of skills."
             ],
             "verifyAns": 3,
-            "arHint": "مراجعة النهائي الثانية (الوحدتان 7 و8): تحليل SWOT وأهداف SMART، الإبداع ومخطط جانت، بناء ملف LinkedIn والتواصل المهني، ",
+            "arHint": "توصيات LinkedIn الموثقة تقدّم دليلاً حقيقياً من طرف ثالث على كفاءتك وتبني سمعة مهنية صادقة.",
             "stretchTrap": "What mistake happens if teams skip Final Revision 2: SWOT/SMART, Gantt, LinkedIn, Growth Mindset & Diversity?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -13232,13 +13270,13 @@ export const CURRICULUM = {
             "spokenStarter": "I use clear task boxes, set evening limits, and stay open.",
             "verifyPrompt": "What is the key difference between a career mentor and a career sponsor?",
             "verifyOptions": [
-              "Mentors work externally while sponsors avoid meetings.",
-              "Mentors block transfers while sponsors enforce fines.",
-              "Mentors give guidance while sponsors advocate opportunities.",
-              "Mentors pay salaries while sponsors grade exams."
+              "Mentors pay wages; sponsors grade tests.",
+              "Mentors run payroll; sponsors set rules.",
+              "Mentors guide you; sponsors back moves.",
+              "Mentors block growth; sponsors cut pay."
             ],
             "verifyAns": 2,
-            "arHint": "مراجعة النهائي الثانية (الوحدتان 7 و8): تحليل SWOT وأهداف SMART، الإبداع ومخطط جانت، بناء ملف LinkedIn والتواصل المهني، ",
+            "arHint": "المرشد (Mentor) يوجّهك بالنصيحة لتطوير مهاراتك، بينما الداعم (Sponsor) يرشّحك لفرص الترقية.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -13255,13 +13293,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Which action best illustrates workplace flexibility rather than stubborn routine attachment?",
             "verifyOptions": [
-              "Insisting paper forms beat every new system.",
-              "Complaining for weeks whenever shift software updates.",
-              "Learning a revised customs portal and adjusting workflows.",
-              "Waiting for peers to handle digital orders."
+              "Learning the new portal smoothly.",
+              "Refusing updates to daily tools.",
+              "Clinging to paper logs each shift.",
+              "Waiting for peers to run updates."
             ],
-            "verifyAns": 2,
-            "arHint": "مراجعة النهائي الثانية (الوحدتان 7 و8): تحليل SWOT وأهداف SMART، الإبداع ومخطط جانت، بناء ملف LinkedIn والتواصل المهني، ",
+            "verifyAns": 0,
+            "arHint": "المرونة المهنية تعني تعلّم الأنظمة الجديدة وتعديل أسلوب العمل بدلاً من التمسك بالروتين القديم.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -13278,13 +13316,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Which personal factors work together to strengthen an employee's bounce-back skill during prolonged organizational change?",
             "verifyOptions": [
-              "Cynicism, avoidance, fixed beliefs, and solo silence.",
-              "Emotional regulation, purpose, problem-solving, and support networks.",
-              "Perfectionism, blame, multitasking, and midnight worry.",
-              "Isolation, rumination, skipped sleep, and rigid habits."
+              "Silence, blame, pride, and fixed views.",
+              "Calm focus, purpose, and peer support.",
+              "Worry, delay, tension, and poor sleep.",
+              "Avoidance, haste, anger, and solo work."
             ],
             "verifyAns": 1,
-            "arHint": "مراجعة النهائي الثانية (الوحدتان 7 و8): تحليل SWOT وأهداف SMART، الإبداع ومخطط جانت، بناء ملف LinkedIn والتواصل المهني، ",
+            "arHint": "المتانة النفسية (القدرة على التعافي) تقوى بالهدوء العاطفي والهدف الواضح وحل المشكلات ودعم الفريق.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -13348,19 +13386,19 @@ export const CURRICULUM = {
         "prompt": "You join a mixed-culture Saudi logistics project launching a new digital tracking platform under tight deadlines. Write a 30–40 word success plan covering: (1) Eisenhower/Pomodoro focus & stress boundaries, (2) flexible Gantt dependencies, and (3) growth-mindset flexibility & cultural mapping.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Eisenhower / Pomodoro focus + evening boundaries",
+          "2. Flexible Gantt milestones & task dependencies",
+          "3. Growth-mindset agility + inclusive cultural mapping"
         ],
-        "keywords": "Eisenhower + Pomodoros..., Growth-mindset flexibility..., Evidence SWOT -> SMART..., Flexible Gantt + authentic LinkedIn...",
+        "keywords": "Eisenhower, Gantt, growth mindset, cultural mapping",
         "modelAnswer": "Prioritize daily tasks with the Eisenhower Matrix inside muted Pomodoro blocks while protecting evening stress boundaries. Track milestones and dependencies on a flexible Gantt chart. Finally, embrace digital learning with a growth mindset and run inclusive cultural mapping.",
         "whyWorks": "Full-mark 38-word workplace memo hitting all 3 behavioral checkpoints.",
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I include Eisenhower / Pomodoro focus and evening boundaries?",
+          "Did I explain flexible Gantt milestones and dependencies?",
+          "Did I add growth-mindset agility and cultural mapping in 30–40 words?"
         ]
       },
       "projectMilestone": null,
@@ -13396,7 +13434,7 @@ export const CURRICULUM = {
             "Extra choice hides task errors.",
             "Loose rules drop quality checks.",
             "Solo work replaces team skills.",
-            "Freedom feeds inner creative drive."
+            "Freedom fuels creative drive."
           ],
           "ans": 3,
           "rationale": "Clear goals paired with method freedom protect focus while feeding curiosity and ownership."
@@ -13420,7 +13458,7 @@ export const CURRICULUM = {
             "Both roles handle payroll checks.",
             "Advice hides flaws; sponsors drop.",
             "Both roles replace CPD study.",
-            "Advice builds skill; sponsors push."
+            "Mentors guide; sponsors push."
           ],
           "ans": 3,
           "rationale": "Mentors sharpen your skills privately, while sponsors put your name forward for high-impact roles."
@@ -13429,7 +13467,7 @@ export const CURRICULUM = {
           "id": "R04_Q6",
           "q": "When a mixed-culture NEOM team shifts to a new safety app, which leader move models adaptability plus inclusion?",
           "options": [
-            "Clarify norms and welcome doubts.",
+            "Set norms and welcome doubts.",
             "Force fast clicks with no guide.",
             "Keep cliques on old paper forms.",
             "Mock quiet questions on terms."
@@ -13475,43 +13513,51 @@ export const CURRICULUM = {
           "clue": "Listen without interrupting, then say 1 positive comment!"
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Name 1 Strength and 1 Opportunity from your own career SWOT.",
+          "clue": "Link them into 1 short SMART goal for the next 8 weeks."
         },
         {
-          "q": "Act out a quick 20s Yanbu Client Desk problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a quick 20s Yanbu Client Desk delay with your partner.",
+          "clue": "Stay polite, shift the Gantt plan, and confirm 1 clear update."
         },
         {
-          "q": "Share 1 habit from Final Revision 2: SWOT/SMART, Gantt, you want to practice this week.",
+          "q": "Share 1 habit from R04 (SWOT, Gantt, LinkedIn, or Growth Mindset) you will practice this week.",
           "clue": "Ask: 'How will you remember to do that?'"
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "SWOT Strengths and Weaknesses are...",
+          "...internal factors you can directly manage."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "SWOT Opportunities and Threats are...",
+          "...external factors in the wider market."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "When a Gantt task slips three days...",
+          "...flex dependent bars and inform the team."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A mentor gives private advice...",
+          "...while a sponsor advocates your promotion."
+        ],
+        [
+          "A real growth mindset combines...",
+          "...steady effort with new strategies and feedback."
+        ],
+        [
+          "Before the Week 13 Final Exam...",
+          "...review Units 5–8 only and practice calmly."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from R04.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name the 4 parts of SWOT.",
+        "Find someone who has used a Gantt chart or timeline.",
+        "Find someone who can explain Mentor vs. Sponsor.",
+        "Find someone who updated a LinkedIn profile or CV.",
+        "Find someone who learned a hard new app with patience.",
+        "Find someone who knows the Final Exam covers Units 5–8."
       ]
     }
   ]
