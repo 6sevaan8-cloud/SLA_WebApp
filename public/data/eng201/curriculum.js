@@ -10059,20 +10059,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:14",
-          "title": "L15 Video #1",
+          "title": "International Trade, Quotas & FTAs",
           "youtubeId": "sLLzJria-P8"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:36",
-          "title": "L15 Video #2",
+          "title": "Packing List vs. Commercial Invoice Explained",
           "youtubeId": "yijRI9eJPIM"
         }
       ],
       "arabicGuide": {
         "bigIdea": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالثة من المشروع.",
-        "points": []
+        "points": [
+          "أفعال الاستيراد (IN): bring in [بضاعة] FROM [بلد المنشأ] أو buy FROM [مورد].",
+          "أفعال التصدير (OUT): send out [بضاعة] TO [سوق] أو sell TO [مشترٍ].",
+          "حواجز التجارة: Quota (حصة/سقف كمية)، Embargo (حظر كامل)، FTA (اتفاقية تجارة حرة).",
+          "الوزن والمستندات: قائمة التعبئة Packing List تظهر الوزن الإجمالي (Gross Weight) بدون أسعار."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L15 — Technical Terminology & formal tone Blueprint",
@@ -10100,57 +10105,83 @@ export const CURRICULUM = {
           "prompt": "Tap the word tiles in exact order:",
           "items": [
             {
-              "prompt": "Build a clear L15 sentence:",
+              "prompt": "State an import flow from Norway:",
               "words": [
-                "Inspect",
-                "every",
-                "pallet",
-                "before",
-                "loading",
-                "the",
-                "truck."
+                "Retailers",
+                "bring",
+                "in",
+                "fresh",
+                "salmon",
+                "from",
+                "Norway."
               ],
-              "answer": "Inspect every pallet before loading the truck."
+              "answer": "Retailers bring in fresh salmon from Norway."
             },
             {
-              "prompt": "Build a clear L15 sentence:",
+              "prompt": "State an export flow to global buyers:",
               "words": [
-                "Our",
-                "team",
-                "moved",
-                "twenty",
-                "boxes",
+                "Saudi",
+                "plants",
+                "send",
+                "out",
+                "polymers",
                 "to",
-                "Zone",
-                "B."
+                "thirty",
+                "countries."
               ],
-              "answer": "Our team moved twenty boxes to Zone B."
+              "answer": "Saudi plants send out polymers to thirty countries."
             },
             {
-              "prompt": "Build a clear L15 sentence:",
+              "prompt": "Contrast an embargo with a quota:",
               "words": [
-                "Please",
-                "sign",
-                "the",
-                "handover",
-                "note",
-                "before",
-                "leaving."
+                "An",
+                "embargo",
+                "bans",
+                "trade",
+                "completely",
+                "without",
+                "limits."
               ],
-              "answer": "Please sign the handover note before leaving."
+              "answer": "An embargo bans trade completely without limits."
             },
             {
-              "prompt": "Build a clear L15 sentence:",
+              "prompt": "Define Gross Weight on a Packing List:",
               "words": [
-                "Check",
-                "the",
-                "invoice",
-                "number",
+                "Gross",
+                "weight",
+                "includes",
+                "both",
+                "product",
                 "and",
-                "delivery",
-                "date."
+                "packaging."
               ],
-              "answer": "Check the invoice number and delivery date."
+              "answer": "Gross weight includes both product and packaging."
+            },
+            {
+              "prompt": "Match Packing List vs. Invoice:",
+              "words": [
+                "Commercial",
+                "Invoices",
+                "always",
+                "show",
+                "unit",
+                "selling",
+                "prices."
+              ],
+              "answer": "Commercial Invoices always show unit selling prices."
+            },
+            {
+              "prompt": "Explain a Free Trade Agreement (FTA):",
+              "words": [
+                "FTAs",
+                "lower",
+                "customs",
+                "barriers",
+                "between",
+                "partner",
+                "nations."
+              ],
+              "answer": "FTAs lower customs barriers between partner nations."
             }
           ]
         }
@@ -10164,8 +10195,8 @@ export const CURRICULUM = {
             "label": "1. Import verb (IN): Complete 'Local stores ___ fresh salmon ___ Norway.'",
             "opts": [
               "send out / to",
-              "bring in / from",
-              "export / to"
+              "bring in from",
+              "export out to"
             ],
             "best": 1
           },
@@ -10173,32 +10204,59 @@ export const CURRICULUM = {
             "label": "2. Trade barrier trio: Which rule puts a strict volume cap on imports?",
             "opts": [
               "A total trade embargo",
-              "A free trade treaty",
-              "A strict import quota"
+              "A free trade treaty.",
+              "Strict import quotas"
             ],
             "best": 2
           },
           {
             "label": "3. Weight & doc match: Which document lists gross weight without prices?",
             "opts": [
-              "Packing List (PL) sheet",
-              "Commercial Invoice sheet",
-              "Purchase Order (PO) form"
+              "Packing List (PL) doc",
+              "Commercial Invoice doc",
+              "Purchase Order (PO)."
             ],
             "best": 0
+          },
+          {
+            "label": "4. Export verb (OUT): Complete 'Plants ___ polymers ___ Asia.'",
+            "opts": [
+              "send out / to",
+              "buy in / from",
+              "bring / from."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Total ban: Which trade rule prohibits all commerce with a nation?",
+            "opts": [
+              "An import volume quota",
+              "A total trade embargo",
+              "A regional FTA treaty"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Gross weight: What equals product weight plus cartons and pallets?",
+            "opts": [
+              "Unpacked net weight",
+              "Tariff duty percent",
+              "Total gross weight."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You nailed bring in/send out, quota/embargo/FTA, and doc roles.",
+        "goodOutcome": "6/6 right! You nailed bring in/send out, quota/embargo/FTA, and doc roles.",
         "trapNote": "Check the red box — Packing List = weights/count; Invoice = unit prices."
       },
       "liveJigsaw": {
         "title": "Spotting & Fixing a Packing List vs. Commercial Invoice Mismatch",
-        "mission": "Resolve the live logistics scenario (Live Export Desk Audit: Spotting & Fixing a Packing.",
+        "mission": "Contrast import/export trade flows, fix 2 Packing List vs. Commercial Invoice errors, and verify Gross vs. Net Weight.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Yanbu Industrial Port: we use 🟢 import verbs.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Our hub brings in raw materials and sends out finished goods.",
+          "The Packing List shows gross weight, not unit selling prices.",
+          "Once both documents match our permit, we can clear export."
         ],
         "gapSummary": "Best team plan: Match gross weight and price docs, then clear export.",
         "roles": [
@@ -10213,17 +10271,17 @@ export const CURRICULUM = {
               "Required Starter: \"Our hub brings in raw materials from... and sends out finished goods to...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "What economic figure compares a country's total export value against total import value?",
+            "verifyPrompt": "What economic figure compares total export value against total import value?",
             "verifyOptions": [
-              "Daily warehouse cycle count",
-              "Single trailer axle load",
-              "Monthly software license fee",
-              "National balance of trade"
+              "Daily cycle count sum.",
+              "Single axle load limit",
+              "Monthly software fee.",
+              "National trade balance"
             ],
             "verifyAns": 3,
-            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالث",
-            "stretchTrap": "Quota = Limit • Embargo = Total Ban • FTA = Lower Barriers — e.g. An embargo bans trade completely, whereas a quota caps volume.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالثة من المشروع.",
+            "stretchTrap": "Why must customs officers check BOTH the Packing List and Commercial Invoice?",
+            "stretchAns": "Packing Lists verify physical weights and counts; Invoices confirm value for customs duties."
           },
           {
             "key": "role_b",
@@ -10236,15 +10294,15 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for checking! Remember that Gross Weight must include...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Which international treaty lowers tariffs and simplifies border trade between partner countries?",
+            "verifyPrompt": "Which international treaty lowers tariffs between partner countries?",
             "verifyOptions": [
-              "A strict trade embargo",
-              "A damaged cargo claim",
-              "A Free Trade Agreement",
-              "A warehouse visitor log"
+              "Strict trade embargo",
+              "Cargo damage claim.",
+              "Free Trade Agreement",
+              "Annual import quota."
             ],
             "verifyAns": 2,
-            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالث",
+            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالثة من المشروع.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -10258,15 +10316,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "What general term covers tariffs, quotas, and restrictions slowing cross-border commerce?",
+            "verifyPrompt": "What term covers tariffs, quotas, and bans slowing cross-border trade?",
             "verifyOptions": [
-              "Autonomous mobile floor robots",
-              "Government international trade barriers",
-              "Cloud software hosting tools",
-              "Internal aisle safety mirrors"
+              "Global tariff rates",
+              "Trade barrier rules",
+              "Packing weight logs",
+              "Export carrier bids"
             ],
             "verifyAns": 1,
-            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالث",
+            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالثة من المشروع.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -10280,15 +10338,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "What official government permission is required before importing restricted medical chemicals?",
+            "verifyPrompt": "What permission is required before importing restricted lab chemicals?",
             "verifyOptions": [
-              "Approved import licensing permit",
-              "Informal driver phone text",
-              "Standard wooden pallet tag",
-              "Monthly cafeteria meal card"
+              "Import permit license",
+              "Outbound packing list",
+              "Sales quote estimate",
+              "Signed delivery note"
             ],
             "verifyAns": 0,
-            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالث",
+            "arHint": "ندخل التجارة الدولية: أفعال الاستيراد والتصدير، قائمة التعبئة (Packing List)، ومستندات التجارة العالمية + المرحلة الثالثة من المشروع.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -10307,9 +10365,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word international trade summary for a Saudi food company covering: [1] bringing in raw ingredients from partner nations under an FTA, [2] sending out packaged foods to global buyers, and [3] matching every Packing List gross weight with the Commercial Invoice.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Mention bringing in raw ingredients under an FTA.",
+          "Mention sending out packaged goods to global buyers.",
+          "Match Packing List gross weight with Commercial Invoice (30–40w)."
         ],
         "keywords": "bring in from / send out to, Packing List vs. Invoice, Gross vs. Net Weight, quota & FTA",
         "modelAnswer": "Under regional Free Trade Agreements, our company brings in raw spices from partner farms with lower barriers. Our factories then send out packaged foods to global grocers, ensuring every Packing List gross weight matches the Commercial Invoice.",
@@ -10317,9 +10375,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses \"bring in from\" and \"send out to\" accurately.",
+          "Separates Packing List (weight) from Invoice (price).",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": {
@@ -10450,55 +10508,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟢 Import Verbs\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say an Import sentence using \"bring in / buy FROM [country]\".",
+          "clue": "Check preposition is FROM (never TO)."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🔵 Export Verbs\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say an Export sentence using \"send out / sell TO [market]\".",
+          "clue": "Check preposition is TO (never FROM)."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟠 Trade Barrier\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Contrast Quota, Embargo, and FTA in two short sentences.",
+          "clue": "Quota = limit, Embargo = total ban, FTA = lower barriers."
         },
         {
-          "q": "Give 1 Yanbu Industrial Port update using \"🟣 Weight &\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Explain Packing List vs. Commercial Invoice aloud.",
+          "clue": "Packing List = counts & gross weight; Invoice = prices."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Saudi supermarkets bring in...",
+          "...fresh salmon from Norway."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Petrochemical plants send out...",
+          "...polymers to thirty global markets."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "An import quota caps volume...",
+          "...whereas an embargo bans all trade."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Free Trade Agreements lower...",
+          "...tariffs between partner nations."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Gross weight always includes...",
+          "...the product plus cartons and pallets."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Packing Lists show weights...",
+          "...while Commercial Invoices show prices."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L15 example aloud.",
-        "Find someone who knows 2 technical words from L15.",
-        "Find someone who can write a 1-line Yanbu Industrial Port update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can contrast \"import from\" and \"export to\" aloud.",
+        "Find someone who knows the difference between quota and embargo.",
+        "Find someone who can explain Gross Weight vs. Net Weight.",
+        "Find someone who knows what an FTA does for border tariffs.",
+        "Find someone who can name what a Packing List leaves out.",
+        "Find someone who knows why restricted chemicals need an import license."
       ]
     },
     {
