@@ -1977,7 +1977,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قاعدة السبع C (واضح، موجز، محدد بالأرقام، صحيح، مترابط، كامل، مهذّب) تمنع الأخطاء المكلفة في الموانئ والمستودعات.",
-        "points": []
+        "points": [
+          "حلقة التواصل الخماسية: المرسل يرمّز الفكرة (Encoding)، ثم تنتقل عبر القناة، ويفكّ المستقبل معناها (Decoding)، ويؤكدها بالتغذية الراجعة.",
+          "قائمة السبع C العملية: واضح، موجز، محدد بالأرقام، صحيح، مترابط، كامل، ومهذّب تمنع المكالمات الإضافية والأخطاء.",
+          "الحقائق الدقيقة مقابل الكلمات المبهمة: استبدل كلمات مثل (قريبًا) أو (الأمور جيدة) بأعداد ومواقع ومواعيد واضحة.",
+          "الترابط وملاءمة الجمهور: ابدأ بالنقطة الأساسية ورتّب المعلومات حسب مستوى المستمع لتوفير الوقت وحماية الدقة."
+        ],
+        "activityTip": "في التسليم بين الورديات: اذكر العدد والموقع والوقت، ثم اطلب من زميلك إعادة الأرقام لتأكيد الفهم."
       },
       "stage1": {
         "blueprintTitle": "L01 Key Ideas Blueprint",
@@ -2055,44 +2061,71 @@ export const CURRICULUM = {
           {
             "label": "1. Who starts a workplace message by turning an idea into spoken or written words?",
             "opts": [
-              "The sender turns an idea into words.",
-              "The receiver reads the words and tone.",
-              "The channel carries the message to staff."
+              "The sender encodes the idea",
+              "The receiver reads the tone",
+              "The channel sends the signal"
             ],
             "best": 0
           },
           {
-            "label": "2. What step does a receiver perform when interpreting the words and tone of an incoming email?",
+            "label": "2. What step does a receiver perform when interpreting the words and tone of an email?",
             "opts": [
-              "Sending a reply back to the team lead.",
-              "Reading meaning from the words and.",
-              "Choosing the best tool for the message."
+              "Sending quick shift replies",
+              "Decoding words into meaning",
+              "Picking fast team channels"
             ],
             "best": 1
           },
           {
-            "label": "3. A dispatch note lists dates, gate numbers, and driver names so nobody has to email back for missing details. Which Seven Cs trait is shown?",
+            "label": "3. A dispatch note lists dates, gate numbers, and driver names so nobody asks for missing facts. Which C is this?",
             "opts": [
-              "Avoidance by skipping tough delivery time facts.",
-              "Dominance by forcing silent compliance from staff.",
-              "Completeness by giving every required action."
+              "Avoidance of tough timing",
+              "Courtesy in warm greetings",
+              "Completeness of key facts"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Replacing 'handle those urgent boxes soon' with 'move 4 medical boxes to Bay 5 by 09:30' shows which C?",
+            "opts": [
+              "Concreteness with exact data",
+              "Conciseness with fewer lines",
+              "Consideration for shift mood"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. After hearing a handover, the incoming lead repeats '120 pallets ready, 4 boxes at Bay 5.' Which loop step is this?",
+            "opts": [
+              "Channel noise blocking data",
+              "Feedback confirming receipt",
+              "Encoding fresh shift policy"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A supervisor trims a 3-page memo into 3 crisp bullet lines without losing any key detail. Which C improved?",
+            "opts": [
+              "Courtesy with polite praise",
+              "Correctness with checked IDs",
+              "Conciseness with crisp lines"
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
         "title": "Decoder Studio: Hidden-Agenda Negotiation (L01)",
-        "mission": "08:00 AM Shift Handover at Riyadh Dry Port — upgrading a messy note into.",
+        "mission": "08:00 AM Shift Handover at Riyadh Dry Port — upgrading a messy note into a clear 7 C's handover with feedback confirmation.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "I hear your point — let's check the facts calmly.",
           "What is the most urgent step we should do first?",
           "Let's agree on 1 fair plan for the whole team."
         ],
-        "gapSummary": "Best team plan: Send clear facts and check.",
+        "gapSummary": "Best team plan: Send clear 7 C's facts (counts, bay, deadline) and confirm feedback.",
         "roles": [
           {
             "key": "role_a",
@@ -2113,7 +2146,7 @@ export const CURRICULUM = {
               "The feedback checks if staff understood."
             ],
             "verifyAns": 2,
-            "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
+            "arHint": "ابدأ بتحية مهذّبة واذكر الأرقام الدقيقة: 120 منصة جاهزة و4 صناديق مبردة عند الرصيف 5 الساعة 09:30.",
             "stretchTrap": "What mistake happens if teams skip The Communication Loop & The 7 C's in Action?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -2136,7 +2169,7 @@ export const CURRICULUM = {
               "Turning a new idea into clear words."
             ],
             "verifyAns": 0,
-            "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
+            "arHint": "استمع بتركيز ثم أعد الأرقام واسم الرصيف لتأكيد الفهم، واطرح سؤالًا توضيحيًا واحدًا.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -2159,7 +2192,7 @@ export const CURRICULUM = {
               "Correct: checks names and times twice."
             ],
             "verifyAns": 0,
-            "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
+            "arHint": "تأكد من استخدام زميلك لإحدى قواعد السبع C وصحّح أي عبارة غامضة بلطف.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -2182,7 +2215,7 @@ export const CURRICULUM = {
               "Procrastination through slow replies and late drafts."
             ],
             "verifyAns": 1,
-            "arHint": "التواصل الفعّال يبدأ بمرسل يختار كلمات واضحة وأرقاماً دقيقة، ثم ينتقل عبر قناة مناسبة وينتهي بتغذية راجعة تؤكد الفهم. قا",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب 3 جمل متفق عليها واضحة ومحددة على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -2246,9 +2279,9 @@ export const CURRICULUM = {
         "prompt": "A junior coordinator sends a rude, confusing email without dates asking warehouse staff to 'fix broken returns somehow.' Write a 30–40 word coaching rewrite plan covering: (1) Politeness, (2) Exact facts and Completeness, and (3) Feedback confirmation.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Polite respectful opening",
+          "Concrete numbers & complete deadline/bay",
+          "Requests confirming feedback reply"
         ],
         "keywords": "Specifically..., To confirm..., By 09:30 AM..., Thank you for...",
         "modelAnswer": "Open politely by thanking the warehouse crew for handling peak shipments. State the exact count of damaged return boxes, the storage bay, and a clear 3:00 PM deadline. Finally, ask the supervisor to reply confirming the plan.",
@@ -2256,9 +2289,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Polite respectful opening",
+          "Concrete numbers & complete deadline/bay",
+          "Requests confirming feedback reply"
         ]
       },
       "projectMilestone": null,
@@ -2369,47 +2402,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Fix this vague note for your partner: 'Handle those urgent boxes soon.'",
+          "clue": "Add an exact count, a bay number, and a clock deadline."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Explain the difference between Encoding and Decoding using a radio call example.",
+          "clue": "Say who puts the idea into words and who interprets it."
         },
         {
-          "q": "Act out a quick 20s Jeddah Dock Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Act out a 20-second Jeddah Dock handover with 1 feedback confirmation line.",
+          "clue": "Repeat the numbers and bay back before saying 'Confirmed.'"
         },
         {
-          "q": "Share 1 habit from The Communication Loop & The you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Which of the 7 C's is hardest for you during busy shifts — Conciseness or Concreteness?",
+          "clue": "Tell your partner 1 quick habit to improve it this week."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "The sender starts the communication loop...",
+          "...by encoding an idea into clear words."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Feedback completes the shift handover...",
+          "...when the receiver repeats key facts back."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "To make a message Concrete, always replace...",
+          "...vague words like 'soon' with exact times."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "A Complete dispatch email includes every...",
+          "...bay, count, owner, and deadline needed."
+        ],
+        [
+          "Conciseness respects busy shift teams by...",
+          "...keeping messages brief with bullet points."
+        ],
+        [
+          "Courtesy and Correctness build trust via...",
+          "...a polite tone and checked numbers."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L01.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name the 5 parts of the Communication Loop.",
+        "Find someone who can name at least 4 of the 7 C's.",
+        "Find someone who knows the difference between Encoding and Decoding.",
+        "Find someone who can turn 'move boxes soon' into a Concrete sentence.",
+        "Find someone who always asks for feedback after a shift briefing.",
+        "Find someone who prefers short bullet emails over long paragraphs."
       ]
     },
     {
