@@ -4081,7 +4081,13 @@ export const CURRICULUM = {
       ],
       "arabicGuide": {
         "bigIdea": "الذكاء العاطفي عند دانيال جولمان يقوم على 5 ركائز: الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعية. الوعي بالذات هو ملاحظة مشاعرك قبل أن تؤثر سلباً في قرارك أو أسلوبك مع الزملاء.",
-        "points": []
+        "points": [
+          "الفرق بين الذكاء العقلي (IQ) والذكاء العاطفي (EI): الذكاء العاطفي مهارة قابلة للتدريب والتطوير يومياً لإدارة المشاعر وبناء الثقة.",
+          "الوعي بالذات هو حجر الأساس: لا يمكنك التحكم في شعور أو رد فعل لم تلاحظه أولاً.",
+          "معوقات الوعي بالذات: نحن نحكم على أنفسنا من نيتنا الداخلية، بينما يحكم علينا الزملاء من نبرة صوتنا وتعابير وجهنا.",
+          "أدوات الوعي اليومي: رصد المحفزات وعلامات الجسم، كتابة يوميات قصيرة لمدة 5 دقائق مساءً، وطلب ملاحظات صادقة من زميل موثوق."
+        ],
+        "activityTip": "في هذه الحصة: ابدأ بالاستماع والتطبيق في الخطوة 1، ثم اختبر فهمك في الخطوة 2 (6 أسئلة)، وتدرب على حوار الشريك في الخطوة 3، واكتب خطة الوعي الذاتي (30–40 كلمة) في الخطوة 4، ثم شارك في مسابقة الخطوة 5."
       },
       "stage1": {
         "blueprintTitle": "L05 Key Ideas Blueprint",
@@ -4111,9 +4117,9 @@ export const CURRICULUM = {
             {
               "situation": "You notice your voice rising when a supplier calls late, so you pause and breathe before replying. Which EI pillar are you using?",
               "options": [
-                "Self-awareness of triggers.",
-                "Social skills in debates.",
-                "Self-regulation under stress."
+                "Self-awareness of sudden triggers.",
+                "Social skills in heated debates.",
+                "Self-regulation under high stress."
               ],
               "best": 2,
               "reaction": "Self-regulation helps you stay calm in the moment so frustration does not damage a supplier relationship."
@@ -4121,9 +4127,9 @@ export const CURRICULUM = {
             {
               "situation": "After a tense handover, Tariq writes down what triggered his impatience and how he could adjust next time. Which pillar is this?",
               "options": [
-                "Self-awareness via reflection.",
-                "Empathy via kind listening.",
-                "Motivation via shift goals."
+                "Self-awareness via calm reflection.",
+                "Empathy via patient team listening.",
+                "Inner motivation via clear targets."
               ],
               "best": 0,
               "reaction": "Reflecting on emotional triggers after a shift sharpens self-awareness and improves future reactions."
@@ -4141,9 +4147,9 @@ export const CURRICULUM = {
             {
               "situation": "During an audit, what matters more than raw IQ when keeping a stressed logistics crew focused and cooperative?",
               "options": [
-                "Memory for policy codes.",
-                "EI for calm team relations.",
-                "Speed for math sheets."
+                "Fast memory for policy codes.",
+                "High EI for calm teamwork.",
+                "Quick speed for math sheets."
               ],
               "best": 1,
               "reaction": "Emotional Intelligence keeps communication calm and cooperative when technical pressure runs high."
@@ -4157,34 +4163,61 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
+            "label": "1. How does Emotional Intelligence differ most clearly from traditional IQ at work?",
             "opts": [
-              "EI manages emotions and relationships.",
-              "EI remains permanently frozen after childhood ends.",
-              "EI replaces all safety rules inside ports."
+              "EI guides feelings and team trust.",
+              "EI stays frozen after high school.",
+              "EI replaces all depot safety rules."
             ],
             "best": 0
           },
           {
-            "label": "2. Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
+            "label": "2. Which Goleman EI pillar covers inspiring peers, resolving disputes, and building strong networks?",
             "opts": [
-              "Fixed mindset for avoiding unfamiliar software tasks.",
-              "Social skills for managing productive workplace relationships.",
-              "Physical barriers for isolating remote office staff."
+              "Fixed mindset avoiding new shift tasks.",
+              "Social skills guiding smooth teamwork.",
+              "Physical barriers isolating desk staff."
             ],
             "best": 1
           },
           {
-            "label": "3. Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
+            "label": "3. Every evening, Fahad spends five minutes noting what sparked frustration and how his tone affected peers. What habit is this?",
             "opts": [
-              "Public criticism to pressure slower junior clerks.",
-              "Task delay to avoid tomorrow's shift plan.",
-              "Reflective practice to strengthen daily self-awareness."
+              "Publicly blaming slower junior clerks.",
+              "Quietly avoiding tomorrow's shift plan.",
+              "Evening journaling to build awareness."
             ],
             "best": 2
+          },
+          {
+            "label": "4. Why does Goleman call self-awareness the cornerstone of all five Emotional Intelligence pillars?",
+            "opts": [
+              "It removes every tough shift deadline.",
+              "Spotting feelings lets you steer them.",
+              "Self-regulation works without any cues."
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Why do coworkers often misread a well-meaning supervisor's hurried remarks during a peak shift?",
+            "opts": [
+              "Teams ignore body cues during busy hours.",
+              "Good intent always hides a sharp voice.",
+              "Others judge our tone, not our intent."
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Which daily habit best reveals emotional blind spots that your own memory tends to edit out?",
+            "opts": [
+              "Asking a trusted peer for tone feedback.",
+              "Working solo without asking anyone else.",
+              "Deleting old shift logs after each week."
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "3/3 right! Great work.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Check the red box and try again."
       },
       "liveJigsaw": {
@@ -4211,13 +4244,13 @@ export const CURRICULUM = {
             "spokenStarter": "When plans change suddenly, I notice my shoulders get tight.",
             "verifyPrompt": "How does Emotional Intelligence differ fundamentally from traditional cognitive IQ in professional life?",
             "verifyOptions": [
-              "EI remains permanently frozen after childhood ends.",
-              "EI replaces all safety rules inside ports.",
-              "EI manages emotions and relationships beyond raw logic.",
-              "EI measures math speed on timed paper tests."
+              "EI stays frozen after childhood.",
+              "EI replaces all depot safety rules.",
+              "EI guides emotions and teamwork.",
+              "EI measures speed on math tests."
             ],
             "verifyAns": 2,
-            "arHint": "الذكاء العاطفي عند دانيال جولمان يقوم على 5 ركائز: الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعي",
+            "arHint": "دور المتدرب (أ): اذكر موقفاً واحداً يثير توترك في العمل، وسمِّ الشعور وعلامة الجسم المبكرة، ثم شارك خطة تهدئة هادئة.",
             "stretchTrap": "What mistake happens if teams skip Emotional Intelligence (Goleman's 5 Pillars) & Self-Awareness?",
             "stretchAns": "Skipping the key rule causes errors, delays, and rework."
           },
@@ -4234,13 +4267,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good catch naming that feeling early! What helps you reset?",
             "verifyPrompt": "Which pillar of Goleman's Emotional Intelligence covers inspiring others, resolving disputes, and guiding relationship networks?",
             "verifyOptions": [
-              "Social skills for managing productive workplace relationships.",
-              "Fixed mindset for avoiding unfamiliar software tasks.",
-              "Physical barriers for isolating remote office staff.",
-              "Word confusion for hiding bad budget news."
+              "Social skills guiding teamwork.",
+              "Fixed mindset dodging new work.",
+              "Physical walls isolating staff.",
+              "Jargon hiding bad budget news."
             ],
             "verifyAns": 0,
-            "arHint": "الذكاء العاطفي عند دانيال جولمان يقوم على 5 ركائز: الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعي",
+            "arHint": "دور المدرب (ب): أعد صياغة الموقف والشعور الذي ذكره زميلك بدون حكم، وقدم نصيحة مساندة واحدة، ثم تبادلا الأدوار.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -4257,13 +4290,13 @@ export const CURRICULUM = {
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
             "verifyPrompt": "Every evening, Fahad spends five minutes noting which meetings sparked frustration and how his tone affected peers. What habit is Fahad building?",
             "verifyOptions": [
-              "Public criticism to pressure slower junior clerks.",
-              "Task delay to avoid tomorrow's shift plan.",
-              "Confirmation bias to prove others were wrong.",
-              "Reflective practice to strengthen daily self-awareness."
+              "Publicly blaming slower clerks.",
+              "Quietly skipping tomorrow plans.",
+              "Proving other coworkers wrong.",
+              "Daily journaling for awareness."
             ],
             "verifyAns": 3,
-            "arHint": "الذكاء العاطفي عند دانيال جولمان يقوم على 5 ركائز: الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعي",
+            "arHint": "دور المراجع: تأكد أن كل جملة تستخدم قاعدة الدرس الخامس (الوعي بالذات)، وساعد زميلك بلطف على توضيح أي عبارة غير محددة.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -4280,13 +4313,13 @@ export const CURRICULUM = {
             "spokenStarter": "Let us pick our 3 best sentences and write them down.",
             "verifyPrompt": "Why do leaders with low self-awareness often struggle to keep team trust under tight deadlines?",
             "verifyOptions": [
-              "Calm emotional check-ins make schedules too clear.",
-              "Unnoticed emotional triggers cause erratic reactive behavior.",
-              "High empathy makes colleagues feel overly respected.",
-              "Clear values make promotion rules too fair."
+              "Calm check-ins make plans blurry.",
+              "Unseen triggers cause sharp tone.",
+              "High empathy hurts shift respect.",
+              "Clear values make rules unfair."
             ],
             "verifyAns": 1,
-            "arHint": "الذكاء العاطفي عند دانيال جولمان يقوم على 5 ركائز: الوعي بالذات، ضبط النفس، الدافع الداخلي، التعاطف، والمهارات الاجتماعي",
+            "arHint": "دور قائد الفريق: حافظ على استمرار النقاش الواضح لمدة 3 دقائق، واختر مع الفريق 3 جمل متفق عليها لكتابتها على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -4350,9 +4383,9 @@ export const CURRICULUM = {
         "prompt": "A newly promoted supervisor frequently sounds irritable during late-afternoon delay points without realizing how stressed she looks, making clerks afraid to report issues. Write a 30–40 word self-awareness plan covering: (1) trigger/body-cue tracking, (2) evening reflective journaling, and (3) peer blind-spot feedback.",
         "formatRule": "Write 30–40 clear words (2–3 short sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "1. Tracks triggers & physical/tone cues",
+          "2. Daily reflective journaling",
+          "3. Invites trusted peer/team feedback"
         ],
         "keywords": "One trigger I notice..., The precise feeling is..., My early cue is..., Next time I will...",
         "modelAnswer": "Monitor late-afternoon triggers and physical cues like tense posture before speaking to clerks. Spend five minutes journaling daily to spot emotional reaction patterns. Finally, invite honest feedback from a trusted peer supervisor to uncover remaining tone blind spots.",
@@ -4360,9 +4393,9 @@ export const CURRICULUM = {
         "ccq": "Swap papers with a partner and check all 3 points plus clear, polite tone.",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Did I name how to track late-afternoon triggers and early body/tone cues?",
+          "Did I include a short daily reflective journaling habit to spot patterns?",
+          "Did I ask a trusted peer for feedback within 30–40 clear words?"
         ]
       },
       "projectMilestone": null,
@@ -4473,47 +4506,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Tell your partner 1 real time you stayed calm under pressure.",
-          "clue": "Listen without interrupting, then say 1 positive comment!"
+          "q": "Tell your partner 1 sudden shift change that triggers stress for you.",
+          "clue": "Name the exact feeling and 1 body cue you notice first."
         },
         {
-          "q": "What is 1 bad habit you hate seeing on a busy shift?",
-          "clue": "Suggest 1 smart fix from today's lesson."
+          "q": "Why do coworkers sometimes misread your rushed tone during a busy shift?",
+          "clue": "Explain the gap between good intent and visible tone."
         },
         {
-          "q": "Act out a quick 20s Madinah Ops Team problem with your partner.",
-          "clue": "Stay polite, repeat the issue, and agree on 1 next step."
+          "q": "Share 1 quick reset habit you use before replying to a tense message.",
+          "clue": "Ask your partner: 'When could you try that reset this week?'"
         },
         {
-          "q": "Share 1 habit from Emotional Intelligence & Self-Awareness you want to practice this week.",
-          "clue": "Ask: 'How will you remember to do that?'"
+          "q": "Name 1 of Goleman's 5 EI pillars you want to build most at Madinah Ops Team.",
+          "clue": "Give 1 real daily action that builds that pillar."
         }
       ],
       "halfSentences": [
         [
-          "When a coworker gets angry...",
-          "...stay calm, lower your voice, and listen first."
+          "When a sudden schedule change happens...",
+          "...notice your body cue and pause five seconds."
         ],
         [
-          "When you have too many tasks...",
-          "...finish urgent + important jobs first."
+          "Before sending a sharp email reply...",
+          "...check your tone because others judge delivery."
         ],
         [
-          "Before blaming a teammate...",
-          "...ask a polite question to learn the facts."
+          "To spot patterns your memory edits out...",
+          "...write a five-minute reflective journal daily."
         ],
         [
-          "To finish a handover clearly...",
-          "...confirm the time, task, and owner aloud."
+          "When you want to find a blind spot...",
+          "...ask a trusted peer for honest tone feedback."
+        ],
+        [
+          "Because self-awareness comes first...",
+          "...you cannot steer a feeling you do not notice."
+        ],
+        [
+          "Even with strong technical IQ...",
+          "...low EI makes teammates nervous under pressure."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who stayed calm during a stressful day.",
-        "Find someone who uses a daily to-do list or alarm.",
-        "Find someone who can name 1 Red Flag from L05.",
-        "Find someone who prefers talking face-to-face over texting.",
-        "Find someone who helped a friend or teammate this week.",
-        "Find someone who can say 1 polite way to disagree."
+        "Find someone who can name 3 of Goleman's 5 EI pillars.",
+        "Find someone who notices a body cue (fast pulse or tight jaw) when stressed.",
+        "Find someone who pauses 5 seconds before replying to a sharp message.",
+        "Find someone who writes short daily notes or journals to reflect.",
+        "Find someone who asked a trusted peer for honest feedback this month.",
+        "Find someone who can explain why IQ alone is not enough at work."
       ]
     },
     {
