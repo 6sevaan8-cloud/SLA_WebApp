@@ -4958,7 +4958,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "Check 100 Yanbu Carrier Trips Fairly",
-        "brief": "Use Median when one storm skews times, and pick Low Standard Deviation for steady suppliers.",
+        "brief": "Use Median when one storm skews times, pick Low SD for steady suppliers, and use Mode for top box sizes.",
         "baselineLabel": "Mean Trap: Good carrier blamed for 1 storm closure",
         "controls": [
           {
@@ -4966,7 +4966,7 @@ export const CURRICULUM = {
             "opts": [
               "Mean (pulled by storm)",
               "Single slowest trip time",
-              "Median (resists storm spike)"
+              "Median (resists spikes)"
             ],
             "best": 2
           },
@@ -4982,9 +4982,36 @@ export const CURRICULUM = {
           {
             "label": "3. Manager Summary",
             "opts": [
-              "Mean only, no context",
+              "Mean only, no context.",
               "Median, SD, storm note",
               "Raw list of 500 trips"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Most-Packed Box Size",
+            "opts": [
+              "Range (max minus min)",
+              "Mean (simple average)",
+              "Mode (most frequent)"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Mean = 9d vs. Median = 4d",
+            "opts": [
+              "Outliers skewed mean",
+              "Zero delays occurred",
+              "Every trip took 9d."
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. High SD Supplier Buffer",
+            "opts": [
+              "Hold zero buffer stock",
+              "Raise safety stock up",
+              "Lower reorder limits"
             ],
             "best": 1
           }
@@ -4997,9 +5024,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Write 2 clear recommendations on paper with the exact numbers and reasons.",
         "phrases": [
-          "For the Yanbu vans, we should report the Median because [state your specific workplace choice].",
-          "Between Supplier X and Supplier Y, the safer choice is [state your specific workplace choice].",
-          "Low spread matters to warehouse staff because [state your specific workplace choice]."
+          "For the Yanbu vans, we should report the Median because ___.",
+          "Between Supplier X and Supplier Y, the safer choice is ___.",
+          "Low spread matters to warehouse staff because ___."
         ],
         "gapSummary": "Reported Median (4h) to avoid the 26h outlier trap, and selected Supplier X for lower spread and steadier arrivals.",
         "resolutionPoints": [
@@ -5103,46 +5130,46 @@ export const CURRICULUM = {
         {
           "stem": "Five deliveries took 2, 3, 3, 4, and 38 days. Why should a manager report the Median (3 days)?",
           "options": [
-            "Median hides all fast delivery records",
-            "Median resists the 38-day outlier skew",
-            "Median adds extra bonus days randomly",
-            "Median ignores the middle sorted number"
-          ],
-          "ans": 1,
-          "rationale": "One extreme 38-day outlier inflates the Mean to 10 days, whereas the Median (3) reflects normal service."
-        },
-        {
-          "stem": "Vendor X and Vendor Y both average 6 days. Vendor X takes 5–7 days; Vendor Y takes 1–14 days. Which is safer?",
-          "options": [
-            "Vendor Y for higher wild swings",
-            "Neither because both averages match",
-            "Vendor X for low standard deviation",
-            "Vendor Y for missing delivery dates"
-          ],
-          "ans": 2,
-          "rationale": "Low standard deviation means Vendor X is consistent and reduces surprise stockouts."
-        },
-        {
-          "stem": "A packing manager wants to keep plenty of whichever box size workers grab most often. Which measure shows this?",
-          "options": [
-            "The standard deviation",
-            "The skewness tail",
-            "The variance total",
-            "The mode value"
+            "Median hides typical centers",
+            "Median counts extremes twice",
+            "Median sums all trip totals",
+            "Median resists outlier skew"
           ],
           "ans": 3,
-          "rationale": "Mode finds the single most frequently occurring box size in the packing log."
+          "rationale": "One 38-day outlier pulls the Mean up to 10 days, while the Median (3) reflects normal service."
         },
         {
-          "stem": "A port report shows Mean = 9 days while Median = 4 days. What does that gap tell the director right away?",
+          "stem": "Vendors X and Y both average 6 days. X takes 5–7 days; Y takes 1–14 days. Which vendor is safer?",
           "options": [
-            "A few extreme delays skewed data high",
-            "Every single ship arrived in 9 days",
-            "Zero outliers exist in the port log",
-            "All cargo boxes weighed the exact same"
+            "Vendor X (lower spread)",
+            "Vendor Y (wider swings)",
+            "Vendor Y (higher peaks)",
+            "Either (same average)"
           ],
           "ans": 0,
-          "rationale": "When Mean sits far above Median, a few very high outliers are pulling the average upward."
+          "rationale": "Lower standard deviation means Vendor X delivers consistently and cuts stockout surprises."
+        },
+        {
+          "stem": "A packing manager wants to stock whichever box size workers grab most often. Which measure fits?",
+          "options": [
+            "Range (max minus min)",
+            "Skew (tail direction)",
+            "Mode (most frequent)",
+            "Mean (simple average)"
+          ],
+          "ans": 2,
+          "rationale": "The Mode identifies the single box size that appears most often in packing logs."
+        },
+        {
+          "stem": "A port report shows Mean = 9 days and Median = 4 days. What does that gap tell directors?",
+          "options": [
+            "Outliers pulled mean high",
+            "Most ships took nine days",
+            "Ships took nine days flat",
+            "Zero outliers hit the log"
+          ],
+          "ans": 0,
+          "rationale": "When the Mean sits far above the Median, a few extreme delays are dragging the average upward."
         }
       ],
       "deliverable": {
@@ -5318,7 +5345,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 11–21",
         "DELIVERABLE": "Slides 22–23",
         "ARENA": "Slides 24–26"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain when to report the Median instead of the Mean.",
+          "clue": "Listen for: one extreme outlier or road closure skewing data."
+        },
+        {
+          "q": "Compare two suppliers that both average 6 days (Low vs. High SD).",
+          "clue": "Check they pick the lower SD supplier for steadier arrivals."
+        },
+        {
+          "q": "Give 1 warehouse example where Mode is the most useful number.",
+          "clue": "Example: most frequently picked box size or busiest dock hour."
+        },
+        {
+          "q": "Tell a partner what Mean = 9d and Median = 4d reveals right away.",
+          "clue": "A few extreme delays are pulling the Mean upward."
+        }
+      ],
+      "halfSentences": [
+        [
+          "When one extreme outlier appears...",
+          "...the Median gives a fairer center."
+        ],
+        [
+          "Lower Standard Deviation means...",
+          "...steadier arrivals and fewer surprises."
+        ],
+        [
+          "The Mode highlights whichever...",
+          "...box size workers pack most often."
+        ],
+        [
+          "If Mean sits far above Median...",
+          "...extreme delays are pulling it upward."
+        ],
+        [
+          "Suppliers with wild delivery swings...",
+          "...force hubs to hold extra buffer stock."
+        ],
+        [
+          "Report the one-off storm delay...",
+          "...as a separate note beside the Median."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain Mean vs. Median with an outlier.",
+        "Find someone who knows why Low SD beats High SD for carriers.",
+        "Find someone who can give 1 warehouse example of Mode.",
+        "Find someone who knows what Mean = 9d / Median = 4d means.",
+        "Find someone who knows why deleting storm rows breaks audits.",
+        "Find someone who knows what High SD means for safety stock."
+      ]
     },
     {
       "index": 7,
