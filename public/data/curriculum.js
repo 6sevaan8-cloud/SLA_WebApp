@@ -12174,7 +12174,7 @@ export const CURRICULUM = {
             "body": "Random Forest • Prophet • LSTM. Deep Neural Networks handle massive complex e-commerce data."
           },
           {
-            "title": "4. Ensemble & Black Swan Guardrails",
+            "title": "Ensemble & Black Swan Guardrails",
             "body": "Ensembles blend models; Cold-Start handles new items, and human overrides handle rare Black Swan shocks."
           }
         ],
@@ -12226,7 +12226,7 @@ export const CURRICULUM = {
             "opts": [
               "Flat average, quiet months",
               "AI, Ramadan, promo signals",
-              "Guess from one old order"
+              "Guess from one past order"
             ],
             "best": 1
           },
@@ -12240,11 +12240,38 @@ export const CURRICULUM = {
             "best": 0
           },
           {
-            "label": "3. Surprise Supplier Factory Fire Today",
+            "label": "3. Surprise Factory Fire Today",
             "opts": [
               "Lock AI order 30 days",
               "Stop orders till Q-end",
-              "Planner edits AI order"
+              "Planner edits AI plan"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Brand-New Scooter Launch",
+            "opts": [
+              "Similar SKU + promo cues",
+              "Flat 6-month sales average",
+              "Wait six months to stock"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Empty-Shelf Stockout Weeks",
+            "opts": [
+              "Treat empty week as zero",
+              "Flag stockout rows first",
+              "Delete all winter history"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Cut Single-Model Error",
+            "opts": [
+              "Keep one flat average",
+              "Drop all holiday feeds",
+              "Blend ensemble models"
             ],
             "best": 2
           }
@@ -12257,9 +12284,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch a 2-track plan: [Steady Goods → Simple Math] vs. [Ramadan / New Launches → AI + External Signals].",
         "phrases": [
-          "A 6-month moving average fails on new snacks because [state your specific workplace choice].",
-          "For summer and Ramadan drink spikes, AI adds signals like [state your specific workplace choice].",
-          "Human planners still add value by checking [state your specific workplace choice]."
+          "A 6-month moving average fails on new snacks because ___.",
+          "For summer and Ramadan drink spikes, AI adds signals like ___.",
+          "Human planners still add value by checking ___."
         ],
         "gapSummary": "Kept simple averages for steady basics while switching Ramadan drinks and new launches to AI forecasting with weather/holiday signals.",
         "resolutionPoints": [
@@ -12361,48 +12388,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Why do simple moving averages fail when a brand-new smartphone launches in Saudi stores?",
+          "stem": "Why do simple moving averages fail when a brand-new phone launches in Saudi stores?",
           "options": [
-            "Stores have too much warehouse space",
-            "New items lack historical sales rows",
-            "Moving averages use weather alerts",
-            "AI models refuse new categories"
-          ],
-          "ans": 1,
-          "rationale": "Traditional historical averages rely on past sales data that new products do not yet have."
-        },
-        {
-          "stem": "A cold-drink warehouse using only a 6-month moving average suffers empty shelves during an unseasonal May heatwave. Why?",
-          "options": [
-            "Moving averages over-read social media",
-            "It included too many AI models",
-            "It ignored live external weather cues",
-            "It used ensemble forecasting methods"
-          ],
-          "ans": 2,
-          "rationale": "Traditional methods struggle to incorporate external drivers like sudden heatwaves."
-        },
-        {
-          "stem": "A forecasting team blends three different AI demand models together so single-model errors cancel out. Name this method.",
-          "options": [
-            "A single 6-month moving average",
-            "Zero-shot unguided text prompting",
-            "Unguided two-word zero-shot prompts",
-            "An Ensemble multi-model forecast"
+            "New items need no stock",
+            "Models block phone data",
+            "Weather alters price tags",
+            "New items lack past sales"
           ],
           "ans": 3,
-          "rationale": "Ensemble methods combine predictions from multiple diverse models to achieve steadier, more accurate forecasts."
+          "rationale": "Moving averages depend on historical sales rows that a brand-new launch does not have."
         },
         {
-          "stem": "A retailer wants to adapt fast to viral social trends AND predict shifting port delivery times for 2,000 SKUs. Pick the best capability.",
+          "stem": "A drink depot uses only a 6-month average and runs out during a surprise May heatwave. Why?",
           "options": [
-            "AI forecasting with external signals",
-            "Static 12-month paper averages",
-            "Disconnecting all cloud feeds",
-            "Static monthly charts after stockouts"
+            "It missed live weather cues",
+            "It overfit social trend logs",
+            "It trained too many models",
+            "It ran ensemble blending"
           ],
           "ans": 0,
-          "rationale": "AI/ML blends big sales data with social/port signals and forecasts both SKU demand and lead times."
+          "rationale": "Classic averages look only backward and ignore outside drivers like sudden heatwaves."
+        },
+        {
+          "stem": "A team blends three different AI demand models so single-model errors cancel out. What method is this?",
+          "options": [
+            "Simple moving average",
+            "Ensemble forecasting",
+            "Zero-shot text query",
+            "Screen RPA automation"
+          ],
+          "ans": 1,
+          "rationale": "Ensemble methods combine several models to produce steadier and more accurate predictions."
+        },
+        {
+          "stem": "A retailer needs forecasts for 2,000 SKUs that track viral trends and shifting port delays. Which approach fits?",
+          "options": [
+            "Static 12-month averages",
+            "Rule-only RPA screen bots",
+            "AI with external signals",
+            "Isolated Excel data silos"
+          ],
+          "ans": 2,
+          "rationale": "AI forecasting blends sales history with outside signals like trends, weather, and lead times."
         }
       ],
       "deliverable": {
@@ -12578,7 +12605,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–25",
         "ARENA": "Slides 26–28"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Why does a 6-month moving average fail on a brand-new scooter launch?",
+          "clue": "A new item has zero past sales history, so AI uses similar launches and promo signals instead."
+        },
+        {
+          "q": "Name 3 outside signals AI blends to predict Ramadan and summer drink spikes.",
+          "clue": "Holiday calendars (Ramadan/Eid), temperature/weather heatwaves, store promotions, and paydays."
+        },
+        {
+          "q": "What is ensemble forecasting and why does it beat one single model?",
+          "clue": "It combines predictions from several models so single-model errors cancel out."
+        },
+        {
+          "q": "Why must planners still review AI orders during a sudden factory fire or port shock?",
+          "clue": "Black Swan shocks break past patterns; human judgment adjusts orders for breaking news."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Simple moving averages fail on...",
+          "...brand-new launches with zero past sales."
+        ],
+        [
+          "Intelligent AI forecasting blends...",
+          "...sales history with weather and holiday cues."
+        ],
+        [
+          "Ensemble forecasting combines...",
+          "...several models to reduce prediction errors."
+        ],
+        [
+          "Stockout empty-shelf weeks must be...",
+          "...flagged cleanly so demand is not zeroed."
+        ],
+        [
+          "Black Swan supply shocks require...",
+          "...human planner overrides on big orders."
+        ],
+        [
+          "Steady everyday items like tape...",
+          "...can still use simple historical averages."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows why moving averages fail on new items.",
+        "Find someone who can name 3 external demand signals.",
+        "Find someone who can explain ensemble forecasting simply.",
+        "Find someone who knows what a Black Swan shock is.",
+        "Find someone who knows why stockout weeks must be flagged.",
+        "Find someone who knows why humans review pre-Ramadan POs."
+      ]
     },
     {
       "index": 20,
