@@ -6835,8 +6835,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs",
-        "points": []
+        "bigIdea": "مراجعة شاملة وغير تراكمية للوحدات 4–7 استعدادًا للاختبار النهائي ودفاع المشروع العملي (20%): الحريق، الإخلاء، 4 P's، 5 لماذا، الصحة المهنية، وDRSABCD.",
+        "points": [
+          "الحريق ومعدات الحماية (الوحدة 4 و5A): الماء الأحمر للفئة A فقط، وCO2 الأسود للكهرباء الحية (احذر برودة الفوهة). أجهزة التنفس المحكمة تتطلب فحص Face-Fit.",
+          "الإخلاء وأدلة الـ 4 P's (الوحدة 5B و6A): لا تقفل مخارج الطوارئ أو تسند أبواب الحريق مفتوحة. بعد الحادث: أمان المصاب أولًا ثم تطويق الموقع لجمع الأدلة الأربعة.",
+          "التحقيق و5 لماذا (الوحدة 6B): الأسئلة المفتوحة الفردية تكشف الأسباب الجذرية دون لوم. كل خطة SMART CAPA تحدد إجراءً واضحًا ومسؤولًا معيّنًا وتاريخًا نهائيًا.",
+          "الصحة المهنية وDRSABCD (الوحدة 7): استخدم LITE للرفع الآمن؛ ضربة الشمس (جلد حار جاف + تشوش) تعني الاتصال بـ 997؛ والإسعافات تبدأ بفحص الخطر (Danger) أولًا."
+        ],
+        "activityTip": "تذكّر أن الاختبار النهائي يغطي الوحدات 4–7 فقط (غير تراكمي): 20 سؤال اختيار من متعدد + 5 أسئلة قصيرة + فقرتين تطبيقيتين (30–40 كلمة)."
       },
       "stage1": {
         "blueprintTitle": "Units 4–7 Final Exam High-Yield Checkpoints",
@@ -6917,9 +6923,36 @@ export const CURRICULUM = {
           {
             "label": "3. Under Units 4–7, what proves a SMART corrective action closed the root cause of a charger fire?",
             "opts": [
-              "Staff promise extra care",
-              "Manager logs verbal talk",
-              "Named owner checks monthly"
+              "Staff promise steady care",
+              "Manager notes verbal talk",
+              "Owner signs monthly check"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. After paramedics treat an injured picker, a lead tries to mop up oil before photos. What rule stops him?",
+            "opts": [
+              "Freeze 4 P's scene first",
+              "Start 5-Whys in a group",
+              "Lock the nearest fire door"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A 46°C yard worker stops sweating, looks confused, and has hot dry skin near a blocked green exit. First step?",
+            "opts": [
+              "Give warm tea in the bay",
+              "Call 997 and cool fast",
+              "Wait for shift end check"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A painter switches to a new rubber vapour half-mask in a 90 dB bay. Which two Unit 4–7 rules apply?",
+            "opts": [
+              "Paper mask and yellow cone",
+              "Red exit and soft earplugs",
+              "Face-Fit and blue ear gear"
             ],
             "best": 2
           }
@@ -6929,7 +6962,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Full-Spectrum Incident Command & Root-Cause Debrief",
-        "mission": "Combine Commander A's live emergency timeline with Investigator B's 4 P's & 5-Whys findings.",
+        "mission": "Combine Commander A's live emergency timeline with Investigator B's 4 P's and 5-Whys findings to issue two SMART CAPAs covering Units 5, 6, and 7.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -6957,7 +6990,7 @@ export const CURRICULUM = {
               "One tight face-fit check"
             ],
             "verifyAns": 3,
-            "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
+            "arHint": "شارك خطوات الطوارئ: فصل الكهرباء، استخدام CO2 الأسود، وتنفيذ DRSABCD وتأخر المخرج الشرقي 90 ثانية.",
             "stretchTrap": "Private Open questions uncover system Root Causes via 5-Whys. Every CAPA needs a specific fix, named owner, and deadline.",
             "stretchAns": "Work-rest cycles, shade/AC, and hydration prevent heat illness."
           },
@@ -6980,7 +7013,7 @@ export const CURRICULUM = {
               "Water blocks green exit doors"
             ],
             "verifyAns": 0,
-            "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
+            "arHint": "شارك نتائج الـ 4 P's و5 لماذا: تعطل مروحة الشاحن، غياب التوقيعات، وعدم وجود أعمدة حماية للمخرج.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -7002,7 +7035,7 @@ export const CURRICULUM = {
               "Automatic water spray flows"
             ],
             "verifyAns": 2,
-            "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
+            "arHint": "راجع ربط قواعد الحريق والإخلاء والصحة المهنية بخطتَي تصحيح SMART كاملتين.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -7024,7 +7057,7 @@ export const CURRICULUM = {
               "Paper signed check sheets"
             ],
             "verifyAns": 1,
-            "arHint": "CAPA Project Defense & Non-Cumulative Final Revision (Units 4–7) — Units 4–7 Non-Cumulative Final Revision & Project Def",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب خطتَي CAPA مع اسم المسؤول والموعد النهائي لكل منهما.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -7037,7 +7070,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 1
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "R02_Q1",
+          "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #1",
+          "stem": "A sprayer at Jeddah Hub switches from a disposable mask to a new rubber half-mask before painting. What check must happen first?",
+          "options": [
+            "One quick pass test run",
+            "One heat-break log check",
+            "One wet-chemical spray test",
+            "One tight face-fit check"
+          ],
+          "ans": 3,
+          "rationale": "Any new tight-fitting respirator model requires a proper Face-Fit test before chemical exposure."
+        },
+        {
+          "id": "R02_Q2",
+          "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #2",
+          "stem": "A worker grabs a red plain-water unit for sparks near live cables. Why is that choice dangerous?",
+          "options": [
+            "Water carries shock to user",
+            "Water starves Class C gas",
+            "Water freezes skin to metal",
+            "Water blocks green exit doors"
+          ],
+          "ans": 0,
+          "rationale": "Plain water conducts electricity and can deliver a fatal electric shock back to the operator."
+        },
+        {
+          "id": "R02_Q3",
+          "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #3",
+          "stem": "A warehouse keeps self-closing corridor fire doors free of wedges at all times. What do closed doors buy staff?",
+          "options": [
+            "Extra floor space for boxes",
+            "Louder siren volume indoors",
+            "Crucial minutes free of smoke",
+            "Automatic water spray flows"
+          ],
+          "ans": 2,
+          "rationale": "Closed fire doors hold back deadly heat and toxic smoke so people have time to escape."
+        },
+        {
+          "id": "R02_Q4",
+          "tag": "Units 4–7 Non-Cumulative Final Revision & Project Defense • All CLOs • ROUND #4",
+          "stem": "Measuring the gap from a tipped pallet to the rack aisle before cleanup gathers which 4 P's evidence?",
+          "options": [
+            "People witness statements",
+            "Position scene layout facts",
+            "Parts broken steel pieces",
+            "Paper signed check sheets"
+          ],
+          "ans": 1,
+          "rationale": "Measurements, photos, and marks showing where items stopped belong to Position evidence."
+        }
+      ],
       "deliverable": {
         "title": "Final Exam Dress-Rehearsal LAQ (30–40 Words • Units 4–7)",
         "prompt": "During a 45°C afternoon unload, a loader lifting 30 kg sacks twists his back and collapses with hot dry skin near a blocked green exit door. Write a 30–40 word emergency & prevention plan on blank paper.",
@@ -7061,7 +7147,7 @@ export const CURRICULUM = {
       "projectMilestone": {
         "tag": "FINAL SHOWCASE & SUBMISSION (WEEK 12 • 20 MARKS: 0T / 20P (100% Practical))",
         "title": "3-Minute Equal-Voice Warehouse Safety & CAPA Dossier Defense",
-        "instructions": "Each 3–4 trainee team presents their compiled Milestone 1–3 Safety Dossier: (1) 3 Zone Hazards & 5×5 Scores [5T], (2) Tier 1–3 Hierarchy Upgrades + Fire/Escape Spec [6P], (3) 5-Whys Root Cause & SMART CAPA [5P], and Equal-Voice Q&A [4P]."
+        "instructions": "Each 3–4 trainee team presents their compiled Milestone 1–3 Safety Dossier: (1) 3 Zone Hazards & 5×5 Scores [5P], (2) Tier 1–3 Hierarchy Upgrades + Fire/Escape Spec [6P], (3) 5-Whys Root Cause & SMART CAPA [5P], and Equal-Voice Q&A [4P]."
       },
       "arenaItems": [
         {
@@ -7186,55 +7272,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Jazan Chemical Bay and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Combine Fire + First Aid: a 400V panel sparks and a tech faints nearby. Say your first 3 steps.",
+          "clue": "Check Danger, cut power / Black CO2, then call 997 & DRSABCD."
         },
         {
-          "q": "Tell your partner 1 rule from CAPA Project Defense & that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "Say one difference between Heat Exhaustion and Heat Stroke and how to treat each.",
+          "clue": "Sweating + dizzy = shade/water; dry hot skin + confused = 997!"
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Name all 4 P's of incident evidence and give one example of a Root Cause vs. Immediate Cause.",
+          "clue": "Position, Parts, People, Paper + system failure behind the slip."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Practice your 20% Project Defense: state 1 zone hazard, 1 Tier 1–3 fix, and 1 SMART CAPA in 20 seconds.",
+          "clue": "Include the exact fix, named owner, and firm deadline."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Fire & PPE Precision...",
-          "...Red Water = Class A solids ONLY. Black CO2 = Live Electrical"
+          "On live 400V electrical panel fires...",
+          "...isolate power and use Black CO2, never water."
         ],
         [
-          "When inspecting Escape & 4 P's...",
-          "...Never padlock exits or wedge fire doors. Post-accident: (1) "
+          "Emergency exits and self-closing fire doors...",
+          "...must stay unlocked and free of wedges always."
         ],
         [
-          "When inspecting Open RCA & SMART...",
-          "...Private Open questions uncover system Root Causes via 5-Whys"
+          "After First Aid and making the scene safe...",
+          "...cordon the area to preserve all 4 P's clues."
         ],
         [
-          "When inspecting Health, Signs & DRSABCD...",
-          "...LITE stops MSDs; Heat Stroke (dry hot skin + confusion) = 99"
+          "Private Open questions and 5-Whys analysis...",
+          "...uncover system Root Causes without blaming."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "In 46°C yard heat, hot dry skin and confusion...",
+          "...mean Heat Stroke — call 997 and cool fast."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "The Week 13 Final Exam covers Units 4–7 only...",
+          "...with 20 MCQs, 5 SAQs, and 2 applied LAQs."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from R02.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who can match Black CO2, Cream Foam, and Red Water fires.",
+        "Find someone who can name all 4 P's of scene investigation evidence.",
+        "Find someone who knows why a tight vapour mask needs a Face-Fit test.",
+        "Find someone who can turn a vague fix into a SMART CAPA with owner and date.",
+        "Find someone who knows the 4 ISO safety sign colors (Red, Yellow, Blue, Green).",
+        "Find someone who can recite DRSABCD in exact emergency order."
       ],
       "googleSlidesId": "16F_DdQpkW-_-htVBcQAPQHbqh2PXuR4xNYGKPIBnwGk"
     }
