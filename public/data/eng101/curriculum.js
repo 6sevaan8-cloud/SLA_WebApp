@@ -16534,14 +16534,14 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "1:14",
-          "title": "Action Words: The Key to a Dynamic and Impactful Resume Open on YouTube: yo",
+          "title": "Action Words: The Key to a Dynamic and Impactful Resume",
           "youtubeId": "xA7tLAM936Q"
         },
         {
           "slot": 2,
           "slide": 12,
           "duration": "2:10",
-          "title": "Interviewing for a Job – Everyday English Dialogues Open on YouTube: youtu.",
+          "title": "Interviewing for a Job – Everyday English Dialogues",
           "youtubeId": "w0YQwglgtTM"
         }
       ],
@@ -16575,36 +16575,51 @@ export const CURRICULUM = {
           "prompt": "Tap MYTH or FACT for each workplace English sentence:",
           "cards": [
             {
-              "claim": "Rule check: Experience • Education • Skills/Languages • Activities — e.g. \"Include clear dates and vol",
+              "claim": "Start CV bullets with strong action verbs like 'Organized' or 'Tracked' instead of 'I'.",
               "isFact": true,
-              "why": "FACT: Key rule for 4 Scannable Sections."
+              "why": "FACT: Action verbs without 'I' make your CV sharp and fast to scan."
             },
             {
-              "claim": "Rule check: Current: Manage / Help | Past: Managed / Helped — e.g. \"• Process daily orders and assist ",
-              "isFact": true,
-              "why": "FACT: Key rule for Present vs. Past."
+              "claim": "Always begin every CV bullet with 'I am responsible for...' so it sounds polite.",
+              "isFact": false,
+              "why": "MYTH: Drop 'I' and lead directly with a clear action verb."
             },
             {
-              "claim": "Rule check: One of my strengths is... / I solved it by... — e.g. \"A challenge I faced was..., and I so",
+              "claim": "Use past-tense verbs like 'Handled' or 'Sorted' for finished jobs from earlier years.",
               "isFact": true,
-              "why": "FACT: Key rule for 5 Power Starters."
+              "why": "FACT: Completed roles take past simple action verbs."
             },
             {
-              "claim": "Rule check: Interviewer + Candidate + Feedback Observer — e.g. \"Close politely: 'Do you have any quest",
-              "isFact": true,
-              "why": "FACT: Key rule for 3-Role Practice."
+              "claim": "Use future 'will' verbs to describe a summer internship you finished in 2022.",
+              "isFact": false,
+              "why": "MYTH: Finished past roles require past simple verbs ('Assisted, Checked')."
             },
             {
-              "claim": "Rule check: Experience • Education • Skills/Languages • Activities — e.g. \"Include clear dates and vol",
+              "claim": "List languages like Arabic (Native) and English (B1) under Skills / Languages.",
               "isFact": true,
-              "why": "FACT: Key rule for 4 Scannable Sections."
+              "why": "FACT: Recruiters expect tools and language levels under Skills / Languages."
+            },
+            {
+              "claim": "Write 'One of my strengths are teamwork' to emphasize more than one skill.",
+              "isFact": false,
+              "why": "MYTH: The singular subject 'One' always takes singular 'is' ('One of my strengths is...')."
+            },
+            {
+              "claim": "Pair every interview strength with one short, real example of how you helped a team.",
+              "isFact": true,
+              "why": "FACT: Real proof turns a generic claim into a memorable interview answer."
+            },
+            {
+              "claim": "Say 'I am interesting in this coordinator role' to sound excited during interviews.",
+              "isFact": false,
+              "why": "MYTH: People feel '-ed' ('I am interested in...'), not '-ing'."
             }
           ]
         }
       },
       "aiSim": {
         "title": "S28 Quick Check",
-        "brief": "Pick 1 best answer in each box.",
+        "brief": "Pick 1 best answer in each of the 6 CV & interview checks.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
@@ -16619,9 +16634,9 @@ export const CURRICULUM = {
           {
             "label": "2. Choose the clean action-verb bullet for a completed summer role in 2024.",
             "opts": [
-              "Coordinate customer pickups in 2024.",
-              "Coordinated customer pickups in 2024.",
-              "I coordinate customer pickups in 2024."
+              "Coordinate customer orders in 2024.",
+              "Coordinated customer orders in 2024.",
+              "I coordinate customer orders in 2024."
             ],
             "best": 1
           },
@@ -16633,18 +16648,45 @@ export const CURRICULUM = {
               "Education"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Which interview sentence uses exact grammar for a main strength?",
+            "opts": [
+              "One of my strengths is calm focus.",
+              "One of my strengths are calm focus.",
+              "I am interesting in dispatch work."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. How do you correctly finish 'A challenge arose, and I solved it...'?",
+            "opts": [
+              "by check the daily sheet.",
+              "by checking every sheet.",
+              "to check the daily sheet."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Where should 'Volunteer at Local Charity (2023–Present)' go on a CV?",
+            "opts": [
+              "Email Greeting",
+              "Reference Note",
+              "Activities"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! Sharp, scannable CV formatting.",
+        "goodOutcome": "6/6 right! Sharp, scannable CV formatting.",
         "trapNote": "Drop 'I' on CV bullets, use present verbs for current roles, and past verbs for past roles."
       },
       "liveJigsaw": {
         "title": "Full Mock Job Interview (Interviewer <-> Candidate)!",
-        "mission": "Run a real job interview right now! Minute 1: Partner A interviews Partner B..",
+        "mission": "Run a real job interview right now! Minute 1: Partner A interviews Partner B, then swap roles!",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Excuse me, could I ask about 4 scannable sections?",
-          "Sure! At Yanbu Industrial City, we usually use present vs. past.",
+          "Excuse me, could I ask about your 4 scannable CV sections?",
+          "Sure! At Yanbu Industrial City, we use present verbs for current roles and past for finished roles.",
           "Let's double-check that sentence together before we finish."
         ],
         "gapSummary": "Swap roles using action verbs and one solved issue.",
@@ -16659,7 +16701,7 @@ export const CURRICULUM = {
               "Clue: Volunteer library work and football captaincy prove real teamwork.",
               "Use: 2 phrases (One of my strengths is, I have experience in, I solved it by)."
             ],
-            "spokenStarter": "Excuse me — Include clear dates and volunteer leadership.",
+            "spokenStarter": "Good morning, thank you for coming! Can you tell me about yourself?",
             "verifyPrompt": "Which CV heading best holds 'Excel Pivot Tables, Arabic (Native), English (B1)'?",
             "verifyOptions": [
               "Core Skills",
@@ -16669,8 +16711,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شرح بالعربية — إعلانات الوظائف والسيرة الذاتية بأفعال قوية ومقابلة العمل الأولى",
-            "stretchTrap": "One of my strengths is... / I solved it by... — e.g. \"A challenge I faced was..., and I solved it by...\"",
-            "stretchAns": "Spoken and written proficiency levels are listed cleanly under Languages or Skills."
+            "stretchTrap": "Fix this sentence: \"One of my strengths are staying calm, and I solved it by check logs.\"",
+            "stretchAns": "Use singular 'is' and 'by + -ing': \"One of my strengths is staying calm, and I solved it by checking logs.\""
           },
           {
             "key": "role_b",
@@ -16680,9 +16722,9 @@ export const CURRICULUM = {
             "facts": [
               "Do: Answer in full sentences using 'I have experience in...', 'One of my strengths is...', and 'I solved it by + V-ing'—then swap and interview Partner A!",
               "Clue: A shipment label tore, and I solved it by cross-checking barcodes.",
-              "Use: Repeat times and details aloud and repeat key times aloud."
+              "Use: Pair every strength with one short real example and close politely."
             ],
-            "spokenStarter": "Sure! Let me repeat that time to be safe.",
+            "spokenStarter": "One of my main strengths is staying calm during busy shifts.",
             "verifyPrompt": "Which bullet uses the accurate verb form for a student's current part-time desk job?",
             "verifyOptions": [
               "Updated last July",
@@ -16897,8 +16939,8 @@ export const CURRICULUM = {
           "clue": "Answer in 2 clear sentences using \"4 Scannable Sections\", then ask \"And you?\""
         },
         {
-          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Present vs. Past\".",
-          "clue": "Answer in 2 clear sentences using \"Present vs. Past\", then ask \"And you?\""
+          "q": "Ask your partner 1 question about Yanbu Industrial City using \"Present vs. Past Verbs\".",
+          "clue": "Answer in 2 clear sentences using \"Present vs. Past Verbs\", then ask \"And you?\""
         },
         {
           "q": "Ask your partner 1 question about Yanbu Industrial City using \"5 Power Starters\".",
@@ -16919,8 +16961,8 @@ export const CURRICULUM = {
           "...and assist 40+ customers."
         ],
         [
-          "A challenge I faced was...,...",
-          "...and I solved it by."
+          "A challenge I faced was a late truck,...",
+          "...and I solved it by calling dispatch early."
         ],
         [
           "Close politely: 'Do you...",
