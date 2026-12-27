@@ -7235,6 +7235,33 @@ export const CURRICULUM = {
               "Send plain CSV open links"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Explainable AI (XAI) Rule",
+            "opts": [
+              "Hide model scoring logic",
+              "Drop vendors with no note",
+              "Show clear flag reasons"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Encrypt At Rest & In Transit",
+            "opts": [
+              "Shield stored + sent data",
+              "Compress large video files",
+              "Speed up dock bar scanners"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Brand-New ZATCA Customs Rule",
+            "opts": [
+              "Trust chat answer directly",
+              "Verify official ZATCA notice",
+              "Share chat rule with drivers"
+            ],
+            "best": 1
           }
         ],
         "trapNote": "Watch out: Pasting real ZATCA tax IDs and bank IBANs into a free public chatbot leaks private company data!",
@@ -7245,9 +7272,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Write 3 clear company guardrails on paper: [1 Fairness] [2 Privacy] [3 Human Approval].",
         "phrases": [
-          "The AI keeps rejecting good regional vendors because [state your specific workplace choice].",
-          "To protect private supplier prices, staff must never [state your specific workplace choice].",
-          "Our Human-in-the-Loop rule states that [state your specific workplace choice]."
+          "The AI keeps rejecting good regional vendors because ___.",
+          "To protect private supplier prices, staff must never ___.",
+          "Our Human-in-the-Loop rule states that ___."
         ],
         "gapSummary": "Added bias audits + human review on supplier rejections, banned public AI uploads of private data, and enforced encryption.",
         "resolutionPoints": [
@@ -7349,48 +7376,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "Why do security teams encrypt logistics data both 'at rest' and 'in transit'?",
+          "stem": "Why do security teams encrypt logistics data both \"at rest\" and \"in transit\"?",
           "options": [
-            "Manual checks on fast pack lines",
-            "To protect files stored and traveling",
-            "To delete old customer invoice rows",
-            "To hide late delivery dates from staff"
+            "Compress large video records",
+            "Protect stored and sent files",
+            "Speed up dock laser scanning",
+            "Strip duplicate order dates"
           ],
           "ans": 1,
-          "rationale": "Encrypting at rest protects stored databases; encrypting in transit protects data moving over networks."
+          "rationale": "At-rest encryption shields stored databases, while in-transit encryption protects data moving online."
         },
         {
-          "stem": "A deep neural model denies credit to three reliable regional vendors, and no manager can tell why. What risk is this?",
+          "stem": "A deep model denies credit to three reliable regional vendors, and no manager can tell why. What risk is this?",
           "options": [
-            "Excessive disk storage",
-            "Fast 5G roaming",
-            "Black box opacity",
-            "Clean data wrangling"
-          ],
-          "ans": 2,
-          "rationale": "A 'black box' model cannot explain how it reached a decision, hurting accountability."
-        },
-        {
-          "stem": "Hackers slip 800 fake damaged-box rows into an AI training folder so quality cameras fail later. Name this attack.",
-          "options": [
-            "Order classification",
-            "Data encryption",
-            "Staff reskilling",
-            "Data poisoning"
+            "Unlabeled CSV table",
+            "Missing backup copy",
+            "Data poisoning risk",
+            "Black-box opacity"
           ],
           "ans": 3,
-          "rationale": "Intentionally corrupting training inputs so a model makes wrong predictions is Data Poisoning."
+          "rationale": "A black-box model hides how it reached a decision, making fairness audits hard."
         },
         {
-          "stem": "Before pasting secret supplier pricing into an online LLM, what two rules keep company data safe?",
+          "stem": "Attackers slip 800 fake damaged-box rows into an AI training folder so cameras fail later. Name this attack.",
           "options": [
-            "Access control plus data anonymizing",
-            "Public Wi-Fi plus shared passwords",
-            "Skipping audits plus raw uploads",
-            "Deleting logs plus ignoring privacy"
+            "Data poisoning",
+            "Schema mismatch",
+            "Model overfitting",
+            "Phishing attack"
           ],
           "ans": 0,
-          "rationale": "Strict access control and hiding/encrypting confidential numbers prevent data leaks."
+          "rationale": "Corrupting training inputs on purpose so a model makes bad choices is called data poisoning."
+        },
+        {
+          "stem": "Before sharing supplier data near online AI tools, which two rules keep company secrets safe?",
+          "options": [
+            "Open sharing and raw dumps",
+            "Public Wi-Fi and shared IDs",
+            "Skipped audits and postings",
+            "Access control and masking"
+          ],
+          "ans": 3,
+          "rationale": "Strict access control and removing private IDs prevent leaks of secret pricing and supplier data."
         }
       ],
       "deliverable": {
@@ -7566,7 +7593,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–27",
         "ARENA": "Slides 28–30"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Explain how unfair past records can cause AI to reject good small suppliers.",
+          "clue": "AI learns from old history, so skewed data repeats bias unless humans review."
+        },
+        {
+          "q": "Compare a black-box AI model with Explainable AI (XAI) in one sentence.",
+          "clue": "Black-box hides why it decided; XAI shows clear reasons managers can audit."
+        },
+        {
+          "q": "Give one real logistics example of data poisoning and how to block it.",
+          "clue": "Fake rows slipped into training data—screen and verify outside files before retraining."
+        },
+        {
+          "q": "Explain why we encrypt data both \"at rest\" and \"in transit.\"",
+          "clue": "At rest protects stored databases; in transit protects data moving online."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Unfair historical training data...",
+          "...causes AI to repeat old bias."
+        ],
+        [
+          "Explainable AI (XAI) helps teams...",
+          "...see clear reasons behind each flag."
+        ],
+        [
+          "Data poisoning happens when...",
+          "...fake rows corrupt a training folder."
+        ],
+        [
+          "Encryption at rest and in transit...",
+          "...protects stored and moving files."
+        ],
+        [
+          "Access control and data masking...",
+          "...keep secret supplier pricing safe."
+        ],
+        [
+          "Human-in-the-Loop review ensures...",
+          "...managers approve sensitive rejections."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who can explain historical AI bias with a supplier example.",
+        "Find someone who knows why black-box models are risky for audits.",
+        "Find someone who can explain data poisoning in plain English.",
+        "Find someone who knows what encrypting \"at rest\" vs. \"in transit\" means.",
+        "Find someone who knows why ZATCA tax IDs stay out of public chatbots.",
+        "Find someone who can explain what Human-in-the-Loop review protects."
+      ]
     },
     {
       "index": 11,
