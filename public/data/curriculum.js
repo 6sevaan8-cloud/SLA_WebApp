@@ -11114,7 +11114,7 @@ export const CURRICULUM = {
             "label": "1. Clean Steps First",
             "opts": [
               "Automate 7 steps as-is",
-              "Digitize extra stamp steps",
+              "Keep extra stamp steps",
               "Cut waste steps first"
             ],
             "best": 2
@@ -11124,7 +11124,7 @@ export const CURRICULUM = {
             "opts": [
               "Direct API app link",
               "Weekly emailed CSVs",
-              "Fragile screen clicks"
+              "Slow screen clicks"
             ],
             "best": 0
           },
@@ -11133,7 +11133,34 @@ export const CURRICULUM = {
             "opts": [
               "Drop orders on brief lag",
               "Retry queue + hold alert",
-              "Ship on credit hold"
+              "Ship on unpaid credit"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Messy PDF to Legacy ERP",
+            "opts": [
+              "AI read + RPA entry",
+              "Manual retype by hand",
+              "Skip ERP stock entry"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. VIP Order > 25,000 SAR",
+            "opts": [
+              "Auto-ship with no check",
+              "Cancel every large order",
+              "Pause at manager gate"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Start Event (Trigger)",
+            "opts": [
+              "Wait for Friday email",
+              "New portal order event",
+              "Check paper tray hourly"
             ],
             "best": 1
           }
@@ -11146,9 +11173,9 @@ export const CURRICULUM = {
         "mission": "Read your private clue aloud to your team. Then pick the safest 4-step plan together.",
         "paperGoal": "Sketch Before (6 messy steps) vs. After (4 clean Trigger → Condition → Action → Human Gate steps).",
         "phrases": [
-          "Before we add any bot or API, we must remove [state your specific workplace choice].",
-          "The Trigger that starts our new workflow is [state your specific workplace choice].",
-          "For VIP orders over 25,000 SAR, the Condition routes to [state your specific workplace choice]."
+          "Before we add any bot or API, we must remove ___.",
+          "The Trigger that starts our new workflow is ___.",
+          "For VIP orders over 25,000 SAR, the Condition routes to ___."
         ],
         "gapSummary": "Removed duplicate address typing first, then built a clean Trigger-Condition-Action flow with a 25,000 SAR human gate.",
         "resolutionPoints": [
@@ -11250,48 +11277,48 @@ export const CURRICULUM = {
       },
       "cases": [
         {
-          "stem": "How does Business Workflow Automation differ from single-task RPA?",
+          "stem": "How does end-to-end workflow automation differ from a single-task RPA bot?",
           "options": [
-            "Simple moving averages on past sales",
-            "It automates a full multi-team chain",
-            "It removes all API bridges",
-            "Keeping teams in separate data silos"
+            "It clicks only one legacy screen",
+            "It links a full multi-team flow",
+            "It removes all human approvals",
+            "It blocks modern cloud API links"
           ],
           "ans": 1,
-          "rationale": "Workflow automation connects an entire sequence of tasks across systems and departments."
+          "rationale": "Workflow automation connects connected steps across apps and departments from start to finish."
         },
         {
-          "stem": "Before automating its returns flow, a hub draws every current step and finds two duplicate checks. What did Process Mapping prevent?",
+          "stem": "Before automating returns, a hub maps every step and cuts two duplicate checks. What mistake did this prevent?",
           "options": [
-            "Fast real-time API syncing",
-            "Clean order confirmations",
-            "Automating wasted duplicate steps",
-            "Protecting customer passwords"
-          ],
-          "ans": 2,
-          "rationale": "Mapping the As-Is state exposes slow steps so teams cut waste before automating."
-        },
-        {
-          "stem": "A modern e-commerce checkout and modern cloud ERP both offer APIs, while an old billing terminal has none. Which pairing works best?",
-          "options": [
-            "Manual typing for both apps",
-            "Easy-to-break screen bots after UI shifts",
-            "RPA only on the modern checkout",
-            "APIs for modern, RPA for legacy"
+            "Using direct cloud APIs",
+            "Tracking clear KPI logs",
+            "Adding human risk gates",
+            "Automating wasted steps"
           ],
           "ans": 3,
-          "rationale": "Direct APIs connect modern apps cleanly, while RPA bridges old UI-only legacy screens."
+          "rationale": "Mapping the current As-Is workflow lets teams delete waste before building any automation."
         },
         {
-          "stem": "An inbound desk receives messy unstructured supplier PDFs that must enter an old green-screen ERP, with SAR 50k+ orders checked by a lead. Name the full setup.",
+          "stem": "Two modern cloud apps have APIs, while one old billing screen has none. Which connection plan is smartest?",
           "options": [
-            "Intelligent Automation plus HITL",
-            "Zero-shot guessing without checks",
-            "Data silos plus manual retyping",
-            "Unguided two-word zero-shot prompts"
+            "API for cloud, RPA for legacy",
+            "RPA bots for all three tools",
+            "Manual typing for old screens",
+            "CSV exports every single hour"
           ],
           "ans": 0,
-          "rationale": "AI + RPA (Intelligent Automation) handles messy PDFs into legacy ERP, and HITL secures big orders."
+          "rationale": "Use stable direct APIs for modern cloud apps and save RPA screen bots for old UI-only tools."
+        },
+        {
+          "stem": "Messy PDFs enter an old ERP, and orders above SAR 50,000 pause for a team lead. What setup is this?",
+          "options": [
+            "Pure rule-based screen entry",
+            "Unguided zero-shot chat drafts",
+            "Intelligent automation + HITL",
+            "Unconnected desktop data silos"
+          ],
+          "ans": 2,
+          "rationale": "AI reads messy PDFs, RPA enters the old ERP, and HITL reviews high-value orders safely."
         }
       ],
       "deliverable": {
@@ -11471,7 +11498,59 @@ export const CURRICULUM = {
         "JIGSAW": "Slides 13–23",
         "DELIVERABLE": "Slides 24–27",
         "ARENA": "Slides 28–30"
-      }
+      },
+      "mixerPrompts": [
+        {
+          "q": "Why must teams map the As-Is process and cut duplicate steps BEFORE automating?",
+          "clue": "Automating a messy process only speeds up waste and errors instead of fixing them."
+        },
+        {
+          "q": "When should you pick a direct API instead of a screen-clicking RPA bot?",
+          "clue": "Use direct APIs for modern cloud apps; save RPA bots for old UI-only legacy screens."
+        },
+        {
+          "q": "Explain how Intelligent Automation (AI + RPA) handles messy supplier PDFs.",
+          "clue": "AI reads unstructured PDF fields, then RPA types clean values into the legacy ERP."
+        },
+        {
+          "q": "Why do VIP orders above 25,000 SAR pause at a Human-in-the-Loop gate?",
+          "clue": "Protects big budgets and catches unusual exceptions before trucks dispatch."
+        }
+      ],
+      "halfSentences": [
+        [
+          "Before automating any office flow...",
+          "...map the As-Is steps and cut waste."
+        ],
+        [
+          "A direct cloud API connects...",
+          "...two modern apps without screen clicks."
+        ],
+        [
+          "An RPA screen-click bot bridges...",
+          "...older legacy tools with no API."
+        ],
+        [
+          "Intelligent Automation combines...",
+          "...AI reading with clean RPA entry."
+        ],
+        [
+          "A Human-in-the-Loop gate pauses...",
+          "...VIP orders over 25,000 SAR for approval."
+        ],
+        [
+          "If a carrier API lags at peak hour...",
+          "...hold orders in a retry queue safely."
+        ]
+      ],
+      "bingoPrompts": [
+        "Find someone who knows why we map As-Is steps before automating.",
+        "Find someone who can explain API vs. RPA in one sentence.",
+        "Find someone who knows what starts an automated Trigger.",
+        "Find someone who can describe Intelligent Automation (AI + RPA).",
+        "Find someone who knows why 25,000 SAR orders need a human gate.",
+        "Find someone who knows what a retry queue protects during API lag."
+      ]
     },
     {
       "index": 18,
