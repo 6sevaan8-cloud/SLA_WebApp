@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 24–29) • CLOs 1.1, 3.1",
       "title": "SRM & CRM Collaboration: Trust & Integration",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -2563,10 +2563,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "التعاون طويل الأمد مع الموردين (SRM) والعملاء (CRM) يبني الثقة ويقلل التكلفة والمفاجآت.",
         "points": [
-          "SRM يركز على الموردين في الخلف (جودة، التزام، ابتكار).",
-          "CRM يركز على العملاء في الأمام (الخدمة، الولاء، التوقعات).",
-          "تبادل البيانات الصادق يمنع أزمات نقص المخزون المفاجئة."
-        ]
+          "إدارة علاقات الموردين (SRM) تركز على الخلف (المنبع) لبناء جودة والتزام وابتكار مشترك.",
+          "إدارة علاقات العملاء (CRM) تركز على الأمام (المصب) لحماية الولاء ومراقبة مستويات الخدمة (SLA).",
+          "ليس كل مورد استراتيجياً؛ اشترِ المستلزمات البسيطة بعروض سريعة، واستثمر SRM مع الموردين الحرجين.",
+          "مشاركة التوقعات وبيانات ERP بصدق تمنع الطلبات المفاجئة ونقص المخزون في الاتجاهين."
+        ],
+        "activityTip": "في النشاط العملي: اربط الموردين الاستراتيجيين بخطط 12 أسبوعاً، وأبلغ العملاء مبكراً عند أي تأخير."
       },
       "stage1": {
         "blueprintTitle": "L03 Key Lesson Points",
@@ -2652,14 +2654,41 @@ export const CURRICULUM = {
           {
             "label": "3. Office Paperclips vs. Core Engine Vendor",
             "opts": [
-              "Deep weekly reviews for both items",
-              "Spot buying daily for both items",
-              "Simple buys on clips, SRM on engines"
+              "Deep weekly reviews on both items.",
+              "Spot price bids for both suppliers.",
+              "Quick bids on clips; SRM engines."
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Global Shortage Allocation",
+            "opts": [
+              "Trusted fair-paying SRM partners.",
+              "One-time spot bidders cutting price.",
+              "Buyers delaying invoice payments."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Preventing Panic Ordering",
+            "opts": [
+              "Hide live store stock from vendors.",
+              "Share live ERP sales and forecasts.",
+              "Send rush phone orders every Friday."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Joint KPI Review Habit",
+            "opts": [
+              "Blame carriers when dates slip.",
+              "Wait yearly for price-only bids.",
+              "Track OTIF and defects together."
             ],
             "best": 2
           }
         ],
-        "goodOutcome": "Vendor on-time rose to 98% and key buyer renewed a 3-year contract!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Bullying critical suppliers kills trust and leaves you last in line during shortages!"
       },
       "liveJigsaw": {
@@ -2667,9 +2696,9 @@ export const CURRICULUM = {
         "mission": "Compare 4 relationship facts to turn enemies back into trusted partners.",
         "paperGoal": "Draw Supplier (SRM) ← You → Customer (CRM) with 2-way arrows.",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the broken link in trust happened because...",
+          "Let us compare our upstream SRM and downstream CRM clues.",
+          "So our best fix shares rolling forecasts and early updates."
         ],
         "gapSummary": "Compare 4 relationship facts to turn enemies back into trusted partners.",
         "roles": [
@@ -2691,8 +2720,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "مشاركة التوقعات تحمي المورد من الطلبات المفاجئة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens when a buyer keeps doubling orders without warning the supplier?",
+            "stretchAns": "The supplier faces panic overtime, missed delivery dates, and broken trust."
           },
           {
             "key": "B",
@@ -2712,8 +2741,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التحديث الصادق المبكر يحافظ على ولاء العميل.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does silence during a 2-day shipment delay hurt more than the delay itself?",
+            "stretchAns": "Buyers lose trust, face surprise stockouts, and switch to a rival brand."
           },
           {
             "key": "C",
@@ -2754,8 +2783,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "مراجعة المؤشرات المشتركة تعزز التعاون.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do joint quarterly KPI reviews replace blame between partners?",
+            "stretchAns": "Both sides look at shared OTIF, defects, and lead times to fix root causes together."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Global shortage hits! Strategic SRM partner gives YOU priority stock over transactional rivals!",
@@ -2782,7 +2811,7 @@ export const CURRICULUM = {
           "Lists 2 real trust/data habits on each side."
         ],
         "keywords": "SRM, CRM, forecast, trust, segmentation, SLA",
-        "modelAnswer": "SRM (left): share 12-week forecasts and run joint quality reviews with key vendors. CRM (right): give proactive ETA alerts and act on repeat feedback to keep loyal buyers.",
+        "modelAnswer": "SRM (left): share 12-week rolling forecasts and run joint quality reviews with key vendors. CRM (right): send proactive ETA delay alerts and act on repeat buyer feedback to protect long-term customer loyalty.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -2955,7 +2984,19 @@ export const CURRICULUM = {
       "mixerPrompts": [
         {
           "q": "Think of 1 company with GREAT CRM — what do they do well?",
-          "clue": "Explain 1 habit."
+          "clue": "Explain 1 habit that keeps you loyal."
+        },
+        {
+          "q": "Name 1 strategic supplier and 1 transactional item in a hospital.",
+          "clue": "Explain which one needs weekly SRM reviews."
+        },
+        {
+          "q": "Act out a 20s honest ETA delay call to a Jeddah retail buyer.",
+          "clue": "Give the new ETA and 1 backup plan."
+        },
+        {
+          "q": "Why does sharing ERP sales data help both buyer and vendor?",
+          "clue": "Ask: 'What panic problem does it stop?'"
         }
       ],
       "halfSentences": [
@@ -2966,13 +3007,31 @@ export const CURRICULUM = {
         [
           "CRM protects loyal customers downstream...",
           "...through honest updates and fast issue resolution."
+        ],
+        [
+          "Low-risk office paper belongs to...",
+          "...simple transactional price bidding."
+        ],
+        [
+          "Critical chip or pharma vendors need...",
+          "...deep strategic SRM partnerships."
+        ],
+        [
+          "During a sudden global shortage...",
+          "...vendors prioritize trusted fair-paying partners."
+        ],
+        [
+          "When a shipment runs one day late...",
+          "...warn the buyer early with a backup ETA."
         ]
       ],
       "bingoPrompts": [
-        "Define SRM.",
-        "Define CRM.",
-        "Give 1 transactional item.",
-        "Give 1 strategic item."
+        "Find someone who can define SRM clearly.",
+        "Find someone who can define CRM clearly.",
+        "Find someone who can name 1 transactional item.",
+        "Find someone who can name 1 strategic item.",
+        "Find someone who experienced great customer service.",
+        "Find someone who knows what OTIF tracks in joint KPIs."
       ]
     },
     {
