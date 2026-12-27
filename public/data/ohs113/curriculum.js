@@ -4109,8 +4109,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
-        "points": []
+        "bigIdea": "مراجعة شاملة للوحدات 1–3 استعدادًا لاختبار منتصف الفصل: كيف يفكر مسؤول السلامة الميداني لتصنيف المخاطر وحساب درجة الخطورة واختيار الإشعار والضبط الأقوى.",
+        "points": [
+          "الوحدة 1: لا تخلط بين الخطر (المسبب) والمخاطرة (الاحتمالية × الشدة) أو الحادث الوشيك (بلا إصابة). تذكر أن التكاليف غير المباشرة غير مؤمّن عليها وغالبًا 4 أضعاف المباشرة.",
+          "الوحدة 2: التدقيق الدوري يمثل خطوة الفحص (Check) في دورة PDCA، وترقية الإدارة للحواجز تمثل خطوة التحسين (Act). الخطر المميت الفوري يستدعي إشعار إيقاف أحمر فورًا.",
+          "الوحدة 3A/B: تحليل سلامة المهمة (JSA) يتم قبل العمل، وتوجد 5 فئات للمخاطر. افصل الرافعات الشوكية عن المشاة بحواجز فولاذية مثبّتة لا بالطلاء فقط.",
+          "الوحدة 3C: في مصفوفة 5×5 تعني الدرجة 15–25 خطرًا حرجًا يوقف العمل، مع رعاية الموظفين الأكثر عرضة. طبّق التسلسل الهرمي (الإزالة، الاستبدال، الهندسة) قبل معدات الحماية."
+        ],
+        "activityTip": "في اختبار الكتابة: اجعل الإجابة القصيرة جملة فعلية واضحة (10–20 كلمة)، والفقرة التطبيقية 30–40 كلمة تغطي النقاط الثلاث المطلوبة بالكامل."
       },
       "stage1": {
         "blueprintTitle": "Units 1–3 Rapid Audit Synthesis",
@@ -4175,29 +4181,56 @@ export const CURRICULUM = {
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
-            "label": "1. At NEOM Safety Zone, a sharp rack edge slices zero hands this week yet sits at eye level. Classify it:",
+            "label": "1. At NEOM Safety Zone, a sharp rack edge cuts zero hands this week yet sits at eye level. Classify it:",
             "opts": [
               "An open physical hazard",
-              "A closed near miss file",
-              "An indirect cost bill"
+              "A closed near-miss file",
+              "An indirect cost record"
             ],
             "best": 0
           },
           {
-            "label": "2. After reviewing audit scores, senior leaders fund permanent steel dock guards. Which PDCA step is this?",
+            "label": "2. After checking audit scores, leaders fund bolted steel dock barriers. Which PDCA step is this?",
             "opts": [
               "Check step counting flaws",
               "Act step upgrading safety",
-              "Do step running one drill"
+              "Do step briefing crews"
             ],
             "best": 1
           },
           {
-            "label": "3. An unguarded dock task scores Likelihood 4 and Severity 5 (total 20). Which action follows Units 1–3?",
+            "label": "3. An unguarded dock drop scores Likelihood 4 and Severity 5 (total 20). Which action follows Units 1–3?",
             "opts": [
-              "Issue PPE and finish shift",
-              "Add warning tape for Friday",
-              "Halt work and add a barrier"
+              "Issue vests and keep going",
+              "Place cones until next week",
+              "Stop work and fit barriers"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. A Yanbu depot swaps toxic floor solvent for safe water-based soap. Which Hierarchy tier is this?",
+            "opts": [
+              "Tier 2 Substitution fix",
+              "Tier 3 Engineering wall",
+              "Tier 4 Admin shift rule"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A warehouse logbook is missing dates and signatures, with no instant deadly danger. Which HRSD notice fits?",
+            "opts": [
+              "Red Prohibition shutdown",
+              "Yellow Improvement order",
+              "Verbal Warning reminder"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A new temporary loader bends 200 times per shift to lift 25 kg sacks. Which fix beats PPE and posters?",
+            "opts": [
+              "Give thicker cotton gloves",
+              "Post bright lifting charts",
+              "Fit raised vacuum lifters"
             ],
             "best": 2
           }
@@ -4207,7 +4240,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Mock HRSD Inspection Defense (Units 1–3 Synthesis)",
-        "mission": "Run a 3-minute formal inspection debrief: compute Breach 2's score & notice, relocate the.",
+        "mission": "Run a 3-minute inspection debrief: score Breach 2, pick its HRSD notice, move hot work outside, and upgrade Aisle 3 above paint.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -4235,7 +4268,7 @@ export const CURRICULUM = {
               "To lower audit record counts"
             ],
             "verifyAns": 1,
-            "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "اقترح إشعار الإيقاف الأحمر للجلخ بجانب الكيماويات، واطلب حاجزًا فولاذيًا للممر 3.",
             "stretchTrap": "Segregate forklifts with steel barriers (not paint). Score 15–25 = Critical Stop; always check vulnerable newcomers.",
             "stretchAns": "Step-by-step pre-task hazard breakdown is a Job Safety Analysis (JSA)."
           },
@@ -4258,7 +4291,7 @@ export const CURRICULUM = {
               "Training a backup new hire"
             ],
             "verifyAns": 3,
-            "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "لديك 18 مترًا من الحواجز الفولاذية وساحة خارجية فارغة؛ انقل العمل الساخن خارجًا فورًا.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -4280,7 +4313,7 @@ export const CURRICULUM = {
               "Only for night truck drivers"
             ],
             "verifyAns": 0,
-            "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "تأكد من ذكر درجة الخطورة (20)، نوع الإشعار النظامي، ومستوى الضبط الهندسي أو الاستبدال.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -4302,7 +4335,7 @@ export const CURRICULUM = {
               "Act rules into claim payouts"
             ],
             "verifyAns": 2,
-            "arHint": "Midterm Field Audit Revision — Units 1–3 Applied Mastery — Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "نظّم النقاش في 3 دقائق وسجّل حكمَي الإشعار والضبط بتوقيع الفريق على الورقة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -4315,7 +4348,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 2
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "R01_Q1",
+          "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #1",
+          "stem": "Three empty crates drop beside a loading bay at Al-Kharj without hurting staff. Why must managers still log it?",
+          "options": [
+            "To raise direct medical bills",
+            "To fix causes before injury",
+            "To issue a yellow PPE card",
+            "To lower audit record counts"
+          ],
+          "ans": 1,
+          "rationale": "Near-miss reports reveal weak controls early so serious accidents can be stopped first."
+        },
+        {
+          "id": "R01_Q2",
+          "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #2",
+          "stem": "After a conveyor jam hurts an operator, which cost is an uninsured indirect loss for the depot?",
+          "options": [
+            "Paid ambulance transport fee",
+            "Insured clinic stitch charge",
+            "Hospital medicine claim bill",
+            "Training a backup new hire"
+          ],
+          "ans": 3,
+          "rationale": "Recruiting and training a replacement worker are hidden indirect costs outside insurance payouts."
+        },
+        {
+          "id": "R01_Q3",
+          "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #3",
+          "stem": "A site earns ISO 45001 approval in Medina. Does it still have to obey Saudi HRSD safety checks?",
+          "options": [
+            "Yes, both duties apply daily",
+            "No, ISO cancels state visits",
+            "Only after a major incident",
+            "Only for night truck drivers"
+          ],
+          "ans": 0,
+          "rationale": "ISO 45001 is a voluntary management standard and never overrides mandatory Saudi HRSD law."
+        },
+        {
+          "id": "R01_Q4",
+          "tag": "Units 1–3 Midterm Consolidation • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #4",
+          "stem": "Quarterly audits show dock mirror blind spots cause bumps, so managers fit convex mirrors right away. Which PDCA link is this?",
+          "options": [
+            "Plan goals into Do posters",
+            "Do classes into Plan budgets",
+            "Check data into Act upgrades",
+            "Act rules into claim payouts"
+          ],
+          "ans": 2,
+          "rationale": "Turning audit findings (Check) into lasting physical fixes (Act) drives continuous improvement."
+        }
+      ],
       "deliverable": {
         "title": "Midterm Dress-Rehearsal Writing Sprint (1 SAQ + 1 30–40W LAQ)",
         "prompt": "On blank paper, draft a 30–40 word response: New temporary loaders are unloading heavy chemical drums in a shared forklift aisle with only painted floor lines (L=4, S=4). State the Risk Score, why they are vulnerable, and 1 Engineering fix.",
@@ -4460,55 +4546,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at NEOM Safety Zone and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Give 1 real example of a Hazard vs. Risk from a Saudi warehouse aisle.",
+          "clue": "Name the hazard source first, then say how likely harm is."
         },
         {
-          "q": "Tell your partner 1 rule from Midterm Field Audit Revision that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "When does an HRSD inspector issue a Red Prohibition Notice instead of Yellow?",
+          "clue": "Think about right-now deadly danger vs. missing paperwork."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Tell your partner why bolted steel barriers beat yellow floor paint in Aisle 3.",
+          "clue": "Compare Tier 3 Engineering with Tier 4 Admin rules."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Why should a supervisor check a temporary newcomer more closely on a score-20 task?",
+          "clue": "Mention vulnerable workers, JSA, and critical 15–25 priority."
         }
       ],
       "halfSentences": [
         [
-          "When inspecting Unit 1 Core Traps...",
-          "...Never confuse Hazard (the spill) with Risk (chance × severit"
+          "A hazard is the source of harm...",
+          "...while risk is likelihood times severity."
         ],
         [
-          "When inspecting Unit 2 Core Traps...",
-          "...Audits = PDCA 'Check'; Leadership upgrade = 'Act'. Imminent "
+          "In the ISO 45001 PDCA cycle...",
+          "...audits are Check and upgrades are Act."
         ],
         [
-          "When inspecting Unit 3A/B Core Traps...",
-          "...Segregate forklifts with steel barriers (not paint). Score 1"
+          "If imminent deadly danger exists...",
+          "...issue a Red Prohibition Notice at once."
         ],
         [
-          "When inspecting Unit 3C Core Traps...",
-          "...Never jump straight to PPE or warning posters when Eliminati"
+          "Before workers start a risky task...",
+          "...complete a step-by-step JSA safety check."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "A 5×5 matrix score of 15 to 25...",
+          "...means Critical risk and immediate stop work."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "In the Hierarchy of Control...",
+          "...physical Engineering guards always beat PPE."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from R01.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who can explain the difference between a Hazard and a Risk.",
+        "Find someone who can name two uninsured indirect accident costs.",
+        "Find someone who knows when to issue a Red vs. Yellow HRSD notice.",
+        "Find someone who can name all five warehouse hazard classes.",
+        "Find someone who can calculate a 5×5 Risk Matrix score and its action.",
+        "Find someone who can rank the 5 tiers of the Hierarchy of Control."
       ],
       "googleSlidesId": "1E8aiMQMWgCtGQsO3cIfVERcyd18zErZaYznXaXmJyj4"
     },
