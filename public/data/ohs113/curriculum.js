@@ -6284,8 +6284,14 @@ export const CURRICULUM = {
         }
       ],
       "arabicGuide": {
-        "bigIdea": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
-        "points": []
+        "bigIdea": "الفرق بين السلامة والصحة المهنية، وتقييم الرفع اليدوي (LITE)، والتعامل مع الإجهاد الحراري والضوضاء وإشارات ISO ومسح DRSABCD.",
+        "points": [
+          "نموذج LITE والرفع الآمن: قيّم الحمولة (Load)، الفرد (Individual)، المهمة (Task)، والبيئة (Environment). اثنِ ركبتيك وأبقِ الصندوق قريبًا من الخصر ولا تلوِ ظهرك.",
+          "الحرارة والضوضاء والاهتزاز: الإجهاد الحراري (تعرّق شديد) يُعالج بالظل والماء، أما ضربة الشمس (جلد حار جاف وتشوش) فحالة طوارئ 997. الضوضاء ≥85 ديسيبل تتطلب حماية سمع وتدوير الأدوات المهتزة.",
+          "إشارات ISO الأربعة: الأحمر دائرة بشريط (ممنوع)، الأصفر مثلث (تحذير)، الأزرق دائرة (إلزامي PPE)، والأخضر مستطيل (مخرج طوارئ أو إسعافات أولية).",
+          "أهداف الإسعافات (3 P's) ومسح DRSABCD: حفظ الحياة، منع التفاقم، وتعزيز التعافي. نفّذ DRSABCD بالترتيب وابدأ بفحص الخطر (Danger) أولًا ثم 30:2 للإنعاش القلبي وجهاز AED."
+        ],
+        "activityTip": "لا تلمس مصابًا قرب أسلاك كهربائية أو حركة شاحنات قبل التأكد من زوال الخطر (D) حتى لا تصبح مصابًا ثانيًا."
       },
       "stage1": {
         "blueprintTitle": "Occupational Health, Signs & Emergency First Aid Blueprint",
@@ -6362,9 +6368,9 @@ export const CURRICULUM = {
           {
             "label": "2. A loader bends at the knees and holds a 15 kg crate tight to the waist. Which LITE factor is improved?",
             "opts": [
-              "Environment light check",
+              "Environment floor light",
               "Individual age screening",
-              "Task safe lifting posture"
+              "Task safe lift posture"
             ],
             "best": 2
           },
@@ -6376,6 +6382,33 @@ export const CURRICULUM = {
               "Finish stacking two loads"
             ],
             "best": 0
+          },
+          {
+            "label": "4. A yard clerk stops sweating, looks confused, and has burning hot dry skin at 46°C. What must you do?",
+            "opts": [
+              "Call 997 and cool fast",
+              "Give tea in break room",
+              "Wait ten minutes outside"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. A worker collapses unconscious beside a sparking 380V cable. Which DRSABCD step comes first?",
+            "opts": [
+              "R: check voice response",
+              "D: check live wire risk",
+              "C: start 30 chest pushes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. A technician runs a vibrating hammer-drill for 4 straight hours at 91 dB. What two controls apply?",
+            "opts": [
+              "Red exit and dust mask",
+              "Yellow tape and warm tea",
+              "Blue ear gear and rotate"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Ready for the yard at Yanbu Loading Gate—you read ISO signs, LITE lifting, heat triage, and first aid right.",
@@ -6383,7 +6416,7 @@ export const CURRICULUM = {
       },
       "liveJigsaw": {
         "title": "Summer Yard Health Audit & DRSABCD Emergency Response",
-        "mission": "Triage Adel, Rami, and Bay 9 accurately in priority order using Nurse A's clinical.",
+        "mission": "Triage Adel, Rami, and Bay 9 accurately in priority order using Nurse A's clinical rules and Supervisor B's live yard status.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
           "Stop work first — let's check if the area is safe.",
@@ -6411,7 +6444,7 @@ export const CURRICULUM = {
               "Long reach and fast lift pace"
             ],
             "verifyAns": 0,
-            "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "وضّح الفرق الطبي بين الإجهاد الحراري (تعرّق) وضربة الشمس (جلد جاف حار + 997) وحد 85 ديسيبل.",
             "stretchTrap": "Red Circle-Slash = Prohibition; Yellow Triangle = Hazard Warning; Blue Circle = Mandatory PPE; Green Rectangle = Emergency Exit / First Aid.",
             "stretchAns": "Blue circles mandate required protective behavior/PPE."
           },
@@ -6434,7 +6467,7 @@ export const CURRICULUM = {
               "Environment heat and slope"
             ],
             "verifyAns": 2,
-            "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "شارك أعراض عادل (يتعرق بشدة) ورامي (توقف التعرّق ومشوش) وحالة الورشة 9 عند 91 ديسيبل.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -6456,7 +6489,7 @@ export const CURRICULUM = {
               "Ban on parking red vans"
             ],
             "verifyAns": 1,
-            "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "تأكد من ترتيب الأولوية: رامي أولًا (997)، ثم عادل (تبريد وماء)، ثم ورشة 9 (واقيات سمع وتدوير).",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -6478,7 +6511,7 @@ export const CURRICULUM = {
               "Preventing injury worsening"
             ],
             "verifyAns": 3,
-            "arHint": "Occupational Health, LITE Ergonomics, Stressors, Signs & DRSABCD CPR — Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1",
+            "arHint": "نظّم الفريق خلال 3 دقائق واكتب ترتيب الأولويات الثلاث مع الإجراء الفوري لكل حالة.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -6491,7 +6524,60 @@ export const CURRICULUM = {
         ],
         "bestDecision": 0
       },
-      "cases": [],
+      "cases": [
+        {
+          "id": "L09_Q1",
+          "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #1",
+          "stem": "Under the LITE manual-handling check, which detail belongs under the letter 'I' (Individual)?",
+          "options": [
+            "Strength and prior back injury",
+            "Carton weight and sharp edges",
+            "Wet concrete and dim bay light",
+            "Long reach and fast lift pace"
+          ],
+          "ans": 0,
+          "rationale": "Individual covers personal traits such as strength, training, height, and past back injury."
+        },
+        {
+          "id": "L09_Q2",
+          "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #2",
+          "stem": "A carton is slick, off-balance, and twenty-four kilograms heavy. Which letter of LITE covers those traits?",
+          "options": [
+            "Task posture and reach",
+            "Individual age and skill",
+            "Load weight and grip feel",
+            "Environment heat and slope"
+          ],
+          "ans": 2,
+          "rationale": "Load covers weight, size, shape, grip, and whether contents shift inside the box."
+        },
+        {
+          "id": "L09_Q3",
+          "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #3",
+          "stem": "At Rabigh Yard, a yellow triangle shows a black forklift icon. What does this ISO sign mean?",
+          "options": [
+            "Mandatory rule to drive",
+            "Caution for moving trucks",
+            "Safe path to escape yard",
+            "Ban on parking red vans"
+          ],
+          "ans": 1,
+          "rationale": "Yellow triangular signs with black borders warn staff about nearby hazards."
+        },
+        {
+          "id": "L09_Q4",
+          "tag": "Unit 7 (pp. 122–139) • CLOs 1.1, 2.1, 2.2, 3.1 • ROUND #4",
+          "stem": "Cooling a small steam burn with clean water to stop deeper skin damage matches which First Aid aim?",
+          "options": [
+            "Preserving paper evidence",
+            "Passing legal audit checks",
+            "Picking witness questions",
+            "Preventing injury worsening"
+          ],
+          "ans": 3,
+          "rationale": "First Aid aims to Preserve life, Prevent the condition from worsening, and Promote recovery."
+        }
+      ],
       "deliverable": {
         "title": "Field Inspection Ticket #09 — LITE & DRSABCD Emergency Readiness",
         "prompt": "A worker collapses unconscious beside a noisy 90 dB packing machine where electric cables cross the floor. On blank paper, write a 30–40 word DRSABCD response guide.",
@@ -6636,55 +6722,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Spot 1 hazard at Yanbu Loading Gate and ask your partner how to fix it.",
-          "clue": "Name 1 strong control (guard, barrier, or sign) BEFORE PPE."
+          "q": "Say what all 4 letters of L-I-T-E stand for before lifting a heavy box.",
+          "clue": "Load, Individual, Task, and Environment."
         },
         {
-          "q": "Tell your partner 1 rule from Occupational Health, LITE Ergonomics, that stops injuries.",
-          "clue": "Repeat the rule back and add 1 PPE check."
+          "q": "How can you tell Heat Stroke apart from Heat Exhaustion in a hot Saudi yard?",
+          "clue": "Heavy sweat vs. hot dry skin + confusion (call 997!)."
         },
         {
-          "q": "What should you do FIRST if a forklift leaks oil in Bay 2?",
-          "clue": "Stop work, block the area, and alert the supervisor."
+          "q": "Quiz your partner on the 4 ISO safety sign colors and shapes.",
+          "clue": "Red = No, Yellow = Warning, Blue = Must wear, Green = Safe/Exit."
         },
         {
-          "q": "Give 1 reason near-misses MUST be reported right away.",
-          "clue": "Agree on 1 quick fix so nobody gets hurt tomorrow."
+          "q": "Recite D-R-S-A-B-C-D in order and say what you check FIRST before touching the casualty.",
+          "clue": "Start with Danger (live wires, traffic, chemicals)!"
         }
       ],
       "halfSentences": [
         [
-          "When inspecting LITE & Ergonomics...",
-          "...Prevent MSD back injuries via LITE (Load, Individual, Task, "
+          "To prevent back injuries during manual lifting...",
+          "...check LITE and hold loads close to your waist."
         ],
         [
-          "When inspecting Heat, 85 dB &...",
-          "...Heat Exhaustion = heavy sweating; Heat Stroke = stops sweati"
+          "Hot dry skin, confusion, and no sweating...",
+          "...signal Heat Stroke — call 997 and cool fast."
         ],
         [
-          "When inspecting 4 ISO Safety Sign...",
-          "...Red Circle-Slash = Prohibition; Yellow Triangle = Hazard War"
+          "When daily noise hits 85 dB or higher...",
+          "...use hearing gear and add noise shielding."
         ],
         [
-          "When inspecting 3 P's & DRSABCD...",
-          "...First Aid Aims: Preserve life, Prevent worsening, Promote re"
+          "A solid Blue Circle safety sign means...",
+          "...Mandatory PPE must be worn in this zone."
         ],
         [
-          "If a chemical spill blocks the lane...",
-          "...stop work, warn staff, and call the supervisor."
+          "A Green Rectangle sign with a white cross...",
+          "...shows First-Aid stations or safe exit routes."
         ],
         [
-          "When a fire exit door is locked...",
-          "...unlock it now — never block escape routes."
+          "In the DRSABCD emergency survey, always...",
+          "...check Danger first before approaching."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who knows all 3 sides of the Fire Triangle.",
-        "Find someone who can name 2 levels of the Hierarchy of Control.",
-        "Find someone who remembers 1 rule from L09.",
-        "Find someone who can explain why a near-miss matters.",
-        "Find someone who knows the difference between a hazard and a risk.",
-        "Find someone who can name 3 types of warehouse PPE."
+        "Find someone who knows all 4 letters of L-I-T-E manual handling.",
+        "Find someone who knows the difference between Heat Exhaustion and Heat Stroke.",
+        "Find someone who knows the daily noise threshold (in dB) for hearing protection.",
+        "Find someone who can match all 4 ISO safety sign colors (Red, Yellow, Blue, Green).",
+        "Find someone who can name the 3 P's Aims of First Aid.",
+        "Find someone who can recite all 7 steps of DRSABCD in order."
       ],
       "googleSlidesId": "1DxQCieNjhzTNIgWTuiLiTq6oJVicCHtF3XjNfOWvPKM"
     },
