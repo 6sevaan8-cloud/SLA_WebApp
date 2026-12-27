@@ -9045,20 +9045,25 @@ export const CURRICULUM = {
           "slot": 1,
           "slide": 7,
           "duration": "2:17",
-          "title": "L13 Video #1",
+          "title": "Writing Clear Supply Chain Technical Reports",
           "youtubeId": "Sq2SDdz1i8U"
         },
         {
           "slot": 2,
           "slide": 13,
           "duration": "2:31",
-          "title": "L13 Video #2",
+          "title": "Linking Words of Contrast (BBC Learning English)",
           "youtubeId": "PccESvY9H58"
         }
       ],
       "arabicGuide": {
         "bigIdea": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations) + المرحلة الثانية من المشروع.",
-        "points": []
+        "points": [
+          "المنهجية (مبني للمجهول): Data was collected / analyzed from WMS logs over three months.",
+          "النتائج مقابل التحليل: Findings = حقائق ونسب رقمية فقط؛ Analysis = تفسير السبب الجذري.",
+          "التوصيات: نستخدم We recommend + الفعل مع ing مثل: We recommend upgrading software.",
+          "الشكاوى الرسمية: نوضح الأثر التجاري بهدوء (We incurred extra costs) ونؤكد التحقيق العاجل."
+        ]
       },
       "stage1": {
         "blueprintTitle": "L13 — Technical Terminology & formal tone Blueprint",
@@ -9090,44 +9095,59 @@ export const CURRICULUM = {
           ],
           "items": [
             {
-              "text": "Data was collected / analyzed from [Source] over [Period]. — e.g. Data was collected from WMS l",
+              "text": "WMS data was collected from three hubs over ninety days.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Correct Past Passive Methodology sentence with source and period."
             },
             {
-              "text": "Findings = Pure Facts (%) • Analysis = Meaning / Root Cause — e.g. Finding: Delays rose 15%. An",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "We recommend to upgrading our warehouse scanners next month.",
+              "bin": 1,
+              "why": "Remove \"to\": use \"recommend + V-ing\" (\"We recommend upgrading\")."
             },
             {
-              "text": "We recommend + [Verb-ing] + [Object] — e.g. We recommend upgrading route optimization software.",
+              "text": "Finding: Picking delays rose 15% in Zone D during Q2.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Pure factual metric suitable for the Findings section."
             },
             {
-              "text": "We incurred extra costs -> We are investigating urgently. — e.g. This delay halted production; ",
-              "bin": 0,
-              "why": "Clear logistics sentence."
+              "text": "Appendices sit on page 1 to summarize main conclusions.",
+              "bin": 1,
+              "why": "Appendices go at the end; Executive Summary sits near the front."
             },
             {
-              "text": "Data was collected / analyzed from [Source] over [Period]. — e.g. Data was collected from WMS l",
+              "text": "We recommend adding night-shift loaders at Jeddah Port.",
               "bin": 0,
-              "why": "Clear logistics sentence."
+              "why": "Accurate formal recommendation using \"recommend + V-ing\"."
+            },
+            {
+              "text": "Your slow trucks ruined our week, stop being late!",
+              "bin": 1,
+              "why": "Too emotional: use \"This delay incurred extra costs; please investigate.\""
+            },
+            {
+              "text": "We are investigating Shipment #308 urgently within 48 hours.",
+              "bin": 0,
+              "why": "Calm, accountable B2B complaint response with a clear timeline."
+            },
+            {
+              "text": "Data were gathers from spreadsheets last summer.",
+              "bin": 1,
+              "why": "Use singular Past Passive: \"Data was gathered from spreadsheets.\""
             }
           ]
         }
       },
       "aiSim": {
         "title": "L13 Report & Complaint Check",
-        "brief": "Pick the right passive method, finding vs. analysis, or recommendation verb.",
+        "brief": "Pick the right passive method, finding vs. analysis, recommendation verb, or formal complaint reply.",
         "baselineLabel": "Unclear steps & avoidable delays",
         "controls": [
           {
             "label": "1. Methodology (passive): State how three months of WMS logs were used.",
             "opts": [
               "We checked logs last week.",
-              "Data is checked in the log.",
-              "Data was pulled from logs."
+              "Data is checked in the log",
+              "Data was pulled from logs"
             ],
             "best": 2
           },
@@ -9135,32 +9155,59 @@ export const CURRICULUM = {
             "label": "2. Findings vs. analysis: Which line states a pure measurable finding?",
             "opts": [
               "Delays rose 15% in July.",
-              "Traffic caused late loads.",
-              "Staff need better routing."
+              "Traffic caused late load",
+              "Staff need new routing."
             ],
             "best": 0
           },
           {
-            "label": "3. Recommendation verb: Pick the accurate grammar after 'recommend'.",
+            "label": "3. Recommendation verb: Pick the accurate grammar after \"recommend\".",
             "opts": [
-              "We recommend to upgrade tools.",
-              "We recommend upgrading tools.",
-              "We recommend upgraded tools."
+              "We recommend to upgrade it",
+              "We recommend upgrading it.",
+              "We recommend upgraded it."
             ],
             "best": 1
+          },
+          {
+            "label": "4. Appendices role: Where do 20 pages of raw barcode logs belong?",
+            "opts": [
+              "Inside back Appendices",
+              "Above the Title Page.",
+              "Inside the Cover Logo."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Formal complaint: State business impact objectively without blame.",
+            "opts": [
+              "Drivers ruined our plan.",
+              "We incurred extra costs",
+              "Your vans run too slow."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Complaint response: Answer a formal complaint about Shipment #308.",
+            "opts": [
+              "Wait until next quarter.",
+              "Nobody saw that problem.",
+              "We check it urgently."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "3/3 right! You separated findings from analysis and used recommend + V-ing.",
+        "goodOutcome": "6/6 right! You separated findings from analysis and used recommend + V-ing.",
         "trapNote": "Check the red box — Findings = facts/%; Recommendations = recommend + V-ing."
       },
       "liveJigsaw": {
         "title": "Presenting Mini-Report Findings & Resolving a Formal B2B Supplier Complaint",
-        "mission": "Resolve the live logistics scenario (Presenting Mini-Report Findings & Resolving a Formal B2B Supplier.",
+        "mission": "Present WMS findings with a \"recommend + V-ing\" fix, then resolve the formal Shipment #308 complaint with a 48-hour action plan.",
         "paperGoal": "Write 3 short sentences together on paper.",
         "phrases": [
-          "Quick update from Dammam Gulf Terminal: we use 🟢 methodology.",
-          "Let me repeat that count and time to be sure.",
-          "Looks clear — let's write 3 short lines on paper."
+          "Data was collected from WMS logs over three months.",
+          "Findings show delays rose 15%; we recommend upgrading routing.",
+          "We are investigating Shipment #308 urgently within 48 hours."
         ],
         "gapSummary": "Best team plan: Present Q2 facts and root cause, then offer next steps.",
         "roles": [
@@ -9175,17 +9222,17 @@ export const CURRICULUM = {
               "Required Starter: \"Based on WMS data collected over..., our findings show... We recommend...\""
             ],
             "spokenStarter": "Hi! Let me ask you a quick question about today's shift.",
-            "verifyPrompt": "Where do authors place long raw WMS tables that would clutter the main report?",
+            "verifyPrompt": "Where do authors place long raw WMS tables that would clutter main pages?",
             "verifyOptions": [
               "At the end Appendices",
-              "Inside the Title Page",
-              "Above the short Greeting",
-              "Before the Cover Logo"
+              "Inside the Title Page.",
+              "Above the Front Cover.",
+              "Before the Main Title."
             ],
             "verifyAns": 0,
-            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations",
-            "stretchTrap": "We recommend + [Verb-ing] + [Object] — e.g. We recommend upgrading route optimization software.",
-            "stretchAns": "Skipping the key rule causes errors, delays, and rework."
+            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations) + المرحلة الثانية من المشروع.",
+            "stretchTrap": "Why must report writers keep Findings separate from Analysis and Recommendations?",
+            "stretchAns": "Separating raw facts from opinions lets leaders verify evidence before approving action."
           },
           {
             "key": "role_b",
@@ -9198,15 +9245,15 @@ export const CURRICULUM = {
               "Required Starter: \"Thank you for bringing Shipment #308 to our attention; we sincerely apologize...\""
             ],
             "spokenStarter": "Sure! Let me repeat that time to be safe.",
-            "verifyPrompt": "Read: 'This report examines Q2 cold-chain delays.' Which report section opens like this?",
+            "verifyPrompt": "Read: 'This report examines Q2 cold-chain delays.' Which section opens like this?",
             "verifyOptions": [
-              "Appendices listing raw scans",
-              "Introduction stating report purpose",
-              "References citing three books",
-              "Conclusion closing final page"
+              "Appendices raw logs.",
+              "Introduction purpose",
+              "References book list",
+              "Conclusion last page"
             ],
             "verifyAns": 1,
-            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations",
+            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations) + المرحلة الثانية من المشروع.",
             "stretchTrap": "Why should both partners share clues before choosing a final plan?",
             "stretchAns": "Each partner holds different facts, so combining clues stops blind mistakes."
           },
@@ -9220,15 +9267,15 @@ export const CURRICULUM = {
               "Fix: Help your partner say 1 clear full sentence."
             ],
             "spokenStarter": "Good try! Say that sentence one more time clearly.",
-            "verifyPrompt": "Which formal phrase opens a written B2B complaint about repeated late pallet deliveries?",
+            "verifyPrompt": "Which formal phrase opens a written B2B complaint about repeated late pallets?",
             "verifyOptions": [
-              "Your company stinks every week!",
-              "Hey guys stop being late!",
-              "Why are trucks so slow?",
-              "I wish to complain formally."
+              "Stop being late weekly.",
+              "Why are vans late?",
+              "Your service failed us.",
+              "We wish to complain."
             ],
             "verifyAns": 3,
-            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations",
+            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations) + المرحلة الثانية من المشروع.",
             "stretchTrap": "What happens if we skip verification during a busy shift?",
             "stretchAns": "Small misunderstandings turn into costly errors or safety hazards."
           },
@@ -9242,15 +9289,15 @@ export const CURRICULUM = {
               "Write: 3 agreed sentences on paper."
             ],
             "spokenStarter": "Let's pick our 3 best sentences and write them down.",
-            "verifyPrompt": "Which damage word describes a glass display screen split by a sharp fracture line?",
+            "verifyPrompt": "Which damage word describes a glass display screen split by a sharp line?",
             "verifyOptions": [
-              "Leaking oil onto pallets",
-              "Expired past winter season",
-              "Cracked across front glass",
-              "Short by four cartons"
+              "Leaking onto cartons",
+              "Expired past season.",
+              "Cracked across glass",
+              "Short by two pallets"
             ],
             "verifyAns": 2,
-            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations",
+            "arHint": "نتعلم كتابة التقارير الفنية في سلاسل الإمداد (المقدمة، المنهجية Methodology، النتائج Findings، والتوصيات Recommendations) + المرحلة الثانية من المشروع.",
             "stretchTrap": "How do you confirm every teammate agrees on the next step?",
             "stretchAns": "Ask each member to confirm their exact role and deadline back to the group."
           }
@@ -9269,9 +9316,9 @@ export const CURRICULUM = {
         "prompt": "Write a 30–40 word formal response to a distributor's complaint about incorrect items on Shipment #504 covering: [1] polite acknowledgment and apology, [2] urgent warehouse investigation, and [3] proposing immediate replacement or full refund.",
         "formatRule": "Write 30–40 words (2–3 formal B2B sentences) on blank paper.",
         "checkpoints": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Acknowledge Shipment #504 and apologize politely.",
+          "Confirm an urgent warehouse packing investigation.",
+          "Propose immediate replacement or full refund (30–40w)."
         ],
         "keywords": "Executive Summary & Findings, recommend implementing, incurred extra costs, investigating urgently",
         "modelAnswer": "Thank you for bringing Shipment #504 to our attention; we sincerely apologize for the incorrect items delivered. Our team is investigating this packing error urgently, and we propose to dispatch correct replacements or issue a full refund immediately.",
@@ -9279,9 +9326,9 @@ export const CURRICULUM = {
         "ccq": "Check your partner's blank paper: zero casual slang, exact acronyms, and 30–40 words!",
         "matchers": [],
         "selfChecks": [
-          "[object Object]",
-          "[object Object]",
-          "[object Object]"
+          "Uses calm formal tone with zero blame or slang.",
+          "Includes Shipment #504 and clear investigation step.",
+          "Hits all 3 checkpoints in 30–40 words total."
         ]
       },
       "projectMilestone": {
@@ -9412,55 +9459,55 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟢 Methodology\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Say a Methodology sentence in Past Passive (\"Data was collected / analyzed…\").",
+          "clue": "Include both source (e.g. WMS logs) and time period."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🔵 Findings vs.\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Share 1 Finding (pure %) and 1 Analysis (root cause) pair aloud.",
+          "clue": "Keep facts separate from opinions or causes."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟠 Recommendation Verb\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Make a Recommendation starting with \"We recommend + V-ing…\".",
+          "clue": "Check there is no \"to\" after \"recommend\"."
         },
         {
-          "q": "Give 1 Dammam Gulf Terminal update using \"🟣 Formal Complaint\".",
-          "clue": "Listen, repeat 1 key detail (count/time/zone), and ask 1 check question."
+          "q": "Respond formally to a complaint about extra costs using \"investigating urgently\".",
+          "clue": "Stay calm, factual, and offer a clear timeline."
         }
       ],
       "halfSentences": [
         [
-          "Inspect all pallet labels...",
-          "...before loading the trailer."
+          "Data was collected from WMS logs...",
+          "...over a three-month review period."
         ],
         [
-          "Move urgent medicine boxes...",
-          "...into the cold storage zone."
+          "Findings show picking delays...",
+          "...rose fifteen percent in Zone D."
         ],
         [
-          "Please sign the handover log...",
-          "...before your shift finishes."
+          "We recommend upgrading...",
+          "...our route optimization software."
         ],
         [
-          "Check the invoice total...",
-          "...against the purchase order."
+          "Raw barcode scan logs belong...",
+          "...inside the back Appendices section."
         ],
         [
-          "Keep the loading dock clear...",
-          "...so forklifts move safely."
+          "Due to repeated late pallets...",
+          "...our factory incurred extra costs."
         ],
         [
-          "Send the delay email early...",
-          "...with the new arrival time."
+          "Our team is investigating urgently...",
+          "...and will reply within 48 hours."
         ]
       ],
       "bingoPrompts": [
-        "Find someone who can give 1 L13 example aloud.",
-        "Find someone who knows 2 technical words from L13.",
-        "Find someone who can write a 1-line Dammam Gulf Terminal update.",
-        "Find someone who can spot a missing number or date in an email.",
-        "Find someone who prefers checklist updates over long paragraphs.",
-        "Find someone who can name 1 shipping document."
+        "Find someone who can explain Findings vs. Analysis in one sentence.",
+        "Find someone who can make a sentence with \"recommend + V-ing\".",
+        "Find someone who knows where raw data tables belong in a report.",
+        "Find someone who can state a Methodology line in Past Passive.",
+        "Find someone who can turn an angry complaint into calm B2B English.",
+        "Find someone who knows what an Executive Summary is for."
       ]
     },
     {
