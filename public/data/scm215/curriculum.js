@@ -5315,10 +5315,12 @@ export const CURRICULUM = {
       "arabicGuide": {
         "bigIdea": "اختر استراتيجية المستودع حسب حاجتك: مملوك (تحكم عالٍ)، عام (مرونة قصيرة)، أو عقد 3PL (خبرة متخصصة).",
         "points": [
-          "المستودع الخاص (Private): استثمار عالٍ، تحكم كامل، مناسب للشركات الكبرى الثابتة.",
-          "المستودع العام (Public): دفع حسب الاستخدام بدون رأس مال كبير.",
-          "3PL / التعاقدي: شريك لوجستي يدير التخزين والنقل والتقنية بخبرته."
-        ]
+          "المستودع الخاص (Private): استثمار رأسمالي عالٍ وتحكم كامل، يناسب الشركات الكبرى ذات الطلب المستقر.",
+          "المستودع العام (Public): دفع حسب الطبلية بدون رأس مال ثابت، مثالي للمواسم أو اختبار المدن الجديدة.",
+          "مستودع الطرف الثالث (3PL): شريك متخصص يدير النظام والتخزين والنقل وفق اتفاقية مستوى خدمة (SLA).",
+          "الدمج (Consolidation) يجمع الشحنات الصغيرة لشاحنة كاملة، والتجزئة (Break-Bulk) تقسّم الشحنة الكبيرة للمتاجر."
+        ],
+        "activityTip": "في نشاط مقارنة المستودعات: حدد مؤشرات OTIF والدقة داخل عقد 3PL قبل نقل أي مخزون."
       },
       "stage1": {
         "blueprintTitle": "L08 Key Lesson Points",
@@ -5409,9 +5411,36 @@ export const CURRICULUM = {
               "Run a private dedicated cold warehouse"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Merging Small LTL Loads Into Full FTL",
+            "opts": [
+              "Full-load consolidation.",
+              "Break-bulk store sorting.",
+              "Long-term safety buffer."
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Splitting One Giant Ship Load for Stores",
+            "opts": [
+              "Full-truck consolidation.",
+              "Break-bulk distribution.",
+              "Seasonal pallet leasing."
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Key Clause Inside Any 3PL Contract",
+            "opts": [
+              "Monthly retail ad budgets.",
+              "Fixed buyer store pricing.",
+              "Clear OTIF SLA targets."
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Every company matched control, CapEx, and flexibility accurately!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Startups avoid massive fixed private CapEx; giant steady brands capture long-term private control!"
       },
       "liveJigsaw": {
@@ -5419,9 +5448,9 @@ export const CURRICULUM = {
         "mission": "Compare 4 factors to choose Private vs. Public vs. 3PL cleanly.",
         "paperGoal": "Draw 3-row table: Private | Public | 3PL (Control, Cost, Flex).",
         "phrases": [
-          "From my card...",
-          "Let us compare...",
-          "So our best plan is..."
+          "From my card, the trade-off in control and CapEx is...",
+          "Let us compare steady demand with seasonal peak swings.",
+          "So our best warehouse mix matches Private, Public, or 3PL."
         ],
         "gapSummary": "Compare 4 factors to choose Private vs. Public vs. 3PL cleanly.",
         "roles": [
@@ -5443,8 +5472,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "المستودع الخاص تكلفته ثابتة عالية إذا تراجع الطلب.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does a private warehouse become risky if sales suddenly drop 40%?",
+            "stretchAns": "Fixed rent, loans, and staff costs stay high even when racks sit half empty."
           },
           {
             "key": "B",
@@ -5464,8 +5493,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "العام يمنح مرونة عالية دون رأس مال كبير.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "When is a pay-per-pallet public warehouse smarter than owning a building?",
+            "stretchAns": "During short seasonal peaks or 6-month market tests where demand is still uncertain."
           },
           {
             "key": "C",
@@ -5506,8 +5535,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الدمج يجمع الشحنات الصغيرة في شاحنة كاملة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does consolidation cut transport cost per carton on long routes?",
+            "stretchAns": "Combining small LTL loads fills one full trailer, lowering fuel and driver cost per unit."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Demand in Jeddah fluctuates 3× between Ramadan and summer — avoid fixed private overbuild!",
@@ -5534,7 +5563,7 @@ export const CURRICULUM = {
           "Shows Private = highest control / high CapEx."
         ],
         "keywords": "private, public, 3PL, consolidation, break-bulk",
-        "modelAnswer": "Private: high CapEx & control (Almarai steady cold hubs). Public: zero CapEx, short-term flexible (peak test stock). 3PL: expert outsourced tech & SLA (fast-growing retail brands).",
+        "modelAnswer": "Private warehouses need high CapEx yet give full control for steady giants like Almarai. Public storage offers zero CapEx and monthly flexibility for short tests. 3PL partners bring ready WMS technology and SLAs for growing brands.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -5706,8 +5735,20 @@ export const CURRICULUM = {
       },
       "mixerPrompts": [
         {
-          "q": "Would you pick Private, Public, or 3PL for your own dream Saudi brand?",
-          "clue": "Defend with CapEx + control."
+          "q": "Would you pick Private, Public, or 3PL for your own Saudi brand?",
+          "clue": "Defend your pick using CapEx and control."
+        },
+        {
+          "q": "Explain the difference between Consolidation and Break-Bulk.",
+          "clue": "Give 1 real Riyadh or Dammam dock example."
+        },
+        {
+          "q": "What 2 KPIs must you lock inside a 3PL contract before launch?",
+          "clue": "Mention OTIF and picking accuracy SLAs."
+        },
+        {
+          "q": "Why does Almarai own cold hubs while a new app rents Public space?",
+          "clue": "Ask: 'How stable is each firm's volume?'"
         }
       ],
       "halfSentences": [
@@ -5718,13 +5759,31 @@ export const CURRICULUM = {
         [
           "Specialized 3PL partners provide...",
           "...trained staff, WMS tech, and scalable SLA performance."
+        ],
+        [
+          "Private company-owned hubs shine when...",
+          "...volume is huge, steady, and needs full control."
+        ],
+        [
+          "Consolidation merges many small loads...",
+          "...into full trailers to cut unit freight bills."
+        ],
+        [
+          "Break-bulk splits one large shipment...",
+          "...into small drops for local retail stores."
+        ],
+        [
+          "Before signing any 3PL contract...",
+          "...lock clear OTIF and accuracy SLA targets."
         ]
       ],
       "bingoPrompts": [
-        "Define 3PL.",
-        "Define Public warehouse.",
-        "Define Consolidation.",
-        "Define Break-Bulk."
+        "Find someone who can define 3PL clearly.",
+        "Find someone who can explain Public warehousing.",
+        "Find someone who can define Consolidation.",
+        "Find someone who can define Break-Bulk.",
+        "Find someone who knows when Private hubs win.",
+        "Find someone who knows 2 key 3PL SLA metrics."
       ]
     },
     {
