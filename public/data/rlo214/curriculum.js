@@ -13885,8 +13885,10 @@ export const CURRICULUM = {
         "points": [
           "الدرون لا يرى خلف الصف الأول؛ ويعود تلقائياً للشحن عند 25%.",
           "AS/RS مثالي للمبردات الكثيفة؛ وAMR للمرونة.",
-          "المعدن يعكس إشارة RFID والسائل يمتصها."
-        ]
+          "المعدن يعكس إشارة RFID والسائل يمتصها.",
+          "الاختبار النهائي غير تراكمي (الوحدات 5–9 فقط): راجع قيود المعادن والتبريد والرؤية المباشرة وفرق شرائح Passive وActive قبل اختيار الإجابة."
+        ],
+        "activityTip": "في مراجعة النهائي للوحدات 5–7، تذكّر دائماً: الدرون للصف الأمامي فقط (25% عودة)، وAS/RS للتبريد −25°C، وشريحة On-Metal للمعادن، وحافة جافة للسوائل، وخفض الطاقة مع العزل للقراءات الشبحية."
       },
       "stage1": {
         "blueprintTitle": "R03 Key Lesson Points",
@@ -13978,7 +13980,7 @@ export const CURRICULUM = {
             "label": "1. Deep Cold −25°C High-Bay",
             "opts": [
               "Standard fork, heated cab",
-              "Sealed AS/RS, cold battery",
+              "Sealed AS/RS, cold pack",
               "Open AMR, room-temp pack"
             ],
             "best": 1
@@ -14000,6 +14002,33 @@ export const CURRICULUM = {
               "Pause Door 2 at peak"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Off-Shift Drone Battery Hits 25%",
+            "opts": [
+              "Return to dock and land",
+              "Scan back double-deep row",
+              "Finish last three aisles"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Narrow Lane AMR Deadlock Fix",
+            "opts": [
+              "Disable LiDAR stop field",
+              "Set one-way fleet lanes",
+              "Raise fleet speed limit"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Bottled Water Pallet RFID Tag",
+            "opts": [
+              "Flat tag on wet bottle",
+              "Max RF into water core",
+              "Outer dry flap air gap"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Units 5–7 nailed cleanly! Ready for ROI & Reporting review.",
@@ -14265,8 +14294,8 @@ export const CURRICULUM = {
           "stem": "Before picking any Units 5–7 automation tool in a case problem, what check comes first?",
           "options": [
             "Lowest catalog brochure price",
-            "Metal, cold, and line-of-sight",
-            "Brightest fleet chassis color",
+            "Metal, cold, and sightlines",
+            "Longest vendor warranty term",
             "Fastest marketing demo video"
           ],
           "ans": 1,
@@ -14299,6 +14328,18 @@ export const CURRICULUM = {
         {
           "q": "Test your partner on metal vs. liquid RFID fixes.",
           "clue": "Check both keywords!"
+        },
+        {
+          "q": "Why must an off-shift inventory drone turn back at 25% battery, and what row can it NOT count?",
+          "clue": "Mention safe RTB landing and back double-deep rows."
+        },
+        {
+          "q": "When should a warehouse pick Passive UHF carton tags instead of Active battery RFID tags?",
+          "clue": "Compare cost, battery, and indoor vs. yard range."
+        },
+        {
+          "q": "A deep-freeze hub runs −25°C storage 24/7. Why does sealed AS/RS beat open reach trucks?",
+          "clue": "Mention cooling loss, cold batteries, and worker safety."
         }
       ],
       "halfSentences": [
@@ -14309,13 +14350,31 @@ export const CURRICULUM = {
         [
           "Passive RFID fits high-volume boxes...",
           "...while Active RFID tracks distant yard trailers."
+        ],
+        [
+          "Warehouse drones only scan front faces...",
+          "...and return automatically to base at 25% battery."
+        ],
+        [
+          "One-way AMR fleet lanes...",
+          "...prevent nose-to-nose deadlocks in narrow aisles."
+        ],
+        [
+          "Inbound optical profile gates...",
+          "...catch leaning cartons before they jam AS/RS cranes."
+        ],
+        [
+          "Cross-door ghost reads stop when...",
+          "...you lower RF power and hang shielding curtains."
         ]
       ],
       "bingoPrompts": [
         "Define AS/RS.",
         "Explain On-Metal tag.",
         "Name 1 drone limit.",
-        "Explain Wrapper Bot."
+        "Explain Wrapper Bot.",
+        "Compare Passive vs. Active.",
+        "Fix cross-door ghost reads."
       ]
     },
     {
