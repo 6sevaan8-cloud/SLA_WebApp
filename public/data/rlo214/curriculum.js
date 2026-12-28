@@ -9457,8 +9457,10 @@ export const CURRICULUM = {
         "points": [
           "التجميع (Kitting) يجمع القطع المترابطة في صندوق واحد جاهز للشحن.",
           "روبوتات التغليف (Wrapper Bots) تحكم شد الفيلم البلاستيكي لمنع ميل الطبليات.",
-          "روبوتات الميل الأخير تناسب الأحياء المغلقة والجامعات والمسارات القصيرة."
-        ]
+          "روبوتات الميل الأخير تناسب الأحياء المغلقة والجامعات والمسارات القصيرة.",
+          "آلات تحديد مقاس الكرتون تقلل الفراغ الهوائي وتخفض رسوم الشحن الحجمي، كما يجب فحص الطبليات الخشبية من المسامير البارزة قبل التغليف."
+        ],
+        "activityTip": "في خريطة شبكة نهاية الخط ومختبر أرضية الروبوتات، اربط التجميع المسبق مع الكراتين المناسبة وروبوت التغليف، وأبقِ روبوتات الميل الأخير بعيداً عن بقع الزيت والمناطق الساخنة."
       },
       "stage1": {
         "blueprintTitle": "L12 Key Lesson Points",
@@ -9785,7 +9787,7 @@ export const CURRICULUM = {
             "opts": [
               "Fill large boxes with air",
               "Reuse mixed inbound cartons",
-              "Right-size box & pre-kitting"
+              "Right-size box & pre-kit"
             ],
             "best": 2
           },
@@ -9797,6 +9799,33 @@ export const CURRICULUM = {
               "Rough rural dirt shoulders"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Missing USB Cables in 8% of Orders",
+            "opts": [
+              "Pre-kit plus scale check",
+              "Add extra void-fill foam",
+              "Skip final dock box scan"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Sharp Nail Sticking Out of Pallet #8",
+            "opts": [
+              "Wrap tighter with extra film",
+              "Swap pallet before wrapping",
+              "Ignore nail on lower corner"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. 4,000 Mixed City Parcels Per Hour",
+            "opts": [
+              "Sort manually at dock door",
+              "Stack mixed totes by hand",
+              "Auto city-code sort line"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Film waste fell 30%, volumetric shipping dropped sharply, and campus pods delivered 99% on time!",
@@ -9922,7 +9951,7 @@ export const CURRICULUM = {
           "Notes 1 limit of last-mile bots (stairs/weather)."
         ],
         "keywords": "kitting, wrapper bot, right-size, last-mile, volumetric",
-        "modelAnswer": "Kitting stops missing bundle items. Right-size boxes cut cardboard and volumetric freight cost. Wrapper Bots lock stable pallets using 30% less film. Last-mile bots serve flat gated campuses.",
+        "modelAnswer": "Pre-order kitting stops missing bundle items while right-size boxes cut cardboard and volumetric freight costs. Automated Wrapper Bots lock stable pallets using 30% less film. Electric last-mile bots serve flat gated campuses where stairs stay rare.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -10096,6 +10125,18 @@ export const CURRICULUM = {
         {
           "q": "Would you trust a sidewalk pod to deliver your phone? Explain 1 risk.",
           "clue": "Mention stairs, heat, or theft."
+        },
+        {
+          "q": "Why should workers inspect wooden pallets for loose nails before running a wrapper robot?",
+          "clue": "Explain film tearing and leaning load risk."
+        },
+        {
+          "q": "How do pre-kitting and a weight check stop missing USB cables in phone orders?",
+          "clue": "Mention bundling parts before orders arrive."
+        },
+        {
+          "q": "How do right-size box cutters lower shipping costs on light e-commerce parcels?",
+          "clue": "Explain empty air and volumetric weight fees."
         }
       ],
       "halfSentences": [
@@ -10106,13 +10147,31 @@ export const CURRICULUM = {
         [
           "Right-sized cartons cut shipping bills...",
           "...by lowering wasted air and volumetric weight."
+        ],
+        [
+          "Pre-kitting bundles with a scale check...",
+          "...catches missing cables before parcels ship out."
+        ],
+        [
+          "Smart end-of-line parcel diverters...",
+          "...sort 4,000 parcels per hour by city code."
+        ],
+        [
+          "Autonomous sidewalk delivery pods...",
+          "...work best on flat mapped gated campuses."
+        ],
+        [
+          "Inspecting pallets for sharp loose nails...",
+          "...stops film tears and unstable transit loads."
         ]
       ],
       "bingoPrompts": [
         "Define Kitting.",
         "Name 1 Wrapper Bot win.",
         "Explain right-size packing.",
-        "Name 1 last-mile bot limit."
+        "Name 1 last-mile bot limit.",
+        "Explain volumetric shipping fees.",
+        "Name 1 pre-wrap pallet check."
       ]
     },
     {
