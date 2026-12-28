@@ -7671,8 +7671,10 @@ export const CURRICULUM = {
         "points": [
           "AGV مسار ثابت؛ AMR حر بـ LiDAR.",
           "السلع السريعة (A) قرب الشحن؛ والمشاة خلف حواجز فولاذية.",
-          "Reach Truck للممرات الضيقة الداخلية وCounterbalance للساحات الخارجية."
-        ]
+          "Reach Truck للممرات الضيقة الداخلية وCounterbalance للساحات الخارجية.",
+          "نظّف بيانات الأصناف وتخطيط الممرات وشبكة الواي فاي أولاً، وجرّب الروبوتات في منطقة تجريبية قبل التوسع."
+        ],
+        "activityTip": "في مراجعة منتصف الفصل للوحدتين 1–2، تحقق دائماً من عرض الممر والسطح الداخلي أو الخارجي وسلامة الحواجز الفولاذية قبل اختيار الروبوت أو الرافعة."
       },
       "stage1": {
         "blueprintTitle": "R01 Key Lesson Points",
@@ -7784,6 +7786,33 @@ export const CURRICULUM = {
               "Back corner bulk racks",
               "Upper third-level racks",
               "Bays near shipping dock"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Indoor 2.7m High-Bay Aisle",
+            "opts": [
+              "Narrow-aisle reach truck",
+              "Outdoor ramp counterbalance",
+              "Walkie floor pallet jack"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Before Automating a Messy Floor",
+            "opts": [
+              "Order 30 extra AMR units",
+              "Clean SKUs and Wi-Fi map",
+              "Turn off manual scanners"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Steady 1,800 Uniform Boxes/Hr",
+            "opts": [
+              "Manual hand pallet jacks",
+              "Wide yard forklift fleet",
+              "Fixed belt conveyor line"
             ],
             "best": 2
           }
@@ -7911,7 +7940,7 @@ export const CURRICULUM = {
           "Covers Reach vs. Counterbalance."
         ],
         "keywords": "AGV, AMR, U-Flow, guardrail, Reach Truck",
-        "modelAnswer": "AGV follows fixed tracks; AMR navigates freely with LiDAR. Put fast A-Items near shipping behind steel-guarded walkways. Use Reach Trucks indoors (narrow) and Counterbalance outdoors (wide ramps).",
+        "modelAnswer": "AGVs follow fixed tracks while LiDAR AMRs navigate shifting aisles freely. Place fast A-Items near shipping docks behind bolted steel guardrails. Use narrow-aisle Reach Trucks indoors on smooth floors and Counterbalance forklifts on rough outdoor ramps.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -8050,9 +8079,9 @@ export const CURRICULUM = {
           "tag": "Midterm Revision 1 — Units 1–2 (pp. 12–33) • ROUND #10",
           "stem": "Before picking a warehouse machine for a scenario, verify floor surface, aisle width, and:",
           "options": [
-            "Truck sticker font",
-            "Office paint colors",
-            "Break room TV size",
+            "Dock door numbering",
+            "Pallet wrap gauges",
+            "Shift start rosters",
             "Worker safety risks"
           ],
           "ans": 3,
@@ -8085,6 +8114,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on 1 Unit 1 or Unit 2 equipment choice.",
           "clue": "Give floor type + aisle width."
+        },
+        {
+          "q": "When should a Saudi warehouse choose a LiDAR AMR over a floor-wire AGV?",
+          "clue": "Mention shifting aisles and walking pickers."
+        },
+        {
+          "q": "Why do bolted steel guardrails beat yellow floor paint near forklift lanes?",
+          "clue": "Compare physical stop protection vs. visibility."
+        },
+        {
+          "q": "Before buying 20 new robots for a messy depot, name 2 things to fix first.",
+          "clue": "Include clean SKU data, layout, or Wi-Fi."
         }
       ],
       "halfSentences": [
@@ -8095,13 +8136,31 @@ export const CURRICULUM = {
         [
           "Reach Trucks thrive indoors...",
           "...while Counterbalance handles outdoor ramps."
+        ],
+        [
+          "AGVs follow fixed floor tracks...",
+          "...while LiDAR AMRs reroute around obstacles freely."
+        ],
+        [
+          "Fast-moving A-Items belong...",
+          "...closest to packing and shipping dock doors."
+        ],
+        [
+          "Bolted steel guardrails...",
+          "...physically stop forklifts from hitting pedestrians."
+        ],
+        [
+          "Right-sizing storage rack slots...",
+          "...eliminates wasted half-empty honeycombing space."
         ]
       ],
       "bingoPrompts": [
         "Compare AGV vs. AMR.",
         "Name 1 layout shape.",
         "Define Honeycombing.",
-        "Name 1 safety barrier."
+        "Name 1 safety barrier.",
+        "Pick a truck for 2.7m indoor racks.",
+        "Explain U-Flow vs. I-Flow docks."
       ]
     },
     {
