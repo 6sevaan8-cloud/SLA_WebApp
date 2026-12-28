@@ -4450,8 +4450,10 @@ export const CURRICULUM = {
         "points": [
           "سجّل الفحص كتابياً أو رقمياً؛ لا تُخفِ أي تسريب هيدروليكي.",
           "افصل الرافعة المتعطلة ببطاقة \"خارج الخدمة\" فوراً.",
-          "مفتاح الأمان التلقائي (Deadman) يوقف الرافعة عند نزول السائق."
-        ]
+          "مفتاح الأمان التلقائي (Deadman) يوقف الرافعة عند نزول السائق.",
+          "محاكيات الرافعات (VR/Edge) تدرّب السائقين الجدد على المنعطفات الضيقة والتحكم السلس دون أي تلف حقيقي للأرفف."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، افحص دائماً التسريبات والشوكات والمكابح والبوق قبل التحرك متراً واحداً، وافصل أي رافعة معيبة ببطاقة Tag-Out فوراً."
       },
       "stage1": {
         "blueprintTitle": "L06 Key Lesson Points",
@@ -4777,7 +4779,7 @@ export const CURRICULUM = {
             "label": "2. Safe Parking End-of-Shift",
             "opts": [
               "Forks raised inside aisle",
-              "Forks flat, brake, key off",
+              "Forks flat, brake, off",
               "Leave key in staging lane"
             ],
             "best": 1
@@ -4788,6 +4790,33 @@ export const CURRICULUM = {
               "Simulator and guided runs",
               "Solo high-bay day-one run",
               "Shadow peer without check"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Hairline Crack on Fork Heel",
+            "opts": [
+              "Paint over crack today",
+              "Tag out truck at once",
+              "Use only the good tine"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Operator Steps Off Seat Briefly",
+            "opts": [
+              "Truck rolls to dock gate",
+              "Mast lifts to top height",
+              "Deadman switch halts it"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Parking Near a Warehouse Fire Exit",
+            "opts": [
+              "Park in signed charge bay",
+              "Block exit for five mins",
+              "Leave forks raised inside"
             ],
             "best": 0
           }
@@ -4915,7 +4944,7 @@ export const CURRICULUM = {
           "Lists full safe parking step (flat, brake, key off)."
         ],
         "keywords": "pre-shift, tag-out, leak, horn, parking, deadman",
-        "modelAnswer": "Visual: check hydraulic leaks and fork cracks/tires. Operational: test brakes and reverse beep/horn. Shutdown: lower forks flat, neutral, handbrake ON, remove key. Tag-out any defect.",
+        "modelAnswer": "Before driving one meter, sign the daily pre-shift sheet: visually inspect hydraulic leaks, tires, chains, and fork heels, then test brakes, horn, lights, and reverse beep. Tag-out defects immediately, and park flat, neutral, brake ON, key OFF.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -5089,6 +5118,18 @@ export const CURRICULUM = {
         {
           "q": "A boss rushes you: \"Skip the check, truck is late!\" Say your calm reply.",
           "clue": "Suggest grabbing a verified backup truck."
+        },
+        {
+          "q": "Name 2 visual checks and 2 operational tests before driving 1 meter.",
+          "clue": "Separate leaks/forks from brakes/horn."
+        },
+        {
+          "q": "What happens when an operator steps off a seat with a working Deadman Switch?",
+          "clue": "Explain why it prevents runaway trucks."
+        },
+        {
+          "q": "Give 1 reason VR forklift simulators save money during onboarding.",
+          "clue": "Mention tight aisle turns and zero rack damage."
         }
       ],
       "halfSentences": [
@@ -5099,13 +5140,31 @@ export const CURRICULUM = {
         [
           "At the end of every shift, lower forks...",
           "...flat to the floor with brake ON and key off."
+        ],
+        [
+          "A Deadman seat interlock cuts power...",
+          "...automatically if the driver leaves the seat."
+        ],
+        [
+          "Sign the daily pre-shift inspection log...",
+          "...before driving the forklift even one meter."
+        ],
+        [
+          "A tiny crack at the fork heel can...",
+          "...snap suddenly under a heavy 2-ton load."
+        ],
+        [
+          "VR forklift simulators let rookies...",
+          "...practice tight turns with zero rack crashes."
         ]
       ],
       "bingoPrompts": [
         "Name 2 visual checks.",
         "Name 2 control tests.",
         "Define Tag-Out.",
-        "Explain Deadman Switch."
+        "Explain Deadman Switch.",
+        "State 4-step parking rule.",
+        "Give 1 simulator benefit."
       ]
     },
     {
