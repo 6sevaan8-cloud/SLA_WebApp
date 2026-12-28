@@ -11874,7 +11874,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Capstone",
       "unitRef": "Unit 11 (pp. 136–149) • CLO 3.1",
       "title": "Triple Bottom Line, ESG & Vision 2030 Capstone Design",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -11942,8 +11942,10 @@ export const CURRICULUM = {
         "points": [
           "الربح المستدام يمول المشاريع الخضراء وحماية الموظفين.",
           "الاقتصاد الدائري يقلل النفايات بإعادة الاستخدام والإصلاح والتدوير.",
-          "ESG تعني البيئة والمجتمع والحوكمة الأخلاقية الشفافة."
-        ]
+          "ESG تعني البيئة والمجتمع والحوكمة الأخلاقية الشفافة.",
+          "الادعاءات الخضراء بدون أرقام مدققة تُسمى الغسل الأخضر (Greenwashing) وتضر ثقة العملاء."
+        ],
+        "activityTip": "قيّم كل مبادرة سعودية وفق الأبعاد الثلاثة (الربح، الكوكب، الناس) وتأكد من وجود قياس حقيقي."
       },
       "stage1": {
         "blueprintTitle": "L18 Key Lesson Points",
@@ -12055,9 +12057,36 @@ export const CURRICULUM = {
               "Fast air freight for heavy pallets"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Preventing Fake Greenwashing Claims",
+            "opts": [
+              "Share audited CO2 and waste",
+              "Print green slogans on boxes",
+              "Post vague ads on websites"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Cutting Urban Last-Mile Emissions",
+            "opts": [
+              "Keep old diesel vans idling",
+              "Use electric city loop vans",
+              "Send half empty rush trucks"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Protecting People While Growing Profit",
+            "opts": [
+              "Cut rest breaks during summer",
+              "Skip safety helmet dock checks",
+              "Keep shaded bays and training"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 3 TBL pillars aligned cleanly — resilient, profitable, green, and Vision 2030 ready!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Real sustainability wins Profit, Planet, AND People — never sacrifice safety for short-term cash!"
       },
       "liveJigsaw": {
@@ -12089,8 +12118,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الرحلات العائدة تحقق ربحاً وخفضاً للانبعاثات معاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do paid backhauls win both Profit and Planet at the same time?",
+            "stretchAns": "Filling empty return trucks cuts diesel waste and carbon emissions while earning extra freight revenue."
           },
           {
             "key": "B",
@@ -12110,8 +12139,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الاقتصاد الدائري يعتمد إعادة الاستخدام والتدوير.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does a Circular Economy lower long-term supply costs compared to take-make-trash?",
+            "stretchAns": "Reusing durable crates and pallets removes repeated single-use carton purchases and landfill disposal fees."
           },
           {
             "key": "C",
@@ -12152,8 +12181,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "الحوكمة الشفافة والأخلاقية تبني ثقة المستثمرين.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do global buyers require audited Governance records before signing multi-year deals?",
+            "stretchAns": "Honest audits prove ethical sourcing and real carbon cuts, protecting brand trust and regulatory compliance."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Major global customer demands verified ESG report to sign 5-year export deal!",
@@ -12180,7 +12209,7 @@ export const CURRICULUM = {
           "Names 1 real Saudi company / Vision 2030 tie-in."
         ],
         "keywords": "TBL, ESG, circular economy, Vision 2030, carbon",
-        "modelAnswer": "Saudi Firm (Almarai/Noon): Profit (backhauls save 15% fuel), Planet (solar hub + returnable crates cut 30% CO2), People (shaded docks + upskilling), Governance (transparent ethical vendor audits).",
+        "modelAnswer": "Almarai Vision 2030 Plan: Profit: paid backhauls cut highway fuel spend 15%. Planet: solar hubs and returnable farm crates slash CO2 30%. People: shaded AC bays and staff upskilling. Governance: transparent audited supplier ethics.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -12354,6 +12383,18 @@ export const CURRICULUM = {
         {
           "q": "Share 1 Saudi company’s Vision 2030 green move you admire.",
           "clue": "Map it to Profit, Planet, or People."
+        },
+        {
+          "q": "Give 1 real example of Greenwashing vs. genuine audited ESG action.",
+          "clue": "Demand real numbers."
+        },
+        {
+          "q": "How can returnable crates help a Saudi farm cut both cost and waste?",
+          "clue": "Circular Economy."
+        },
+        {
+          "q": "Why should a company NEVER cut worker safety to save short-term cash?",
+          "clue": "Connect to People pillar."
         }
       ],
       "halfSentences": [
@@ -12364,13 +12405,31 @@ export const CURRICULUM = {
         [
           "Circular economy logistics replaces...",
           "...single-use trash with reusable, repairable loops."
+        ],
+        [
+          "Paid backhauls create a double win...",
+          "...by earning revenue while cutting empty-truck CO2."
+        ],
+        [
+          "The Social pillar of ESG protects...",
+          "...worker safety, fair shifts, and technical upskilling."
+        ],
+        [
+          "Transparent third-party ESG audits...",
+          "...prove real gains and eliminate fake greenwashing."
+        ],
+        [
+          "Electric vans on dense city loops...",
+          "...lower urban emissions and fuel costs daily."
         ]
       ],
       "bingoPrompts": [
         "Name 3 Ps of TBL.",
         "Spell out ESG.",
         "Define Circular Economy.",
-        "Define Greenwashing."
+        "Define Greenwashing.",
+        "Give 1 Backhaul win.",
+        "Role of G in ESG."
       ]
     },
     {
