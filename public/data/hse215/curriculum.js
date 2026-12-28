@@ -7040,8 +7040,10 @@ export const CURRICULUM = {
         "points": [
           "الوحدتان 1 و2 تركزان على عائد السلامة، الأدوار، المعايير العالمية (ISO 45001) وسجلات التدقيق القانونية.",
           "الوحدة 3 تغطي مخاطر الصحة المهنية مثل الحرارة والضوضاء والاهتزاز وبرامج الرصد المبكر للأعراض.",
-          "الوحدتان 4 و5 تدمجان تحليل الحوادث، الإرجونوميكس، الأماكن المغلقة، الحواجز، COSHH، الانسكابات وأداة 5-Whys."
-        ]
+          "الوحدتان 4 و5 تدمجان تحليل الحوادث، الإرجونوميكس، الأماكن المغلقة، الحواجز، COSHH، الانسكابات وأداة 5-Whys.",
+          "في أي سيناريو عملي، ابدأ دائماً بالضوابط الهندسية وحماية الأرواح قبل معدات الوقاية الشخصية، ووثّق كل فحص بسجل مؤرّخ وموقّع."
+        ],
+        "activityTip": "في عيادة المراجعة النصفية، اربط كل خلل في الميناء بوحدته الصحيحة (1–5): السجلات القانونية، الصحة المهنية، حواجز المعدات، والمواد الخطرة."
       },
       "stage1": {
         "blueprintTitle": "Units 1–5 Connected Revision Map",
@@ -7151,9 +7153,36 @@ export const CURRICULUM = {
           {
             "label": "3. Broken Belt Guard — Urgent order waiting:",
             "opts": [
-              "Repaint the dock bay stripe",
-              "Fine the driver two full days",
-              "Fix pallet rules with 5-Whys"
+              "Tape cardboard over belt gears",
+              "Run belt slowly for one pallet",
+              "Lock out belt and refit guard"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Loud 90 dBA Reefer — Mechanics lack ear muffs:",
+            "opts": [
+              "Fit hood and rated ear muffs",
+              "Hand out loose cotton caps",
+              "Move loud work to night shift"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Unlabeled Acid Drum — Sits near dock drain:",
+            "opts": [
+              "Rinse dock floor with water",
+              "Check SDS and 110% bund pad",
+              "Place cones until morning shift"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Repeat Leak Report — Supervisor blames loader:",
+            "opts": [
+              "Issue warning slip and close",
+              "Post a general safety memo",
+              "Run 5-Whys to fix PM gap"
             ],
             "best": 2
           }
@@ -7300,7 +7329,7 @@ export const CURRICULUM = {
           "Did I enforce PUWER machine guarding and COSHH 110% bunding?"
         ],
         "keywords": "ISO 45001, audit trail, heat stress, PUWER, COSHH, 110% bund",
-        "modelAnswer": "Berth 9 pauses uninducted temp work until signed training and crane inspection logs are verified under ISO 45001. Shaded water breaks, 88 dB helmet muffs, and powered conveyor loaders control summer heat, noise, and TILE back strain. Maintenance locks the winch guard under PUWER while unmarked drums get GHS labels, SDS sheets, and 110% bunds.",
+        "modelAnswer": "Berth 9 holds temp work until signed induction and crane logs pass ISO 45001. Shaded breaks, 88 dB muffs, and powered loaders control heat, noise, and 32 kg lifts. Unmarked drums get GHS labels, SDS access, and 110% bunds.",
         "whyWorks": "Synthesizes Units 1–5 governance, occupational health, PUWER equipment safety, and COSHH hazmat controls.",
         "ccq": "Which ISO 45001 PDCA stage verifies whether Berth 9 controls actually work on the night shift?",
         "matchers": []
@@ -7422,6 +7451,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Unit 5 groups COSHH, GHS labels, SDS sheets, spill kits, and bund storage."
+        },
+        {
+          "id": "R01_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Units 1–5 • Midterm Review • ROUND #9",
+          "stem": "What must crews check before entering a closed tank pit under Unit 4 rules?",
+          "options": [
+            "Multi-gas test and rescue",
+            "Quick sniff test at hatch",
+            "Bright torch battery bar",
+            "Clean rubber floor boots"
+          ],
+          "ans": 0,
+          "rationale": "Confined spaces require multi-gas atmospheric testing, ventilation, an outside attendant, and rescue gear."
+        },
+        {
+          "id": "R01_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Units 1–5 • Midterm Review • ROUND #10",
+          "stem": "Which Hierarchy of Controls step removes a toxic solvent before issuing masks?",
+          "options": [
+            "Issuing thicker face masks",
+            "Swapping to safer cleaner",
+            "Posting bright wall signs",
+            "Rotating staff every hour"
+          ],
+          "ans": 1,
+          "rationale": "Substitution replaces a hazardous substance with a safer alternative before relying on administrative rules or PPE."
         }
       ],
       "slideRanges": {
@@ -7449,7 +7506,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Link one Unit 1–2 tool to a real risk from Unit 5.",
         "Pick your toughest Unit 1–5 topic and teach one rule in 20 seconds.",
-        "Name one immediate hazard and one system hole in Berth 9."
+        "Name one immediate hazard and one system hole in Berth 9.",
+        "Give one real example where an engineering control beats PPE in Units 1–5."
       ],
       "halfSentences": [
         [
@@ -7459,13 +7517,31 @@ export const CURRICULUM = {
         [
           "Before stripping a closed container,",
           "ventilate the box and check air readings."
+        ],
+        [
+          "The Hierarchy of Controls always puts",
+          "elimination and engineering ahead of PPE."
+        ],
+        [
+          "Secondary containment bunds must hold",
+          "at least 110% of the largest drum."
+        ],
+        [
+          "Under PUWER rules, unguarded machines",
+          "must be locked out until guards are refitted."
+        ],
+        [
+          "When yard noise climbs above 85 dBA,",
+          "control the source and require rated ear muffs."
         ]
       ],
       "bingoPrompts": [
         "Scored 5/5 on the R01 audit check",
         "Linked all 5 units to Berth 9",
         "Explained ISO 45001 Check vs Do",
-        "Shared one study tip for the Midterm"
+        "Shared one study tip for the Midterm",
+        "Calculated 110% bund for a 200 L drum",
+        "Named 1 Prohibition Notice trigger"
       ],
       "corridorHub": "Jeddah Islamic Port",
       "standardNote": "60 min • 21 slides",
