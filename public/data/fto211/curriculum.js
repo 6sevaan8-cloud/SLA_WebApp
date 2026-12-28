@@ -2498,8 +2498,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -4220,8 +4220,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 26,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -5948,8 +5948,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 24,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -7688,8 +7688,8 @@ export const CURRICULUM = {
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 22,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -7755,8 +7755,10 @@ export const CURRICULUM = {
         "points": [
           "تحميل المحطة الأولى أخيراً عند الباب (LIFO) يسرّع التفريغ.",
           "التحميل المباشر يختصر التخزين للبضائع السريعة.",
-          "برج التحكم يراقب الاستثناءات الحمراء لرفع مؤشر OTIF فوق 95%."
-        ]
+          "برج التحكم يراقب الاستثناءات الحمراء لرفع مؤشر OTIF فوق 95%.",
+          "تغطي مراجعة الوحدات 4–5 التخطيط الميداني (LIFO والتحميل المباشر) مع الرقابة الحية (GPS وTMS وبرج التحكم) لضمان الجاهزية للاختبار النصفي."
+        ],
+        "activityTip": "تذكّر قاعدة الاختبار النصفي للوحدات 4–5: المحطة الأولى عند الباب (LIFO)، التحميل المباشر للبضائع السريعة فقط، ولا OTIF مع أي نقص أو تأخير."
       },
       "stage1": {
         "blueprintTitle": "R02 Key Lesson Points",
@@ -7883,9 +7885,36 @@ export const CURRICULUM = {
               "Notify buyer once truck arrives"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Honest OTIF Scoring",
+            "opts": [
+              "Count late full drops as OTIF",
+              "Pass only On-Time and In-Full",
+              "Ignore two missing milk boxes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Preventive Brake Checks",
+            "opts": [
+              "Fix brakes after road failure",
+              "Skip tire checks during peaks",
+              "Run scheduled fleet servicing"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Cross-Dock Fit Rule",
+            "opts": [
+              "Route daily dairy across dock",
+              "Cross-dock slow spare depot parts",
+              "Store fresh milk for months"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "All Midterm units 1–5 are locked! Ready for Week 7 Midterm Exam.",
+        "goodOutcome": "6/6 right! All Midterm units 1–5 are locked — ready for Week 7 Midterm Exam!",
         "trapNote": "Double-check LIFO loading and In-Full OTIF scoring before Week 7!"
       },
       "liveJigsaw": {
@@ -7917,8 +7946,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "اترك هامش وقت للازدحام المروري.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens if a route plan uses 0 min traffic buffer on a 4-stop morning loop?",
+            "stretchAns": "One early delay cascades across all 4 store windows, causing missed delivery slots and lower OTIF."
           },
           {
             "key": "B",
@@ -7938,8 +7967,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "التخزين الطويل لا يناسب التحميل المباشر.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does 6-month seasonal stock fail inside a cross-dock hub?",
+            "stretchAns": "Cross-docking has no long-term racks, so slow stock clogs floor lanes and blocks fast daily dairy and parcel waves."
           },
           {
             "key": "C",
@@ -7980,8 +8009,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الالتزام بالوقت والكمية الكاملة معاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is a 100% On-Time fleet still failing if 8% of loads arrive missing cartons?",
+            "stretchAns": "OTIF requires BOTH On-Time and In-Full, so 8% short loads drop true OTIF to 92% or lower."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Midterm mock check — give 1 reason unitization saves 75 min per truck!",
@@ -8182,6 +8211,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner 1 Unit 4 tip and 1 Unit 5 tip for the Midterm.",
           "clue": "Check they can explain LIFO and OTIF."
+        },
+        {
+          "q": "Why must Stop #1 sit right by the trailer rear door under LIFO?",
+          "clue": "Describe what happens if Stop #1 sits at the front wall."
+        },
+        {
+          "q": "Which cargo belongs in storage racks instead of cross-dock lanes?",
+          "clue": "Compare 6-month seasonal goods vs. fresh milk."
+        },
+        {
+          "q": "How do GPS alerts and TMS software work together in a Control Tower?",
+          "clue": "Give 1 live exception example from Dammam or Riyadh."
         }
       ],
       "halfSentences": [
@@ -8192,13 +8233,31 @@ export const CURRICULUM = {
         [
           "A shipment fails OTIF if...",
           "...it is late, short, or damaged."
+        ],
+        [
+          "Under LIFO trailer loading...",
+          "...Stop #1 sits last at the rear door."
+        ],
+        [
+          "Cross-docking works best for...",
+          "...fast daily perishables and pre-labeled parcels."
+        ],
+        [
+          "GPS streams live truck location...",
+          "...while TMS plans loads and audits invoices."
+        ],
+        [
+          "Control Towers act quickly by...",
+          "...focusing first on red delay exceptions."
         ]
       ],
       "bingoPrompts": [
         "Explain LIFO.",
         "Explain Cross-Docking.",
         "Explain TMS.",
-        "Explain OTIF."
+        "Explain OTIF.",
+        "Give 1 safe traffic buffer.",
+        "Explain Management by Exception."
       ]
     },
     {
@@ -9239,8 +9298,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 25,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -10790,8 +10849,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 26,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -12353,8 +12412,8 @@ export const CURRICULUM = {
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
       "standardNote": "90 min • 24 slides",
-      "ramadanNote": "60 min • 19 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 22 slides",
+      "isRamadanDefault": true,
       "slideCount": 24,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
