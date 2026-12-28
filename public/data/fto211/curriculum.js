@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -6529,7 +6529,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8269,7 +8269,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -9997,7 +9997,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -10065,8 +10065,10 @@ export const CURRICULUM = {
         "points": [
           "التكلفة زائد الهامش تضمن تغطية التكاليف وربحاً محدداً.",
           "التسعير حسب القيمة يناسب الشحنات العاجلة والحساسة.",
-          "خصومات الحجم والرحلات العائدة تملأ الأسطول وترفع الربح الكلي."
-        ]
+          "خصومات الحجم والرحلات العائدة تملأ الأسطول وترفع الربح الكلي.",
+          "لا تسعّر أبداً أقل من نقطة التعادل (Break-Even) لأن خسارة كل رحلة تُفلس الأسطول، وأضف بند تعديل الوقود للعقود الطويلة."
+        ],
+        "activityTip": "طابق كل عرض سعر باستراتيجيته الصحيحة: Cost-Plus للتغطية الآمنة، Market-Based للمسارات المزدحمة، وValue-Based للشحنات العاجلة الحرجة."
       },
       "stage1": {
         "blueprintTitle": "L14 Key Lesson Points",
@@ -10193,9 +10195,36 @@ export const CURRICULUM = {
               "Market benchmark lane rate"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Rival Bids Below Cost",
+            "opts": [
+              "Cut quote below break-even",
+              "Hold strict cost-plus floor",
+              "Give free loads for months"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Diesel Price Swings",
+            "opts": [
+              "Add fuel surcharge index",
+              "Lock flat diesel five years",
+              "Absorb all fuel price jumps"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Fair Volume Discounts",
+            "opts": [
+              "Discount one-off spot trips",
+              "Give rebates without quotas",
+              "Tie tiers to monthly volume"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 3 bids matched the smart pricing strategy — profitable, fair, and competitive!",
+        "goodOutcome": "6/6 right! All bids matched the smart pricing strategy — profitable, fair, and competitive!",
         "trapNote": "Never bid below break-even cost just to steal a customer — you lose money on every load!"
       },
       "liveJigsaw": {
@@ -10227,8 +10256,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "لا تسعّر أبداً أقل من التكلفة الكلية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does winning a big contract below the 3,200 SAR floor hurt more than losing the bid?",
+            "stretchAns": "Every single trip loses cash, so higher volume multiplies your losses and drains the fleet's working capital."
           },
           {
             "key": "B",
@@ -10248,8 +10277,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التزم بسعر السوق التنافسي للمسارات المعتادة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How can a carrier still earn profit on a crowded 2,500 SAR Riyadh–Dammam market lane?",
+            "stretchAns": "Cut empty backhaul miles and boost truck utilization so your operating cost sits well below the 2,500 SAR market rate."
           },
           {
             "key": "C",
@@ -10290,8 +10319,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "خصم حجم مع بند تعديل الوقود.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why pair a monthly volume discount with a fuel surcharge index instead of a flat 5-year rate?",
+            "stretchAns": "The fuel index adjusts automatically when diesel spikes, protecting carrier margins while keeping base rates fair for the client."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Rival offers 2,100 SAR below cost — keep margin discipline instead of starting a loss war!",
@@ -10492,6 +10521,18 @@ export const CURRICULUM = {
         {
           "q": "Which pricing model would you use for Riyadh Season urgent stage rigs?",
           "clue": "Explain using deadline risk."
+        },
+        {
+          "q": "Why should a carrier never bid below break-even just to steal a client?",
+          "clue": "Describe what happens to monthly cash flow over 50 trips."
+        },
+        {
+          "q": "When should you use Market-Rate pricing instead of Value-Based pricing?",
+          "clue": "Compare a busy Riyadh–Dammam dry lane vs. a hospital emergency."
+        },
+        {
+          "q": "How do tiered volume discounts help both the shipper and the carrier?",
+          "clue": "Connect lower rates per load to higher fleet utilization."
         }
       ],
       "halfSentences": [
@@ -10502,13 +10543,31 @@ export const CURRICULUM = {
         [
           "Value-Based pricing shines when...",
           "...speed and care protect huge customer value."
+        ],
+        [
+          "Market-Rate pricing fits best...",
+          "...on crowded standard lanes with rival benchmarks."
+        ],
+        [
+          "Tiered volume discounts reward...",
+          "...shippers who commit to steady monthly loads."
+        ],
+        [
+          "Adding a fuel surcharge index...",
+          "...protects contract margins when diesel prices jump."
+        ],
+        [
+          "Every long-term freight quote...",
+          "...must stay safely above total break-even cost."
         ]
       ],
       "bingoPrompts": [
         "Define Cost-Plus.",
         "Define Value-Based.",
         "Calculate 1,000 + 15%.",
-        "Give 1 reason for volume discounts."
+        "Give 1 reason for volume discounts.",
+        "Name 1 market-rate Saudi lane.",
+        "Explain break-even floor."
       ]
     },
     {
@@ -11548,7 +11607,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -13093,7 +13152,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
