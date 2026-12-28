@@ -1944,7 +1944,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1",
       "title": "Strategic Impact of SCM in Saudi Arabia & Vision 2030",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3596,7 +3596,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 36–41) • CLO 1.1",
       "title": "Supply Chains in the Global Economy & Trade Flows",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -4696,7 +4696,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1",
       "title": "Network Design, Facility Allocation & Capacity Planning",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -6348,7 +6348,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 68–73) • CLO 2.2",
       "title": "Inventory Control: ABC Classification & Cycle Counting",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -7458,7 +7458,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Session 2",
       "unitRef": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2",
       "title": "Core Lean Tools: 5S, Kanban Pull & Kaizen Culture",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -10221,7 +10221,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2",
       "title": "Digital Supply Chain Tools: ERP, WMS, TMS, AI & Blockchain",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11321,7 +11321,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Workshop",
       "unitRef": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1",
       "title": "Risk, Resilience & Disruption (COVID-19 Case Workshop)",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -12441,7 +12441,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Revision 1",
       "unitRef": "Final Revision 1 — Units 7–9 (pp. 88–123)",
       "title": "Final Revision 1: Six Sigma, Digital Stack & KPIs",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -12995,7 +12995,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Strategy + Final",
       "unitRef": "Unit 12 & Final Rev 2 — Units 10–12 (pp. 124–161)",
       "title": "Supply Chain Strategy, Strategic Fit & Final Capstone Wrap",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -13063,8 +13063,10 @@ export const CURRICULUM = {
         "points": [
           "السلع الوظيفية المستقرة (الأرز والملح) = سلسلة كفؤة بأقل تكلفة.",
           "السلع الابتكارية المتقلبة (الأزياء والتقنية) = سلسلة مرنة وسريعة.",
-          "الختام: سلسلة توريد مرنة ومستدامة ومواءمة لرؤية 2030!"
-        ]
+          "الختام: سلسلة توريد مرنة ومستدامة ومواءمة لرؤية 2030!",
+          "الدمج التنفيذي للوحدات 10–12: اجمع بين المواءمة الاستراتيجية والمرونة (تعدد المصادر) والاستدامة (TBL/ESG) في عرضك النهائي."
+        ],
+        "activityTip": "طبّق قاعدة المواءمة الاستراتيجية على منتجين من السوق السعودي (سلعة أساسية وسلعة موسمية) قبل الانتقال للخطوة التالية."
       },
       "stage1": {
         "blueprintTitle": "R04 Key Lesson Points",
@@ -13142,7 +13144,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "boardroom_sim",
         "title": "Final Capstone Boardroom — Units 10–12",
-        "brief": "Align Efficient vs. Responsive design with Resilience & Vision 2030 TBL for your Final pitch.",
+        "brief": "Solve 6 capstone cases on Strategic Fit, Resilience, and Vision 2030 TBL.",
         "briefMeta": {
           "Exam": "Final Rev 2",
           "Units": "10–12",
@@ -13176,9 +13178,36 @@ export const CURRICULUM = {
               "Zero safety stock plus green slogans"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Hybrid Leagile Decoupling Setup",
+            "opts": [
+              "Lean bulk upstream, agile last mile",
+              "Air bulk upstream, slow sea delivery",
+              "Zero stock upstream, fixed bulk drop"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. First Step in Unit 12 Strategy",
+            "opts": [
+              "Build the largest depot hubs",
+              "Define customer value promise",
+              "Book daily air freight routes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Vision 2030 TBL Metric Balance",
+            "opts": [
+              "Sales volume plus unit discounts",
+              "Truck count plus warehouse space",
+              "Profit, CO2/ton-km, safe shifts"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Complete SCM215 mastery! Ready for the Final Exam & Vision 2030 Boardroom Pitch.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Mismatching chain design to product predictability breaks Strategic Fit immediately!"
       },
       "liveJigsaw": {
@@ -13204,14 +13233,14 @@ export const CURRICULUM = {
             "spokenStarter": "Match predictable staples to Efficient Lean chains.",
             "verifyPrompt": "Staple fit?",
             "verifyOptions": [
-              "Agile express",
-              "Air charter",
+              "Agile air drop",
+              "Spot rush haul",
               "Efficient lean"
             ],
             "verifyAns": 2,
             "arHint": "السلع المستقرة تناسب السلسلة الكفؤة منخفضة التكلفة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does an Efficient Lean chain fail when used for sudden Eid fashion drops?",
+            "stretchAns": "Long lead times and rigid bulk runs cause stockouts during peak demand and leftover dead stock afterward."
           },
           {
             "key": "B",
@@ -13231,8 +13260,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "السلع المتقلبة تناسب السلسلة المرنة سريعة الاستجابة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should a Responsive Agile chain not be used for low-margin bulk salt or cement?",
+            "stretchAns": "Speed buffers and express transport cost far more than customers will pay for basic predictable staples."
           },
           {
             "key": "C",
@@ -13268,19 +13297,19 @@ export const CURRICULUM = {
             "verifyPrompt": "Capstone win?",
             "verifyOptions": [
               "TBL, fit, and backup",
-              "Fast air only plan",
-              "Low cost only goal"
+              "Fast air freight plan",
+              "Low unit cost mindset"
             ],
             "verifyAns": 0,
             "arHint": "النجاح الكامل يجمع المواءمة والمرونة والاستدامة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do Strategic Fit, Resilience, and TBL work together in a Vision 2030 capstone?",
+            "stretchAns": "Strategic Fit matches customer value, Resilience protects against shocks, and TBL proves ethical, low-carbon profit."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Hybrid decoupling — Efficient bulk up to Riyadh hub, Responsive agile last mile to customers!",
         "decisions": [
           "Match Efficient staples and Responsive trends with TBL.",
-          "Use one slow overseas plan for staples and trends.",
+          "Use one slow overseas model for staples and trends.",
           "Fly bulk staples; ship trendy Eid lines by ocean."
         ],
         "bestDecision": 0
@@ -13428,8 +13457,8 @@ export const CURRICULUM = {
           "options": [
             "Final truck scrapyard bay",
             "Customer order entry point",
-            "Overseas mine blast zone",
-            "Annual tax filing deadline"
+            "Overseas raw material port",
+            "Annual audit closing date"
           ],
           "ans": 1,
           "rationale": "Upstream builds generic parts cheaply; real customer orders trigger Agile finishing."
@@ -13475,6 +13504,18 @@ export const CURRICULUM = {
         {
           "q": "Give your 15-second pitch for your SCM215 Saudi Capstone firm.",
           "clue": "Cover Fit + Resilience + 1 ESG win."
+        },
+        {
+          "q": "Compare an Efficient staple chain and a Responsive trend chain.",
+          "clue": "Use rice vs. Eid fashion."
+        },
+        {
+          "q": "Explain where the decoupling point sits in a Hybrid Leagile chain.",
+          "clue": "Lean push meets Agile pull."
+        },
+        {
+          "q": "How do multi-sourcing and TBL protect a Vision 2030 supply chain?",
+          "clue": "Risk shield + green KPI."
         }
       ],
       "halfSentences": [
@@ -13485,13 +13526,31 @@ export const CURRICULUM = {
         [
           "Predictable staples fit Efficient chains...",
           "...while fast trends need Responsive agile design."
+        ],
+        [
+          "A Hybrid Leagile chain uses Lean bulk upstream...",
+          "...and Agile rapid finishing after the customer order."
+        ],
+        [
+          "Active 70/30 multi-sourcing protects operations...",
+          "...by removing single points of supplier failure."
+        ],
+        [
+          "The first step in Unit 12 strategy is...",
+          "...defining your customer promise before designing hubs."
+        ],
+        [
+          "Triple Bottom Line balances three pillars...",
+          "...Profit, Planet, and People with honest ESG metrics."
         ]
       ],
       "bingoPrompts": [
         "Define Strategic Fit.",
         "Efficient example.",
         "Responsive example.",
-        "Define Hybrid chain."
+        "Define Hybrid chain.",
+        "Name a TBL metric.",
+        "Explain 70/30 sourcing."
       ]
     }
   ]
