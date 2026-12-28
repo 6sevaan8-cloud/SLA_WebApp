@@ -2532,8 +2532,10 @@ export const CURRICULUM = {
         "points": [
           "يجب الإبلاغ الإلزامي عن الإصابات الخطيرة والوفيات والحوادث الوشيكة الجسيمة وعدم إخفائها.",
           "نظام ILO-OSH 2001 إرشادي وتطوعي يركز على حقوق العمال، بينما ISO 45001 قابل للتدقيق وإصدار الشهادات العالمية.",
-          "سجل المتطلبات النظامية (Legal Register) يجب تحديثه ومراجعته بانتظام."
-        ]
+          "سجل المتطلبات النظامية (Legal Register) يجب تحديثه ومراجعته بانتظام.",
+          "يُلزم نظام العمل السعودي صاحب العمل بتوفير معدات الوقاية الشخصية مجاناً دون أي خصم من أجر العامل."
+        ],
+        "activityTip": "لا تسمح لمكافآت «صفر إصابات» بإخفاء الحوادث؛ بلّغ التأمينات الاجتماعية فوراً، وأشرك العمال في مراجعة قواعد السلامة."
       },
       "stage1": {
         "blueprintTitle": "L03 Key Ideas Blueprint",
@@ -2621,6 +2623,33 @@ export const CURRICULUM = {
               "Save old paper from five years",
               "Keep a dated legal register",
               "Ask drivers to track new laws"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Issuing cold-room boots and coats:",
+            "opts": [
+              "Supply required PPE free",
+              "Deduct half from paychecks",
+              "Ask staff to buy boots"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Before changing ramp safety rules:",
+            "opts": [
+              "Post rules without input",
+              "Ask only distant staff",
+              "Consult cold-room staff"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Overhead pipe falls on empty aisle:",
+            "opts": [
+              "Sweep floor and move on",
+              "Log and review the event",
+              "Wait until someone hurts"
             ],
             "best": 1
           }
@@ -2895,6 +2924,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "ISO 45001 shares the Annex SL high-level structure so companies integrate safety, quality, and environment."
+        },
+        {
+          "id": "L03_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #9",
+          "stem": "Why do cash bonuses tied only to zero injury reports often harm warehouse safety?",
+          "options": [
+            "They speed daily audits",
+            "They fund extra guards",
+            "They cut PPE purchases",
+            "They hide minor claims"
+          ],
+          "ans": 3,
+          "rationale": "Zero-injury bonus pressure drives under-reporting, keeping real hazards hidden until serious harm occurs."
+        },
+        {
+          "id": "L03_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #10",
+          "stem": "What must a depot pass before claiming formal ISO 45001 certification to a pharma client?",
+          "options": [
+            "An external ISO audit",
+            "A short driver briefing",
+            "An internal memo review",
+            "A basic online handout"
+          ],
+          "ans": 0,
+          "rationale": "Only an independent third-party audit grants formal ISO 45001 certification, unlike voluntary guidance."
         }
       ],
       "slideRanges": {
@@ -2922,7 +2979,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one event that demands mandatory reporting.",
         "State one difference between ILO-OSH 2001 and ISO 45001.",
-        "Explain why a Legal Register needs regular updates."
+        "Explain why a Legal Register needs regular updates.",
+        "Say why employers must supply required PPE free of charge."
       ],
       "halfSentences": [
         [
@@ -2932,13 +2990,31 @@ export const CURRICULUM = {
         [
           "Hiding injuries breaks the law and",
           "keeps dangerous conditions active on site."
+        ],
+        [
+          "Under Saudi Labor Law, employers must",
+          "supply required PPE free without wage deductions."
+        ],
+        [
+          "A site Legal Register lists every law",
+          "and permit with dated quarterly review checks."
+        ],
+        [
+          "Both ILO-OSH and ISO 45001 require",
+          "active worker consultation on safety rule changes."
+        ],
+        [
+          "Major dangerous occurrences must be logged",
+          "and investigated even when nobody is injured."
         ]
       ],
       "bingoPrompts": [
         "Can explain what GOSI requires",
         "Knows one ISO 45001 advantage",
         "Defined a site Legal Register",
-        "Named one dangerous occurrence example"
+        "Named one dangerous occurrence example",
+        "Knows who pays for mandatory PPE",
+        "Can name 1 shared ILO-OSH and ISO rule"
       ]
     },
     {
