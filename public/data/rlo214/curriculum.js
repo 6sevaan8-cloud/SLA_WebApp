@@ -3798,8 +3798,10 @@ export const CURRICULUM = {
         "points": [
           "قِد بالشوكة منخفضة (15 سم فقط) والسارية مائلة للخلف قليلاً.",
           "إذا حجبت الحمولة رؤيتك، قُد للخلف أو اطلب موجهاً.",
-          "اربط حزام الأمان دائماً — لا تقفز من الرافعة إذا بدأت تميل!"
-        ]
+          "اربط حزام الأمان دائماً — لا تقفز من الرافعة إذا بدأت تميل!",
+          "على المنحدرات، اجعل الحمولة دائماً باتجاه الأعلى (أماماً للصعود، وخلفاً للنزول) وتأكّد من مركز ثقل الحمولة قبل الرفع."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، حافظ دائماً على الشوكة منخفضة (15 سم) مائلة للخلف، واحترم قدرة الرفع حسب مركز الثقل، وابقَ مربوطاً بالحزام داخل القفص عند أي ميلان."
       },
       "stage1": {
         "blueprintTitle": "L05 Key Lesson Points",
@@ -3996,6 +3998,33 @@ export const CURRICULUM = {
               "Reverse and horn at turns"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Long 900 mm Crate Exceeds Limit",
+            "opts": [
+              "Add helper on rear bumper",
+              "Tilt mast back and lift",
+              "Use a higher-rated truck"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Sudden Sideways Tip Starts",
+            "opts": [
+              "Stay buckled and lean away",
+              "Unbuckle and jump off fast",
+              "Stand near rear steel bars"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Approaching a Blind Aisle Corner",
+            "opts": [
+              "Speed past at full tilt",
+              "Slow down and honk horn",
+              "Raise forks to eye height"
+            ],
+            "best": 1
           }
         ],
         "goodOutcome": "Zero tip risk! Load stayed inside the stability triangle all the way down the ramp.",
@@ -4295,6 +4324,18 @@ export const CURRICULUM = {
         {
           "q": "Explain the Stability Triangle to a new trainee in 10 simple words.",
           "clue": "Add 1 ramp safety tip."
+        },
+        {
+          "q": "What happens to safe lift capacity when a long crate moves the load center forward?",
+          "clue": "Say why you must NEVER add a person on the rear bumper."
+        },
+        {
+          "q": "A tall pallet blocks your forward view at a blind corner. What are your 2 safe steps?",
+          "clue": "Mention reversing or spotter + horn."
+        },
+        {
+          "q": "If a forklift starts tipping sideways, why does jumping off kill operators?",
+          "clue": "State the seat belt and brace rule."
         }
       ],
       "halfSentences": [
@@ -4305,13 +4346,31 @@ export const CURRICULUM = {
         [
           "If a forklift begins to tip...",
           "...stay buckled inside and lean away."
+        ],
+        [
+          "While traveling loaded on flat floor...",
+          "...keep forks 15 cm low and tilted back."
+        ],
+        [
+          "When a long crate pushes load center out...",
+          "...safe lifting capacity drops sharply."
+        ],
+        [
+          "If a tall stack blocks forward vision...",
+          "...drive in reverse or use a spotter."
+        ],
+        [
+          "Before crossing a blind rack corner...",
+          "...slow down and sound the forklift horn."
         ]
       ],
       "bingoPrompts": [
         "State safe fork travel height.",
         "Explain Load Center.",
         "State the tip-over seat belt rule.",
-        "Explain blocked-view rule."
+        "Explain blocked-view rule.",
+        "State ramp direction rule.",
+        "Explain no-human-counterweight rule."
       ]
     },
     {
