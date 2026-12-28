@@ -11321,7 +11321,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Workshop",
       "unitRef": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1",
       "title": "Risk, Resilience & Disruption (COVID-19 Case Workshop)",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -11389,8 +11389,10 @@ export const CURRICULUM = {
         "points": [
           "درس كوفيد-19: الاعتماد 100% على مورد واحد أو مخزون صفري يوقف الشركات تماماً.",
           "تعدد المصادر (Multi-Sourcing) يلغي نقاط الفشل الواحدة.",
-          "حدد المخاطر مسبقاً: إمداد، طلب، تشغيل، نقل، أو كوارث طبيعية."
-        ]
+          "حدد المخاطر مسبقاً: إمداد، طلب، تشغيل، نقل، أو كوارث طبيعية.",
+          "المرونة تتكامل عبر 3 ركائز: الرؤية للموردين من الدرجة الثانية، تعدد المصادر، والقدرة السريعة على التكيف."
+        ],
+        "activityTip": "اربط كل صدمة في سلسلة التوريد بفئة المخاطر الصحيحة واختر إجراء المرونة الأنسب قبل وقوع الأزمة."
       },
       "stage1": {
         "blueprintTitle": "L17 Key Lesson Points",
@@ -11488,9 +11490,36 @@ export const CURRICULUM = {
               "Keep extra stock on every slow item"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Handling a 3× Panic Demand Surge",
+            "opts": [
+              "Hold key Class A buffer",
+              "Cut all hub safety stock",
+              "Keep two years all items"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Avoiding Air Freight Cost Spikes",
+            "opts": [
+              "Book last minute air cargo",
+              "Scale local backup up fast",
+              "Pause sales during peak days"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Keeping Crisis Playbooks Ready Yearly",
+            "opts": [
+              "Wait until next crisis hits",
+              "Keep old files inside folders",
+              "Test and update plans yearly"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Backup local supplier + early visibility kept hospitals supplied throughout the shock!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Pure efficiency with zero backup is fragile — build resilience BEFORE the next crisis!"
       },
       "liveJigsaw": {
@@ -11522,8 +11551,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "توقف مورد الدرجة الثانية عطّل الإنتاج فجأة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can a factory still shut down even when its direct Tier-1 supplier stays open?",
+            "stretchAns": "A hidden Tier-2 raw-material supplier further upstream can halt, starving Tier-1 of critical inputs."
           },
           {
             "key": "B",
@@ -11543,8 +11572,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "مخزون الأمان المستهدف يحمي الأصناف الحرجة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why hold targeted buffers on Class A items instead of every slow-moving SKU?",
+            "stretchAns": "Targeted buffers protect critical revenue and patient care without locking huge cash in low-value stock."
           },
           {
             "key": "C",
@@ -11585,8 +11614,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "المرونة الحقيقية تعني تعافياً أسرع وأقوى.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does supply chain agility help turn a disruption into a competitive win?",
+            "stretchAns": "Fast teams pivot to backup sources and keep customers supplied while rigid competitors sit idle."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Air cargo fees jump 5× — local Riyadh backup saves 1.2M SAR in emergency flights!",
@@ -11613,7 +11642,7 @@ export const CURRICULUM = {
           "Links directly to COVID-19 lesson."
         ],
         "keywords": "resilience, multi-sourcing, single point, Tier-2, visibility",
-        "modelAnswer": "Visibility: map Tier-1 AND Tier-2 hidden suppliers. Multi-sourcing: keep 70/30 global + local backup active. Smart buffer: hold 3 weeks safety stock on vital Class A items.",
+        "modelAnswer": "Visibility: map both Tier-1 and hidden Tier-2 suppliers early. Multi-sourcing: keep an active 70/30 global and local backup split ready. Smart buffer: hold three weeks of targeted safety stock on critical Class A medical items.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -11787,6 +11816,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner 1 product that ran out during COVID-19.",
           "clue": "Suggest 1 fix to stop it happening again."
+        },
+        {
+          "q": "Give 1 real example of a Single Point of Failure in Saudi logistics.",
+          "clue": "Name 1 backup option."
+        },
+        {
+          "q": "Why is an active 70/30 dual-source better than searching for a vendor during a crisis?",
+          "clue": "Vetted & ready."
+        },
+        {
+          "q": "Which SCRM risk hits harder: a sudden demand spike or a port closure?",
+          "clue": "Explain why."
         }
       ],
       "halfSentences": [
@@ -11797,13 +11838,31 @@ export const CURRICULUM = {
         [
           "Pure zero-buffer JIT breaks sharply...",
           "...whenever global borders or Tier-2 plants close."
+        ],
+        [
+          "Mapping Tier-2 raw-material vendors...",
+          "...reveals hidden bottlenecks before Tier-1 lines stop."
+        ],
+        [
+          "Targeted safety stock on Class A items...",
+          "...absorbs shocks without bloating slow-item cash."
+        ],
+        [
+          "External macro risks in SCRM include...",
+          "...pandemics, floods, wars, and canal closures."
+        ],
+        [
+          "True supply chain resilience means...",
+          "...absorbing shocks and bouncing back faster."
         ]
       ],
       "bingoPrompts": [
         "Define SCRM.",
         "Define Multi-Sourcing.",
         "Explain Tier-2.",
-        "Name 1 COVID lesson."
+        "Name 1 COVID lesson.",
+        "Single Point of Failure.",
+        "Name 3 resilience pillars."
       ]
     },
     {
