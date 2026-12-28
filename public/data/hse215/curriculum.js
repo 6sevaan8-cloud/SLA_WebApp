@@ -5342,8 +5342,10 @@ export const CURRICULUM = {
         "points": [
           "الأماكن المغلقة مثل الخزانات تحمل خطر نقص الأكسجين والغازات السامة، وتلزم فحص الهواء ومراقب إنقاذ بالخارج.",
           "لوائح PUWER تمنع إزالة حواجز الماكينات أو تعطيل أقفال الأمان وتفرض صيانة وتدريباً قبل الاستخدام.",
-          "تصميم محطات الشاشات (DSE) يحمي الرقبة والعين والمعصم عبر ارتفاع صحيح للشاشة وفترات راحة قصيرة."
-        ]
+          "تصميم محطات الشاشات (DSE) يحمي الرقبة والعين والمعصم عبر ارتفاع صحيح للشاشة وفترات راحة قصيرة.",
+          "تجنّب الانزلاق والتعثر بتمديد الكابلات علوياً أو داخل أغطية مائلة، وتثبيت حصائر مانعة للانزلاق وتنظيف الانسكابات فوراً."
+        ],
+        "activityTip": "لا تثق بحاسة الشم أبداً قبل دخول الحفر أو الخزانات؛ افحص الغاز أعلى وأسفل الحفرة، ولا تدخل لإنقاذ زميلك دون جهاز تنفس."
       },
       "stage1": {
         "blueprintTitle": "Entry Gates, Anti-Slip Floors, PUWER & Screen Setup",
@@ -5431,6 +5433,33 @@ export const CURRICULUM = {
               "Move the chair closer to glass",
               "Raise screen top to eye level",
               "Dim the room ceiling lights low"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Entrant Faints Inside Sump Pit:",
+            "opts": [
+              "Climb down holding breath",
+              "Toss cold water into pit",
+              "Call ERT and use winch"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Power Cord Crossing Wet Wash Bay:",
+            "opts": [
+              "Route cord overhead high",
+              "Tape cord over wet tiles",
+              "Coil cord beside doorway"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Bright Sun Glare on Control Screen:",
+            "opts": [
+              "Push screen glare to max",
+              "Fit blinds, turn monitor",
+              "Lower seat to floor mat"
             ],
             "best": 1
           }
@@ -5577,7 +5606,7 @@ export const CURRICULUM = {
           "Did I include one clear DSE screen or chair rule?"
         ],
         "keywords": "Confined Space, gas test, PUWER, interlock guard, DSE",
-        "modelAnswer": "Before anyone enters the Jubail sump pit, technicians must test oxygen and toxic gas, run forced ventilation, and station a standby rescue attendant. Under PUWER, all wrapper gears stay behind interlocked guards that cut power if opened. In dispatch offices, DSE monitors sit at eye level to prevent neck strain.",
+        "modelAnswer": "Before entering the Jubail sump pit, test oxygen and toxic gas, run forced ventilation, and station a standby rescue watch. Under PUWER, wrapper gears stay behind interlocked guards that cut power if opened. DSE monitors sit at eye level.",
         "whyWorks": "Covers confined-space atmospheric safety, PUWER physical guarding, and DSE ergonomics in three concise rules.",
         "ccq": "Can an empty storage tank still hold a deadly low-oxygen atmosphere?",
         "matchers": []
@@ -5699,6 +5728,34 @@ export const CURRICULUM = {
           ],
           "ans": 1,
           "rationale": "Regular screen breaks and glare control relax eye muscles and stop headaches."
+        },
+        {
+          "id": "L08_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #9",
+          "stem": "Why is a quick sniff at a tank manhole hatch never a safe way to check confined-space air?",
+          "options": [
+            "Hatches block loud echoes",
+            "Low oxygen has no smell",
+            "Fans stop gas detectors",
+            "Gloves hide wet ladders"
+          ],
+          "ans": 1,
+          "rationale": "Low-oxygen and toxic pockets often have zero odor and knock entrants unconscious in seconds."
+        },
+        {
+          "id": "L08_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #10",
+          "stem": "How should a dispatcher's wrists sit while typing at a DSE control-room workstation?",
+          "options": [
+            "Bent sharply over edges",
+            "Resting on stacked boxes",
+            "Twisted toward one side",
+            "Flat and straight ahead"
+          ],
+          "ans": 3,
+          "rationale": "Keeping wrists flat and neutral prevents tendon compression and long-term desk-work strain."
         }
       ],
       "slideRanges": {
@@ -5726,7 +5783,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one gas hazard hidden inside an empty fuel tank.",
         "Spot one trip hazard in your classroom or office right now.",
-        "Check your partner's screen and chair posture using DSE rules."
+        "Check your partner's screen and chair posture using DSE rules.",
+        "Explain why bypassing a PUWER guard door switch is banned."
       ],
       "halfSentences": [
         [
@@ -5736,13 +5794,31 @@ export const CURRICULUM = {
         [
           "Under PUWER, machine guards must",
           "stay fitted, maintained, and never taped open."
+        ],
+        [
+          "Gas testing inside tanks runs top and bottom",
+          "because gases layer at different heights."
+        ],
+        [
+          "Overhead cable trays and beveled floor ramps",
+          "remove dangerous trip hazards across busy aisles."
+        ],
+        [
+          "An interlocked conveyor guard cuts power",
+          "the instant an operator opens the access door."
+        ],
+        [
+          "Setting a DSE monitor top at eye level",
+          "keeps the neck straight and reduces strain."
         ]
       ],
       "bingoPrompts": [
         "Stamped all 5 PTW gates right",
         "Named 2 confined space entry controls",
         "Explained why cables need overhead routing",
-        "Fixed a desk monitor glare problem"
+        "Fixed a desk monitor glare problem",
+        "Explained why a sniff test fails",
+        "Knows what a red mushroom E-stop does"
       ],
       "corridorHub": "Jubail Hazmat Depot",
       "standardNote": "90 min • 24 slides",
