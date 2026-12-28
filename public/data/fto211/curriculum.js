@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -2565,8 +2565,10 @@ export const CURRICULUM = {
         "points": [
           "العرض = عدد الشاحنات والسفن المتاحة؛ الطلب = كمية البضائع المطلوب نقلها.",
           "التدفق المحلي داخل الدولة؛ والدولي يعبر الحدود والجمارك.",
-          "الحجز المبكر يحميك من ارتفاع الأسعار الفورية في المواسم."
-        ]
+          "الحجز المبكر يحميك من ارتفاع الأسعار الفورية في المواسم.",
+          "الرحلات العائدة المحمّلة (Backhaul) تقلل الأميال الفارغة وتخفض تكلفة النقل في مواسم الذروة."
+        ],
+        "activityTip": "قارن بين السعر الفوري (Spot) والعقد السنوي (Contract) خلال موسم الرياض قبل الانتقال للخطوة التالية."
       },
       "stage1": {
         "blueprintTitle": "L03 Key Lesson Points",
@@ -2659,7 +2661,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Peak Season Capacity Desk — Riyadh Season",
-        "brief": "Your retail brand must ship 60 loads into Riyadh in October while event demand triples.",
+        "brief": "Solve 6 Riyadh Season capacity, contract, backhaul, and flow checks cleanly.",
         "briefMeta": {
           "Demand": "+60% Peak",
           "Lane": "JED → RYD",
@@ -2693,9 +2695,36 @@ export const CURRICULUM = {
               "Pay port import duty on road freight"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Busan to Jeddah Ocean Quote",
+            "opts": [
+              "International flow with ZATCA",
+              "Domestic flow without customs",
+              "Local depot transfer manifest"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Demand +45% With Fixed Fleet",
+            "opts": [
+              "Spot prices drop by 50%",
+              "Spot prices rise sharply",
+              "Contract rates turn zero"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Mid-Contract +12% Diesel Jump",
+            "opts": [
+              "Cancel all signed contracts",
+              "Switch to peak spot pricing",
+              "Keep base rate, adjust fuel"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Contract booking locked stable SAR rates, backhauls cut empty miles, and domestic processing kept trucks fast.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Peak spot markets punish late bookers — and domestic KSA trips never need import customs duty!"
       },
       "liveJigsaw": {
@@ -2727,8 +2756,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الطلب يفوق عدد الشاحنات المتاحة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does a +50% event surge into Riyadh affect freight rates across nearby cities too?",
+            "stretchAns": "Carriers pull trucks from Jeddah and Dammam toward Riyadh, tightening truck supply across the whole corridor."
           },
           {
             "key": "B",
@@ -2748,8 +2777,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "الأسعار الفورية تزيد 45% في الذروة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do carriers charge 45% more on the spot market during peak Riyadh Season weeks?",
+            "stretchAns": "Urgent last-minute demand exceeds available trailers, so carriers price remaining capacity at a peak premium."
           },
           {
             "key": "C",
@@ -2784,14 +2813,14 @@ export const CURRICULUM = {
             "spokenStarter": "Lock contracts early and sell backhaul slots.",
             "verifyPrompt": "Smartest move?",
             "verifyOptions": [
-              "Spot market in peak week",
+              "Spot rates during peak wk",
               "Cancel key Riyadh lanes",
               "Early contract + backhaul"
             ],
             "verifyAns": 2,
             "arHint": "احجز بعقد مبكر واستفد من الرحلات العائدة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens to a locked contract rate if diesel prices jump 12% mid-season?",
+            "stretchAns": "The base freight rate stays protected by the contract, while only the agreed fuel surcharge adjusts fairly."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Fuel rises 12% next Monday — contract locks base rate except fuel surcharge!",
@@ -2818,7 +2847,7 @@ export const CURRICULUM = {
           "I explained why early contracts save money."
         ],
         "keywords": "supply, demand, spot rate, contract rate, backhaul",
-        "modelAnswer": "In Riyadh Season, cargo demand rises faster than truck supply, pushing spot rates up sharply. Locking early contract rates and booking return backhauls keeps costs stable and fair.",
+        "modelAnswer": "In Riyadh Season, cargo demand rises faster than truck supply, pushing daily spot rates up sharply. Domestic lanes skip customs duty, while locking early contract rates and booking paid return backhauls keeps freight costs stable.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -2992,6 +3021,18 @@ export const CURRICULUM = {
         {
           "q": "Share 1 Saudi season (Eid, Ramadan, Riyadh Season) when trucks get busy.",
           "clue": "Say if you would book spot or contract."
+        },
+        {
+          "q": "Compare a domestic KSA lane with an international ocean import.",
+          "clue": "Mention customs duty and ZATCA."
+        },
+        {
+          "q": "Explain why booking early contract rates beats peak spot rates.",
+          "clue": "Think about budget predictability."
+        },
+        {
+          "q": "How does a return backhaul save money on Riyadh → Jeddah runs?",
+          "clue": "Avoid empty return miles."
         }
       ],
       "halfSentences": [
@@ -3002,13 +3043,31 @@ export const CURRICULUM = {
         [
           "International shipments always need...",
           "...border customs clearance documents."
+        ],
+        [
+          "Contract rates protect budgets...",
+          "...by locking prices for 6 to 12 months."
+        ],
+        [
+          "A paid return backhaul helps...",
+          "...cover fuel instead of driving back empty."
+        ],
+        [
+          "Domestic trips inside Saudi Arabia...",
+          "...do not require import customs duty."
+        ],
+        [
+          "During Riyadh Season peak weeks...",
+          "...event loads tighten local truck supply."
         ]
       ],
       "bingoPrompts": [
         "Explain spot vs. contract rate.",
         "Name 1 Saudi peak freight season.",
         "Define domestic flow.",
-        "Explain what a backhaul is."
+        "Explain what a backhaul is.",
+        "Give 1 international lane example.",
+        "Explain what happens if diesel rises 12%."
       ]
     },
     {
@@ -4042,7 +4101,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -5593,7 +5652,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -7156,7 +7215,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
@@ -8707,7 +8766,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -10258,7 +10317,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -11821,7 +11880,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
