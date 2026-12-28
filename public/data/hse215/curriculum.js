@@ -4240,8 +4240,10 @@ export const CURRICULUM = {
         "points": [
           "مبادئ الصحة الصناعية الأربعة: التوقع، التعرّف، التقييم بالقياس، ثم التحكم.",
           "أجهزة القياس مثل مقياس الضوضاء ومضخات أخذ عينات الهواء تكشف تجاوز حدود التعرض المهني (WEL).",
-          "رصد الأعراض المبكرة (سعال، طفح جلدي، إرهاق، طنين) يسمح بالتدخل قبل أن يصبح المرض مزمناً."
-        ]
+          "رصد الأعراض المبكرة (سعال، طفح جلدي، إرهاق، طنين) يسمح بالتدخل قبل أن يصبح المرض مزمناً.",
+          "تنظيم جداول المناوبات الليلية وفترات الراحة وخطط العودة التدريجية للعمل يحمي الصحة النفسية ويقلل أخطاء الإرهاق."
+        ],
+        "activityTip": "قِس الغبار والأبخرة عند ياقة العامل (منطقة التنفس) لا على الجدار البعيد، واحفظ السجلات الطبية بسرية لدى الفريق الطبي فقط."
       },
       "stage1": {
         "blueprintTitle": "L06 Key Ideas Blueprint",
@@ -4354,6 +4356,33 @@ export const CURRICULUM = {
               "Balance rosters with real breaks",
               "Add double-shift overtime weekly",
               "Skip hydration station refills"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Sharing worker lung-test notes:",
+            "opts": [
+              "Post results on shift board",
+              "Keep private with medics",
+              "Email details to all leads"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Driver returns after back strain:",
+            "opts": [
+              "Assign heavy solo lifting",
+              "Skip all nurse check-ins",
+              "Start phased light duties"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. After installing new dust hood:",
+            "opts": [
+              "Re-test air below WEL",
+              "Close file without test",
+              "Remove collar dust pump"
             ],
             "best": 0
           }
@@ -4506,7 +4535,7 @@ export const CURRICULUM = {
           "Are my sentences short and active?"
         ],
         "keywords": "industrial hygiene, breathing zone, WEL, dosimeter, health surveillance, fatigue, wellbeing",
-        "modelAnswer": "We test dust and vapors inside the worker's breathing zone using personal pumps and compare results against safe WEL limits. Scheduled health surveillance spots early coughing, rashes, or hearing loss before lasting harm develops. Fair rosters, hydration, and rest breaks reduce night fatigue while protecting medical privacy.",
+        "modelAnswer": "We test dust and vapors in the breathing zone with personal pumps against safe WEL limits. Scheduled health surveillance catches early coughing, rashes, or hearing shifts before chronic harm. Fair rosters and breaks cut night fatigue while protecting medical privacy.",
         "whyWorks": "It joins measurement, medical prevention, and fatigue control cleanly.",
         "ccq": "Where should a personal air sampler be clipped during a real shift?",
         "matchers": []
@@ -4628,6 +4657,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Industrial hygiene anticipates, recognizes, evaluates (tests), and controls health exposures."
+        },
+        {
+          "id": "L06_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #9",
+          "stem": "Why is sniffing an open solvent drum an unreliable way to check warehouse air safety?",
+          "options": [
+            "Noses miss odorless gas",
+            "Drums hide clear labels",
+            "Pumps break plastic caps",
+            "Fans blow away dust tags"
+          ],
+          "ans": 0,
+          "rationale": "Some hazardous vapors have no odor, and human noses lose sensitivity quickly during exposure."
+        },
+        {
+          "id": "L06_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #10",
+          "stem": "Why must an occupational hygienist re-test bay air after upgrading local ventilation?",
+          "options": [
+            "To raise shift speed goals",
+            "To replace yearly medicals",
+            "To verify drop below WEL",
+            "To close all bay windows"
+          ],
+          "ans": 2,
+          "rationale": "Follow-up monitoring confirms the new engineering control truly lowered air exposure below safe WEL limits."
         }
       ],
       "slideRanges": {
@@ -4655,7 +4712,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name the 4 steps of industrial hygiene.",
         "Share one early symptom you would never ignore.",
-        "Give one way to lower night-shift fatigue."
+        "Give one way to lower night-shift fatigue.",
+        "Explain why medical test details stay private with medics."
       ],
       "halfSentences": [
         [
@@ -4665,13 +4723,31 @@ export const CURRICULUM = {
         [
           "Health surveillance catches early signs, while",
           "managers keep personal notes confidential."
+        ],
+        [
+          "Readings reaching 90% of the WEL limit",
+          "trigger proactive extraction upgrades before harm."
+        ],
+        [
+          "Phased light duties help recovering staff",
+          "return to work safely without repeat injury."
+        ],
+        [
+          "Rising small pick errors after 2 AM are",
+          "an early sign of growing night-shift fatigue."
+        ],
+        [
+          "After installing new fume extraction, teams",
+          "re-test air to confirm levels stay below WEL."
         ]
       ],
       "bingoPrompts": [
         "Can explain breathing-zone sampling",
         "Knows what WEL stands for",
         "Named one early symptom of exposure",
-        "Gave one shift fatigue fix"
+        "Gave one shift fatigue fix",
+        "Knows why sniffing vapors is unsafe",
+        "Can explain phased return-to-work"
       ]
     },
     {
