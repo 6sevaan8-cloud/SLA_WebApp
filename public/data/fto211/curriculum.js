@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -4219,7 +4219,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -5947,7 +5947,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -7687,7 +7687,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
@@ -9415,7 +9415,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11143,7 +11143,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -12883,7 +12883,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -12951,8 +12951,10 @@ export const CURRICULUM = {
         "points": [
           "تطابق المستندات الثلاثة يمنع غرامات الميناء (Demurrage).",
           "انتبه لفخ CIF: التكلفة لميناء الوصول لكن الخطر ينتقل بميناء التصدير!",
-          "سعّر دائماً فوق التكلفة الكلية (ثابتة + متغيرة)."
-        ]
+          "سعّر دائماً فوق التكلفة الكلية (ثابتة + متغيرة).",
+          "قائمة التعبئة (Packing List) تُظهر الأوزان والأعداد فقط دون أسعار، وشهادة المنشأ مطلوبة للإعفاء الجمركي الخليجي."
+        ],
+        "activityTip": "ركّز في مراجعة الوحدات 6–7 على أربعة مفاتيح للاختبار: تطابق المستندات الثلاثة، نقطة خطر CIF، الوزن الحجمي، ومعادلة Cost-Plus."
       },
       "stage1": {
         "blueprintTitle": "R03 Key Lesson Points",
@@ -13061,9 +13063,36 @@ export const CURRICULUM = {
               "2,200 SAR total quote"
             ],
             "best": 2
+          },
+          {
+            "label": "4. GCC 0% Duty Document",
+            "opts": [
+              "Certificate of Origin",
+              "Export Packing Receipt",
+              "Diesel Fuel Tax Voucher"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. CIF Risk Transfer Point",
+            "opts": [
+              "Buyer warehouse entry",
+              "Loaded at origin ship",
+              "Dammam customs office"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Bulky Air Parcel Billing",
+            "opts": [
+              "Lower actual scale kg",
+              "Empty carton tare weight",
+              "Higher volumetric weight"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Spot-on Units 6–7 mastery! Zero Incoterm traps, exact math.",
+        "goodOutcome": "6/6 right! Spot-on Units 6–7 mastery — zero Incoterm traps and exact cost math!",
         "trapNote": "Re-check CIF risk point and Cost-Plus multiplication!"
       },
       "liveJigsaw": {
@@ -13095,8 +13124,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "قائمة التعبئة لا تحتوي على الأسعار.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Which ocean document serves as negotiable title for cargo release?",
+            "stretchAns": "The original Bill of Lading — Air Waybills are non-negotiable."
           },
           {
             "key": "B",
@@ -13116,8 +13145,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "خطر CIF ينتقل بميناء التصدير.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must teams avoid using FOB or CIF for air cargo?",
+            "stretchAns": "FOB and CIF are strictly sea-only Incoterms."
           },
           {
             "key": "C",
@@ -13158,15 +13187,15 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التكلفة الكلية مضروبة في معامل الهامش.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "When can a carrier charge a higher margin with Value-Based pricing?",
+            "stretchAns": "On urgent shipments where fast uptime saves the buyer major loss."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Check Free Trade Area proof — Certificate of Origin mandatory!",
         "decisions": [
           "Quote below cost, fix HS later.",
           "Use sea FOB on air shipments.",
-          "Check docs, terms, volume, quotes."
+          "Verify docs, terms, and quotes."
         ],
         "bestDecision": 2
       },
@@ -13360,6 +13389,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on EXW vs. DDP vs. CIF.",
           "clue": "Ask where risk shifts for each."
+        },
+        {
+          "q": "Name the 3 core customs docs and which one hides prices.",
+          "clue": "Think B/L, Invoice, Packing List."
+        },
+        {
+          "q": "Give 1 Fixed cost and 1 Variable cost for a Riyadh truck.",
+          "clue": "Compare monthly lease vs. fuel."
+        },
+        {
+          "q": "Compute a 20% Cost-Plus quote on a 3,000 SAR trip.",
+          "clue": "Multiply 3,000 × 1.20."
         }
       ],
       "halfSentences": [
@@ -13370,13 +13411,31 @@ export const CURRICULUM = {
         [
           "A safe Cost-Plus quote...",
           "...always covers fixed plus variable costs first."
+        ],
+        [
+          "Under CIF sea terms, risk shifts...",
+          "...once cargo is loaded at the origin port."
+        ],
+        [
+          "For light bulky air cargo, airlines bill...",
+          "...the higher volumetric weight instead of scale kg."
+        ],
+        [
+          "To claim 0% GCC customs duty...",
+          "...the importer must submit a Certificate of Origin."
+        ],
+        [
+          "Under DDP terms, the seller...",
+          "...handles transport and pays destination import tax."
         ]
       ],
       "bingoPrompts": [
         "Define B/L.",
         "Explain CIF trap.",
         "Give 1 variable cost.",
-        "Compute 2,000 + 10%."
+        "Compute 2,000 + 10%.",
+        "Name the GCC duty-free doc.",
+        "Explain volumetric weight."
       ]
     },
     {
