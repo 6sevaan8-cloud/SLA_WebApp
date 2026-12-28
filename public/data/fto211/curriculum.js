@@ -8337,8 +8337,10 @@ export const CURRICULUM = {
         "points": [
           "بوليصة الشحن (B/L) عقد شحن وإيصال استلام وإثبات ملكية.",
           "الفاتورة التجارية توضح القيمة والرمز الجمركي (HS Code).",
-          "أي اختلاف في الوزن أو العدد يوقف الحاوية في الميناء ويفرض غرامات أرضية."
-        ]
+          "أي اختلاف في الوزن أو العدد يوقف الحاوية في الميناء ويفرض غرامات أرضية.",
+          "للشحن الجوي تُستخدم بوليصة الشحن الجوي (AWB) غير القابلة للتداول بدلاً من بوليصة الشحن البحري (B/L)."
+        ],
+        "activityTip": "قبل وصول السفينة بـ48 ساعة، طابق الوزن وعدد الكراتين ورقم الحاوية والختم بين B/L والفاتورة وقائمة التعبئة لتجنّب غرامات الأرضية (Demurrage)."
       },
       "stage1": {
         "blueprintTitle": "L11 Key Lesson Points",
@@ -8465,9 +8467,36 @@ export const CURRICULUM = {
               "Fix weight after port release"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Urgent Air Laptop Paper",
+            "opts": [
+              "Issue negotiable ocean B/L",
+              "Use warehouse gate ticket",
+              "Issue standard Air Waybill"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Packing List Privacy",
+            "opts": [
+              "Show unit price and profit",
+              "List box counts and weights",
+              "Hide carton and seal count"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Avoiding Port Demurrage",
+            "opts": [
+              "Amend errors before free days end",
+              "Wait until ZATCA fines build up",
+              "Leave containers at berth all week"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "Future Tech KSA cleared ZATCA green lane in 3 hours with zero demurrage fees!",
+        "goodOutcome": "6/6 right! Future Tech KSA cleared ZATCA green lane in 3 hours with zero demurrage fees!",
         "trapNote": "Even 1 mismatched carton count or missing HS Code puts your container on costly inspection hold!"
       },
       "liveJigsaw": {
@@ -8499,8 +8528,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "البوليصة توضح 18,000 كجم و200 كرتونة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does the intact Seal #K99 matter when 10 cartons are missing from the paperwork?",
+            "stretchAns": "An intact seal proves no theft happened in transit, so the 190 vs. 200 mismatch is a shipper clerical error that requires amended documents."
           },
           {
             "key": "B",
@@ -8520,8 +8549,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "الفاتورة التجارية تفتقد الرمز الجمركي HS Code.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can't ZATCA clear the container using just the 450,000 SAR invoice value?",
+            "stretchAns": "Duty rates depend on product type, so ZATCA needs the exact HS Code to classify the laptops and apply the right tariff."
           },
           {
             "key": "C",
@@ -8562,8 +8591,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "صحح الفاتورة وقائمة التعبئة قبل إعادة التقديم.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What costly daily charge starts if the seller takes 4 extra days to send amended PDFs?",
+            "stretchAns": "Port demurrage (e.g., 400 SAR/day) builds up every day the container stays in the terminal past its free storage period."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Free port days expire tomorrow — rush amended PDFs before 14:00!",
@@ -8764,6 +8793,18 @@ export const CURRICULUM = {
         {
           "q": "Explain the job of 1 document (B/L, Invoice, or Packing List).",
           "clue": "Have your partner guess which one you described."
+        },
+        {
+          "q": "Why does ZATCA need an HS Code before clearing electronics?",
+          "clue": "Connect the HS Code to legal duty calculation."
+        },
+        {
+          "q": "How is an Air Waybill different from an ocean Bill of Lading?",
+          "clue": "Mention ownership transfer (negotiable vs. non-negotiable)."
+        },
+        {
+          "q": "What is one fast way to stop port demurrage before a ship arrives?",
+          "clue": "Talk about 48-hour pre-arrival filing and 3-way matching."
         }
       ],
       "halfSentences": [
@@ -8774,13 +8815,31 @@ export const CURRICULUM = {
         [
           "A mismatch across shipping docs...",
           "...triggers costly customs holds and demurrage."
+        ],
+        [
+          "An original ocean Bill of Lading...",
+          "...acts as contract, receipt, and proof of ownership."
+        ],
+        [
+          "A detailed Packing List shows...",
+          "...box counts, weights, and seal with no prices."
+        ],
+        [
+          "An Air Waybill cannot transfer...",
+          "...legal cargo ownership like an ocean B/L."
+        ],
+        [
+          "Filing accurate papers 48 hours early...",
+          "...helps containers clear ZATCA without storage fees."
         ]
       ],
       "bingoPrompts": [
         "Name 1 role of a Sea B/L.",
         "Say what HS Code does.",
         "Say what Packing List omits.",
-        "Define demurrage."
+        "Define demurrage.",
+        "Name the air cargo document.",
+        "Explain 3-way document matching."
       ]
     },
     {
