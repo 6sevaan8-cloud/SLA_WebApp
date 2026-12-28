@@ -6489,8 +6489,10 @@ export const CURRICULUM = {
         "points": [
           "الخطوات الأربع للانسكاب: أوقف الخطر وتأكد من الأمان، اعزل المصارف، امتص ونظف بالعدة المناسبة، ثم تخلص رسمياً.",
           "أجهزة كشف الغاز المحمولة تفحص الأكسجين والغازات القابلة للاشتعال والسامة وتحتاج اختبار استجابة يومي (Bump Test).",
-          "أنظمة الشفط الموضعي (LEV) تسحب الأبخرة من المصدر، بينما تكشف أداة (5-Whys) الخلل الإداري الحقيقي."
-        ]
+          "أنظمة الشفط الموضعي (LEV) تسحب الأبخرة من المصدر، بينما تكشف أداة (5-Whys) الخلل الإداري الحقيقي.",
+          "استخدم وسائد امتصاص صفراء للمواد الكيميائية (لا وسائد الزيت البيضاء)، وضع النفايات الملوثة داخل براميل محكمة وموسومة."
+        ],
+        "activityTip": "في المختبر التفاعلي، احمِ الأرواح والمصارف أولاً، وتحقق من اختبار الغاز (Bump Test) والشفط الموضعي (LEV) قبل إغلاق التقرير بأداة لماذا 5 مرات."
       },
       "stage1": {
         "blueprintTitle": "Spill Control, Gas Checks, LEV Flow & 5-Whys",
@@ -6558,6 +6560,33 @@ export const CURRICULUM = {
               "Wear sunglasses near the bench",
               "Close the loading bay shutter",
               "Move the capture hood near source"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Battery Acid Spill — Choosing spill kit pads:",
+            "opts": [
+              "Use yellow hazmat chemical pads",
+              "Lay white oil-only sorbent pads",
+              "Sweep dry sand across the puddle"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Used Solvent Pads — Cleanup finished at Bay 2:",
+            "opts": [
+              "Dry used pads beside dock fans",
+              "Seal pads in labeled waste drum",
+              "Toss soaked pads into paper bin"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Repeat Overfill — Closing the 5-Whys report:",
+            "opts": [
+              "Blame the operator and close file",
+              "Send a general safety reminder",
+              "Fix valve and monthly PM check"
             ],
             "best": 2
           }
@@ -6704,7 +6733,7 @@ export const CURRICULUM = {
           "Did I push 5-Whys past worker blame to a system fix?"
         ],
         "keywords": "Spill Kit, storm drain, bump test, LEV, 5 Whys",
-        "modelAnswer": "When solvent leaks at Yanbu, crews alert the bay, consult the SDS, seal storm drains with Spill Kit socks, and bag waste for licensed disposal. Technicians bump-test gas meters before entry and position LEV hoods right beside fume sources. Finally, a 5-Whys review fixes the skipped preventive maintenance schedule behind the leak.",
+        "modelAnswer": "At Yanbu, move upwind, seal storm drains with socks, and clean leaks using matching chemical sorbents. Verify daily 4-gas bump-tests and green LEV airflow before entry. Push 5-Whys past worker blame to restore the preventive maintenance schedule.",
         "whyWorks": "Unites 4-step spill containment, verified gas/LEV monitoring, and systemic 5-Whys root-cause prevention.",
         "ccq": "What does a 30-second bump test prove before you carry a gas detector into a vapor zone?",
         "matchers": []
@@ -6826,6 +6855,34 @@ export const CURRICULUM = {
           ],
           "ans": 0,
           "rationale": "Socks ring the pool and protect storm drains from toxic runoff."
+        },
+        {
+          "id": "L10_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #9",
+          "stem": "What daily check proves a 4-gas monitor alarm still reacts to gas?",
+          "options": [
+            "Brief bump-test with gas",
+            "Full battery charge check",
+            "Screen brightness level test",
+            "Belt clip strength check"
+          ],
+          "ans": 0,
+          "rationale": "A daily bump-test exposes sensors briefly to known test gas to confirm live alarm response."
+        },
+        {
+          "id": "L10_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #10",
+          "stem": "Which airflow check confirms an LEV extraction hood is still working well?",
+          "options": [
+            "Loud motor hum near dock",
+            "Green gauge reading daily",
+            "Warm duct pipes at noon",
+            "Clean paint on hood sides"
+          ],
+          "ans": 1,
+          "rationale": "Checking the airflow gauge daily verifies suction stays in the green zone and filters are not clogged."
         }
       ],
       "slideRanges": {
@@ -6853,7 +6910,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Put these in order: absorb, raise alarm, seal drain, 5-Whys.",
         "Why is a charged gas monitor not always a safe gas monitor?",
-        "Give one example of a bad Why #5 that blames a person."
+        "Give one example of a bad Why #5 that blames a person.",
+        "Why must an LEV capture hood stay close to the chemical fume source?"
       ],
       "halfSentences": [
         [
@@ -6863,13 +6921,31 @@ export const CURRICULUM = {
         [
           "A strong 5-Whys chain stops at",
           "a fixable system gap, never simple blame."
+        ],
+        [
+          "Before mopping a chemical spill, crews must",
+          "move upwind and seal nearby storm drains."
+        ],
+        [
+          "A daily 4-gas bump-test proves",
+          "the sensor triggers alarms on live gas."
+        ],
+        [
+          "White oil-only pads fail on acid because",
+          "they repel water-based corrosive liquids."
+        ],
+        [
+          "Moving an LEV hood too far away causes",
+          "capture suction to drop before fumes clear."
         ]
       ],
       "bingoPrompts": [
         "Put all 5 spill steps in exact order",
         "Stated the safe O2 range (19.5–23.5%)",
         "Explained why LEV hoods sit near source",
-        "Wrote a 5-Whys chain past worker error"
+        "Wrote a 5-Whys chain past worker error",
+        "Explained why white pads fail on acid",
+        "Named all 4 hazards in a 4-gas meter"
       ],
       "corridorHub": "Yanbu Refinery Logistics Yard",
       "standardNote": "90 min • 23 slides",
