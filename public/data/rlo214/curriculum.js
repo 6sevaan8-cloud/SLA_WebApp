@@ -13316,8 +13316,10 @@ export const CURRICULUM = {
         "points": [
           "البسيط (بطء/تغليف): يُحل على مستوى المشرف.",
           "المتوسط (توقف خط > 30 د): يُصعّد لمدير العمليات والصيانة.",
-          "الحرج (إصابة/خطر فوري/حريق): إيقاف فوري وتصعيد مباشر للإدارة العليا والطوارئ."
-        ]
+          "الحرج (إصابة/خطر فوري/حريق): إيقاف فوري وتصعيد مباشر للإدارة العليا والطوارئ.",
+          "ابدأ بالخلاصة في 10 ثوانٍ (الموقع، السلامة، الإجراء، والوقت المتوقع)، واذكر دائماً المعدات المعطلة والموسومة أولاً في تسليم الوردية."
+        ],
+        "activityTip": "في تمرين التصعيد الوظيفي والخطوة 3، طابق قناة الاتصال مع درجة الخطورة (اتصال فوري للطوارئ وسجل يومي للبسيط)، واذكر كل معدة موسومة بالتوقف عند تسليم الوردية."
       },
       "stage1": {
         "blueprintTitle": "L18 Key Lesson Points",
@@ -13408,7 +13410,7 @@ export const CURRICULUM = {
           {
             "label": "1. Worker Injury + Electrical Spark",
             "opts": [
-              "E-Stop, 997, Site Director",
+              "E-Stop, 997, Director",
               "After-shift summary email",
               "App ticket for handover"
             ],
@@ -13431,6 +13433,33 @@ export const CURRICULUM = {
               "Quick verbal chat at gate"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Routine 2-Min Label Roll Swap",
+            "opts": [
+              "Tier 1 local shift log",
+              "Tier 2 ops manager call",
+              "Tier 3 full site E-Stop"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 10-Second Urgent Manager Brief",
+            "opts": [
+              "Long shift history first",
+              "Status, safety, fix, ETA",
+              "Raw motor hex error dump"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Tagged-Out Charger #6 at Handover",
+            "opts": [
+              "Skip note if fixed later",
+              "Send next-week email log",
+              "Flag tag-out at handover"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Every tier hit the exact right person and channel within seconds — zero confusion!",
@@ -13681,7 +13710,7 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 146–152) • CLOs 2.2, 3.1 • ROUND #9",
           "stem": "Besides green KPIs and open tickets, what else belongs in a clear shift handover?",
           "options": [
-            "Personal weekend travel notes",
+            "Prior quarter vendor quotes",
             "Old invoices from last year",
             "Next month hiring plan draft",
             "Tagged gear and top priority"
@@ -13730,6 +13759,18 @@ export const CURRICULUM = {
         {
           "q": "Deliver a 10-second urgent call script to your partner about a stuck dock door.",
           "clue": "Lead with: Status + Safety + Action."
+        },
+        {
+          "q": "A forklift clips a gas line near Dock 2 with a hiss and smell. Which tier and channel apply?",
+          "clue": "Name Tier 3, E-Stop, 997, and Site Director."
+        },
+        {
+          "q": "Why does over-escalating tiny 2-minute label jams straight to the CEO hurt warehouse safety?",
+          "clue": "Explain alert fatigue delaying real crises."
+        },
+        {
+          "q": "Why must every shift handover list tagged-out unsafe equipment FIRST?",
+          "clue": "Explain stopping the next crew from restarting danger."
         }
       ],
       "halfSentences": [
@@ -13740,13 +13781,31 @@ export const CURRICULUM = {
         [
           "Every shift handover must list...",
           "...open hazards and tagged-out unsafe machines."
+        ],
+        [
+          "Routine 2-minute label roll swaps...",
+          "...belong in a Tier 1 shift log, not manager calls."
+        ],
+        [
+          "Main conveyor delays over 30 minutes...",
+          "...escalate by phone to the Operations Manager."
+        ],
+        [
+          "Leading with the bottom line first...",
+          "...gives leaders status, safety, action, and ETA fast."
+        ],
+        [
+          "Over-escalating small routine jams...",
+          "...creates alarm fatigue that slows real emergencies."
         ]
       ],
       "bingoPrompts": [
         "Name Tier 1 example.",
         "Name Tier 2 example.",
         "Name Tier 3 example.",
-        "Explain Bottom-Line-First."
+        "Explain Bottom-Line-First.",
+        "List 4 shift handover items.",
+        "Explain why over-escalating hurts."
       ]
     },
     {
