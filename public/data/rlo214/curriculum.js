@@ -12669,8 +12669,10 @@ export const CURRICULUM = {
         "points": [
           "سجّل الحوادث الوشيكة (Near Misses) دون لوم قبل وقوع الإصابات الحقيقية.",
           "التقرير الجيد يذكر: من/متى/أين/ماذا حدث/الإجراء الفوري.",
-          "الأخطاء الخطرة تُصعّد فوراً حسب التسلسل الوظيفي."
-        ]
+          "الأخطاء الخطرة تُصعّد فوراً حسب التسلسل الوظيفي.",
+          "اكتب حقائق مقاسة بالأرقام والموقع دون لوم شخصي، وعيّن مسؤولاً وموعداً واضحاً لكل تذكرة متكررة."
+        ],
+        "activityTip": "في مكتب تسجيل الحوادث والخطوة 3، اكتب الحقول الخمسة كاملة (الوقت، الموقع، الحقيقة، الخطورة، الإجراء والمسؤول) وصعّد الأعطال المتكررة مثل ERR-402 فوراً."
       },
       "stage1": {
         "blueprintTitle": "L17 Key Lesson Points",
@@ -12849,7 +12851,7 @@ export const CURRICULUM = {
             "label": "2. Zero-Injury Near-Miss Rule",
             "opts": [
               "Skip if nobody got hurt",
-              "Log now to prevent injury",
+              "Log near miss right now",
               "Wait for monthly review"
             ],
             "best": 1
@@ -12862,6 +12864,33 @@ export const CURRICULUM = {
               "Raise sensor stop delay"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Battery Fluid Spill in Charging Bay",
+            "opts": [
+              "Photo, barricade, call team",
+              "Mop quietly with cold water",
+              "Reopen dock while waiting"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Closing an Open Maintenance Ticket",
+            "opts": [
+              "Leave verbal note on desk",
+              "Assign owner and due time",
+              "Close ticket before repair"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Clean 5/5 Automated Shift Report",
+            "opts": [
+              "Save silently in log file",
+              "Hold notes until Friday",
+              "Share at shift handover"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Clear 5-field factual log spotted the aisle bottleneck and fixed it before day shift arrived!",
@@ -13098,10 +13127,10 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 140–146) • CLOs 2.2, 3.1 • ROUND #8",
           "stem": "An incident note lists time, zone, fact, and action taken. Which key field is missing?",
           "options": [
-            "Lunch break duration",
+            "Pallet wrap roll size",
             "Event severity level",
             "Last freight invoice",
-            "Vendor showroom city"
+            "Shift radio channel"
           ],
           "ans": 1,
           "rationale": "Every complete report needs five fields: when, where, what, severity, and action."
@@ -13161,6 +13190,18 @@ export const CURRICULUM = {
         {
           "q": "Turn \"Bot broke badly!\" into a clear 10-word factual report.",
           "clue": "Add Zone + Time + Action."
+        },
+        {
+          "q": "Why must workers log a near miss even when nobody was injured?",
+          "clue": "Explain preventing future serious injuries."
+        },
+        {
+          "q": "A sensor shows ERR-402 three times in one shift. Should operators just reset it?",
+          "clue": "Name escalation and hidden worn-part risk."
+        },
+        {
+          "q": "Why does blame-free reporting actually make an automated warehouse safer?",
+          "clue": "Mention honest reporting vs. hiding hazards."
         }
       ],
       "halfSentences": [
@@ -13171,13 +13212,31 @@ export const CURRICULUM = {
         [
           "Blame-free near-miss logging...",
           "...fixes small hazards before real injuries occur."
+        ],
+        [
+          "Digital robot telemetry logs capture...",
+          "...exact timestamps, fault codes, and zone IDs."
+        ],
+        [
+          "Repeated identical error codes like ERR-402...",
+          "...signal worn parts needing maintenance escalation."
+        ],
+        [
+          "Measured facts like 0.3 m at 02:14...",
+          "...help engineers fix root causes without blame."
+        ],
+        [
+          "Every open maintenance ticket needs...",
+          "...one named owner and a clear due time."
         ]
       ],
       "bingoPrompts": [
         "Name 3 report fields.",
         "Explain Near Miss.",
         "Spot fact vs. blame.",
-        "Say why repeats matter."
+        "Say why repeats matter.",
+        "State 1 telemetry advantage.",
+        "Explain closed-loop ticket ownership."
       ]
     },
     {
