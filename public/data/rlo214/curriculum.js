@@ -14454,8 +14454,10 @@ export const CURRICULUM = {
         "points": [
           "صافي التوفير = التوفير الإجمالي − مصاريف التشغيل السنوية (OpEx).",
           "تقرير الحادث: وقت، موقع، حقيقة بدون لوم، خطورة، وإجراء/مسؤول.",
-          "طابق قناة الإبلاغ مع خطورة الحادث (مكالمة للطوارئ، سجل للبسيط)."
-        ]
+          "طابق قناة الإبلاغ مع خطورة الحادث (مكالمة للطوارئ، سجل للبسيط).",
+          "استعد للاختبار النهائي بحفظ المسار اليدوي البديل، وقطع الغيار المحلية، ومؤشرات الأداء قبل التشغيل وبعده، وإبراز المعدات الموسومة بالتوقف عند تسليم الوردية."
+        ],
+        "activityTip": "في مراجعة النهائي للوحدتين 8–9، اطرح OpEx أولاً قبل حساب فترة الاسترداد، واذكر الحقول الخمسة الموضوعية في تقارير الحوادث، وصعّد الطوارئ فوراً بالإيقاف والمكالمة الصوتية."
       },
       "stage1": {
         "blueprintTitle": "R04 Key Lesson Points",
@@ -14557,11 +14559,38 @@ export const CURRICULUM = {
           {
             "label": "3. Worker Injury Escalation Channel",
             "opts": [
-              "E-Stop, 997, Site Director",
+              "E-Stop, 997, Site Dir.",
               "Email shift log to Ops",
               "Ticket for morning crew"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Central Sorter Stops During Peak",
+            "opts": [
+              "Run tested manual bypass",
+              "Wait for overseas sensor",
+              "Pause shipping all week"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Main Conveyor Down 40 Minutes",
+            "opts": [
+              "Tier 1 next-day email log",
+              "Tier 2 call Ops and Maint",
+              "Tier 3 full fire alarm"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Outgoing Shift Handover Priority",
+            "opts": [
+              "Last month pick summary",
+              "Vendor catalog price list",
+              "Open faults and tag-outs"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "RLO214 Units 5–9 locked! Ready for the Final Exam & Floor Upgrade Pitch.",
@@ -14861,6 +14890,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner your #1 safety OR tech takeaway from RLO214.",
           "clue": "Add 1 Saudi warehouse example."
+        },
+        {
+          "q": "A 1.2M SAR project saves 500k gross/yr with 100k annual OpEx. What is the honest payback period?",
+          "clue": "Subtract OpEx first, then divide CapEx by net savings."
+        },
+        {
+          "q": "Why must near-miss incident reports stay neutral and blame-free?",
+          "clue": "Explain honest early hazard reporting before injury."
+        },
+        {
+          "q": "Deliver a 10-second urgent update for a 40-minute conveyor halt blocking three trucks.",
+          "clue": "Include status, safety, action, and ETA."
         }
       ],
       "halfSentences": [
@@ -14871,13 +14912,31 @@ export const CURRICULUM = {
         [
           "Critical injuries and hazards require...",
           "...instant E-Stop and live voice escalation."
+        ],
+        [
+          "Baseline KPIs measured before launch...",
+          "...prove real before-vs-after automation ROI."
+        ],
+        [
+          "Local spare kits and manual bypass lanes...",
+          "...keep peak shipping moving during sensor faults."
+        ],
+        [
+          "Every clean five-field incident report states...",
+          "...when, where, fact, severity, and action owner."
+        ],
+        [
+          "Every outgoing shift handover highlights...",
+          "...tagged-out unsafe gear and open fault logs."
         ]
       ],
       "bingoPrompts": [
         "Define ROI.",
         "Define Near Miss.",
         "Name 3 escalation tiers.",
-        "State shift handover rule."
+        "State shift handover rule.",
+        "Calculate 1.2M ÷ 400k payback.",
+        "Explain manual bypass defense."
       ]
     }
   ]
