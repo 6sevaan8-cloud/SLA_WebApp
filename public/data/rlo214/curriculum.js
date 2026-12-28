@@ -1303,8 +1303,10 @@ export const CURRICULUM = {
         "points": [
           "الجيل القديم: دفْع العربات باليد وكتابة الأوراق.",
           "اليوم: AGV (مسار ثابت) وAMR (مسار ذكي حر) وأنظمة AS/RS.",
-          "الروبوت ينجز المهام المتكررة الثقيلة بينما يدير الإنسان السلامة والقرارات."
-        ]
+          "الروبوت ينجز المهام المتكررة الثقيلة بينما يدير الإنسان السلامة والقرارات.",
+          "أنظمة التوصيل للعامل (G2P) تقلل مشي الموظفين بنسبة 70% وتزيد دقة الطلبات."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، طابق دائماً نوع الروبوت (AGV لمسار ثابت، AMR لمسار متغير، AS/RS للمجمدات العالية) مع طبيعة المستودع ودور المشرف البشري."
       },
       "stage1": {
         "blueprintTitle": "L01 Key Lesson Points",
@@ -1418,6 +1420,33 @@ export const CURRICULUM = {
               "Keep manual pick roles only"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Outbound Pallet Wrapping",
+            "opts": [
+              "Manual stretch-film walk",
+              "Auto pallet wrapper bot",
+              "Hand-taped carton stacks"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Deep-Freeze Rack Storage (−25°C)",
+            "opts": [
+              "Open walk-in manual racks",
+              "Standard low-reach carts",
+              "Dense automated AS/RS bay"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Exception & Fault Handling",
+            "opts": [
+              "Trained human supervisor",
+              "Blind auto-restart loop",
+              "Ignore minor fault alarms"
+            ],
+            "best": 0
           }
         ],
         "goodOutcome": "AMR flexibility + smart scanning + trained supervisors doubled throughput safely!",
@@ -1543,7 +1572,7 @@ export const CURRICULUM = {
           "Mentions 1 role humans keep."
         ],
         "keywords": "automation, robotics, AGV, AMR, LiDAR, human",
-        "modelAnswer": "Warehouses evolved from paper to barcode, fixed AGVs, and smart LiDAR AMRs. Today robots carry heavy loads cleanly while trained humans supervise quality, safety, and exceptions.",
+        "modelAnswer": "Saudi warehouses evolved from manual paper logs to barcodes, fixed AGVs/AS-RS, and smart LiDAR AMRs. Today goods-to-person pods and pallet wrapper bots handle heavy repetitive work while trained human teams supervise quality, safety, and exceptions.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -1717,6 +1746,18 @@ export const CURRICULUM = {
         {
           "q": "Name 1 boring warehouse task you would gladly hand to a robot.",
           "clue": "Tell your partner 1 safety task humans should keep."
+        },
+        {
+          "q": "Which floor fits a fixed-wire AGV better than a LiDAR AMR?",
+          "clue": "Compare changing seasonal aisles vs. repeating straight loops."
+        },
+        {
+          "q": "Why do cold-store hubs prefer AS/RS over manual forklifts?",
+          "clue": "Mention −25°C worker exposure and narrow rack density."
+        },
+        {
+          "q": "Put the 4 automation eras in order from oldest to newest.",
+          "clue": "Start with paper logs and end with smart AI AMRs."
         }
       ],
       "halfSentences": [
@@ -1727,13 +1768,31 @@ export const CURRICULUM = {
         [
           "Automation succeeds best when...",
           "...trained humans supervise safety and quality."
+        ],
+        [
+          "Goods-to-person (G2P) stations...",
+          "...cut worker walking fatigue by up to 70%."
+        ],
+        [
+          "Off-shift inventory drones scan...",
+          "...high-bay top racks safely with zero climbing."
+        ],
+        [
+          "Automated pallet wrapper bots...",
+          "...apply steady stretch film at outbound docks."
+        ],
+        [
+          "Deep-freeze AS/RS vaults protect...",
+          "...staff from −25°C cold and save aisle space."
         ]
       ],
       "bingoPrompts": [
         "Explain AGV vs. AMR.",
         "Name 1 automation driver.",
         "Name 1 warehouse robot task.",
-        "Define G2P."
+        "Define G2P.",
+        "Order the 4 automation stages.",
+        "Name 1 task humans still lead."
       ]
     },
     {
