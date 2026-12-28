@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5365,7 +5365,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -6529,7 +6529,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6597,8 +6597,10 @@ export const CURRICULUM = {
         "points": [
           "OTIF يقيس نسبة الطلبات التي تصل في الوقت المحدد وبالكمية الكاملة.",
           "مؤشرات الأداء (KPIs) توجه قرارات المدير بالأرقام وليس بالتخمين.",
-          "برج التحكم يركز على الاستثناءات (Management by Exception)."
-        ]
+          "برج التحكم يركز على الاستثناءات (Management by Exception).",
+          "لوحة المؤشرات المتوازنة تجمع OTIF والتكلفة/كم والأضرار والانبعاثات معاً حتى لا نضحي بالتكلفة من أجل السرعة."
+        ],
+        "activityTip": "ركّز في برج التحكم على الاستثناءات الحمراء، ولا تحسب أي طلب OTIF إلا إذا وصل في الموعد وبالكمية الكاملة دون تلف."
       },
       "stage1": {
         "blueprintTitle": "L10 Key Lesson Points",
@@ -6719,9 +6721,36 @@ export const CURRICULUM = {
               "Track monthly trip count and revenue"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Dock Booking Delays",
+            "opts": [
+              "Let trucks queue outside city gate",
+              "Skip slot times during peak shifts",
+              "Pre-book receiving dock time slots"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Preventing Short Cartons",
+            "opts": [
+              "Guess box totals before truck exit",
+              "Scan barcodes before sealing doors",
+              "Count pallets only after complaints"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Proactive Buyer Alerts",
+            "opts": [
+              "Send early ETA alert before arrival",
+              "Wait until customer calls the desk",
+              "Hide red delays from weekly report"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "Exception triage cleared all 3 alerts before sunrise and reported honest OTIF + Cost + Damage KPIs.",
+        "goodOutcome": "6/6 right! Exception triage cleared all 3 alerts before sunrise and kept OTIF, Cost, and Damage honest.",
         "trapNote": "An order missing even 1 damaged box is NOT In-Full — never mark it OTIF!"
       },
       "liveJigsaw": {
@@ -6753,8 +6782,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "حجز مواعيد الأرصفة مسبقاً يقلل التأخير.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why did all 10 late loads happen on one city lane?",
+            "stretchAns": "Without pre-booked dock slots, trucks arrived together and queued outside the gate, causing avoidable late penalties."
           },
           {
             "key": "B",
@@ -6774,8 +6803,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "المسح الضوئي قبل الإغلاق يمنع النقص.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does skipping barcode scans ruin OTIF even when the truck arrives early?",
+            "stretchAns": "Missing 1–2 cartons fails the In-Full test, which automatically scores the whole delivery as 0% OTIF."
           },
           {
             "key": "C",
@@ -6816,8 +6845,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "مراجعة الاستثناءات كل ساعة تحل المشاكل مبكراً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why review red alerts every hour instead of every Monday morning?",
+            "stretchAns": "Hourly exception checks let the Control Tower rescue delayed loads before the buyer's deadline instead of reading old failures."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Customer threatens to drop contract if OTIF stays under 90% next month!",
@@ -6844,7 +6873,7 @@ export const CURRICULUM = {
           "I wrote 1 action to take when a KPI turns red."
         ],
         "keywords": "control tower, OTIF, exception, KPI, target",
-        "modelAnswer": "OTIF target 95% (red: fix dock booking/scans). Cost target 4.5 SAR/km (red: add backhauls). Damage < 0.5% (red: check pallet wrap). Cold alert > 5°C (red: send rescue van).",
+        "modelAnswer": "Target 95% OTIF; if red, fix dock booking and door scans. Keep cost at 4.5 SAR/km; if red, add backhaul loads. Keep damage under 0.5%; if red, check pallet wrap. If cold temp exceeds 5°C, dispatch a rescue van.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -7018,6 +7047,18 @@ export const CURRICULUM = {
         {
           "q": "Which single KPI matters most for a hospital pharma shipment?",
           "clue": "Explain why it beats lowest cost."
+        },
+        {
+          "q": "Why should a Control Tower ignore green on-time trucks during peak hours?",
+          "clue": "Use the Management by Exception rule."
+        },
+        {
+          "q": "What happens when a truck arrives on time but 2 cartons are damaged?",
+          "clue": "State the OTIF result and 1 warehouse fix."
+        },
+        {
+          "q": "Which 2 KPIs conflict if a dispatcher sends every urgent box by air?",
+          "clue": "Balance speed against SAR cost and CO2."
         }
       ],
       "halfSentences": [
@@ -7028,13 +7069,31 @@ export const CURRICULUM = {
         [
           "Control towers save focus by...",
           "...flagging only red exceptions needing fast action."
+        ],
+        [
+          "Pre-booking dock slots helps...",
+          "...cut gate queues and raise On-Time scores."
+        ],
+        [
+          "Barcode scans before sealing doors...",
+          "...prevent missing cartons and In-Full failures."
+        ],
+        [
+          "Balanced KPI dashboards track...",
+          "...OTIF, cost per km, damage, and CO2 together."
+        ],
+        [
+          "Hourly exception checks let teams...",
+          "...rescue late shipments before the buyer complains."
         ]
       ],
       "bingoPrompts": [
         "Spell out OTIF.",
         "Explain Management by Exception.",
         "Name 2 balanced freight KPIs.",
-        "Define Lead Time."
+        "Define Lead Time.",
+        "Give 1 fix for late dock arrivals.",
+        "Explain why 90% × 90% = 81%."
       ]
     },
     {
@@ -7046,7 +7105,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -8092,7 +8151,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8615,7 +8674,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9643,7 +9702,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -10166,7 +10225,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -11194,7 +11253,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11711,7 +11770,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12739,7 +12798,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
