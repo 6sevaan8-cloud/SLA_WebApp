@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -4219,7 +4219,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -4287,8 +4287,10 @@ export const CURRICULUM = {
         "points": [
           "نقل نفس الحاوية من سفينة إلى قطار إلى شاحنة يحمي البضاعة ويقلل التلف.",
           "الفرق الأساسي هو عدد العقود: متعدد العقود = Intermodal؛ عقد واحد = Multimodal.",
-          "العوامل الحاسمة: السرعة، التكلفة، طبيعة البضاعة، الموثوقية، والاستدامة."
-        ]
+          "العوامل الحاسمة: السرعة، التكلفة، طبيعة البضاعة، الموثوقية، والاستدامة.",
+          "نقل الحاوية المغلقة من المصنع حتى باب المشتري يقلل التلف والسرقة وساعات المناولة في الميناء."
+        ],
+        "activityTip": "ارسم سلسلتين (شاحنة ← سفينة ← قطار) وقارن بين 3 عقود منفصلة (Intermodal) وعقد واحد (Multimodal)."
       },
       "stage1": {
         "blueprintTitle": "L06 Key Lesson Points",
@@ -4363,7 +4365,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Petrochemical Export Combo — Jubail to Europe",
-        "brief": "Move 25 containers of Jubail resin safely with minimal paperwork and zero unpacking damage.",
+        "brief": "Solve 6 Jubail-to-Rotterdam container, contract, MTO, and mode-selection checks cleanly.",
         "briefMeta": {
           "Origin": "Jubail Plant",
           "Dest": "Rotterdam",
@@ -4397,9 +4399,36 @@ export const CURRICULUM = {
               "Air cargo shuttle flights"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Wet Cargo Claim Under 1 MTO",
+            "opts": [
+              "Call one single MTO desk",
+              "Chase three separate carriers",
+              "Wait for port crane insurers"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Top Priority for Fragile Scanners",
+            "opts": [
+              "Lowest bulk rate per container",
+              "Safe handling and high care",
+              "Slowest multi-stop ocean line"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. When Experienced Shippers Pick Intermodal",
+            "opts": [
+              "Zero staff to coordinate legs",
+              "Need one single master invoice",
+              "Pick best rate on each leg"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "One multimodal contract gave clear accountability, rail cut inland emissions, and sealed boxes arrived zero-damage.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Unpacking cargo at every transfer invites damage, loss, and extra labor fees!"
       },
       "liveJigsaw": {
@@ -4431,8 +4460,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "النقل متعدد الوسائط يتم بعقد واحد فقط.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does Multimodal require only one Bill of Lading even when using truck, ship, and rail?",
+            "stretchAns": "One Multimodal Transport Operator (MTO) contracts the full door-to-door journey under a single master document."
           },
           {
             "key": "B",
@@ -4447,13 +4476,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Key Multimodal win?",
             "verifyOptions": [
               "Single point of contact",
-              "Separate carrier rules",
+              "Separate carrier claims",
               "Manual leg handovers"
             ],
             "verifyAns": 0,
             "arHint": "مسؤول واحد يسهل حل المطالبات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens during a water-damage claim when a shipper uses Intermodal instead of Multimodal?",
+            "stretchAns": "Each separate carrier may blame the previous leg, forcing the shipper to prove exactly where the damage occurred."
           },
           {
             "key": "C",
@@ -4468,7 +4497,7 @@ export const CURRICULUM = {
             "verifyPrompt": "When pick Intermodal?",
             "verifyOptions": [
               "When one MTO holds all risk",
-              "When staff can manage each leg",
+              "When staff manage each leg",
               "When you lack booking staff"
             ],
             "verifyAns": 1,
@@ -4494,14 +4523,14 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "البضاعة تبقى داخل حاوية مغلقة طوال الرحلة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does containerization cut port dwell time from days to hours?",
+            "stretchAns": "Gantry cranes lift one standardized 40ft steel box straight from ship to railcar in minutes without unpacking cartons."
           }
         ],
         "twist": "⚡ LIVE UPDATE: One box got wet between ship and rail — with Intermodal, rail blames the ship and ship blames the crane!",
         "decisions": [
           "Separate spot contracts on every leg.",
-          "One MTO contract, or intermodal savings.",
+          "One MTO deal, or intermodal savings.",
           "Keep one mode to avoid port handovers."
         ],
         "bestDecision": 1
@@ -4522,7 +4551,7 @@ export const CURRICULUM = {
           "Multimodal shows 1 single contract/MTO."
         ],
         "keywords": "intermodal, multimodal, contract, MTO, container, seal",
-        "modelAnswer": "Both methods move sealed containers across modes without unpacking. Intermodal uses separate contracts per carrier, while Multimodal uses one single contract and one responsible operator.",
+        "modelAnswer": "Both Intermodal and Multimodal move one sealed container across truck, ship, and rail without unpacking cartons. Intermodal uses separate contracts per carrier for price flexibility, while Multimodal uses one single contract and one responsible MTO.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -4696,6 +4725,18 @@ export const CURRICULUM = {
         {
           "q": "For a new Saudi startup, would you pick Intermodal or Multimodal?",
           "clue": "Explain using claim responsibility."
+        },
+        {
+          "q": "Name the 6 mode selection factors planners check before booking.",
+          "clue": "Cost, speed, reliability, value, care, CO2."
+        },
+        {
+          "q": "What is the main difference between Intermodal and Multimodal?",
+          "clue": "Count the contracts."
+        },
+        {
+          "q": "Why does keeping cargo inside one sealed 40ft box prevent damage?",
+          "clue": "Think about crane lifts vs. loose cartons."
         }
       ],
       "halfSentences": [
@@ -4706,13 +4747,31 @@ export const CURRICULUM = {
         [
           "Intermodal shipping keeps cargo...",
           "...inside one sealed box across separate carriers."
+        ],
+        [
+          "One MTO simplifies damage claims...",
+          "...so carriers cannot blame each other."
+        ],
+        [
+          "Fragile medical scanners prioritize...",
+          "...safe gentle handling over lowest price."
+        ],
+        [
+          "Experienced shippers pick Intermodal...",
+          "...to negotiate the best rate on each leg."
+        ],
+        [
+          "Rail to port plus ocean ship moves...",
+          "...heavy factory exports at low cost and CO2."
         ]
       ],
       "bingoPrompts": [
         "Define MTO in 1 line.",
         "Say how many contracts Multimodal uses.",
         "Give 1 mode switch factor.",
-        "Explain why Jubail uses containers."
+        "Explain why Jubail uses containers.",
+        "Name 1 win of sealed boxes.",
+        "Compare Intermodal vs. Multimodal."
       ]
     },
     {
@@ -5770,7 +5829,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -7333,7 +7392,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
@@ -8884,7 +8943,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -10435,7 +10494,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -11998,7 +12057,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
