@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -4851,8 +4851,10 @@ export const CURRICULUM = {
         "points": [
           "تحسين المسار يختار أقصر طريق وأفضل توقيت بعيداً عن الازدحام.",
           "الطبليات (Pallets) تحوّل 50 كرتونة صغيرة إلى وحدة واحدة تُرفع في ثوانٍ.",
-          "مقارنة الحاوية 20 قدم و40 قدم تمنع دفع ثمن هواء فارغ."
-        ]
+          "مقارنة الحاوية 20 قدم و40 قدم تمنع دفع ثمن هواء فارغ.",
+          "الترتيب العكسي للتحميل (LIFO) يضع طبليات المحطة الأولى عند الباب الخلفي لتفريغ سريع دون إعادة ترتيب."
+        ],
+        "activityTip": "ارسم شاحنة بترتيب LIFO للمحطات (1، 2، 3) واحسب الوقت الموفّر عند استخدام الطبليات."
       },
       "stage1": {
         "blueprintTitle": "L07 Key Lesson Points",
@@ -4945,7 +4947,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Supermarket Morning Loop — Dammam",
-        "brief": "Deliver 18 pallets of groceries to 4 Dammam supermarkets between 06:00 and 09:00 AM.",
+        "brief": "Solve 6 Dammam morning loop checks covering pallets, LIFO loading, windows, and container fit.",
         "briefMeta": {
           "Pallets": "18 Euro",
           "Stops": "4 Stores",
@@ -4979,9 +4981,36 @@ export const CURRICULUM = {
               "Mix store pallets in trailer"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Container Fit for 18 Euro Pallets",
+            "opts": [
+              "Book one 40ft container box",
+              "Book one 20ft container box",
+              "Load loose cartons on flatbed"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Oversized Wind Turbine Blades",
+            "opts": [
+              "Pack inside 20ft dry boxes",
+              "Ship as break-bulk cargo",
+              "Send by small city parcel"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Leave Time for 08:30 Window (90m Trip)",
+            "opts": [
+              "Depart depot at 08:15 AM",
+              "Depart depot at 07:45 AM",
+              "Depart depot at 07:00 AM"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 4 stores received intact pallets inside the 06:00–09:00 window with 38% fewer kilometers driven!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Always load Stop #1 LAST (at the rear door) so drivers unload in seconds without digging!"
       },
       "liveJigsaw": {
@@ -5013,8 +5042,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "المحطة A تغلق أولاً الساعة 7 صباحاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must Stop A be visited first even if another store sits closer to the depot?",
+            "stretchAns": "Stop A's delivery window closes at 07:00 AM; missing a store window risks a rejected load and costly redelivery."
           },
           {
             "key": "B",
@@ -5034,8 +5063,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "طبليات المحطة الأولى توضع عند الباب الخلفي.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should heavy canned goods sit on the bottom of a pallet with light chips on top?",
+            "stretchAns": "Heavy base layers lower the center of gravity and prevent crushed cartons during braking and turns."
           },
           {
             "key": "C",
@@ -5076,8 +5105,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "شاحنة واحدة بمسار واحد أفضل من 4 شاحنات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does one 18-pallet loop save money compared to sending 4 separate delivery vans?",
+            "stretchAns": "One 40ft trailer cuts 3 extra drivers, reduces total highway kilometers, and slashes diesel burn."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Roadwork blocks the highway near Stop C (+20 min) — swap Stop B and D!",
@@ -5278,6 +5307,18 @@ export const CURRICULUM = {
         {
           "q": "Describe 1 delivery delay caused by a missed store time window.",
           "clue": "Say how leaving 30 min earlier fixes it."
+        },
+        {
+          "q": "Explain LIFO truck loading to a new warehouse helper.",
+          "clue": "Stop 1 goes in last at the rear door."
+        },
+        {
+          "q": "When should you book a 40ft container instead of a 20ft box?",
+          "clue": "10 vs. 21 Euro pallets."
+        },
+        {
+          "q": "How does pallet unitization change unload time at Dammam docks?",
+          "clue": "Compare 90 min loose vs. 15 min forklift."
         }
       ],
       "halfSentences": [
@@ -5288,13 +5329,31 @@ export const CURRICULUM = {
         [
           "Under LIFO truck loading...",
           "...Stop 1 goes in last at the rear door."
+        ],
+        [
+          "Grouping nearby stores on one loop...",
+          "...saves kilometers, diesel, and driver hours."
+        ],
+        [
+          "A standard 40ft container holds...",
+          "...roughly 20 to 21 Euro pallets safely."
+        ],
+        [
+          "Oversized wind turbine blades...",
+          "...ship as break-bulk outside containers."
+        ],
+        [
+          "To hit an 08:30 AM window (90m trip)...",
+          "...the truck must leave by 07:00 AM latest."
         ]
       ],
       "bingoPrompts": [
         "Define LIFO loading.",
         "Say how many pallets fit a 40ft box.",
         "Name 1 route optimization win.",
-        "Define break-bulk cargo."
+        "Define break-bulk cargo.",
+        "Give 1 unitization speed benefit.",
+        "Calculate 360 ÷ 30 pallets."
       ]
     },
     {
@@ -5306,7 +5365,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -6352,7 +6411,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6869,7 +6928,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -7915,7 +7974,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8438,7 +8497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9466,7 +9525,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -9989,7 +10048,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -11017,7 +11076,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11534,7 +11593,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12562,7 +12621,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
