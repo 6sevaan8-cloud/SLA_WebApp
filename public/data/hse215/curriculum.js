@@ -11139,8 +11139,10 @@ export const CURRICULUM = {
         "points": [
           "العينات غير المتحيزة تشمل الورديات الليلية والمناطق البعيدة والمقاولين لكشف الواقع الحقيقي.",
           "تثليث الأدلة يجمع بين فحص السجلات والملاحظة الميدانية ومقابلة العمال في موقع العمل.",
-          "عدم المطابقة الجسيمة (Major NC) تتطلب احتواءً فورياً وإغلاق CAPA بعد التحقق من زوال السبب الجذري."
-        ]
+          "عدم المطابقة الجسيمة (Major NC) تتطلب احتواءً فورياً وإغلاق CAPA بعد التحقق من زوال السبب الجذري.",
+          "استقلالية المدقق ضرورية لضمان الحياد؛ فلا يدقق المشرف على سجلات قسمه بنفسه، وتُغلق التوصيات بعد التحقق الميداني."
+        ],
+        "activityTip": "في المختبر التفاعلي، اختَر عينات عشوائية من الورديات الليلية والمقاولين، وثبّت الأدلة عبر السجلات والملاحظة والمقابلات، ولا تغلق CAPA إلا بعد التحقق الميداني."
       },
       "stage1": {
         "goal": "Run a fair internal audit, grade non-conformities, and verify CAPA close-out.",
@@ -11209,6 +11211,33 @@ export const CURRICULUM = {
               "Trust the email and archive it",
               "Delete the gap from the tracker",
               "Inspect signed logs on Berth 4"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Worker Floor Interview — Gathering unbiased facts:",
+            "opts": [
+              "Ask crew to show live steps",
+              "Use leading yes/no blame lines",
+              "Ask boss to answer for crew"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Self-Audit Request — Bay lead offers to audit own logs:",
+            "opts": [
+              "Approve to save audit hours",
+              "Use an independent auditor",
+              "Skip review of night sheets"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Client Visit Tomorrow — Boss asks to hide expired sling:",
+            "opts": [
+              "Drop gap from final report",
+              "File note in private folder",
+              "Log Major NC and tag sling"
             ],
             "best": 2
           }
@@ -11311,7 +11340,7 @@ export const CURRICULUM = {
               "Assign fault before walking bays",
               "Share final ratings with managers"
             ],
-            "verifyAns": 3
+            "verifyAns": 0
           }
         ],
         "decisions": [
@@ -11358,7 +11387,7 @@ export const CURRICULUM = {
           "Did I require physical re-inspection before closing CAPA?"
         ],
         "keywords": "Triangulation, night-shift sampling, Major NC, CAPA, verification",
-        "modelAnswer": "At Jeddah Port, internal auditors sample 02:00 night-shift bays unannounced and triangulate permit binders against live crane interlocks and private operator interviews. Bypassed limit switches trigger a Major Non-Conformity with immediate containment. CAPA closes only after 5-Whys root-cause repair and a 30-day effectiveness re-check.",
+        "modelAnswer": "At Jeddah Port, auditors sample 02:00 night shifts and contractors, triangulating logs, live interlocks, and private interviews. Bypassed switches trigger a Major NC with immediate hold. CAPA closes only after root-cause repair, owner sign-off, and floor re-check.",
         "whyWorks": "Shows unbiased audit sampling, three-source evidence triangulation, NC grading, and verified CAPA closure.",
         "ccq": "Why is an audit finding never truly closed on the day a new rule email is sent?",
         "matchers": []
@@ -11480,6 +11509,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Immediate correction cleans up the problem today, while prevention removes the underlying cause."
+        },
+        {
+          "id": "L17_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #9",
+          "stem": "What is the main purpose of an internal audit opening meeting before walking bays?",
+          "options": [
+            "Align scope and floor access",
+            "Hand out final penalty fines",
+            "Rank weakest shift mechanics",
+            "Approve next year pay scales"
+          ],
+          "ans": 0,
+          "rationale": "An opening meeting confirms audit scope, schedule, criteria, and safe floor escorts before sampling begins."
+        },
+        {
+          "id": "L17_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #10",
+          "stem": "A supervisor asks an auditor to leave three expired slings off the report before a client tour. Best call?",
+          "options": [
+            "Hide note until client leaves",
+            "Log Major NC and hold gear",
+            "Grade as minor style comment",
+            "Delete photos from tablet log"
+          ],
+          "ans": 1,
+          "rationale": "Audit integrity requires logging factual Major NCs and quarantining defective lifting gear regardless of visitor pressure."
         }
       ],
       "slideRanges": {
@@ -11507,7 +11564,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Share one sign that an audit sample was cherry-picked before the auditor arrived.",
         "Explain the difference between a Minor NC and an Observation in one short sentence.",
-        "Name one proof item you would ask for before closing a forklift brake CAPA."
+        "Name one proof item you would ask for before closing a forklift brake CAPA.",
+        "Why is an email saying 'fixed' never enough to close a Major NC CAPA?"
       ],
       "halfSentences": [
         [
@@ -11517,13 +11575,31 @@ export const CURRICULUM = {
         [
           "A CAPA ticket closes only after",
           "on-site checks prove the fix keeps working."
+        ],
+        [
+          "Audit triangulation cross-checks",
+          "dated logs, live floor checks, and worker interviews."
+        ],
+        [
+          "Internal auditors stay independent so",
+          "familiarity never hides gaps in their own team."
+        ],
+        [
+          "The audit opening meeting aligns",
+          "scope, schedule, criteria, and safe floor access."
+        ],
+        [
+          "Unlike quick spill mopping, corrective action",
+          "removes the root cause so the fault cannot return."
         ]
       ],
       "bingoPrompts": [
         "Can name 3 evidence sources in a site audit",
         "Knows why auditors must stay independent",
         "Can grade a missed safety log as Major or Minor",
-        "Can explain how to verify CAPA effectiveness"
+        "Can explain how to verify CAPA effectiveness",
+        "Explained Major NC vs Minor NC clearly",
+        "Gave 1 open non-leading audit interview question"
       ],
       "corridorHub": "Jeddah Islamic Port",
       "standardNote": "90 min • 28 slides",
