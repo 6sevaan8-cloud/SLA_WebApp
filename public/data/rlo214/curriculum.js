@@ -5244,8 +5244,10 @@ export const CURRICULUM = {
         "points": [
           "ممسك الحاويات (Spreader) يثبّت الأركان الأربعة بأقفال الالتواء (Twist-Locks).",
           "يجب التأكد من قفل جميع الأركان الأربعة قبل رفع أي حاوية.",
-          "التكامل السلس بين STS وRTG يمنع ازدحام الرصيف."
-        ]
+          "التكامل السلس بين STS وRTG يمنع ازدحام الرصيف.",
+          "إرسال الحاوية مباشرةً إلى موقعها المحدد في نظام TOS يمنع النقل المزدوج المكلف ويُبقي الرصيف عند +30 حركة/ساعة."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، طابق دائماً بين STS للرصيف وRTG للساحة، ولا ترفع أي حاوية أبداً إلا بعد تأكيد 4/4 أقفال التواء خضراء وخلو منطقة الخطر."
       },
       "stage1": {
         "blueprintTitle": "L07 Key Lesson Points",
@@ -5359,6 +5361,33 @@ export const CURRICULUM = {
               "RTG rubber-tired gantry"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Switching from 20ft to 40ft Box",
+            "opts": [
+              "Resize telescopic spreader",
+              "Attach nylon lifting strap",
+              "Switch to dock forklift"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Single Box Move to Rail Spur",
+            "opts": [
+              "Rail-mounted STS quay unit",
+              "Indoor electric reach lift",
+              "Mobile yard reach stacker"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Avoiding Costly Yard Double Moves",
+            "opts": [
+              "Drop boxes in random lanes",
+              "Use direct TOS slot assign",
+              "Stack six high at berth"
+            ],
+            "best": 1
           }
         ],
         "goodOutcome": "4/4 twist-locks confirmed — box moved ship → quay → Block C seamlessly with zero sway!",
@@ -5658,6 +5687,18 @@ export const CURRICULUM = {
         {
           "q": "Explain STS vs. RTG to a classmate using 2 short sentences.",
           "clue": "Mention rails vs. rubber tires."
+        },
+        {
+          "q": "Your crane cab shows 3 green twist-locks and 1 red lock. What do you do first?",
+          "clue": "State the exact 4/4 lock safety rule."
+        },
+        {
+          "q": "Why does a telescopic spreader save time between 20ft and 40ft containers?",
+          "clue": "Mention top corner castings."
+        },
+        {
+          "q": "How does TOS direct slot assignment lower port handling cost?",
+          "clue": "Mention avoiding double moves and ship berth wait."
         }
       ],
       "halfSentences": [
@@ -5668,13 +5709,31 @@ export const CURRICULUM = {
         [
           "Never hoist a sea container...",
           "...unless all four twist-locks show green locked."
+        ],
+        [
+          "RTG cranes drive on rubber tires...",
+          "...to stack containers 4 to 6 high in yard lanes."
+        ],
+        [
+          "Telescopic spreaders resize fast...",
+          "...to grip 20ft, 40ft, and 45ft roof corners."
+        ],
+        [
+          "Direct TOS slot assignment prevents...",
+          "...costly double moves inside crowded yard blocks."
+        ],
+        [
+          "Ground crews and yard tractors must...",
+          "...stay outside the drop zone until signaled clear."
         ]
       ],
       "bingoPrompts": [
         "Define STS crane.",
         "Define RTG crane.",
         "Explain a Spreader.",
-        "Explain the 4/4 lock rule."
+        "Explain the 4/4 lock rule.",
+        "State RTG stack height.",
+        "Explain TOS direct slotting."
       ]
     },
     {
