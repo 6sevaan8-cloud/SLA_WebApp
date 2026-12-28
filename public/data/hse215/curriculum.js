@@ -9953,8 +9953,10 @@ export const CURRICULUM = {
         "points": [
           "في الأزمة: شارك الحقائق المؤكدة فقط، حدد متحدثاً رسمياً واحداً، وتجنب التخمين أو اللوم أو الصمت الطويل.",
           "عند إطلاق تغيير جديد: اشرح السبب، استمع لمخاوف الفريق، جرّب في منطقة واحدة، ثم عمّم بعد التحسين.",
-          "الحملة الناجحة تقيس تغير السلوك الفعلي في الموقع لا عدد الملصقات المعلقة."
-        ]
+          "الحملة الناجحة تقيس تغير السلوك الفعلي في الموقع لا عدد الملصقات المعلقة.",
+          "أرسل بياناً أولياً قصيراً خلال 10–15 دقيقة لطمأنة الموظفين والأسر والعملاء ومنع انتشار الشائعات على وسائل التواصل."
+        ],
+        "activityTip": "في المختبر التفاعلي، اعتمد صوتاً رسمياً واحداً وحقائق مؤكدة فقط في الأزمات، واستخدم التجربة المصغرة والاستماع للتغلب على مقاومة التغيير."
       },
       "stage1": {
         "intro": "When smoke rises or rumors hit WhatsApp, silence invites panic. At Riyadh Smart Fulfillment Hub, clear crisis updates, collaborative rollouts, and measurable campaigns keep teams aligned.",
@@ -10022,7 +10024,7 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — Riyadh Hub Crisis & Change Desk",
         "tabLabel": "2. HSE Control Room",
-        "brief": "A battery-room alarm triggered evacuation and viral clips just surfaced on social media. Pick three communication and change actions to stabilize the hub.",
+        "brief": "A battery-room alarm triggered evacuation and viral clips just surfaced on social media. Pick six communication and change actions to stabilize the hub.",
         "metricLabel": "Trust & Clarity Score",
         "controls": [
           {
@@ -10049,6 +10051,33 @@ export const CURRICULUM = {
               "Count new posters printed",
               "Check launch photo likes",
               "Track weekly spot audits"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Viral WhatsApp Video — Families call reception desk:",
+            "opts": [
+              "Ignore calls until morning",
+              "Send confirmed facts fast",
+              "Guess charger cable brand"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Ramp Speed Limiter — Drivers report steep-ramp stalls:",
+            "opts": [
+              "Pilot and tune ramp torque",
+              "Fine drivers for complaints",
+              "Cancel every yard speed cap"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Media Reporter at Gate — Asks who caused the smoke:",
+            "opts": [
+              "Name night shift supervisor",
+              "Deny any smoke took place",
+              "Route to one spokesperson"
             ],
             "best": 2
           }
@@ -10200,7 +10229,7 @@ export const CURRICULUM = {
           "Did I pair visual multilingual cues with a measurable behavior KPI?"
         ],
         "keywords": "Crisis Comms, verified facts, empathy, pilot trial, leading KPI",
-        "modelAnswer": "Within 15 minutes of a Riyadh battery-bay smoke event, our holding statement confirms all staff evacuated safely, Civil Defense is on site, no cause is guessed yet, and the next update arrives at 11:00. To cut resistance to new heat-safe gloves, pickers test three breathable models first while our 30-day visual campaign tracks safe-grip compliance up to 95%.",
+        "modelAnswer": "Within 15 minutes, our holding statement confirms all Riyadh staff evacuated safely, Civil Defense is checking Zone D, no cause is guessed, and the next update is 11:00. Our 30-day multilingual campaign pilots gloves and tracks 95% compliance.",
         "whyWorks": "Delivers calm zero-speculation crisis comms alongside participatory change management and measurable KPIs.",
         "ccq": "Why must an initial crisis holding statement never guess the technical root cause before investigation?",
         "matchers": []
@@ -10217,9 +10246,9 @@ export const CURRICULUM = {
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "Ten minutes after a minor dock fire, reporters ask what failed electrically. Best spokesperson reply?",
           "options": [
-            "Blame cheap cable supplier",
+            "Blame cheap cable vendor",
             "Accuse night shift loader",
-            "Share facts, promise update",
+            "Share facts and next time",
             "Deny any smoke occurred"
           ],
           "ans": 2,
@@ -10232,7 +10261,7 @@ export const CURRICULUM = {
           "stem": "Three managers give conflicting injury numbers to anxious staff outside Muster Point B. What broke?",
           "options": [
             "Fire extinguisher pin",
-            "Single crisis voice rule",
+            "One spokesperson rule",
             "Forklift battery latch",
             "Annual leave calendar"
           ],
@@ -10259,10 +10288,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #4",
           "stem": "A hub launches a multilingual hydration drive with cooled tents and weekly hydration checks. Why does it stick?",
           "options": [
-            "Pairs tools with tracking",
-            "Uses tiny English print",
-            "Skips leader involvement",
-            "Ends after day one"
+            "Pairs gear with checks",
+            "Uses tiny English text",
+            "Skips leader kickoff",
+            "Ends after shift one"
           ],
           "ans": 0,
           "rationale": "Effective safety campaigns combine practical physical support, clear visuals, and measured weekly follow-up."
@@ -10322,6 +10351,34 @@ export const CURRICULUM = {
           ],
           "ans": 1,
           "rationale": "Observed aisle conditions during surprise checks measure real behavior change, unlike poster counts."
+        },
+        {
+          "id": "L15_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #9",
+          "stem": "Why must an initial crisis holding statement never guess the technical root cause?",
+          "options": [
+            "Wrong guesses erode trust",
+            "Reporters dislike short text",
+            "Alarms stop once named",
+            "Audits ban early updates"
+          ],
+          "ans": 0,
+          "rationale": "Speculating before investigation creates false claims that destroy credibility once real evidence emerges."
+        },
+        {
+          "id": "L15_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #10",
+          "stem": "What is the smartest first step before launching a new warehouse safety rule hub-wide?",
+          "options": [
+            "Surprise crews on Monday",
+            "Pilot in one aisle first",
+            "Email a ten-page policy",
+            "Hang posters in offices"
+          ],
+          "ans": 1,
+          "rationale": "A small pilot with frontline feedback catches awkward bottlenecks and builds crew ownership before full rollout."
         }
       ],
       "slideRanges": {
@@ -10349,7 +10406,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Why does no comment fail when staff have smartphones?",
         "Think of one work rule people resisted at first—what finally worked?",
-        "What makes a safety poster invisible after three days?"
+        "What makes a safety poster invisible after three days?",
+        "How does one designated spokesperson stop panic during a live yard evacuation?"
       ],
       "halfSentences": [
         [
@@ -10359,13 +10417,31 @@ export const CURRICULUM = {
         [
           "Before rolling out a major safety change,",
           "pilot it in one zone and listen to worker feedback."
+        ],
+        [
+          "One trained crisis spokesperson keeps",
+          "every public update calm, accurate, and consistent."
+        ],
+        [
+          "Never guess a fire's technical cause live",
+          "because wrong guesses destroy credibility fast."
+        ],
+        [
+          "A measurable safety campaign tracks",
+          "weekly floor spot checks instead of poster counts."
+        ],
+        [
+          "Explaining the real risk behind a new rule",
+          "reduces resistance and builds frontline ownership."
         ]
       ],
       "bingoPrompts": [
         "Can name all 4 parts of a holding statement",
         "Knows why blaming early damages crisis trust",
         "Can explain why pilots beat surprise overnight rules",
-        "Can name a real behavior metric for a safety campaign"
+        "Can name a real behavior metric for a safety campaign",
+        "Explained why silence fuels viral rumors",
+        "Named 1 way to win over resistant crews"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "standardNote": "90 min • 23 slides",
