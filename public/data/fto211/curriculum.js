@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -5365,7 +5365,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -7105,7 +7105,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -8851,7 +8851,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -10579,7 +10579,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -12301,7 +12301,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 29 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12369,8 +12369,10 @@ export const CURRICULUM = {
         "points": [
           "الذكاء الاصطناعي يتنبأ بالطلب والازدحام قبل وقوعه.",
           "الشاحنات الذاتية تناسب المسارات المستقيمة الثابتة؛ والبشر يشرفون على السلامة.",
-          "المنصات الرقمية تربط الموانئ والجمارك والشاحنات لحظياً دون ورق."
-        ]
+          "المنصات الرقمية تربط الموانئ والجمارك والشاحنات لحظياً دون ورق.",
+          "تبقى الرقابة البشرية (Human-in-the-loop) ضرورية دائماً للسلامة والحالات الطارئة والقرارات الأخلاقية الصعبة."
+        ],
+        "activityTip": "جرّب المركبات ذاتية القيادة أولاً داخل ساحات وموانئ مغلقة ومنظمة، واجعل الإنسان دائماً صاحب القرار النهائي في السلامة."
       },
       "stage1": {
         "blueprintTitle": "L18 Key Lesson Points",
@@ -12497,9 +12499,36 @@ export const CURRICULUM = {
               "Review AI safety logs once per month"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Predictive Storm Warning",
+            "opts": [
+              "Wait until port gates shut",
+              "Ignore regional storm alerts",
+              "Reroute cargo two days early"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Automated Yard Cranes",
+            "opts": [
+              "Run 24/7 with sensor stops",
+              "Disable yard safety lasers",
+              "Stack boxes by hand nightly"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Future Dispatcher Skill",
+            "opts": [
+              "Type paper gate slips",
+              "Read live KPI alerts",
+              "Skip digital tracking"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "Oxagon smart loop cut gate wait by 83%, eliminated paper tickets, and kept humans in charge of safety!",
+        "goodOutcome": "6/6 right! Oxagon smart loop cut gate wait by 83%, eliminated paper tickets, and kept humans in charge of safety!",
         "trapNote": "Start autonomous vehicles inside controlled yards, and always keep human oversight on critical decisions!"
       },
       "liveJigsaw": {
@@ -12531,8 +12560,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "المركبات الذاتية تناسب الممرات المغلقة والمنظمة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do teams launch AV shuttles inside fenced ports before open streets?",
+            "stretchAns": "Closed loops remove unpredictable public traffic so sensors prove safety first."
           },
           {
             "key": "B",
@@ -12552,8 +12581,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الذكاء الاصطناعي يتنبأ بالتأخير قبل حدوثه.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does a 48-hour AI warning help a Saudi freight dispatcher?",
+            "stretchAns": "Planners can reroute cargo before storms or customs queues trap trucks."
           },
           {
             "key": "C",
@@ -12594,8 +12623,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الإنسان يشرف على السلامة والاستثناءات وخدمة العملاء.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "When routine paper typing disappears, what do dispatch staff focus on?",
+            "stretchAns": "They move to control-tower supervision, safety checks, KPIs, and client care."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Sensor fog warning reduces visibility — humans switch loop to slow supervised mode!",
@@ -12622,7 +12651,7 @@ export const CURRICULUM = {
           "Names 1 practical future logistics skill."
         ],
         "keywords": "autonomous, AI, digital platform, human-in-the-loop, NEOM",
-        "modelAnswer": "Smart OCR gates clear trucks fast, electric AV shuttles run closed port loops, AI predicts delays early, and trained humans supervise safety and exceptions. Key skill: reading KPI dashboards.",
+        "modelAnswer": "Smart OCR gates clear port trucks fast, electric AV shuttles run closed NEOM loops, predictive AI warns of delays early, and trained humans supervise safety and exceptions. Key future skill: reading KPI dashboards.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -12796,6 +12825,18 @@ export const CURRICULUM = {
         {
           "q": "Which future tech excites you most: AV trucks, predictive AI, or smart gates?",
           "clue": "Explain 1 job it improves."
+        },
+        {
+          "q": "Why should NEOM test autonomous shuttles in closed port loops first?",
+          "clue": "Think about public traffic risks."
+        },
+        {
+          "q": "What is one decision an AI should NEVER make without a human check?",
+          "clue": "Think about safety or hospital cargo."
+        },
+        {
+          "q": "Name 1 skill you want to build for a future Saudi control tower job.",
+          "clue": "Think about KPIs, data, or teamwork."
         }
       ],
       "halfSentences": [
@@ -12806,13 +12847,31 @@ export const CURRICULUM = {
         [
           "Predictive AI helps dispatchers...",
           "...fix delays before the customer feels them."
+        ],
+        [
+          "Smart OCR and RFID port gates...",
+          "...cut truck check times from 12 minutes to 2."
+        ],
+        [
+          "Paperless digital e-B/L platforms...",
+          "...link shippers, banks, ZATCA, and ports instantly."
+        ],
+        [
+          "Human-in-the-loop oversight stays critical...",
+          "...for safety stops, ethics, and crisis exceptions."
+        ],
+        [
+          "Automated yard cranes and belts...",
+          "...run 24/7 with fewer accidents and tighter speed."
         ]
       ],
       "bingoPrompts": [
         "Name 1 AV launch zone.",
         "Define predictive AI.",
         "Name 1 e-B/L win.",
-        "Say why humans stay in the loop."
+        "Say why humans stay in the loop.",
+        "Name 1 sensor inside an AV shuttle.",
+        "Name 1 future dispatcher skill."
       ]
     },
     {
