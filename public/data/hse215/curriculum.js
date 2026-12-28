@@ -7562,7 +7562,8 @@ export const CURRICULUM = {
           "تحليل الفجوات يحدد الفرق بين الواقع والمطلوب ويُرتب الأولويات حسب شدة الخطر أولاً.",
           "يجب أن تحمل كل وثيقة SOP رقم إصدار وتاريخ مراجعة وتوقيع الاعتماد لإلغاء النسخ القديمة.",
           "لا يبدأ المقاول العمل دون تأهيل مسبق، خطة RAMS معتمدة، وتعريف سلامة ميداني."
-        ]
+        ],
+        "activityTip": "في المختبر التفاعلي، تحقق من مرحلة النضج، ورتّب الفجوات حسب شدة الخطر أولاً، وامنع دخول المقاول دون خطة RAMS معتمدة وتعريف ميداني."
       },
       "stage1": {
         "intro": "Strong HSE programs grow in clear stages. At Sudair Distribution Center, managers measure real maturity, remove old SOP copies, and screen every outside contractor before work begins.",
@@ -7625,15 +7626,15 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — Sudair Maturity & Contractor Audit",
         "tabLabel": "2. HSE Control Room",
-        "brief": "Sudair Distribution Center is expanding its mezzanine racking. As HSE Lead, handle three live system choices to keep maturity, SOP control, and vendor safety on track.",
+        "brief": "Sudair Distribution Center is expanding its mezzanine racking. As HSE Lead, handle six live system choices to keep maturity, SOP control, and vendor safety on track.",
         "metricLabel": "Program Readiness Score",
         "controls": [
           {
             "label": "1. Unvetted Welding Vendor — Arrives with zero RAMS:",
             "opts": [
-              "Install missing rack guards",
-              "Reprint fresh lobby posters",
-              "Type unsigned meeting notes"
+              "Hold gate and require RAMS",
+              "Issue badges and log later",
+              "Sign work permit at gate"
             ],
             "best": 0
           },
@@ -7649,9 +7650,36 @@ export const CURRICULUM = {
           {
             "label": "3. 14-Item Gap List — Choosing your first fix:",
             "opts": [
-              "Skip second-tier screening",
-              "Apply extra invoice fines",
-              "Vet subcontractor records"
+              "Reprint fresh lobby posters",
+              "Type unsigned meeting notes",
+              "Fix unguarded rack conveyor"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Temp Agency Crew — Rushing past site induction:",
+            "opts": [
+              "Hold entry until inducted",
+              "Hand out printed site maps",
+              "Skip briefing for rush shift"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Dependent Shift — Staff only wear vests when watched:",
+            "opts": [
+              "Add harsher payroll fines",
+              "Coach peer safety check-ins",
+              "Post longer policy reminders"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Completed Roof Job — Contractor packs up tools:",
+            "opts": [
+              "Delete gate sign-in records",
+              "Wave truck out immediately",
+              "Score safety at close-out"
             ],
             "best": 2
           }
@@ -7803,7 +7831,7 @@ export const CURRICULUM = {
           "Did I require pre-qualification, RAMS approval, and induction for contractors?"
         ],
         "keywords": "Maturity, Gap Analysis, SOP, version control, RAMS, induction",
-        "modelAnswer": "Sudair moves beyond Reactive maturity by running an ISO 45001 Gap Analysis that fixes unguarded Zone C conveyors first with a named owner and Friday deadline. Outdated cab photocopies are replaced by signed SOP v3.2 sheets. Outside HVAC contractors remain at Gate 1 until valid insurance, approved RAMS, and site induction are signed.",
+        "modelAnswer": "Sudair moves past Reactive maturity using an ISO 45001 Gap Analysis that ranks unguarded Zone C conveyors High with a named owner and Friday due date. Signed SOP v3.2 replaces old sheets, and contractors need approved RAMS.",
         "whyWorks": "Links safety maturity, risk-ranked gap closure, controlled SOPs, and strict contractor gatekeeping.",
         "ccq": "Why must obsolete printed SOPs be removed as soon as a new SOP version is approved?",
         "matchers": []
@@ -7834,10 +7862,10 @@ export const CURRICULUM = {
           "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #2",
           "stem": "Two versions of a pallet-wrapper SOP hang on Line 2, confusing night staff. What control failed?",
           "options": [
-            "Forklift horn check",
-            "Visitor badge color",
-            "Gate guard uniform",
-            "Document version removal"
+            "Check forklift horns",
+            "Change visitor badges",
+            "Inspect gate uniforms",
+            "Remove old SOP copies"
           ],
           "ans": 3,
           "rationale": "Document control requires removing obsolete printed SOPs whenever a new version goes live."
@@ -7925,6 +7953,34 @@ export const CURRICULUM = {
           ],
           "ans": 1,
           "rationale": "Walking through a draft SOP with actual operators exposes awkward or unsafe steps before final release."
+        },
+        {
+          "id": "L11_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #9",
+          "stem": "What proves an SOP posted at a packing station is the current approved copy?",
+          "options": [
+            "Version, owner, and date",
+            "Laminated plastic folder",
+            "Bright color header bar",
+            "Manager email timestamp"
+          ],
+          "ans": 0,
+          "rationale": "Controlled SOPs display a clear version number, named owner signature, and valid review date."
+        },
+        {
+          "id": "L11_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 6 • CLOs 1.2, 2.1, 2.2 • ROUND #10",
+          "stem": "Why should high-risk gaps be closed before low-cost cosmetic items in a gap plan?",
+          "options": [
+            "Auditors prefer short lists",
+            "Severe harm stops first",
+            "Budgets reset every Friday",
+            "Posters take longer printing"
+          ],
+          "ans": 1,
+          "rationale": "Risk-first gap analysis prevents serious injuries before spending time on minor administrative items."
         }
       ],
       "slideRanges": {
@@ -7952,7 +8008,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one sign your workplace behaves like a reactive safety culture.",
         "Which contractor document would you check first at a security gate?",
-        "Why do workers ignore a 12-page SOP written in hard office words?"
+        "Why do workers ignore a 12-page SOP written in hard office words?",
+        "What happens when two different versions of the same SOP stay posted in one bay?"
       ],
       "halfSentences": [
         [
@@ -7962,13 +8019,31 @@ export const CURRICULUM = {
         [
           "Every printed SOP on the warehouse floor",
           "needs a version number and latest review date."
+        ],
+        [
+          "In an Interdependent safety culture,",
+          "teammates actively coach and protect each other."
+        ],
+        [
+          "A risk-first ISO 45001 gap plan",
+          "closes the highest-risk site hazards first."
+        ],
+        [
+          "Short SOPs with numbered verbs and photos",
+          "reduce reading errors under shift pressure."
+        ],
+        [
+          "At contractor close-out, supervisors must",
+          "score safety performance for future bids."
         ]
       ],
       "bingoPrompts": [
         "Can name all four safety maturity stages in order",
         "Knows what the letters RAMS stand for",
         "Has seen an outdated sign or rule posted at work",
-        "Can explain why high-risk gaps come before low-cost fixes"
+        "Can explain why high-risk gaps come before low-cost fixes",
+        "Checked version and review date on an SOP",
+        "Explained the 5th contractor close-out step"
       ],
       "corridorHub": "Sudair Distribution Center",
       "standardNote": "90 min • 25 slides",
