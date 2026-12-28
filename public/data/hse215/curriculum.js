@@ -12849,8 +12849,10 @@ export const CURRICULUM = {
         "points": [
           "الجانب البيئي (Aspect) هو نشاط المنشأة مثل غسيل المعدات، والأثر البيئي (Impact) هو النتيجة مثل تلوث المياه.",
           "النفايات الخطرة تُفصل في حاويات موسومة فوق احتواء ثانوي بسعة 110% بعيداً عن مصارف الأمطار.",
-          "لا تغادر النفايات الخطرة الموقع إلا عبر ناقل مرخص من المركز الوطني لإدارة النفايات (MWAN) وببوليصة تتبع موقعة."
-        ]
+          "لا تغادر النفايات الخطرة الموقع إلا عبر ناقل مرخص من المركز الوطني لإدارة النفايات (MWAN) وببوليصة تتبع موقعة.",
+          "تغطية أحواض الاحتواء الخارجية تمنع امتلاءها بمياه الأمطار، وتحافظ على سعة 110% لحماية التربة والمياه الجوفية."
+        ],
+        "activityTip": "في المختبر التفاعلي، فرّق بين الجانب البيئي (النشاط) والأثر البيئي (الضرر)، وافصل النفايات الخطرة داخل أحواض 110%، ولا تسلّمها إلا لناقل مرخص من MWAN مع بوليصة موقعة."
       },
       "stage1": {
         "goal": "Apply ISO 14001 PDCA, segregate hazardous waste, and verify cradle-to-grave manifests.",
@@ -12964,6 +12966,33 @@ export const CURRICULUM = {
               "Post stricter fine notices on bays",
               "Remove minor leaks from KPI charts",
               "Fit sealed pump transfer nozzles"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Unlicensed Cash Buyer — Wants 20 spent lead batteries:",
+            "opts": [
+              "Refuse load and book MWAN",
+              "Release drums for cash fast",
+              "Sign a hand-written receipt"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Uncovered Outdoor Bund — Coastal rain fills tray halfway:",
+            "opts": [
+              "Drain oily water into yard",
+              "Pump waste and roof bund",
+              "Stack taller drums on top"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Used Hydraulic Oil — Mechanic nears cardboard skip:",
+            "opts": [
+              "Pour oil onto dry cardboard",
+              "Rinse skip out with water",
+              "Use bunded oil waste tank"
             ],
             "best": 2
           }
@@ -13113,7 +13142,7 @@ export const CURRICULUM = {
           "Did I track licensed MWAN carrier manifests from cradle to grave?"
         ],
         "keywords": "ISO 14001, Aspect, Impact, Secondary Containment, MWAN, manifest",
-        "modelAnswer": "Under ISO 14001 at Jubail Depot, wash-bay oil runoff is the environmental Aspect while groundwater contamination is the Impact. Crews segregate spent oil, acid batteries, and solvent rags inside labeled drums on 110% secondary containment away from drains. Every hazardous drum leaves only with an MWAN-licensed carrier and signed chain-of-custody manifest.",
+        "modelAnswer": "Under ISO 14001 at Jubail, wash-bay oil runoff is the Aspect and groundwater pollution is the Impact. Crews segregate spent oil, acids, and batteries inside covered 110% bunds, releasing drums only to MWAN-licensed haulers with signed manifests.",
         "whyWorks": "Clarifies ISO 14001 Aspect-vs-Impact logic and enforces cradle-to-grave Saudi MWAN hazardous waste control.",
         "ccq": "In ISO 14001, is diesel exhaust emitted by yard trucks an environmental Aspect or an Impact?",
         "matchers": []
@@ -13130,10 +13159,10 @@ export const CURRICULUM = {
           "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #1",
           "stem": "An unlicensed driver dumps a depot's oily sludge into a dry desert wadi. Who shares legal liability?",
           "options": [
-            "Nearby retail shoppers",
-            "Weather forecast desk",
-            "The waste-generating hub",
-            "Tire manufacturer firm"
+            "Nearby coastal shoppers",
+            "Local weather forecast",
+            "Originating waste depot",
+            "Truck tire supplier firm"
           ],
           "ans": 2,
           "rationale": "Under cradle-to-grave duty of care, the waste generator remains liable when using unlicensed haulers."
@@ -13235,6 +13264,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Sealing drains immediately stops toxic liquids from entering public stormwater networks."
+        },
+        {
+          "id": "L20_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #9",
+          "stem": "Which ISO 14001 PDCA stage updates site controls after monthly waste audits show rising fumes?",
+          "options": [
+            "Act to fix process gaps",
+            "Plan new gate poster art",
+            "Skip future fume checks",
+            "Hide audit logs in files"
+          ],
+          "ans": 0,
+          "rationale": "The Act stage turns Check-stage audit findings into permanent process and engineering improvements."
+        },
+        {
+          "id": "L20_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 11 • CLOs 1.1, 2.1, 3.1 • ROUND #10",
+          "stem": "Why must mechanics never pour used hydraulic oil into a dry cardboard recycling skip?",
+          "options": [
+            "Cardboard turns too bright",
+            "Oil ruins dry recyclables",
+            "Skips weigh less than oil",
+            "Drivers dislike blue bins"
+          ],
+          "ans": 1,
+          "rationale": "Mixing hazardous oil into dry paper contaminates the entire recycling load and requires sealed bunded tank storage."
         }
       ],
       "slideRanges": {
@@ -13262,7 +13319,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Give one warehouse aspect and name its direct impact on water, air, or soil.",
         "Match one real depot action to each letter of P-D-C-A.",
-        "Explain why lowest price alone fails when picking a hazardous waste hauler."
+        "Explain why lowest price alone fails when picking a hazardous waste hauler.",
+        "Why do outdoor chemical bunds in coastal hubs like Jubail need roofs or rain covers?"
       ],
       "halfSentences": [
         [
@@ -13272,13 +13330,31 @@ export const CURRICULUM = {
         [
           "Signed waste manifests prove",
           "cradle-to-grave tracking to licensed treatment."
+        ],
+        [
+          "In ISO 14001, an operational leak is an Aspect,",
+          "while contaminated soil or water is the Impact."
+        ],
+        [
+          "Under cradle-to-grave duty of care, the hub",
+          "stays legally liable if an unlicensed driver dumps waste."
+        ],
+        [
+          "On the Waste Hierarchy, reusing clean pallets",
+          "beats recycling, energy recovery, and landfill disposal."
+        ],
+        [
+          "Outdoor chemical bunds need rain covers so",
+          "stormwater never steals their 110% spill capacity."
         ]
       ],
       "bingoPrompts": [
         "Can tell aspect apart from impact",
         "Knows the 110% bund sizing rule",
         "Can explain all 4 PDCA steps",
-        "Knows why manifests protect the site"
+        "Knows why manifests protect the site",
+        "Explained why outdoor bunds need rain covers",
+        "Named the top step of the Waste Hierarchy"
       ],
       "corridorHub": "Jubail Hazmat Depot",
       "standardNote": "90 min • 23 slides",
