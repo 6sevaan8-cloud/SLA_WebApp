@@ -2434,8 +2434,10 @@ export const CURRICULUM = {
         "points": [
           "تدفق U-Shape أو I-Shape يمنع الازدحام عند البوابات.",
           "المنتجات الأسرع دوراناً (A-Items) توضع قرب منطقة الشحن.",
-          "الطلاء الأصفر وحده لا يحمي المشاة — الحاجز الفولاذي هو الحل!"
-        ]
+          "الطلاء الأصفر وحده لا يحمي المشاة — الحاجز الفولاذي هو الحل!",
+          "الفراغات المهدرة في الأرفف (Honeycombing) تضيع المساحة المدفوعة؛ رتّب المخزون بدقة وافصل مسارات الرافعات عن المشاة."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، ابدأ بتحديد اتجاه التدفق الأحادي (U-Flow أو I-Flow)، وضع منتجات A السريعة قرب الشحن، ولا تعتمد أبداً على الطلاء الأصفر بدلاً من الحواجز الفولاذية."
       },
       "stage1": {
         "blueprintTitle": "L03 Key Lesson Points",
@@ -2775,6 +2777,33 @@ export const CURRICULUM = {
               "Mixed inbound outbound bays"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Blind Rack Corner Visibility",
+            "opts": [
+              "Hang paper lane posters",
+              "Mount convex bay mirror",
+              "Dim overhead aisle LEDs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Emergency Exit & Walkway Rule",
+            "opts": [
+              "Stack peak pallets nearby",
+              "Park spare pallet jacks",
+              "Keep paths 100% clear"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Fixing Rack Honeycombing",
+            "opts": [
+              "Consolidate partial slots",
+              "Leave half-empty rack bay",
+              "Add wider overflow aisles"
+            ],
+            "best": 0
           }
         ],
         "goodOutcome": "Clear one-way flow cut forklift travel 35% and bolted guardrails eliminated blind crossings!",
@@ -2900,7 +2929,7 @@ export const CURRICULUM = {
           "Steel barrier separates pedestrians from forklifts."
         ],
         "keywords": "U-Flow, I-Flow, ABC, segregation, guardrail",
-        "modelAnswer": "One-way U-Flow moves cargo smoothly from Receiving → Storage → Packing → Shipping. Fast A-Items sit near Shipping to save travel. Bolted steel guardrails protect walking staff.",
+        "modelAnswer": "A one-way U-Flow layout moves pallets cleanly from Receiving to Storage, Picking, Packing, and Shipping without crossing forklifts. Fast-moving A-Items sit near Shipping to cut travel, while bolted steel guardrails and convex mirrors protect pedestrians.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -3074,6 +3103,18 @@ export const CURRICULUM = {
         {
           "q": "Draw 1 simple letter (U or I) in the air and explain why your depot needs it.",
           "clue": "Add 1 safety barrier rule."
+        },
+        {
+          "q": "Where should bottled water (fast A-Item) be stored in a Jeddah hub?",
+          "clue": "Compare Shipping Dock vs. Far Back Wall."
+        },
+        {
+          "q": "Name 1 danger of relying only on yellow floor paint for walkers.",
+          "clue": "Say what steel barrier fixes it."
+        },
+        {
+          "q": "Put the 5 core warehouse zones in order from truck arrival to departure.",
+          "clue": "Start with Receiving and end with Shipping."
         }
       ],
       "halfSentences": [
@@ -3084,13 +3125,31 @@ export const CURRICULUM = {
         [
           "Yellow floor paint alone cannot...",
           "...stop a 3-ton forklift from hitting a pedestrian."
+        ],
+        [
+          "A straight I-Flow warehouse fits...",
+          "...high-volume cross-dock hubs with opposite doors."
+        ],
+        [
+          "A flexible U-Flow layout shares...",
+          "...one dock wall for inbound and outbound crews."
+        ],
+        [
+          "Convex mirrors at blind corners...",
+          "...let forklift drivers spot walkers before turning."
+        ],
+        [
+          "Emergency exits and walkways must...",
+          "...stay 100% clear of pallets at all times."
         ]
       ],
       "bingoPrompts": [
         "Define U-Flow.",
         "Define I-Flow.",
         "Explain ABC slotting.",
-        "Define Honeycombing."
+        "Define Honeycombing.",
+        "List the 5 core zones.",
+        "Explain steel segregation."
       ]
     },
     {
