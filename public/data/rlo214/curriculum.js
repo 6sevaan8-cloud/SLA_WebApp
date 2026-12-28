@@ -12107,8 +12107,10 @@ export const CURRICULUM = {
         "points": [
           "قارن عدد القطع بالساعة، نسبة الخطأ، وتكلفة الطلب قبل وبعد الأتمتة.",
           "مخاطر الأتمتة تشمل: الأعطال، الهجمات السيبرانية، وانقطاع الكهرباء والإنترنت.",
-          "الموظفون الماهرون والمسار اليدوي الاحتياطي يحميان استمرارية العمل."
-        ]
+          "الموظفون الماهرون والمسار اليدوي الاحتياطي يحميان استمرارية العمل.",
+          "أشرك المشرفين مبكراً في التصميم وقدّم تدريباً مدفوعاً وشهادات تقنية لتحويل مقاومة التغيير إلى دعم فاعل وتقليل الأعطال."
+        ],
+        "activityTip": "في بوابة مخاطر التوسع والخطوة 3، سجّل مؤشرات الأداء قبل التشغيل، واحتفظ بقطع غيار محلية ومسار يدوي بديل، ودرّب المشغلين قبل الإطلاق."
       },
       "stage1": {
         "blueprintTitle": "L16 Key Lesson Points",
@@ -12213,6 +12215,33 @@ export const CURRICULUM = {
               "Announce on launch day",
               "Train shift managers only",
               "Train operators early"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Foreign Vendor With 0 Local Parts SLA",
+            "opts": [
+              "Pilot small, check SLA",
+              "Buy full fleet at discount",
+              "Skip spare sensor cabinet"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Central Sorter Blocks All 4 Dock Doors",
+            "opts": [
+              "Raise belt speed to peak",
+              "Add tested manual bypass",
+              "Close two shipping doors"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Logging Unplanned Robot Stop Minutes",
+            "opts": [
+              "Review stops every quarter",
+              "Log full-day outages only",
+              "Track uptime and MTTR live"
             ],
             "best": 2
           }
@@ -12340,7 +12369,7 @@ export const CURRICULUM = {
           "Mentions early staff training/upskilling."
         ],
         "keywords": "throughput, downtime, bypass, spares, upskilling, SLA",
-        "modelAnswer": "Hardware outage: keep tested manual bypass lane + UPS. No spares: stock critical sensors locally + 24-hr vendor SLA. Staff resistance: involve supervisors early with paid tech training.",
+        "modelAnswer": "For hardware outages, keep a tested manual bypass lane and UPS backup ready. For missing spares, stock critical LiDAR sensors locally with a 24-hour vendor SLA. For staff resistance, involve supervisors early with paid fleet certification.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -12437,9 +12466,9 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #7",
           "stem": "Which four KPIs should teams track before and after an automation rollout?",
           "options": [
-            "Color, noise, size, and paint",
-            "Floors, lamps, desks, and bays",
-            "Boxes, pens, vests, and doors",
+            "Roof, dock, yard, and aisles",
+            "Vans, boats, rail, and ports",
+            "Racks, bins, tape, and labels",
             "Picks, errors, cost, downtime"
           ],
           "ans": 3,
@@ -12465,10 +12494,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 (pp. 134–139) • CLOs 2.2, 3.1 • ROUND #9",
           "stem": "What belongs in a site outage kit to keep critical pharma orders shipping?",
           "options": [
-            "Old brochures and catalogs",
+            "Extra dock door bumpers only",
             "Spares, UPS, and bypass lane",
-            "Blank pallets in the office",
-            "Extra wall safety posters"
+            "Spare pallet wrap rolls only",
+            "Manual dock tape rolls only"
           ],
           "ans": 1,
           "rationale": "Spare sensors, UPS backup power, and a tested manual bypass protect urgent shipments."
@@ -12514,6 +12543,18 @@ export const CURRICULUM = {
         {
           "q": "Which risk scares you most on a robot floor: power cut, Wi-Fi drop, or no spares?",
           "clue": "Give 1 practical backup."
+        },
+        {
+          "q": "Why must teams measure baseline Picks/Hr and Error % BEFORE launching a robot fleet?",
+          "clue": "Explain before-vs-after ROI proof."
+        },
+        {
+          "q": "One 400 SAR LiDAR sensor fails on a central sorter with no spare in KSA. What 2 fixes prevent a repeat?",
+          "clue": "Mention local critical spares and 24-hr SLA."
+        },
+        {
+          "q": "How can managers reduce staff fear and resistance when upgrading a manual depot to AMRs?",
+          "clue": "Mention early involvement and paid upskilling."
         }
       ],
       "halfSentences": [
@@ -12524,13 +12565,31 @@ export const CURRICULUM = {
         [
           "Involving floor staff early...",
           "...cuts rollout resistance and prevents daily jams."
+        ],
+        [
+          "Measuring baseline KPIs before launch...",
+          "...proves true before-vs-after automation ROI."
+        ],
+        [
+          "A tested manual bypass lane...",
+          "...keeps urgent orders moving during robot faults."
+        ],
+        [
+          "Tracking unplanned fleet downtime hours...",
+          "...exposes repeat weak parts that erase ROI."
+        ],
+        [
+          "Paid tech certification for lead pickers...",
+          "...turns cautious workers into fleet champions."
         ]
       ],
       "bingoPrompts": [
         "Define Downtime.",
         "Define Throughput.",
         "Explain manual bypass.",
-        "Name 1 staff upskilling win."
+        "Name 1 staff upskilling win.",
+        "Name the 4 before/after KPIs.",
+        "Explain local spare-parts SLA."
       ]
     },
     {
