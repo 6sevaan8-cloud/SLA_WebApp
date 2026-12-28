@@ -1930,8 +1930,10 @@ export const CURRICULUM = {
         "points": [
           "الكفاءة (Competence) تجمع بين التدريب والمعرفة والخبرة والوعي بالحدود.",
           "دورة إدارة المخاطر من 5 خطوات: حدد الخطر، قيّم المخاطر، طبّق الضوابط، سجّل النتائج، راجع وحدّث.",
-          "تسلسل الضوابط يبدأ بالإزالة والاستبدال والحلول الهندسية قبل الإدارية ومعدات الوقاية الشخصية PPE."
-        ]
+          "تسلسل الضوابط يبدأ بالإزالة والاستبدال والحلول الهندسية قبل الإدارية ومعدات الوقاية الشخصية PPE.",
+          "مصفوفة RACI تحدد بدقة المسؤول عن التنفيذ والمساءلة والتشاور والإبلاغ، فتمنع تداخل المهام أو إهمال المخاطر."
+        ],
+        "activityTip": "لا تكتفِ بالشهادة الورقية وحدها؛ تحقق من المهارة العملية بالمرافقة الميدانية وابدأ دائماً بالضوابط الأعلى من PPE."
       },
       "stage1": {
         "blueprintTitle": "L02 Key Ideas Blueprint",
@@ -2044,6 +2046,33 @@ export const CURRICULUM = {
               "Lock old papers inside drawers",
               "Email drafts to one team lead",
               "Review risk after site changes"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Assigning RACI fire-drill owner:",
+            "opts": [
+              "Name one Accountable lead",
+              "Leave ownership unassigned",
+              "Split approval across ten"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Worker spots a frayed sling:",
+            "opts": [
+              "Finish lifting the load",
+              "Stop lift and report it",
+              "Hide sling after shift"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Protecting dock walkers from trucks:",
+            "opts": [
+              "Hand out extra bright vests",
+              "Post one small paper notice",
+              "Bolt steel walkway barriers"
             ],
             "best": 2
           }
@@ -2196,7 +2225,7 @@ export const CURRICULUM = {
           "Is the hierarchy of controls applied correctly?"
         ],
         "keywords": "roles, RACI, competence, identify, assess, control, record, review, hierarchy",
-        "modelAnswer": "Line supervisors manage daily safe work, HSE officers advise and audit, and workers report hazards fast. Every new hire needs training plus supervised yard practice to prove competence. Before night work starts, we identify, assess, control, record, and review risks using engineering barriers before PPE.",
+        "modelAnswer": "Supervisors run safe daily work, HSE officers advise and audit, and workers report hazards fast. New hires build competence via training and supervised yard practice. We identify, assess, control, record, and review night risks using steel barriers before PPE.",
         "whyWorks": "It sets clear accountability, true competence, and the complete risk cycle in three short lines.",
         "ccq": "Which step comes right after recording risk findings when a site changes?",
         "matchers": []
@@ -2318,6 +2347,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "PPE protects only the wearer and leaves the hazard active if it fits poorly or is skipped."
+        },
+        {
+          "id": "L02_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #9",
+          "stem": "A port switches from toxic acid cleaner to mild water-based soap. Which control level is this?",
+          "options": [
+            "Personal protective gear",
+            "Admin shift rule notice",
+            "Safe hazard substitution",
+            "Full process elimination"
+          ],
+          "ans": 2,
+          "rationale": "Replacing a hazardous chemical with a safer alternative is Substitution, near the top of the Hierarchy of Controls."
+        },
+        {
+          "id": "L02_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #10",
+          "stem": "Which step directly follows choosing controls in the five-step Risk Management Cycle?",
+          "options": [
+            "Skip daily shift talks",
+            "Remove old warning signs",
+            "Ignore near-miss reports",
+            "Record all risk findings"
+          ],
+          "ans": 3,
+          "rationale": "Step 4 records the hazards, scores, and chosen controls so teams can review them when conditions change."
         }
       ],
       "slideRanges": {
@@ -2345,7 +2402,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "State one duty of a worker during every shift.",
         "Put these 3 in order: PPE, Eliminate, Engineering.",
-        "Name one event that forces a risk assessment review."
+        "Name one event that forces a risk assessment review.",
+        "Explain why a paper certificate alone does not prove competence."
       ],
       "halfSentences": [
         [
@@ -2355,13 +2413,31 @@ export const CURRICULUM = {
         [
           "A certificate shows study, while",
           "competence adds real skill and judgment."
+        ],
+        [
+          "In a RACI chart, the letter A",
+          "names one accountable owner for final sign-off."
+        ],
+        [
+          "Engineering barriers rank higher than PPE",
+          "because they physically separate people from hazards."
+        ],
+        [
+          "When a site adds night shifts,",
+          "teams must review and update the risk assessment."
+        ],
+        [
+          "Substitution reduces workplace danger by",
+          "replacing a harmful material with a safer option."
         ]
       ],
       "bingoPrompts": [
         "Knows all 5 steps of the risk cycle",
         "Can explain what RACI A stands for",
         "Can name one substitution example",
-        "Explained why PPE is the last layer"
+        "Explained why PPE is the last layer",
+        "Can name 1 duty of a line supervisor",
+        "Can explain what true competence includes"
       ]
     },
     {
