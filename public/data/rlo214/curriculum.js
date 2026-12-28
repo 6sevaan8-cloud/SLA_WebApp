@@ -6461,8 +6461,10 @@ export const CURRICULUM = {
         "points": [
           "عند وصول الصنف لحد إعادة الطلب، يُصدر النظام أمراً تلقائياً للتزويد.",
           "الدرون يفحص آلاف المواقع ليلاً بدقة عالية ودون إيقاف الممرات.",
-          "التحدي: عمر البطارية والغبار والحواجز — لذا يجب شحن تلقائي وتخطيط مسار."
-        ]
+          "التحدي: عمر البطارية والغبار والحواجز — لذا يجب شحن تلقائي وتخطيط مسار.",
+          "شغّل الدرون دائماً في ساعات الهدوء خارج الذروة بعيداً عن الرافعات، مع عودة تلقائية للقاعدة عند 25% شحن وتنظيف العدسات من الغبار."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، اجمع بين الدرون لفحص الواجهات العالية ليلاً وبين RFID أو WMS للصفوف العميقة، واضبط حد إعادة الطلب قبل نفاد الرفوف."
       },
       "stage1": {
         "blueprintTitle": "L09 Key Lesson Points",
@@ -6555,7 +6557,7 @@ export const CURRICULUM = {
           {
             "label": "2. Battery Safety Threshold",
             "opts": [
-              "Auto-return at 25% charge",
+              "Auto-RTB at 25% battery",
               "Fly until 5% low warning",
               "Finish aisle then check"
             ],
@@ -6569,6 +6571,33 @@ export const CURRICULUM = {
               "Pair drone with RFID audit"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Fast Pick Bin Drops to 18 / 20 Min",
+            "opts": [
+              "Wait until shelf hits zero",
+              "Freeze SKU until next week",
+              "Trigger WMS restock task"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Fine Desert Dust on Drone Lens",
+            "opts": [
+              "Skip barcode scan on bay",
+              "Wipe lens weekly on PM",
+              "Raise flight speed 20%"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Strong HVAC Drafts in High Bay",
+            "opts": [
+              "Pause fans during flight",
+              "Fly faster into air blast",
+              "Ignore drift path alerts"
+            ],
+            "best": 0
           }
         ],
         "goodOutcome": "All 8,000 high-bay slots audited in 3.5 hrs overnight with zero ladder risk and 99.6% accuracy!",
@@ -6868,6 +6897,18 @@ export const CURRICULUM = {
         {
           "q": "Would you trust a drone to count your depot alone? Why or why not?",
           "clue": "Mention deep racks or damaged labels."
+        },
+        {
+          "q": "Explain the 25% auto-return-to-base rule for indoor drones.",
+          "clue": "Say what happens if power runs out mid-aisle."
+        },
+        {
+          "q": "Give 1 example of a Min/Max auto-replenishment trigger in a busy hub.",
+          "clue": "State the bin count and what WMS sends."
+        },
+        {
+          "q": "Name 2 Saudi warehouse conditions that hurt indoor drone scans.",
+          "clue": "Think about fine desert dust and HVAC drafts."
         }
       ],
       "halfSentences": [
@@ -6878,13 +6919,31 @@ export const CURRICULUM = {
         [
           "Auto-replenishment prevents stockouts...",
           "...by triggering refills before bins run empty."
+        ],
+        [
+          "Because drones see front faces only...",
+          "...pair them with RFID or WMS for deep racks."
+        ],
+        [
+          "Auto-return-to-base at 25% battery...",
+          "...prevents sudden mid-air drops above racks."
+        ],
+        [
+          "Fine desert dust on drone lenses...",
+          "...needs weekly wiping to keep barcode reads crisp."
+        ],
+        [
+          "Flying during quiet off-shift hours...",
+          "...avoids strong drafts and active reach trucks."
         ]
       ],
       "bingoPrompts": [
         "Name 1 drone benefit.",
         "Name 1 drone limit.",
         "Explain Min/Max refill.",
-        "Give safe RTB battery %."
+        "Give safe RTB battery %.",
+        "Name 1 flight-time rule.",
+        "Explain dust/HVAC risk."
       ]
     },
     {
