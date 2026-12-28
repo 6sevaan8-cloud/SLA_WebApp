@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -6529,7 +6529,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8269,7 +8269,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -9997,7 +9997,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -11725,7 +11725,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -13447,7 +13447,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -13515,8 +13515,10 @@ export const CURRICULUM = {
         "points": [
           "لا توقّع أبداً استلاماً سليماً (Clean POD) على صناديق متضررة.",
           "اللوجستيات الخضراء تخفض الانبعاثات والتكلفة معاً.",
-          "المركبات الذاتية والذكاء الاصطناعي تعمل دائماً تحت إشراف بشري."
-        ]
+          "المركبات الذاتية والذكاء الاصطناعي تعمل دائماً تحت إشراف بشري.",
+          "تجنّب نقطة الفشل الواحدة عبر توزيع الشحنات الحساسة على أكثر من ناقل معتمد مع مسارات بديلة جاهزة."
+        ],
+        "activityTip": "اربط بين وحدات 8–9 للاختبار النهائي: خطة طوارئ بديلة، تأمين شامل 110%، عدم توقيع Clean POD على التلف، مكاسب خضراء موفّرة للتكلفة، وإشراف بشري دائم."
       },
       "stage1": {
         "blueprintTitle": "R04 Key Lesson Points",
@@ -13643,9 +13645,36 @@ export const CURRICULUM = {
               "Busy highway lane during rush hour"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Single-Carrier Pharma Risk",
+            "opts": [
+              "Use one spot carrier",
+              "Split on two fleets",
+              "Drop backup fleets"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. 200k SAR CIF Cargo Policy",
+            "opts": [
+              "Standard weight cap",
+              "100k SAR hull only",
+              "220k SAR All-Risk"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Port Gate 2-Hour Diesel Queue",
+            "opts": [
+              "Book digital gate slots",
+              "Keep engines running hot",
+              "Arrive two hours earlier"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "All FTO211 Units 6–9 locked! Ready for the Final Exam & Project Pitch.",
+        "goodOutcome": "6/6 right! All FTO211 Units 6–9 locked — ready for the Final Exam & Project Pitch!",
         "trapNote": "Double-check Clean POD rules and CO2 rankings before Week 13!"
       },
       "liveJigsaw": {
@@ -13677,8 +13706,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "سلامة الإنسان دائماً أولوية أولى.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is putting 100% of pharma cargo on one carrier dangerous?",
+            "stretchAns": "It creates a Single Point of Failure if that carrier breaks down or strikes."
           },
           {
             "key": "B",
@@ -13698,8 +13727,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "مسؤولية الناقل محدودة جداً حسب الوزن.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How much does a standard 110% policy cover on a 200,000 SAR CIF load?",
+            "stretchAns": "220,000 SAR — 200,000 × 1.10 covers goods, freight, and claim expenses."
           },
           {
             "key": "C",
@@ -13740,8 +13769,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "ابدأ المركبات الذاتية في الساحات المغلقة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must trained humans monitor smart gates and AI routing?",
+            "stretchAns": "Rare weather, safety stops, and ethical exceptions require human judgment."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Ready for Week 13 Final Exam + 5-min Team Dispatch Pitch!",
@@ -13942,6 +13971,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner your favorite Saudi freight case from the whole course.",
           "clue": "Say 1 lesson you will use at work."
+        },
+        {
+          "q": "Why should you NEVER sign a Clean POD on wet or crushed boxes?",
+          "clue": "Explain what it does to your claim."
+        },
+        {
+          "q": "Compare Ocean/Rail vs. Air cargo for CO2 per ton-kilometer.",
+          "clue": "Which emits highest and which lowest?"
+        },
+        {
+          "q": "Name 1 backup step for a pharma lane before a storm hits.",
+          "clue": "Think about carriers, triggers, or rest bays."
         }
       ],
       "halfSentences": [
@@ -13952,13 +13993,31 @@ export const CURRICULUM = {
         [
           "Smart future hubs pair AI speed...",
           "...with skilled human safety supervisors."
+        ],
+        [
+          "Signing a Clean POD on damaged boxes...",
+          "...weakens your later cargo claim recovery."
+        ],
+        [
+          "Splitting vital pharma loads on two carriers...",
+          "...removes dangerous Single Points of Failure."
+        ],
+        [
+          "Filling empty backhaul trips and gate slots...",
+          "...cuts both CO2 emissions and diesel bills."
+        ],
+        [
+          "Autonomous cargo shuttles launch safest...",
+          "...inside fenced port loops with low speeds."
         ]
       ],
       "bingoPrompts": [
         "Name 1 risk backup.",
         "Explain Clean POD.",
         "Name 1 green win.",
-        "Name 1 future tech."
+        "Name 1 future tech.",
+        "Compute 110% of 200k SAR.",
+        "Define Single Point of Failure."
       ]
     }
   ]
