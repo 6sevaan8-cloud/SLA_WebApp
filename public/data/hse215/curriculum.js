@@ -8794,7 +8794,8 @@ export const CURRICULUM = {
           "يجب إلغاء التصريح أو تعليقه فوراً عند تغيّر الطقس، انطلاق إنذار، تسرب غاز، أو توسع نطاق العمل.",
           "التجديد بين الورديات يتطلب إعادة فحص الموقع وتوقيعات جديدة من الفريق المستلم.",
           "استخدم أسلوب الشرح العكسي (Teach-back) مع المقاولين متعددي اللغات للتأكد من فهم الضوابط."
-        ]
+        ],
+        "activityTip": "في المختبر التفاعلي، امشِ في الموقع بنفسك قبل التوقيع، وألغِ التصريح فوراً عند الطقس أو الإنذار أو تغيير النطاق، واستخدم الشرح العكسي (Teach-back) مع كل فريق."
       },
       "stage1": {
         "intro": "Paper permits never stop accidents by themselves. At NEOM Construction Yard, fatigue, copy-paste habits, and tight schedules cause most permit failures.",
@@ -8837,7 +8838,7 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — NEOM Shift Handover & PTW Control",
         "tabLabel": "2. HSE Control Room",
-        "brief": "Late-afternoon gusts and shift handover pressures just hit NEOM Construction Yard. Make three human-factor decisions to keep the active PTW honest.",
+        "brief": "Late-afternoon gusts and shift handover pressures just hit NEOM Construction Yard. Make six human-factor decisions to keep the active PTW honest.",
         "metricLabel": "Human-Factor Reliability",
         "controls": [
           {
@@ -8864,6 +8865,33 @@ export const CURRICULUM = {
               "Close card from office",
               "Check zone then cancel",
               "Save card for next day"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Shift Handover at 18:00 — Night crew wants old PTW:",
+            "opts": [
+              "Keep daytime sheet until dawn",
+              "Initial date box from office",
+              "Walk site and sign renewal"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Sudden 55 km/h Sandstorm — Outdoor crane PTW active:",
+            "opts": [
+              "Revoke PTW and secure lift",
+              "Finish last beam with spotter",
+              "Pause five minutes then lift"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Emergency Siren Resets — Welder asks to restart:",
+            "opts": [
+              "Resume welding on old permit",
+              "Re-test gas and re-issue PTW",
+              "Wait ten minutes at gate"
             ],
             "best": 1
           }
@@ -9015,7 +9043,7 @@ export const CURRICULUM = {
           "Did I verify multilingual crew understanding via teach-back?"
         ],
         "keywords": "Human Factors, revocation, shift handover, gas re-test, teach-back",
-        "modelAnswer": "Any gas alarm, rising wind pushing sparks toward wrap, unapproved scope change, or site evacuation revokes the NEOM Hot Work PTW immediately. Permits never roll across shifts without a fresh area inspection, gas re-test, and signed handover. Supervisors ask multilingual crews to demonstrate escape and isolation steps via teach-back.",
+        "modelAnswer": "Any gas alarm, 55 km/h wind, scope change, or expired shift revokes the NEOM PTW immediately. Every worker holds Stop-Work Authority. Permits need fresh site walks at handover, plus teach-back checks so multilingual crews explain hazards clearly.",
         "whyWorks": "Addresses human-factor shortcuts, hard permit revocation rules, and verified multilingual comprehension.",
         "ccq": "If a fire alarm sounds briefly and resets, can crews resume hot work on the old permit without re-testing?",
         "matchers": []
@@ -9137,6 +9165,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Stop-Work Authority empowers every employee and contractor to pause unsafe permitted work instantly."
+        },
+        {
+          "id": "L13_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #9",
+          "stem": "What must happen before a night crew continues work started under a daytime PTW?",
+          "options": [
+            "Fresh walk and signed handover",
+            "Quick text message to day lead",
+            "Photocopy of morning gate pass",
+            "Extra cones around work zone"
+          ],
+          "ans": 0,
+          "rationale": "Shift handover requires walking the live zone again, checking lighting and isolations, and signing a formal renewal."
+        },
+        {
+          "id": "L13_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #10",
+          "stem": "After an emergency siren ends with an all-clear, how may hot work restart safely?",
+          "options": [
+            "Continue using morning sheet",
+            "Re-inspect and re-issue PTW",
+            "Ask guard for verbal okay",
+            "Wait five minutes at bay"
+          ],
+          "ans": 1,
+          "rationale": "Emergency alarms automatically revoke active permits, so crews must re-inspect, re-test gas, and re-issue the PTW."
         }
       ],
       "slideRanges": {
@@ -9164,7 +9220,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Why does nodding your head not prove someone understood a safety rule?",
         "Name one sudden change that cancels a work permit instantly.",
-        "What tool or hazard gets left behind most often when crews rush close-out?"
+        "What tool or hazard gets left behind most often when crews rush close-out?",
+        "How does walking the live bay prevent copy-paste permit mistakes?"
       ],
       "halfSentences": [
         [
@@ -9174,13 +9231,31 @@ export const CURRICULUM = {
         [
           "A permit handover between shifts",
           "requires a fresh site walk and new signatures."
+        ],
+        [
+          "Normalized deviance grows when",
+          "small shortcuts go unchallenged with no injury yet."
+        ],
+        [
+          "Teach-back checks beat nodding because",
+          "workers explain hazards and stop rules in their own words."
+        ],
+        [
+          "Before canceling a completed PTW,",
+          "confirm tools are out, guards are back, and locks are cleared."
+        ],
+        [
+          "Under Stop-Work Authority, any worker",
+          "can pause an active job when conditions turn unsafe."
         ]
       ],
       "bingoPrompts": [
         "Can explain normalized deviance in simple words",
         "Has seen a nod-along safety briefing before",
         "Can name 3 triggers to revoke an active permit",
-        "Knows why teach-back beats long printed scripts"
+        "Knows why teach-back beats long printed scripts",
+        "Explained why copy-paste permits fail",
+        "Listed 3 physical close-out checks"
       ],
       "corridorHub": "NEOM Construction Yard",
       "standardNote": "90 min • 24 slides",
