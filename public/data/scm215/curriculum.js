@@ -10768,7 +10768,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 9 (pp. 107–123) • CLO 2.2",
       "title": "Supply Chain KPIs, Dashboards & Benchmarking",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -10836,8 +10836,10 @@ export const CURRICULUM = {
         "points": [
           "تكلفة الخدمة (Cost-to-Serve): كل التكاليف لتسليم الطلب لهذا العميل.",
           "زمن دورة الطلب: من لحظة الطلب حتى وصول البضاعة.",
-          "معدل التلبية (Fill Rate): نسبة الطلبات الملبّاة فوراً من المخزون المتاح."
-        ]
+          "معدل التلبية (Fill Rate): نسبة الطلبات الملبّاة فوراً من المخزون المتاح.",
+          "لوحة التحكم الجيدة تكتفي بـ 5 مؤشرات متوازنة مع تعيين مسؤول لكل مؤشر أحمر."
+        ],
+        "activityTip": "وازِن لوحة مؤشرات الأداء بين التكلفة والسرعة ومعدل التلبية وقارنها بقيادات السوق."
       },
       "stage1": {
         "blueprintTitle": "L16 Key Lesson Points",
@@ -10935,9 +10937,36 @@ export const CURRICULUM = {
               "Repeat last year actual score"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Designing Screen 1 of Executive Dashboard",
+            "opts": [
+              "Show five balanced KPI cards",
+              "List eighty raw SKU columns",
+              "Show one speed metric column"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Fixing Unprofitable Tiny Rush Orders",
+            "opts": [
+              "Launch extra daily rush vans",
+              "Set minimum order fee rules",
+              "Drop fees on returned boxes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Impact of Cutting Order Cycle Time",
+            "opts": [
+              "Safety stock must double",
+              "Buyer returns rise fast",
+              "Safety stock drops lower"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Cost-to-Serve uncovered tiny rush orders — setting min order size restored profit AND raised Fill Rate to 97%!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Big revenue with high Cost-to-Serve silently destroys profit!"
       },
       "liveJigsaw": {
@@ -10969,8 +10998,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "حد أدنى للطلب أو رسوم شحن يعيد الربحية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can a high-revenue client quietly lose money for a warehouse?",
+            "stretchAns": "Frequent tiny rush orders, extra van trips, and costly returns push Cost-to-Serve above gross profit."
           },
           {
             "key": "B",
@@ -10990,8 +11019,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "المقارنة المرجعية كشفت تأخرنا 24 ساعة عن المنافس.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does cutting Order Cycle Time reduce required safety stock?",
+            "stretchAns": "Faster, steadier replenishment means warehouses need less buffer cash sitting on shelves."
           },
           {
             "key": "C",
@@ -11032,8 +11061,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "5 مؤشرات واضحة مع مسؤول لكل مؤشر أحمر.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should every red KPI on a dashboard carry a named owner?",
+            "stretchAns": "Numbers alone do not fix delays; assigning one owner turns red alerts into fast corrective action."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Client X agrees to 2 consolidated weekly drops — saving 45,000 SAR/month instantly!",
@@ -11157,7 +11186,7 @@ export const CURRICULUM = {
           "tag": "Unit 9 (pp. 107–123) • CLO 2.2 • ROUND #7",
           "stem": "Which fix best restores profit on a buyer causing high Cost-to-Serve?",
           "options": [
-            "Batch orders into set days",
+            "Group orders on set days",
             "Drop all unit list prices",
             "Skip barcode scan checks",
             "Add extra daily air drops"
@@ -11234,6 +11263,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner 1 business habit that causes high Cost-to-Serve.",
           "clue": "Suggest 1 polite fix (e.g. min order)."
+        },
+        {
+          "q": "Which KPI matters most for a Saudi pharmacy: Fill Rate or lowest freight cost?",
+          "clue": "Think stockout risk."
+        },
+        {
+          "q": "Why does a 5-KPI dashboard beat an 80-row spreadsheet for a busy director?",
+          "clue": "10-second decisions."
+        },
+        {
+          "q": "Who should your hub benchmark against: last year only or top GCC peers?",
+          "clue": "Spot real gaps."
         }
       ],
       "halfSentences": [
@@ -11244,13 +11285,31 @@ export const CURRICULUM = {
         [
           "Fill Rate measures the exact percentage...",
           "...of customer demand met immediately from stock."
+        ],
+        [
+          "Order Cycle Time tracks total duration...",
+          "...from the buyer click to final door delivery."
+        ],
+        [
+          "External peer benchmarking helps teams...",
+          "...spot honest performance gaps against GCC leaders."
+        ],
+        [
+          "A clean executive KPI dashboard...",
+          "...highlights only red exceptions needing fast action."
+        ],
+        [
+          "Cutting tiny rush orders into weekly drops...",
+          "...slashes Cost-to-Serve and restores client profit."
         ]
       ],
       "bingoPrompts": [
         "Define Cost-to-Serve.",
         "Define Cycle Time.",
         "Define Fill Rate.",
-        "Define Benchmarking."
+        "Define Benchmarking.",
+        "Why 5 KPIs not 80?",
+        "Compute 950/1,000 Fill."
       ]
     },
     {
