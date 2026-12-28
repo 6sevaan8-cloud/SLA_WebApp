@@ -1916,8 +1916,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 25,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -3644,8 +3644,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 28,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -5366,8 +5366,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -7106,8 +7106,8 @@ export const CURRICULUM = {
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 20,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -7173,8 +7173,10 @@ export const CURRICULUM = {
         "points": [
           "البضائع: عامة، سائبة، قابلة للتلف، ومواد خطرة.",
           "السوق: الطلب مقابل العرض، محلي مقابل دولي، وفوري مقابل تعاقدي.",
-          "الوسائل: الفرق بين Intermodal (عقود متعددة) وMultimodal (عقد واحد)."
-        ]
+          "الوسائل: الفرق بين Intermodal (عقود متعددة) وMultimodal (عقد واحد).",
+          "استراتيجية الاختبار النصفي: اقرأ أولاً نوع البضاعة والموعد والميزانية لاستبعاد الخيارات الخاطئة بسرعة."
+        ],
+        "activityTip": "اربط كل سؤال في الوحدات 1–3 بثلاثة مفاتيح: نوع البضاعة، توقيت السوق (فوري أو عقد)، وعدد العقود (Intermodal مقابل Multimodal)."
       },
       "stage1": {
         "blueprintTitle": "R01 Key Lesson Points",
@@ -7301,9 +7303,36 @@ export const CURRICULUM = {
               "Air express courier"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Hazmat + Food Segregation",
+            "opts": [
+              "Ship in separate certified vans",
+              "Pack both on one shared pallet",
+              "Stack food above chemical drums"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Domestic Jeddah–Riyadh Tax",
+            "opts": [
+              "Pay 15% import tariff",
+              "Pay 0% import customs",
+              "File sea entry papers"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Multi-Carrier Contract Rule",
+            "opts": [
+              "One MTO means Intermodal",
+              "Two legs mean break-bulk",
+              "One MTO means Multimodal"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Solid Units 1–3 mastery! Ready for Unit 4–5 planning revision.",
+        "goodOutcome": "6/6 right! Solid Units 1–3 mastery — ready for Unit 4–5 planning revision!",
         "trapNote": "Re-check Multimodal contract rules and Air vs. Sea cost trade-offs."
       },
       "liveJigsaw": {
@@ -7335,8 +7364,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "القمح السائب مثال للبضائع السائبة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can't boxed detergent ride loose like bulk wheat?",
+            "stretchAns": "Packaged goods are general cargo that need cartons or pallets for protection, while bulk moves unpackaged in hoppers or holds."
           },
           {
             "key": "B",
@@ -7356,8 +7385,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "العقود المبكرة تحمي من قفزات الأسعار.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does Jeddah to Riyadh pay 0% import duty even on imported goods?",
+            "stretchAns": "Once cleared at the port, a Jeddah–Riyadh truck move is domestic freight inside Saudi borders with no new customs border."
           },
           {
             "key": "C",
@@ -7398,8 +7427,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "اذكر الوسيلة مع سبب واضح.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What 3 clues should you underline first in any Midterm case question?",
+            "stretchAns": "Underline cargo type, delivery deadline, and budget or weight limit before picking the best transport mode."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Bonus question — why is Road the only true door-to-door mode?",
@@ -7426,7 +7455,7 @@ export const CURRICULUM = {
           "I wrote the Intermodal vs. Multimodal rule clearly."
         ],
         "keywords": "bulk, hazmat, demand, contract, multimodal",
-        "modelAnswer": "Unit 1: 5 parts + 4 cargo types (dates = perishable). Unit 2: peak demand raises spot rates (Riyadh Season). Unit 3: Multimodal uses 1 contract across sealed modes (Jubail resin).",
+        "modelAnswer": "Unit 1 covers 5 freight parts and 4 cargo types, such as perishable dates. Unit 2 shows Riyadh Season demand raises spot rates. Unit 3 contrasts Intermodal separate contracts with Multimodal single-contract moves for Jubail resin.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -7600,6 +7629,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on 1 hard term from Units 1–3.",
           "clue": "Give 1 Saudi example if they pause."
+        },
+        {
+          "q": "When should a shipper lock a contract rate instead of using spot pricing?",
+          "clue": "Use Riyadh Season or Hajj peak demand as proof."
+        },
+        {
+          "q": "How do you tell Intermodal and Multimodal apart in 10 seconds?",
+          "clue": "Focus on the number of carrier contracts and MTO role."
+        },
+        {
+          "q": "Which cargo pair must NEVER share the same trailer without separation?",
+          "clue": "Think about Unit 1 safety rules for food and chemicals."
         }
       ],
       "halfSentences": [
@@ -7610,13 +7651,31 @@ export const CURRICULUM = {
         [
           "Multimodal uses one contract...",
           "...across two or more transport modes."
+        ],
+        [
+          "Intermodal freight requires...",
+          "...separate carrier contracts for each transport leg."
+        ],
+        [
+          "Domestic freight inside KSA...",
+          "...pays zero import customs duty at checkpoints."
+        ],
+        [
+          "Fuel surcharges protect carriers...",
+          "...from sudden diesel or jet-fuel price swings."
+        ],
+        [
+          "Before picking a mode on exams...",
+          "...check cargo type, deadline, and budget clues."
         ]
       ],
       "bingoPrompts": [
         "Name 1 Unit 1 term.",
         "Name 1 Unit 2 term.",
         "Name 1 Unit 3 term.",
-        "Explain OTIF or LTL."
+        "Explain OTIF or LTL.",
+        "Contrast Intermodal vs. Multimodal.",
+        "Give 1 peak-season rate driver."
       ]
     },
     {
@@ -8675,8 +8734,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 28,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -10226,8 +10285,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 24,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -11771,8 +11830,8 @@ export const CURRICULUM = {
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
       "standardNote": "90 min • 26 slides",
-      "ramadanNote": "60 min • 21 slides",
-      "isRamadanDefault": false,
+      "ramadanNote": "60 min • 20 slides",
+      "isRamadanDefault": true,
       "slideCount": 29,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
