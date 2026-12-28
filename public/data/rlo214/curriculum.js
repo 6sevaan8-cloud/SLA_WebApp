@@ -8240,8 +8240,10 @@ export const CURRICULUM = {
         "points": [
           "شوكة منخفضة 15 سم + سارية للخلف + الحمولة للأعلى على المنحدرات.",
           "ابق مربوطاً بالحزام إذا مالت الرافعة — لا تقفز!",
-          "4/4 أقفال Twist-Lock خضراء + إيقاف عند الرياح + مراقب واحد."
-        ]
+          "4/4 أقفال Twist-Lock خضراء + إيقاف عند الرياح + مراقب واحد.",
+          "أوقف أي رافعة بها تسريب هيدروليكي فوراً، وتأكد من إخلاء منطقة الإسقاط تماماً واستخدام حبال التوجيه بدل الأيدي العارية."
+        ],
+        "activityTip": "في مراجعة الوحدات 3–4 قبل الاختبار النصفي، تذكّر دائماً: 15 سم للأسفل، الحمولة للأعلى على المنحدر، ابق مربوطاً بالحزام، 4/4 أقفال خضراء، وإيقاف فوري عند تجاوز حد الرياح."
       },
       "stage1": {
         "blueprintTitle": "R02 Key Lesson Points",
@@ -8434,6 +8436,33 @@ export const CURRICULUM = {
               "Nearest deck crew cues"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Forklift Moving Down a 9% Ramp",
+            "opts": [
+              "Back down, load uphill",
+              "Drive forward downhill",
+              "Coast in neutral gear"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Morning Hydraulic Oil Puddle",
+            "opts": [
+              "Wipe drip and run shift",
+              "Tag out and report leak",
+              "Top up oil at lunch break"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Port Wind Hits 75 km/h (Limit 65)",
+            "opts": [
+              "Hoist low-stack boxes only",
+              "Continue at slower speed",
+              "Stop and lock storm pins"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "All Midterm Units 1–4 locked cleanly! Ready for Week 7 Midterm.",
@@ -8733,6 +8762,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on 1 forklift rule and 1 crane rule.",
           "clue": "Check they answer fast and clearly."
+        },
+        {
+          "q": "A forklift starts tipping sideways on a fast corner. What must the operator do?",
+          "clue": "Explain why jumping is fatal."
+        },
+        {
+          "q": "Wind speed reaches 72 km/h while the port crane limit is 65 km/h. What is the exact rule?",
+          "clue": "Include boom parking and storm pins."
+        },
+        {
+          "q": "You spot hydraulic oil under a forklift before your shift. Should you run one urgent move?",
+          "clue": "Name Tag-Out and dropped-load risk."
         }
       ],
       "halfSentences": [
@@ -8743,13 +8784,31 @@ export const CURRICULUM = {
         [
           "Never lift a container on a crane...",
           "...until all four twist-locks show green."
+        ],
+        [
+          "When driving down a ramp loaded...",
+          "...reverse slowly so the load stays uphill."
+        ],
+        [
+          "If wind exceeds the crane limit...",
+          "...halt all lifts and lock the storm pins."
+        ],
+        [
+          "Instead of touching a swinging load...",
+          "...guide it safely from back using a tagline."
+        ],
+        [
+          "During a blind container lift...",
+          "...obey only the single lead signalman."
         ]
       ],
       "bingoPrompts": [
         "State ramp rule.",
         "State tip-over rule.",
         "State twist-lock rule.",
-        "State Drop Zone rule."
+        "State Drop Zone rule.",
+        "State hydraulic leak action.",
+        "State high-wind storm action."
       ]
     },
     {
