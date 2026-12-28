@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -1983,8 +1983,10 @@ export const CURRICULUM = {
         "points": [
           "البضائع القابلة للتلف تحتاج سلسلة تبريد (Reefer).",
           "المواد الخطرة (Hazmat) تحتاج ملصقات UN وسائقاً مرخصاً.",
-          "سوق الشحن ينقسم إلى شحنات كاملة (FTL) وجزئية (LTL) وسريعة."
-        ]
+          "سوق الشحن ينقسم إلى شحنات كاملة (FTL) وجزئية (LTL) وسريعة.",
+          "الخدمات المتخصصة مثل الشحن السريع وشحن الأدوية المبردة تحتاج تتبعاً فورياً للحرارة والوقت."
+        ],
+        "activityTip": "صنّف 4 شحنات سعودية حقيقية (عامة، سائبة، قابلة للتلف، خطرة) وحدد قاعدة السلامة لكل منها."
       },
       "stage1": {
         "blueprintTitle": "L02 Key Lesson Points",
@@ -2077,7 +2079,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Mixed Cargo Allocation — Al-Qassim Hub",
-        "brief": "Assign 16 pallets of fresh berries, 3 pallets of paint solvent, and 4 cartons of boxed tools.",
+        "brief": "Solve 6 Al-Qassim Hub cargo allocation checks for berries, solvent, tools, and LTL.",
         "briefMeta": {
           "Berries": "2°C Reefer",
           "Solvent": "Hazmat UN 1263",
@@ -2111,9 +2113,36 @@ export const CURRICULUM = {
               "Cold-chain reefer truck unit"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Bulk Wheat Grain (5,000 tons)",
+            "opts": [
+              "Loose rail hopper cars",
+              "Chilled reefer box van",
+              "Small express mail van"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Food + Acid Shared Trailer Ask",
+            "opts": [
+              "Load acid beside milk cartons",
+              "Separate into two safe trucks",
+              "Wrap acid drums in dry plastic"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Reefer Sensor Reads 9°C (Limit 5°C)",
+            "opts": [
+              "Approve normal gate departure",
+              "Turn off trailer cooling fans",
+              "Hold load and inspect reefer"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 3 cargo segments matched their safe handling rule with zero contamination or wasted truck space.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Never mix hazmat with food, and do not waste a whole container on 4 small cartons!"
       },
       "liveJigsaw": {
@@ -2145,8 +2174,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "التمور الطازجة تحتاج مبرداً ومنعاً لأي مواد كيميائية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do Saudi food safety laws ban chemical drums inside a fresh dates reefer even if sealed?",
+            "stretchAns": "Fumes or minor leaks can contaminate food pallets and violate SFDA safety rules, causing total cargo rejection."
           },
           {
             "key": "B",
@@ -2166,8 +2195,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "المواد الخطرة تحتاج بطاقة سلامة SDS ولافتة تحذير.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What information on an SDS sheet helps road crews during a hazmat spill?",
+            "stretchAns": "The Safety Data Sheet lists chemical hazards, safe handling gear, and emergency spill response steps."
           },
           {
             "key": "C",
@@ -2208,14 +2237,14 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "افصل الشحنات في 3 مسارات مناسبة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should a hub planner refuse a customer's offer to save 300 SAR by mixing acid and dates?",
+            "stretchAns": "Breaking hazmat segregation laws risks ruined food, heavy fines, and severe safety hazards far exceeding 300 SAR."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Customer calls asking to throw the 2 acid drums next to the dates to save 300 SAR!",
         "decisions": [
           "Separate dates, hazmat acid, and tools.",
-          "Combine dates and acid inside reefer.",
+          "Combine dates and hazmat acid in reefer.",
           "Pack all three orders in dry van."
         ],
         "bestDecision": 0
@@ -2236,7 +2265,7 @@ export const CURRICULUM = {
           "Each box lists 1 clear handling/safety rule."
         ],
         "keywords": "general, bulk, perishable, hazmat, reefer, SDS",
-        "modelAnswer": "General cargo (cartons) uses pallets. Bulk cargo (wheat) ships loose in hoppers. Perishables (dates) need reefer cooling at 4°C. Hazmat (fuel/acid) requires UN labels and SDS papers.",
+        "modelAnswer": "General cargo like soap cartons travels stacked on pallets. Bulk wheat ships loose inside rail hoppers. Perishable Al-Qassim dates need clean reefer cooling at 4°C. Hazmat acid drums require UN placards, licensed drivers, and SDS sheets.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -2410,6 +2439,18 @@ export const CURRICULUM = {
         {
           "q": "Give 1 perishable cargo example and its ideal safe temperature.",
           "clue": "Tell your partner whether it needs FTL or LTL."
+        },
+        {
+          "q": "Name the 4 core cargo types with 1 Saudi product example each.",
+          "clue": "General, Bulk, Perishable, Hazmat."
+        },
+        {
+          "q": "Explain why food pallets and hazmat drums must never share a trailer.",
+          "clue": "Mention contamination and safety law."
+        },
+        {
+          "q": "When should a shipper book LTL instead of a full FTL truck?",
+          "clue": "Think about pallet fill percentage."
         }
       ],
       "halfSentences": [
@@ -2420,13 +2461,31 @@ export const CURRICULUM = {
         [
           "Hazardous chemicals must carry...",
           "...UN labels and a valid SDS sheet."
+        ],
+        [
+          "General cargo like soap cartons...",
+          "...travels neatly stacked on standard pallets."
+        ],
+        [
+          "Bulk cargo such as loose wheat...",
+          "...moves unpacked inside rail hopper cars."
+        ],
+        [
+          "LTL saves shippers money when...",
+          "...a load fills only a few pallet spaces."
+        ],
+        [
+          "If a milk reefer reads 9°C at Gate 2...",
+          "...hold the truck and inspect the cooling unit."
         ]
       ],
       "bingoPrompts": [
         "Name 1 bulk cargo item.",
         "Explain FTL vs. LTL.",
         "Name 1 hazmat item.",
-        "Say what a \"reefer\" does."
+        "Say what a \"reefer\" does.",
+        "Name 1 rule for fragile glass.",
+        "State what SDS stands for."
       ]
     },
     {
@@ -2961,7 +3020,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3466,7 +3525,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -4488,7 +4547,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5011,7 +5070,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -6057,7 +6116,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6574,7 +6633,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -7620,7 +7679,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8143,7 +8202,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9171,7 +9230,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -9694,7 +9753,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -10722,7 +10781,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11239,7 +11298,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12267,7 +12326,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
