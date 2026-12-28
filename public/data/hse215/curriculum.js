@@ -12274,8 +12274,10 @@ export const CURRICULUM = {
         "points": [
           "فحص PAT يجمع بين المعاينة البصرية والاختبار الكهربائي مع عزل أي سلك تالف فوراً.",
           "إجراء LOTO يلزم كل فني بوضع قفله الشخصي وبطاقته ثم اختبار عدم التشغيل (Try-Start) لتأكيد صفر طاقة.",
-          "التأريض السليم وقاطع RCD بحساسية 30 ملي أمبير يفصلان التيار خلال أجزاء من الثانية لمنع الصعق."
-        ]
+          "التأريض السليم وقاطع RCD بحساسية 30 ملي أمبير يفصلان التيار خلال أجزاء من الثانية لمنع الصعق.",
+          "بعد أي حريق كهربائي أو قوس شرارة، أبقِ اللوحة معزولة ومقفلة لحفظ الأدلة وإصلاح السبب الجذري قبل إعادة التشغيل."
+        ],
+        "activityTip": "في المختبر التفاعلي، طبّق قاعدة قفل واحد لكل فني مع اختبار التشغيل الصفري (Try-Start)، واعزل أي سلك تالف في فحص PAT، وتأكد من عمل قاطع 30 mA RCD."
       },
       "stage1": {
         "goal": "Verify LOTO isolation, PAT readiness, earthing paths, and post-fire restart controls.",
@@ -12364,6 +12366,33 @@ export const CURRICULUM = {
               "Only after root-cause repair proof",
               "Right after opening cabinet doors",
               "Whenever cargo trucks wait outside"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Exposed Drill Copper — Pre-use PAT visual check:",
+            "opts": [
+              "Wrap paper tape around plug",
+              "Tag faulty and quarantine",
+              "Run drill on dry floor"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. LOTO Shift Handover — Shift A ends mid-repair:",
+            "opts": [
+              "Unlock first and leave note",
+              "Cut old lock with bolt tool",
+              "Add Shift B lock before A"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Try-Start Verification — Breaker locked and tagged:",
+            "opts": [
+              "Press start to prove dead",
+              "Touch motor housing lightly",
+              "Start repair without testing"
             ],
             "best": 0
           }
@@ -12513,7 +12542,7 @@ export const CURRICULUM = {
           "Did I protect portable dock tools with earthing and 30 mA RCDs?"
         ],
         "keywords": "LOTO, hasp, Try-Start, PAT, 30 mA RCD, earthing",
-        "modelAnswer": "Before Belt 3 maintenance at King Khalid Cargo Hub, both technicians attach personal padlocks to a multi-lock hasp, bleed stored air, and run a Try-Start check to verify zero energy. Across Zone D charging bays, damaged cables fail PAT inspection and are quarantined at once. Every portable tool runs through earthed sockets protected by 30 mA RCDs.",
+        "modelAnswer": "Before Belt 3 work, both fitters clip personal padlocks onto a hasp, bleed air, and test dead via Try-Start. Zone D quarantines cables failing PAT checks, and tools use earthed sockets with quarterly 30 mA RCD tests.",
         "whyWorks": "Covers multi-person LOTO + Try-Start verification alongside PAT quarantine, earthing, and 30 mA RCD shock defense.",
         "ccq": "Can a supervisor ever remove another technician’s personal LOTO lock just because a break started?",
         "matchers": []
@@ -12635,6 +12664,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Securing the dead circuit and preserving physical evidence enables accurate root-cause repair."
+        },
+        {
+          "id": "L19_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #9",
+          "stem": "Why does sticking masking tape over a wall breaker switch fail LOTO rules?",
+          "options": [
+            "Tape peels and lacks lock",
+            "Tape fades in bright sun",
+            "Breakers reject paper glue",
+            "Tape costs more than locks"
+          ],
+          "ans": 0,
+          "rationale": "Masking tape provides zero physical isolation and can be peeled off or ignored, unlike a personal padlock."
+        },
+        {
+          "id": "L19_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #10",
+          "stem": "Three technicians enter one jammed conveyor together. How many personal LOTO padlocks go on the hasp?",
+          "options": [
+            "One shared team lead lock",
+            "Three locks, one per tech",
+            "Two locks for senior staff",
+            "Zero locks with radio note"
+          ],
+          "ans": 1,
+          "rationale": "Every worker exposed to the hazard must clip their own personal padlock onto the multi-lock hasp."
         }
       ],
       "slideRanges": {
@@ -12662,7 +12719,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "List the 6 LOTO words in order with a partner without peeking at notes.",
         "Explain why masking tape on a breaker never counts as lockout.",
-        "Name one hidden stored-energy hazard inside a warehouse roller conveyor."
+        "Name one hidden stored-energy hazard inside a warehouse roller conveyor.",
+        "How does a 30 mA RCD protect a worker faster than a standard fuse?"
       ],
       "halfSentences": [
         [
@@ -12672,13 +12730,31 @@ export const CURRICULUM = {
         [
           "After a small panel fire",
           "keep power isolated until root faults are tested."
+        ],
+        [
+          "Running a Try-Start check after locking",
+          "proves the right breaker is isolated at zero energy."
+        ],
+        [
+          "If a portable tool shows exposed copper,",
+          "tag it faulty and quarantine it immediately."
+        ],
+        [
+          "Proper earthing of metal conveyor frames",
+          "sends fault current safely to ground and trips power."
+        ],
+        [
+          "Pressing the quarterly RCD test button",
+          "confirms the internal shock-trip spring still works."
         ]
       ],
       "bingoPrompts": [
         "Knows why a try-start check matters",
         "Can explain earthing in simple words",
         "Knows what PAT stands for on plugs",
-        "Can name 1 stored-energy hazard"
+        "Can name 1 stored-energy hazard",
+        "Explained the 1-person, 1-lock, 1-key rule",
+        "Named why quarterly RCD button tests matter"
       ],
       "corridorHub": "King Khalid Airport Cargo Hub",
       "standardNote": "90 min • 27 slides",
