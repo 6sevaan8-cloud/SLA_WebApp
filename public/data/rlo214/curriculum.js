@@ -11545,8 +11545,10 @@ export const CURRICULUM = {
         "points": [
           "CapEx = تكلفة الشراء والتركيب لمرة واحدة.",
           "OpEx = مصاريف التشغيل السنوية (صيانة، كهرباء، رخص برامج).",
-          "فترة الاسترداد = CapEx ÷ صافي التوفير السنوي — يجب أن تكون أقصر من عقد المبنى!"
-        ]
+          "فترة الاسترداد = CapEx ÷ صافي التوفير السنوي — يجب أن تكون أقصر من عقد المبنى!",
+          "استأجر الروبوتات بنظام RaaS الشهري أو ابدأ بتجربة 90 يوماً إذا كان عقد المبنى قصيراً لتفادي مخاطرة الإنفاق الرأسمالي الثابت."
+        ],
+        "activityTip": "في بوابة استثمار المدير المالي والخطوة 3، اطرح تكاليف التشغيل السنوية OpEx أولاً قبل حساب فترة الاسترداد، وتأكد أن الاسترداد أقصر من مدة عقد المستودع."
       },
       "stage1": {
         "blueprintTitle": "L15 Key Lesson Points",
@@ -11651,6 +11653,33 @@ export const CURRICULUM = {
               "Fixed bolted steel cranes",
               "Custom bolted mezzanine",
               "Modular AMR or RaaS"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Hidden 150k OpEx Missing From Quote",
+            "opts": [
+              "Subtract OpEx from gross",
+              "Ignore software license fee",
+              "Double projected labor gain"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Annual ROI on 1.0M CapEx, 300k Net",
+            "opts": [
+              "15% annual ROI",
+              "30% annual ROI",
+              "70% annual ROI"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Fast-Growing Hub Testing 2 AMRs",
+            "opts": [
+              "Buy permanent 10-yr cranes",
+              "Weld full-hall steel racks",
+              "Run 90-day RaaS bot pilot"
             ],
             "best": 2
           }
@@ -11952,6 +11981,18 @@ export const CURRICULUM = {
         {
           "q": "Explain why a 2-yr payback is risky inside a 1-yr lease.",
           "clue": "Suggest 1 safer option."
+        },
+        {
+          "q": "Give 2 examples of upfront CapEx and 2 examples of recurring annual OpEx for a robot fleet.",
+          "clue": "Separate purchase from yearly bills."
+        },
+        {
+          "q": "A vendor quote shows 450k gross savings but leaves out 150k annual software OpEx. What is true net savings?",
+          "clue": "Subtract OpEx before calculating payback."
+        },
+        {
+          "q": "Why might a fast-growing depot pick a 90-day RaaS rental pilot before buying 20 AMRs?",
+          "clue": "Mention upfront CapEx risk and peak scaling."
         }
       ],
       "halfSentences": [
@@ -11962,13 +12003,31 @@ export const CURRICULUM = {
         [
           "Never install permanent bolted cranes...",
           "...when payback exceeds the remaining building lease."
+        ],
+        [
+          "CapEx covers one-time buying and setup...",
+          "...while OpEx covers ongoing yearly running bills."
+        ],
+        [
+          "Annual ROI percentage equals...",
+          "...net annual savings divided by total investment."
+        ],
+        [
+          "Robots-as-a-Service (RaaS) monthly plans...",
+          "...lower upfront CapEx risk during peak growth."
+        ],
+        [
+          "A 90-day two-bot pilot test...",
+          "...proves real floor speed before major spending."
         ]
       ],
       "bingoPrompts": [
         "Define CapEx.",
         "Define OpEx.",
         "Write Payback formula.",
-        "Explain RaaS."
+        "Explain RaaS.",
+        "Calculate 300k ÷ 1M ROI.",
+        "Explain lease-length alignment."
       ]
     },
     {
