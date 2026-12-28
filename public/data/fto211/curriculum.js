@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -3711,8 +3711,10 @@ export const CURRICULUM = {
         "points": [
           "البري: أعلى مرونة من الباب إلى الباب.",
           "الحديدي: ممتاز للكميات الثقيلة والسائبة لمسافات برية طويلة.",
-          "البحري: أرخص تكلفة لكل طن دولياً؛ والجوي: الأسرع والأعلى تكلفة."
-        ]
+          "البحري: أرخص تكلفة لكل طن دولياً؛ والجوي: الأسرع والأعلى تكلفة.",
+          "النقل الجوي هو الأسرع والأكثر أماناً للشحنات العاجلة والخفيفة عالية القيمة رغم تكلفته المرتفعة."
+        ],
+        "activityTip": "قارن وسائل النقل الأربع من حيث السرعة والتكلفة والسعة والمرونة على شحنات سعودية حقيقية."
       },
       "stage1": {
         "blueprintTitle": "L05 Key Lesson Points",
@@ -3799,7 +3801,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Mode Selection Matrix — Jubail Export Case",
-        "brief": "Match 3 Jubail outbound orders to balance Speed, Cost, Capacity, and Flexibility.",
+        "brief": "Solve 6 Jubail outbound mode-selection checks balancing Speed, Cost, Capacity, and Flexibility.",
         "briefMeta": {
           "Hub": "Jubail Ind. City",
           "Orders": "3 Exports",
@@ -3833,9 +3835,36 @@ export const CURRICULUM = {
               "Direct Saudi rail link"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Daily 4°C Yogurt to 20 Riyadh Stores",
+            "opts": [
+              "Door-to-door reefer trucks",
+              "Fixed-track freight trains",
+              "20,000-TEU container ships"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Why Air Fails for Bulk Gravel",
+            "opts": [
+              "Planes hold more than ships",
+              "Air rates beat cargo value",
+              "Airports ban pallet loads"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Non-Urgent Furniture (-40% Budget)",
+            "opts": [
+              "Express air cargo flights",
+              "Dedicated cross-sea vans",
+              "Low-cost ocean containers"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Optimal 3-mode balance: Sea saved ocean freight cost, Air stopped plant shutdown, and Rail cut inland CO2.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Air-freighting 800 tons of pellets blows the budget; sea-freighting a plant-stop sensor loses millions!"
       },
       "liveJigsaw": {
@@ -3867,8 +3896,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "النقل الجوي هو الأسرع عالمياً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why might a Jeddah buyer still choose 25-day sea freight over 2-day air freight?",
+            "stretchAns": "For non-urgent bulky goods, sea freight costs 10 to 15 times less per kilogram and protects retail profit margins."
           },
           {
             "key": "B",
@@ -3888,8 +3917,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "الشحن البحري هو الأرخص لكل كيلوجرام.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "When is paying 10–15× more for air freight actually the cheapest business decision?",
+            "stretchAns": "When a missing critical spare part would shut down a factory and cost millions per day in lost output."
           },
           {
             "key": "C",
@@ -3930,8 +3959,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "السفن تحمل أكبر سعة على الإطلاق.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do sea ships and trains still depend on road trucks to complete most deliveries?",
+            "stretchAns": "Ships and trains stop at ports and rail yards, so trucks handle the final door-to-door last mile to buyer gates."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Customer cuts budget by 40% on a non-urgent furniture order — switch modes!",
@@ -3958,7 +3987,7 @@ export const CURRICULUM = {
           "I added 1 Saudi cargo example per mode."
         ],
         "keywords": "road, rail, sea, air, flexibility, capacity",
-        "modelAnswer": "Road: High flexibility, medium speed. Rail: High land capacity, low flexibility. Sea: Lowest cost & huge capacity, slow speed. Air: Fastest speed, highest cost & low weight limit.",
+        "modelAnswer": "Road gives high door-to-door flexibility for Jeddah retail drops. Rail moves heavy Ma'aden bulk minerals cheaply along fixed tracks. Sea delivers the lowest global cost for containers, while Air gives top speed for urgent server chips.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -4132,6 +4161,18 @@ export const CURRICULUM = {
         {
           "q": "Which mode do you trust most for a 10-million-SAR shipment?",
           "clue": "Explain speed vs. cost vs. safety."
+        },
+        {
+          "q": "Compare Road vs. Rail for moving freight across Saudi Arabia.",
+          "clue": "Mention door-to-door flexibility and CO2."
+        },
+        {
+          "q": "Why do urgent medical parts fly by Air instead of Sea?",
+          "clue": "Compare transit days and downtime cost."
+        },
+        {
+          "q": "Give 1 real cargo example for each of the 4 main modes.",
+          "clue": "Road, Rail, Sea, Air."
         }
       ],
       "halfSentences": [
@@ -4142,13 +4183,31 @@ export const CURRICULUM = {
         [
           "Road freight leads on flexibility...",
           "...for true door-to-door final delivery."
+        ],
+        [
+          "Rail freight moves heavy bulk on land...",
+          "...with lower fuel cost and CO2 per ton-km."
+        ],
+        [
+          "Air freight is the fastest global mode...",
+          "...but costs 10 to 15 times more than sea."
+        ],
+        [
+          "Trains score lower on flexibility...",
+          "...because they only run along fixed tracks."
+        ],
+        [
+          "Ships take 20 to 35 days globally...",
+          "...so they suit non-urgent, high-volume loads."
         ]
       ],
       "bingoPrompts": [
         "Name 1 pro of Air freight.",
         "Name 1 con of Rail freight.",
         "Give 1 Sea freight cargo example.",
-        "Compare Road vs. Rail in 1 line."
+        "Compare Road vs. Rail in 1 line.",
+        "State a typical Air vs. Sea cost gap.",
+        "Name 1 mode for daily dairy drops."
       ]
     },
     {
@@ -4665,7 +4724,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5188,7 +5247,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -6234,7 +6293,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6751,7 +6810,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -7797,7 +7856,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8320,7 +8379,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9348,7 +9407,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -9871,7 +9930,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -10899,7 +10958,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11416,7 +11475,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12444,7 +12503,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
