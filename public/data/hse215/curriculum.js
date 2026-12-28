@@ -11694,8 +11694,10 @@ export const CURRICULUM = {
         "points": [
           "تقليل الحمل الحراري القابل للاشتعال (Fire Load) عبر تنظيم الطبالي والكرتون وإبقاء مسافة آمنة تحت الرشاشات.",
           "يُمنع إقفال مخارج الطوارئ بالسلاسل نهائياً، وتُجهز بمزاليج دفع فورية الإخلاء.",
-          "يتوجه الجميع إلى نقطة التجمع عكس اتجاه الريح (Upwind) مع حصر الأعداد وعدم العودة قبل إعلان الأمان."
-        ]
+          "يتوجه الجميع إلى نقطة التجمع عكس اتجاه الريح (Upwind) مع حصر الأعداد وعدم العودة قبل إعلان الأمان.",
+          "يمسح مشرفو الإخلاء (ERT) الغرف ودورات المياه بسرعة، ثم يسلّمون الدفاع المدني خريطة المواد الخطرة وبيانات أي مفقود."
+        ],
+        "activityTip": "في المختبر التفاعلي، حافظ على مخارج الطوارئ مفتوحة بمزاليج دفع، وخفّض حمل الحريق، ووجّه الجميع لنقطة التجمع عكس اتجاه الريح دون العودة للمبنى."
       },
       "stage1": {
         "goal": "Score fire-load risks and organize fast, safe evacuations with trained ERT wardens.",
@@ -11789,6 +11791,33 @@ export const CURRICULUM = {
               "Walk back inside to search alone",
               "Alert Civil Defense with last zone",
               "Mark all staff present and dismiss"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Padlocked Exit Door 4 — Theft concern on night shift:",
+            "opts": [
+              "Keep padlock and hang spare key",
+              "Weld shut until morning shift",
+              "Fit alarmed panic push-bar now"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Live Charger Panel Fire — Choosing right extinguisher:",
+            "opts": [
+              "Use black-band CO2 unit",
+              "Spray red water jet fast",
+              "Toss open sand bucket"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Saudi Civil Defense Arrives — First ERT handover item:",
+            "opts": [
+              "Share quarterly freight targets",
+              "Hand headcount and hazmat map",
+              "Show monthly shift attendance"
             ],
             "best": 1
           }
@@ -11938,7 +11967,7 @@ export const CURRICULUM = {
           "Did I route crews to an upwind muster point with ERT sweep?"
         ],
         "keywords": "Fire Load, push-bar exit, upwind assembly, ERT, roll-call",
-        "modelAnswer": "Zone D removes every exit padlock today, installing Civil Defense push-bars with local alarms and clearing pallet stacks to cut Fire Load below sprinkler heads. Trained ERT wardens sweep washrooms and guide crews to the upwind North Gate assembly point if lithium smoke drifts south. No worker re-enters until Civil Defense declares All Clear.",
+        "modelAnswer": "Zone D removes every exit padlock, fits alarmed panic push-bars, clears CO2 units, and cuts cardboard Fire Load near hot chargers. ERT sweepers clear washrooms and route staff upwind for 100% badge roll call and Civil Defense handover.",
         "whyWorks": "Eliminates fatal exit locks, lowers combustible fire load, and enforces upwind ERT evacuation discipline.",
         "ccq": "Why must every warehouse designate a secondary upwind assembly point?",
         "matchers": []
@@ -12060,6 +12089,34 @@ export const CURRICULUM = {
           ],
           "ans": 2,
           "rationale": "Yellow wet chemical agents cool and seal hot cooking oils to stop re-ignition."
+        },
+        {
+          "id": "L18_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #9",
+          "stem": "Why must every warehouse designate a secondary outdoor muster point on the opposite side?",
+          "options": [
+            "Stay upwind if wind shifts",
+            "Park extra delivery trucks",
+            "Split day and night crews",
+            "Store spare wooden pallets"
+          ],
+          "ans": 0,
+          "rationale": "If wind blows smoke over the primary muster point, crews safely route to the secondary upwind assembly area."
+        },
+        {
+          "id": "L18_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 10 • CLOs 1.2, 2.1, 2.2 • ROUND #10",
+          "stem": "Why must stacked warehouse cartons stay clear below overhead sprinkler heads?",
+          "options": [
+            "Keep aisle signs brighter",
+            "Let water spray reach fire",
+            "Speed up barcode scanning",
+            "Protect roof light fixtures"
+          ],
+          "ans": 1,
+          "rationale": "Blocking overhead sprinklers prevents the water spray pattern from suppressing a fast-growing warehouse fire."
         }
       ],
       "slideRanges": {
@@ -12087,7 +12144,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Spot one item near your seat that adds fire load and say how to reduce it.",
         "Explain why an upwind muster point beats the closest parking bay.",
-        "Share the single most important detail you hand to Civil Defense."
+        "Share the single most important detail you hand to Civil Defense.",
+        "Why is a black-band CO2 extinguisher used on live electrical panels instead of water?"
       ],
       "halfSentences": [
         [
@@ -12097,13 +12155,31 @@ export const CURRICULUM = {
         [
           "Fire wardens never re-enter smoke",
           "because missing-person rescue belongs to Civil Defense."
+        ],
+        [
+          "Clearing stacked cardboard and shrink-wrap",
+          "cuts combustible Fire Load near hot chargers."
+        ],
+        [
+          "An open upwind muster point shields crews",
+          "from toxic smoke and keeps fire lanes clear."
+        ],
+        [
+          "Electronic visitor and contractor badge logs",
+          "make emergency roll calls fast and complete."
+        ],
+        [
+          "Battery-backed emergency exit lights stay on",
+          "to guide escape paths when grid power fails."
         ]
       ],
       "bingoPrompts": [
         "Knows the exact upwind muster point rule",
         "Can name 2 fire-load fuels in a hub",
         "Knows why padlocking exits is critical",
-        "Can list 2 facts to give Civil Defense"
+        "Can list 2 facts to give Civil Defense",
+        "Named the right extinguisher for live electrical fires",
+        "Explained why secondary upwind muster points matter"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "standardNote": "90 min • 24 slides",
