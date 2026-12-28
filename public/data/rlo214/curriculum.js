@@ -5813,8 +5813,10 @@ export const CURRICULUM = {
         "points": [
           "منطقة السقوط (Drop Zone) مغلقة تماماً أمام المشاة والسيارات.",
           "حد سرعة الرياح يوقف الرفع فوراً لمنع تأرجح الحاوية.",
-          "مراقب واحد فقط (Signalman) يعطي الإشارات للسائق لمنع التضارب."
-        ]
+          "مراقب واحد فقط (Signalman) يعطي الإشارات للسائق لمنع التضارب.",
+          "فحص الحبال الفولاذية والمكابح وأوتاد العاصفة يومياً يمنع انقطاع الكابلات المفاجئ تحت أحمال 40 طناً."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، أوقف الرفع فوراً عند تجاوز حد الرياح وثبّت أوتاد العاصفة، وأبقِ منطقة السقوط خالية تماماً، مع إشارة مراقب واحد فقط وحق الإيقاف الطارئ للجميع."
       },
       "stage1": {
         "blueprintTitle": "L08 Key Lesson Points",
@@ -6007,6 +6009,33 @@ export const CURRICULUM = {
               "Group chat cues for lifts"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Frayed Strands on Hoist Wire Rope",
+            "opts": [
+              "Grease cable and lift on",
+              "Tag out and swap cable",
+              "Cut max lift weight 10%"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Contractor Walks Inside Drop Zone",
+            "opts": [
+              "Honk horn and keep lifting",
+              "Lower box slowly past crew",
+              "Call E-Stop and clear area"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Securing Idle Quay Crane in Gale",
+            "opts": [
+              "Drop rail storm lock pins",
+              "Raise boom over dock road",
+              "Park trolley mid-span open"
+            ],
+            "best": 0
           }
         ],
         "goodOutcome": "Storm pins held safely — zero wind swing crash, zero injured ground crew!",
@@ -6229,7 +6258,7 @@ export const CURRICULUM = {
           "tag": "Unit 4 (pp. 66–75) • CLOs 2.1, 3.1 • ROUND #7",
           "stem": "Before hoisting a 30-ton unit, what must ground crews set up around the drop zone?",
           "options": [
-            "Cones and a warning spotter",
+            "Cones and a yard flagger",
             "Loose wooden ramp boards",
             "Extra empty pallet stacks",
             "Parked driver break vans"
@@ -6259,7 +6288,7 @@ export const CURRICULUM = {
           "options": [
             "Ropes lift extra weight",
             "Steel melts gloves fast",
-            "Hands stay out of danger",
+            "Keep hands clear safely",
             "Ropes lock crane brakes"
           ],
           "ans": 2,
@@ -6306,6 +6335,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner the 1 crane rule that saves the most lives.",
           "clue": "Explain what happens if broken."
+        },
+        {
+          "q": "Explain the rule: \"One Signalman, Universal E-Stop.\"",
+          "clue": "Say who gives lift cues vs. who can call STOP."
+        },
+        {
+          "q": "A coastal gust hits 72 km/h when the crane limit is 65 km/h. What are your 2 immediate steps?",
+          "clue": "Mention pausing lifts and storm lock pins."
+        },
+        {
+          "q": "What should a crew do after spotting frayed strands on a hoist wire rope?",
+          "clue": "Explain why greasing or slowing down is unsafe."
         }
       ],
       "halfSentences": [
@@ -6316,13 +6357,31 @@ export const CURRICULUM = {
         [
           "Never guide swaying steel by hand...",
           "...always stand clear and pull a tagline rope."
+        ],
+        [
+          "When wind gusts cross the safe crane limit...",
+          "...stop all lifts and lower the storm lock pins."
+        ],
+        [
+          "Nobody may walk or drive inside...",
+          "...a barricaded drop zone under a suspended load."
+        ],
+        [
+          "Frayed broken strands on wire rope mean...",
+          "...tag out the crane and replace the cable immediately."
+        ],
+        [
+          "A crane-mounted anemometer measures...",
+          "...live coastal wind speed to warn operators early."
         ]
       ],
       "bingoPrompts": [
         "Define Drop Zone.",
         "Define Tagline.",
         "Explain Wind Limit.",
-        "Explain One Signalman rule."
+        "Explain One Signalman rule.",
+        "Define anemometer.",
+        "State frayed wire rope rule."
       ]
     },
     {
