@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1407,8 +1407,10 @@ export const CURRICULUM = {
         "points": [
           "الشحنة (Freight) تعني البضائع المنقولة لأغراض تجارية.",
           "كل مكون يعمل مع الآخر: شاحنة جيدة بلا طريق ممهد تسبب تأخيراً.",
-          "في السعودية تربط الموانئ والسكك والطرق المصانع بالأسواق."
-        ]
+          "في السعودية تربط الموانئ والسكك والطرق المصانع بالأسواق.",
+          "نقل البضائع يركز على الوزن والحجم وقواعد العناية بالشحنة، وليس على راحة الركاب."
+        ],
+        "activityTip": "ارسم المكونات الخمسة لنظام الشحن على شحنة تمور من جدة إلى الرياض قبل الانتقال للخطوة التالية."
       },
       "stage1": {
         "blueprintTitle": "L01 Key Lesson Points",
@@ -1495,7 +1497,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "First Dispatch Check — Jeddah to Riyadh",
-        "brief": "Move 12 pallets of packaged dates and dry snacks from Jeddah Port to Riyadh Dry Port.",
+        "brief": "Solve 6 Jeddah-to-Riyadh dispatch checks covering the 5 freight system parts.",
         "briefMeta": {
           "Cargo": "Dry Food",
           "Lane": "JED → RYD",
@@ -1506,32 +1508,59 @@ export const CURRICULUM = {
           {
             "label": "1. Freight System Component Priority",
             "opts": [
-              "Dispatch truck first, book slot on arrival",
-              "Book gate slot with paper trip sheets",
-              "Match truck, gate slot, and live GPS"
+              "Dispatch truck first, book at gate",
+              "Book gate slot with paper sheets",
+              "Match truck, gate slot, and GPS"
             ],
             "best": 2
           },
           {
             "label": "2. Cargo Protection Type",
             "opts": [
-              "Sealed palletized general cargo truck",
+              "Sealed palletized general cargo van",
               "Loose bulk cargo inside open tipper",
-              "Open flatbed trailer without tarpaulin"
+              "Open flatbed trailer without tarps"
             ],
             "best": 0
           },
           {
             "label": "3. People & Control Link",
             "opts": [
-              "Use phone check-ins after drop stops",
-              "Assign licensed driver and live TMS",
-              "Track delivery only on signed paper"
+              "Use phone calls after drop stops",
+              "Assign licensed driver and TMS",
+              "Track delivery on signed paper"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Infrastructure Component Example",
+            "opts": [
+              "Highways, ports, and rail tracks",
+              "Reefer trailers and cargo trucks",
+              "TMS dashboards and GPS trackers"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Terminal Gate Booking Rule",
+            "opts": [
+              "Wait outside until guards clear it",
+              "Pre-book Gate 4 slot before launch",
+              "Send trucks without any slot code"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Freight vs. Passenger Focus",
+            "opts": [
+              "Seat comfort and cabin service",
+              "Bus schedules and ticket price",
+              "Cargo weight, volume, and care"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 12 pallets cleared Jeddah Gate on time and reached Riyadh Dry Port with zero damage.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Missing a gate slot, pallet wrap, or live update breaks one of the 5 core freight system components!"
       },
       "liveJigsaw": {
@@ -1563,8 +1592,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الشاحنات والسائقون كانوا جاهزين الساعة 5 صباحاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can a delivery still fail even when all trucks and drivers pass safety checks on time?",
+            "stretchAns": "Vehicles and drivers are only two parts of the system; a missing terminal gate slot or broken IT link still stops the trip."
           },
           {
             "key": "B",
@@ -1584,8 +1613,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "لم يكن هناك حجز مسبق لبوابة 4.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens to fresh Najd Dates when a truck waits 5 hours outside Jeddah Gate 4?",
+            "stretchAns": "Extended heat exposure and idle reefer fuel drain risk spoilage, missed supermarket SLAs, and extra SAR losses."
           },
           {
             "key": "C",
@@ -1626,8 +1655,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "اربط حجز البوابة مع تتبع TMS.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How do pre-booked gate slots and live TMS alerts work together to protect OTIF?",
+            "stretchAns": "Gate bookings eliminate terminal queues while live TMS alerts let buyers and dispatchers react early to any road delay."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Ambient heat hit 42°C outside Gate 4! Re-check cargo safety!",
@@ -1654,7 +1683,7 @@ export const CURRICULUM = {
           "I explained one delay cause in plain English."
         ],
         "keywords": "vehicle, infrastructure, terminal, TMS, delay",
-        "modelAnswer": "A freight system links cargo, vehicles, roads, terminals, and people with IT. If the terminal gate has no booking, the truck waits and the whole delivery arrives late.",
+        "modelAnswer": "A freight system links cargo, vehicles, infrastructure, terminals, and people with TMS controls. If Jeddah Port Gate 4 has no booking slot, the reefer truck waits outside, Najd Dates risk spoiling, and delivery arrives late.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -1828,6 +1857,18 @@ export const CURRICULUM = {
         {
           "q": "Name 1 product you bought this week and guess which freight mode moved it.",
           "clue": "Add 1 Saudi city it probably passed through."
+        },
+        {
+          "q": "Name the 5 principal parts of a freight system from memory.",
+          "clue": "Vehicles, roads, hubs, IT, and people."
+        },
+        {
+          "q": "Share 1 delay that can happen at Jeddah Islamic Port Gate 4.",
+          "clue": "Missing slot or late alert."
+        },
+        {
+          "q": "How does moving freight differ from moving bus passengers?",
+          "clue": "Weight, volume, and cargo care."
         }
       ],
       "halfSentences": [
@@ -1838,13 +1879,31 @@ export const CURRICULUM = {
         [
           "A missing port gate booking...",
           "...can delay the whole shipment for hours."
+        ],
+        [
+          "Freight infrastructure includes...",
+          "...highways, ports, bridges, and rail tracks."
+        ],
+        [
+          "Control systems like TMS and GPS...",
+          "...give live tracking and early delay alerts."
+        ],
+        [
+          "Reliable freight supports Vision 2030...",
+          "...by cutting shop prices and growing exports."
+        ],
+        [
+          "Freight differs from passenger trips...",
+          "...because it focuses on weight, volume, and care."
         ]
       ],
       "bingoPrompts": [
         "Name 2 parts of a freight system.",
         "Give 1 Saudi port name.",
         "Name 1 perishable food product.",
-        "Explain what \"freight\" means in 5 words."
+        "Explain what \"freight\" means in 5 words.",
+        "Give 1 example of freight infrastructure.",
+        "Explain why TMS alerts help buyers."
       ]
     },
     {
@@ -2902,7 +2961,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4429,7 +4488,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5998,7 +6057,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -7561,7 +7620,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -9112,7 +9171,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -10663,7 +10722,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -12208,7 +12267,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
