@@ -3109,8 +3109,10 @@ export const CURRICULUM = {
         "points": [
           "إشعار التحسين (Improvement Notice) يمنح مهلة لتصحيح المخالفة، أما إشعار الإيقاف (Prohibition Notice) فيوقف العمل فوراً لوجود خطر وشيك.",
           "القاعدة الذهبية في السجلات: ما لم يُسجّل بدليل مؤرّخ وموقّع يُعد غير مثبَت أمام المفتش.",
-          "سجلات التدريب والفحوصات والتصاريح والحوادث يجب حفظها بانتظام وتحديثها."
-        ]
+          "سجلات التدريب والفحوصات والتصاريح والحوادث يجب حفظها بانتظام وتحديثها.",
+          "يُمنع تعديل أو تأريخ السجلات بأثر رجعي أو استخدام القلم الرصاص؛ فالدليل الصادق والموثّق بالصور هو أساس الثقة النظامية."
+        ],
+        "activityTip": "عند زيارة مفتش مفاجئة: رافقه بمعدات الوقاية وأجب بصدق، وإذا صدر إشعار إيقاف أوقف العمل الخطر فوراً قبل أي خطوة أخرى."
       },
       "stage1": {
         "blueprintTitle": "L04 Key Ideas Blueprint",
@@ -3178,6 +3180,33 @@ export const CURRICULUM = {
               "Keep signed, dated PDF folders",
               "Save loose notes inside trucks",
               "Rely on supervisor memory only"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Unsigned drill sheet found:",
+            "opts": [
+              "Write last week date now",
+              "Log gap honestly and redo",
+              "Shred the blank form fast"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Unsure of an exact audit date:",
+            "opts": [
+              "Guess a close spring day",
+              "Blame the night shift guy",
+              "Fetch the verified record"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Closing an Improvement Notice:",
+            "opts": [
+              "Add dated photo sign-off",
+              "Send one quick text chat",
+              "Wait for next year visit"
             ],
             "best": 0
           }
@@ -3330,7 +3359,7 @@ export const CURRICULUM = {
           "Are my sentences crisp and easy to scan?"
         ],
         "keywords": "inspection, improvement notice, prohibition notice, records, signed, dated, audit trail",
-        "modelAnswer": "During an inspection, escort the officer safely with PPE and give honest facts. Keep training logs, equipment certificates, and incident records signed, dated, and sorted for fast lookup. An Improvement Notice sets a deadline to fix a gap, while a Prohibition Notice stops unsafe work immediately.",
+        "modelAnswer": "Escort inspectors safely with PPE and give honest facts. Keep training logs, equipment certificates, and incident files signed, dated, and indexed for fast lookup. An Improvement Notice sets a fix deadline, while a Prohibition Notice stops unsafe work immediately.",
         "whyWorks": "It hits conduct, evidence quality, and legal notice types with zero fluff.",
         "ccq": "Which notice stops work immediately when there is serious risk?",
         "matchers": []
@@ -3452,6 +3481,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Retained logs meet legal retention duties and reveal long-term patterns before big losses occur."
+        },
+        {
+          "id": "L04_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #9",
+          "stem": "What should a yard clerk do if a lifting sling shows an expired inspection tag?",
+          "options": [
+            "Use it for light boxes",
+            "Tag out and swap sling",
+            "Tape over the old date",
+            "Wait until next month"
+          ],
+          "ans": 1,
+          "rationale": "Expired lifting gear must be taken out of service immediately and replaced with certified equipment."
+        },
+        {
+          "id": "L04_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 2 • CLOs 1.2, 3.1 • ROUND #10",
+          "stem": "Why is backdating a missed emergency drill log treated as a severe compliance breach?",
+          "options": [
+            "It slows PDF scanning",
+            "It wastes printer ink",
+            "It bends shelf binders",
+            "It forges legal proof"
+          ],
+          "ans": 3,
+          "rationale": "Altering dates falsifies official safety records, breaks the law, and destroys regulatory trust."
         }
       ],
       "slideRanges": {
@@ -3479,7 +3536,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Explain the difference between Improvement and Prohibition notices.",
         "Name 3 records an inspector always asks to see.",
-        "Give one rule for keeping an honest audit trail."
+        "Give one rule for keeping an honest audit trail.",
+        "Say what you should do first when an unannounced inspector arrives."
       ],
       "halfSentences": [
         [
@@ -3489,13 +3547,31 @@ export const CURRICULUM = {
         [
           "Signed and dated logs prove compliance, while",
           "unsigned drafts fail an external audit."
+        ],
+        [
+          "Pencil entries are banned on inspection logs",
+          "because they can be erased or altered later."
+        ],
+        [
+          "Before closing an audit finding,",
+          "teams attach dated photo proof and sign-off."
+        ],
+        [
+          "If you do not know an exact date during audit,",
+          "state honestly you will fetch the verified file."
+        ],
+        [
+          "Digital expiry alerts help hubs renew",
+          "lifting tags and permits before they lapse."
         ]
       ],
       "bingoPrompts": [
         "Can name both enforcement notice types",
         "Knows 3 essential statutory site records",
         "Explained why backdating breaks the law",
-        "Can describe an audit-ready PDF trail"
+        "Can describe an audit-ready PDF trail",
+        "Knows what to issue an inspector at the gate",
+        "Can explain why pencil is banned on logs"
       ]
     },
     {
