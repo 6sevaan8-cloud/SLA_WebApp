@@ -1352,8 +1352,10 @@ export const CURRICULUM = {
         "points": [
           "التكاليف المباشرة ظاهرة (العلاج والتعويض)، بينما التكاليف غير المباشرة أكبر بكثير (توقف الخط، التأخير، التدريب، السمعة).",
           "الإدارة الاستباقية تمنع الحوادث قبل وقوعها بدلاً من انتظار الإصابات لبدء الإصلاح.",
-          "دورة PDCA (خطط، نفّذ، تحقق، حسّن) تنظم عمل السلامة وتضمن التحسين المستمر."
-        ]
+          "دورة PDCA (خطط، نفّذ، تحقق، حسّن) تنظم عمل السلامة وتضمن التحسين المستمر.",
+          "معيار ISO 45001 يمنح المنشآت نظام سلامة معتمداً عالمياً يدعم أهداف رؤية السعودية 2030 ويزيد ثقة العملاء."
+        ],
+        "activityTip": "عند إقناع الإدارة بميزانية السلامة، اعرض التكاليف غير المباشرة (توقف الخط، التأخير، الغرامات) مع دورة PDCA لإثبات العائد المالي."
       },
       "stage1": {
         "blueprintTitle": "L01 Key Ideas Blueprint",
@@ -1446,6 +1448,33 @@ export const CURRICULUM = {
               "Copy a short shift memo",
               "Rely on morning chats",
               "Adopt ISO 45001 rules"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. First near-miss oil leak:",
+            "opts": [
+              "Wait until a worker slips",
+              "Fix leak and find cause",
+              "Post a small floor sign"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Weak guard found in audit:",
+            "opts": [
+              "Fix guard and update SOP",
+              "Wait until yearly review",
+              "Archive old audit report"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Winning global hub tenders:",
+            "opts": [
+              "Cut safety check hours",
+              "Hide minor dock slips",
+              "Keep ISO 45001 active"
             ],
             "best": 2
           }
@@ -1598,7 +1627,7 @@ export const CURRICULUM = {
           "Did I link safety spending to business protection?"
         ],
         "keywords": "proactive, reactive, direct cost, indirect cost, ROI, PDCA, ISO 45001",
-        "modelAnswer": "Proactive barriers prevent injuries before a crash stops our hub. Direct medical bills are small compared with indirect costs like late deliveries, overtime, and lost client trust. We will run the upgrade using PDCA checks to stay aligned with ISO 45001.",
+        "modelAnswer": "Proactive barriers prevent injuries before a crash stops our hub. Direct medical bills are small compared with indirect costs like late deliveries, overtime, and lost trust. We will run the upgrade with PDCA checks aligned to ISO 45001.",
         "whyWorks": "It speaks management's cost language while keeping prevention and PDCA central.",
         "ccq": "Which cost is usually bigger after a major warehouse stop: direct or indirect?",
         "matchers": []
@@ -1720,6 +1749,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Safe hubs avoid costly shutdowns and attract global logistics partners aligned with Vision 2030."
+        },
+        {
+          "id": "L01_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #9",
+          "stem": "Which hidden expense appears below the waterline in the accident cost iceberg?",
+          "options": [
+            "First-aid clinic invoice",
+            "Overtime shift backfill",
+            "Broken rack beam bill",
+            "Ambulance transport fee"
+          ],
+          "ans": 1,
+          "rationale": "Overtime backfill for stopped shifts is an indirect iceberg loss hidden beneath direct clinic and repair bills."
+        },
+        {
+          "id": "L01_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 1 • CLOs 1.1, 1.2 • ROUND #10",
+          "stem": "Which framework gives voluntary global safety guidance without mandatory certification?",
+          "options": [
+            "ILO-OSH 2001 guidelines",
+            "ISO 45001 audited rules",
+            "Local fire exit statutes",
+            "Monthly shift checklists"
+          ],
+          "ans": 0,
+          "rationale": "ILO-OSH 2001 provides flexible global guidance, while ISO 45001 is a formally audited, certifiable standard."
         }
       ],
       "slideRanges": {
@@ -1747,7 +1804,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name 1 direct cost and 1 indirect cost after a dropped pallet.",
         "Give 1 proactive habit you do before starting work.",
-        "Explain PDCA in 4 simple words to a new trainee."
+        "Explain PDCA in 4 simple words to a new trainee.",
+        "Say why ISO 45001 helps win global logistics contracts."
       ],
       "halfSentences": [
         [
@@ -1757,13 +1815,31 @@ export const CURRICULUM = {
         [
           "Reactive teams wait for harm, while",
           "proactive teams stop hazards early."
+        ],
+        [
+          "During the Plan step of PDCA,",
+          "leaders set clear safety rules, goals, and budgets."
+        ],
+        [
+          "During the Check step of PDCA,",
+          "teams audit real work and inspect guard wear."
+        ],
+        [
+          "ISO 45001 helps Saudi hubs",
+          "build certifiable systems trusted by global clients."
+        ],
+        [
+          "Strong Safety ROI proves that",
+          "prevention costs far less than accident downtime."
         ]
       ],
       "bingoPrompts": [
         "Can name one indirect iceberg cost",
         "Knows what the four PDCA letters mean",
         "Can explain why ISO 45001 matters",
-        "Can give one moral reason for safety"
+        "Can give one moral reason for safety",
+        "Can contrast proactive vs reactive HSE",
+        "Can explain Safety ROI in one sentence"
       ]
     },
     {
