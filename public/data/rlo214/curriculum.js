@@ -1872,8 +1872,10 @@ export const CURRICULUM = {
         "points": [
           "الفوائد: دقة أعلى، عمل 24/7، إصابات أقل، واستغلال أفضل للمساحة.",
           "التحديات: رأس مال أولي (CapEx)، وقت توقف عند الأعطال، وتكامل البرامج.",
-          "لا تشتري روبوتات قبل تنظيف خطوات العمل الحالية!"
-        ]
+          "لا تشتري روبوتات قبل تنظيف خطوات العمل الحالية!",
+          "جرّب دائماً منطقة تجريبية صغيرة (1-Zone Pilot) لمدة 4 أسابيع لإثبات السرعة والعائد قبل شراء الأسطول الكامل."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، تحقق دائماً من نظافة البيانات والملصقات وتغطية Wi-Fi أولاً، ثم اختر منطقة تجريبية صغيرة مع خطة صيانة وبديل يدوي عند الأعطال."
       },
       "stage1": {
         "blueprintTitle": "L02 Key Lesson Points",
@@ -1980,6 +1982,33 @@ export const CURRICULUM = {
               "PM plan and manual bypass"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Wi-Fi Dead Zone in Zone C",
+            "opts": [
+              "Ignore weak dock signal",
+              "Slow bots to half speed",
+              "Add redundant Wi-Fi APs"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Cold-Store Night Shift (−25°C)",
+            "opts": [
+              "Run lights-out AS/RS bay",
+              "Add longer manual shifts",
+              "Leave freezer doors open"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Proving ROI to Finance",
+            "opts": [
+              "Guess 5-year cost savings",
+              "Track 4-week pilot output",
+              "Hide IT integration costs"
+            ],
+            "best": 1
           }
         ],
         "goodOutcome": "Smart phased readiness prevented costly chaos and locked reliable 99.7% accuracy!",
@@ -2105,7 +2134,7 @@ export const CURRICULUM = {
           "Recommends Pilot Zone / clean data first."
         ],
         "keywords": "accuracy, CapEx, downtime, Wi-Fi, pilot",
-        "modelAnswer": "Benefits: 99.8% accuracy, 24/7 throughput, fewer injuries. Challenges: high CapEx, Wi-Fi/IT integration, downtime risk. Rule: clean labels and run a 1-zone pilot before scaling.",
+        "modelAnswer": "Warehouse automation delivers 99.8% pick accuracy, 24/7 throughput, and fewer worker injuries. Key challenges include high upfront CapEx, Wi-Fi/IT integration, skill gaps, and downtime risk. Always clean SKU labels, verify 5S, and run a 1-zone pilot first.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -2279,6 +2308,18 @@ export const CURRICULUM = {
         {
           "q": "Which challenge feels hardest in Saudi warehouses: heat/dust, CapEx, or training?",
           "clue": "Suggest 1 smart fix."
+        },
+        {
+          "q": "Why does automating a messy depot make errors faster?",
+          "clue": "Name 1 5S or barcode fix to do first."
+        },
+        {
+          "q": "What 2 numbers would convince a CFO to approve a 1-zone pilot?",
+          "clue": "Compare CapEx cost vs. annual savings or accuracy."
+        },
+        {
+          "q": "What happens when Wi-Fi drops in Zone C if there is no backup?",
+          "clue": "Suggest 1 PM or manual bypass rule."
         }
       ],
       "halfSentences": [
@@ -2289,13 +2330,31 @@ export const CURRICULUM = {
         [
           "A small 1-zone pilot...",
           "...proves real ROI before risking millions."
+        ],
+        [
+          "Lights-out AS/RS cold storage...",
+          "...keeps −25°C throughput steady all night."
+        ],
+        [
+          "Single-point server downtime...",
+          "...can freeze an entire connected AMR fleet."
+        ],
+        [
+          "High upfront CapEx requires...",
+          "...clear payback math and phased spending."
+        ],
+        [
+          "Redundant Wi-Fi access points...",
+          "...prevent sudden robot pauses in back aisles."
         ]
       ],
       "bingoPrompts": [
         "Name 2 robot benefits.",
         "Name 2 robot challenges.",
         "Define CapEx.",
-        "Explain Pilot Zone."
+        "Explain Pilot Zone.",
+        "Name 1 Wi-Fi downtime risk.",
+        "Explain why 5S comes first."
       ]
     },
     {
