@@ -8216,7 +8216,8 @@ export const CURRICULUM = {
           "فصل الأدوار أساسي: مقدم الطلب لا يعتمد تصريحه بنفسه، بل يتحقق منه مسؤول الإصدار ومسؤول المنطقة.",
           "التعارض بين الأعمال المتزامنة (SIMOPS) مثل اللحام قرب تفريغ الوقود يُعد خطراً قاتلاً ويجب فصله زمنياً أو مكانياً.",
           "تُعلق نسخة التصريح الفعّالة في موقع العمل مع شهادات العزل أو فحص الغاز واسم مراقب الحريق."
-        ]
+        ],
+        "activityTip": "في المختبر التفاعلي، افصل دائماً بين مقدم الطلب ومسؤول الإصدار، واربط تصريح العمل بشهادات العزل (LOTO) وفحص الغاز ومراقب الحريق، وامنع تعارض الأعمال المتزامنة (SIMOPS)."
       },
       "stage1": {
         "intro": "At Yanbu Refinery Logistics Yard, one spark near flammable drums can trigger disaster. Permit-to-Work systems add an independent safety lock on top of your Safe System of Work.",
@@ -8279,7 +8280,7 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — Yanbu PTW Desk",
         "tabLabel": "2. HSE Control Room",
-        "brief": "Three urgent work requests just hit the Yanbu Refinery Logistics Yard permit desk during morning turnaround. Choose the safest control for each request.",
+        "brief": "Six urgent work requests just hit the Yanbu Refinery Logistics Yard permit desk during morning turnaround. Choose the safest control for each request.",
         "metricLabel": "Permit Integrity Index",
         "controls": [
           {
@@ -8294,9 +8295,9 @@ export const CURRICULUM = {
           {
             "label": "2. Self-Signed Permit — Foreman tries to issue own PTW:",
             "opts": [
-              "In supervisor email box",
-              "Inside truck door pocket",
-              "At PTW board & worksite"
+              "Stamp form during rush hour",
+              "Allow work on verbal check",
+              "Get independent issuer sign"
             ],
             "best": 2
           },
@@ -8306,6 +8307,33 @@ export const CURRICULUM = {
               "LOTO isolation sheet",
               "Forklift fuel log sheet",
               "Vendor warranty booklet"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Cold Work Scope Change — Crew grabs angle grinder:",
+            "opts": [
+              "Finish cut under cold permit",
+              "Stop and issue hot permit",
+              "Borrow cones from dock aisle"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Active PTW Copy — Where to keep signed permit:",
+            "opts": [
+              "Locked inside HQ desk drawer",
+              "Folded inside truck glovebox",
+              "Posted at live work zone"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Welding Finished — Welder packs tools at 11:00:",
+            "opts": [
+              "Keep Fire Watch 30–60 mins",
+              "Leave bay empty immediately",
+              "Close permit before cooling"
             ],
             "best": 0
           }
@@ -8457,7 +8485,7 @@ export const CURRICULUM = {
           "Did I block incompatible SIMOPS like welding beside solvent transfer?"
         ],
         "keywords": "PTW, Issuing Authority, Hot Work, LOTO, gas test, SIMOPS",
-        "modelAnswer": "At Yanbu Bay 6, an independent Issuing Authority verifies gas tests, LOTO isolation tags, and a dedicated Fire Watch before signing any Hot Work PTW. A welder can never self-approve his own permit. Checking the master SIMOPS board staggers welding away from solvent decanting and fuel unloading.",
+        "modelAnswer": "At Yanbu Bay 6, an independent Issuing Authority verifies gas tests, LOTO tags, and Fire Watch before signing Hot Work PTWs. Performers never self-approve permits. Checking the SIMOPS board separates welding from solvent decanting and fuel unloading.",
         "whyWorks": "Separates the four PTW authorities clearly and prevents catastrophic spark-plus-vapor SIMOPS clashes.",
         "ccq": "Why must the Issuing Authority never be the same person performing the permitted hot work?",
         "matchers": []
@@ -8475,7 +8503,7 @@ export const CURRICULUM = {
           "stem": "Painters open solvent tins ten meters from an approved welding bay. Which hazard emerges?",
           "options": [
             "Routine SOP paperwork",
-            " Ergonomic wrist fatigue",
+            "Ergonomic wrist fatigue",
             "Dangerous SIMOPS clash",
             "Expired PAT plug tag"
           ],
@@ -8579,6 +8607,34 @@ export const CURRICULUM = {
           ],
           "ans": 2,
           "rationale": "Any scope change that introduces ignition risk requires stopping and authorizing a matching Hot Work Permit."
+        },
+        {
+          "id": "L12_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #9",
+          "stem": "Why must every Permit-to-Work list exact start and expiry times?",
+          "options": [
+            "Tie permit to shift checks",
+            "Match canteen lunch breaks",
+            "Track vendor fuel receipts",
+            "Shorten weekly audit logs"
+          ],
+          "ans": 0,
+          "rationale": "Strict start and expiry times ensure permit conditions stay verified for that exact shift rather than running open-ended."
+        },
+        {
+          "id": "L12_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 7 • CLOs 2.1, 2.2 • ROUND #10",
+          "stem": "Which routine low-risk yard job uses a standard SOP instead of a formal PTW?",
+          "options": [
+            "Welding dock bumper steel",
+            "Sweeping dry dock lanes",
+            "Entering fuel sump pits",
+            "Opening live 480V panels"
+          ],
+          "ans": 1,
+          "rationale": "Routine low-risk tasks like sweeping dry lanes follow standard SOPs, while high-risk non-routine jobs require formal PTWs."
         }
       ],
       "slideRanges": {
@@ -8606,7 +8662,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one job that uses a simple SOP and one that needs a PTW.",
         "Why is general maintenance dangerous wording on a permit form?",
-        "Which two warehouse jobs should never happen beside each other?"
+        "Which two warehouse jobs should never happen beside each other?",
+        "Why must a Fire Watch remain at the bay for 30–60 minutes after welding stops?"
       ],
       "halfSentences": [
         [
@@ -8616,13 +8673,31 @@ export const CURRICULUM = {
         [
           "If two tasks create combined hazards,",
           "schedule them separately on the SIMOPS board."
+        ],
+        [
+          "When a Cold Work task needs grinding,",
+          "stop work and apply for a Hot Work PTW."
+        ],
+        [
+          "After welding finishes, the Fire Watch stays",
+          "30 to 60 minutes to spot smoldering sparks."
+        ],
+        [
+          "Before entering a sump pit or 480V panel,",
+          "attach signed gas-test or LOTO certificates."
+        ],
+        [
+          "During live work, the signed PTW copy",
+          "must be displayed right at the work zone."
         ]
       ],
       "bingoPrompts": [
         "Can name 4 tasks that always need a Permit-to-Work",
         "Knows what SIMOPS stands for in yard operations",
         "Can explain the difference between SSoW and PTW",
-        "Has checked a live work board or safety permit"
+        "Has checked a live work board or safety permit",
+        "Explained why 30–60 min post-weld Fire Watch matters",
+        "Spotted a Cold Work turning into Hot Work"
       ],
       "corridorHub": "Yanbu Refinery Logistics Yard",
       "standardNote": "90 min • 28 slides",
