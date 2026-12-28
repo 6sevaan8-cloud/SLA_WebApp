@@ -3229,8 +3229,10 @@ export const CURRICULUM = {
         "points": [
           "الرافعة ذات الثقل الموازن (Counterbalance) للأرصفة والساحات المفتوحة.",
           "رافعة الممرات الضيقة (Reach Truck) للارفف العالية داخل المستودع.",
-          "شاحنة الطبليات الكهربائية لنقل الأحمال على الأرض لمسافات قصيرة."
-        ]
+          "شاحنة الطبليات الكهربائية لنقل الأحمال على الأرض لمسافات قصيرة.",
+          "السيور الناقلة والفرّازات الآلية تنقل آلاف الكراتين المتماثلة يومياً بانسيابية ودون ازدحام رافعات."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، طابق كل معدة مع عرض الممر ونوع الأرضية (خارجية خشنة = Counterbalance، داخلية ضيقة عالية = Reach Truck، نقل أرضي قصير = Pallet Jack، تدفق مستمر = Conveyor)."
       },
       "stage1": {
         "blueprintTitle": "L04 Key Lesson Points",
@@ -3322,7 +3324,7 @@ export const CURRICULUM = {
             "label": "1. Outdoor Container Ramp",
             "opts": [
               "Indoor electric reach truck",
-              "Yard counterbalance forklift",
+              "Yard counterbalance unit",
               "Low-lift hand pallet jack"
             ],
             "best": 1
@@ -3332,7 +3334,7 @@ export const CURRICULUM = {
             "opts": [
               "Wide counterbalance truck",
               "Flatbed yard trailer rig",
-              "Indoor electric reach truck"
+              "Electric reach truck"
             ],
             "best": 2
           },
@@ -3344,6 +3346,33 @@ export const CURRICULUM = {
               "Overhead mobile yard crane"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Moving 1 Pallet 12m on Flat Floor",
+            "opts": [
+              "Tall indoor reach truck",
+              "Heavy yard diesel truck",
+              "Electric low-lift jack"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Picking Loose Cartons at 6m Height",
+            "opts": [
+              "Man-up order picker lift",
+              "Manual floor pallet jack",
+              "Outdoor dock yard tugger"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Aisle Width for Counterbalance Turn",
+            "opts": [
+              "Narrow 2.0m floor lane",
+              "Wide 3.5–4.0m rack bay",
+              "Tight 1.6m hand aisle"
+            ],
+            "best": 1
           }
         ],
         "goodOutcome": "Every zone matched its ideal machine — zero narrow-aisle scrapes and smooth 1,500 box/hr flow!",
@@ -3469,7 +3498,7 @@ export const CURRICULUM = {
           "Shows Counterbalance = wide ramp/outdoor."
         ],
         "keywords": "pallet jack, counterbalance, reach truck, conveyor",
-        "modelAnswer": "Pallet jack: short flat floor moves. Counterbalance: outdoor ramps & heavy loads (wide aisle). Reach truck: smooth indoor high racks (narrow 2.7m aisle). Conveyor: continuous straight carton flow.",
+        "modelAnswer": "Use an electric pallet jack for short flat floor moves, a wide-aisle counterbalance forklift for rough outdoor ramps and heavy docks, a narrow 2.7m indoor reach truck for 10m smooth-floor racks, and fixed conveyors for nonstop carton streams.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -3553,7 +3582,7 @@ export const CURRICULUM = {
           "stem": "Rack uprights keep getting scraped because the aisle is too narrow for:",
           "options": [
             "Walkie low-lift jack",
-            "Wide counterbalance truck",
+            "Wide counterbalance unit",
             "Narrow-aisle reach truck",
             "Compact aisle picker AMR"
           ],
@@ -3608,10 +3637,10 @@ export const CURRICULUM = {
           "tag": "Unit 2 (pp. 30–33) • CLOs 1.1, 2.1 • ROUND #10",
           "stem": "Which automated line splits steady parcels into courier chutes without forklift traffic?",
           "options": [
-            "Manual push-cart lane",
+            "Manual push-cart convoy",
             "Low-lift walkie jack",
             "Diesel yard tugger",
-            "Fixed cross-belt sorter"
+            "Cross-belt parcel line"
           ],
           "ans": 3,
           "rationale": "Fixed conveyors and cross-belt sorters route high-volume cartons nonstop."
@@ -3643,6 +3672,18 @@ export const CURRICULUM = {
         {
           "q": "Describe 1 warehouse zone and let your partner pick the exact machine.",
           "clue": "Give aisle width + indoor/outdoor."
+        },
+        {
+          "q": "Why should an indoor reach truck never drive on wet cracked asphalt?",
+          "clue": "Mention small hard wheels and tip-over risk."
+        },
+        {
+          "q": "When is a simple electric pallet jack smarter than a full forklift?",
+          "clue": "Compare flat floor moves vs. tall rack lifts."
+        },
+        {
+          "q": "Which equipment handles 1,800 identical cartons/hr along a straight path?",
+          "clue": "Explain why fixed rollers beat truck traffic."
         }
       ],
       "halfSentences": [
@@ -3653,13 +3694,31 @@ export const CURRICULUM = {
         [
           "Narrow-aisle Reach Trucks require...",
           "...smooth indoor floors and tight rack layouts."
+        ],
+        [
+          "Electric pallet jacks save money...",
+          "...on short flat moves with zero vertical lift."
+        ],
+        [
+          "Motorized roller conveyors shine...",
+          "...on nonstop straight streams of uniform boxes."
+        ],
+        [
+          "Order pickers safely lift staff...",
+          "...to pick loose individual items from high racks."
+        ],
+        [
+          "Wide 3.5 to 4.0 m aisles prevent...",
+          "...counterbalance trucks from scraping steel uprights."
         ]
       ],
       "bingoPrompts": [
         "Name 1 Counterbalance strength.",
         "Name 1 Reach Truck rule.",
         "When use a Pallet Jack?",
-        "When use a Conveyor?"
+        "When use a Conveyor?",
+        "State Counterbalance aisle width.",
+        "Explain Order Picker use."
       ]
     },
     {
