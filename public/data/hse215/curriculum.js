@@ -5913,8 +5913,10 @@ export const CURRICULUM = {
         "points": [
           "رموز GHS تكشف الخطر فوراً مثل الاشتعال أو التآكل أو السمية أو خطر الصحة المزمن.",
           "صحيفة بيانات السلامة (SDS) تحتوي على 16 قسماً تشمل الإسعافات والتعامل مع الانسكابات والتخزين ووسائل الحماية.",
-          "يُمنع تخزين الأحماض بجوار القلويات أو المواد المؤكسدة، وتوضع العبوات داخل حوض احتواء بسعة 110%."
-        ]
+          "يُمنع تخزين الأحماض بجوار القلويات أو المواد المؤكسدة، وتوضع العبوات داخل حوض احتواء بسعة 110%.",
+          "استبدال المذيب السام بمادة أكثر أماناً (COSHH) يحمي العمال قبل الاعتماد على القفازات والكمامات."
+        ],
+        "activityTip": "في المختبر التفاعلي، اقرأ رمز GHS وحدد قسم SDS المطلوب (4 للإسعاف، 6 للانسكاب، 7 للتخزين، 8 للوقاية) قبل اختيار الإجراء."
       },
       "stage1": {
         "blueprintTitle": "COSHH Checks, GHS Symbols, SDS Sections & Bunding",
@@ -5980,7 +5982,7 @@ export const CURRICULUM = {
       },
       "aiSim": {
         "title": "Jubail Hazmat Receiving & Storage Bay",
-        "brief": "Pick the strongest COSHH and hazmat storage action for three chemical tasks at Jubail Hazmat Depot.",
+        "brief": "Pick the strongest COSHH and hazmat storage action for six chemical tasks at Jubail Hazmat Depot.",
         "baselineLabel": "Current: Mixed drum pallets, unmarked jugs, dry eye-wash line",
         "controls": [
           {
@@ -6007,6 +6009,33 @@ export const CURRICULUM = {
               "Check SDS Section 4 and flush",
               "Wait for the monthly team brief",
               "Ask a driver how it feels first"
+            ],
+            "best": 0
+          },
+          {
+            "label": "4. Paint Thinner Drums — 50 L solvent sits near dock:",
+            "opts": [
+              "Leave beside forklift chargers",
+              "Store in fire-rated cabinet",
+              "Stack under wooden stairwell"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Oxidizer Shipment — Flame-over-circle box arrives:",
+            "opts": [
+              "Park beside diesel fuel drums",
+              "Stack beside solvent paint cans",
+              "Isolate away from fuel sources"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Drum Leak in Bay 5 — 200 L drum drips onto floor:",
+            "opts": [
+              "Use SDS Section 6 spill kit",
+              "Wash fluid into storm floor drain",
+              "Wait until next shift safety check"
             ],
             "best": 0
           }
@@ -6153,7 +6182,7 @@ export const CURRICULUM = {
           "Did I specify 110% secondary containment bund capacity?"
         ],
         "keywords": "COSHH, GHS, SDS, segregation, 110% bund",
-        "modelAnswer": "Bay 5 must segregate corrosive acids away from alkalis and flammables under COSHH rules and clear GHS diamond labels. Keep current 16-section SDS sheets at the rack so crews check Section 8 PPE and Section 6 spill steps fast. Place liquid drums on sealed bunds holding 110% of the largest container.",
+        "modelAnswer": "Separate corrosive acids from alkalis and oxidizers in Bay 5 using clear GHS labels. Keep current SDS sheets ready so crews check Section 4 First Aid and Section 8 PPE fast. Store drums on 110% bund pallets.",
         "whyWorks": "Integrates chemical segregation, GHS/SDS operational sections, and exact 110% secondary containment.",
         "ccq": "Why is alphabetical storage dangerous inside a mixed chemical warehouse?",
         "matchers": []
@@ -6171,9 +6200,9 @@ export const CURRICULUM = {
           "stem": "A worker pours cleaning acid into an unmarked drinking bottle. Which COSHH rule failed?",
           "options": [
             "Secondary GHS labeling",
-            "Forklift speed limit",
-            "Annual noise testing",
-            "Fire drill roll call"
+            "Forklift speed limits",
+            "Annual hearing checks",
+            "Emergency roll calling"
           ],
           "ans": 0,
           "rationale": "Decanted chemicals must carry clear GHS hazard labels and never enter food or drink containers."
@@ -6187,7 +6216,7 @@ export const CURRICULUM = {
             "Section 14 road freight",
             "Section 12 eco impact",
             "Section 9 vapor point",
-            "Section 4 first-aid care"
+            "Section 4 first aid"
           ],
           "ans": 3,
           "rationale": "SDS Section 4 specifies urgent First-Aid Measures, including 15-minute continuous eye-wash flushing."
@@ -6198,8 +6227,8 @@ export const CURRICULUM = {
           "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #3",
           "stem": "Which GHS diamond shows a flame over a circle and warns that a chemical feeds fierce fires?",
           "options": [
-            "Compressed gas bottle",
-            "Acute skull poison",
+            "Compressed gas cylinder",
+            "Acute skull toxicity",
             "Oxidizing agent symbol",
             "Aquatic fish hazard"
           ],
@@ -6213,9 +6242,9 @@ export const CURRICULUM = {
           "stem": "Where should 50 liters of volatile paint thinner sit overnight inside a Riyadh warehouse?",
           "options": [
             "Beside battery chargers",
-            "Ventilated flame cabinet",
+            "Grounded flame cabinet",
             "Under wooden stairwells",
-            "Open sunny dock ramp"
+            "Open outdoor dockyard"
           ],
           "ans": 1,
           "rationale": "Flammable liquids belong inside grounded, fire-rated safety cabinets away from heat and exits."
@@ -6275,6 +6304,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "WEL caps airborne chemical levels to keep workers safe over set shifts."
+        },
+        {
+          "id": "L09_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #9",
+          "stem": "Which GHS symbol warns of long-term lung damage or cancer risk?",
+          "options": [
+            "Health hazard star",
+            "Gas cylinder bottle",
+            "Corrosion acid drop",
+            "Exclamation risk mark"
+          ],
+          "ans": 0,
+          "rationale": "The Health Hazard silhouette warns of serious chronic risks such as asthma, organ damage, or cancer."
+        },
+        {
+          "id": "L09_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 5 • CLOs 1.1, 2.1, 2.2 • ROUND #10",
+          "stem": "Why should warehouses never store chemicals in A-to-Z alphabetical order?",
+          "options": [
+            "Forklift drivers lose rack speed",
+            "Reactive goods share one bay",
+            "Printed drum labels peel faster",
+            "Monthly stock counts take longer"
+          ],
+          "ans": 1,
+          "rationale": "Alphabetical storage can place incompatible chemicals like acids and alkalis next to each other."
         }
       ],
       "slideRanges": {
@@ -6302,7 +6359,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Point to one GHS symbol and tell your partner what it means.",
         "Which SDS section would you flip to first during a chemical spill?",
-        "Explain why bund pallets must hold more than one full drum."
+        "Explain why bund pallets must hold more than one full drum.",
+        "Why is alphabetical chemical storage dangerous inside a logistics warehouse?"
       ],
       "halfSentences": [
         [
@@ -6312,13 +6370,31 @@ export const CURRICULUM = {
         [
           "SDS Section 8 tells supervisors",
           "which gloves, masks, and air limits apply."
+        ],
+        [
+          "The Flame Over Circle symbol warns",
+          "that an oxidizer feeds fierce fires."
+        ],
+        [
+          "SDS Section 4 gives urgent steps",
+          "for eye-wash and first-aid response."
+        ],
+        [
+          "SDS Section 6 tells the crew",
+          "how to contain and clean a spill."
+        ],
+        [
+          "COSHH substitution removes danger by",
+          "replacing toxic solvents with safer cleaners."
         ]
       ],
       "bingoPrompts": [
         "Matched all 5 Risk Band scores right",
         "Named 3 SDS sections by number",
         "Explained the 110% bunding rule",
-        "Spotted why drink bottles ban chemicals"
+        "Spotted why drink bottles ban chemicals",
+        "Explained Flame Over Circle vs Flame",
+        "Spotted the Health Hazard symbol"
       ],
       "corridorHub": "Jubail Hazmat Depot",
       "standardNote": "90 min • 27 slides",
