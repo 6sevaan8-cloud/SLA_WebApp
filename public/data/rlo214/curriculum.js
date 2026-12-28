@@ -7023,8 +7023,10 @@ export const CURRICULUM = {
         "points": [
           "الباركود رخيص لكنه يحتاج رؤية مباشرة وقراءة صندوقاً بصندوق.",
           "RFID يقرأ مئات القطع معاً بدون رؤية مباشرة لكنه أعلى تكلفة.",
-          "دقة المخزون تعني: ما تراه في النظام يطابق تماماً ما على الرف."
-        ]
+          "دقة المخزون تعني: ما تراه في النظام يطابق تماماً ما على الرف.",
+          "الماسحات القابلة للارتداء (الخاتم/المعصم) تُبقي كلتا اليدين حرتين لرفع الكراتين بأمان وتوفر 3 ثوانٍ في كل عملية التقاط."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، استخدم الباركود للسلع الرخيصة الفردية وRFID للطبليات المغلقة عالية القيمة، ولا تتخطَّ أي مسح ضوئي أبداً لمنع المخزون الوهمي."
       },
       "stage1": {
         "blueprintTitle": "L10 Key Lesson Points",
@@ -7217,6 +7219,33 @@ export const CURRICULUM = {
               "Overwrite balance directly"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Scratched Unreadable Barcode on Rush",
+            "opts": [
+              "Skip scan until pack bay",
+              "Verify SKU and reprint",
+              "Guess SKU by carton size"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Ergonomic High-Speed Pick Desk",
+            "opts": [
+              "Heavy wired trigger gun",
+              "Paper clipboard pick sheet",
+              "Hands-free ring scanner"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Cheap 1 SAR Bottled Water SKU",
+            "opts": [
+              "Low-cost printed barcode",
+              "Active battery RFID tag",
+              "Manual handwritten tally"
+            ],
+            "best": 0
           }
         ],
         "goodOutcome": "Live mobile + RFID scanning pushed accuracy to 99.6% and cut phantom stockouts by 90%!",
@@ -7342,7 +7371,7 @@ export const CURRICULUM = {
           "Gives 1 realistic product fit for each."
         ],
         "keywords": "barcode, RFID, accuracy, wearable, WMS, line-of-sight",
-        "modelAnswer": "Barcodes cost pennies and suit cheap single SKUs (water bottles) using 1-by-1 line-of-sight scans. RFID costs more but reads closed bulk pallets in seconds (apparel, pharma, assets).",
+        "modelAnswer": "Printed barcodes cost pennies and fit cheap single items like bottled water using 1-by-1 line-of-sight scans. Pricier RFID tags read closed bulk pallets in seconds for apparel or pharma, lifting live WMS inventory accuracy above 99%.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -7516,6 +7545,18 @@ export const CURRICULUM = {
         {
           "q": "Pick 1 item you own (shoes, laptop, water) and choose Barcode or RFID.",
           "clue": "Give 1 cost/speed reason."
+        },
+        {
+          "q": "A picker sees a scratched barcode during peak rush. What is the exact safe action?",
+          "clue": "Mention why skipping causes phantom stock."
+        },
+        {
+          "q": "Why do ring scanners beat heavy handheld laser guns on a 5,000-pick shift?",
+          "clue": "Name hands-free safety and seconds saved."
+        },
+        {
+          "q": "A bin shows 50 units in WMS but 38 on the shelf. What should happen before shipping?",
+          "clue": "Explain freeze, recount, and trace."
         }
       ],
       "halfSentences": [
@@ -7526,13 +7567,31 @@ export const CURRICULUM = {
         [
           "Skipping even one WMS scan...",
           "...creates costly phantom stock errors."
+        ],
+        [
+          "Wearable ring and wrist scanners...",
+          "...keep both hands free and save 3 seconds per pick."
+        ],
+        [
+          "Handwriting SKUs on paper clipboards...",
+          "...causes 3–5% typo drift inside the WMS."
+        ],
+        [
+          "Low-margin 1 SAR water bottles...",
+          "...fit cheap printed barcodes instead of RFID tags."
+        ],
+        [
+          "Inventory accuracy above 99%...",
+          "...means WMS stock counts match the physical shelf."
         ]
       ],
       "bingoPrompts": [
         "Compare Barcode vs. RFID cost.",
         "Define phantom stock.",
         "Name 1 wearable scanner win.",
-        "Calculate 98/100 accuracy."
+        "Calculate 98/100 accuracy.",
+        "Give 1 dock RFID portal example.",
+        "Explain how to handle a torn barcode."
       ]
     },
     {
