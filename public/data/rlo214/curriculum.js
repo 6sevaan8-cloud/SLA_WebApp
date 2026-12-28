@@ -10895,8 +10895,10 @@ export const CURRICULUM = {
         "points": [
           "المعادن تعكس موجات الراديو وتسبب تداخلاً (Multipath Interference).",
           "السوائل تمتص موجات الراديو فتقلل مدى القراءة.",
-          "الحل: شرائح On-Metal مبطنة، ستائر عزل، وتجربة ميدانية قبل التعميم."
-        ]
+          "الحل: شرائح On-Metal مبطنة، ستائر عزل، وتجربة ميدانية قبل التعميم.",
+          "استخدم هوائيات مزدوجة الجانب على السيور السريعة وسجّل إعدادات الطاقة والزوايا بعد اختبار ميداني على البضائع الحقيقية."
+        ],
+        "activityTip": "في مختبر ضبط الترددات والخطوة 3، استخدم شرائح On-Metal للبراميل المعدنية، وحافة جافة خارجية للسوائل، وخفّض الطاقة مع ستارة عزل لمنع القراءات الشبحية."
       },
       "stage1": {
         "blueprintTitle": "L14 Key Lesson Points",
@@ -11070,7 +11072,7 @@ export const CURRICULUM = {
             "opts": [
               "Thin flat paper sticker",
               "Inside-drum foil label",
-              "On-Metal foam spacer tag"
+              "On-Metal foam spacer"
             ],
             "best": 2
           },
@@ -11087,10 +11089,37 @@ export const CURRICULUM = {
             "label": "3. Cross-Lane Ghost Reads",
             "opts": [
               "Raise power for far tags",
-              "Lower power + shield curtain",
+              "Lower power + RF shield",
               "Move antenna near next door"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Fast Conveyor Missing 12% of Tags",
+            "opts": [
+              "Dual antennas, slower gate",
+              "One antenna, wider spacing",
+              "Faster belt, fewer tags"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Before Buying 40 Mixed-Cargo Portals",
+            "opts": [
+              "Copy dry-depot spec sheet",
+              "Pilot real cargo mix first",
+              "Test empty cardboard boxes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Foil Pallets Stacked Near Antenna",
+            "opts": [
+              "Boost reader RF to 100%",
+              "Ignore foil multipath hits",
+              "Clear foil zone near gate"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Tuned power, On-Metal tags, and RF curtains lifted mixed-dock accuracy from 52% to 99.6%!",
@@ -11216,7 +11245,7 @@ export const CURRICULUM = {
           "Ghost read = tuned power + shielding curtain."
         ],
         "keywords": "metal, liquid, multipath, shield, on-metal, tune",
-        "modelAnswer": "Metal reflects RF (fix: On-Metal spacer tag). Liquid absorbs RF (fix: outer dry flap gap). Ghost reads bleed across lanes (fix: lower RF power + RF shield curtain).",
+        "modelAnswer": "Steel drums reflect radio waves, so attach foam-spacer On-Metal tags. Liquids absorb UHF signals, so place tags on outer dry carton flaps with an air gap. Stop cross-lane ghost reads by lowering RF power and hanging shielding curtains.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -11390,6 +11419,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner 1 item in your bag that could block RFID.",
           "clue": "Suggest 1 tag fix."
+        },
+        {
+          "q": "Why does a dock door at 100% power sometimes read pallets sitting in the lane next door?",
+          "clue": "Name cross-lane ghost reads and RF shielding."
+        },
+        {
+          "q": "Why must a hub test real mixed cargo before ordering 40 RFID dock portals?",
+          "clue": "Mention metal, liquids, and dead spots."
+        },
+        {
+          "q": "A fast conveyor misses 12% of RFID tags on passing cartons. What 2 fixes boost reads?",
+          "clue": "Mention dual-side antennas and belt speed."
         }
       ],
       "halfSentences": [
@@ -11400,13 +11441,31 @@ export const CURRICULUM = {
         [
           "Liquids absorb UHF signals...",
           "...so place tags on outer dry flaps with air gap."
+        ],
+        [
+          "Over-powered dock door readers...",
+          "...cause false ghost reads in neighboring lanes."
+        ],
+        [
+          "Multipath interference happens when...",
+          "...radio waves bounce off steel racks and collide."
+        ],
+        [
+          "Dual-side conveyor portal antennas...",
+          "...catch hidden tags on dense mixed pallets."
+        ],
+        [
+          "A real-cargo pilot site survey...",
+          "...catches dead spots before buying 40 portals."
         ]
       ],
       "bingoPrompts": [
         "Define Multipath.",
         "Explain Metal fix.",
         "Explain Liquid fix.",
-        "Explain Ghost Read fix."
+        "Explain Ghost Read fix.",
+        "Name 1 dual-antenna win.",
+        "Explain why real-cargo pilots matter."
       ]
     },
     {
