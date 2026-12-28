@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -6529,7 +6529,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8269,7 +8269,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -9997,7 +9997,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -11725,7 +11725,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11793,8 +11793,10 @@ export const CURRICULUM = {
         "points": [
           "السكك الحديدية والسفن تنتج انبعاثات أقل بكثير للطن مقارنة بالطائرات.",
           "الرحلات العائدة المحملة (Backhaul) تمنع حرق الوقود على الهواء الفارغ.",
-          "الشاحنات الكهربائية والتغليف القابل لإعادة الاستخدام يدعمان مبادرة السعودية الخضراء."
-        ]
+          "الشاحنات الكهربائية والتغليف القابل لإعادة الاستخدام يدعمان مبادرة السعودية الخضراء.",
+          "حجز المواعيد الرقمي عند بوابات الموانئ يمنع توقف الشاحنات ومحركاتها تعمل لساعات، مما يخفض الانبعاثات والوقود معاً."
+        ],
+        "activityTip": "ابدأ بمكاسب خضراء توفّر المال فوراً: إلغاء الشحن الجوي غير العاجل، تعبئة الرحلات العائدة (Backhaul)، وتقليل توقف المحركات عند البوابات."
       },
       "stage1": {
         "blueprintTitle": "L17 Key Lesson Points",
@@ -11915,9 +11917,36 @@ export const CURRICULUM = {
               "Single use wooden pallet boxes"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Carton Packing Efficiency",
+            "opts": [
+              "Ship wasted air in big cartons",
+              "Pack goods in right-sized box",
+              "Add triple wrap on small boxes"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Night City Drop Noise",
+            "opts": [
+              "Run loud older diesel trucks",
+              "Idle reefers outside shops",
+              "Deploy quiet electric vans"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Green Tender Advantage",
+            "opts": [
+              "Track CO2 per ton-km",
+              "Guess fuel use yearly",
+              "Hide empty truck legs"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "CO2 dropped 34% AND annual fuel cost dropped 21% — green wins for profit AND planet!",
+        "goodOutcome": "6/6 right! CO2 dropped 34% AND annual fuel cost dropped 21% — green wins for profit AND planet!",
         "trapNote": "Green logistics starts with cutting waste (empty miles, idling, air overuse) — saving money right away!"
       },
       "liveJigsaw": {
@@ -11949,8 +11978,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "تحويل الشحنات غير العاجلة من الجو يخفض الانبعاثات والتكلفة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do teams stop non-urgent air orders before buying new trucks?",
+            "stretchAns": "It cuts 80% of CO2 and huge SAR instantly with zero new spending."
           },
           {
             "key": "B",
@@ -11970,8 +11999,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "الرحلات العائدة تقلل الكيلومترات الفارغة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does one paid backhaul help both fuel spend and CO2?",
+            "stretchAns": "It turns empty return miles into paid cargo, halving deadhead fuel and emissions."
           },
           {
             "key": "C",
@@ -12012,8 +12041,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الصناديق القابلة لإعادة الاستخدام تقلل النفايات والتلف.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What extra benefit do reusable crates give besides less waste?",
+            "stretchAns": "Stronger walls protect fresh goods better and reduce box damage on store loops."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Major retail buyer announces +10 bonus points on tenders for CO2 tracking!",
@@ -12096,7 +12125,7 @@ export const CURRICULUM = {
           "stem": "What main waste does digital dock-slot booking cut at busy Jeddah port gates?",
           "options": [
             "Truck idling and queues",
-            "Open-sea bunker burn",
+            "Ocean vessel fuel burn",
             "Border tariff charges",
             "Gross pallet box mass"
           ],
@@ -12124,7 +12153,7 @@ export const CURRICULUM = {
           "stem": "What happens when a grocery distributor swaps single-use cartons for returnable crates?",
           "options": [
             "Slows dock unloading",
-            "Boosts wrap spending",
+            "Raises wrapping spend",
             "Lowers stack limits",
             "Cuts waste and damage"
           ],
@@ -12214,6 +12243,18 @@ export const CURRICULUM = {
         {
           "q": "Name 1 green change your favorite Saudi store could make this year.",
           "clue": "Explain if it saves money too."
+        },
+        {
+          "q": "Why does backhauling an empty truck beat buying offsets first?",
+          "clue": "Compare real diesel burned."
+        },
+        {
+          "q": "Where do electric delivery vans beat diesel trucks in Riyadh?",
+          "clue": "Think about stop-and-go loops and noise."
+        },
+        {
+          "q": "How do digital port gate slots help both drivers and air quality?",
+          "clue": "Think about 90-minute idling queues."
         }
       ],
       "halfSentences": [
@@ -12224,13 +12265,31 @@ export const CURRICULUM = {
         [
           "Electric delivery vans fit best on...",
           "...short stop-and-go city last-mile routes."
+        ],
+        [
+          "Shifting non-urgent cargo off Air to Rail...",
+          "...cuts CO2 emissions and freight bills sharply."
+        ],
+        [
+          "Digital dock-slot booking at port gates...",
+          "...stops diesel engines from idling in queues."
+        ],
+        [
+          "Swapping cardboard boxes for reusable crates...",
+          "...removes daily waste and protects produce better."
+        ],
+        [
+          "Right-sized cartons stop trucks from...",
+          "...hauling wasted empty air on every trip."
         ]
       ],
       "bingoPrompts": [
         "Name the highest-CO2 mode.",
         "Explain a green win that saves SAR.",
         "Name 1 reusable packaging item.",
-        "Define Carbon Footprint."
+        "Define Carbon Footprint.",
+        "Name 1 fix for port gate idling.",
+        "Give 1 example of a backhaul trip."
       ]
     },
     {
@@ -13270,7 +13329,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 27 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
