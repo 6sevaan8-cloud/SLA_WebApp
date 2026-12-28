@@ -4791,8 +4791,10 @@ export const CURRICULUM = {
         "points": [
           "نموذج الدومينو والجبن السويسري يوضحان كيف يؤدي إزالة حاجز واحد أو ثغرة إدارية إلى وقوع الإصابة.",
           "علم الإرجونوميكس يكيف الطاولة والمعدات لجسم العامل لتقليل إصابات الظهر والمعصم والإجهاد المتكرر.",
-          "تقييم TILE يفحص المهمة والعامل والحمل والبيئة لإيجاد مساعدات رفع آمنة قبل وقوع الضرر."
-        ]
+          "تقييم TILE يفحص المهمة والعامل والحمل والبيئة لإيجاد مساعدات رفع آمنة قبل وقوع الضرر.",
+          "تبديل المهام كل ساعتين وتخزين الصناديق الثقيلة على مستوى الخصر يقللان إصابات الظهر والمعصم في المستودعات."
+        ],
+        "activityTip": "ابحث دائماً عن ثغرات النظام الكامنة (الطاولات المنخفضة وضغط السرعة) قبل لوم العامل، واستخدم طاولات الرفع المقصية لتخفيف الحمل."
       },
       "stage1": {
         "blueprintTitle": "Why Incidents Happen & Fit the Job to the Worker",
@@ -4860,6 +4862,33 @@ export const CURRICULUM = {
               "Warn pickers to watch the rollers",
               "Lock checks into shift start signoff",
               "Hire faster seasonal parcel loaders"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. 90-Degree Twisting at Belt:",
+            "opts": [
+              "Add swivel pallet turntable",
+              "Ask pickers to twist slower",
+              "Move boxes farther behind"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Wrist Strain from Tape Sealing:",
+            "opts": [
+              "Use heavier wooden cutters",
+              "Double daily sealing quota",
+              "Fit powered tape dispenser"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Heavy Fast-Moving Stock Height:",
+            "opts": [
+              "Stack heavy boxes on floor",
+              "Store at waist rack level",
+              "Lift heavy cartons overhead"
             ],
             "best": 1
           }
@@ -5006,7 +5035,7 @@ export const CURRICULUM = {
           "Did I assign a supervisor owner and check date?"
         ],
         "keywords": "Domino Theory, Swiss-Cheese, TILE, lift aid, spine load",
-        "modelAnswer": "Zone C suffered back strain because three Swiss-Cheese holes aligned: 32 kg cartons, twisted floor reaches, and rushed picking. Removing one Domino early via scissor-lift tables and waist-high rollers cuts lower-spine load under TILE. The Packing Supervisor will install both aids and audit lifting posture by Thursday.",
+        "modelAnswer": "Zone C saw back strains when three Swiss-Cheese holes aligned: 32 kg cartons, floor twists, and rushed picking. Pulling one Domino via scissor-lift tables and waist-high rollers cuts spine load under TILE. The supervisor installs both aids by Thursday.",
         "whyWorks": "Connects Swiss-Cheese barrier alignment and Domino interruption directly to concrete TILE engineering controls.",
         "ccq": "In TILE, does holding a 25 kg box away from your waist lower or multiply lower-back disc force?",
         "matchers": []
@@ -5128,6 +5157,34 @@ export const CURRICULUM = {
           ],
           "ans": 2,
           "rationale": "Powered dispensers remove repeated wrist snapping and lower grip force."
+        },
+        {
+          "id": "L07_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #9",
+          "stem": "In a TILE check, which letter examines a worker's training, height, and recovery limits?",
+          "options": [
+            "Individual worker traits",
+            "Internal warehouse doors",
+            "Inbound parcel scanning",
+            "Indirect shift overtime"
+          ],
+          "ans": 0,
+          "rationale": "The Individual factor reviews each worker's capability, training, strength, and health limits."
+        },
+        {
+          "id": "L07_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 4 • CLOs 1.1, 2.1, 2.2 • ROUND #10",
+          "stem": "What happens to lower-back disc force when a worker holds a 25 kg box far from the waist?",
+          "options": [
+            "It drops down near zero",
+            "It stays fully constant",
+            "It multiplies back load",
+            "It shifts to wrist skin"
+          ],
+          "ans": 2,
+          "rationale": "Holding heavy loads away from the body acts like a long lever, multiplying force on lower-spine discs."
         }
       ],
       "slideRanges": {
@@ -5155,7 +5212,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one Swiss-Cheese hole you have seen in a busy hub.",
         "Pick one packing table change that saves a worker's back.",
-        "Explain the difference between Task and Environment in TILE."
+        "Explain the difference between Task and Environment in TILE.",
+        "Say why fixing the middle domino beats blaming a worker."
       ],
       "halfSentences": [
         [
@@ -5165,13 +5223,31 @@ export const CURRICULUM = {
         [
           "Good ergonomics fits the workstation",
           "to the body instead of forcing awkward bends."
+        ],
+        [
+          "Storing heavy cartons at waist height",
+          "keeps loads close and prevents deep stooping."
+        ],
+        [
+          "Powered vacuum lifts engineer out",
+          "heavy 35 kg manual bag-lifting strain."
+        ],
+        [
+          "Rotating packing tasks every two hours",
+          "prevents one muscle group from overloading."
+        ],
+        [
+          "A shifting liquid inside a parcel",
+          "changes balance suddenly under TILE Load."
         ]
       ],
       "bingoPrompts": [
         "Can name all 4 letters of TILE",
         "Explained latent vs active failure",
         "Suggested a lift aid for a 35 kg box",
-        "Shared a job rotation idea for Zone C"
+        "Shared a job rotation idea for Zone C",
+        "Knows what breaks the middle domino",
+        "Can explain why waist-high racks help backs"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "standardNote": "90 min • 25 slides",
