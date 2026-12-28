@@ -1915,9 +1915,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 25,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -3643,9 +3643,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 28,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -5365,9 +5365,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -7105,9 +7105,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 20,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -8851,9 +8851,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 28,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -8919,8 +8919,10 @@ export const CURRICULUM = {
         "points": [
           "EXW: أقل مسؤولية على البائع (المشتري يتولى كل شيء من باب المصنع).",
           "FOB/CIF: شروط بحرية فقط؛ CIF يشمل التأمين البحري.",
-          "DDP: أعلى مسؤولية على البائع (يوصّل البضاعة خالصة الجمارك لباب المشتري)."
-        ]
+          "DDP: أعلى مسؤولية على البائع (يوصّل البضاعة خالصة الجمارك لباب المشتري).",
+          "مناطق التجارة الحرة مثل مجلس التعاون الخليجي تخفض الجمارك إلى 0% بشرط وجود شهادة منشأ صحيحة، بينما تفرض الحصص (Quotas) سقفاً للكمية المسموح بدخولها."
+        ],
+        "activityTip": "تذكّر فخ CIF الشهير: البائع يدفع الشحن والتأمين، لكن الخطر ينتقل إلى المشتري على ظهر السفينة في ميناء التصدير، وأضف دائماً اسم المكان بعد كل شرط إنكوتيرمز."
       },
       "stage1": {
         "blueprintTitle": "L12 Key Lesson Points",
@@ -9029,9 +9031,36 @@ export const CURRICULUM = {
               "Valid Certificate of Origin"
             ],
             "best": 2
+          },
+          {
+            "label": "4. CIF Storm Risk Transfer",
+            "opts": [
+              "Shifts at Jeddah import gate",
+              "Shifts on board at origin port",
+              "Shifts at buyer storage dock"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Air Cargo Incoterm Fit",
+            "opts": [
+              "Use FCA for air cargo",
+              "Use FOB for air cargo",
+              "Use CIF for air cargo"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Import Freight Quota Rule",
+            "opts": [
+              "Waives import customs tax",
+              "Sets ocean vessel speed",
+              "Caps max imported units"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "DDP protected the new buyer, named place removed disputes, and Origin proof unlocked legal duty benefits.",
+        "goodOutcome": "6/6 right! DDP protected the new buyer, named place removed disputes, and Origin proof unlocked legal duty benefits.",
         "trapNote": "Remember: FOB and CIF are sea-only, and every Incoterm needs a named place!"
       },
       "liveJigsaw": {
@@ -9063,8 +9092,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "البائع التزم بشرط CIF واشترى التأمين.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Does CIF require the Korean seller to pay Saudi ZATCA import duties at Jeddah?",
+            "stretchAns": "No — under CIF the seller pays ocean freight and basic marine insurance to Jeddah, while the buyer clears import customs and duties."
           },
           {
             "key": "B",
@@ -9084,8 +9113,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "خلط المشتري بين من يدفع التكلفة ومن يتحمل الخطر.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Which Incoterm should the Jeddah buyer have chosen if they wanted seller to carry risk to their door?",
+            "stretchAns": "DDP (Delivered Duty Paid) or DAP (Delivered At Place) keeps transit risk on the seller until arrival at the destination."
           },
           {
             "key": "C",
@@ -9126,8 +9155,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "تُرفع المطالبة عبر بوليصة تأمين CIF.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should a buyer check the CIF insurance certificate BEFORE the ship sails?",
+            "stretchAns": "CIF only mandates minimum marine cover (Clause C), so high-value cargo may need upgraded all-risk coverage."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Free Trade Area rule — intra-GCC cargo cuts duty to 0% ONLY with valid Origin Certificate!",
@@ -9328,6 +9357,18 @@ export const CURRICULUM = {
         {
           "q": "Explain EXW vs. DDP to your partner using 1 factory example.",
           "clue": "Say which side pays import customs."
+        },
+        {
+          "q": "Why does CIF confuse new importers when cargo gets damaged at sea?",
+          "clue": "Separate freight cost payer from transit risk holder."
+        },
+        {
+          "q": "Why is FOB wrong for an urgent air shipment from Frankfurt to Riyadh?",
+          "clue": "Name the waterway rule and give 1 better air term."
+        },
+        {
+          "q": "How do GCC Free Trade Areas and Import Quotas affect landed cost?",
+          "clue": "Mention Certificate of Origin vs. max unit cap."
         }
       ],
       "halfSentences": [
@@ -9338,13 +9379,31 @@ export const CURRICULUM = {
         [
           "Under CIF, risk transfers...",
           "...once cargo is loaded on board at origin port."
+        ],
+        [
+          "Under EXW, the buyer handles...",
+          "...export loading, main freight, and import duties."
+        ],
+        [
+          "FOB and CIF apply only...",
+          "...to ocean and inland waterway shipments."
+        ],
+        [
+          "Inside a Free Trade Area...",
+          "...a Certificate of Origin unlocks zero or lower duty."
+        ],
+        [
+          "Every 3-letter Incoterm needs...",
+          "...an exact named port or delivery place after it."
         ]
       ],
       "bingoPrompts": [
         "Name 2 sea-only Incoterms.",
         "Explain EXW in 5 words.",
         "Explain DDP in 5 words.",
-        "Define a Freight Quota."
+        "Define a Freight Quota.",
+        "Say where CIF risk shifts.",
+        "Name the Free Trade Area paper."
       ]
     },
     {
@@ -10402,9 +10461,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 24,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -11947,9 +12006,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 28 slides",
       "ramadanNote": "60 min • 20 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 29,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
