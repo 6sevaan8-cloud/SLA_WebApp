@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -5365,7 +5365,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -7105,7 +7105,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -8851,7 +8851,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -10579,7 +10579,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -10647,8 +10647,10 @@ export const CURRICULUM = {
         "points": [
           "المخاطر تشمل الطقس، إغلاق الموانئ، تعطل الشاحنات، والسرقة.",
           "تحديد نقاط الفشل الواحدة يتيح تجهيز بدائل سريعة.",
-          "أولوية الحفاظ على حياة الناس والبضاعة الحساسة تأتي قبل الفاتورة."
-        ]
+          "أولوية الحفاظ على حياة الناس والبضاعة الحساسة تأتي قبل الفاتورة.",
+          "تفعيل خطة الطوارئ يتطلب مؤشر إنذار واضحاً (Trigger) ومسؤولاً محدداً وإبلاغ العميل مبكراً خلال مهلة تصعيد قصيرة (مثل 15 دقيقة)."
+        ],
+        "activityTip": "ابْنِ لكل مخاطرة 3 عناصر واضحة: مؤشر التفعيل (Trigger)، والخطة البديلة (Plan B)، والمسؤول المباشر مع أولوية سلامة السائق والسلسلة الباردة."
       },
       "stage1": {
         "blueprintTitle": "L15 Key Lesson Points",
@@ -10757,9 +10759,36 @@ export const CURRICULUM = {
               "Email hospital after arrival"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Eliminating Single Carrier Risk",
+            "opts": [
+              "Book one cheap solo truck",
+              "Cancel backup port plans",
+              "Split across two carriers"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. Plan B Drill Timing",
+            "opts": [
+              "Test backup lanes pre-peak",
+              "Test backup during a strike",
+              "Skip drills to save admin"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Escalation SLA Owner",
+            "opts": [
+              "Wait for driver to decide",
+              "Assign 15-min shift owner",
+              "Send a weekly summary log"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "Zero insulin spoiled, driver stayed safe, and backup city stock kept hospital supply unbroken!",
+        "goodOutcome": "6/6 right! Zero insulin spoiled, driver stayed safe, and backup city stock kept hospital supply unbroken!",
         "trapNote": "Human safety and cold-chain backup power come FIRST in every emergency!"
       },
       "liveJigsaw": {
@@ -10791,8 +10820,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "توقف آمن في الاستراحة حتى يصفو الطريق.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is stopping on the highway shoulder dangerous during a zero-visibility sandstorm?",
+            "stretchAns": "Other drivers cannot see parked trailers on the shoulder; drivers must exit to a dedicated rest area off the active road."
           },
           {
             "key": "B",
@@ -10812,8 +10841,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "البطارية الاحتياطية تحفظ البرودة 7 ساعات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must the driver NEVER open the reefer doors to check insulin boxes during the hold?",
+            "stretchAns": "Opening the doors lets hot desert air rush in and breaks the 2–8°C cold chain in under 5 minutes."
           },
           {
             "key": "C",
@@ -10854,8 +10883,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "تفعيل الخطة البديلة الجوية إذا طال الإغلاق أكثر من 6 ساعات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why wait until hour 6 instead of booking the expensive air shuttle at minute 30?",
+            "stretchAns": "Because the battery holds safely for 7 hours and the hospital has 12 hours of stock, clear triggers avoid wasting air-charter spend."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Storm clears at hour 3.5 — truck resumes safely with 4.2°C unbroken log!",
@@ -10940,7 +10969,7 @@ export const CURRICULUM = {
             "Skip border cargo checks",
             "Cancel main truck leases",
             "Double weekly fuel spend",
-            "Confirm rates and contacts"
+            "Test rates and contacts"
           ],
           "ans": 3,
           "rationale": "Testing Plan B early uncovers missing phone numbers, capacity limits, or surprise fees before a crisis."
@@ -10982,7 +11011,7 @@ export const CURRICULUM = {
             "Internal warehouse theft",
             "Seasonal dust storm haze",
             "Routine truck maintenance",
-            "Geopolitical or regulatory"
+            "Geopolitical / regulatory"
           ],
           "ans": 3,
           "rationale": "Canal closures, port strikes, and sudden border bans fall under geopolitical and regulatory freight risks."
@@ -11056,6 +11085,18 @@ export const CURRICULUM = {
         {
           "q": "Share 1 Plan B you would build for a summer truck breakdown.",
           "clue": "Include driver safety + cargo care."
+        },
+        {
+          "q": "Why should a hospital never depend on 1 lone carrier for insulin?",
+          "clue": "Use the phrase Single Point of Failure."
+        },
+        {
+          "q": "What should happen in the first 15 minutes after a port strike hits?",
+          "clue": "Name the decision owner and buyer update step."
+        },
+        {
+          "q": "Why test backup routes BEFORE peak Ramadan shipping begins?",
+          "clue": "Mention contact numbers, capacity, and surprise fees."
         }
       ],
       "halfSentences": [
@@ -11066,13 +11107,31 @@ export const CURRICULUM = {
         [
           "Avoiding single points of failure...",
           "...keeps vital freight moving during disruptions."
+        ],
+        [
+          "During zero-visibility sandstorms...",
+          "...drivers must exit safely to a rest area."
+        ],
+        [
+          "Opening reefer doors during holds...",
+          "...breaks the cold chain in under five minutes."
+        ],
+        [
+          "Backup diesel depot generators...",
+          "...protect chilled medicine during power outages."
+        ],
+        [
+          "A 15-minute escalation SLA...",
+          "...assigns a clear owner to activate Plan B fast."
         ]
       ],
       "bingoPrompts": [
         "Define Single Point of Failure.",
         "Name 1 weather freight risk.",
         "Give 1 cold-chain backup.",
-        "Say why early notice matters."
+        "Say why early notice matters.",
+        "Name 1 geopolitical freight risk.",
+        "Give 1 escalation SLA example."
       ]
     },
     {
@@ -12124,7 +12183,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 28 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
