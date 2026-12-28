@@ -8888,8 +8888,10 @@ export const CURRICULUM = {
         "points": [
           "AGV: نقل مواد خام وسحب مقطورات على مسارات ثابتة.",
           "AMR: اختيار الطلبات والتعاون المرن مع الموظفين.",
-          "AS/RS: ممتاز للمستودعات المبردة (−25°C) لتقليل تعرض البشر للبرد والطاقة المهدرة."
-        ]
+          "AS/RS: ممتاز للمستودعات المبردة (−25°C) لتقليل تعرض البشر للبرد والطاقة المهدرة.",
+          "استخدم مسارات روبوتية باتجاه واحد وسقف سرعة 1.0 م/ث عند ممرات المشاة مع بوابة فحص ضوئي قبل إدخال الطبليات لنظام AS/RS."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، اختر AS/RS المغلق للتجميد العميق وبطاريات مخصصة للبرد، وطبّق مسارات AMR باتجاه واحد لمنع التوقف المتقابل."
       },
       "stage1": {
         "blueprintTitle": "L11 Key Lesson Points",
@@ -8982,7 +8984,7 @@ export const CURRICULUM = {
             "opts": [
               "Open walk-in manual racks",
               "Reach truck in open bays",
-              "Sealed lights-out AS/RS bay"
+              "Sealed AS/RS freezer bay"
             ],
             "best": 2
           },
@@ -8998,11 +9000,38 @@ export const CURRICULUM = {
           {
             "label": "3. Shared Dock Robot Speed",
             "opts": [
-              "1.0 m/s one-way dock lanes",
+              "1.0 m/s one-way lane cap",
               "2.5 m/s during peak hours",
               "Tighter LiDAR stop zones"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Two AMRs Stuck in Narrow Aisle 6",
+            "opts": [
+              "Set one-way AMR routing",
+              "Raise fleet speed limit",
+              "Disable LiDAR stop field"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Leaning Carton Approaching AS/RS",
+            "opts": [
+              "Speed up intake conveyor",
+              "Use optical profile gate",
+              "Push carton in by hand"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Heavy 4-Ton Fixed Plant Towing",
+            "opts": [
+              "Small shared-aisle AMR",
+              "Overhead barcode drone",
+              "Fixed-path tugger AGV"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "AS/RS cut energy bills 35%, stopped cold injuries, and kept high accuracy 24/7!",
@@ -9128,7 +9157,7 @@ export const CURRICULUM = {
           "Includes 1 safety or traffic rule."
         ],
         "keywords": "AGV, AMR, AS/RS, cold storage, one-way lane",
-        "modelAnswer": "AGV: heavy fixed towing on tracks. AMR: flexible shared-aisle picking with LiDAR (use one-way narrow lanes). AS/RS: dense −25°C lights-out vaults saving energy (check pallet overhang first).",
+        "modelAnswer": "Tugger AGVs tow heavy factory loads along fixed tracks. LiDAR AMRs share shifting picking aisles safely using one-way lanes and 1.0 m/s crossing caps. Sealed lights-out AS/RS vaults protect −25°C food hubs after inbound profile-gate checks.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -9212,7 +9241,7 @@ export const CURRICULUM = {
           "stem": "What is the main worker benefit of goods-to-person pods in e-commerce?",
           "options": [
             "Removes barcode scan checks",
-            "Cuts worker walking distance",
+            "Cuts daily worker walking",
             "Adds heavy manual lifting",
             "Raises aisle traffic speed"
           ],
@@ -9302,6 +9331,18 @@ export const CURRICULUM = {
         {
           "q": "Which system would you install first in a frozen food hub? Why?",
           "clue": "Mention energy OR worker cold safety."
+        },
+        {
+          "q": "Two AMRs meet nose-to-nose in a narrow aisle and stall. How do you fix it in software?",
+          "clue": "Name one-way routing or traffic rules."
+        },
+        {
+          "q": "Why must an inbound optical profile gate check every pallet before it enters an AS/RS bay?",
+          "clue": "Explain leaning carton jam risk 20 m up."
+        },
+        {
+          "q": "Why do standard robot batteries fail faster inside a −25°C freezer warehouse?",
+          "clue": "Mention cold-rated packs and warm charge bays."
         }
       ],
       "halfSentences": [
@@ -9312,13 +9353,31 @@ export const CURRICULUM = {
         [
           "Inbound optical profile gates stop...",
           "...leaning pallets from jamming tall AS/RS aisles."
+        ],
+        [
+          "Fixed-path tugger AGVs shine...",
+          "...when towing heavy 4-ton loads on repeatable loops."
+        ],
+        [
+          "One-way AMR routing lanes...",
+          "...prevent nose-to-nose deadlocks in narrow aisles."
+        ],
+        [
+          "Cold-rated batteries and warm bays...",
+          "...restore full shift runtime inside −25°C hubs."
+        ],
+        [
+          "Goods-to-person mobile shelf pods...",
+          "...slash daily picker walking from 14 km to 1 km."
         ]
       ],
       "bingoPrompts": [
         "Name 1 AGV use case.",
         "Name 1 AS/RS cold win.",
         "Fix AMR deadlock.",
-        "Explain profile gate."
+        "Explain profile gate.",
+        "Name 1 cold-battery fix.",
+        "Explain 1.0 m/s crossing cap."
       ]
     },
     {
