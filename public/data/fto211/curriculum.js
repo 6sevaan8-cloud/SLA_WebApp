@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3643,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -4783,7 +4783,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5365,7 +5365,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -5433,8 +5433,10 @@ export const CURRICULUM = {
         "points": [
           "يحقق وفورات ضخمة في إيجار المستودع وتكلفة التخزين.",
           "ممتاز للبضائع السريعة والطازجة مثل الألبان والخضار والطرود.",
-          "يحتاج تنسيقاً دقيقاً ومعلومات باركود مسبقة بين الوصول والمغادرة."
-        ]
+          "يحتاج تنسيقاً دقيقاً ومعلومات باركود مسبقة بين الوصول والمغادرة.",
+          "السلع البطيئة أو الموسمية التي تحتاج تخزيناً لشهور تناسب المستودعات التقليدية بالرفوف لا التحميل المباشر."
+        ],
+        "activityTip": "ارسم مسارين (التخزين التقليدي مقابل التحميل المباشر) واذكر مثالاً سعودياً مناسباً لكل مسار."
       },
       "stage1": {
         "blueprintTitle": "L08 Key Lesson Points",
@@ -5527,7 +5529,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Fast-Flow Hub Transfer — Riyadh Cross-Dock",
-        "brief": "Move 12 inbound dairy trailers into 24 city store vans in under 3 hours with zero cold storage.",
+        "brief": "Solve 6 Riyadh cross-dock checks covering ASN labels, direct floor lanes, ETAs, and cargo fit.",
         "briefMeta": {
           "Inbound": "12 Trailers",
           "Outbound": "24 Vans",
@@ -5561,9 +5563,36 @@ export const CURRICULUM = {
               "Dispatch vans early with partial stock"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Best Cargo Fit for Cross-Dock",
+            "opts": [
+              "Daily fresh milk and city parcels",
+              "Off-season coats held six months",
+              "Slow antique dining furniture sets"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Unlabeled Pallets + ASN Ready",
+            "opts": [
+              "Open every carton by hand slowly",
+              "Print ASN tags at Gate 2",
+              "Ship unlabeled pallets to stores"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Biggest Cost Saved by Cross-Dock",
+            "opts": [
+              "Highway fuel and border duty fees",
+              "Ocean freight and port crane tolls",
+              "Storage rent and put-away labor"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "All 24 store vans rolled out in 2h 15m with zero rack put-away cost and fresh 4°C milk!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Cross-docking needs pre-labels, direct floor lanes, and synchronized ETA timing!"
       },
       "liveJigsaw": {
@@ -5595,8 +5624,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "تأخير بسبب غياب الملصقات والباركود.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does even one unlabeled inbound truck stall an entire cross-dock wave?",
+            "stretchAns": "Without barcode store labels, staff must open cartons manually, adding hours of delay to tightly timed outbound departures."
           },
           {
             "key": "B",
@@ -5616,8 +5645,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "تأخر الشاحنات قد يسبب رفض الطلبات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can a 2-hour cross-dock delay cause supermarkets to reject an entire fresh dairy shipment?",
+            "stretchAns": "Stores enforce strict morning receiving windows and cold-chain freshness limits, leaving no buffer for late arrivals."
           },
           {
             "key": "C",
@@ -5658,8 +5687,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "اطبع الملصقات وشغّل الألبان الطازجة أولاً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should the hub manager clear fresh milk first and hold dry pasta for Wave 2?",
+            "stretchAns": "Fresh milk spoils quickly and has strict morning shelf windows, whereas dry pasta tolerates a short Wave 2 delay safely."
           }
         ],
         "twist": "⚡ LIVE UPDATE: One outbound van AC breaks — swap to standby van #25 in Bay 3!",
@@ -5686,7 +5715,7 @@ export const CURRICULUM = {
           "I gave 1 good rack storage product (e.g., seasonal stock)."
         ],
         "keywords": "cross-docking, inbound, outbound, ASN, storage",
-        "modelAnswer": "Traditional warehouses store seasonal goods in racks for weeks. Cross-docking moves fast goods like milk or parcels straight from inbound to outbound trucks in hours, saving space and cost.",
+        "modelAnswer": "Traditional warehouses store slow seasonal goods like winter coats in racks for months. Cross-docking moves fast goods like fresh milk or parcels straight from inbound to outbound trucks in hours, saving storage rent and put-away labor.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -5860,6 +5889,18 @@ export const CURRICULUM = {
         {
           "q": "Name 1 Saudi business that benefits hugely from cross-docking.",
           "clue": "Tell your partner why (speed or freshness)."
+        },
+        {
+          "q": "Compare traditional racked storage with high-speed cross-docking.",
+          "clue": "Storage time and labor cost."
+        },
+        {
+          "q": "Why are ASN barcode labels mandatory before inbound trucks arrive?",
+          "clue": "Prevent slow manual sorting."
+        },
+        {
+          "q": "What happens if an inbound cross-dock truck runs 3 hours late?",
+          "clue": "Mention waiting outbound vans."
         }
       ],
       "halfSentences": [
@@ -5870,13 +5911,31 @@ export const CURRICULUM = {
         [
           "Without pre-labeled ASN barcodes...",
           "...cross-dock sorting stalls rapidly."
+        ],
+        [
+          "Skipping long-term rack storage cuts...",
+          "...warehouse rent and double put-away labor."
+        ],
+        [
+          "Fast-moving fresh milk and parcels...",
+          "...are ideal fits for cross-dock hubs."
+        ],
+        [
+          "Slow seasonal coats held six months...",
+          "...belong in normal racking, not cross-docking."
+        ],
+        [
+          "If an inbound trailer is running late...",
+          "...share live ETA and shift the outbound slot."
         ]
       ],
       "bingoPrompts": [
         "Define cross-docking in 1 line.",
         "Name 1 good cross-dock cargo.",
         "Name 1 poor cross-dock cargo.",
-        "Say what ASN stands for."
+        "Say what ASN stands for.",
+        "Name 1 cost saved by cross-docking.",
+        "Explain 1 late-arrival risk."
       ]
     },
     {
@@ -6411,7 +6470,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6928,7 +6987,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -7974,7 +8033,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8497,7 +8556,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9525,7 +9584,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -10048,7 +10107,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -11076,7 +11135,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11593,7 +11652,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12621,7 +12680,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 27 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
