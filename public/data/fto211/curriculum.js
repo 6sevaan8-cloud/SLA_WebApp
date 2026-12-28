@@ -2497,9 +2497,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 27,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -4219,9 +4219,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 26,
       "era": 1,
       "eraTitle": "Part 1: Modes, Market & Planning",
@@ -5947,9 +5947,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 24,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -7687,9 +7687,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 22,
       "era": 2,
       "eraTitle": "Part 2: Tracking, Customs & Incoterms",
@@ -9415,9 +9415,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 25,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -9483,8 +9483,10 @@ export const CURRICULUM = {
         "points": [
           "التكاليف الثابتة تُدفع حتى لو وقفت الشاحنة في المرآب.",
           "التكاليف المتغيرة ترتفع مع كل كيلومتر إضافي.",
-          "الوزن الحجمي يُستخدم للشحنات الخفيفة الكبيرة لمنع خسارة مساحة المركبة."
-        ]
+          "الوزن الحجمي يُستخدم للشحنات الخفيفة الكبيرة لمنع خسارة مساحة المركبة.",
+          "لا تنسَ التكاليف الخفية مثل غرامات الانتظار (Detention) ووقود العودة الفارغة وتغليف الطبالي لأنها تأكل هامش الربح بصمت."
+        ],
+        "activityTip": "احسب دائماً التكلفة الثابتة + التكلفة المتغيرة + التكاليف الخفية، وقارن الوزن الفعلي بالوزن الحجمي واعتمد الأكبر قبل إرسال السعر."
       },
       "stage1": {
         "blueprintTitle": "L13 Key Lesson Points",
@@ -9611,9 +9613,36 @@ export const CURRICULUM = {
               "Cut driver overtime on longer runs"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Receiver Unload Delays",
+            "opts": [
+              "Add detention fee clause",
+              "Absorb three hours free",
+              "Hide wait time from bills"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Empty Return Miles",
+            "opts": [
+              "Skip return diesel in quote",
+              "Bill outbound distance only",
+              "Price round-trip fuel cost"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Fixed vs. Variable Check",
+            "opts": [
+              "Count fuel as a fixed cost",
+              "Count lease as a fixed cost",
+              "Count tolls as a fixed cost"
+            ],
+            "best": 1
           }
         ],
-        "goodOutcome": "Accurate full-costing, volumetric billing, and higher truck utilization restored Jeddah Swift profit!",
+        "goodOutcome": "6/6 right! Accurate full-costing, volumetric billing, and higher truck utilization restored Jeddah Swift profit!",
         "trapNote": "Forgetting return fuel, idle waits, or volumetric space silently drains freight profits!"
       },
       "liveJigsaw": {
@@ -9645,8 +9674,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الإيجار والتأمين تكلفة ثابتة.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why must a carrier still charge the 1,000 SAR fixed share even if the truck was already leased?",
+            "stretchAns": "Every operating day must recover its share of lease, insurance, and permits or the fleet loses money over the full month."
           },
           {
             "key": "B",
@@ -9666,8 +9695,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الوقود والإطارات تكلفة متغيرة 1900 ريال.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens to the 1,900 SAR variable cost if the truck returns 950 km empty with no backhaul?",
+            "stretchAns": "Empty return fuel and tire wear add another major variable expense that wipes out profit unless priced in or covered by a backhaul."
           },
           {
             "key": "C",
@@ -9708,14 +9737,14 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التسعير القديم أقل من التكلفة الحقيقية بـ 800 ريال.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What hidden fee protects Jeddah Swift if the Riyadh warehouse makes the driver wait 3 hours?",
+            "stretchAns": "A Detention Fee clause bills the receiver for extra idle trailer and driver time past the free unloading window."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Customer keeps waiting 3 hrs to unload — add a Detention Fee clause!",
         "decisions": [
           "Keep 2,100 SAR flat for volume.",
-          "Include fixed, return, wait, cube.",
+          "Count fixed, return, wait, cube.",
           "Raise fuel only, skip lease cost."
         ],
         "bestDecision": 1
@@ -9736,7 +9765,7 @@ export const CURRICULUM = {
           "Correct total = 2,000 SAR."
         ],
         "keywords": "fixed, variable, volumetric, fuel, break-even",
-        "modelAnswer": "Fixed: lease, insurance, road permit. Variable: fuel, tires, tolls. Total trip cost = 800 + (400 × 3) = 2,000 SAR before adding profit margin.",
+        "modelAnswer": "Fixed costs include truck lease, insurance, and road permits even when parked. Variable costs include diesel fuel, tires, and highway tolls per kilometer. Total trip cost equals 800 + (400 × 3) = 2,000 SAR before adding margin.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -9910,6 +9939,18 @@ export const CURRICULUM = {
         {
           "q": "Tell your partner 1 hidden freight cost beginners always forget.",
           "clue": "Say how to protect the quote."
+        },
+        {
+          "q": "Why do airlines bill volumetric weight instead of scale weight for light foam boxes?",
+          "clue": "Explain how bulky cargo consumes limited aircraft hold space."
+        },
+        {
+          "q": "How does doubling paid trips per month lower fixed cost per load?",
+          "clue": "Divide the unchanged monthly lease across more deliveries."
+        },
+        {
+          "q": "When should a carrier add a Detention Fee clause to a contract?",
+          "clue": "Give 1 warehouse unloading-delay example in Saudi Arabia."
         }
       ],
       "halfSentences": [
@@ -9920,13 +9961,31 @@ export const CURRICULUM = {
         [
           "For bulky light cargo, carriers charge...",
           "...the higher volumetric weight instead of actual kg."
+        ],
+        [
+          "Variable costs climb higher...",
+          "...with every extra kilometer of fuel and tolls."
+        ],
+        [
+          "Running more paid trips per month...",
+          "...spreads fixed truck lease costs across more loads."
+        ],
+        [
+          "A Detention Fee protects carriers...",
+          "...when buyers delay unloading past free hours."
+        ],
+        [
+          "Forgetting empty return diesel fuel...",
+          "...silently drains freight profit on round trips."
         ]
       ],
       "bingoPrompts": [
         "Name 2 fixed costs.",
         "Name 2 variable costs.",
         "Explain volumetric weight.",
-        "Define detention fee."
+        "Define detention fee.",
+        "Name 1 hidden trip cost.",
+        "Explain fixed cost per trip."
       ]
     },
     {
@@ -10966,9 +11025,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 26,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
@@ -12529,9 +12588,9 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 22 slides",
-      "isRamadanDefault": true,
+      "isRamadanDefault": false,
       "slideCount": 24,
       "era": 3,
       "eraTitle": "Part 3: Cost, Risk & Future Freight",
