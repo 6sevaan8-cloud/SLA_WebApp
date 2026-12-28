@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -4219,7 +4219,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -5947,7 +5947,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -6015,8 +6015,10 @@ export const CURRICULUM = {
         "points": [
           "GPS يعطي الموقع والسرعة ودرجة حرارة المبرد لحظة بلحظة.",
           "TMS يوحد الحجز وتوجيه المسار ومراقبة الأسعار والفواتير.",
-          "إدارة الأسطول تتابع الصيانة الوقائية والوقود وسلامة السائقين."
-        ]
+          "إدارة الأسطول تتابع الصيانة الوقائية والوقود وسلامة السائقين.",
+          "متابعة الرحلات الطويلة (Line Haul) بتحديثات ETA تحافظ على جاهزية أرصفة الاستلام وتدعم هدف OTD."
+        ],
+        "activityTip": "استخدم تتبع GPS للكشف الفوري، وTMS للتخطيط والفواتير، والصيانة الوقائية لمنع الأعطال قبل انطلاق الرحلة."
       },
       "stage1": {
         "blueprintTitle": "L09 Key Lesson Points",
@@ -6143,9 +6145,36 @@ export const CURRICULUM = {
               "Inspect tires during annual renewal"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Empty Miles Reduction",
+            "opts": [
+              "Leave return trailers empty daily",
+              "Book backhaul loads via TMS app",
+              "Park idle trucks at highway stops"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Long Line-Haul ETA",
+            "opts": [
+              "Call buyers only after late drop",
+              "Hide transit delays from dock team",
+              "Send live ETA alerts before arrival"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Fleet Fuel Control",
+            "opts": [
+              "Track L/100 km and idle time",
+              "Ignore diesel spikes each week",
+              "Guess fuel cost without meters"
+            ],
+            "best": 0
           }
         ],
-        "goodOutcome": "Live GPS cut emergency delays, TMS stopped billing leaks, and preventive service raised fleet uptime to 96%!",
+        "goodOutcome": "6/6 right! Live GPS cut delays, TMS stopped billing leaks, and preventive service raised fleet uptime to 96%!",
         "trapNote": "Calling drivers while they drive is unsafe — GPS + TMS automates live visibility!"
       },
       "liveJigsaw": {
@@ -6171,14 +6200,14 @@ export const CURRICULUM = {
             "spokenStarter": "Truck #14 stopped near Taif and temp hit 8°C.",
             "verifyPrompt": "Sensor alert?",
             "verifyOptions": [
-              "Fuel level at 45%",
+              "Fuel gauge reads 45%",
               "Temp rising to 8°C",
-              "Tire pressure low"
+              "Tire pressure at 30%"
             ],
             "verifyAns": 1,
             "arHint": "الحساس ينبّه لارتفاع الحرارة إلى 8 درجات.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why is live GPS better than calling the driver every 2 hours?",
+            "stretchAns": "Live GPS detects an unscheduled stop or 8°C temp jump immediately without distracting the driver on the highway."
           },
           {
             "key": "B",
@@ -6198,8 +6227,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الشاحنة 21 الفارغة على بعد 25 كم.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "How does TMS help dispatchers find Truck #21 so fast?",
+            "stretchAns": "TMS shows every active and empty fleet truck on one live screen so dispatchers spot nearby rescue capacity in seconds."
           },
           {
             "key": "C",
@@ -6240,8 +6269,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "انقل الشحنة للشاحنة 21 وأبلغ المشتري فوراً.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why tell the buyer early when Truck #21 can still save the load?",
+            "stretchAns": "An early +45 min ETA update lets the receiving dock keep staff ready and protects customer trust even during an incident."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Buyer demands temperature proof log upon arrival — TMS exports PDF instantly!",
@@ -6268,7 +6297,7 @@ export const CURRICULUM = {
           "I included 1 KPI number (e.g. OTD % or L/100 km)."
         ],
         "keywords": "GPS, TMS, maintenance, ETA, OTD, fleet",
-        "modelAnswer": "GPS spots route stops and reefer temp jumps live. TMS plans loads, tracks ETA, and stops billing errors. Preventive maintenance prevents highway breakdowns before trips start.",
+        "modelAnswer": "GPS spots unscheduled route stops and reefer temp spikes live. TMS plans loads, tracks ETA, and stops billing errors. Preventive maintenance fixes wear before highway breakdowns hit, helping Arabian Sands keep 90% OTD every week.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -6442,6 +6471,18 @@ export const CURRICULUM = {
         {
           "q": "Which alert should wake a night dispatcher immediately?",
           "clue": "Explain the cost if ignored for 1 hour."
+        },
+        {
+          "q": "Why should a fleet replace paper logbooks with a cloud TMS?",
+          "clue": "Name 1 billing or load-planning error it stops."
+        },
+        {
+          "q": "How can backhaul loads cut empty miles below 20%?",
+          "clue": "Give 1 Saudi intercity lane example."
+        },
+        {
+          "q": "Which preventive check stops the worst highway breakdown?",
+          "clue": "Say how often your fleet should inspect it."
         }
       ],
       "halfSentences": [
@@ -6452,13 +6493,31 @@ export const CURRICULUM = {
         [
           "Preventive fleet maintenance stops...",
           "...expensive highway breakdowns before trips start."
+        ],
+        [
+          "A cloud TMS platform helps...",
+          "...plan loads, pick carriers, and audit bills."
+        ],
+        [
+          "Long line-haul trips need...",
+          "...live ETA updates so docks stay ready."
+        ],
+        [
+          "Booking backhaul loads cuts...",
+          "...empty return miles and wasted diesel cost."
+        ],
+        [
+          "Tracking OTD and L/100 km shows...",
+          "...whether the fleet meets schedule and fuel goals."
         ]
       ],
       "bingoPrompts": [
         "Define TMS in 1 line.",
         "Give 1 fleet KPI formula.",
         "Name 1 GPS sensor benefit.",
-        "Explain \"line haul\"."
+        "Explain \"line haul\".",
+        "Name 1 way to cut empty miles.",
+        "Give 1 preventive maintenance check."
       ]
     },
     {
@@ -7510,7 +7569,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
@@ -9061,7 +9120,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -10612,7 +10671,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -12175,7 +12234,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
