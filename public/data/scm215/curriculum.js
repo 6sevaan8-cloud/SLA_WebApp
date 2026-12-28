@@ -10221,7 +10221,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 8 (pp. 100–106) • CLOs 2.1, 2.2",
       "title": "Digital Supply Chain Tools: ERP, WMS, TMS, AI & Blockchain",
-      "standardNote": "90 min • 26 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -10289,8 +10289,10 @@ export const CURRICULUM = {
         "points": [
           "ERP يدير المالية والموارد البشرية والمبيعات والمشتريات معاً.",
           "WMS يدير حركة المخزون والرفوف؛ وTMS يدير الشاحنات والمسارات.",
-          "البلوكتشين يحفظ سجل تتبع موثوق ومضاد للتلاعب بين عدة أطراف (مثل الغذاء والدواء)."
-        ]
+          "البلوكتشين يحفظ سجل تتبع موثوق ومضاد للتلاعب بين عدة أطراف (مثل الغذاء والدواء).",
+          "الربط الفوري عبر API بين ERP وWMS وTMS يمنع تعارض البيانات والبيع المزدوج."
+        ],
+        "activityTip": "اربط كل نظام رقمي بمرحلة SCOR التي يدعمها وميّز بين WMS داخل المستودع وTMS خارجه."
       },
       "stage1": {
         "blueprintTitle": "L15 Key Lesson Points",
@@ -10382,9 +10384,36 @@ export const CURRICULUM = {
               "Blockchain origin ledger"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Stopping Double-Selling Between Sales & Hub",
+            "opts": [
+              "Connect ERP and WMS live",
+              "Send Friday Excel stock files",
+              "Update paper logs each Monday"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Predicting Weekend Demand Spikes Early",
+            "opts": [
+              "Print last year sales sheets",
+              "Run AI demand spike alerts",
+              "Check empty bins every Sunday"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. When Blockchain Is NOT Worth Buying",
+            "opts": [
+              "Halal food export origin proof",
+              "Shared pharma cold chain logs",
+              "One firm trusting internal ERP"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Live API bridge eliminated data silos — finance, depot, fleet, and buyers share 1 source of truth!",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "WMS = inside the 4 walls; TMS = outside on the road; ERP = whole business brain!"
       },
       "liveJigsaw": {
@@ -10416,8 +10445,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "نظام ERP يوحّد بيانات الشركة كلها.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why do disconnected Excel sheets cause double-selling between sales and warehouse?",
+            "stretchAns": "Sales reads old stock counts while the warehouse ships goods, promising pallets that are already gone."
           },
           {
             "key": "B",
@@ -10437,8 +10466,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "WMS يدير كل العمليات داخل المستودع.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Give one warehouse task handled by WMS that TMS does not run.",
+            "stretchAns": "WMS controls bin slotting, put-away, picking paths, and cycle counts inside the four warehouse walls."
           },
           {
             "key": "C",
@@ -10479,8 +10508,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "البلوكتشين لمشاركة السجلات الموثوقة بين عدة أطراف.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Which Saudi export or import product benefits most from Blockchain traceability?",
+            "stretchAns": "Halal food and cold-chain pharma, where customs, shippers, and buyers all need tamper-proof origin proof."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Sales forgets to sync ERP with WMS — 200 items double-sold! Turn ON live API bridge!",
@@ -10507,7 +10536,7 @@ export const CURRICULUM = {
           "Notes API sync stopping silos."
         ],
         "keywords": "ERP, WMS, TMS, AI, Blockchain, silo",
-        "modelAnswer": "ERP links finance, sales, and buying. WMS manages bins/picking inside walls. TMS plans routes/bills outside. AI forecasts spikes. Blockchain proves tamper-free origin across multi-party trade.",
+        "modelAnswer": "ERP connects finance, sales, and procurement in one live database. WMS directs bin picking inside warehouse walls, while TMS plans outside truck routes. Live APIs kill data silos, AI forecasts demand spikes, and Blockchain proves origin.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -10681,6 +10710,18 @@ export const CURRICULUM = {
         {
           "q": "Explain ERP, WMS, and TMS in 1 short sentence each.",
           "clue": "Give 1 Saudi example."
+        },
+        {
+          "q": "Why do disconnected Excel spreadsheets break fast as a warehouse grows?",
+          "clue": "Mention data silos."
+        },
+        {
+          "q": "When should a firm use Blockchain instead of a normal ERP database?",
+          "clue": "Multiple external parties."
+        },
+        {
+          "q": "How could AI warn a Riyadh hub before a busy Ramadan rush?",
+          "clue": "Predict demand early."
         }
       ],
       "halfSentences": [
@@ -10691,13 +10732,31 @@ export const CURRICULUM = {
         [
           "Blockchain shines when multiple parties...",
           "...need tamper-proof shared origin traceability."
+        ],
+        [
+          "ERP links finance, sales, and buying...",
+          "...inside one shared database with zero re-typing."
+        ],
+        [
+          "Live API connections stop data silos...",
+          "...by syncing ERP, WMS, and TMS updates instantly."
+        ],
+        [
+          "AI analytics help supply chain planners...",
+          "...spot demand spikes and port delays early."
+        ],
+        [
+          "Using Blockchain inside one trusted firm...",
+          "...adds extra cost with little real advantage."
         ]
       ],
       "bingoPrompts": [
         "Define ERP.",
         "WMS vs. TMS.",
         "Name 1 AI SC win.",
-        "Give 1 Blockchain fit."
+        "Give 1 Blockchain fit.",
+        "Define Data Silo.",
+        "Role of live APIs."
       ]
     },
     {
