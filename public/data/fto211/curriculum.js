@@ -2497,7 +2497,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 1",
       "unitRef": "Unit 2 (pp. 30–35) • CLOs 1.2, 2.3",
       "title": "Freight Supply, Demand & Flow Patterns",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -4219,7 +4219,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 2",
       "unitRef": "Unit 3 (pp. 50–57) • CLOs 1.2, 2.1, 2.3",
       "title": "Mode Selection Factors, Intermodal & Multimodal Transport",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -5947,7 +5947,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 1",
       "unitRef": "Unit 5 (pp. 72–77) • CLOs 2.1, 3.1",
       "title": "GPS Tracking, TMS & Fleet Management Basics",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -7687,7 +7687,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 2",
       "unitRef": "Midterm Revision 2 — Units 4–5 (pp. 58–85)",
       "title": "Midterm Revision 2: Planning, Cross-Dock & Control Tower",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 22,
@@ -9415,7 +9415,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 1",
       "unitRef": "Unit 7 (pp. 102–107) • CLOs 2.3, 3.1",
       "title": "Freight Cost Components & Total Trip Cost Math",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11143,7 +11143,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 2",
       "unitRef": "Unit 8 (pp. 119–125) • CLOs 2.3, 3.1",
       "title": "Cargo Insurance, Liability Limits & Damage Claims",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -11211,8 +11211,10 @@ export const CURRICULUM = {
         "points": [
           "التأمين الشامل (All-Risk) يغطي معظم مخاطر التلف والسرقة والفقد.",
           "توقيع \"استلام سليم\" (Clean POD) يمنعك من الحصول على تعويض.",
-          "وثق الضرر بالصور وملاحظة على بوليصة الاستلام وقت التفريغ فوراً."
-        ]
+          "وثق الضرر بالصور وملاحظة على بوليصة الاستلام وقت التفريغ فوراً.",
+          "تُغطّي وثائق التأمين البحري عادةً 110% من قيمة CIF لتشمل قيمة البضاعة والشحن والتأمين وتكاليف المطالبة، ويجب الاحتفاظ بالكراتين التالفة لمعاينة الخبير."
+        ],
+        "activityTip": "لا توقّع أبداً Clean POD على طرود مبللة أو متضررة؛ صوّر الختم والضرر فوراً، دوّن العدد المتضرر على POD، واحتفظ بالعبوات التالفة للمعاين."
       },
       "stage1": {
         "blueprintTitle": "L16 Key Lesson Points",
@@ -11339,9 +11341,36 @@ export const CURRICULUM = {
               "All-Risk 110% CIF cover"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Carrier Liability Reality",
+            "opts": [
+              "Caps payout by low weight",
+              "Pays full retail invoice",
+              "Covers every storm delay"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Notice Filing Speed",
+            "opts": [
+              "Wait thirty days to report",
+              "Notify insurer within 24h",
+              "Send email next quarter"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Required Claim Documents",
+            "opts": [
+              "Fuel bill and yard ticket",
+              "Driver phone and map log",
+              "B/L, invoice, POD, photos"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Complete POD notes, photos, and preserved cartons secured a full All-Risk insurance payout!",
+        "goodOutcome": "6/6 right! Complete POD notes, photos, and preserved cartons secured a full All-Risk insurance payout!",
         "trapNote": "Signing Clean POD or dumping broken boxes destroys your claim evidence!"
       },
       "liveJigsaw": {
@@ -11373,8 +11402,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التقط الصور فور فتح باب الحاوية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why should the receiver photograph the intact container seal AND the wet boxes together?",
+            "stretchAns": "Showing the intact seal alongside the roof leak proves seawater entered during ocean transit rather than after unloading at the warehouse."
           },
           {
             "key": "B",
@@ -11394,8 +11423,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "رفض التوقيع السليم يحمي حق التعويض.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "What happens if a receiver signs Clean POD to help a rushed driver and emails photos the next morning?",
+            "stretchAns": "The insurer and carrier can reject the claim because the signed Clean POD legally states the cartons arrived in good order."
           },
           {
             "key": "C",
@@ -11431,13 +11460,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Key takeaway?",
             "verifyOptions": [
               "Rely on basic carrier weight caps",
-              "Buy full cover for high-value cargo",
+              "Buy All-Risk for high-value cargo",
               "File claims before any dock photos"
             ],
             "verifyAns": 1,
             "arHint": "التأمين على البضائع يحمي القيمة الحقيقية.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does a 100 kg laptop pallet worth 500,000 SAR recover almost nothing under standard carrier liability?",
+            "stretchAns": "Carrier liability pays a low fixed amount per kilogram (e.g., ~$2/kg), which ignores the true high value of light electronics."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Surveyor arrives in 3 hours — keep wet cartons segregated in Bay 8!",
@@ -11638,6 +11667,18 @@ export const CURRICULUM = {
         {
           "q": "A driver rushes you to sign Clean POD on 2 wet boxes. Say your polite reply.",
           "clue": "State clearly what you will write."
+        },
+        {
+          "q": "Why does a 100 kg laptop pallet worth 500,000 SAR still need All-Risk insurance?",
+          "clue": "Compare standard weight-based carrier caps vs. real cargo value."
+        },
+        {
+          "q": "Why must warehouse staff keep crushed cartons after taking dock photos?",
+          "clue": "Explain what the insurance surveyor inspects."
+        },
+        {
+          "q": "What is the difference between Basic Total-Loss cover and All-Risk cover?",
+          "clue": "Use 1 partial seawater-damage example inside a container."
         }
       ],
       "halfSentences": [
@@ -11648,13 +11689,31 @@ export const CURRICULUM = {
         [
           "All-Risk insurance protects...",
           "...high-value cargo against partial transit damage."
+        ],
+        [
+          "Standard carrier liability caps...",
+          "...payouts by low weight instead of real value."
+        ],
+        [
+          "The 110% CIF insured rule...",
+          "...covers cargo, freight, and extra claim costs."
+        ],
+        [
+          "Always save broken packaging...",
+          "...until the insurance surveyor finishes inspection."
+        ],
+        [
+          "Timestamped photos with the seal...",
+          "...prove damage happened before unloading at the dock."
         ]
       ],
       "bingoPrompts": [
         "Define Clean POD.",
         "Explain why carrier caps fail.",
         "Name the 110% CIF rule.",
-        "Name 1 claim proof step."
+        "Name 1 claim proof step.",
+        "Contrast Basic vs. All-Risk cover.",
+        "Say who inspects broken cartons."
       ]
     },
     {
@@ -12706,7 +12765,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 1",
       "unitRef": "Final Revision 1 — Units 6–7 (pp. 86–113)",
       "title": "Final Revision 1: Docs, Incoterms, Costs & Pricing",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 26 slides",
       "ramadanNote": "60 min • 22 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
