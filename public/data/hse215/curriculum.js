@@ -3662,8 +3662,10 @@ export const CURRICULUM = {
         "points": [
           "الضوضاء العالية (فوق 85 ديسيبل) قد تسبب فقدان سمع دائم لا يعود.",
           "الاهتزاز ينقسم إلى اهتزاز اليد والذراع (HAVS) من الأدوات الكهربائية، واهتزاز كامل الجسم (WBV) من المعدات الثقيلة.",
-          "معدات الوقاية الشخصية PPE خط الدفاع الأخير ويجب فحصها وملاءمتها لكل عامل."
-        ]
+          "معدات الوقاية الشخصية PPE خط الدفاع الأخير ويجب فحصها وملاءمتها لكل عامل.",
+          "يُحظر العمل تحت أشعة الشمس المباشرة صيفاً في السعودية من 12:00 ظهراً حتى 3:00 عصراً مع توفير الظل والماء البارد وفحص الزميل."
+        ],
+        "activityTip": "ابدأ بعزل مصادر الضوضاء وتقليل وقت استخدام أدوات الاهتزاز، وتأكّد أن النظارات أو الخوذة لا تكسر إحكام واقي الأذن."
       },
       "stage1": {
         "blueprintTitle": "L05 Key Ideas Blueprint",
@@ -3756,6 +3758,33 @@ export const CURRICULUM = {
               "Speed up yard loading work",
               "Keep cold water inside bays",
               "Pause work 12:00 to 15:00"
+            ],
+            "best": 2
+          },
+          {
+            "label": "4. Worker confused with hot dry skin:",
+            "opts": [
+              "Cool fast and call EMS",
+              "Give coffee in hot sun",
+              "Let him finish lifting"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Forklift backs ache on rough yard:",
+            "opts": [
+              "Issue thicker work boots",
+              "Patch floor and seat kit",
+              "Raise yard driving speed"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Thick glass frames under earmuffs:",
+            "opts": [
+              "Tape muffs over frames",
+              "Skip hearing protection",
+              "Fit compatible ear cups"
             ],
             "best": 2
           }
@@ -3908,7 +3937,7 @@ export const CURRICULUM = {
           "Did I avoid relying on PPE alone?"
         ],
         "keywords": "noise, 85 dBA, HAVS, WBV, heat stress, midday ban, PPE fit, compatibility",
-        "modelAnswer": "Enclose loud generators above 85 dBA so noise drops at the source before adding compatible hearing protection. Rotate workers on vibrating tools and repair rough yard roads to prevent HAVS and WBV. Shift heavy work outside the 12:00 to 15:00 summer ban and place cold water inside nearby shade.",
+        "modelAnswer": "Enclose loud generators above 85 dBA before adding compatible hearing protection. Rotate workers on vibrating tools and repair rough yard roads to prevent HAVS and WBV. Halt outdoor work from 12:00 to 15:00 in summer with shaded cold water.",
         "whyWorks": "It applies higher controls across all three physical hazards plus proper PPE compatibility.",
         "ccq": "What happens to hearing protection when safety glasses break the earmuff seal?",
         "matchers": []
@@ -4030,6 +4059,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Damaged inner-ear hair cells never grow back, making prevention the only real cure."
+        },
+        {
+          "id": "L05_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #9",
+          "stem": "Which early symptom warns a supervisor that a power-tool user is developing HAVS?",
+          "options": [
+            "Dry throat in office",
+            "Pale numb fingertips",
+            "Mild midday eye glare",
+            "Minor boot heel scuff"
+          ],
+          "ans": 1,
+          "rationale": "Tingling, pale, or numb fingertips are classic early signs of Hand-Arm Vibration Syndrome."
+        },
+        {
+          "id": "L05_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 3 • CLOs 1.1, 1.2, 3.1 • ROUND #10",
+          "stem": "Which device measures a worker's full 8-hour noise exposure across moving yard tasks?",
+          "options": [
+            "Handheld thermal gauge",
+            "Standard dock barometer",
+            "Basic air pressure dial",
+            "Personal noise meter"
+          ],
+          "ans": 3,
+          "rationale": "A personal noise dosimeter tracks cumulative sound exposure across moving duties throughout a shift."
         }
       ],
       "slideRanges": {
@@ -4057,7 +4114,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Contrast HAVS and WBV with one warehouse example each.",
         "Explain why 85 dBA matters for ears.",
-        "Share one smart PPE compatibility check before grinding."
+        "Share one smart PPE compatibility check before grinding.",
+        "Name 2 signs that heat illness is turning into Heat Stroke."
       ],
       "halfSentences": [
         [
@@ -4067,13 +4125,31 @@ export const CURRICULUM = {
         [
           "Power hammers trigger HAVS, while",
           "rough forklift lanes trigger WBV."
+        ],
+        [
+          "During July in Saudi yards, outdoor work",
+          "must pause between 12:00 and 15:00 in direct sun."
+        ],
+        [
+          "Hot dry skin and confusion are signs of",
+          "Heat Stroke needing fast cooling and ambulance care."
+        ],
+        [
+          "Thick glasses frames under earmuffs break",
+          "the acoustic seal and let loud noise leak in."
+        ],
+        [
+          "Gradual heat acclimatization helps new hires",
+          "adapt sweat and heart-rate control over 1–2 weeks."
         ]
       ],
       "bingoPrompts": [
         "Can explain what 85 dBA means",
         "Named one HAVS finger symptom",
         "Named one WBV forklift fix",
-        "Explained why earmuff seals must fit"
+        "Explained why earmuff seals must fit",
+        "Knows the Saudi summer midday ban hours",
+        "Can name 2 warning signs of Heat Stroke"
       ]
     },
     {
