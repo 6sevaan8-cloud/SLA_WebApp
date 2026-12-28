@@ -1339,7 +1339,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 1",
       "unitRef": "Unit 1 (pp. 14–20) • CLOs 1.1",
       "title": "Freight Transport Foundations & Core System Parts",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -1915,7 +1915,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 20–29) • CLOs 1.1, 1.2, 2.3",
       "title": "Freight Types, Special Handling & Market Segments",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -3079,7 +3079,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 2 • Session 2",
       "unitRef": "Unit 2 (pp. 35–43) • CLOs 1.2, 2.3",
       "title": "Key Freight Market Influencers: Fuel, Rules & Trade Policy",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -3147,8 +3147,10 @@ export const CURRICULUM = {
         "points": [
           "ارتفاع الديزل يفعّل رسوم الوقود الإضافية (Fuel Surcharge).",
           "القيود القانونية على ساعات القيادة أو الأوزان تحدد الطاقة المتاحة.",
-          "تغيير التعريفة الجمركية قد يرفع أو يخفض الطلب على الاستيراد."
-        ]
+          "تغيير التعريفة الجمركية قد يرفع أو يخفض الطلب على الاستيراد.",
+          "أسعار الصرف وإغلاق القنوات والعواصف البحرية تطيل زمن العبور وترفع أسعار الشحن العالمية."
+        ],
+        "activityTip": "ارسم جدولاً من 3 أعمدة (الوقود، اللوائح، التعريفة) واكتب مخاطرة وحلاً عملياً لكل عمود."
       },
       "stage1": {
         "blueprintTitle": "L04 Key Lesson Points",
@@ -3223,7 +3225,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "dispatch_planner",
         "title": "Fuel & Policy Shock Response — Dammam Corridor",
-        "brief": "Diesel rose 18% and new axle-weight rules capped each truck at 22 tons instead of 24 tons.",
+        "brief": "Solve 6 Dammam corridor shocks covering diesel spikes, 22-ton caps, tariffs, and global delays.",
         "briefMeta": {
           "Diesel": "+18%",
           "Cap": "22 tons max",
@@ -3257,9 +3259,36 @@ export const CURRICULUM = {
               "Test rail links and full truckloads"
             ],
             "best": 2
+          },
+          {
+            "label": "4. New 12% Import Tariff on Steel",
+            "opts": [
+              "Review local Saudi steel mills",
+              "Switch heavy steel to air cargo",
+              "Skip customs clearance at port"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Red Sea Canal Rerouting Delay",
+            "opts": [
+              "Cut safety stock to zero units",
+              "Add transit buffer, alert buyer",
+              "Book open flatbeds for sea legs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Driver Daily Rest-Hour Cap",
+            "opts": [
+              "Push drivers past legal hours",
+              "Pay scale fines on each trip",
+              "Plan legal rest and relays"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "11 legal trucks cleared all weight scales safely, the transparent surcharge protected margins, and rail planning cut future fuel risk.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Overloading risks fines and crashes — always recalculate truck counts when regulations change!"
       },
       "liveJigsaw": {
@@ -3291,8 +3320,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "الوقود يمثل 30% من تكلفة النقل البري.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "If fuel is 30% of road cost and diesel rises 20%, why does total trip cost rise by 6%?",
+            "stretchAns": "30% multiplied by a 20% increase equals a 6% rise in total operating cost (0.30 × 0.20 = 0.06)."
           },
           {
             "key": "B",
@@ -3312,8 +3341,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 1,
             "arHint": "غرامة الحمولة الزائدة 5000 ريال.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Beyond the 5,000 SAR fine, what bigger operational penalty can hit repeat weight-scale offenders?",
+            "stretchAns": "Ports like Dammam can suspend or ban non-compliant fleets for 30 days, halting all customer deliveries."
           },
           {
             "key": "C",
@@ -3354,8 +3383,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 2,
             "arHint": "حمولة قانونية وبند وقود وتوريد محلي.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does combining legal loading, a fuel clause, and local sourcing beat cutting safety corners?",
+            "stretchAns": "It protects margins transparently while avoiding port bans, fines, and sudden tariff shocks."
           }
         ],
         "twist": "⚡ LIVE UPDATE: One competitor cheated the weight scale and got banned from Dammam Port for 30 days!",
@@ -3382,7 +3411,7 @@ export const CURRICULUM = {
           "Each column gives 1 practical fix."
         ],
         "keywords": "fuel surcharge, weight limit, tariff, regulation, contract",
-        "modelAnswer": "Fuel spikes raise cost — fix with a fuel surcharge clause. Weight limits cap tons — add legal trucks. Higher tariffs raise import bills — shift part to local Saudi suppliers.",
+        "modelAnswer": "Fuel spikes raise trip costs, so apply a transparent fuel surcharge clause. Strict weight caps limit tons per trailer, so add legal trucks. Higher import tariffs raise landed bills, so shift part to local Saudi suppliers.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -3556,6 +3585,18 @@ export const CURRICULUM = {
         {
           "q": "Which hurts a trucking fleet more: +20% diesel or a 2-day port closure?",
           "clue": "Defend your answer with 1 real reason."
+        },
+        {
+          "q": "Why do carriers add a floating fuel surcharge clause to contracts?",
+          "clue": "Fair for both buyer and carrier."
+        },
+        {
+          "q": "Explain how a 22-ton weight cap changes truck count for 240 tons.",
+          "clue": "240 ÷ 22 = 10.9 → 11 legal trucks."
+        },
+        {
+          "q": "How can a new 12% import tariff help local Saudi factories?",
+          "clue": "Compare landed import vs. local price."
         }
       ],
       "halfSentences": [
@@ -3566,13 +3607,31 @@ export const CURRICULUM = {
         [
           "Higher import tariffs often...",
           "...make local domestic goods cheaper to source."
+        ],
+        [
+          "Stricter driver rest-hour laws...",
+          "...make roads safer but tighten daily truck supply."
+        ],
+        [
+          "Highway weight-scale checks...",
+          "...fine overloaded trucks and delay delivery."
+        ],
+        [
+          "Canal closures or port storms...",
+          "...extend lead times and push global rates up."
+        ],
+        [
+          "Ships move more tons per liter...",
+          "...so fuel hits road cost harder than sea cost."
         ]
       ],
       "bingoPrompts": [
         "Name 1 fuel cost risk.",
         "Explain why driver rest rules exist.",
         "Define a tariff in 5 words.",
-        "Name 1 global route shock."
+        "Name 1 global route shock.",
+        "Calculate 240 ÷ 22 trucks.",
+        "State the penalty for overloading."
       ]
     },
     {
@@ -3584,7 +3643,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 3 • Session 1",
       "unitRef": "Unit 3 (pp. 44–50) • CLOs 1.2, 2.1, 2.3",
       "title": "The 4 Main Freight Transport Modes Compared",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -4606,7 +4665,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 58–63) • CLOs 2.1, 2.3",
       "title": "Route Planning, Scheduling & Load Unitization",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -5129,7 +5188,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 2",
       "unitRef": "Unit 4 (pp. 63–71) • CLOs 2.1, 2.3",
       "title": "Cross-Docking & High-Speed Hub Transfer",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -6175,7 +6234,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 5 • Session 2",
       "unitRef": "Unit 5 (pp. 77–85) • CLOs 2.1, 3.1",
       "title": "Freight KPIs, OTIF & The Logistics Control Tower",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -6692,7 +6751,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Revision 1",
       "unitRef": "Midterm Revision 1 — Units 1–3 (pp. 14–57)",
       "title": "Midterm Revision 1: Cargo, Market & Mode Mastery",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 20,
@@ -7738,7 +7797,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 1",
       "unitRef": "Unit 6 (pp. 86–92) • CLOs 2.2, 3.1",
       "title": "Core Shipping Documents & ZATCA Customs Clearance",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
@@ -8261,7 +8320,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 8 • Session 2",
       "unitRef": "Unit 6 (pp. 92–101) • CLOs 2.2, 3.1",
       "title": "Incoterms, Free Trade Areas & Freight Quotas",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 28,
@@ -9289,7 +9348,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 9 • Session 2",
       "unitRef": "Unit 7 (pp. 107–113) • CLOs 2.3, 3.1",
       "title": "Freight Pricing Strategies & Smart Quote Building",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 27,
@@ -9812,7 +9871,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Session 1",
       "unitRef": "Unit 8 (pp. 114–119) • CLOs 2.3, 3.1",
       "title": "Freight Risk Management & Contingency Planning",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -10840,7 +10899,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 1",
       "unitRef": "Unit 9 (pp. 126–131) • CLOs 2.3, 3.1",
       "title": "Sustainability, Emissions & Green Logistics Practices",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -11357,7 +11416,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Session 2",
       "unitRef": "Unit 9 (pp. 131–139) • CLOs 2.3, 3.1",
       "title": "Future Freight: Autonomous Trucks, AI & NEOM Logistics",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 29,
@@ -12385,7 +12444,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 12 • Revision 2",
       "unitRef": "Final Revision 2 — Units 8–9 (pp. 114–139)",
       "title": "Final Revision 2: Risk, Insurance, Green & Future Freight",
-      "standardNote": "90 min • 25 slides",
+      "standardNote": "90 min • 24 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 26,
