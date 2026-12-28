@@ -10251,8 +10251,10 @@ export const CURRICULUM = {
         "points": [
           "الشريحة غير النشطة (Passive) بلا بطارية ورخيصة وتناسب الطبليات والكراتين.",
           "الشريحة النشطة (Active) ببطارية ومداها طويل جداً وتناسب الحاويات والمقطورات.",
-          "بوابة UHF تقرأ الطبلية الكاملة في ثانيتين عند مرورها!"
-        ]
+          "بوابة UHF تقرأ الطبلية الكاملة في ثانيتين عند مرورها!",
+          "تركيب قارئ UHF على روبوت AMR يتيح جرداً ليلياً تلقائياً لآلاف الشرائح وكشف الصناديق المفقودة بدقة تصل إلى 99.8%."
+        ],
+        "activityTip": "في مختبر أرضية الروبوتات والخطوة 3، اختر شرائح Passive للكرتون والطبليات الداخلية وActive للمقطورات والحاويات الخارجية، وافحص كابل الهوائي أولاً عند توقف القراءة."
       },
       "stage1": {
         "blueprintTitle": "L13 Key Lesson Points",
@@ -10441,6 +10443,33 @@ export const CURRICULUM = {
               "Monthly full-day site stop"
             ],
             "best": 0
+          },
+          {
+            "label": "4. Portal Power ON, 0 Tags Read",
+            "opts": [
+              "Check antenna and test tag",
+              "Replace all carton tags now",
+              "Raise reader RF to maximum"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. 120 SAR Active Tags on 10 SAR Shirts",
+            "opts": [
+              "Approve active tags on shirts",
+              "Reject waste, use passive UHF",
+              "Buy shorter NFC dock readers"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Portal Reads 120 Tags in 2 Seconds",
+            "opts": [
+              "Hold pallet for manual scan",
+              "Export daily paper tally log",
+              "Auto-confirm receipt in WMS"
+            ],
+            "best": 2
           }
         ],
         "goodOutcome": "Dock portals cleared pallets in 2 sec, yard trailers stayed 100% visible, and AMR+RFID kept 99.8% accuracy!",
@@ -10566,7 +10595,7 @@ export const CURRICULUM = {
           "Active = battery, long range, high-value yard assets."
         ],
         "keywords": "RFID, passive, active, UHF, reader, WMS",
-        "modelAnswer": "RFID links Tag → Reader/Antenna → WMS. Passive tags lack batteries (cheap, ~8m, boxes/pallets). Active tags have batteries (costly, 30–100m, containers/trailers).",
+        "modelAnswer": "An RFID system connects Cargo Tags, Reader Antennas, and live WMS software. Cheap battery-free Passive tags read boxes and pallets up to 8m indoors, while battery-powered Active tags track valuable outdoor containers and trailers across 30–100m.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -10740,6 +10769,18 @@ export const CURRICULUM = {
         {
           "q": "Pick 1 Saudi port/warehouse asset and choose Passive or Active RFID.",
           "clue": "Say why using range and cost."
+        },
+        {
+          "q": "A dock RFID portal shows power ON but reads 0 tags. What do you check first?",
+          "clue": "Mention the antenna cable and test tag."
+        },
+        {
+          "q": "Why should a depot reject putting 120 SAR active tags onto 10 SAR retail shirts?",
+          "clue": "Compare unit cost, range, and passive UHF."
+        },
+        {
+          "q": "What benefit does mounting a UHF RFID reader on an AMR unlock overnight?",
+          "clue": "Explain hands-free stock counts and misplaced bins."
         }
       ],
       "halfSentences": [
@@ -10750,13 +10791,31 @@ export const CURRICULUM = {
         [
           "Active RFID tags broadcast far...",
           "...to track high-value yard trailers and containers."
+        ],
+        [
+          "A complete warehouse RFID system...",
+          "...links cargo tags, reader antennas, and WMS software."
+        ],
+        [
+          "A UHF RFID portal at the dock...",
+          "...scans 120 tags on a rolling pallet in 2 seconds."
+        ],
+        [
+          "When a powered reader reads zero tags...",
+          "...inspect the antenna cable and test tag first."
+        ],
+        [
+          "Mounting a UHF reader on an AMR...",
+          "...automates nightly sweeps for near-100% accuracy."
         ]
       ],
       "bingoPrompts": [
         "Name 3 parts of RFID.",
         "Compare Passive vs. Active.",
         "Define UHF portal.",
-        "Explain AMR + RFID."
+        "Explain AMR + RFID.",
+        "State Passive indoor read range.",
+        "Name first check for 0-tag fault."
       ]
     },
     {
