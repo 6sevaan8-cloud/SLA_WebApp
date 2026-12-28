@@ -10538,7 +10538,8 @@ export const CURRICULUM = {
           "المؤشرات اللاحقة (Lagging) تقيس ما حدث فعلاً مثل الإصابات وأيام التوقف.",
           "حساب المعدل: (عدد الحالات × 200,000) ÷ إجمالي ساعات العمل للمقارنة العادلة بين المواقع.",
           "ارتفاع تقارير الحوادث الوشيكة بعد تسهيل الإبلاغ علامة ثقة، بينما المكافآت المرتبطة بـ صفر إصابات تشجع على الإخفاء."
-        ]
+        ],
+        "activityTip": "في المختبر التفاعلي، استخدم معادلة 200,000 ساعة للمقارنة العادلة، وميّز بين LTIR وTRIR، وكافئ إغلاق المخاطر الاستباقي بدلاً من صفر إصابات."
       },
       "stage1": {
         "intro": "You cannot improve safety if you measure only last year injuries. At Dammam Cold Chain Depot, balanced dashboards pair honest lagging rates with leading prevention actions.",
@@ -10626,7 +10627,7 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — Dammam KPI Dashboard Review",
         "tabLabel": "2. HSE Control Room",
-        "brief": "Quarterly board review starts in 20 minutes at Dammam Cold Chain Depot. Make three sharp analytics calls to present honest, actionable safety metrics.",
+        "brief": "Quarterly board review starts in 20 minutes at Dammam Cold Chain Depot. Make six sharp analytics calls to present honest, actionable safety metrics.",
         "metricLabel": "Data Integrity Rating",
         "controls": [
           {
@@ -10653,6 +10654,33 @@ export const CURRICULUM = {
               "Add twenty chart bars",
               "Fix Dock 3 air curtain",
               "Drop frost slip logs"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Zero-Injury Cash Bonus — Supervisors hide clinic cuts:",
+            "opts": [
+              "Keep cash bonus unchanged",
+              "Lock the clinic first-aid log",
+              "Reward on-time CAPA fixes"
+            ],
+            "best": 2
+          },
+          {
+            "label": "5. QR Near-Miss Spike — Reports jump from 2 to 18:",
+            "opts": [
+              "Fix hazards and praise crew",
+              "Remove QR stickers from bays",
+              "Cut shift safety bonus rates"
+            ],
+            "best": 0
+          },
+          {
+            "label": "6. Overdue High-Risk CAPAs — 38% past 60-day due date:",
+            "opts": [
+              "Reset due dates to next month",
+              "Add fix capacity and escalate",
+              "Hide the red chart bar today"
             ],
             "best": 1
           }
@@ -10804,7 +10832,7 @@ export const CURRICULUM = {
           "Did I remove zero-injury cash bonuses that cause under-reporting?"
         ],
         "keywords": "LTIR, TRIR, Near-Miss Rate, Leading KPI, Lagging KPI, under-reporting",
-        "modelAnswer": "Dammam Depot pairs lagging LTIR, TRIR, and lost-workday severity rates with leading KPIs: 95% on-time pre-shift inspections, near-miss closure within 48 hours, and monthly toolbox coaching. Standardizing rates per 200,000 hours worked allows fair hub comparisons. Replacing zero-injury bonuses with hazard-fix recognition stops hidden injuries.",
+        "modelAnswer": "Dammam pairs lagging LTIR, TRIR, and severity rates with leading KPIs: 95% pre-shift checks, 48-hour near-miss closure, and toolbox talks. Normalizing per 200,000 hours over 12-month trends ensures fair comparisons, while rewarding hazard fixes stops hidden injuries.",
         "whyWorks": "Balances normalized lagging injury formulas with proactive leading metrics and anti-gaming incentives.",
         "ccq": "Why can a falling near-miss count paired with rising first-aid cases signal dangerous under-reporting?",
         "matchers": []
@@ -10926,6 +10954,34 @@ export const CURRICULUM = {
           ],
           "ans": 0,
           "rationale": "Aging overdue actions signal unresolved exposure and require resources or escalation—never quiet resets."
+        },
+        {
+          "id": "L16_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #9",
+          "stem": "Depot A logs 1 injury in 200,000 hours; Depot B logs 3 in 1,000,000 hours. Which rate is lower?",
+          "options": [
+            "Depot B at 0.60 rate",
+            "Depot A at 1.00 rate",
+            "Both equal 2.00 rate",
+            "Depot A at 0.20 rate"
+          ],
+          "ans": 0,
+          "rationale": "Depot B's rate is (3 × 200,000) ÷ 1,000,000 = 0.60, which is lower than Depot A's 1.00 rate."
+        },
+        {
+          "id": "L16_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 9 • CLOs 2.1, 2.2 • ROUND #10",
+          "stem": "What does a Pareto hazard chart help an HSE manager pick first on a dashboard?",
+          "options": [
+            "Cheapest office paint job",
+            "Top recurring risk source",
+            "Oldest worker birth dates",
+            "Longest safety email text"
+          ],
+          "ans": 1,
+          "rationale": "Pareto analysis ranks hazard categories by frequency so crews fix the biggest driver first (like 65% Dock 3 frost)."
         }
       ],
       "slideRanges": {
@@ -10953,7 +11009,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Why can 10 near-miss reports be better news than 0 reports?",
         "Name one leading indicator you could count tomorrow morning.",
-        "What goes wrong when cash bonuses reward zero injuries?"
+        "What goes wrong when cash bonuses reward zero injuries?",
+        "Why does a 12-month rolling trend beat a single quiet month when briefing the board?"
       ],
       "halfSentences": [
         [
@@ -10963,13 +11020,31 @@ export const CURRICULUM = {
         [
           "When high-risk CAPA actions grow overdue,",
           "escalate resources instead of resetting the due date."
+        ],
+        [
+          "Leading indicators track prevention actions,",
+          "while lagging indicators measure past injuries."
+        ],
+        [
+          "Unlike LTIR, the broader TRIR rate includes",
+          "medical treatment and restricted-duty cases."
+        ],
+        [
+          "A jump in QR near-miss reports usually signals",
+          "stronger reporting trust rather than rising danger."
+        ],
+        [
+          "A Pareto hazard chart guides maintenance to",
+          "fix the biggest recurring risk source first."
         ]
       ],
       "bingoPrompts": [
         "Can calculate LTIR using the 200,000-hour factor",
         "Knows the difference between LTIR and TRIR",
         "Can give 2 examples of leading indicators",
-        "Can spot one risk of a zero-injury bonus scheme"
+        "Can spot one risk of a zero-injury bonus scheme",
+        "Explained why rising near-misses can be good news",
+        "Used a Pareto chart to pick the #1 hazard"
       ],
       "corridorHub": "Dammam Cold Chain Depot",
       "standardNote": "90 min • 25 slides",
