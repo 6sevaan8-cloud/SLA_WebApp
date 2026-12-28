@@ -13449,8 +13449,10 @@ export const CURRICULUM = {
         "points": [
           "يبدأ العرض التنفيذي بمعالجة المخاطر الحرجة (15–25) التي تهدد الأرواح بحلول هندسية تتجاوز الاكتفاء بـ PPE.",
           "تقييم الأثر البيئي للحوادث (AIE) يفحص مسارات تلوث الهواء والتربة ومصارف المياه فور وقوع أي تسرب.",
-          "تقارير ESG تربط الأداء البيئي ورعاية العمال والحوكمة الشفافة بمتطلبات مناقصات رؤية السعودية 2030."
-        ]
+          "تقارير ESG تربط الأداء البيئي ورعاية العمال والحوكمة الشفافة بمتطلبات مناقصات رؤية السعودية 2030.",
+          "تجمع أنظمة ISO 45001 وISO 14001 معاً بين PTW، وثقافة العدالة، ومؤشرات KPIs، وLOTO في نظام حي واحد."
+        ],
+        "activityTip": "في غرفة التحكم والخطوة 3، ابدأ دائماً بأخطر المخاطر الحياتية (15–25) قبل الحلول الشكلية، ثم اربط كل إجراء بمسار AIE (هواء/تربة/مصارف) ومؤشر ESG واضح ومالك وموعد."
       },
       "stage1": {
         "goal": "Assess Accident Environmental Impact (AIE), tie ESG to Vision 2030, and polish your final pitch.",
@@ -13546,6 +13548,33 @@ export const CURRICULUM = {
               "Start with office printer recycling"
             ],
             "best": 1
+          },
+          {
+            "label": "4. Night Audit Finding — Honest Governance (G) report:",
+            "opts": [
+              "Delay night findings until Q4",
+              "Log all gaps for board review",
+              "Edit out minor audit findings"
+            ],
+            "best": 1
+          },
+          {
+            "label": "5. Chemical Pallet Fire — Blocking AIE drain runoff:",
+            "opts": [
+              "Wash foam into storm drains",
+              "Wait until rain clears yard",
+              "Dam drains with spill berms"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. CEO Cuts Phase-1 Budget — Keeping life safety first:",
+            "opts": [
+              "Fund exits, LOTO, and cages",
+              "Buy glossy lobby safety flags",
+              "Cut fire drills this quarter"
+            ],
+            "best": 0
           }
         ],
         "brief": "Pick 1 best HSE action in each box:",
@@ -13693,7 +13722,7 @@ export const CURRICULUM = {
           "Did I assign owners to 1 Environmental, 1 Social, and 1 Governance KPI?"
         ],
         "keywords": "AIE, ESG, 5x5 Risk Matrix, LOTO, Fire Exit, MWAN, TRIR, CAPA",
-        "modelAnswer": "Phase 1 immediately eliminates KSA FastBox critical 5×5 risks: installing Zone D push-bar fire exits, personal LOTO + 30 mA RCDs, and certified man-cages in Zone B. After Zone D’s oil leak, our Accident Environmental Impact plan seals storm drains, excavates contaminated soil, and logs MWAN manifests. Monthly board reporting tracks E (solar/waste diversion), S (heat-rest compliance & TRIR), and G (unannounced night audits & 100% CAPA verification) for Vision 2030 tenders.",
+        "modelAnswer": "Phase 1 fixes FastBox's critical 5×5 hazards first: Zone D push-bar exits, LOTO with 30 mA RCDs, and Zone B cages. Our AIE plan seals drains and logs MWAN manifests, while board KPIs track solar, heat-rest, and CAPA.",
         "whyWorks": "Brings together risk-ranked life safety, multi-pathway AIE response, and transparent E-S-G governance.",
         "ccq": "Which ESG pillar covers publishing unedited night-shift safety audit findings to the board?",
         "matchers": []
@@ -13724,9 +13753,9 @@ export const CURRICULUM = {
           "tag": "Units 6–11 • Final Review & Pitch • ROUND #2",
           "stem": "Firefighters spray foam on a burning chemical pallet near storm drains. Which AIE threat needs fast blocking?",
           "options": [
-            "Office printer toner",
-            "Forklift seat fabric",
-            "Muster badge lanyard",
+            "Diesel spill absorbent",
+            "Stored battery casing",
+            "Leaking coolant drum",
             "Toxic firewater runoff"
           ],
           "ans": 3,
@@ -13815,6 +13844,34 @@ export const CURRICULUM = {
           ],
           "ans": 3,
           "rationale": "Integrated PDCA management aligns worker safety and environmental audits under one workflow."
+        },
+        {
+          "id": "R02_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Units 6–11 • Final Review & Pitch • ROUND #9",
+          "stem": "During a Zone B night audit, a supervisor hides two near-miss logs. Which ESG pillar fails first?",
+          "options": [
+            "Governance audit integrity",
+            "Environmental water target",
+            "Carbon offset reporting",
+            "Thermal cooling protection"
+          ],
+          "ans": 0,
+          "rationale": "Hiding safety audit logs breaks transparent oversight and directly violates the Governance pillar of ESG."
+        },
+        {
+          "id": "R02_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Units 6–11 • Final Review & Pitch • ROUND #10",
+          "stem": "A diesel tanker ruptures near Riyadh Hub's storm grate. Which immediate AIE step protects groundwater?",
+          "options": [
+            "Log parcel delay penalties",
+            "Deploy drain berms quickly",
+            "Repaint dock loading lanes",
+            "Order replacement tire set"
+          ],
+          "ans": 1,
+          "rationale": "Deploying spill berms over storm grates blocks fuel from entering drains and contaminating local soil and water."
         }
       ],
       "slideRanges": {
@@ -13842,7 +13899,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "Name one E, one S, and one G example from Riyadh Smart Fulfillment Hub.",
         "Summarize your highest-priority Zone A–D fix in under 20 seconds.",
-        "Explain how one active KPI protects workers better than TRIR alone."
+        "Explain how one active KPI protects workers better than TRIR alone.",
+        "Name one air, soil, or drain check required in an AIE review after a leak."
       ],
       "halfSentences": [
         [
@@ -13852,13 +13910,31 @@ export const CURRICULUM = {
         [
           "Strong executive safety pitches",
           "link critical hazards to dated owners and clear payback."
+        ],
+        [
+          "Transparent Governance reporting",
+          "shares unedited audit gaps and night-shift CAPA progress."
+        ],
+        [
+          "Damming storm grates with berms",
+          "stops toxic firewater runoff from polluting local groundwater."
+        ],
+        [
+          "Running ISO 45001 and ISO 14001 together",
+          "merges safety and environmental audits under one PDCA cycle."
+        ],
+        [
+          "Leading ESG indicators like solar kWh",
+          "show active progress before incidents or fines ever occur."
         ]
       ],
       "bingoPrompts": [
         "Can name all 3 ESG letters clearly",
         "Knows what AIE checks after a spill",
         "Can pitch 1 Zone D fix in 15 seconds",
-        "Can connect ISO 45001 and ISO 14001"
+        "Can connect ISO 45001 and ISO 14001",
+        "Can name 1 leading KPI beyond TRIR",
+        "Can explain why greenwashing harms G"
       ],
       "corridorHub": "Riyadh Smart Fulfillment Hub",
       "standardNote": "90 min • 25 slides",
