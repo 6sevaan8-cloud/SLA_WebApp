@@ -9352,7 +9352,8 @@ export const CURRICULUM = {
           "ثقافة العدالة تتعلم من الأخطاء غير المقصودة، لكنها تحاسب بعدل على المخالفات المتعمدة والمتهورة.",
           "أفضل محادثة سلامة تستغرق 5–10 دقائق، وتناقش خطراً حقيقياً واحداً مع صور وأسئلة تفاعلية.",
           "وجّه العامل باحترام بعيداً عن الإحراج العلني، وأغلق حلقة التغذية الراجعة سريعاً عند الإبلاغ."
-        ]
+        ],
+        "activityTip": "في المختبر التفاعلي، قدّم محادثة سلامة في 7 دقائق حول خطر واحد، ووجّه العامل على انفراد باحترام، وميّز في ثقافة العدالة بين الخطأ غير المقصود والمخالفة المتعمدة."
       },
       "stage1": {
         "intro": "Rules work only when people trust their leaders. At King Khalid Airport Cargo Hub, visible walks, respectful coaching, and sharp toolbox talks build a culture where crews speak up early.",
@@ -9440,7 +9441,7 @@ export const CURRICULUM = {
       "aiSim": {
         "title": "HSE Control Room — KKIA Cargo Leadership Coaching",
         "tabLabel": "2. HSE Control Room",
-        "brief": "King Khalid Airport Cargo Hub faces rising near-miss silence on the night ramp. Pick three leadership moves to restore open safety trust.",
+        "brief": "King Khalid Airport Cargo Hub faces rising near-miss silence on the night ramp. Pick six leadership moves to restore open safety trust.",
         "metricLabel": "Safety Culture Pulse",
         "controls": [
           {
@@ -9467,6 +9468,33 @@ export const CURRICULUM = {
               "Give free meal voucher",
               "Apply fair sanction now",
               "Ignore since no injury"
+            ],
+            "best": 1
+          },
+          {
+            "label": "4. Improper Lift on Dock 2 — Experienced loader bends back:",
+            "opts": [
+              "Coach privately with care",
+              "Shout across the dock bay",
+              "Post name on break wall"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Honest Cone Clip — New tug driver reports slip fast:",
+            "opts": [
+              "Cut weekly shift pay now",
+              "Ban phone incident reports",
+              "Thank him and check bay"
+            ],
+            "best": 2
+          },
+          {
+            "label": "6. Director Floor Walk — Entering mandatory helmet zone:",
+            "opts": [
+              "Skip helmet for brief tour",
+              "Wear full PPE and listen",
+              "Stay inside office glass"
             ],
             "best": 1
           }
@@ -9618,7 +9646,7 @@ export const CURRICULUM = {
           "Did I apply Just Culture to protect honest near-miss reporting?"
         ],
         "keywords": "Safety Culture, Toolbox Talk, Just Culture, open questions, near-miss",
-        "modelAnswer": "At King Khalid Cargo Hub, our 7-minute pre-shift Toolbox Talk focuses on wet ramp braking distances and asks loaders two open questions about blind spots. Supervisors thank crews for honest near-miss reports under Just Culture instead of blaming individuals, while fixing broken ramp drains the same shift.",
+        "modelAnswer": "At King Khalid Cargo Hub, our 7-minute Toolbox Talk uses one wet-ramp photo and asks loaders two open non-blame questions. Supervisors thank honest near-miss reports under Just Culture, log attendance, and fix broken drains the same shift.",
         "whyWorks": "Combines concise interactive toolbox leadership with psychological safety and fast hazard action.",
         "ccq": "What happens to near-miss reporting when supervisors punish honest slip-ups?",
         "matchers": []
@@ -9635,10 +9663,10 @@ export const CURRICULUM = {
           "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #1",
           "stem": "A plant manager walks through a mandatory helmet bay bareheaded while rushing to a meeting. Impact?",
           "options": [
-            "Erodes floor rule trust",
-            "Saves PPE budget cash",
+            "Harms floor rule trust",
+            "Saves PPE budget money",
             "Proves executive rank",
-            "Speeds audit closure"
+            "Speeds audit closures"
           ],
           "ans": 0,
           "rationale": "When leaders ignore PPE rules, crews quickly conclude safety standards are optional during busy hours."
@@ -9740,6 +9768,34 @@ export const CURRICULUM = {
           ],
           "ans": 0,
           "rationale": "Recording date, topic, and attendees tracks who heard the brief and ensures absentees catch up."
+        },
+        {
+          "id": "L14_Q9",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #9",
+          "stem": "Why can zero near-miss reports for a whole month warn of a weak safety culture?",
+          "options": [
+            "Staff fear blame or anger",
+            "All bay hazards vanished",
+            "Night shifts stopped work",
+            "Auditors closed all logs"
+          ],
+          "ans": 0,
+          "rationale": "Sudden zero reporting often signals workers stay silent out of fear of shouting, blame, or inaction."
+        },
+        {
+          "id": "L14_Q10",
+          "kind": "CASE_BLITZ",
+          "tag": "Unit 8 • CLOs 2.2, 3.1 • ROUND #10",
+          "stem": "How should a supervisor recognize a crew that wore full hearing protection all week?",
+          "options": [
+            "Wait until annual review",
+            "Praise safe work now",
+            "Stay quiet to save time",
+            "Raise lane speed limits"
+          ],
+          "ans": 1,
+          "rationale": "Immediate public praise reinforces safe habits far better than silence or waiting for yearly reviews."
         }
       ],
       "slideRanges": {
@@ -9767,7 +9823,8 @@ export const CURRICULUM = {
       "mixerPrompts": [
         "What makes a toolbox talk boring—and how do you fix it in 60 seconds?",
         "Share one example of respectful coaching versus loud blame.",
-        "Why do zero near-miss reports sometimes signal a weak safety culture?"
+        "Why do zero near-miss reports sometimes signal a weak safety culture?",
+        "How does wearing full PPE during a leader's floor walk affect frontline habits?"
       ],
       "halfSentences": [
         [
@@ -9777,13 +9834,31 @@ export const CURRICULUM = {
         [
           "Closing the feedback loop fast",
           "proves to workers that speaking up gets real hazards fixed."
+        ],
+        [
+          "Visible Felt Leadership means leaders",
+          "walk the floor in full PPE and fix real obstacles."
+        ],
+        [
+          "A 7-minute pre-shift Toolbox Talk uses",
+          "one live hazard, one visual prop, and two open questions."
+        ],
+        [
+          "Respectful supervisors always",
+          "coach unsafe habits privately and praise safe work publicly."
+        ],
+        [
+          "Open, non-blame floor questions help leaders",
+          "uncover practical blockers that drive risky shortcuts."
         ]
       ],
       "bingoPrompts": [
         "Can deliver a 1-minute sample toolbox hook",
         "Knows the difference between honest error and violation",
         "Can ask an open safety question without blame",
-        "Has seen a leader model full PPE on a site walk"
+        "Has seen a leader model full PPE on a site walk",
+        "Explained why zero near-misses can be a red flag",
+        "Named 3 ingredients of a 7-minute Toolbox Talk"
       ],
       "corridorHub": "King Khalid Airport Cargo Hub",
       "standardNote": "90 min • 27 slides",
