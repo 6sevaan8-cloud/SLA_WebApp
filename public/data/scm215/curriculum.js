@@ -1944,7 +1944,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 1 • Session 2",
       "unitRef": "Unit 1 (pp. 17–23) • CLOs 1.1, 3.1",
       "title": "Strategic Impact of SCM in Saudi Arabia & Vision 2030",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 21 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -4696,7 +4696,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 4 • Session 1",
       "unitRef": "Unit 4 (pp. 48–54) • CLOs 2.2, 3.1",
       "title": "Network Design, Facility Allocation & Capacity Planning",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -7458,7 +7458,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 6 • Session 2",
       "unitRef": "Unit 6 (pp. 79–87) • CLOs 2.1, 2.2",
       "title": "Core Lean Tools: 5S, Kanban Pull & Kaizen Culture",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -11321,7 +11321,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 10 • Workshop",
       "unitRef": "Unit 10 (pp. 124–135) • CLOs 2.1, 2.2, 3.1",
       "title": "Risk, Resilience & Disruption (COVID-19 Case Workshop)",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 20 slides",
       "isRamadanDefault": false,
       "slideCount": 24,
@@ -12441,7 +12441,7 @@ export const CURRICULUM = {
       "weekLabel": "Week 11 • Revision 1",
       "unitRef": "Final Revision 1 — Units 7–9 (pp. 88–123)",
       "title": "Final Revision 1: Six Sigma, Digital Stack & KPIs",
-      "standardNote": "90 min • 24 slides",
+      "standardNote": "90 min • 25 slides",
       "ramadanNote": "60 min • 19 slides",
       "isRamadanDefault": false,
       "slideCount": 25,
@@ -12509,8 +12509,10 @@ export const CURRICULUM = {
         "points": [
           "باريتو للترتيب، عظم السمكة للأسباب، وخريطة الضبط لمتابعة الحدود.",
           "WMS داخل المستودع، TMS خارجه، ERP يربط الشركة كلها.",
-          "تكلفة الخدمة تكشف العملاء الخاسرين رغم ارتفاع المبيعات!"
-        ]
+          "تكلفة الخدمة تكشف العملاء الخاسرين رغم ارتفاع المبيعات!",
+          "التركيز غير التراكمي: الاختبار النهائي يغطي الوحدات 7 إلى 12 فقط، فراجع الفروق الدقيقة بين كل أداة وأخرى."
+        ],
+        "activityTip": "طبّق كل أداة على مثال عملي من ميناء جدة الإسلامي أو مستودعات الرياض قبل الانتقال للخطوة التالية."
       },
       "stage1": {
         "blueprintTitle": "R03 Key Lesson Points",
@@ -12575,7 +12577,7 @@ export const CURRICULUM = {
       "aiSim": {
         "simType": "boardroom_sim",
         "title": "Final Rehearsal — Units 7–9",
-        "brief": "Solve 3 non-cumulative quality, software, and KPI cases cleanly.",
+        "brief": "Solve 6 non-cumulative quality, software, and KPI cases cleanly.",
         "briefMeta": {
           "Exam": "Final Rev 1",
           "Units": "7–9",
@@ -12588,7 +12590,7 @@ export const CURRICULUM = {
             "opts": [
               "Measure and analyze real data",
               "Change process steps on day one",
-              "Write control chart after launch"
+              "Skip baseline data before launch"
             ],
             "best": 0
           },
@@ -12609,9 +12611,36 @@ export const CURRICULUM = {
               "92% Fill Rate"
             ],
             "best": 2
+          },
+          {
+            "label": "4. Group Root Causes Under 6M",
+            "opts": [
+              "Fishbone diagram",
+              "Pareto bar chart",
+              "Control run chart"
+            ],
+            "best": 0
+          },
+          {
+            "label": "5. Route Trucks Outside the Gate",
+            "opts": [
+              "WMS floor system",
+              "TMS route system",
+              "ERP ledger suite"
+            ],
+            "best": 1
+          },
+          {
+            "label": "6. Spot Hidden Rush-Order Losses",
+            "opts": [
+              "Gross sales total",
+              "Order volume sum",
+              "Cost-to-Serve KPI"
+            ],
+            "best": 2
           }
         ],
-        "goodOutcome": "Units 7–9 locked tightly! Ready for Strategy, Risk & TBL revision.",
+        "goodOutcome": "6/6 right! Great work.",
         "trapNote": "Review DMAIC order, WMS vs. TMS, and Fill Rate math!"
       },
       "liveJigsaw": {
@@ -12643,8 +12672,8 @@ export const CURRICULUM = {
             ],
             "verifyAns": 0,
             "arHint": "التزم بترتيب DMAIC الصحيح.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why does Six Sigma focus on cutting variation instead of only improving the average?",
+            "stretchAns": "A good average can hide late or damaged shipments; cutting variation keeps nearly every order within target."
           },
           {
             "key": "B",
@@ -12659,13 +12688,13 @@ export const CURRICULUM = {
             "verifyPrompt": "Time chart?",
             "verifyOptions": [
               "Control Chart",
-              "ABC Grouping",
+              "ABC Rank List",
               "Pareto Chart"
             ],
             "verifyAns": 0,
             "arHint": "خريطة الضبط تتبع الأداء عبر الزمن.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "When should a supervisor pick a Control Chart instead of a Pareto Chart?",
+            "stretchAns": "Use a Control Chart to track process stability over time and spot spikes above UCL; use Pareto to rank top defect types."
           },
           {
             "key": "C",
@@ -12700,14 +12729,14 @@ export const CURRICULUM = {
             "spokenStarter": "5 crisp KPIs beat 80 charts.",
             "verifyPrompt": "Hidden loss?",
             "verifyOptions": [
-              "Low return rates",
-              "High gross sales",
-              "High Cost-to-Serve"
+              "Low return metrics",
+              "High sales volume",
+              "Cost-to-Serve jump"
             ],
             "verifyAns": 2,
             "arHint": "تكلفة الخدمة العالية تأكل هامش الربح.",
-            "stretchTrap": "",
-            "stretchAns": ""
+            "stretchTrap": "Why can a high-revenue client still be unprofitable for a logistics firm?",
+            "stretchAns": "Frequent tiny rush orders, special handling, and returns drive Cost-to-Serve above the sales margin."
           }
         ],
         "twist": "⚡ LIVE UPDATE: Ready to finish Unit 12 Strategic Fit & Final review!",
@@ -12734,7 +12763,7 @@ export const CURRICULUM = {
           "Includes Fill Rate math example."
         ],
         "keywords": "DMAIC, Pareto, WMS, TMS, Cost-to-Serve, Fill Rate",
-        "modelAnswer": "DMAIC cuts variation using real data. Pareto ranks 80/20, Fishbone maps why, Control tracks time limits. WMS = inside walls; TMS = outside. Cost-to-Serve exposes hidden rush losses.",
+        "modelAnswer": "DMAIC cuts variation with data. Pareto ranks 80/20 defects, Fishbone maps causes, and Control Charts track limits. WMS runs inside walls; TMS routes trucks outside. Cost-to-Serve exposes rush losses, while 460/500 gives 92% Fill Rate.",
         "whyWorks": "Covers all 3 practical checkpoints clearly.",
         "ccq": "Swap papers with a partner and check all 3 points.",
         "matchers": []
@@ -12908,6 +12937,18 @@ export const CURRICULUM = {
         {
           "q": "Quiz your partner on Pareto vs. Fishbone vs. Control Chart.",
           "clue": "Give 1 mini clue."
+        },
+        {
+          "q": "Name the 5 DMAIC steps in exact order from start to finish.",
+          "clue": "Start with Define."
+        },
+        {
+          "q": "Explain the dock-door boundary between WMS, TMS, and ERP.",
+          "clue": "Inside walls vs. outside road."
+        },
+        {
+          "q": "Compare Cost-to-Serve with Order Cycle Time on a Jeddah lane.",
+          "clue": "Money vs. speed."
         }
       ],
       "halfSentences": [
@@ -12918,13 +12959,31 @@ export const CURRICULUM = {
         [
           "Cost-to-Serve measures true client profit...",
           "...after counting rush drops, handling, and returns."
+        ],
+        [
+          "Six Sigma aims to cut variation...",
+          "...toward 3.4 defects per million opportunities."
+        ],
+        [
+          "A WMS directs daily work inside four walls...",
+          "...while a TMS routes trucks outside the gate."
+        ],
+        [
+          "Fill Rate checks shipped divided by ordered...",
+          "...so 460 out of 500 equals 92%."
+        ],
+        [
+          "Blockchain earns its cost only when...",
+          "...multiple outside firms must verify shared origin logs."
         ]
       ],
       "bingoPrompts": [
         "Define DMAIC.",
         "Define Fill Rate.",
         "WMS vs. TMS.",
-        "Define Benchmarking."
+        "Define Benchmarking.",
+        "Give a 6M Fishbone example.",
+        "Explain Cost-to-Serve."
       ]
     },
     {
