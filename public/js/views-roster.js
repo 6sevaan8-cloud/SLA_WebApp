@@ -1,3 +1,4 @@
+import { findCourseByCode, resolveMajor } from '../data/courses.js?v=258';
 import { esc } from './views-shift.js?v=59';
 
 const STUDENT_DOMAIN = 'student.sla.edu.sa';
@@ -72,7 +73,8 @@ function looksLikeHeaderRow(parts) {
   const hasName = joined.some((p) => /\b(full\s*)?name\b/.test(p));
   const hasId = joined.some((p) => /^(student|trainee|id|email|no\.?)(\s*(number|no\.?|id|#))?$/.test(p) || /student\s*(id|no|number|#)|trainee\s*id/.test(p));
   const hasCohort = joined.some((p) => /^(cohort|class|section|group)(\s*(name|id|code))?$/.test(p));
-  return (hasName && (hasId || hasCohort)) || (hasId && hasCohort);
+  const hasMajor = joined.some((p) => /\b(major|program|speciali[sz]ation|diploma|track)\b/.test(p));
+  return (hasName && (hasId || hasCohort || hasMajor)) || (hasId && (hasCohort || hasMajor)) || (hasCohort && hasMajor);
 }
 
 function cleanStudentNumber(raw) {
@@ -118,9 +120,13 @@ export function resolveSingleStudentInput({ studentNumber, fullName, email, coho
  * Supports:
  *   - 2-column: "JD2616049, Mohammed Majed" OR "ahmed@gmail.com, Ahmed Ali" (uses defaultCohortName)
  *   - 3-column: "C16 M1, JD2616049, Mohammed Majed" OR "JD2616049, Mohammed Majed, C16 M1"
+ *   - 4-column (with Major): "C16 M1, AISC, JD2616049, Mohammed Majed"
+ *     OR "C16 M1, JD2616049, Mohammed Majed, AISC"
+ *     OR "JD2616049, Mohammed Majed, C16 M1, AISC"
  *   - 4-column (with Email): "C16 M1, JD2616049, Mohammed Majed, mohammed@gmail.com"
+ *   - 5-column (with Major + Email): "C16 M1, AISC, JD2616049, Mohammed Majed, mohammed@gmail.com"
  *   - Tab-separated (Excel/Sheets paste), comma-separated (with quotes), or semicolon-separated
- *   - Header rows auto-detected and skipped ("Cohort, Student Number, Full Name, Email", etc.)
+ *   - Header rows auto-detected and skipped ("Cohort, Major, Student Number, Full Name, Email", etc.)
  */
 export function parseBulkRosterText(rawText, defaultCohortName = '') {
   const lines = String(rawText || '').split(/\r?\n/);
@@ -128,7 +134,7 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
   const fallbackCohort = String(defaultCohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
 
   let headerChecked = false;
-  let colMap = null; // { cohortIdx, idIdx, nameIdx, emailIdx }
+  let colMap = null; // { cohortIdx, majorIdx, idIdx, nameIdx, emailIdx }
 
   for (const line of lines) {
     const trimmed = line.trim();
@@ -141,10 +147,11 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
       if (looksLikeHeaderRow(parts)) {
         const lower = parts.map((p) => p.toLowerCase());
         const cohortIdx = lower.findIndex((p) => /cohort|class|section|group/.test(p));
+        const majorIdx = lower.findIndex((p) => /\b(major|program|speciali[sz]ation|diploma|track)\b/.test(p));
         const emailIdx = lower.findIndex((p) => /e-?mail/.test(p));
         const idIdx = lower.findIndex((p) => /student\s*(id|no|number|#)|trainee\s*id|^(id|number|no\.?)$/.test(p));
         const nameIdx = lower.findIndex((p) => /name/.test(p));
-        colMap = { cohortIdx, idIdx, nameIdx, emailIdx };
+        colMap = { cohortIdx, majorIdx, idIdx, nameIdx, emailIdx };
         continue;
       }
     }
@@ -153,6 +160,7 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
     let rawEmail = '';
     let fullName = '';
     let cohortName = fallbackCohort;
+    let rawMajor = '';
 
     if (colMap && colMap.nameIdx >= 0 && (colMap.idIdx >= 0 || colMap.emailIdx >= 0)) {
       rawId = colMap.idIdx >= 0 ? parts[colMap.idIdx] || '' : '';
@@ -161,7 +169,48 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
       if (colMap.cohortIdx >= 0 && parts[colMap.cohortIdx]) {
         cohortName = parts[colMap.cohortIdx];
       }
-    } else if (parts.length >= 4 && isEmail(parts[3])) {
+      if (colMap.majorIdx >= 0 && parts[colMap.majorIdx]) {
+        rawMajor = parts[colMap.majorIdx];
+      }
+    } else if (parts.length >= 4 && !(parts.length === 4 && isEmail(parts[3]))) {
+      const m1 = resolveMajor(parts[1]);
+      const m3 = resolveMajor(parts[3]);
+      if (m1 && looksLikeStudentId(parts[2])) {
+        // Cohort, Major, ID, Name (, Email)
+        cohortName = parts[0] || fallbackCohort;
+        rawMajor = parts[1] || '';
+        rawId = parts[2] || '';
+        fullName = parts[3] || '';
+        if (parts.length >= 5 && isEmail(parts[4])) rawEmail = parts[4];
+      } else if (looksLikeStudentId(parts[1]) && m3) {
+        // Cohort, ID, Name, Major (, Email)
+        cohortName = parts[0] || fallbackCohort;
+        rawId = parts[1] || '';
+        fullName = parts[2] || '';
+        rawMajor = parts[3] || '';
+        if (parts.length >= 5 && isEmail(parts[4])) rawEmail = parts[4];
+      } else if (looksLikeStudentId(parts[0]) && m3) {
+        // ID, Name, Cohort, Major (, Email)
+        rawId = parts[0] || '';
+        fullName = parts[1] || '';
+        cohortName = parts[2] || fallbackCohort;
+        rawMajor = parts[3] || '';
+        if (parts.length >= 5 && isEmail(parts[4])) rawEmail = parts[4];
+      } else if (parts.length >= 5 && isEmail(parts[4])) {
+        // Fallback 5-col with email at end: Cohort, Major, ID, Name, Email
+        cohortName = parts[0] || fallbackCohort;
+        rawMajor = parts[1] || '';
+        rawId = parts[2] || '';
+        fullName = parts[3] || '';
+        rawEmail = parts[4] || '';
+      } else {
+        // Fallback 4-col with Cohort, Major, ID, Name
+        cohortName = parts[0] || fallbackCohort;
+        rawMajor = parts[1] || '';
+        rawId = parts[2] || '';
+        fullName = parts.slice(3).join(' ');
+      }
+    } else if (parts.length === 4 && isEmail(parts[3])) {
       cohortName = parts[0] || fallbackCohort;
       rawId = parts[1] || '';
       fullName = parts[2] || '';
@@ -199,6 +248,8 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
     const cleanNum = cleanStudentNumber(rawId || emailCandidate);
     const cleanName = String(fullName || '').trim().replace(/\s+/g, ' ').slice(0, 100);
     const cleanCohort = String(cohortName || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+    const cleanMajorRaw = String(rawMajor || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+    const resolvedMajor = cleanMajorRaw ? resolveMajor(cleanMajorRaw) : null;
 
     // Secondary guard against stray header rows in the middle of pasted data
     if (/^(student|trainee|id|email|no\.?)$/i.test(cleanNum) && /name/i.test(cleanName)) continue;
@@ -211,7 +262,11 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
       studentNumber: cleanNum || 'STUDENT',
       fullName: cleanName,
       email,
-      cohortName: cleanCohort
+      cohortName: cleanCohort,
+      majorRaw: cleanMajorRaw,
+      majorCode: resolvedMajor ? resolvedMajor.code : '',
+      majorCourseCode: resolvedMajor ? resolvedMajor.courseCode : '',
+      majorActive: resolvedMajor ? !!resolvedMajor.active : false
     });
   }
 
@@ -224,16 +279,49 @@ export function parseBulkRosterText(rawText, defaultCohortName = '') {
 export function summarizeParsedRoster(rows) {
   const list = Array.isArray(rows) ? rows : [];
   const cohortSet = new Set();
+  const majorCounts = {};
+  const activeMap = new Map();
+  const inactiveMap = new Map();
+  const unmatchedSet = new Set();
   let missingCohortCount = 0;
+  let hasMajors = false;
+
   for (const r of list) {
     if (r.cohortName) cohortSet.add(r.cohortName);
     else missingCohortCount += 1;
+
+    if (r.majorRaw) hasMajors = true;
+    if (r.majorCode) {
+      majorCounts[r.majorCode] = (majorCounts[r.majorCode] || 0) + 1;
+      const targetMap = r.majorActive ? activeMap : inactiveMap;
+      const existing = targetMap.get(r.majorCode) || {
+        majorCode: r.majorCode,
+        courseCode: r.majorCourseCode,
+        count: 0
+      };
+      existing.count += 1;
+      targetMap.set(r.majorCode, existing);
+    } else if (r.majorRaw) {
+      unmatchedSet.add(r.majorRaw);
+    }
   }
   const cohorts = Array.from(cohortSet).sort((a, b) => a.localeCompare(b));
+  const activeMajorRoutes = Array.from(activeMap.values()).sort((a, b) =>
+    String(a.courseCode).localeCompare(String(b.courseCode))
+  );
+  const inactiveMajors = Array.from(inactiveMap.values()).sort((a, b) =>
+    String(a.courseCode).localeCompare(String(b.courseCode))
+  );
+  const unmatchedMajors = Array.from(unmatchedSet).sort((a, b) => a.localeCompare(b));
   return {
     count: list.length,
     cohorts,
-    missingCohortCount
+    missingCohortCount,
+    hasMajors,
+    majorCounts,
+    activeMajorRoutes,
+    inactiveMajors,
+    unmatchedMajors
   };
 }
 
@@ -242,6 +330,8 @@ export function summarizeParsedRoster(rows) {
  */
 export function renderRosterManagerHtml(state) {
   const courseCode = state.activeCourse || 'AIS215';
+  const courseMeta = findCourseByCode(courseCode);
+  const isMajorCourse = courseMeta?.grouping === 'major';
   const cohorts = [...(state.cohortsList || [])].sort((a, b) =>
     String(a.cohortName || '').localeCompare(String(b.cohortName || ''))
   );
@@ -261,6 +351,11 @@ export function renderRosterManagerHtml(state) {
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
           <h1 style="margin:0;font-size:1.35rem;">👥 ${esc(courseCode)} Cohorts &amp; Roster</h1>
+          ${
+            isMajorCourse
+              ? `<div style="margin-top:4px;"><span class="badge badge-warn" style="background:#FEF3C7;color:#92400E;border-color:#FCD34D;">🎓 Major Class (${esc(courseMeta.majorCode || courseCode)})</span></div>`
+              : ''
+          }
           <div style="font-size:0.86rem;color:#BAE6FD;margin-top:2px;">
             Preloaded students sign in with their Student Number (<code>@student.sla.edu.sa</code>) or a custom email.
           </div>
@@ -283,7 +378,7 @@ export function renderRosterManagerHtml(state) {
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
         <h2 style="margin:0;font-size:1.05rem;">1. Cohorts (Classes)</h2>
         <form style="display:flex;gap:6px;flex-wrap:wrap;" onsubmit="event.preventDefault();window.AIS.createCohort();">
-          <input id="newCohortNameInput" class="input" style="width:150px;padding:7px 10px;" maxlength="32" placeholder="e.g. C16 M1" />
+          <input id="newCohortNameInput" class="input" style="width:150px;padding:7px 10px;" maxlength="32" placeholder="${isMajorCourse ? `e.g. ${esc(courseMeta.majorCode || 'AISC')} Major` : 'e.g. C16 M1'}" />
           <button type="submit" class="btn cyan" style="padding:7px 12px;">+ Add Cohort</button>
         </form>
       </div>

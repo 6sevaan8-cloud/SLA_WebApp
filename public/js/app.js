@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=59';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=258';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -14,16 +14,16 @@ import {
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=59';
+} from './views-home.js?v=258';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=59';
+} from './views-roster.js?v=258';
 import { renderTeacherPaperHubHtml } from './views-paper.js?v=59';
-import { renderAdminPanelHtml } from './views-admin.js?v=59';
+import { renderAdminPanelHtml } from './views-admin.js?v=258';
 import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=59';
 import { renderExtraStudyHubHtml } from './views-extra-study.js?v=59';
 import {
@@ -1757,6 +1757,16 @@ window.AIS = {
     });
   },
 
+  selectAdminCoursesByGrouping(grouping) {
+    const wantMajor = grouping === 'major';
+    document.querySelectorAll('input[name="admStudentCourse"]').forEach((el) => {
+      const meta = findCourseByCode(el.value);
+      const isMajor = meta?.grouping === 'major';
+      el.checked = wantMajor ? isMajor : !isMajor;
+    });
+    this.previewAdminRoster();
+  },
+
   async adminAddSingleStudent() {
     if (!state.isAdmin || state.adminBusy) return;
     const courseCodes = Array.from(document.querySelectorAll('input[name="admSingleCourse"]:checked')).map((el) =>
@@ -1862,9 +1872,10 @@ window.AIS = {
 
   downloadRosterTemplate() {
     const csv = [
-      'Cohort,Student Number,Full Name',
-      'C16 M1,JD2616049,Mohammed Majed',
-      'C16 M2,JD2616023,Ibrahim Alnamlah'
+      'Cohort,Major,Student Number,Full Name',
+      'C16 M1,AISC,JD2616049,Mohammed Majed',
+      'C16 M2,LSCM,JD2616023,Ibrahim Alnamlah',
+      'C16 M1,HSE,JD2616055,Khalid Alharbi'
     ].join('\n');
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const url = URL.createObjectURL(blob);
@@ -1882,6 +1893,15 @@ window.AIS = {
     if (!preview) return;
     const raw = document.getElementById('admBulkRosterTextarea')?.value || '';
     const defaultCohort = document.getElementById('admDefaultCohort')?.value || '';
+    const majorPrefix = String(document.getElementById('admMajorGroupPrefix')?.value || '').trim().replace(/\s+/g, ' ');
+    const autoRoute = document.getElementById('admAutoRouteMajors')?.checked !== false;
+    const checkedCodes = Array.from(document.querySelectorAll('input[name="admStudentCourse"]:checked')).map((el) =>
+      String(el.value).toUpperCase()
+    );
+    const checkedMajorCodes = checkedCodes.filter((cc) => findCourseByCode(cc)?.grouping === 'major');
+    const formatMajorGroup = (majorCode) =>
+      (majorPrefix ? `${majorPrefix} ${majorCode}` : `${majorCode} Major`).slice(0, 40);
+
     const rows = parseBulkRosterText(raw, defaultCohort);
     if (!rows.length) {
       preview.style.color = 'var(--muted)';
@@ -1892,13 +1912,45 @@ window.AIS = {
     const cohortText = summary.cohorts.length
       ? `${summary.cohorts.length} cohort${summary.cohorts.length === 1 ? '' : 's'} (${summary.cohorts.slice(0, 6).join(', ')}${summary.cohorts.length > 6 ? ', …' : ''})`
       : 'no cohort detected';
-    if (summary.missingCohortCount > 0) {
-      preview.style.color = '#991B1B';
-      preview.textContent = `Parsed ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText} — ⚠ ${summary.missingCohortCount} row(s) missing a cohort. Fill "Default Cohort" or add a Cohort column.`;
+
+    const parts = [];
+    let isWarn = false;
+    let isErr = false;
+
+    if (summary.missingCohortCount > 0 && (!autoRoute || !summary.hasMajors || checkedCodes.some((cc) => findCourseByCode(cc)?.grouping !== 'major'))) {
+      isErr = true;
+      parts.push(`Parsed ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText} — ⚠ ${summary.missingCohortCount} row(s) missing a cohort. Fill "Default Cohort" or add a Cohort column.`);
     } else {
-      preview.style.color = '#065F46';
-      preview.textContent = `Ready: ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText}.`;
+      parts.push(`Ready: ${summary.count} student${summary.count === 1 ? '' : 's'} across ${cohortText}.`);
     }
+
+    if (autoRoute && summary.hasMajors) {
+      const shownRoutes = checkedMajorCodes.length
+        ? summary.activeMajorRoutes.filter((r) => checkedMajorCodes.includes(r.courseCode))
+        : summary.activeMajorRoutes;
+      if (shownRoutes.length) {
+        parts.push(
+          `Major routing: ${shownRoutes.map((r) => `${r.courseCode}: ${r.count} → "${formatMajorGroup(r.majorCode)}"`).join(' • ')}`
+        );
+      }
+      if (summary.inactiveMajors.length) {
+        parts.push(
+          `Not yet on platform: ${summary.inactiveMajors.map((m) => `${m.majorCode} (${m.count})`).join(', ')}`
+        );
+      }
+      if (summary.unmatchedMajors.length) {
+        isWarn = true;
+        parts.push(`⚠ Unmatched major value(s): ${summary.unmatchedMajors.slice(0, 5).join(', ')}`);
+      }
+    } else if (!summary.hasMajors && checkedMajorCodes.length && summary.cohorts.length > 1) {
+      isWarn = true;
+      parts.push(
+        `⚠ ${checkedMajorCodes.join(', ')} is a Major (*215) course: ${summary.cohorts.length} cohorts will be kept in separate rooms unless you use a Major column or one shared Default Cohort.`
+      );
+    }
+
+    preview.style.color = isErr ? '#991B1B' : isWarn ? '#92400E' : '#065F46';
+    preview.textContent = parts.join('  |  ');
   },
 
   async adminBulkUploadStudents() {
@@ -1906,23 +1958,33 @@ window.AIS = {
     const courseCodes = Array.from(document.querySelectorAll('input[name="admStudentCourse"]:checked')).map((el) =>
       String(el.value).toUpperCase()
     );
-    if (!courseCodes.length) {
-      state.adminMsg = 'Select at least 1 course to enroll students into.';
-      state.adminMsgErr = true;
-      render();
-      return;
-    }
+    const sharedCourses = courseCodes.filter((cc) => findCourseByCode(cc)?.grouping !== 'major');
+    const checkedMajorCourses = courseCodes.filter((cc) => findCourseByCode(cc)?.grouping === 'major');
+    const autoRoute = document.getElementById('admAutoRouteMajors')?.checked !== false;
+    const majorPrefix = String(document.getElementById('admMajorGroupPrefix')?.value || '').trim().replace(/\s+/g, ' ');
+    const formatMajorGroup = (majorCode) =>
+      (majorPrefix ? `${majorPrefix} ${majorCode}` : `${majorCode} Major`).slice(0, 40);
+
     const raw = document.getElementById('admBulkRosterTextarea')?.value || '';
     const defaultCohort = document.getElementById('admDefaultCohort')?.value || '';
     const rows = parseBulkRosterText(raw, defaultCohort);
     if (!rows.length) {
-      state.adminMsg = 'No valid student rows found. Use: Cohort, Student Number, Full Name';
+      state.adminMsg = 'No valid student rows found. Use: Cohort, Major, Student Number, Full Name (or 2/3-col).';
       state.adminMsgErr = true;
       render();
       return;
     }
     const summary = summarizeParsedRoster(rows);
-    if (summary.missingCohortCount > 0) {
+    const useMajorRouting = autoRoute && summary.hasMajors;
+
+    if (!courseCodes.length && !(useMajorRouting && summary.activeMajorRoutes.length > 0)) {
+      state.adminMsg = 'Select at least 1 course (or include a valid Major column with Auto-route enabled).';
+      state.adminMsgErr = true;
+      render();
+      return;
+    }
+    const needsCohort = sharedCourses.length > 0 || (!useMajorRouting && checkedMajorCourses.length > 0);
+    if (needsCohort && summary.missingCohortCount > 0) {
       state.adminMsg = `${summary.missingCohortCount} row(s) are missing a cohort. Enter a Default Cohort or include a Cohort column.`;
       state.adminMsgErr = true;
       render();
@@ -1937,49 +1999,98 @@ window.AIS = {
       const ops = [];
       const affectedCohortIds = [];
       const seenCohorts = new Set();
+      const touchedCourses = new Set();
+      const routedCounts = new Map();
 
-      for (const code of courseCodes) {
-        for (const r of rows) {
-          const cohortId = makeCohortId(code, r.cohortName);
-          if (!seenCohorts.has(cohortId)) {
-            seenCohorts.add(cohortId);
-            affectedCohortIds.push(cohortId);
-            ops.push({
-              ref: doc(db, 'cohorts', cohortId),
-              data: {
-                cohortId,
-                courseCode: code,
-                cohortName: r.cohortName.slice(0, 40),
-                studentCount: 0,
-                createdAt: now,
-                updatedAt: now
-              }
-            });
-          }
+      const enqueueEnrollment = (code, groupName, r) => {
+        const cleanGroup = String(groupName || '').trim().slice(0, 40) || 'General';
+        const cohortId = makeCohortId(code, cleanGroup);
+        touchedCourses.add(code);
+        if (!seenCohorts.has(cohortId)) {
+          seenCohorts.add(cohortId);
+          affectedCohortIds.push(cohortId);
           ops.push({
-            ref: doc(db, 'rosters', code, 'students', r.email),
+            ref: doc(db, 'cohorts', cohortId),
             data: {
-              courseCode: code,
               cohortId,
-              cohortName: r.cohortName.slice(0, 40),
-              studentNumber: r.studentNumber.slice(0, 40),
-              fullName: r.fullName.slice(0, 100),
-              email: r.email.slice(0, 120),
-              active: true,
+              courseCode: code,
+              cohortName: cleanGroup,
+              studentCount: 0,
               createdAt: now,
               updatedAt: now
             }
           });
         }
+        ops.push({
+          ref: doc(db, 'rosters', code, 'students', r.email),
+          data: {
+            courseCode: code,
+            cohortId,
+            cohortName: cleanGroup,
+            studentNumber: r.studentNumber.slice(0, 40),
+            fullName: r.fullName.slice(0, 100),
+            email: r.email.slice(0, 120),
+            active: true,
+            createdAt: now,
+            updatedAt: now
+          }
+        });
+      };
+
+      // 1. Cohort-based (shared) courses
+      for (const code of sharedCourses) {
+        for (const r of rows) {
+          enqueueEnrollment(code, r.cohortName, r);
+        }
+      }
+
+      // 2. Major-specific (*215) courses
+      if (useMajorRouting) {
+        for (const r of rows) {
+          if (!r.majorActive || !r.majorCourseCode) continue;
+          if (checkedMajorCourses.length > 0 && !checkedMajorCourses.includes(r.majorCourseCode)) continue;
+          const groupName = formatMajorGroup(r.majorCode);
+          enqueueEnrollment(r.majorCourseCode, groupName, r);
+          const key = `${r.majorCourseCode}:${groupName}`;
+          routedCounts.set(key, (routedCounts.get(key) || 0) + 1);
+        }
+      } else {
+        for (const code of checkedMajorCourses) {
+          for (const r of rows) {
+            enqueueEnrollment(code, r.cohortName, r);
+          }
+        }
+      }
+
+      if (!ops.length) {
+        state.adminMsg = 'No matching enrollments to write. Check selected courses or Major column values.';
+        state.adminMsgErr = true;
+        return;
       }
 
       await commitRosterOps(ops);
       await refreshAdminAllRosters();
       await syncCohortCounts(affectedCohortIds);
-      if (state.activeCourse && courseCodes.includes(state.activeCourse.toUpperCase())) {
+      if (state.activeCourse && touchedCourses.has(state.activeCourse.toUpperCase())) {
         refreshRosterStudents(state.activeCourse);
       }
-      state.adminMsg = `Enrolled ${summary.count} student(s) across ${summary.cohorts.length} cohort(s) into ${courseCodes.join(', ')}.`;
+
+      const msgParts = [];
+      if (sharedCourses.length) {
+        msgParts.push(`Enrolled ${summary.count} student(s) across ${summary.cohorts.length} cohort(s) into ${sharedCourses.join(', ')}`);
+      }
+      if (routedCounts.size) {
+        const routeList = Array.from(routedCounts.entries())
+          .sort((a, b) => a[0].localeCompare(b[0]))
+          .map(([k, cnt]) => {
+            const [cc, gn] = k.split(':');
+            return `${cc} → "${gn}" (${cnt})`;
+          });
+        msgParts.push(`Major-routed: ${routeList.join(', ')}`);
+      } else if (!useMajorRouting && checkedMajorCourses.length) {
+        msgParts.push(`Enrolled ${summary.count} student(s) into ${checkedMajorCourses.join(', ')}`);
+      }
+      state.adminMsg = msgParts.join(' • ') + '.';
       state.adminMsgErr = false;
       playTone('ok');
     } catch (err) {

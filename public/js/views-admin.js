@@ -1,7 +1,14 @@
-import { SLA_COURSES } from '../data/courses.js?v=59';
+import { SLA_COURSES } from '../data/courses.js?v=258';
 import { esc } from './views-shift.js?v=59';
 
 const OWNER_EMAIL = '6sevaan8@gmail.com';
+
+function courseGroupingBadge(c) {
+  if (c && c.grouping === 'major') {
+    return `<span style="font-size:0.68rem;padding:1px 6px;border-radius:999px;background:#FEF3C7;color:#92400E;font-weight:800;border:1px solid #FCD34D;">Major</span>`;
+  }
+  return '';
+}
 
 function renderStaffTabHtml(state, sortedCourses) {
   const staff = [...(state.staffList || [])].sort(
@@ -193,6 +200,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
           <div>
             <label class="field-label">Cohort <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
             <input id="admSingleCohort" class="input" type="text" list="adminCohortsList" maxlength="40" placeholder="e.g. C16 M1 (blank = General)" />
+            <div style="font-size:0.74rem;color:var(--muted);margin-top:3px;">For Major (*215) courses, use one shared group name (e.g. <code>AISC Major</code>) so all cohorts in that major share one live room.</div>
           </div>
         </div>
         <div style="margin-bottom:12px;">
@@ -209,7 +217,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
                 (c) => `
               <label style="display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border:1.5px solid var(--bdr);border-radius:999px;background:#F8FAFC;font-size:0.84rem;font-weight:700;cursor:pointer;">
                 <input type="checkbox" name="admSingleCourse" value="${esc(c.code)}" />
-                ${c.icon} ${esc(c.code)}
+                ${c.icon} ${esc(c.code)} ${courseGroupingBadge(c)}
               </label>
             `
               )
@@ -231,7 +239,9 @@ function renderStudentsTabHtml(state, sortedCourses) {
       <div style="margin-bottom:12px;">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
           <label class="field-label" style="margin:0;">1. Select Courses</label>
-          <div style="display:flex;gap:6px;">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.selectAdminCoursesByGrouping('cohort')">Shared (Cohort) Courses</button>
+            <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.selectAdminCoursesByGrouping('major')">Major (*215) Courses</button>
             <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.toggleAllAdminCourses(true)">Select All</button>
             <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;" onclick="window.AIS.toggleAllAdminCourses(false)">Clear</button>
           </div>
@@ -241,8 +251,8 @@ function renderStudentsTabHtml(state, sortedCourses) {
             .map(
               (c) => `
             <label style="display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border:1.5px solid var(--bdr);border-radius:999px;background:#F8FAFC;font-size:0.84rem;font-weight:700;cursor:pointer;">
-              <input type="checkbox" name="admStudentCourse" value="${esc(c.code)}" />
-              ${c.icon} ${esc(c.code)}
+              <input type="checkbox" name="admStudentCourse" value="${esc(c.code)}" onchange="window.AIS.previewAdminRoster()" />
+              ${c.icon} ${esc(c.code)} ${courseGroupingBadge(c)}
             </label>
           `
             )
@@ -250,9 +260,22 @@ function renderStudentsTabHtml(state, sortedCourses) {
         </div>
       </div>
 
-      <div style="margin-bottom:12px;max-width:280px;">
-        <label class="field-label">2. Default Cohort (optional if sheet has Cohort column)</label>
-        <input id="admDefaultCohort" class="input" type="text" maxlength="40" placeholder="e.g. C16 M1" oninput="window.AIS.previewAdminRoster()" />
+      <div class="grid-2" style="gap:10px;margin-bottom:10px;">
+        <div>
+          <label class="field-label">2. Default Cohort <span style="font-weight:400;color:var(--muted);">(for Cohort courses if sheet has no Cohort column)</span></label>
+          <input id="admDefaultCohort" class="input" type="text" maxlength="40" placeholder="e.g. C16 M1" oninput="window.AIS.previewAdminRoster()" />
+        </div>
+        <div>
+          <label class="field-label">Major Group Prefix <span style="font-weight:400;color:var(--muted);">(optional, e.g. C16 → "C16 AISC")</span></label>
+          <input id="admMajorGroupPrefix" class="input" type="text" maxlength="24" placeholder='Blank → "AISC Major"' oninput="window.AIS.previewAdminRoster()" />
+        </div>
+      </div>
+
+      <div style="margin-bottom:12px;">
+        <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.84rem;font-weight:700;cursor:pointer;color:var(--navy);">
+          <input type="checkbox" id="admAutoRouteMajors" checked onchange="window.AIS.previewAdminRoster()" />
+          Auto-route Major (*215) courses using the Major column (groups students by Major instead of Cohort)
+        </label>
       </div>
 
       <div style="margin-bottom:10px;">
@@ -265,7 +288,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
           id="admBulkRosterTextarea"
           class="textarea"
           style="min-height:140px;font-family:monospace;font-size:0.85rem;"
-          placeholder="Paste from Excel / Sheets (with or without Cohort column):&#10;C16 M1, JD2616049, Mohammed Majed&#10;C16 M2, JD2616023, Ibrahim Alnamlah"
+          placeholder="Paste from Excel / Sheets (Cohort, Major, Student #, Name — or legacy 2/3-col):&#10;C16 M1, AISC, JD2616049, Mohammed Majed&#10;C16 M2, LSCM, JD2616023, Ibrahim Alnamlah&#10;C16 M1, HSE, JD2616055, Khalid Alharbi"
           oninput="window.AIS.previewAdminRoster()"
         ></textarea>
       </div>
@@ -297,13 +320,14 @@ function renderStudentsTabHtml(state, sortedCourses) {
                     (c) => `
                   <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid var(--bdr);border-radius:999px;background:#F8FAFC;font-size:0.82rem;font-weight:700;cursor:pointer;">
                     <input type="checkbox" name="admCopyCourse" value="${esc(c.code)}" />
-                    ${esc(c.code)}
+                    ${esc(c.code)} ${courseGroupingBadge(c)}
                   </label>
                 `
                   )
                   .join('')}
               </div>
             </div>
+            <div style="font-size:0.78rem;color:var(--muted);margin-bottom:10px;">Tip: Major (*215) courses usually group students by Major (not Cohort).</div>
             <button type="button" class="btn cyan" ${busy ? 'disabled' : ''} onclick="window.AIS.adminCopyCohortToCourses()">
               ${busy ? 'Enrolling...' : 'Enroll Cohort in Checked Courses'}
             </button>

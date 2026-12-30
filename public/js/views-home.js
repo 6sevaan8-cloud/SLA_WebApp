@@ -1,4 +1,4 @@
-import { SLA_COURSES } from '../data/courses.js?v=59';
+import { SLA_COURSES } from '../data/courses.js?v=258';
 import { esc } from './views-shift.js?v=59';
 
 export function filterCourses(search = '', statusFilter = 'ALL', trackFilter = 'ALL', allowedCodes = null) {

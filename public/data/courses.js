@@ -15,6 +15,8 @@ export const SLA_COURSES = [
     code: 'AIS215',
     active: true,
     rosterLocked: true,
+    grouping: 'major',
+    majorCode: 'AISC',
     icon: '🚛',
     accent: 'cyan',
     track: 'AI & Supply Chain',
@@ -30,6 +32,7 @@ export const SLA_COURSES = [
     code: 'ENG101',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '🗣️',
     accent: 'teal',
     track: 'English',
@@ -45,6 +48,7 @@ export const SLA_COURSES = [
     code: 'ENG201',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '📝',
     accent: 'purple',
     track: 'English',
@@ -60,6 +64,7 @@ export const SLA_COURSES = [
     code: 'FTO211',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '🚢',
     accent: 'cyan',
     track: 'Freight & Transport',
@@ -76,6 +81,8 @@ export const SLA_COURSES = [
     code: 'HSE215',
     active: true,
     rosterLocked: true,
+    grouping: 'major',
+    majorCode: 'HSE',
     icon: '🛡️',
     accent: 'warn',
     track: 'Health & Safety',
@@ -92,6 +99,7 @@ export const SLA_COURSES = [
     code: 'OHS113',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '🦺',
     accent: 'warn',
     track: 'Health & Safety',
@@ -107,6 +115,7 @@ export const SLA_COURSES = [
     code: 'RLO214',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '🦾',
     accent: 'purple',
     track: 'Robotics & Automation',
@@ -123,6 +132,8 @@ export const SLA_COURSES = [
     code: 'SCM215',
     active: true,
     rosterLocked: true,
+    grouping: 'major',
+    majorCode: 'LSCM',
     icon: '🌐',
     accent: 'teal',
     track: 'Supply Chain',
@@ -139,6 +150,7 @@ export const SLA_COURSES = [
     code: 'SSK103',
     active: true,
     rosterLocked: true,
+    grouping: 'cohort',
     icon: '🤝',
     accent: 'ok',
     track: 'Workplace Skills',
@@ -151,6 +163,111 @@ export const SLA_COURSES = [
     keywords: ['soft skills', 'teamwork', 'time management', 'communication', 'customer', 'workplace', 'career']
   }
 ];
+
+export const SLA_MAJORS = [
+  {
+    code: 'AISC',
+    courseCode: 'AIS215',
+    active: true,
+    name: 'Artificial Intelligence & Automation in Supply Chains',
+    aliases: ['aisc', 'ais215', 'ai', 'ai automation', 'artificial intelligence']
+  },
+  {
+    code: 'ECLM',
+    courseCode: 'ECL215',
+    active: false,
+    name: 'E-Commerce & Last Mile Operation',
+    aliases: ['eclm', 'ecl215', 'ecommerce', 'e commerce', 'last mile']
+  },
+  {
+    code: 'FOCL',
+    courseCode: 'FFC215',
+    active: false,
+    name: 'Freight Forwarding & Customs Clearance',
+    aliases: ['focl', 'ffc215', 'freight forwarding', 'customs clearance', 'customs']
+  },
+  {
+    code: 'HSE',
+    courseCode: 'HSE215',
+    active: true,
+    name: 'Health, Safety, and Environment',
+    aliases: ['hse', 'hse215', 'ehs', 'health safety and environment', 'health safety environment']
+  },
+  {
+    code: 'LSCE',
+    courseCode: 'LSC215',
+    active: false,
+    name: 'Logistics Sales and Customer Excellence',
+    aliases: ['lsce', 'lsc215', 'logistics sales', 'customer excellence']
+  },
+  {
+    code: 'LSCM',
+    courseCode: 'SCM215',
+    active: true,
+    name: 'Logistics & Supply Chain Management',
+    aliases: ['lscm', 'scm', 'scm215', 'lscm215', 'supply chain management']
+  },
+  {
+    code: 'PRM',
+    courseCode: 'PRM215',
+    active: false,
+    name: 'Procurement Management',
+    aliases: ['prm', 'prm215', 'procurement', 'procurement management']
+  },
+  {
+    code: 'WHIM',
+    courseCode: 'WIM215',
+    active: false,
+    name: 'Warehouse & Inventory Management',
+    aliases: ['whim', 'wim215', 'warehouse', 'inventory management', 'warehouse inventory']
+  }
+];
+
+export function resolveMajor(raw) {
+  const cleaned = String(raw || '')
+    .trim()
+    .toLowerCase()
+    .replace(/&/g, ' ')
+    .replace(/[^a-z0-9\s-]/g, ' ')
+    .replace(/[-_]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!cleaned) return null;
+  const compact = cleaned.replace(/\s+/g, '');
+
+  // 1. Exact major code, *215 course code, or exact alias
+  for (const m of SLA_MAJORS) {
+    if (compact === m.code.toLowerCase() || compact === m.courseCode.toLowerCase()) return m;
+    if (m.aliases.some((a) => cleaned === a || compact === a.replace(/\s+/g, ''))) return m;
+  }
+
+  // 2. Unambiguous diploma title keywords
+  if (cleaned.includes('artificial intelligence') || cleaned.includes('automation')) {
+    return SLA_MAJORS.find((m) => m.code === 'AISC') || null;
+  }
+  if (cleaned.includes('e commerce') || cleaned.includes('ecommerce') || cleaned.includes('last mile')) {
+    return SLA_MAJORS.find((m) => m.code === 'ECLM') || null;
+  }
+  if (cleaned.includes('freight forwarding') || cleaned.includes('customs')) {
+    return SLA_MAJORS.find((m) => m.code === 'FOCL') || null;
+  }
+  if (cleaned.includes('health') && cleaned.includes('safety')) {
+    return SLA_MAJORS.find((m) => m.code === 'HSE') || null;
+  }
+  if (cleaned.includes('logistics sales') || cleaned.includes('customer excellence')) {
+    return SLA_MAJORS.find((m) => m.code === 'LSCE') || null;
+  }
+  if (cleaned.includes('procurement')) {
+    return SLA_MAJORS.find((m) => m.code === 'PRM') || null;
+  }
+  if (cleaned.includes('warehouse') || cleaned.includes('inventory')) {
+    return SLA_MAJORS.find((m) => m.code === 'WHIM') || null;
+  }
+  if (cleaned.includes('supply chain management')) {
+    return SLA_MAJORS.find((m) => m.code === 'LSCM') || null;
+  }
+  return null;
+}
 
 export function findCourseByCode(code) {
   const clean = String(code || '').trim().toUpperCase();
