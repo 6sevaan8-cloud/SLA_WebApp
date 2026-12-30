@@ -113,6 +113,7 @@ rules_version = '2';
 //       - studentNumber: string (required, <= 40 chars)
 //       - fullName: string (required, <= 100 chars)
 //       - email: string (required, <= 120 chars, lower() must equal {emailLower})
+//       - major: string | null (optional, <= 40 chars)
 //       - active: bool (optional)
 //       - createdAt / updatedAt: timestamp | string | int (optional)
 //
@@ -737,7 +738,7 @@ service cloud.firestore {
       return data is map &&
         data.keys().hasOnly([
           'courseCode', 'cohortId', 'cohortName', 'studentNumber',
-          'fullName', 'email', 'active', 'createdAt', 'updatedAt'
+          'fullName', 'email', 'major', 'active', 'createdAt', 'updatedAt'
         ]) &&
         'courseCode' in data &&
         data.courseCode is string &&
@@ -765,6 +766,7 @@ service cloud.firestore {
         data.email.size() >= 1 &&
         data.email.size() <= 120 &&
         data.email.lower() == emailLower &&
+        isValidOptionalString(data, 'major', 40) &&
         isValidOptionalBool(data, 'active') &&
         isValidOptionalTimeField(data, 'createdAt') &&
         isValidOptionalTimeField(data, 'updatedAt');

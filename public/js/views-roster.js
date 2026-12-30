@@ -1,4 +1,4 @@
-import { findCourseByCode, resolveMajor } from '../data/courses.js?v=258';
+import { SLA_MAJORS, findCourseByCode, resolveMajor } from '../data/courses.js?v=259';
 import { esc } from './views-shift.js?v=59';
 
 const STUDENT_DOMAIN = 'student.sla.edu.sa';
@@ -91,7 +91,7 @@ function cleanStudentNumber(raw) {
  * Validate and normalize a single student form entry.
  * Supports custom email (instead of @student.sla.edu.sa) and optional cohort (defaults to fallbackCohort or 'General').
  */
-export function resolveSingleStudentInput({ studentNumber, fullName, email, cohortName, fallbackCohort = 'General' }) {
+export function resolveSingleStudentInput({ studentNumber, fullName, email, cohortName, major, fallbackCohort = 'General' }) {
   const cleanName = String(fullName || '').trim().replace(/\s+/g, ' ').slice(0, 100);
   if (cleanName.length < 2) {
     throw new Error('Enter the student Full Name.');
@@ -107,11 +107,14 @@ export function resolveSingleStudentInput({ studentNumber, fullName, email, coho
   const resolvedEmail = rawEmail || `${rawNum.toLowerCase()}@${STUDENT_DOMAIN}`;
   const resolvedNum = rawNum || resolvedEmail.split('@')[0].replace(/[^a-zA-Z0-9_-]/g, '').toUpperCase().slice(0, 40) || 'STUDENT';
   const resolvedCohort = String(cohortName || fallbackCohort || 'General').trim().replace(/\s+/g, ' ').slice(0, 40) || 'General';
+  const rawMajor = String(major || '').trim();
+  const cleanMajor = rawMajor ? (resolveMajor(rawMajor)?.code || rawMajor.toUpperCase().slice(0, 40)) : '';
   return {
     studentNumber: resolvedNum,
     fullName: cleanName,
     email: resolvedEmail.slice(0, 120),
-    cohortName: resolvedCohort
+    cohortName: resolvedCohort,
+    major: cleanMajor
   };
 }
 
@@ -345,6 +348,7 @@ export function renderRosterManagerHtml(state) {
   const sorted = [...filtered].sort((a, b) =>
     String(a.studentNumber || '').localeCompare(String(b.studentNumber || ''))
   );
+  const hasAnyMajor = sorted.some((s) => !!s.major);
 
   return `
     <div class="card hero" style="padding:16px 18px;">
@@ -484,6 +488,7 @@ export function renderRosterManagerHtml(state) {
                     <th>Full Name</th>
                     <th>Email</th>
                     <th>Cohort</th>
+                    ${hasAnyMajor ? '<th>Major</th>' : ''}
                     <th></th>
                   </tr>
                 </thead>
@@ -496,6 +501,11 @@ export function renderRosterManagerHtml(state) {
                       <td>${esc(s.fullName)}</td>
                       <td style="font-size:0.82rem;color:var(--muted);">${esc(s.email)}</td>
                       <td><span class="badge badge-info">${esc(s.cohortName)}</span></td>
+                      ${
+                        hasAnyMajor
+                          ? `<td>${s.major ? `<span class="badge badge-warn" style="background:#FEF3C7;color:#92400E;border-color:#FCD34D;">🎓 ${esc(s.major)}</span>` : '<span style="color:var(--muted);font-size:0.8rem;">—</span>'}</td>`
+                          : ''
+                      }
                       <td style="text-align:right;">
                         <button type="button" class="btn ghost" style="padding:3px 8px;font-size:0.76rem;color:var(--err);" onclick="window.AIS.removeRosterStudent('${esc(s.email)}', '${esc(s.cohortId)}')">Remove</button>
                       </td>

@@ -1,4 +1,4 @@
-import { SLA_COURSES } from '../data/courses.js?v=258';
+import { SLA_COURSES, SLA_MAJORS } from '../data/courses.js?v=259';
 import { esc } from './views-shift.js?v=59';
 
 const OWNER_EMAIL = '6sevaan8@gmail.com';
@@ -115,16 +115,25 @@ function renderStaffTabHtml(state, sortedCourses) {
 function renderStudentsTabHtml(state, sortedCourses) {
   const allRows = state.adminAllStudents || [];
 
-  // Build unique cohort summary across all courses
+  // Build unique cohort & major summary across all courses
   const cohortEmailsMap = new Map();
+  const majorEmailsMap = new Map();
   for (const r of allRows) {
     const cn = String(r.cohortName || '').trim();
+    const mj = String(r.major || '').trim().toUpperCase();
     const em = String(r.email || '').toLowerCase();
-    if (!cn || !em) continue;
-    if (!cohortEmailsMap.has(cn)) cohortEmailsMap.set(cn, new Set());
-    cohortEmailsMap.get(cn).add(em);
+    if (!em) continue;
+    if (cn) {
+      if (!cohortEmailsMap.has(cn)) cohortEmailsMap.set(cn, new Set());
+      cohortEmailsMap.get(cn).add(em);
+    }
+    if (mj) {
+      if (!majorEmailsMap.has(mj)) majorEmailsMap.set(mj, new Set());
+      majorEmailsMap.get(mj).add(em);
+    }
   }
   const cohortNames = Array.from(cohortEmailsMap.keys()).sort((a, b) => a.localeCompare(b));
+  const majorCodes = Array.from(majorEmailsMap.keys()).sort((a, b) => a.localeCompare(b));
 
   // Group rows by email so each student appears once
   const byEmail = new Map();
@@ -136,6 +145,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
         email: em,
         studentNumber: r.studentNumber || '',
         fullName: r.fullName || '',
+        major: '',
         cohorts: new Set(),
         enrollments: [] // { courseCode, cohortId, cohortName }
       });
@@ -143,6 +153,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
     const entry = byEmail.get(em);
     if (!entry.studentNumber && r.studentNumber) entry.studentNumber = r.studentNumber;
     if (!entry.fullName && r.fullName) entry.fullName = r.fullName;
+    if (r.major) entry.major = String(r.major).trim().toUpperCase();
     if (r.cohortName) entry.cohorts.add(r.cohortName);
     entry.enrollments.push({
       courseCode: r.courseCode,
@@ -158,12 +169,14 @@ function renderStudentsTabHtml(state, sortedCourses) {
   const search = String(state.adminStudentSearch || '').trim().toLowerCase();
   const courseFilter = state.adminStudentCourseFilter || 'ALL';
   const cohortFilter = state.adminStudentCohortFilter || 'ALL';
+  const majorFilter = state.adminStudentMajorFilter || 'ALL';
 
   const filtered = allGrouped.filter((st) => {
     if (courseFilter !== 'ALL' && !st.enrollments.some((e) => e.courseCode === courseFilter)) return false;
     if (cohortFilter !== 'ALL' && !st.cohorts.has(cohortFilter)) return false;
+    if (majorFilter !== 'ALL' && st.major !== majorFilter) return false;
     if (search) {
-      const hay = `${st.studentNumber} ${st.fullName} ${st.email} ${Array.from(st.cohorts).join(' ')}`.toLowerCase();
+      const hay = `${st.studentNumber} ${st.fullName} ${st.email} ${st.major} ${Array.from(st.cohorts).join(' ')}`.toLowerCase();
       if (!hay.includes(search)) return false;
     }
     return true;
@@ -201,6 +214,13 @@ function renderStudentsTabHtml(state, sortedCourses) {
             <label class="field-label">Cohort <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
             <input id="admSingleCohort" class="input" type="text" list="adminCohortsList" maxlength="40" placeholder="e.g. C16 M1 (blank = General)" />
             <div style="font-size:0.74rem;color:var(--muted);margin-top:3px;">For Major (*215) courses, use one shared group name (e.g. <code>AISC Major</code>) so all cohorts in that major share one live room.</div>
+          </div>
+          <div>
+            <label class="field-label">Major <span style="font-weight:400;color:var(--muted);">(optional)</span></label>
+            <select id="admSingleMajor" class="select">
+              <option value="">None / Not set</option>
+              ${SLA_MAJORS.map((m) => `<option value="${esc(m.code)}">${esc(m.code)} — ${esc(m.name)}</option>`).join('')}
+            </select>
           </div>
         </div>
         <div style="margin-bottom:12px;">
@@ -303,16 +323,33 @@ function renderStudentsTabHtml(state, sortedCourses) {
     </div>
 
     ${
-      cohortNames.length
+      cohortNames.length || majorCodes.length
         ? `<div class="card accent-cyan">
-            <h2 style="margin:0 0 8px;font-size:1.02rem;">Copy Existing Cohort to More Courses</h2>
+            <h2 style="margin:0 0 8px;font-size:1.02rem;">Copy Existing Cohort or Major Group to More Courses</h2>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px;">
-              <select id="admCopyCohortSelect" class="select" style="width:auto;min-width:190px;">
-                ${cohortNames
-                  .map(
-                    (cn) => `<option value="${esc(cn)}">${esc(cn)} (${cohortEmailsMap.get(cn).size} student${cohortEmailsMap.get(cn).size === 1 ? '' : 's'})</option>`
-                  )
-                  .join('')}
+              <select id="admCopyCohortSelect" class="select" style="width:auto;min-width:220px;">
+                ${
+                  cohortNames.length
+                    ? `<optgroup label="Cohorts (Shared Classes)">
+                        ${cohortNames
+                          .map(
+                            (cn) => `<option value="${esc(cn)}">${esc(cn)} (${cohortEmailsMap.get(cn).size} student${cohortEmailsMap.get(cn).size === 1 ? '' : 's'})</option>`
+                          )
+                          .join('')}
+                      </optgroup>`
+                    : ''
+                }
+                ${
+                  majorCodes.length
+                    ? `<optgroup label="Majors (Program Groups)">
+                        ${majorCodes
+                          .map(
+                            (mc) => `<option value="major:${esc(mc)}">🎓 ${esc(mc)} Major (${majorEmailsMap.get(mc).size} student${majorEmailsMap.get(mc).size === 1 ? '' : 's'})</option>`
+                          )
+                          .join('')}
+                      </optgroup>`
+                    : ''
+                }
               </select>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
                 ${sortedCourses
@@ -329,7 +366,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
             </div>
             <div style="font-size:0.78rem;color:var(--muted);margin-bottom:10px;">Tip: Major (*215) courses usually group students by Major (not Cohort).</div>
             <button type="button" class="btn cyan" ${busy ? 'disabled' : ''} onclick="window.AIS.adminCopyCohortToCourses()">
-              ${busy ? 'Enrolling...' : 'Enroll Cohort in Checked Courses'}
+              ${busy ? 'Enrolling...' : 'Enroll Selected Group in Checked Courses'}
             </button>
           </div>`
         : ''
@@ -365,6 +402,14 @@ function renderStudentsTabHtml(state, sortedCourses) {
             .map((cn) => `<option value="${esc(cn)}" ${cohortFilter === cn ? 'selected' : ''}>${esc(cn)}</option>`)
             .join('')}
         </select>
+        <select class="select" style="width:auto;padding:7px 10px;" onchange="window.AIS.setAdminStudentFilter('major', this.value)">
+          <option value="ALL" ${majorFilter === 'ALL' ? 'selected' : ''}>All Majors</option>
+          ${majorCodes
+            .map(
+              (mc) => `<option value="${esc(mc)}" ${majorFilter === mc ? 'selected' : ''}>🎓 ${esc(mc)} (${majorEmailsMap.get(mc).size})</option>`
+            )
+            .join('')}
+        </select>
       </div>
 
       ${
@@ -379,6 +424,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
                     <th>Student #</th>
                     <th>Full Name</th>
                     <th>Email</th>
+                    <th>Major</th>
                     <th>Cohort(s)</th>
                     <th>Enrolled Courses</th>
                     <th></th>
@@ -387,6 +433,9 @@ function renderStudentsTabHtml(state, sortedCourses) {
                 <tbody>
                   ${shown
                     .map((st) => {
+                      const majorBadge = st.major
+                        ? `<span class="badge badge-warn" style="background:#FEF3C7;color:#92400E;border-color:#FCD34D;">🎓 ${esc(st.major)}</span>`
+                        : '<span style="color:var(--muted);font-size:0.8rem;">—</span>';
                       const cohortBadges = Array.from(st.cohorts)
                         .sort((a, b) => a.localeCompare(b))
                         .map((cn) => `<span class="badge badge-info" style="margin-right:4px;">${esc(cn)}</span>`)
@@ -406,6 +455,7 @@ function renderStudentsTabHtml(state, sortedCourses) {
                           <td><strong>${esc(st.studentNumber)}</strong></td>
                           <td>${esc(st.fullName)}</td>
                           <td style="font-size:0.82rem;color:var(--muted);">${esc(st.email)}</td>
+                          <td>${majorBadge}</td>
                           <td>${cohortBadges || '<span style="color:var(--muted);font-size:0.8rem;">—</span>'}</td>
                           <td>${courseBadges}</td>
                           <td style="text-align:right;">

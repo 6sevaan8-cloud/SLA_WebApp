@@ -1,4 +1,4 @@
-import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=258';
+import { SLA_COURSES, findCourseByCode } from '../data/courses.js?v=259';
 import {
   loadCourseBundle,
   isCourseLoaded,
@@ -14,16 +14,16 @@ import {
   renderCourseCardsHtml,
   renderHomeLandingHtml,
   renderCoursePlaceholderHtml
-} from './views-home.js?v=258';
+} from './views-home.js?v=259';
 import {
   makeCohortId,
   parseBulkRosterText,
   resolveSingleStudentInput,
   summarizeParsedRoster,
   renderRosterManagerHtml
-} from './views-roster.js?v=258';
+} from './views-roster.js?v=259';
 import { renderTeacherPaperHubHtml } from './views-paper.js?v=59';
-import { renderAdminPanelHtml } from './views-admin.js?v=258';
+import { renderAdminPanelHtml } from './views-admin.js?v=259';
 import { loadAllExtraStudyData, getStepData, getLogiData, getIeltsData } from './extra-study-loader.js?v=59';
 import { renderExtraStudyHubHtml } from './views-extra-study.js?v=59';
 import {
@@ -257,6 +257,7 @@ const state = {
   adminStudentSearch: '',
   adminStudentCourseFilter: 'ALL',
   adminStudentCohortFilter: 'ALL',
+  adminStudentMajorFilter: 'ALL',
   extraStudyOpen: initialExtraStudyOpen,
   collabLocal: { roundId: 0, anon: true, col: 0, entries: [], echoIds: [], choice: -1, xy: null },
   collabPendingList: [],
@@ -1782,6 +1783,7 @@ window.AIS = {
     const studentNumber = document.getElementById('admSingleNum')?.value || '';
     const email = document.getElementById('admSingleEmail')?.value || '';
     const cohortName = document.getElementById('admSingleCohort')?.value || '';
+    const major = document.getElementById('admSingleMajor')?.value || '';
 
     let s;
     try {
@@ -1790,6 +1792,7 @@ window.AIS = {
         fullName,
         email,
         cohortName,
+        major,
         fallbackCohort: 'General'
       });
     } catch (err) {
@@ -1829,6 +1832,7 @@ window.AIS = {
             studentNumber: s.studentNumber.slice(0, 40),
             fullName: s.fullName.slice(0, 100),
             email: s.email.slice(0, 120),
+            ...(s.major ? { major: s.major } : {}),
             active: true,
             createdAt: now,
             updatedAt: now
@@ -1844,7 +1848,7 @@ window.AIS = {
       state.adminMsg = `Added ${s.fullName} (${s.email}) in "${s.cohortName}" to ${courseCodes.join(', ')}.`;
       state.adminMsgErr = false;
       playTone('ok');
-      ['admSingleName', 'admSingleNum', 'admSingleEmail', 'admSingleCohort'].forEach((id) => {
+      ['admSingleName', 'admSingleNum', 'admSingleEmail', 'admSingleCohort', 'admSingleMajor'].forEach((id) => {
         const el = document.getElementById(id);
         if (el) el.value = '';
       });
@@ -2030,6 +2034,7 @@ window.AIS = {
             studentNumber: r.studentNumber.slice(0, 40),
             fullName: r.fullName.slice(0, 100),
             email: r.email.slice(0, 120),
+            ...(r.majorCode ? { major: r.majorCode } : {}),
             active: true,
             createdAt: now,
             updatedAt: now
@@ -2105,30 +2110,36 @@ window.AIS = {
 
   async adminCopyCohortToCourses() {
     if (!state.isAdmin || state.adminBusy) return;
-    const cohortName = String(document.getElementById('admCopyCohortSelect')?.value || '').trim();
+    const rawGroup = String(document.getElementById('admCopyCohortSelect')?.value || '').trim();
+    const isMajorCopy = rawGroup.startsWith('major:');
+    const majorCode = isMajorCopy ? rawGroup.slice(6).trim().toUpperCase() : '';
+    const targetGroupName = isMajorCopy ? `${majorCode} Major`.slice(0, 40) : rawGroup;
     const targetCourses = Array.from(document.querySelectorAll('input[name="admCopyCourse"]:checked')).map((el) =>
       String(el.value).toUpperCase()
     );
-    if (!cohortName || !targetCourses.length) {
-      state.adminMsg = 'Pick a cohort and check at least 1 target course.';
+    if (!rawGroup || !targetCourses.length) {
+      state.adminMsg = 'Pick a cohort or major group and check at least 1 target course.';
       state.adminMsgErr = true;
       render();
       return;
     }
     const uniqueStudents = new Map();
     for (const s of state.adminAllStudents || []) {
-      if (s.cohortName === cohortName && s.email) {
+      const matched = isMajorCopy
+        ? String(s.major || '').trim().toUpperCase() === majorCode
+        : s.cohortName === rawGroup;
+      if (matched && s.email) {
         uniqueStudents.set(s.email.toLowerCase(), {
           email: s.email.toLowerCase(),
           studentNumber: s.studentNumber,
           fullName: s.fullName,
-          cohortName
+          major: s.major ? String(s.major).trim().toUpperCase() : majorCode
         });
       }
     }
     const rows = Array.from(uniqueStudents.values());
     if (!rows.length) {
-      state.adminMsg = `No students found in cohort "${cohortName}".`;
+      state.adminMsg = `No students found in ${isMajorCopy ? `major "${majorCode}"` : `cohort "${rawGroup}"`}.`;
       state.adminMsgErr = true;
       render();
       return;
@@ -2142,14 +2153,14 @@ window.AIS = {
       const ops = [];
       const affectedCohortIds = [];
       for (const code of targetCourses) {
-        const cohortId = makeCohortId(code, cohortName);
+        const cohortId = makeCohortId(code, targetGroupName);
         affectedCohortIds.push(cohortId);
         ops.push({
           ref: doc(db, 'cohorts', cohortId),
           data: {
             cohortId,
             courseCode: code,
-            cohortName: cohortName.slice(0, 40),
+            cohortName: targetGroupName.slice(0, 40),
             studentCount: 0,
             createdAt: now,
             updatedAt: now
@@ -2161,10 +2172,11 @@ window.AIS = {
             data: {
               courseCode: code,
               cohortId,
-              cohortName: cohortName.slice(0, 40),
+              cohortName: targetGroupName.slice(0, 40),
               studentNumber: String(r.studentNumber || '').slice(0, 40),
               fullName: String(r.fullName || '').slice(0, 100),
               email: r.email.slice(0, 120),
+              ...(r.major ? { major: r.major } : {}),
               active: true,
               createdAt: now,
               updatedAt: now
@@ -2178,7 +2190,7 @@ window.AIS = {
       if (state.activeCourse && targetCourses.includes(state.activeCourse.toUpperCase())) {
         refreshRosterStudents(state.activeCourse);
       }
-      state.adminMsg = `Enrolled ${cohortName} (${rows.length} students) into ${targetCourses.join(', ')}.`;
+      state.adminMsg = `Enrolled ${targetGroupName} (${rows.length} students) into ${targetCourses.join(', ')}.`;
       state.adminMsgErr = false;
       playTone('ok');
     } catch (err) {
@@ -2247,6 +2259,7 @@ window.AIS = {
     if (key === 'search') state.adminStudentSearch = String(value || '');
     else if (key === 'course') state.adminStudentCourseFilter = String(value || 'ALL');
     else if (key === 'cohort') state.adminStudentCohortFilter = String(value || 'ALL');
+    else if (key === 'major') state.adminStudentMajorFilter = String(value || 'ALL');
     render();
     if (key === 'search') {
       const inp = document.getElementById('admStudentSearchInput');
